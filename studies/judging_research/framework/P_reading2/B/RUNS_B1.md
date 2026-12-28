@@ -21,3 +21,10 @@ Nothing else in the reading, the rules, the records or the objects is changed. T
 - **How the run was finished.** At 04:22 the pool waited for ever on the two lost records, and I stopped it. I added the two "not read" entries to the progress file by hand, under fix 1 above (a reading that passes the memory limit is not read). Then I ran `read_b1.py` again. It reads no record a second time: every other record is taken from the progress file as run 2 wrote it, and the script only adds up.
 - **Nothing was seen before this.** No score, d′ or verdict was looked at before the totals were made.
 - **Run 2 is of record.**
+
+## The totals of run 2, made twice (04:25 and 04:27 ET)
+- **The first totals (04:25, on 2248e941) marked the knee "counted".** That is a fault in my code. RULES_B1.md section 4 drops a generator's row when over 10% of its records are uncertified. The knee is read on G_R, and G_R has 41 of 120 records uncertified. So by the rule the knee is not counted.
+- **The fix.** The code now takes the knee's counted flag from G_R's row. Nothing else changed.
+- **The totals were made again from the same progress file.** No record was read again.
+- **Both are reported.** Every number is the same in both. Only the knee's "counted" flag differs.
+- The first totals are kept as `READ_B1_first_totals.txt`.

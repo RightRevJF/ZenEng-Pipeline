@@ -147,9 +147,10 @@ if __name__ == "__main__":
         return dp(sc, tr) / dp(si, tr)
     def diff(ks): return ratio(ks, False) - ratio(ks, True)
     dd = diff(keys); se = boot(keys, diff, 4343); holds = dd >= -z * se
-    say(f"[fourth  ] knee on G_R: (d'/d'_ideal) at distances 4-5 less at 1-2 = {dd:+.3f} (SE {se:.3f}); forbidden below {-z * se:+.3f}: {'holds' if holds else 'FORBIDDEN outcome'}"
+    knee_counted = OUT["rows"]["fourth:G_R"]["counted"]     # the knee is read on G_R, so G_R's 10% rule holds for it (RULES_B1 4)
+    say(f"[fourth  ] knee on G_R: (d'/d'_ideal) at distances 4-5 less at 1-2 = {dd:+.3f} (SE {se:.3f}); forbidden below {-z * se:+.3f}: {'holds' if holds else 'FORBIDDEN outcome'}{'' if knee_counted else ' (NOT COUNTED: G_R over 10% uncertified)'}"
         f"  [near {ratio(keys, True):.3f}, far {ratio(keys, False):.3f}]")
-    OUT["rows"]["fourth:knee"] = dict(diff=dd, se=se, holds=holds); OUT["verdicts"].append(dict(object="fourth", row="knee", holds=holds, counted=True))
+    OUT["rows"]["fourth:knee"] = dict(diff=dd, se=se, holds=holds, counted=knee_counted); OUT["verdicts"].append(dict(object="fourth", row="knee", holds=holds, counted=knee_counted))
     OUT["log"] = LOG; OUT["finished"] = time.strftime("%Y-%m-%d %H:%M:%S %z")
     json.dump(OUT, open(os.path.join(HERE, "READ_B1.json"), "w"), indent=0, default=str)
     open(os.path.join(HERE, "READ_B1.txt"), "w").write("\n".join(LOG) + "\n")
