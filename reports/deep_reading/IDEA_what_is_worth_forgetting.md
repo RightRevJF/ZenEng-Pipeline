@@ -62,3 +62,6 @@ A song has some tens of lines. **Within it nothing of three notes or more ever r
 - The number e is not chosen. It is what the smallest shares of chance cost: log₂(1/(1 − h)) is 1.44 h for small h, whoever is listening.
 
 **Constants:** none new. It uses the page's prices and test songs' 0.77.
+
+## Added 28 Dec 2026, about 02:10 ET: one sentence here holds only for the page's chance of news
+I wrote that a whole line is never worth letting go within a song. **That rests on chances that do not learn whether this song returns.** If the chance of a return is read off the song, a line of four notes is worth letting go after about 110 new units with no return at all, and shorter things much sooner (IDEA_a_song_teaches_how_often_to_expect_news). In a song that returns at all it stands. So the sentence now on the page, "a rule that loses lines must come from a limit on room", is true of the page as priced and not of every honest listener.
