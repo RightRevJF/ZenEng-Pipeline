@@ -383,6 +383,7 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
     - **Failed:** my bound on how far it can run over the better control (worst row 5.5 bits, against my 4). And my forecast that with no sign told it would not find where lines begin.
     - **Why the second failed: the tune's own first note is a border the listener is given.** It learns how long a line is, and counts from where the tune began. It is not the long note that does it, and it is not hearing: a tune begun one note late is cut from its first note all the same.
     - **So it hears by count.** Right in a tune whose lines are of one length and which begins on a line. A guess otherwise.
+    - **A fault, forecast by hand and then counted on my reference: with the sign told, "both, kept" still cuts a tune with a pickup from its first note, wrongly, by 5.8 bits. The page as drafted cuts it rightly, by 8.8.** Under the rule a line met by its rhythm pays no sign, so the sign is heard on the first line only. Not mended.
   - **Put forward instead: "both, kept".** The same prices. Only a unit that comes back whole adds to its source; a unit met in part is a new unit and is kept. X1 X2 X1 X2 then costs 49.4 bits in all, against 54.9 as drafted and 51.6 for "inside". The rule and its forecasts, written before any count of them, are in `PROPOSAL_length_rule.md`.
   - **None of the three is in the instrument read tonight.** Which becomes the named change is the maintainer's to rule after the reading.
 

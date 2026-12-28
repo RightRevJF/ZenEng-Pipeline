@@ -81,3 +81,14 @@ Each is on made-up units of four notes, K = 16, one level, cuts given, unless it
 **Two forecasts offered, before any count of them, for whoever reads this rule next:**
 - **Unequal lines.** A B C A unmarked, with A of four notes, B of three and C of five: the rule puts the chance of a cut at 8 over ½ and at the true border, 7, under 0.3. It expects lines of one length and is wrong here.
 - **A pickup.** The tune begun one note late, the sign told as now (a long note ends a line three times in four), cuts given by phase. **I forecast a fault in this rule: it is cut from its first note, wrongly, by 4 bits or more over the cutting after the long notes. The page as drafted cuts it rightly, after the long notes.** The reason, by hand: a unit met by its lengths brings its cuts and pays no sign, so under this rule the sign speaks on the first line only (about 3 bits), and the tune's beginning outweighs it (about 10). (My first wording of this forecast, minutes earlier and before any count, said the sign would win by 3 bits. Working the first line by hand showed me it would not. Replaced before the page left my branch.)
+- **The pickup, counted once on my reference after the forecast above was committed (cbc077f5).** A made-up tune of sixteen notes begun one note late, so its lines end after notes 3, 7, 11 and 15, each on a long note; the sign told; the four cuttings every four notes:
+
+| | from the first note (wrong) | after the long notes (right) |
+|---|---|---|
+| **both, kept** | **80.81** | 86.65 |
+| the page as drafted | 103.91 | **95.13** |
+
+  - **The forecast of a fault held: "both, kept" cuts a tune with a pickup from its first note, wrongly, by 5.8 bits, with the sign told. The page as drafted cuts it rightly, by 8.8.**
+  - **This is a third fault in my length rules, and the gravest, since songs often begin with a pickup.** Under this rule a line met by its rhythm pays no sign, so the sign is heard once, and whole units from the first note are cheaper than a part-line at each end.
+  - **It bears on the next named change.** A sign that is learned, read "with both, kept beside it", will be learning beside a rule under which the sign speaks on first lines only.
+  - I do not mend it here. What it wants, named and not built: the first and last units of a tune may be parts of a line.
