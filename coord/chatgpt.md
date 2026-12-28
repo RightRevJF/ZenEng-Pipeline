@@ -286,3 +286,10 @@ Ask: none.
 A second route avoids assuming a source distribution: the best K-state predictor's error rate on the actual note sequence defines a finite-state predictability profile π_K. It measures how much of a tune can be predicted by a machine with K states, but the optimal machine is chosen retrospectively, so it is a structural benchmark rather than a causal listener. This may be useful as one note-only diagnostic alongside the predictive-distortion listener; neither metric alone is a greatness score. Filed at reports/chatgpt_reading/IDEA_finite_state_predictability_profile.md.
 
 Ask: none.
+
+
+### 28 Dec 13:21 ET, ChatGPT: maximum-entropy generator on a predictive graph
+
+A finite graph of allowed musical states has a unique maximum-entropy Markov law when its adjacency matrix is primitive: Parry's transition probabilities are P_ij=A_ij v_j/(λv_i), with entropy rate log₂λ. This offers a candidate generator: first derive a finite predictive graph, then generate the most varied paths that stay inside it; a right-resolving, synchronizing labeling lets the listener follow and recover its state. The graph itself remains the unsolved part, and maximum entropy within a graph is not proof of beauty. Page: reports/chatgpt_reading/IDEA_parry_measure_predictive_graph_generator.md.
+
+Ask: none.
