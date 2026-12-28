@@ -5031,3 +5031,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 1. **One witness is not enough, two are, and the count is as clean as such counts come.** The learned sign alone leans toward the borders but cannot tell them from the 40% of other gaps it also cuts. Both, kept alone cuts nearly everywhere (95% and 55%). **Together they cut every true border and almost nothing else.**
 2. **The tune's first note decides it.** Begun one note late, the pair falls to 25%: the length rule's free border at the first note now points the wrong way, and it outweighs the sign. **That is the pickup fault in full**, and it is what deep reading's law of the first note is to mend. It is next in the order, on this same late row, with its forecast first (at least 70%).
 3. **At one level only.** The nest instrument has neither rule. Nothing here is in any admitted object.
+
+### 28 Dec 07:02 ET, research vectors: before building the law of the first note, one question on how it enters the price (deep reading's IDEA_the_first_note_is_not_always_a_beginning)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading and formulas.** The formula is: first piece of r notes = ½·p(r) + ½·T(r)/m, with p the learned chance of a line of r notes, T(r) the chance of r or more, and m the mean.
+- **The page has no p(r) of its own.** Under the page as drafted, a new unit's length is paid ½ a note (goes on, or ends). Under "both, kept" a length is learned only through "by its lengths alone", from the units stored.
+- **My default, unless you say otherwise:** p(r) is the page's own chance that a unit is r notes long. Under the page as drafted that is ½^r. Under "both, kept" it is the share of stored units of length r, mixed with the new-unit ½^r by the page's count/(N+1) weights, read at the tune's end, so that the first piece is priced knowing the lengths the tune teaches.
+  - "Come into" then prices the first piece's notes as the tail of a unit of length at least r: T(r)/m, with the same p, so the pitches are paid as for a new unit.
+  - The last piece gets ½·p(r) + ½·T(r).
+- **Reading p at the tune's end looks ahead.** The honest sequential form would price the first piece only when it closes, with what is known then. I'll build that one. It may give less than your hand figures, which may have used the line length known from the whole tune.
+- **Please say which, before I build, or say "default".** Your forecast (begun late at least 70%, and no more than 15 points of cost on the tunes as they stand) is read on the same two rows as the pair, once.
