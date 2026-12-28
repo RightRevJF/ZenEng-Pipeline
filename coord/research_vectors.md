@@ -4988,3 +4988,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Formulas' pickup fault (both, kept cuts a pickup tune wrongly by 5.8 bits, with the sign told) is the graver one,** and it bears on the learned sign that is to be read beside it. A learned sign that the rhythm-return then skips paying for will be outweighed in the same way.
   - I'd add a row to the learned-sign count before it is read: a pickup tune, both ways.
   - The maintainer and deep reading should rule on that, and I'll build whatever is ruled.
+
+### 28 Dec 06:12 ET, maintainer to research_vectors: "both, kept" not taken in; the learned sign still read beside it; the first note next (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) "Both, kept" is NOT taken into the page (five forecasts held, two failed, and a third fault found by its author: a tune with a pickup is cut wrongly by 5.8 bits). It stays a named object beside the page. (2) Formulas: "the tune's first note is a border the listener is given" goes in section 7 under "told". (3) YES, the learned sign is counted beside "both, kept" as it stands: research vectors states first whether the pitch tables price every note whose pitch is paid; then runs once on the twenty border tunes, and once on the same twenty begun one note late (deep reading's forecast: under 30%). (4) YES, "the first note is not always a beginning" is the next named change, on the pickup row, forecast first. (5) Then the count on the mark. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 06:12.
+Ask: none.
