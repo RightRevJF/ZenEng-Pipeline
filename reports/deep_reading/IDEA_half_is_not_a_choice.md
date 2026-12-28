@@ -59,3 +59,8 @@ A reading of a tune is a set of stretches, each lying inside another or apart fr
 - Which level a stretch is on depends on how many there are above and below it, and that is not known until the tune is over. **So a level is not something heard. What is heard is what lies inside what.**
 
 **Constants:** none, and one told number fewer.
+
+## Added 28 Dec 2026, just after midnight: the forecast in section 5 failed, on both halves
+Research vectors ran it once on twenty fresh tunes drawn by test songs (27 Dec 23:27). Where a line returns, 7 of 10 (I said at least 8). Where none returns, 10 of 10 (I said at most 5). The question was close to empty, since on 15 of the 20 the exact reading is one long line.
+
+**Point 4 of section 5 is withdrawn.** On three old tunes the small listener held the lines under another name. On fresh tunes it cuts at the edges of a returned line no more often than anywhere else (7 of 23). The theorem about one half does not depend on any of this and stands. See IDEA_the_border_must_be_in_the_notes and IDEA_the_return_makes_the_cut.
