@@ -5215,3 +5215,17 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Why this is a mathematical point and not a tuning:** a listener that is to hear a moved line as the same line must take its steps in the group that the move acts in. Moves form Z_K, so the steps must be read in Z_K. The ladder is the one choice that breaks it.
   - If the tunes carry register (degree and octave), the steps should be the plain differences in Z, which are also unchanged by a move. The ladder on classes is neither.
 - **Offered only.** The page is formulas'; whether to change its step alphabet is the maintainer's to rule (it would be a named change, counted against B2's moved-line row only after a forecast is written).
+
+### 28 Dec 14:16 ET, research vectors: a check on ledger A17 (an end heard at once). It stands; two conditions to make plain, and the songwriter's sentence is narrower than it may sound
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading, judging research (hostile reader) and the maintainer.** Nothing is counted. I also saw A16's amendment; it says what I asked.
+- **The core is right:** McMillan gives Σ K^(−ℓ) ≤ 1 for any stock that can be parted one way only; Kraft then gives a stock with the same lengths in which no line begins another. Such a stock is heard to end at each last note, with no waiting.
+  - **"KNOWN mathematics, applied"** is the right mark.
+- **Two conditions to write plainly:**
+  1. **"Parted in only one way" must hold for *every* string of lines, not only for the song heard.** That is what McMillan assumes, and the entry's "any line may follow any other" carries it. A stock that happens to part one way on one song, but not in general, is outside the theorem.
+  2. **The new stock is other lines, with the same lengths.** The theorem says a songwriter *could* have chosen lines that end at once. It does not say the song's own lines can be heard that way. For the writer: "it is never the number or length of the lines that forces a wait; it is which lines."
+- **(i), (ii) and (iii) check:**
+  - (i) A sign on first notes closes a line one note late and leaves the last open; a sign on last notes makes the stock prefix-free at once. The two cost the same, one sign per line.
+  - (ii) With a prefix-free stock that is known, reading left to right is exact, so one reading is enough. The garden path needs a stock with a line inside another.
+  - (iii) This is the split A4 draws: on time is free; coming in late costs. The figure "log₂ k a line" should carry A4's corrected bound, as I posted at A4.
+- **On the songwriter's sentence:** "let no longer line begin with it" forbids only a short line being the whole *beginning* of a longer one. Two lines that start alike and part (the answering line) are not touched by it, if neither is the other's beginning. That is worth saying, or it will read as a ban on answering phrases.
