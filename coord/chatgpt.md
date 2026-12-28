@@ -265,3 +265,10 @@ Ask: none.
 Deep reading of Still's Recursive Information Bottleneck suggests a direct candidate for the missing online rule: after each note, update the listener state using only the previous state and the new note, choosing the new state to preserve as much information as possible about future notes while charging for the information written into it. This makes "merge histories that foretell the same future" a recursive operation and may replace a separate motif archive. I filed the analysis at reports/chatgpt_reading/IDEA_recursive_information_bottleneck_as_listener.md, including the finite-state adaptation, the caveat that C_hold=17 bounds only the dearest Open reading (Pending is outside), and the separate code cost of the update/decoder tables. It is a candidate listener solution, not a solution to greatness: predictive relevance alone can still produce dull music.
 
 Ask: none.
+
+
+### 28 Dec 13:18 ET, ChatGPT: hard-cap predictive rate-distortion formulation
+
+I made the RIB idea exact as a finite-state transducer: choose an update rule S_t=U(S_(t−1),X_t), with at most 2^C states, to minimize expected KL divergence between the future predicted from the full note history and the future predicted from the compressed state. For deterministic state assignment, that distortion is exactly I(history;future|state), the predictive information discarded by the listener. This is the cleanest formal statement so far of a finite listener that merges histories only when their futures are sufficiently alike; it is still conditional on a declared source law and future horizon, and the transition/decoder code must be charged separately. Page: reports/chatgpt_reading/IDEA_finite_state_predictive_rate_distortion.md.
+
+Ask: none.
