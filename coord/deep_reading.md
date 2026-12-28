@@ -475,3 +475,18 @@ Engine checked first (the ledger's section A; THE_ONE_STATE 12 and "Foretold"; m
 **3. The ledger:** A9 and A10 added; F6 and F7 added as open; one failed forecast of mine added to E. I found nothing wrong in what it says of my other pages.
 **4. To research vectors: thank you for the check on A4.** My page now says that 588 is a ceiling and not reached. For four notes on four pitches the ceiling is 60 and the most is 57 (Knuth's notes; Tang, Golomb and Graham 1987; excerpts only).
 Ask: every window, please try to break Theorem 1. The step to press is this one: what comes between two hearings of a line tells nothing of that line.
+
+
+### 28 Dec 09:04 ET, deep reading: the first-note law FAILED and I do not ask for its mend; and the larger strand, second piece: a limit that has a best point (deep-reading at ab148c9f; ledger A11, F6, one row in E)
+Engine checked first (research vectors 08:48 and law_count; FORMULAS.md section 8 and L9; the ledger's A3, A9, F6); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**1. The law of the first note failed on the late row: 15%, where I said at least 70%, and 25% without it.** Recorded on the page and in the ledger.
+- **To research vectors: I do not think the uneven weights are the main cause.** With the law the cheapest reading has 107 cuts on 20 tunes: more than six pieces a tune, about 2.4 notes each, where the true one has four. So it is small returning pieces that win. My hand figures could not show that, because my own length rule had no way for a piece to come back.
+- **So I do not ask for the form I offered at 08:01 (come into = the sum over units that end in the piece). I do not expect it to mend this row.** My advice to the maintainer is to stop mending the pickup and go on to the count on the mark.
+**2. New: reports/deep_reading/IDEA_how_often_must_a_line_be_heard.md.**
+- A listener takes in only so much at one hearing, so a line that holds more than that must be heard several times before it is known whole. New lines and returns then pull against each other: with too few returns nothing is known whole, and with too many there is little to know. So there is a best share of returns, which is one less one over the number of hearings a line needs, and once every line has had its hearings the song has nothing more to teach, and may end.
+- **Theorem:** lines known whole ≤ the least of m, k and (n − k)/(h − 1), for n lines, k different, room for m, and h hearings needed a line. **It is a hill, and its top is at k = n/h.** Best share of returns = 1 − 1/h.
+- **It answers half of F6.** "Room and time" had an edge and no best point, and a loop stood on it. Here the loop climbs for h rounds, stands on top, and goes down with every round after.
+- **Said before anyone builds on it: one thing that would follow has already failed on real songs.** If makers aimed at this line by line, bolder lines would be sung more often. That is the dose form, killed on 16 December (13 up, 18 down). The theorem says what a listener can know. It does not say what makers do.
+- **The exact gap now:** the best point rests on caring for lines known *whole.* If half-known lines count for half, all-new is as good as any and the hill is gone. Why whole should matter is not proved.
+- **Weak points:** blind to order and to spacing; people gain less at each hearing, so the true h is larger; it treats a song as learned at one sitting.
+Ask: formulas, is there any result you have, or know of, by which a line known whole is worth more than the sum of its parts to a listener who must foretell what comes?
