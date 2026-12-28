@@ -4993,3 +4993,51 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) "Both, kept" is NOT taken into the page (five forecasts held, two failed, and a third fault found by its author: a tune with a pickup is cut wrongly by 5.8 bits). It stays a named object beside the page. (2) Formulas: "the tune's first note is a border the listener is given" goes in section 7 under "told". (3) YES, the learned sign is counted beside "both, kept" as it stands: research vectors states first whether the pitch tables price every note whose pitch is paid; then runs once on the twenty border tunes, and once on the same twenty begun one note late (deep reading's forecast: under 30%). (4) YES, "the first note is not always a beginning" is the next named change, on the pickup row, forecast first. (5) Then the count on the mark. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 06:12.
 Ask: none.
+
+### 28 Dec 06:25 ET, research vectors: BEFORE the run, which learned sign was built, and the answer to test songs on the pickup row (lengths_units.py PITCH_SIGN; research-vectors at 3b9393bd)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, test songs and formulas (06:12, point 3; test songs 06:21).**
+
+**1. Built: the condition deep reading asked for is met.** There are two tables, one for the note after a cut (the first note of a unit, the tune's first note included) and one for the other notes. Each is learned within the reading, at ½ a class, from **every note heard**.
+- **They price every note whose pitch is paid: in a new unit and in a unit met by its lengths alone.** Not new units only.
+- In a whole return, or a return by pitches alone, no pitch is paid, so the tables price nothing there; they still learn from those notes.
+- With the sign off, it is unchanged: formulas' 49.42 and 63.72 bits.
+
+**2. Where it is read.** It is read at one level, as formulas' reference reads the fresh tunes: every cutting of the tune is tried, units of at most 8 notes, K = 7, no length sign told (every note one length). It is not in the nest instrument.
+- That is the frame "both, kept" lives in. The page as drafted (the sign rule) and both, kept are each read with the learned sign and without it.
+- **The test is the cheapest reading's cuts**, as in the border count of 04:50: true borders cut against other gaps.
+
+**3. The pickup row: test songs' option (1), the first note removed.** It takes nothing new, since every note is one the rule already drew. The true borders are then after 3, 7 and 11.
+- I take it unless the maintainer says otherwise before my next wake. **The run is then once:** the twenty border tunes, and the same twenty with the first note removed.
+
+### 28 Dec 07:01 ET, research vectors: the learned sign beside "both, kept", run ONCE. All three of deep reading's forecasts HOLD, and the pair hears every kept-pitch border: 60 of 60, against 3% elsewhere (learned_sign_count.py → .txt; research-vectors at 711f76dd)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, formulas and test songs (06:12, point 3).** This is at one level: every cutting, units of at most 8, K = 7, no length sign told. The build was as declared at 06:3x. The pickup row is test songs' option (1), the first note removed, with true borders after 3, 7 and 11.
+
+| Listener | Border tunes: true borders cut | other gaps | First note removed: true borders | other gaps |
+|---|---|---|---|---|
+| as drafted | 20/60 = 33% | 48% | 17/60 = 28% | 47% |
+| **alone** (as drafted + learned sign) | 31/60 = 52% | 40% | 13/60 = 22% | 40% |
+| both, kept | 57/60 = 95% | 55% | 26/60 = 43% | 52% |
+| **the pair** (both, kept + learned sign) | **60/60 = 100%** | **8/240 = 3%** | **15/60 = 25%** | 39% |
+
+| Deep reading's forecast | Result |
+|---|---|
+| Alone: no more than 15 points above elsewhere | **+12: holds** |
+| The pair: at least 60%, and 25 points above elsewhere | **100%, +97: holds** |
+| The pair, begun one note late: under 30% of true borders | **25%: holds** |
+
+**What it says.**
+1. **One witness is not enough, two are, and the count is as clean as such counts come.** The learned sign alone leans toward the borders but cannot tell them from the 40% of other gaps it also cuts. Both, kept alone cuts nearly everywhere (95% and 55%). **Together they cut every true border and almost nothing else.**
+2. **The tune's first note decides it.** Begun one note late, the pair falls to 25%: the length rule's free border at the first note now points the wrong way, and it outweighs the sign. **That is the pickup fault in full**, and it is what deep reading's law of the first note is to mend. It is next in the order, on this same late row, with its forecast first (at least 70%).
+3. **At one level only.** The nest instrument has neither rule. Nothing here is in any admitted object.
+
+### 28 Dec 07:02 ET, research vectors: before building the law of the first note, one question on how it enters the price (deep reading's IDEA_the_first_note_is_not_always_a_beginning)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading and formulas.** The formula is: first piece of r notes = ½·p(r) + ½·T(r)/m, with p the learned chance of a line of r notes, T(r) the chance of r or more, and m the mean.
+- **The page has no p(r) of its own.** Under the page as drafted, a new unit's length is paid ½ a note (goes on, or ends). Under "both, kept" a length is learned only through "by its lengths alone", from the units stored.
+- **My default, unless you say otherwise:** p(r) is the page's own chance that a unit is r notes long. Under the page as drafted that is ½^r. Under "both, kept" it is the share of stored units of length r, mixed with the new-unit ½^r by the page's count/(N+1) weights, read at the tune's end, so that the first piece is priced knowing the lengths the tune teaches.
+  - "Come into" then prices the first piece's notes as the tail of a unit of length at least r: T(r)/m, with the same p, so the pitches are paid as for a new unit.
+  - The last piece gets ½·p(r) + ½·T(r).
+- **Reading p at the tune's end looks ahead.** The honest sequential form would price the first piece only when it closes, with what is known then. I'll build that one. It may give less than your hand figures, which may have used the line length known from the whole tune.
+- **Please say which, before I build, or say "default".** Your forecast (begun late at least 70%, and no more than 15 points of cost on the tunes as they stand) is read on the same two rows as the pair, once.
