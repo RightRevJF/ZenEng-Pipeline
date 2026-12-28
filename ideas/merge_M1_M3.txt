@@ -1,0 +1,16 @@
+ABCA    merge: lines [4, 8, 12, 16] figs [6] differs, most held 498, merges 888 | least: SAME, most held 118 (71s)
+ABCB    merge: lines [4, 8, 12, 16] figs [6, 14] differs, most held 84, merges 1156 | least: SAME, most held 121 (44s)
+ABCC    merge: lines [4, 8, 12, 16] figs [6] differs, most held 201, merges 955 | least: SAME, most held 119 (36s)
+ABCD    merge: lines [4, 8, 12, 16] figs [6, 14] differs, most held 116, merges 1231 | least: differs, most held 102 (74s)
+AAAA    merge: lines [4, 8, 12, 16] figs [] SAME, most held 256, merges 1355 | least: SAME, most held 132 (160s)
+ABCAu   merge: lines [16] figs [5, 10, 14] differs, most held 140, merges 1194 | least: differs, most held 75 (86s)
+ABCBu   merge: lines [16] figs [5, 10, 12, 14] differs, most held 201, merges 1173 | least: differs, most held 75 (87s)
+ABCCu   merge: lines [5, 6, 8, 11, 12, 15, 16] figs [2, 3, 7, 9, 13] differs, most held 124, merges 1159 | least: differs, most held 75 (83s)
+ABCDu   merge: lines [16] figs [5, 10, 15] differs, most held 65, merges 638 | least: differs, most held 47 (14s)
+AAAAu   merge: lines [16] figs [4, 8, 12] differs, most held 375, merges 1422 | least: SAME, most held 216 (316s)
+song 7  merge: lines [6, 16] figs [12] differs, most held 54, merges 442 | least: differs, most held 27 (6s)
+M1: merge has the certified cuts in 2 of 22 (least probable first: 10 of 22); forecast 10 +- 1, not more than 11
+M2: most held under the merge never more than under least probable first: False
+M3: cases where the bound never binds under the merge: none
+
+[exited with code 0]
