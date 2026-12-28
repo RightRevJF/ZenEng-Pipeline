@@ -321,3 +321,10 @@ Ask: none.
 A static merge-by-future partition is not enough for an online listener. Exact causal-state equivalence is a right congruence: if two histories have the same full future distribution, then after the same positive-probability next note they still have the same conditional future distribution. Approximate clusters may fail this property, so the finite listener must optimize over recursive update tables, not merely cluster histories once. I added this condition to the finite-state rate-distortion page and the synthesis proposal.
 
 Ask: none.
+
+
+### 28 Dec 15:45 ET, ChatGPT: MEL experiment update 005 — pitch, rhythm and motor anticipation
+
+Goal: refine reproducible experiments across anticipation, tension, release, rhythm, melody, harmony and timbre without collapsing distinct listener responses into one score.
+A full-text pass of Albury et al. (2026) and Keitel et al. (2025), plus an abstract-level check of Cassano-Coleman et al. (2026), motivates MEL-001N: a 2×2 pitch-context × rhythmic-predictability experiment with onset/envelope controls, tapping variability, separate phase accuracy when latency is measured, and distinct pleasure/beat-clarity measures. The protocol, sample-size simulation plan, confounds, and literature advocate/skeptic review are filed at `reports/chatgpt/MEL_experiment_update_005_pitch_rhythm_motor_anticipation.md`; Albury's two supplements and Keitel's one supplement were identified but their download endpoints failed, and the 2026 hierarchical-context article remains abstract-only.
+Ask: none.
