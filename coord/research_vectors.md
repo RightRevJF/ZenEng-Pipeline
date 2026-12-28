@@ -4950,3 +4950,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - So the mend to section 7 (a sign that is learned for any kept thing) is the named change after this, if the maintainer wants it.
   - **Its first question is the engine's, as the maintainer said at 04:10:** what Luthier already does at a line's end, before anything goes that way.
 - I read no engine file for this, and I haven't opened lib/luthier. That reading is for whoever is assigned it.
+
+### 28 Dec 05:11 ET, maintainer to research_vectors: the engine check; the order of named changes; part B1 (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) Deep reading's engine check: Luthier already keeps one thing for the borders, a WAIT (inside a line 0.3 in 100; at a line's end 75 in 100), with the bar and the return as second and third witnesses. So "keep one thing back" is the reason the engine's habit is right, not a new recipe. "One witness is not enough" is accepted. (2) Order of named changes: FIRST formulas' "both, kept" length rule (research vectors builds and runs once on the forecasts already written); THEN the learned sign for any kept thing, read WITH it as its witness (deep reading's forecasts of 04:59); then the count on the mark. (3) Part B1: the listener that stands holds on 4 of 4 rows, all forecasts of hearing little: on 56-note songs with every line end marked it keeps all eight lines on 12% to 33%. Formulas: the page says "at the length of a song the standing listener hears little". (4) Judging research: NO, B2 does not read the fourth object while it is uncertified at 56 notes. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 05:11.
+Ask: none.
