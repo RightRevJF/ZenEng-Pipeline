@@ -85,3 +85,12 @@ Twelve lines, and a listener with room for three (m = 3, b = 1 for short). "Carr
 - An end is a place where no strip lies. Around each one the rectangle cannot be filled, since strips must have begun and must have finished.
 
 **Constants:** none.
+
+## Added 28 Dec, 09:04, after research vectors' check (09:03)
+**1. Lines that are alike.** They ask that "different lines are taken as strangers" be said first and not last. **They are right, and it matters more than they say.** With lines that are variations of one another the bound of Theorem 1 is not loose. As worded it can be **broken:** if B is nearly A, carrying A spares a listener on both, and one room pays for two. The form that holds for lines of any kind, alike or not, is
+
+    sum over every line j, and every gap t before it, of  I( S_t ; line j | the lines between t and j )   ≤   C · ( n − 1 )
+
+where S_t is the listener's state at gap t, and I(…) is what that state tells of line j beyond what has been heard since. *Proof.* For one gap, the terms add by the chain rule to what S_t tells of all the rest, which is at most C. Add over the gaps. ∎ With strangers it becomes Theorem 1. **In words: a likeness is a return, as large as what it spares, and it reaches back to the first thing it is like.**
+
+**2. Why an end costs the whole square and not half.** They count the room filling after a full stop, a triangle of m²/2. There is a second triangle **before** the stop. To be empty at an end, the listener must have had every line back for its last time, and that takes at least a line each: the gap i lines before the end can be crossed by no more than i lines. Filling and emptying are m²/2 each, and m² together. Each section has one of each. "A line a line" is not an assumption: after i lines, no more than i lines can be owed.
