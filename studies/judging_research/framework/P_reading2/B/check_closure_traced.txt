@@ -1,0 +1,5 @@
+LOG_N False CH 17.0 ABCA: load [3.5, 6.08, 8.16, 2.67] cut chance [0.5, 0.5, 0.5, 0.267]
+LOG_N False CH 17.0 ABCD: load [3.5, 6.08, 8.16, 8.03] cut chance [0.5, 0.5, 0.5, 0.5]
+LOG_N True CH 17.0 ABCA: load [3.5, 6.08, 8.58, 1.4] cut chance [0.5, 0.5, 0.5, 0.255]
+LOG_N True CH 17.0 ABCD: load [3.5, 6.08, 8.58, 7.0] cut chance [0.5, 0.5, 0.5, 0.5]
+52 runs, 0 differ from run()

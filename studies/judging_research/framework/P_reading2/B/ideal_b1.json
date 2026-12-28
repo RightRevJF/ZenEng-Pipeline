@@ -1,0 +1,30 @@
+{
+ "G": {
+  "d_ideal": 2.121720868684719,
+  "se_ideal_boot": 0.12936468364654224,
+  "n_songs": 120,
+  "n_questions": 840,
+  "n_yes": 220
+ },
+ "G_S": {
+  "d_ideal": 2.3043189911362645,
+  "se_ideal_boot": 0.14691542852832026,
+  "n_songs": 120,
+  "n_questions": 840,
+  "n_yes": 208
+ },
+ "G_R": {
+  "d_ideal": 1.763810205981334,
+  "se_ideal_boot": 0.09128998351718542,
+  "n_songs": 120,
+  "n_questions": 840,
+  "n_yes": 213
+ },
+ "G_0": {
+  "d_ideal": 0.0,
+  "se_ideal_boot": 0.0,
+  "n_songs": 120,
+  "n_questions": 840,
+  "n_yes": 210
+ }
+}
