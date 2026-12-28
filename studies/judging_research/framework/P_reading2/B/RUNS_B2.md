@@ -9,3 +9,4 @@
 - **Run 2 continues from run 1's progress file.** A record already read is not read again. The 16 S records from run 1 are kept as they were read.
 
 ## Run 2 is the run of record
+- Started about 10:36 ET on 61e626e2; finished about 10:51 ET. All 960 records read (24 S, 144 T, 576 F, 216 P); none past 3.5 GB or 900 s; the forced cut fired on none; the most readings held at once was 906. No record was read twice. The totals were made once, by the same script, at the end.

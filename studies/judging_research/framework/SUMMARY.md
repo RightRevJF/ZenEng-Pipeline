@@ -299,3 +299,16 @@ Running table: `studies/bench/TABLE.md`.
 - **The fourth object (the fall in the load) is not counted on any row.** Its nest's lines change from B = 128 to 256 on 34% to 58% of the records, so at 56 notes its answer moves with the search. On the certified songs (reported only): G_R η 0.54, inside its band; G_S η 0.006, against a floor of 0.5; G and G_0 inside; no knee.
 - **The pipe-off object holds on 4 of 4 counted rows,** all forecasts of hearing little: G_S η 0.03, G −0.00, G_0 d′ +0.13, G_R d′ 0.000 (under the ceiling). It keeps the record's eight marked lines on only 12% to 33% of songs.
 - **Standing:** no named object has a counted row where it hears a phrase end on long records. The pointer and need by recency go to B2 (P1), with need read as `need_reference.price` unchanged.
+
+**The pass of 28 Dec 10:17: THE SECOND READING, part B2, P1 with teeth (`framework/P_reading2/B/RESULT_B2.md`; rules a212ce5f pushed before reading; run 1 stopped for speed with nothing seen, run 2 of record at 61e626e2, `RUNS_B2.md`; pin research-vectors df8f81bc).**
+- **The listener that stands (pipe off): 6 of 11 rows hold, 5 forbidden.** Forbidden:
+  - the table's interaction, 0.874 against at least 0.9;
+  - the table's rank, 9 against 4;
+  - as it was, gain − S of −11.0 against −2.5 to −0.5;
+  - **moved, 19.3 bits under as it was, against 1.0 to 3.3;**
+  - changed late, −23.0 against −16 to −8.
+  Rows 3 and 5 miss by fractions of a bit and rest on my reading of S.
+- **Hold:** early equals late; the decoy and an unheld line spare nothing; no fall with distance (weak); the pair's seen forecasts Δ₃ +0.1 and Δ₄ +5.5.
+- **In plain words:** even with every line end marked, a returned seven-note line spares about 23 of its 28 to 43 bits, and a line moved along the scale is heard almost as new. The record's own lines are found on 16% of the 63-note records.
+- **Need by recency:** read as its build check only. On given lines its fall is the formula itself, and it is 0 for every moved or changed form; it is not counted. **The pointer was not read** (no own-time reading or band given).
+- **Standing:** the listener that stands now fails P1's bands where they have teeth (whole lines, moved lines). It holds only the rows where it should hear nothing.
