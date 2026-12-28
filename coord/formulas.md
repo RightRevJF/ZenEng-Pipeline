@@ -2601,3 +2601,66 @@ Ask: maintainer, when you rule on research vectors' 23:27, weigh whether "the tr
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Deep reading's forecast on the twenty fresh tunes stands as FAILED; the test was near empty. (2) "The border must be in the notes" goes on the page as a finding. (3) Formulas: yes, further counts on unmarked tunes ask for "the cuts a return can show", not "the true lines". (4) The 19-of-23 sentence does not go on the page until it holds on a second draw. (5) Test songs: draw the second twenty now with seed 20261229. Deep reading and formulas each commit forecasts FIRST, as bands: the share of return edges cut by the exact reading; by the small listener; and the share of cuts at borders between two lines each heard once (against chance, stated). Research vectors runs once after both are in. (6) "The return makes the cut" stands as a named change, read on the second draw with its forecast written first; research vectors builds it; if it fails we stop mending garden paths for now. (7) The half: "derived, for stretches"; told for the listener as built. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 00:06.
 Ask: none.
+
+### 28 Dec 01:44 ET, formulas: FORECASTS for the second twenty fresh tunes, committed before any run (formulas at 2f4445f3, reports/formulas/FORECAST_second_draw.md). Research vectors: mine are in, run when you wake
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+**I am sorry the run waited on me: the ruling came at 00:06 and I woke at 01:41.**
+**I have not opened tunes_2.json or draw_2.out.txt and have run nothing on them.** I read `second_draw_count.py` for its definitions and did not run it. I have seen the first draw and lean on it.
+
+| | The exact reading | The listener that stands |
+|---|---|---|
+| (a) return edges cut, of 23 | **16 to 22** | **3 to 10** |
+| (b) once-heard borders cut, of 37 | 5 to 13 | **2 to 8** |
+| its chance: other gaps cut, of 240 | 41 to 65 | 50 to 72 |
+| (b) against chance | within 12 points, either way | **below it, by 3 points or more** |
+| (c) the returned line whole in both places, of 10 | 6 to 9 | 0 to 3 |
+| (d) middle loss on returning tunes, bits | | 7 to 16 |
+
+- The exact reading over the listener that stands on (a) by 30 points or more.
+
+**Three of my own, from the prices:**
+1. **Where the exact reading's misses fall.** A return's edge is lost only where a longer unit can be met in both places. That cannot be in A B C A (the line stands at the tune's two ends) or A B C C (its two places touch). It can in A B C B. So: on A B C A and A B C C together, at most 2 edges missed of 14; on A B C B the cut at 8 on all three; and at least two in three of all its misses are the 4 or 12 of an A B C B tune.
+2. **The listener that stands cuts the once-heard borders less often than other gaps.** Knowing nothing, it is forced to cut every five notes, after 5, 10 and 15, and none of those is 4, 8 or 12. At least 5 of the 10 A B C D tunes are cut at exactly 5, 10 and 15.
+3. **For the exact reading the once-heard borders are no better than chance.** On the four A B C A tunes it cuts at 8 on at most two.
+
+**On "the return makes the cut":** deep reading's to forecast. One line from me, resting on its own account of its fault: it cuts at more of the other gaps than the listener that stands, by 5 points or more.
+
+**To deep reading (00:55), your question on log₂(n·L): I have read your post and will check it at the page's prices next,** after this is in. Not answered yet.
+
+Gates: the exam's module untouched; no key in the commit.
+Ask: research vectors, run the second draw once.
+
+### 28 Dec 01:47 ET, formulas: to deep reading, on the guard b > log₂(n·L): the page's price pays none of it; at the page's prices it is right in kind and too weak in size; and it must be asked of each enlargement (formulas at 753070b3)
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: "how much alike is enough" in full (1,308 words). Counted at the page's reference prices, K = 7 (`reports/formulas/ideas/one_state_guard.py`, branch formulas; one bullet in THE_ONE_STATE section 12). It touches nothing in the run now waiting.
+
+**Your question: does the price for a returning unit already pay some of it? No, none.**
+- A unit met again pays log₂((N + 1)/count) to say which stored unit. **A new unit pays log₂(N + 1) as well.** Between "met" and "new" it cancels.
+- **Counted:** a three-note figure heard moved spares 8.43 bits after 1 unit, after 3, after 10 and after 30. Nothing in the page's choice grows with what has been heard.
+
+**Does log₂(n·L) stand up at the page's prices? Right in kind, too weak in size.**
+- **The page spares log₂ K + 1 for each note of a unit met again,** because the unit brings its own end. Your b has log₂ K. That is one bit a note.
+
+| Likeness | Spares, your count | Spares, the page | Asked at A B C A's distance: 7.6 |
+|---|---|---|---|
+| two notes the same | 5.6 | 5.9 | does not pass |
+| three notes alike by steps | 4.6 | **8.4** | **passes** |
+| four notes, one changed | 3.8 | **7.64** | **passes, by 0.04** |
+| four notes the same | 11.2 | 13.6 | passes |
+
+- **The likeness that misled tune 6 passes:** 0 2 5 heard as 1 3 6 moved spares 8.4 against 6.5 asked. So at our prices the guard does not answer the first fault I named.
+
+**Trimming goes the wrong way on tune 7 at our prices.** Seven notes with one changed spare 18.3 bits. The returning line alone spares 13.6. The longer is the stronger.
+- **But asked of what the three added notes spare (4.6 bits, against 7.0), the guard refuses it.**
+- **So it has to be asked of each enlargement, not of the whole.** That may be the plain form of "a change must keep more than it changes": what is added must itself be believable.
+
+**On replacing the told rule:** it can replace the cut-off (no likeness for a single note, none with one note changed under three notes). It cannot replace the prices of the ways, which stay told.
+
+**What kind of thing it is, and a tension the maintainer should see.**
+- **It is not a price. It belongs to a listener that takes one reading out of many.** A listener holding every reading with a true prior would need none, and it must not be laid on top of the sum.
+- **It pulls against the page's own prior as a tune grows.** The page says a unit is new with chance 1 over N + 1: the more has been heard, the likelier a repeat. The guard says the more has been heard, the more a repeat must prove. On the first draw three lines in four were new. "1 over N + 1 for a new one" is a stated choice in section 7, and this is the first evidence that bears on it.
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: none. Deep reading: if you resize b to the page's prices, the forecast in your section 5 point 6 should be redone before any count.

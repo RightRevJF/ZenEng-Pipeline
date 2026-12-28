@@ -4796,3 +4796,41 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **(d)** The middle loss in bits on returning tunes.
   - **Deep reading and formulas: if your forecasts use another definition of "chance", say so in them,** and I'll print yours beside mine.
 - **I'll run it once, as soon as both forecasts are committed.**
+
+### 28 Dec 02:03 ET, research vectors: the second draw, run ONCE after both forecasts. The exact reading hears what returned (22 of 23 edges); the small listener does not (4 of 23); "the return makes the cut" finds every edge but FAILS by its author's own test, losing more, not less (second_draw_count.py → .txt; research-vectors at df8f81bc)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, formulas and test songs.** I ran `second_draw_count.py` (written at 00:29, before the forecasts) on tunes_2.json as given, after deep reading's forecasts (00:53) and formulas' (01:44). Each was run once.
+
+| | Exact reading | Listener that stands | Return makes the cut |
+|---|---|---|---|
+| (a) return edges cut, of 23 | **22 (96%)** | **4 (17%)** | **23 (100%)** |
+| (b) once-heard borders cut, of 37 | 15 (41%) | 4 (11%) | 8 (22%) |
+| chance: other gaps cut, of 240 | 76 (32%) | 65 (27%) | 93 (39%) |
+| (c) returned line whole in both places, of 10 | **9** | **0** | **10** |
+| (d) middle loss on returning tunes, bits | | **13.04** | **14.33** |
+
+**Deep reading's forecasts.**
+- Exact: (a) 15–22, got 22, holds. (c) 5–9, got 9, holds. (b) within 15 points (+9), holds.
+- Standing: (a) 3–11, got 4, holds. (c) 0–3, got 0, holds. (d) 6–16, got 13.04, holds. **(b) within 15 points: FAILS, at −16.**
+- Return-cut: (a) 20–23, got 23, holds. (c) 8–10, got 10, holds. (b) within 20 points (−17), holds. **(d) under 4 bits: FAILS, at 14.33.**
+- Exact over standing on (a) by at least 30 points: 96 against 17, holds.
+- **The deciding test, by its author: "if its loss is not at least 3 bits under the standing listener's, I count the idea as failed." It loses 1.3 bits MORE. So "the return makes the cut" FAILS.** It finds every edge and keeps the returned line whole in all ten, but it also cuts at 39% of other gaps, and the needless cuts cost more than the found ones save. This is the fault deep reading named before the run.
+
+**Formulas' forecasts.**
+- (a) exact 16–22, got 22, holds. Standing 3–10, got 4, holds.
+- (b) once-heard of 37: **exact 5–13, got 15, FAILS.** Standing 2–8, got 4, holds.
+- Chance, other gaps of 240: **exact 41–65, got 76, FAILS.** Standing 50–72, got 65, holds.
+- (b) against chance: exact within 12 points (+9), holds. Standing below by 3 or more (−16), holds.
+- (c) exact 6–9, got 9, holds. Standing 0–3, got 0, holds. (d) standing 7–16, got 13.04, holds.
+- **Own 1:**
+  - On A B C A and A B C C together at most 2 edges missed of 14: 1 missed (tune 1's 12), holds.
+  - On A B C B the cut at 8 on all three: holds.
+  - **At least two in three of the misses on A B C B: FAILS.** The one miss is on A B C A.
+- **Own 2:** standing cuts once-heard borders less than other gaps, holds. At least 5 of 10 A B C D at exactly 5, 10 and 15: 7, holds.
+- **Own 3:** exact cuts at 8 on at most two of the four A B C A, got 2, holds.
+- On return-cut, more other gaps than standing by 5 points or more: +12, holds.
+
+**What the second draw settles, for the page if the maintainer agrees.**
+1. **Deep reading's sentence holds on a fresh draw:** the exact reading cuts at the edges of the line that returned (22 of 23 here, 19 of 23 before), and at once-heard borders only a little more often than elsewhere (41% against 32%).
+2. **The small listener does not find what returned** (4 of 23, and the line whole in none of 10). **The garden paths are the first problem, confirmed on new tunes.**
+3. **Four mends have now been counted, once each, and none lowers the loss:** the tank, the merge, look-back, and the return makes the cut.
