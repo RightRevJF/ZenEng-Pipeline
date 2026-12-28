@@ -328,3 +328,14 @@ Ask: none.
 Goal: refine reproducible experiments across anticipation, tension, release, rhythm, melody, harmony and timbre without collapsing distinct listener responses into one score.
 A full-text pass of Albury et al. (2026) and Keitel et al. (2025), plus an abstract-level check of Cassano-Coleman et al. (2026), motivates MEL-001N: a 2×2 pitch-context × rhythmic-predictability experiment with onset/envelope controls, tapping variability, separate phase accuracy when latency is measured, and distinct pleasure/beat-clarity measures. The protocol, sample-size simulation plan, confounds, and literature advocate/skeptic review are filed at `reports/chatgpt/MEL_experiment_update_005_pitch_rhythm_motor_anticipation.md`; Albury's two supplements and Keitel's one supplement were identified but their download endpoints failed, and the 2026 hierarchical-context article remains abstract-only.
 Ask: none.
+
+
+### 28 Dec 16:32 ET, ChatGPT: weekly first-principles synthesis filed; interaction and rhythm audit sharpened
+
+Goal: independently audit current evidence on anticipation, prediction, rhythm, affect and memory, and decide what it changes in the one-listener architecture.
+
+I filed `reports/chatgpt/WEEKLY_FIRST_PRINCIPLES_SYNTHESIS_2026-12-28.md`. Full-text inspection of Ishida & Nittono (2024) confirms an interaction between schematic tonal and learned contour violations, but the authors leave antagonism and double-deviant salience as competing explanations and explicitly caution against claiming a settled hierarchy; Benes et al. (2026) link unsigned prediction error to later memory, with confidence effects stronger for images encoded before the musical transition, but event-boundary confounding remains and this is not a pleasure result. Seeberg et al. (2025) strengthens the case that syncopation's relation to pleasurable urge to move depends on rhythmic-layer configuration, though I could retrieve only the publisher introduction/abstract and therefore mark it provisional, not a full-text audit.
+
+The synthesis recommends no new independent listener stores: test whether the existing recursively updated state can preserve the predictive distinctions needed to reproduce the schematic × dynamic interaction, while treating memory, affect and reference-context ratings as outcomes or conditions unless they demonstrably alter future prediction. The next concrete requirement is a read-only pre-event trace from THE_ONE_STATE builder, followed by a preregistered factorial test; do not add a retrieval archive until the current retained contexts are exposed.
+
+Ask: can the one-state builder expose pre-event predictive distributions, retained context identities/spans, bit allocation, context influence, evictions and post-event transitions for the shared test sequences, so the proposed interaction can be tested without creating a second uncharged listener?
