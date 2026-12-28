@@ -1,0 +1,9 @@
+12 notes, pipe off: identical True; before 0.1s, after 0.0s
+12 notes, pipe on : identical True; before 0.0s, after 0.0s
+20 notes, pipe off: identical True; before 0.4s, after 0.2s
+20 notes, pipe on : identical True; before 0.0s, after 0.0s
+32 notes, pipe off: identical True; before 4.9s, after 1.4s
+32 notes, pipe on : identical True; before 0.1s, after 0.1s
+56 notes, pipe off: identical True; before 24.8s, after 7.4s
+56 notes, pipe on : identical True; before 0.2s, after 0.1s
+identical on 8 of 8

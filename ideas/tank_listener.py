@@ -41,7 +41,11 @@ def listen(notes, sec_per_beat=0.3, pipe=True, C=C, c=c_rate, lookback=False, ma
             key = (store_of(lines, K), sign_counts(sg[:t], g), tuple(line), u, tuple((i, round(r, 9)) for i, r in q))
             states.setdefault(key, []).append((g, b, q, nb))
         groups = sorted(((-math.log2(sum(2 ** -(w[1] - min(x[1] for x in v)) for w in v)) + min(x[1] for x in v), v) for v in states.values()), key=lambda z: z[0])
-        def ld(w): return N.open_bits(cls[:t], w[0], K) + (sum(r for i, r in w[2]) if pipe else 0.0)
+        _ld = {}
+        def ld(w):   # cached per note: the same value, computed once per reading (speed only)
+            k = (w[0], w[2])
+            if k not in _ld: _ld[k] = N.open_bits(cls[:t], w[0], K) + (sum(r for i, r in w[2]) if pipe else 0.0)
+            return _ld[k]
         # the ruled Open bound first (as in doubt_bounded_listener), then the tank
         g2 = [(cc, [w for w in v if N.open_bits(cls[:t], w[0], K) <= C]) for cc, v in groups]; g2 = [z for z in g2 if z[1]]
         if g2: groups = g2
@@ -55,7 +59,13 @@ def listen(notes, sec_per_beat=0.3, pipe=True, C=C, c=c_rate, lookback=False, ma
                 v2.append((g, b, q, nb))
             groups = [(groups[0][0], v2)]
         def load(gs): return max(ld(w) for cc, v in gs for w in v) + math.log2(len(gs))
-        while len(groups) > 1 and load(groups) > C: groups.pop()
+        # least probable first: pop from the end until under; the max load of the first k groups is a running max (speed only)
+        if len(groups) > 1 and load(groups) > C:
+            pm, run = [], -1e300
+            for cc, v in groups: run = max(run, max(ld(w) for w in v)); pm.append(run)
+            k = len(groups)
+            while k > 1 and pm[k - 1] + math.log2(k) > C: k -= 1
+            groups = groups[:k]
         if len(groups) == 1 and pipe and load(groups) > C:
             forced += 1   # cut the open notes off as a figure, in every reading of the last state
             v2 = []
