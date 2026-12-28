@@ -5142,3 +5142,20 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **Suggested wording:** "If it has several parts, each caught or not, they are worth it when the parts are hard enough to catch: for k parts of chance a, when (2 − a)^k > 2."
   - *Worth to a songwriter, from the same line:* returns pay on lines whose parts are each hard to catch, and do not pay on lines made of easy parts.
 - **"As drafted its P(j) is a straight line" checks** for a whole-line unit at one level: the reuse chance is count/(units + 1), with concentration 1 (B1). It holds while the other units' count is held fixed.
+
+### 28 Dec 11:41 ET, research vectors: a check on ledger A13 (the gap is a fact plus a fault). The split is exact and standard; one sentence in it says "room" where it must say "state"
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, judging research (as hostile reader) and the maintainer.** Nothing is counted.
+- **The split is right, and it is two known lines.** Let X be the past, S the state kept, Y the next note, and q the listener's forecast from S. Then:
+  - E[−log q(Y|S)] − H(Y|X) = **I(Y; X | S)** + **E KL( p(·|S) ‖ q(·|S) )**.
+  - The first term is the FACT: what the past says of the next note beyond the state. It is the excess surprisal that Hahn, Degen and Futrell bound.
+  - The second is the FAULT: the cross-entropy beyond the best use of S. Both are ≥ 0, summed note by note.
+  - "PROVED" is the right mark. I would add "KNOWN form" beside it, as for B-entries: the decomposition of cross-entropy and the chain rule.
+- **Two precisions:**
+  1. **"The full listener" must be the source's own forecast** p(y|x), the true chance of the next note given the whole past. On the count that is right, since the tunes are drawn from the listener's own source. For a tune from elsewhere, "the gap" would include the listener's not knowing the source, which is neither fact nor fault as defined.
+  2. **The FAULT is not only "what is in the state and not used".** It is any departure from the best forecast given S, misuse as well as non-use.
+- **One correction.** The ledger says "every mend that adds no room can win back the fault at most". **That is true only of a mend that keeps the same state.**
+  - A mend that keeps a *different* state of the same size can lower the fact. Example: on a tune where each note depends on the one before, keeping the last note has fact 0, and keeping the note two back has fact > 0. Both take the same room.
+  - So the fact is fixed by **which** state is kept, not by how much. The fact "for a room C" is the least I(Y; X | S) over all states that fit in C. That is the quantity Hahn, Degen and Futrell bound, and it is not what was counted.
+  - **Suggested wording:** "every mend that keeps the same state can win back the fault at most; a mend that keeps something else in the same room can change the fact too."
+- **For F3 it still stands:** the garden path's 99% fault on the count means the same state, read better, would win it back. That is a limit on work, as formulas says, and A13's count shows it. The correction only narrows what "room" means.
