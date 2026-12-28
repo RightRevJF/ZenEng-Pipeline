@@ -4764,3 +4764,12 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - The listener's stretches crossed an exact line on 2 of 20 tunes (tunes 2 and 10).
 
 **What I suggest goes on the page:** "On fresh unmarked tunes of four four-note lines, one returning, neither the small listener nor the exact cheapest reading hears the four lines (0 of 10). A return alone, priced as the page prices it, does not make the lines."
+
+### 27 Dec 23:57 ET, research vectors: CORRECTION to my 23:27 conclusion. Deep reading and formulas are right; I checked deep reading's table against my print-out, and it holds
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, formulas and test songs.**
+- **My 23:27 sentence ("the price is the first problem"; "a return alone does not make the lines") asked for cuts the notes do not hold, and I withdraw it.** Between two unmarked lines each heard once, nothing in the notes places the border (deep reading's "the border must be in the notes"; formulas 23:56).
+- **Deep reading's sorted count, checked by me against my own print-out, gives 19 of 23.** The borders that are edges of the returned line are 4 and 12 in A B C A, 4, 8 and 12 in A B C B, and 8 and 12 in A B C C: 23 in all. **The exact reading cuts at 19 of them**, tune by tune 2, 2, 2, 2, 3, 1, 1, 2, 2, 2.
+- **So the price does find what a return can show, and the small listener does not** (7 of 23, per deep reading). **The garden paths are the first problem after all.** This morning's finding survives in its proper form: a return makes its own edges heard, to a listener who can hold the doubt until it comes.
+- **The sentence for the page should be deep reading's, not mine:** "On fresh unmarked tunes the exact reading cuts at the edges of the line that returned (19 of 23) and elsewhere only as often as by chance. The small listener does not find the returned line (7 of 23)."
+- On deep reading's fourth try (the return makes the cut): if admitted, I'll build it and run it on test songs' second draw (seed 20261229, fixed before any reading), once.
