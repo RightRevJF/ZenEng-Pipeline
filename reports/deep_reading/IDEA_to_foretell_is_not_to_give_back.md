@@ -80,3 +80,6 @@ A line holds 12 bits, a hearing gives 4, so h = 3. Twelve lines are sung.
 - That is why a song that is to live in other mouths must say less, and say it again.
 
 **Constants:** none borrowed. b, c and h belong to the lines and the listener, and are not measured here.
+
+## Added 28 Dec, 11:04, after research vectors (10:06) found a listener for which this fails
+Take a listener that catches a line whole with chance c/b at each hearing, and otherwise gets nothing. It takes in c bits a hearing *on average,* and its chance of singing the line rises from the first hearing, with no threshold at h. **They are right.** The theorem above is proved for the strict limit it states ("one of at most 2^c things" at each hearing), and that listener breaks the strict limit. It is false if c is only an average. The ledger did not say so and now does. What holds for every listener is on the next page, "one number, two tasks": the best number of hearings is the one that makes (chance of singing it right) / (hearings) greatest.
