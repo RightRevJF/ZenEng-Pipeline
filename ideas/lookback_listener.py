@@ -22,7 +22,7 @@ def relabel(cls, sg, K, g, a, b):
         gg = tuple(gg); c = seq_cost(cls, sg, gg, K)
         if c < best[0] - 1e-12: best = (c, gg)
     return best[1], best[0], False
-def listen(notes, C=17.0):
+def listen(notes, C=17.0, end_rule="strict"):
     sym, sg, ncl, nk = M.features_open(notes); cls = [c for c, k in sym]; K = max(2, ncl); n = len(cls)
     held = [()]; most, forced, last_end, ends, guarded = 1, 0, -1, [], 0
     for t in range(1, n + 1):
@@ -48,7 +48,13 @@ def listen(notes, C=17.0):
         groups = groups[:k]; most = max(most, len(groups)); held = [g for c, v in groups for b, g, ob in v]
         # an end heard: every reading held has a line end at this gap (t - 1), or it is the tune's last gap
         e = t - 1
-        if all(g[e] == 2 for g in held) or t == n:
+        if end_rule == "strict": heard = all(g[e] == 2 for g in held)
+        else:   # the variant, declared before any count (maintainer 22:04): a line end is the likelier label at this gap
+            wts = {}
+            for c, v in groups:
+                for b, g, ob in v: wts[g] = 2 ** -(b - groups[0][0])
+            z = sum(wts.values()); heard = sum(w for g, w in wts.items() if g[e] == 2) > 0.5 * z
+        if heard or t == n:
             h2 = []
             for g in held:
                 if t == n: g = g[:-1] + (2,)

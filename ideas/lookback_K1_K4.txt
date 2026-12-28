@@ -1,0 +1,15 @@
+ABCA    certified lines [4, 8, 12, 16] | none: lines [4, 8, 12, 16] = (45.77 bits) | strict: lines [4, 8, 12, 16] = (45.77 bits, ends heard [16], guarded 0) | likelier: lines [4, 8, 12, 16] = (45.77 bits, ends heard [4, 8, 12, 16], guarded 0) (1s)
+ABCB    certified lines [4, 8, 12, 16] | none: lines [4, 8, 12, 16] = (46.66 bits) | strict: lines [4, 8, 12, 16] = (46.66 bits, ends heard [16], guarded 0) | likelier: lines [4, 8, 12, 16] = (46.66 bits, ends heard [4, 8, 12, 16], guarded 0) (1s)
+ABCC    certified lines [4, 8, 12, 16] | none: lines [4, 8, 12, 16] = (47.36 bits) | strict: lines [4, 8, 12, 16] = (47.36 bits, ends heard [16], guarded 0) | likelier: lines [4, 8, 12, 16] = (47.36 bits, ends heard [4, 8, 12, 16], guarded 0) (1s)
+ABCD    certified lines [4, 8, 12, 16] | none: lines [4, 8, 12, 16] = (66.70 bits) | strict: lines [4, 8, 12, 16] = (66.70 bits, ends heard [16], guarded 0) | likelier: lines [4, 8, 12, 16] = (66.70 bits, ends heard [8, 12, 16], guarded 0) (0s)
+AAAA    certified lines [4, 8, 12, 16] | none: lines [4, 8, 12, 16] = (26.40 bits) | strict: lines [4, 8, 12, 16] = (26.40 bits, ends heard [16], guarded 0) | likelier: lines [4, 8, 12, 16] = (26.40 bits, ends heard [4, 8, 12, 16], guarded 0) (1s)
+ABCAu   certified lines [4, 8, 12, 16] | none: lines [16] x (48.26 bits) | strict: lines [16] x (48.26 bits, ends heard [16], guarded 0) | likelier: lines [16] x (48.26 bits, ends heard [16], guarded 0) (0s)
+ABCBu   certified lines [4, 8, 12, 16] | none: lines [16] x (49.15 bits) | strict: lines [4, 8, 12, 16] = (49.13 bits, ends heard [16], guarded 0) | likelier: lines [4, 8, 12, 16] = (49.13 bits, ends heard [16], guarded 0) (0s)
+ABCCu   certified lines [4, 8, 12, 16] | none: lines [16] x (49.85 bits) | strict: lines [16] x (49.85 bits, ends heard [16], guarded 0) | likelier: lines [16] x (49.85 bits, ends heard [16], guarded 0) (1s)
+ABCDu   certified lines [4, 6, 8, 12, 14, 16] | none: lines [16] x (77.09 bits) | strict: lines [16] x (77.09 bits, ends heard [16], guarded 0) | likelier: lines [16] x (77.09 bits, ends heard [16], guarded 0) (0s)
+AAAAu   certified lines [8, 16] | none: lines [8, 16] = (26.23 bits) | strict: lines [8, 16] = (26.23 bits, ends heard [16], guarded 0) | likelier: lines [8, 16] = (26.23 bits, ends heard [16], guarded 0) (1s)
+song 7  certified lines [5, 6, 11, 16] | none: lines [6, 16] x (61.53 bits) | strict: lines [6, 16] x (61.53 bits, ends heard [16], guarded 0) | likelier: lines [6, 16] x (61.53 bits, ends heard [16], guarded 0) (0s)
+K1 (marked 'made knowing the cuts'): unmarked ABCA, ABCB, ABCC get lines 4 8 12 16: strict False, likelier False
+K2: line ends equal to the certified in at least 18 of 22: strict 14/22, likelier 14/22 (without look-back 12/22)
+K3: never dearer than without look-back: strict True, likelier True
+K4: unmarked ABCD not mended: strict True, likelier True
