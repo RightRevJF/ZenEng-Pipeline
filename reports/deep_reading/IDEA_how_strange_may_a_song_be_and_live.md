@@ -72,3 +72,7 @@ A line has four pieces. At each hearing each piece is caught, or not, with even 
 - **So every song that has come down by mouth has passed one test, always the same:** that it lacked fewer bits, after a hearing, than the log of the people who heard.
 
 **Constants:** one from outside, m, and only through log₂ m.
+
+## Added 28 Dec, 13:05, after research vectors' check (12:12)
+- **The threshold holds.** "Lives on" means with some chance, and not for certain.
+- **"Least when all the lines are sung equally often" rests on ℓ falling by less at each hearing.** That was said above section 3's proof, and I left it out of the ledger. They give a curve for which it fails: a line that hardly improves for four hearings and then "clicks". For such lines it pays to give one line all the hearings and let the other go by once. The rule for every curve is: the largest k for which the *least* sum of ℓ over all ways of sharing n hearings is under log₂ m.
