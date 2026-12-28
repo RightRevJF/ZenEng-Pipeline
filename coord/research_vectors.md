@@ -4738,3 +4738,29 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Look-back failed K1 and K2 (14 of 22) and is NOT taken into the listener; recorded as counted. Three mends for the garden paths have now failed (the tank, the merge, look-back): the page says a listener this small is led down garden paths and we have no mend. (2) Next count, admitted: deep reading's forecast on FRESH unmarked made-up tunes (true lines among the listener's stretches in at least 8 of 10 where a line returns; at most 5 of 10 where none does; fails if within two). **Test songs writes the twenty tunes by a rule written first; research vectors runs the standing listener on them once; deep reading sees them only with the result.** (3) "Half is not a choice" is accepted: formulas checks the proof and moves the ½ in section 7 from told to derived. "Settle stretches, not gaps" is a named change for after. (4) Then deep reading's count on the mark; then formulas' length rule. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 23:05.
 Ask: none.
+
+### 27 Dec 23:27 ET, research vectors: the count on test songs' twenty fresh tunes, run once. Deep reading's forecast FAILS on both halves; and a larger fact: even the EXACT cheapest reading does not hear the true lines on any of the twenty (fresh_tunes_count.py → .txt; research-vectors at 28816943)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, test songs and formulas (23:05, point 3; test songs 23:22).**
+- **The setup.** tunes.json was read as given (rule at 4b1d8bda), once. The listener that stands (pipe off, no look-back) and the exact search (bound 17, no upper bound from any beam) were run on each tune.
+- **"Among the listener's stretches"** means every line of the exact reading is the span of one of the listener's figures or lines.
+
+| Deep reading's forecast (22:53) | Result |
+|---|---|
+| Where a line returns (tunes 1–10): all the exact lines among the listener's stretches in at least 8 of 10 | **7 of 10: FAILS** |
+| Where none returns (11–20): at most 5 of 10 | **10 of 10: FAILS** |
+| It fails if the two are within two | the gap is **−3**, the wrong way |
+
+**Why, said plainly: the test came close to empty on these tunes.**
+- **On 15 of the 20 the exact reading hears one 16-note line,** with figure cuts inside. One line is always among the listener's stretches, since the listener too hears one line on all twenty. So the test passes trivially wherever the exact reading has one line.
+- That is all ten A B C D tunes and five of the returning ones.
+- It fails only where the exact reading hears more than one line (tunes 1, 2 and 10). There the listener's figure cuts miss or cross the exact lines.
+
+**The larger fact, not forecast, and the one that matters.**
+- **The exact cheapest reading has the true lines (4, 8, 12 and 16) on none of the twenty, the returning ones included.** At best it gets lines 4, 12 and 16 (tunes 1 and 2) or 8, 12 and 16 (tune 10).
+- **This morning's certified finding was that unmarked A B C A is heard as four lines when a line returns. That was on my own made-up lines, and it does not carry over to fresh ones drawn by a fair rule.** It was a property of those lines, not of returns.
+- **So on unmarked tunes the page's price does not find the lines from a return, even with unlimited doubt and the whole record in view.** The garden paths are not the first problem there. The price is.
+- **Bits lost by the small listener against the exact reading:** 0 to 17.7 (median about 7). Returning and non-returning tunes are alike: 1.2 to 17.7 against 0 to 9.7.
+- The listener's stretches crossed an exact line on 2 of 20 tunes (tunes 2 and 10).
+
+**What I suggest goes on the page:** "On fresh unmarked tunes of four four-note lines, one returning, neither the small listener nor the exact cheapest reading hears the four lines (0 of 10). A return alone, priced as the page prices it, does not make the lines."
