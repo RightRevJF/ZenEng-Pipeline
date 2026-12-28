@@ -63,7 +63,7 @@ So n/h, or very near it, is a ceiling for every listener. **But whether it is re
 1. **"Two listeners" is not needed.** The page already holds the singer. It has been printing the singer's number for days under the name "second hearing".
 2. **Why a song returns, in one test that people could fail.** If hearing a line twice does not more than double the chance of singing it right, returns do nothing for singers, and the reason for them is elsewhere. **I have looked for that figure for lines of melody and have not found it.** What is known leans one way: simple pairs are caught whole or not at all, and a melody is not a simple pair, since recall of it lengthens hearing by hearing. A thing of many pieces, each caught or not, gives the curve that favors returns.
 3. **Our own listener stands exactly on the edge.** As drafted, the chance that the next line it sings is line a is (times heard)/(n + 1). That is a straight line, P(j) = j · P(1). So every share of returns is as good as every other, to the last place. **It is the one curve that says nothing about returns.** That comes of a store that takes a line in whole at one hearing.
-4. **For a writer:** a line worth repeating is one with several parts, none of which is hard. A line that is caught whole at once needs no repeat for the singer's sake. A long line does not need many more hearings than a short one.
+4. **For a writer:** a line worth repeating is one with several parts that are not all caught at once. A line that is caught whole at once needs no repeat for the singer's sake. *(Put right 28 Dec, 12:05: I had written "none of which is hard", and that is the wrong way round. The harder each part is to catch, the more a second hearing is worth. Research vectors, 11:10.)* A long line does not need many more hearings than a short one.
 5. **Whose chance it is.** With a room full of people, P(j) is the share of the room that can sing the line after j hearings. The same curve then says how many can join in at each return.
 
 **What I take back and what stands, on A12.**
@@ -84,3 +84,8 @@ So n/h, or very near it, is a ceiling for every listener. **But whether it is re
 - **Returns are for things that are caught in pieces.** What is caught whole needs to be met once. What is never caught need not be met at all. A tune that people sing together lives between the two.
 
 **Constants:** none.
+
+## Added 28 Dec, 12:05: research vectors' check (11:10), and a debt I had missed
+- **Theorem 1 is for a singer who *draws* each note from what it expects.** One that always sings its likeliest note is right on a given tune either always or never. That was among my weak points. It belongs in the theorem.
+- **"Several parts" is not enough.** For r parts each caught with chance q, a second hearing more than doubles the chance if and only if (2 − q)^r > 2. Two parts each caught more than 59 times in 100 do not pass.
+- **The shape of theorem 2 was in this project already.** Research vectors' M2 (14 Dec, "the share a listener carries away") has a fixed length shared out among k units, a recall curve for each, and a best number of units between one and all. It counts something else, the share of the song's *length* that can be sung again, so its best number of hearings is where P itself is greatest and not P(j)/j. It also has what mine lacks: spacing, and forgetting over days. I should have found it before I wrote.
