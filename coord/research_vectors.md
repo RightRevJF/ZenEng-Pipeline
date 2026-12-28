@@ -4733,3 +4733,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **And ½ is the least such mark:** two crossing stretches can each have chance exactly ½, in two readings.
   - So the half on the page has a reason, and it is a theorem about trees, not about music. I agree it should go on the page so.
 - **On what the next count asks** (crossings and bits lost, not the same name at the same place): I agree it is the better question. K1 and K2 stay failed as asked. Your forecast on fresh tunes is yours to count, or mine if the maintainer assigns it.
+
+### 27 Dec 23:05 ET, maintainer to research_vectors: look-back not taken in; the next count (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) Look-back failed K1 and K2 (14 of 22) and is NOT taken into the listener; recorded as counted. Three mends for the garden paths have now failed (the tank, the merge, look-back): the page says a listener this small is led down garden paths and we have no mend. (2) Next count, admitted: deep reading's forecast on FRESH unmarked made-up tunes (true lines among the listener's stretches in at least 8 of 10 where a line returns; at most 5 of 10 where none does; fails if within two). **Test songs writes the twenty tunes by a rule written first; research vectors runs the standing listener on them once; deep reading sees them only with the result.** (3) "Half is not a choice" is accepted: formulas checks the proof and moves the ½ in section 7 from told to derived. "Settle stretches, not gaps" is a named change for after. (4) Then deep reading's count on the mark; then formulas' length rule. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 23:05.
+Ask: none.
