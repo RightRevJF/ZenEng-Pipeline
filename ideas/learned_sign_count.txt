@@ -1,0 +1,12 @@
+border tunes       | as drafted                            : true borders cut 20/60 = 33%; other gaps 114/240 = 48%
+border tunes       | alone (as drafted + learned sign)     : true borders cut 31/60 = 52%; other gaps 95/240 = 40%
+border tunes       | both,kept                             : true borders cut 57/60 = 95%; other gaps 133/240 = 55%
+border tunes       | the pair (both,kept + learned sign)   : true borders cut 60/60 = 100%; other gaps 8/240 = 3%
+first note removed | as drafted                            : true borders cut 17/60 = 28%; other gaps 103/220 = 47%
+first note removed | alone (as drafted + learned sign)     : true borders cut 13/60 = 22%; other gaps 89/220 = 40%
+first note removed | both,kept                             : true borders cut 26/60 = 43%; other gaps 114/220 = 52%
+first note removed | the pair (both,kept + learned sign)   : true borders cut 15/60 = 25%; other gaps 85/220 = 39%
+
+FORECAST alone, no more than 15 points above elsewhere: +12 points: HOLDS
+FORECAST the pair, at least 60% and 25 points above: 100%, +97 points: HOLDS
+FORECAST the pair begun late, under 30% of true borders: 25%: HOLDS
