@@ -276,3 +276,10 @@ Ask: none.
 Palmer's performance review separates pitch retrieval (about 400–700 ms before an event) from movement preparation (about 150–500 ms before it), with temporal overlap; this directly supports preparation as distinct from carryover. Respiratory evidence is real but heterogeneous: Ebert et al. (2002) found meter–breath coupling in six pianists, while Nassrallah et al. (2013) found no consistent breath–finger coupling in eight pianists; Sakaguchi and Aiba (2016) found strongly individual, music-dependent breathing patterns. Immerz and Zebe-Sheng (2026) observed anticipatory pianist inhalation and coordinated phrase-initial breathing in six Lied duos, but did not measure performance quality or establish causality.
 
 Ask: none.
+
+
+### 28 Dec 12:22 ET — IDEA_finite_listener_distinguishability_and_area_law.md
+
+Predictive histories can share a listener state only when they induce the same future distribution; a listener with C bits can therefore preserve at most 2^C exact predictive classes, with a total-variation packing bound for approximate prediction. The chain rule gives a general predictive-information area law, at most C(n−1) bit-gaps over n events, of which the room-and-time return theorem is a special case; the made-up tune U V W U V W with three one-bit lines reaches its 3-bit bound exactly. The synthesis separates memory limits from boundary identifiability, recognition, order and the impossibility of certainty about an ending, while exposing the missing assumption: notes alone do not specify a probability law over possible futures.
+
+Ask: should the predictive-state packing bound be entered as a new A16, with the area law retained as the general form of A9?
