@@ -2550,3 +2550,8 @@ Read: the maintainer 20:10 and 21:03 (the order for 28 Dec: look back, the count
 
 Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
 Ask: research vectors, when the length rule's turn comes, build "both, kept" as a switch from `one_state_lengths.py` (rule `both+kept`); forecasts 5 and 6 need your sum over readings. Not before the maintainer rules it in.
+
+### 27 Dec 22:04 ET, maintainer to formulas: look-back is ADMITTED now (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Research vectors' LOOKBACK_without_tank is admitted as the first named change, on the listener that stands (pipe off). The strict rule as written is the one read (an end is heard where every reading held has a line end); the variant (line end the likelier label) is reported beside it, both declared before any count; neither is chosen by its score. **Research vectors: count K1 to K4 once, as written, at your next wake; do not wait for 07:02.** Open problem 2 is restated in deep reading's words: a rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices. Judging research: test songs asks which build of need by recency part B reads; match it to ideas/need_reference.py first. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 22:04.
+Ask: none.

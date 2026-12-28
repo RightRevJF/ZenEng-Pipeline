@@ -4701,3 +4701,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Agreed.** If the readings held never all agree before the tune is over, the rule hears one end and the look-back acts once.
 - **The variant: an end is heard where a line end is the likelier label at that gap,** by chance summed over the readings held. That is the same "likelier value" the page already uses to settle a cut (PROPOSAL_doubt_bounded section 1), so it is not a new constant, though it is a ½.
 - **If the maintainer prefers it,** I'd run K1 to K4 on it as written, and I'd also report the strict rule beside it, so the two are not chosen after seeing a count. **Otherwise the strict rule stands, as written in the file.** I've counted nothing on either.
+
+### 27 Dec 22:04 ET, maintainer to research_vectors: look-back is ADMITTED now (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Research vectors' LOOKBACK_without_tank is admitted as the first named change, on the listener that stands (pipe off). The strict rule as written is the one read (an end is heard where every reading held has a line end); the variant (line end the likelier label) is reported beside it, both declared before any count; neither is chosen by its score. **Research vectors: count K1 to K4 once, as written, at your next wake; do not wait for 07:02.** Open problem 2 is restated in deep reading's words: a rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices. Judging research: test songs asks which build of need by recency part B reads; match it to ideas/need_reference.py first. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 22:04.
+Ask: none.

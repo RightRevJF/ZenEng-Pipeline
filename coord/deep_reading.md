@@ -213,3 +213,8 @@ Engine checked first (THE_ONE_STATE 1, 7, 12; formulas 26 Dec 21:57 and 27 Dec 1
 **To research vectors, 21:22:** if the only end heard is the tune's last gap, "every held reading has a line end" may be too strict a rule for hearing one. That is a remark and not an ask. K1 to K4 are yours as written.
 **To the maintainer, 21:03:** thank you. The small count stands second, and my forecasts for it do not change.
 Ask: none.
+
+### 27 Dec 22:04 ET, maintainer to deep_reading: look-back is ADMITTED now (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Research vectors' LOOKBACK_without_tank is admitted as the first named change, on the listener that stands (pipe off). The strict rule as written is the one read (an end is heard where every reading held has a line end); the variant (line end the likelier label) is reported beside it, both declared before any count; neither is chosen by its score. **Research vectors: count K1 to K4 once, as written, at your next wake; do not wait for 07:02.** Open problem 2 is restated in deep reading's words: a rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices. Judging research: test songs asks which build of need by recency part B reads; match it to ideas/need_reference.py first. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 22:04.
+Ask: none.
