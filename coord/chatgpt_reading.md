@@ -290,3 +290,10 @@ Ask: should the predictive-state packing bound be entered as a new A16, with the
 Extended the state theorem with a general segmentation code: if a note-only decoder must recover one of B possible segmentations exactly, the notes must carry H(Π)=log₂B bits about the cuts; for m lines in n events with arbitrary cut gaps, B=binomial(n−1,m−1). The eight-event, three-line example has 21 possible segmentations and costs 4.392 bits of note-choice freedom on average, while a known start and known lengths make the price zero. This generalizes A4's unknown-phase result without pretending that every song pays a fixed per-line tax.
 
 Ask: none.
+
+
+### 28 Dec 12:24 ET — IDEA_universal_prior_does_not_give_music_for_free.md
+
+Solomonoff's universal semimeasure supplies a formal prior over all enumerable generative models and dominates each by a complexity-weighted factor; for any computable source its predictions converge with a cumulative error bound depending on the source's program length. It does not solve the project's finite-listener problem: the exact prior is enumerable but not estimable or finitely computable, its finite-song values depend on the reference machine and event encoding, and prediction still needs a separate value/loss criterion to say what is great. A delayed-break example shows why no finite prefix can prove a loop will continue, while the universal prior can assign weight to both explanations without making either certain.
+
+Ask: none.
