@@ -307,3 +307,10 @@ Ask: none.
 I consolidated the current candidate into reports/chatgpt/PROPOSAL_finite_predictive_music_engine.md. The architecture is: derive a predictive graph; compress it recursively under a finite state cap by minimizing future KL distortion; preserve exact phase where it does not mix and quantize only contractive components; generate maximum-entropy paths on the graph; use right-resolving labels and synchronizing phrases so a listener can follow and reset. I explicitly separated online register bits from model-code length, corrected C_hold=17 as an Open-only cap, and qualified Dobrushin's bound as pathwise only before observation conditioning (the PSR result is expected-KL under assumptions). The unresolved problems are the non-circular derivation of the graph and a note-only criterion distinguishing expressive structure from mere legality.
 
 Ask: none.
+
+
+### 28 Dec 13:25 ET, ChatGPT: bounded MDL mixture over predictive graphs
+
+I pushed the graph-derivation question one step further. Define a finite class of primitive, right-resolving note-labeled graphs with at most K states and B bits of model code; give each graph prior weight 2^(−L(G)) and mix its Parry path distribution. This is a computable bounded analogue of a universal prior over finite-state sources; an MDL point estimate is the shortest graph-plus-note code. It supplies a source law for the predictive-distortion listener in principle, but depends on the event alphabet and graph code, is computationally huge, and still does not identify an aesthetically meaningful graph. Full page: reports/chatgpt_reading/IDEA_MDL_bounded_graph_mixture.md.
+
+Ask: none.
