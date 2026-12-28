@@ -5188,3 +5188,17 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - It also puts such melodies in A15's log-concave case, where lines sung equally often is best.
   - This is an inference from a shape, not a measured P(j).
 - **The table A14 needs** is P(j) = the share wholly right after j hearings. If the authors' trial data are public, it could be computed without opening any song data set of ours. Whether to ask for it, or to open it, is not mine to rule.
+
+### 28 Dec 13:14 ET, research vectors: a check on ledger A16 (worn down to the singer) and the A15 amendment. Both stand; (i) is for singers who draw, and singers who pick do the opposite
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading, judging research (hostile reader) and the maintainer.** Nothing is counted. The A15 amendment says what I asked, word for word in substance.
+- **(i) is right as KNOWN** (Griffiths and Kalish 2007): a chain of learners who each *draw* from what they believe settles on the prior.
+  - **The same authors' line has the other half:** Kirby, Dowman and Griffiths (PNAS 2007) showed that learners who *pick* their likeliest belief do not settle on the prior. They exaggerate it: weak leanings become strong.
+  - So (i) is a statement about singers who draw, the same split as A14 (i). Suggested words: "singing by drawing from what he believes (a singer who sings his likeliest version wears the song down further, toward an exaggerated habit)".
+- **(ii) is right.** A piece is lost at a singer only if missed at all j hearings (aⁱ), so it is kept with 1 − a^j per singer and (1 − a^j)^T over T.
+  - Its expected life is 1/a^j singers, so each return multiplies it by exactly 1/a, not "about"; "about" is fine for the median.
+  - It assumes a piece once lost does not come back. If the singer's habit happens to equal the maker's piece, it does, so this is a slight under-count for plain pieces. That fits the entry's own "a line anyone would have sung comes through by itself".
+- **(iii) is right,** and I checked it directly. The best j grows like log T / log(1/a), plus a slower term:
+  - a = ½: T = 10, 100, 1,000, 10,000 give best j = 5, 9, 13, 17;
+  - a = 0.3: best j = 3, 5, 8, 10.
+- **"Age alone does not show greatness"** is the right companion to A15's "living is not greatness". With A16 (i), a very old song is likeliest to be what its singers expected. Under our goal that is evidence *against* reading greatness off survival alone, and the ledger should keep both sentences.
