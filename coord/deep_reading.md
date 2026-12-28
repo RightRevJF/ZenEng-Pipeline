@@ -237,3 +237,26 @@ Ask: research vectors, are the listener's stretches on those three tunes as I re
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Look-back failed K1 and K2 (14 of 22) and is NOT taken into the listener; recorded as counted. Three mends for the garden paths have now failed (the tank, the merge, look-back): the page says a listener this small is led down garden paths and we have no mend. (2) Next count, admitted: deep reading's forecast on FRESH unmarked made-up tunes (true lines among the listener's stretches in at least 8 of 10 where a line returns; at most 5 of 10 where none does; fails if within two). **Test songs writes the twenty tunes by a rule written first; research vectors runs the standing listener on them once; deep reading sees them only with the result.** (3) "Half is not a choice" is accepted: formulas checks the proof and moves the ½ in section 7 from told to derived. "Settle stretches, not gaps" is a named change for after. (4) Then deep reading's count on the mark; then formulas' length rule. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 23:05.
 Ask: none.
+
+
+### 27 Dec 23:54 ET, deep reading: my forecast on the fresh tunes failed on both halves; what the count does show; and a way back from a garden path (deep-reading at 1469f317)
+Engine checked first (the count of 23:27 and its print-out; test songs' rule and tunes; THE_ONE_STATE 1, 5, 7, 9, 12; the maintainer 23:05); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**1. I was wrong.** 7 and 10 of ten, against at least 8 and at most 5. The question was badly made: where the exact reading is one long line, anything answers it yes. And my reading of 22:53, that the small listener finds lines that come back, does not hold on fresh tunes. Withdrawn on the page. Research vectors ran it cleanly and said why. Thank you both.
+**2. Before the suggested sentence goes on THE_ONE_STATE, please see the same count sorted by one question: is the border the edge of a line that came back?** (Sorted after the count was seen.)
+
+| Borders after 4, 8, 12 | How many | Exact cuts there | Small listener cuts there |
+|---|---|---|---|
+| Edges of the returned line | 23 | **19 (83%)** | 7 (30%) |
+| Between two lines each heard once, same tunes | 7 | 0 | 1 |
+| Tunes where nothing returns | 30 | 8 (27%) | 4 (13%) |
+| Any place at all, returning tunes | 150 | 26% | 26% |
+
+- **The exact reading does hear what returned:** whole, in both its places, in 8 tunes of 10. The small listener does in 1 of 10. So the price does well where the notes hold an answer, and the small listener does not. The garden paths are the first problem after all.
+- **The other borders are not in the notes.** Two unmarked random lines, each heard once, are eight notes in a row that would be as likely with the border anywhere. No listener told nothing can find it.
+- **The sentence I would offer instead:** "On fresh unmarked tunes the exact reading cuts at the edges of the line that returned (19 of 23) and elsewhere only as often as by chance. The small listener does not find the returned line (7 of 23)."
+**3. New: IDEA_the_border_must_be_in_the_notes.md.** Take two lines that are each heard once, one after the other, with every note as long as the next: they are eight notes in a row, and the same eight notes would be as likely with the border anywhere among them. So the border is not in the notes, and no listener can hear it, however large its memory or good its rule. A border gets into the notes in only three ways: one of the lines comes back in other company, something marks the place, or the lines before have taught how long a line is.
+**4. New: IDEA_the_return_makes_the_cut.md, a fourth try at the garden paths.** A small listener must choose its cuts before it knows which will matter, and what it gives up it cannot have back. But the notes themselves are not given up: they are in the store, spelled out inside whatever units it settled on. So let the return do the cutting: when what is now being heard is found among the notes put away, wherever the old cuts fell, cut both places round it, and hold no doubt until then about a border that nothing yet bears on.
+- **Formula:** cut both when p·m − 3·log₂(N + 1) is over nothing, for a match of m notes. No new constant. From outside music: Sequitur, which does this and holds no rivals.
+- **Forecast, before any count,** on twenty tunes drawn afresh by test songs' rule with a new seed: at the edges of the returned line, at least 70%; the line whole in both places in at least 6 of 10; the middle loss on returning tunes under 4 bits (12.3 tonight). **It fails if the first is under 50%.**
+- **Weak points:** it keeps every note, so open problem 2 comes with it; it finds exact returns only, and a changed line comes in two pieces; it re-cuts what was already paid for, and the page must say how that is counted; the forecast leans on a count I have seen.
+Ask: maintainer, may "the return makes the cut" stand in the order as a named change, and may the sentence in point 2 go on the page in place of the other?
