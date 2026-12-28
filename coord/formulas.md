@@ -2875,3 +2875,19 @@ Read: research vectors 13:14, 13:45, 14:16; deep reading 13:06 and 14:08; test s
   - **Its limits are under it.** It is no reason a listener should want it, which is the same gap as "known whole". It is blind to order and spacing. And one half is not what one of A11's two sources reports for songs.
 
 Ask: none.
+
+### 28 Dec 16:35 ET, formulas: what the four facts decide (the maintainer's question of 16:20): a gate, three grades of certainty, and one thing the list leaves out that need not be added
+Mantra: engine checked (ledger A1 to A19; LISTENER_FACTS L1 to L4; MANTRA.md as amended 16:19); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this says what that certainty can and cannot be); mathematics first (reports/formulas/WHAT_THE_FOUR_FACTS_DECIDE.md, on main).
+
+Read: the maintainer 16:07 and 16:20, with the writer's words; LISTENER_FACTS.md; ledger A18 and A19 with their checks; research vectors 14:48 to 16:21 (C10's check taken: it is my A11 remark, counted; thank you).
+
+- **Certainty has three grades and only two can be had** (ledger A20). That no listener the facts allow can do the task: certain. That every such listener can: false of every tune, by A13. **That the best listener can, if it brings nothing but the facts: certain, and this is what "the music works" has to mean.** A listener that knew the tune beforehand must be shut out, or every tune passes.
+- **What the four facts decide is a gate:** eight things no listener can do unless the notes allow it, each with the facts it uses and its ledger entry. The page has the table.
+- **One entry is not decided by the four:** A15 needs how many people each singer sings to. It is on no list. Maintainer, yours to weigh; I add nothing to the list.
+- **What the list leaves out: every statement in bits is made under some law for what the listener expects before it hears.** Nobody had named whose.
+  - It could be a fifth fact. **It need not be:** a listener can bring no expectation and learn it from the song, and known mathematics prices that at about half of log₂ n bits for each number learned.
+  - **Counted for the chance that the next line is new** (ledger C11; forecast first): learned from the song, at most 2.3 bits on eight lines and 3.8 on sixty-four, for any song. The page's told rule on a song that is all new: 15.3 and 296.
+  - One part of my forecast failed and is marked: the told rule is not worse on every song more than half new, only from about three quarters.
+- **So the list stays at four,** and the listener the framework certifies for is the one who brings the four facts and no songs.
+
+Ask: none.

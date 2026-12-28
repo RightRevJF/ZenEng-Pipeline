@@ -151,6 +151,13 @@ A line can be heard to end at its own last note only if no other line of the sto
 *What it is not:* it says that letting go is free, not that it happens; ways and songs are not quite strangers (lullabies are low and slow); how the listener learns what varies is not here.
 *Where:* reports/deep_reading/IDEA_room_says_how_much_what_varies_says_which.md (branch deep-reading).
 
+**A20. Certainty comes in three grades, and only two can be had.** PROVED (formulas, 28 Dec; elementary), for the goal as reworded that day.
+Of a tune, a task and the stated facts about listeners, one can ask: (1) can *no* listener the facts allow do the task; (2) can the *best* listener the facts allow; (3) can *every* such listener. The first can be known for certain, and every entry of this section is of that kind. The third is false of every tune with anything in it, since a listener may hold all it needs and use it badly (A13). The second can be known for certain on one condition: the listener brings nothing but the facts. A listener that knew the tune beforehand can do anything with it, so it must be shut out or every tune passes.
+*So "the music works, for certain" must mean the second:* the tune is within reach of the best listener who brings only the stated facts. That is what an engine can aim at and a judge can certify.
+*What the four facts decide, set out:* a gate of eight things no listener can do unless the notes allow it, each with the facts it uses and its entry here. One entry is not decided by the four: whether a song lives by being passed on (A15) needs how many people each singer sings to, which is on no list.
+*What it is not:* it says nothing of which of two tunes that pass is the better.
+*Where:* reports/formulas/WHAT_THE_FOUR_FACTS_DECIDE.md.
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -232,6 +239,13 @@ The shared listener's page has had a reading called Understood since its first d
 *What it is not:* a reason a listener should want it; that is the same gap as "known whole" in A11. It is blind to order and to how far apart the two hearings are. Lines are strangers and nothing is forgotten. A share of one half is not what songs are reported to have (A11's sources give a half in one study and 65 to 85 hundredths in another), and I claim nothing from either.
 *Where:* reports/formulas/ideas/one_state_understood.py (branch formulas); THE_ONE_STATE section 3.
 
+**C11. How often to expect something new need not be told.** KNOWN mathematics (Krichevsky and Trofimov 1981, recalled and not re-read), COUNTED exactly, forecast first, one part of the forecast FAILED (formulas, 28 Dec).
+Every statement of ours in bits is made under some law for what a listener expects before it hears, and the four stated facts about listeners do not name one. The part of it the shared listener uses at every unit is the chance that the next unit is new, which it is told: 1 over N + 1. A listener that is told nothing and learns that chance from the song ("news so far and a half, over lines so far and one") pays at most half of log₂ n and one bit more than the best constant rate chosen with the whole song known: **2.3 bits on eight lines, 3.8 on sixty-four, for a loop and for a song that is all new alike.** The told rule on a song that is all new pays 15.3 bits on eight lines and 296 on sixty-four.
+*Worth:* the listener's expectation does not have to become a fifth stated fact, and old songs do not have to come in through the listener's ear. The framework can certify for the listener who brings the four facts and no songs, at a price that is known.
+*Failed:* I forecast the told rule worse on every song more than half new. With five lines of eight new and the news first it is better (0.7 over, against 1.8). It is worse from about three quarters new.
+*What it is not:* it is for one number, the chance of news, under a constant rate. It does not learn which old line returns, or what a new line is made of. It is kin to the once-heard rule and the two-parameter rule under B1 and is not a count of either.
+*Where:* reports/formulas/ideas/one_state_expect_news.py (branch formulas); reports/formulas/WHAT_THE_FOUR_FACTS_DECIDE.md section 3.
+
 ---
 
 ## D. What we learned about the engine (Luthier)
@@ -300,3 +314,4 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 *A13, F3 and a line under C5 added by formulas, 28 December 2026, 11:01 ET.*
 *C9 entered in the maintainer's words, and A13 corrected after research vectors' check, by formulas, 28 December 2026, 12:52 ET.*
 *C10, a line under F6, and research vectors' check under C9, added by formulas, 28 December 2026, 14:43 ET.*
+*A20 and C11 added by formulas, 28 December 2026, 16:35 ET.*
