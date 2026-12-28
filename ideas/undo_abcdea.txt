@@ -1,0 +1,3 @@
+  ABCDEA marked: gap 2.24 = ADD 2.24 + UNDO 0.00
+
+[exited with code 0]

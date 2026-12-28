@@ -1,0 +1,20 @@
+(45.7685620225, 25927)
+second draw, returning tunes:
+  tune  1 ABCA: gap 4.89 = ADD 0.00 + UNDO 4.89; UNDO over half: True
+  tune  2 ABCA: gap 14.78 = ADD 8.56 + UNDO 6.21; UNDO over half: False
+  tune  3 ABCA: gap 22.36 = ADD 3.62 + UNDO 18.74; UNDO over half: True
+  tune  4 ABCA: gap 12.18 = ADD 12.18 + UNDO 0.00; UNDO over half: False
+  tune  5 ABCB: gap 3.98 = ADD 0.12 + UNDO 3.85; UNDO over half: True
+  tune  6 ABCB: gap 5.00 = ADD 0.00 + UNDO 5.00; UNDO over half: True
+  tune  7 ABCB: gap 3.88 = ADD -0.00 + UNDO 3.88; UNDO over half: True
+  tune  8 ABCC: gap 13.90 = ADD 1.69 + UNDO 12.20; UNDO over half: True
+  tune  9 ABCC: gap 14.81 = ADD 1.33 + UNDO 13.48; UNDO over half: True
+  tune 10 ABCC: gap 15.86 = ADD 1.77 + UNDO 14.08; UNDO over half: True
+certified marked patterns:
+  ABCA marked: gap -0.00 = ADD -0.00 + UNDO 0.00
+  ABCB marked: gap -0.00 = ADD -0.00 + UNDO 0.00
+  ABCC marked: gap -0.00 = ADD -0.00 + UNDO 0.00
+  ABCD marked: gap 2.30 = ADD 2.30 + UNDO 0.00
+  AAAA marked: gap 0.00 = ADD 0.00 + UNDO 0.00
+
+[exited with code 144]

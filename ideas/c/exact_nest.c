@@ -14,6 +14,8 @@ static int n, K; static double BOUND, LB1; static int cls[MX], sgl[MX], sgs[MX];
 static Fig figs[4 * MX]; static int fcnt[4 * MX]; static int NF = 0, FT = 0;   /* figure store, total count */
 static Line lns[2 * MX]; static int lcnt[2 * MX]; static int NL = 0, LT = 0;   /* line store, total count */
 static int hst[MX], hln[MX], HN = 0;   /* figures heard in closed lines (open_bits looks at these) */
+static int NLS = 0, LSa[4 * MX], LSb[4 * MX];   /* stretches a reading may not cross (optional) */
+static int crosses(int a, int b) { for (int k = 0; k < NLS; k++) { int c = LSa[k], d = LSb[k]; if ((a < c && c <= b && b < d) || (c < a && a <= d && d < b)) return 1; } return 0; }
 static double best = 1e300; static int bestg[MX], gaps[MX]; static long nodes = 0;
 static int nstarts(const int *f, int len) { int pos = 0, lo = 0, hi = 0; for (int i = 1; i < len; i++) { pos += f[i] - f[i - 1]; if (pos < lo) lo = pos; if (pos > hi) hi = pos; }
   int c = 0; for (int x = 0; x < K; x++) if (0 <= x + lo && x + hi < K) c++; return c; }
@@ -91,6 +93,7 @@ static void rec(int a, double bits, int cl[2][2], int cs[2][2]) {
         if (!ok) continue; }
       Line ln; ln.nf = 0; ln.len = ell; int s0 = a; memcpy(ln.v, cls + a, ell * sizeof(int));
       for (int i = a; i < a + ell; i++) if (gaps[i]) { ln.fl[ln.nf++] = i + 1 - s0; s0 = i + 1; }
+      if (NLS) { int bad = crosses(a, a + ell - 1), q0 = a; for (int k = 0; k < ln.nf && !bad; k++) { bad = crosses(q0, q0 + ln.fl[k] - 1); q0 += ln.fl[k]; } if (bad) continue; }
       int mark = UL; double pl = nest_step(&ln);
       if (pl > 0) { double b2 = bits + sb - log2(pl);
         if (b2 < best - 1e-12) { if (a + ell == n) { best = b2; memcpy(bestg, gaps, n * sizeof(int)); }
@@ -101,6 +104,7 @@ int main(void) {
   double ub; if (scanf("%d %d %lf %lf", &n, &K, &BOUND, &ub) != 4) return 1;
   for (int i = 0; i < n; i++) if (scanf("%d", &cls[i]) != 1) return 1;
   for (int i = 0; i < n; i++) if (scanf("%d %d", &sgl[i], &sgs[i]) != 2) return 1;
+  if (scanf("%d", &NLS) != 1) NLS = 0; for (int k = 0; k < NLS; k++) if (scanf("%d %d", &LSa[k], &LSb[k]) != 2) return 1;
   LB1 = log2((double)K) + 1; best = ub > 0 ? ub + 1e-9 : 1e300;
   int cl[2][2] = {{0, 0}, {0, 0}}, cs[2][2] = {{0, 0}, {0, 0}}; rec(0, 0.0, cl, cs);
   printf("%.10f\n", best); for (int i = 0; i < n; i++) printf("%d ", bestg[i]); printf("\n%ld\n", nodes); return 0; }
