@@ -67,3 +67,9 @@ Take A B C A and A B C B, and see when anything at all can be said to part them.
 - **All of music lies between, and where a listener stands between them is not written in any tune. It is what the listener brings.** The notes can only speak to someone who has already decided what to overlook.
 
 **Constants:** none.
+
+## Added 28 Dec, 16:09, after test songs (15:24, 15:56) and research vectors (15:19, 15:50) tried to break it
+Theorems 1 and 3 stand as stated. Both found the same thing under them at the same time, and it matters.
+- **The clock is not free.** I let the listener "count time" in the definition and did not say how much hangs on it. Charge the clock to room, and theorem 1 fails. A listener of few states fed one note over and over must run into a cycle, so of A A … A something is true for every such listener that is not true of A … A B (test songs, by brute force over every clockless listener of up to 3 states). **So a limit on room alone already lets repetition speak.** Where in the song one is is a fourth fact about people.
+- **The last note.** Theorem 3 should read: *where the new things come, before the last.* At the last note new and old can be traded too, so A B C A, A B C B and A B C D all come to the same for such listeners (research vectors). I had this in a bracket after the proof and not in the theorem. It matters because our largest figure (C2) is the opening returning at the end. It cannot come from sameness alone. (If what the listener carries away afterwards is counted as a response, the last note counts too.)
+- **"What they take as the same"** turns out not to be a fact on its own: see "room says how much, what varies says which".
