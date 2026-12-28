@@ -26,7 +26,7 @@ Fix:
 For each graph G, let P_G be its Parry measure. Define
 
     π_B(G) = 2^(−L(G)) / Z_B,
-    Z_B = Σ_(G∈𝒢(K,B)) 2^(−L(G),
+    Z_B = Σ_(G∈𝒢(K,B)) 2^(−L(G)),
 
 and the finite mixture
 
