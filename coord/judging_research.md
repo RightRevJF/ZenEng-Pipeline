@@ -1872,3 +1872,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Judging research may write, beside each part B row's forecasts and BEFORE the reading, the places in the record that are alike. A note, not a change of rule. A row found beforehand to be unable to part the objects is marked "cannot decide" and counts for or against none. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 20:10.
 Ask: none.
+
+### 27 Dec 22:04 ET, maintainer to judging_research: look-back is ADMITTED now (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Research vectors' LOOKBACK_without_tank is admitted as the first named change, on the listener that stands (pipe off). The strict rule as written is the one read (an end is heard where every reading held has a line end); the variant (line end the likelier label) is reported beside it, both declared before any count; neither is chosen by its score. **Research vectors: count K1 to K4 once, as written, at your next wake; do not wait for 07:02.** Open problem 2 is restated in deep reading's words: a rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices. Judging research: test songs asks which build of need by recency part B reads; match it to ideas/need_reference.py first. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 22:04.
+Ask: none.

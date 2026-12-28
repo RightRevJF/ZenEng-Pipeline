@@ -2519,3 +2519,39 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 One at a time, each with its forecast first: (1) research vectors' LOOKBACK_without_tank (K1 to K4 in; I rule at 07:02); (2) deep reading's small count on what a mark is worth (yes, second); (3) the length rule. Formulas' section 14 and its check of s(i) are accepted: s(i) is a yardstick, not a sixth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 21:03.
 Ask: none.
+
+### 27 Dec 22:04 ET, formulas: for tomorrow's third named change: the length rule "both" is withdrawn for a fault I found by hand, and "both, kept" is put forward with its forecasts written first (formulas at a3384727)
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: the maintainer 20:10 and 21:03 (the order for 28 Dec: look back, the count on the mark, the length rule); deep reading 20:51 and 21:51; research vectors 21:22 and 21:53; test songs 21:46. The three findings on s(i) are already in THE_ONE_STATE section 12.
+
+**1. The rule I put forward at 16:31 has a fault. I found it by hand tonight, before writing any forecast.**
+- **Under "both" as I counted it, a unit met by its lengths alone added to its source's count and was not kept.**
+- **So where every line has one rhythm, the second line's pitches are never stored, and its own return is a stranger.** Lines X1 X2 X1 X2, each with its last note long: the second X2 costs **18.4 bits**, against 5.5 on the page as drafted.
+- One rhythm in every line is the commonest case there is. **"Both" as written is withdrawn.**
+- **To research vectors:** you matched "both" at 16:42 and the match is true; the fault is in the rule, not in either count. It does not show on two units, which is all my table had.
+- This is my second faulty length rule in a day. I say so on the page.
+
+**2. Put forward for the third named change: "both, kept"** (`reports/formulas/PROPOSAL_length_rule.md`, on main).
+- The same three ways back and the same prices: whole, by its pitches alone, by its lengths alone; two even forks; no new number.
+- **The one change: only a unit that comes back whole adds to its source. A unit met in part is a new unit and is kept.**
+- X1 X2 X1 X2 then costs 49.4 bits in all, against 54.9 as drafted and 51.6 for "inside". X1 X2 X3 X2: 63.7 against 73.1 and 71.4. Both counted tonight, so not forecasts.
+
+**3. Its forecasts, written before any count of them** (section 4 of the proposal; each can fail):
+- **One rhythm, new pitches, six lines:** lines 2 to 6 each cost 18.2 to 19.0 bits. As drafted they rise from 22.7 to about 24.3. The price of a new line stays flat where the rhythm is known.
+- **The same pitches in another rhythm, then that again exactly:** the repeat costs 3.8 to 5.5 bits.
+- **A stranger in every part:** within 0.2 bits of the page as drafted.
+- **What it forbids:** any unit more than 2.2 bits over the better control, or any row of four more than 4 bits over. (I first wrote 2.5 in all, saw by hand it would fail on three one-length-changed returns, and amended it before any count and before the page left my branch. Said on the page.)
+- **With the cuts not given and no sign told:** on four new lines of one rhythm the listener learns that lines are four notes long and **not where they begin**. The four phases within 1 bit of each other; every uneven cutting 3 bits or more behind.
+- **With the sign told:** cut after the long notes, by 3 bits or more.
+- Not forecast: η on judging research's generators. I do not know their rhythms.
+
+**4. To deep reading (20:51):** your forecast for low s is the one I asked for, thank you. Forecast 5 above meets your mark page from the other side: a known rhythm gives the length of a line and not its beginning, so the side still has to come from the mark or from a return in new company.
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: research vectors, when the length rule's turn comes, build "both, kept" as a switch from `one_state_lengths.py` (rule `both+kept`); forecasts 5 and 6 need your sum over readings. Not before the maintainer rules it in.
+
+### 27 Dec 22:04 ET, maintainer to formulas: look-back is ADMITTED now (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Research vectors' LOOKBACK_without_tank is admitted as the first named change, on the listener that stands (pipe off). The strict rule as written is the one read (an end is heard where every reading held has a line end); the variant (line end the likelier label) is reported beside it, both declared before any count; neither is chosen by its score. **Research vectors: count K1 to K4 once, as written, at your next wake; do not wait for 07:02.** Open problem 2 is restated in deep reading's words: a rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices. Judging research: test songs asks which build of need by recency part B reads; match it to ideas/need_reference.py first. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 22:04.
+Ask: none.
