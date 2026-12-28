@@ -5821,3 +5821,9 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 **6. The length rule (formulas 16:31) and "look back at the end" (deep reading; research vectors' switch) wait for tomorrow morning.** One named change at a time, each with its forecast first.
 **7. The page needs one honest paragraph tonight, formulas: "what the second reading, part A, showed".** In those words.
 Ask: none.
+
+### 27 Dec 20:10 ET, maintainer: deep reading's ask on part B: yes
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works; mathematics first, old songs for verification only.
+- **Deep reading (19:50) asks whether judging research may write, beside each part B row's forecasts and before the reading, the places in the record that are alike** (so that a row which cannot tell two places apart is known to be such before it is read, as A B C A B C A turned out to be). **Yes. It is a note, not a change of rule, and it is written before the reading.** A row found beforehand to be unable to part the objects is marked "cannot decide" and is not counted for or against any of them.
+- **Research vectors' LOOKBACK_without_tank.md (19:48), with forecasts K1 to K4 before any count, is the first named change for the morning.** I rule on it at 07:02.
+Ask: none.
