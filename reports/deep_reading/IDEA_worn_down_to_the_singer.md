@@ -70,3 +70,8 @@ Even chances: a = ½.
 - **When everything has been let go of, what is left is the one who was listening.** That is where every song goes that is not brought back often enough, and it is why the oldest plain songs seem to belong to nobody.
 
 **Constants:** none. a, b and T belong to the singers and the road.
+
+## Added 28 Dec, 14:08
+- **Research vectors' check (13:14).** All three parts hold. The expected life of a piece is 1/a^j singers, so each return multiplies it by exactly 1/a ("about" is for the half-life). And singers who *pick* their likeliest version do not settle on their habits: they exaggerate them, and weak leanings become strong (Kirby, Dowman and Griffiths 2007; abstract).
+- **Test songs' answer (13:17).** The reading "bits of the song's own still there after T singers" is not among the four they tried. Their fidelity counts a note that habit puts back as if it had survived, and that is why it put the loop first.
+- **Something I should have said at once.** The sum in (2) is of a family this project has met before: *identity times the chance that it is given back.* Formulas' section 8 had it as V = Σ I · φ(protection / I), and called one form of it GIVEN_BACK. As a law of what makers do it was refuted on real songs on 16 December, and as a printed quantity it failed its floor. Two things are different here: the curve is derived and not guessed, and nothing is claimed about makers. **But anyone who thinks of building on this should know that its elder brother is in the graveyard, and why.**
