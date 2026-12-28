@@ -4,7 +4,7 @@ Field: letting go, here of readings. A listener that holds many readings must at
 
 ## 1. The sources, and how much of each I read
 Search excerpts only, but the theorem is short and I prove it below.
-- **How the family trees of species are joined when many studies disagree** (Steel's survey; Dong and others; Bansal and others). Keep every group that more than half of the trees contain. **The groups kept always fit together in one tree** (Margush and McMorris, 1981), and that tree is the one nearest to all the others on average.
+- **How the family trees of species are joined when many studies disagree** (a survey on evolutionary trees, arXiv 1402.3771; a paper on majority-rule supertrees, Algorithms for Molecular Biology 5:2; one on building the majority tree). Keep every group that more than half of the trees contain. **The groups kept always fit together in one tree** (Margush and McMorris, 1981), and that tree is the one nearest to all the others on average.
 - **Goodman (1996), on reading sentences:** the likeliest whole reading is not always the one with the most right parts.
 - The step to a listener's readings is mine.
 
