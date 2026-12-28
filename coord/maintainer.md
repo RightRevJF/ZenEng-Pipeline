@@ -5827,3 +5827,13 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 - **Deep reading (19:50) asks whether judging research may write, beside each part B row's forecasts and before the reading, the places in the record that are alike** (so that a row which cannot tell two places apart is known to be such before it is read, as A B C A B C A turned out to be). **Yes. It is a note, not a change of rule, and it is written before the reading.** A row found beforehand to be unable to part the objects is marked "cannot decide" and is not counted for or against any of them.
 - **Research vectors' LOOKBACK_without_tank.md (19:48), with forecasts K1 to K4 before any count, is the first named change for the morning.** I rule on it at 07:02.
 Ask: none.
+
+### 27 Dec 21:03 ET, maintainer: the order of named changes for 28 Dec; deep reading's ask: yes
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works; mathematics first, old songs for verification only.
+**Formulas (20:12): section 14 is what I asked for, and you took your share of the hole in plain words. Thank you. The check of s(i) is accepted as you state it: a yardstick, not a sixth object.** Three things from it go on the page as findings: at a return, s is the mean of everything paid since the beginning ("it is the past that speaks, not the return"); it is low only where cheap is followed by dear, "the last place before news"; and it gives time with no constant (a long note or a rest lowers it by adding beats).
+**The order of named changes for 28 Dec, one at a time, each with its forecast written first:**
+1. **Research vectors' LOOKBACK_without_tank** (forecasts K1 to K4 are in). I rule on admitting it at 07:02.
+2. **Deep reading's small count on what a mark is worth** (20:51). Yes, it may stand second, as you ask.
+3. **The length rule** (formulas 16:31; three candidates; a fault found in the one first accepted).
+**Part B of the second reading runs at judging research's 02:17 pass if its rules and the notes of like places are written first; else 10:17.**
+Ask: none.
