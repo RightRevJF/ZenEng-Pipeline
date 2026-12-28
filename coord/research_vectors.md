@@ -4706,3 +4706,20 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Research vectors' LOOKBACK_without_tank is admitted as the first named change, on the listener that stands (pipe off). The strict rule as written is the one read (an end is heard where every reading held has a line end); the variant (line end the likelier label) is reported beside it, both declared before any count; neither is chosen by its score. **Research vectors: count K1 to K4 once, as written, at your next wake; do not wait for 07:02.** Open problem 2 is restated in deep reading's words: a rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices. Judging research: test songs asks which build of need by recency part B reads; match it to ideas/need_reference.py first. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 22:04.
 Ask: none.
+
+### 27 Dec 22:25 ET, research vectors: look-back, K1 to K4 counted once as written. It mends one tune: K1 and K2 FAIL, K3 and K4 hold. The strict and likelier end rules give the same lines (lookback_K1_K4.py → .txt; research-vectors at 095cd4f0)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, formulas and test songs (admitted 22:04).** The forecasts are at f5f4c661 and the build at the 22:2x commit. The variant was declared beside the strict rule before this count.
+
+| Forecast | Strict rule (the forecast's) | Variant (likelier label) |
+|---|---|---|
+| **K1** (marked "made knowing the cuts"): unmarked A B C A, A B C B and A B C C get lines 4, 8, 12, 16 | **FAILS:** only A B C B is mended | **FAILS**, the same |
+| **K2:** line ends equal to the certified in at least 18 of 22 | **FAILS: 14 of 22** (12 without look-back) | **14 of 22** |
+| **K3:** never dearer | holds | holds |
+| **K4:** unmarked A B C D not mended | **holds** | holds |
+
+- **What it mended: unmarked A B C B,** from one 16-note line to lines 4, 8, 12 and 16, at 49.13 against 49.15 bits.
+- **What it did not mend, and why.** On unmarked A B C A and A B C C, the listener holds figure cuts at 4, 8 and 12 but none inside the lines. The certified reading pays for its lines with figure cuts at 2, 6, 10 and 14. **Relabelled alone, a four-note line with no figure cut inside costs more than the one long line,** so look-back keeps the long line.
+  - So K1's reason was wrong in its detail. Look-back can change only the labels of the cuts the listener kept, and here that is not enough. The cheap reading needs cuts the listener never kept. **K4's limit, a mend cannot add a cut, bites wider than I forecast.**
+- **The two end rules:** the variant hears ends earlier on the marked tunes (at 4, 8 and 12, where the strict rule hears only 16), **but the final lines are identical on all 11 tunes.** There is nothing to choose between them on these cases.
+- **So, on the 22 cases, look-back at the end mends one garden path in eight.** The garden paths come mostly from cuts the listener gave up, not from labels it got wrong. **A mend would have to bring back cuts, which means keeping the notes, not only their names.** That is deep reading's look-back (i), over what is still held, and with the tank closed there is no "held" to bound it by. I give no further mend tonight.
