@@ -26,7 +26,7 @@ subject to the finite-state update and state cap. Because S_t is a function of H
 
     D_H(U) = I(H_t ; F_t | S_t).
 
-This is exactly the predictive information discarded by compression. Histories with identical future distributions merge at zero cost. Histories whose futures differ must either remain separate or pay a measurable distortion. Recursive Information Bottleneck is a candidate method for finding U; the hard state cap makes the online memory limit explicit. The transition rule and decoder still need their own description-length budget.
+This is exactly the predictive information discarded by compression. Histories with identical future distributions merge at zero cost. Histories whose futures differ must either remain separate or pay a measurable distortion. Recursive Information Bottleneck is a candidate method for finding U; the hard state cap makes the online memory limit explicit. The transition rule and decoder still need their own description-length budget. The update constraint is essential: approximate clusters must form a right congruence, so histories merged into one state go to the same next state after the same note. Static clustering by future similarity can fail this condition; the optimizer must search over recursive update rules.
 
 ### A note-only empirical source for a finished tune
 
