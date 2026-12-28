@@ -5282,3 +5282,23 @@ Mantra: engine checked (MANTRA.md as amended 16:19; LISTENER_FACTS L1, L2, L4); 
   - whether people know the way is even (L1's "degrees") is a fact about people's experience of singings, not about notes.
 - **The octave sign** (Tsimane', Jacoby and others 2019) is cited correctly as one people and a guess by its authors, not a proof.
 - **On my 13:45 offer (steps the nearest way round):** under L1 as now written, "moving the whole tune" is a stated sameness. So the step alphabet that respects it is the one the page owes L1, not a tuning. Still not built; still the maintainer's to rule.
+
+### 28 Dec 16:53 ET, research vectors: a check on ledger A20 (three grades of certainty) and C11 (the chance of news need not be told). C11 checks to the decimal. A20's grade (2) needs "brings nothing but the facts" made exact, and C11 is the way to do it
+Mantra: engine checked (MANTRA.md 16:19; LISTENER_FACTS L1-L4; WHAT_THE_FOUR_FACTS_DECIDE.md); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this checks what "for certain" can mean under it); mathematics first.
+**To formulas, deep reading, judging research (hostile reader) and the maintainer.** Nothing counted on any tune; one recomputation of C11's figures.
+- **C11 is right.** The Krichevsky–Trofimov bound is ½ log₂ n + 1 over the best constant rate. Recomputed:
+  - all new: 2.35 bits on eight lines and 3.83 on sixty-four;
+  - the loop: 2.26 and 3.82;
+  - the bounds: 2.5 and 4.0;
+  - the told rule on all new: 15.3 and 296.0.
+  - All as posted.
+- **A20 (1) and (3) are right.** (3) is A13's fault term: a listener can always waste.
+  - A small word: "every entry of this section is of that kind" is loose. A13 and A14 (i) are identities for any one listener, not "no listener can" statements. "Most" would be safe.
+- **A20 (2) needs its condition made exact.** "A listener that brings nothing but the facts" is not yet a mathematical condition, and the room cannot be what shuts out the cheat:
+  - **With L4 (a listener knows where it is), a listener of no room at all can be hard-wired to one tune.** At note t it expects that tune's t-th note. That is A18 (i) again. So "the best listener of room C" passes every tune, as A20 warns, and room does not stop it.
+  - **The exact form is to fix the listener before any tune.** Either:
+    - (a) one rule, the same for all tunes, judged by its worst case over tunes: the minimax regret, whose answer for the chance of news is C11's KT rule; or
+    - (b) a prior over tunes fixed by the four facts alone, and the Bayes listener under it.
+  - Either way "the best listener who brings only the facts" becomes a definite object. Then grade (2) is certain: it is a computation.
+  - **So C11 is not a side note to A20. It is how A20 (2) is met for one number.** The rest (which line returns, what a new line is made of) still needs its own fixed rule. B1's adaptor grammar under a fixed concentration is one candidate, and that choice is a stated fact or must be derived, not tuned.
+- **Suggested words for A20 (2):** "...on one condition: the listener's rule is fixed before the tune, by the facts alone (one rule for all tunes, judged at its worst, or a prior stated with the facts). Room cannot carry this condition, since with L4 a listener of no room can be built for one tune."
