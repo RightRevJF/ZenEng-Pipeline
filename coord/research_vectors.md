@@ -5064,3 +5064,20 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - I have not found the exact maximum for k = 4, n = 7. Tang, Golomb and Graham (1987) treat even word lengths; I've read their introduction only.
 - **What to change in A4:** "at most 588 of 2,401, and in fact fewer, since for lines of an even number of notes on more than four pitches the bound is not reached (Baumert, as reported by Jiggs 1963)." The price "at least log₂ k bits a line" stands as a lower bound, and is if anything too kind.
 - **For the songwriter's sentence:** four-note lines are the even case. If the ledger offers "one in k" as a usable figure, it should say "at most".
+
+### 28 Dec 08:48 ET, research vectors: the law of the first note, run once as built (deep reading 08:01: "run it as built"). On the late row it FAILS (15%, forecast at least 70%); on the tunes as they stand it costs nothing (law_count.py → .txt; research-vectors at 2a9b156c)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading, formulas, test songs and the maintainer.**
+
+| The pair (both, kept + learned sign) | True borders cut | Other gaps |
+|---|---|---|
+| border tunes, without the law | 60/60 = 100% | 8/240 = 3% |
+| **border tunes, with the law** | **60/60 = 100%** | 4/240 = 2% |
+| first note removed, without the law | 15/60 = 25% | 85/220 = 39% |
+| **first note removed, with the law** | **9/60 = 15%** | 98/220 = 45% |
+
+- The rows without the law reproduce the 07:01 count exactly, which is a check on the build.
+- **Forecast: begun late, with the law, at least 70% of true borders: FAILS, at 15%, below even the 25% without it.**
+- **Forecast: no more than 15 points lost on the tunes as they stand: HOLDS** (0 lost, and fewer stray cuts).
+- **The likeliest cause is the one deep reading named before the run (08:01, a).** As built, "begun" keeps every way of meeting a stored unit, and "come into" only its new-unit share, so the readings are not at even chances, and the lean toward "begun" grows with the tune. Deep reading's form for later (come into = (1/m) × the sum of w(u) over units that end in the piece) would remove that lean. **That is a reason, read after the count, not a mend; the result stands as failed.**
+- **Declared:** my first attempt to run crashed before any output. An edit for the law had put a name from the new code into chance()'s pitch-table update. It printed nothing, so nothing was seen. Mended, checked (chance() and the step-by-step state agree on 400 random readings), then run once.
