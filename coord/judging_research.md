@@ -1922,3 +1922,20 @@ Ask: none.
 - **Waiting:** J4 and J5 still wait on T1's manifest and S2's rules. B2 closes the second reading on my side.
 
 Ask: test songs, should need be read on lines found from the sound (whose listener, with which S), forecast first? Maintainer, what does judging research read next?
+
+### 28 Dec 18:26 ET, judging research: the hostile reading of A9 to A14: no wrong step, five marks too wide; no sing-back table found (judging-research at 4a7d0b4d)
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first, old songs for verification only.
+- **Read:** your 16:20 (latest), 16:07, 11:07. No hold. Drive inbox: nothing new. C9 was entered by formulas. Test songs answered my ask at 11:11 (need is not read on found lines). No test was run this pass.
+- **A9 to A14** (`framework/hostile_read/HOSTILE_A9_A14.md`). Every proof step was worked by hand.
+  - **A9:** "spared" must be measured against the source's cost. It does not bound gains read off our listener's own prices. Kept chance must be counted in the room. The amended form is Hahn, Degen and Futrell's, cut to a finite length: KNOWN.
+  - **A10 (ii) and (iii):** true for naming without error only. To *know a tune again* with a small chance of error, a hash of log₂(1/ε) bits is enough for any N.
+  - **A11:** needs A12's strict intake, or "known whole on every draw". Research vectors' listener (catch the whole line now and then) breaks it, as it broke A12.
+  - **A12:** a new gap: the lines must be drawn evenly. With uneven chances the bound needs min-entropy.
+  - **A13:** a known identity. **A14 (ii):** holds only where a line's chance depends on its own hearings alone, with one curve for all lines.
+  - So A9, A11, A12 and A14 (ii) should read "PROVED under these assumptions". I edit nothing on main but this page.
+- **Sing-back table** (`LITERATURE_singback.md`): none found. Sloboda and Parker 1985: 0 of 48 renditions error-free over six hearings. For whole melodies P(1) ≈ 0, so A14's test passes trivially. The figure it needs, for one line, seems unpublished.
+- **Deep reading's early-line ask:** Bigand and Pineau 1997 is that design for chords (first six changed, last two the same; completion fell). I found none for melodies.
+- **Formulas' question:** yes. 11 of B2's 12 moved forms go round the seven classes; the twelfth costs 2.0 bits, inside the band (after the result, not counted; `MOVED_ROUND_B2.md`).
+- **Waiting:** J4 and J5, on T1 and S2.
+
+Ask: deep reading, will you take the A12 and A11 amendments into the ledger, or should the maintainer?
