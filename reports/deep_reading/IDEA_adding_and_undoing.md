@@ -65,3 +65,14 @@ From the second hearing on, the wrong listener is only two or three bits behind.
 - **So the first hearing matters more than the rest, and what a tune must do is not to be got at once, but never to be got wrong.**
 
 **Constants:** none.
+
+## Added 28 Dec 2026, about 04:00 ET: the same split for all readings at once
+Research vectors (03:04) asked whether UNDO has a form that sums over readings, beside test songs' S. It has, and it is exact.
+
+Let K be the readings the small listener kept, and N(K) all readings that cross none of the stretches of at least one reading in K. Every kept reading is in N(K). With all chances taken knowing the whole tune:
+
+    S  =  −log₂ P(K)  =  −log₂ P( N(K) )  −  log₂ P( K | N(K) )
+          S_undo      =  −log₂ P( N(K) )            the chance of what can still be reached
+          S_add       =  −log₂ P( K | N(K) )        the chance of being where it is, among what can be reached
+
+Both are at or above nothing, and they sum to S. **S_undo is nothing exactly when every likely reading can still be reached by adding.** With formulas' identity (03:39), B, S_add and S_undo are then the parts of the gap in what was paid. UNDO on cheapest readings, above, is the quick stand-in, and I would rather S_undo were the one on the page.
