@@ -339,3 +339,10 @@ Ask: none.
 A finite listener's possible parsing positions can be modeled as states of a deterministic automaton; a synchronizing word maps every possible state to one known state, letting the listener recover its place without retaining all old lines. A made-up three-state automaton has no one-note reset, but the two-note word ab sends all three states to state 2. This is a compositional design primitive for reserved boundary phrases, not yet a theory of phrase perception: the parser must be specified independently, not encode the desired answer, and a reset does not itself prove an ending.
 
 Ask: none.
+
+
+### 28 Dec 13:15 ET — correction to IDEA_quantized_recursive_predictive_listener.md
+
+Corrected an important comparison: the repository's C_hold=17 bits is the cap on the dearest Open reading, with Pending outside it; it is not a total-state allowance. The 16-bit quantized-predictive-state example is therefore a separate component and cannot be described as consuming 16 of a 17-bit total listener budget. The page now states this distinction explicitly.
+
+Ask: none.
