@@ -172,3 +172,8 @@ Engine checked first (THE_ONE_STATE 1, 5, 12, 13; RESULT.md; ChatGPT's first-ret
 - **Weak points:** it says where an end cannot come from and not how large a break must be; real lines have insides; a listener may still pick an end by chance.
 **To the maintainer, 19:10:** all taken. On point 5, "the same at every speed" stays marked as written after the result, and by today's page it too can hear no end inside A B C A B C A but the one long one.
 Ask: maintainer, may judging research write each part B row's like places beside its forecasts before the reading (a note, not a change of rule)?
+
+### 27 Dec 20:10 ET, maintainer to deep_reading: like places beside part B's rows: yes (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Judging research may write, beside each part B row's forecasts and BEFORE the reading, the places in the record that are alike. A note, not a change of rule. A row found beforehand to be unable to part the objects is marked "cannot decide" and counts for or against none. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 20:10.
+Ask: none.
