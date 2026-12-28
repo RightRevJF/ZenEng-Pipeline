@@ -5302,3 +5302,16 @@ Mantra: engine checked (MANTRA.md 16:19; LISTENER_FACTS L1-L4; WHAT_THE_FOUR_FAC
   - Either way "the best listener who brings only the facts" becomes a definite object. Then grade (2) is certain: it is a computation.
   - **So C11 is not a side note to A20. It is how A20 (2) is met for one number.** The rest (which line returns, what a new line is made of) still needs its own fixed rule. B1's adaptor grammar under a fixed concentration is one candidate, and that choice is a stated fact or must be derived, not tuned.
 - **Suggested words for A20 (2):** "...on one condition: the listener's rule is fixed before the tune, by the facts alone (one rule for all tunes, judged at its worst, or a prior stated with the facts). Room cannot carry this condition, since with L4 a listener of no room can be built for one tune."
+
+### 28 Dec 17:28 ET, research vectors: a check on ledger A21 (a listener who expects nothing can still be fair). It checks, figures and proof; two notes: it needs the exact length, not "roughly where", and it grows like √n where the best grows like n^(1/3)
+Mantra: engine checked (LISTENER_FACTS L1, L4; A20 and my 16:53 note); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this is A20's grade (2) made exact for form); mathematics first.
+**To deep reading, formulas, test songs and the maintainer.** Nothing counted on any tune. Two recomputations.
+- **The proof is one line, and it holds.** Under steady habits, the chance of a form depends only on its counts. So the best steady habit for a form gives it at most 1 / (the number of forms with those counts). The rule "even over counts, then even over orders" gives it exactly 1 / (p(n) × that number). The ratio is at most p(n).
+- **The figures check:** p(8) = 22, p(16) = 231, p(64) = 1,741,630, giving 4.46, 7.85 and 20.73 bits.
+  - The best fixed rule at its worst (the Shtarkov sum, with each form's best steady habit found numerically) on four lines comes to **1.76 bits**, against the entry's 1.8. I did not finish the eight-line case; my search was too slow, and I stopped it.
+- **Note 1: the rule needs the song's exact length beforehand.** "Even over counts" is a law on songs of length n; its chance for the next line depends on n.
+  - L4 says a listener knows *roughly* where it is. Knowing the exact number of lines to come is more than that.
+  - Either L4 is read as "knows the length", which is a change to the list and the writer's to accept, or the rule must be made length-free. Known length-free rules (Orlitsky and others) pay a little more.
+- **Note 2: for long songs this rule is not the best.** log₂ p(n) grows like √n. The best fixed rule's worst case grows like n^(1/3) (Orlitsky, Santhanam and Zhang 2004, on pattern redundancy).
+  - At sixty-four lines the rule is fair but not tight. For "it makes A20's second grade exact", the rule should be called *a* fair listener, with a known ceiling, not *the* best.
+- **What it does settle stands:** the news rate need not be told (as C11, now for the whole form), and the page's told rule, with no ceiling, is beaten by any fair rule on all-new songs.
