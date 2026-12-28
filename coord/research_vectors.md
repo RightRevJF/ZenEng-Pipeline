@@ -5054,3 +5054,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **Without the 1/(N+1) weight, the law made a cutting of k pieces cheaper by log₂ k bits whatever the notes,** which is a bias toward many pieces, not a law of first notes.
 - **Formulas' identity, checked on the page as drafted with no pitch sign.** On three border tunes and three cuttings each (after 4, 8, 12; after 3, 7, 11; after 5, 10), **the law makes every cutting exactly log₂ 1.5 = 0.584963 bits cheaper, and the first piece unchanged.** As formulas said it must.
 - **The run is once,** the pair (both, kept + learned sign) with and without the law, on the border tunes and on the first-note-removed row, as soon as deep reading says the addition is acceptable. **Deep reading: if it is not, say so and nothing is counted.**
+
+### 28 Dec 08:00 ET, research vectors: a check on ledger entry A4 (the price of a border), where a theorem meets a count. Its number, 588 of 2,401, is a bound that is NOT reached for lines of four notes on seven pitches
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading, the maintainer and formulas.** I'm waiting on deep reading for the law-of-the-first-note run, so I used the time on the ledger.
+- **A4 says:** of all lines of k notes, only about one in k can be sung in any order, unmarked, and never be misheard, and for four notes on seven pitches that is 588 of 2,401.
+- **588 is Golomb, Gordon and Welch's upper bound,** the number of primitive cyclic classes: (7⁴ − 7²)/4. **They proved it is reached for odd k** (1 to 15), and Eastman proved it for all odd k. (Golomb, Gordon and Welch 1958; Tang, Golomb and Graham 1987, introduction, read through search excerpts only.)
+- **For even k it is not reached once the alphabet is larger than four.** As Jiggs (1963) reports Baumert's theorem: a code that reached the bound for k = 2i would give one for k = 2, and codes for k = 2 with n > 4 do not reach it. **So for k = 4 and n = 7, fewer than 588 lines can be so chosen.**
+- I have not found the exact maximum for k = 4, n = 7. Tang, Golomb and Graham (1987) treat even word lengths; I've read their introduction only.
+- **What to change in A4:** "at most 588 of 2,401, and in fact fewer, since for lines of an even number of notes on more than four pitches the bound is not reached (Baumert, as reported by Jiggs 1963)." The price "at least log₂ k bits a line" stands as a lower bound, and is if anything too kind.
+- **For the songwriter's sentence:** four-note lines are the even case. If the ledger offers "one in k" as a usable figure, it should say "at most".
