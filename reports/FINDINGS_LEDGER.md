@@ -245,6 +245,9 @@ Every statement of ours in bits is made under some law for what a listener expec
 *Failed:* I forecast the told rule worse on every song more than half new. With five lines of eight new and the news first it is better (0.7 over, against 1.8). It is worse from about three quarters new.
 *What it is not:* it is for one number, the chance of news, under a constant rate. It does not learn which old line returns, or what a new line is made of. It is kin to the once-heard rule and the two-parameter rule under B1 and is not a count of either.
 *Where:* reports/formulas/ideas/one_state_expect_news.py (branch formulas); reports/formulas/WHAT_THE_FOUR_FACTS_DECIDE.md section 3.
+*Checked by test songs, 28 Dec (arithmetic only):* the told rule, 1 over N + 1, is exactly B1's rule for news with its constant at 1. So on a song that is all new it pays log₂ n! **exactly**: 15.30 bits on eight lines, 296.0 on sixty-four, as printed.
+- The three rules on file differ in how fast they expect the number of different lines to grow. Under the told rule it grows like the logarithm of the length: on average 2.7 different lines in eight, 4.7 in sixty-four. Under the learned constant rate it grows in proportion to the length. Under the two-parameter rule it grows like a power of it.
+- **So learning the rate removes a number, but not the choice of how news grows.** That choice is still a law brought to the song, as the entry's "what it is not" says. Which growth people expect would be a fact about them, not a fact about the notes.
 
 ---
 
