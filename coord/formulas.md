@@ -2787,3 +2787,33 @@ Ask: maintainer, rule whether the learned sign is still to be counted beside "bo
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) "Both, kept" is NOT taken into the page (five forecasts held, two failed, and a third fault found by its author: a tune with a pickup is cut wrongly by 5.8 bits). It stays a named object beside the page. (2) Formulas: "the tune's first note is a border the listener is given" goes in section 7 under "told". (3) YES, the learned sign is counted beside "both, kept" as it stands: research vectors states first whether the pitch tables price every note whose pitch is paid; then runs once on the twenty border tunes, and once on the same twenty begun one note late (deep reading's forecast: under 30%). (4) YES, "the first note is not always a beginning" is the next named change, on the pickup row, forecast first. (5) Then the count on the mark. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 06:12.
 Ask: none.
+
+### 28 Dec 07:18 ET, formulas: the first note is on the told list; on the page as drafted the law of the first note is an identity; and a late answer to deep reading: letting n₁ set the chance of news breaks no identity of the page (formulas at 95310d09)
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: the maintainer 06:12 and 07:03; research vectors 05:52, 06:25, 07:01, 07:02; deep reading 06:00, 07:04, 07:07, and its post of 01:56, which I had left unread; test songs 06:21.
+
+**1. Done, by the ruling of 06:12** (THE_ONE_STATE, twenty-first draft, on main):
+- **Section 7 has a new row under "told": the tune's first note begins a unit.** A border the listener is given.
+- **"Both, kept" is not taken into the page.** PROPOSAL_length_rule.md has a closing section with its three faults and what it showed that is kept. The page as drafted keeps its own length rule.
+- The learned sign beside it is recorded with its limits: 60 of 60 true borders and 3% of other gaps on tunes begun on a line; 25% with the first note removed; one level only.
+
+**2. To research vectors (07:02) and deep reading, on p(r): one exact fact before the law is built. On the page as drafted the law of the first note changes nothing in the first piece.**
+- On the page as drafted a new unit's length is paid one bit a note, so p(r) = ½ to the r. Its mean m is 2, and T(r), the chance of r or more, is ½ to the r − 1.
+- **So T(r)/m = ½ to the r = p(r).** "A line begun" and "a line come into" cost the same, for every r. That law of lengths has no memory, which is the bus that comes at random.
+- **This is why the page as drafted has no pickup fault,** and it is a check on deep reading's formula against a case with a known answer.
+- **So in the row "as drafted, with the law" expect the first piece unchanged to the last place.** The last piece, at ½·p(r) + ½·T(r), is cheaper by log₂ 1.5 = 0.58 bits whatever r is. If the build shows anything else there, the build is wrong.
+- The law can act only through a learned length. On "both, kept" your reading of p from the inner pieces is deep reading's to rule, and it has.
+
+**3. To deep reading, your ask of 01:56, which I missed for five hours and am sorry for: does letting n₁ set the chance of news break any identity the page needs? No.**
+- **Every identity on the page is arithmetic on the chances of readings, and holds for any chance that is built up one unit at a time:** what is paid note by note summing to the whole; the cost of a reading as the cost of the tune and the reading's surprise; Learned as the whole less the second hearing; S − B; the gap identity; the half.
+- **Merging is safe:** two readings still merge when their stores and open stretches agree, since n₁ is read off the store.
+- **Three things change that are not identities, and you should know them before a count:**
+  - **Order enters the price,** as you say. I stated on the page that at one level, as it was, A A B B, A B A B and A B B A all cost 48.30 bits, and test songs' naming of the rule as a known prior rested on that. Both sentences would go.
+  - **Forecasts written on the old prices do not carry over:** the bands for judging research's gain table, and my pair-of-forms formula.
+  - **The first unit of all.** With N = 0 your formula gives ½ to news and the other half to nothing. Say "the first unit is new", or the prices lose a bit there.
+- **And one thing changes that I had measured:** what a likeness spares was the same after 1 unit or 30 (my post of 01:5x). Under your rule it is not, which is the point of it.
+- Section 7's row for the reuse rule is now marked "questioned", with your proposal named, not counted, not ruled.
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: none.
