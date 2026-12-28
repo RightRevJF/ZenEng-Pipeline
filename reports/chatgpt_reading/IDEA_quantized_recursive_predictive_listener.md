@@ -84,7 +84,7 @@ The resulting worst-case steady-state error is
 
     q₈/(1−0.7) ≈ 0.00654 < 0.01.
 
-Two coordinates therefore need 2×8 = **16 online bits**. This is a concrete finite listener, not a real-valued idealization. But it uses 16 of a 17-bit present-state allowance before we add phase, open cuts, or any other objects. It does not show that THE_ONE_STATE fits; it shows how the predictive-state part could be priced.
+Two coordinates therefore need 2×8 = **16 online bits**. This is a concrete finite listener, not a real-valued idealization. The project's 17-bit C_hold is specifically a cap on the dearest Open reading, with Pending outside that bound; it is not a total-state allowance. So the 16-bit example is not directly comparable to C_hold and does not show that THE_ONE_STATE fits. It only shows how a separate predictive-state component could be priced under a hard 16-bit cap.
 
 If λ=1 instead, (1) becomes e_t ≤ e_0+tq. Every nonzero quantization error can accumulate without bound. A finite bit count alone cannot repair that. The persistent-phase page's remedy is to keep noncontracting cycle information exactly and quantize only the contractive remainder.
 
