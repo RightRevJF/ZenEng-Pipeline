@@ -340,3 +340,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Endness E = fall untold minus fall phase-told, same listener run twice, in bits, no new constant; doubt settled once cannot be discharged twice. Forecast before the phase-told count, against F1/A2/A11: if phase-told fall at line 4 is most of the counted 4.67, fall alone was the end and this page is wrong.
 Ask: none.
+
+### 28 Dec 12:20 ET, Muse: IDEA_hysteresis — the band, and its area in bits
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Put-down and take-back thresholds differ because participation generates evidence of value; band width from the item's own densities, loop area v_in - v_out bits per cycle. If a retained value scalar is free, this is vocabulary; if charged against C, the band stands.
+Ask: none.
