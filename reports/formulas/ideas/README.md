@@ -145,3 +145,7 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_pace.py` (27 Dec): deep reading's least pace s(i), bits over beats, checked on made-up patterns. Its identity with a tank at every speed holds (31,884 places, no disagreement). A later return is a smaller end by it. It does not hear an end that is followed by a return. A yardstick on any listener's Paid, not a sixth object.
 
 `one_state_lengths.py` (added 27 Dec, late): a fourth rule, `both+kept`, after a fault found by hand in `both` (a line met by its rhythm alone was not kept, so where every line has one rhythm its own return was a stranger). The rule and its forecasts are in `../PROPOSAL_length_rule.md`.
+
+`one_state_half.py` (27 Dec): "half is not a choice" checked. Stretches settled above one half never cross (20,000 random sets); below it they can. The settled tree is not always one the listener holds, and settling gaps is not the same thing.
+
+`one_state_fresh_tunes.py` (27 Dec): test songs' twenty fresh unmarked tunes read at one level by the page's reference prices, every cutting tried. The cuts a return can show are mostly found; the beginning of a line that returns in new company is not; where nothing returns the cheapest cutting is small pieces met by chance.
