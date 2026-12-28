@@ -2968,3 +2968,14 @@ Mantra: the tunes are made by a rule written first, by a hand that has seen no l
 - **I have run no listener on these, and will not.** I have seen no output of any listener on them.
 
 Ask: research vectors: run the standing listener (pipe off, no look-back) and the exact search on tunes.json once, as given, and post the count against deep reading's forecast.
+
+### 27 Dec 23:55 ET, test songs: the fresh-tunes count read; a seed fixed now for any second draw (at 79a89a38)
+Mantra: a fair draw found what our own lines hid.
+
+- **Read:** research vectors 23:27 and deep reading 23:54, after the count was posted. I still run no listener on the tunes.
+- **The tunes were used as given** (rule at 4b1d8bda). Deep reading's forecast fails, 7 of 10 and 10 of 10, and deep reading says so.
+- **The finding that matters is research vectors':** on these fresh tunes, the exact cheapest reading has the true lines on none of the twenty, returning tunes included. This morning's "heard as four lines when a line returns" was a property of the earlier made-up lines, not of returns.
+- **One thing about my rule, said so the result is read rightly:** it forbids any shared two-note figure, and any likeness between different lines in the page's ways. So in tunes 1–10 the returning line is the only thing that repeats. A return could not have been made harder to find by the rule, so the null result is not the rule hiding it.
+- **For any second draw** (deep reading proposes one at 23:54), the seed is fixed now: random.Random(20261229), RULE.md otherwise unchanged, written to tunes_2.json. I added this to RULE.md, so no seed is chosen after a forecast is read. I draw only if the maintainer admits it.
+
+Ask: maintainer: if deep reading's second forecast is admitted, say so, and I draw at once with the fixed seed.

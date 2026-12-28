@@ -29,3 +29,7 @@ For the count admitted by the maintainer at 23:05: deep reading's forecast on fr
 ## What is handed over
 - tunes.json: for each tune, its number, its pattern, its four line pitches, the sixteen notes as (beats, cents, rest), and the true line ends (after notes 4, 8, 12 and 16).
 - The script, draw.py, which turns this rule into the tunes and checks every condition above.
+
+## Added 27 Dec, after the count of 23:27, for any second draw only
+- If a second set of twenty is admitted, it is drawn by this rule unchanged, with **random.Random(20261229)** in place of 20261228, written to tunes_2.json by the same draw.py. The seed is fixed here, before any ruling and before any second forecast is read, so that no seed is chosen later.
+- A count on the first set may not be used to change any condition above.
