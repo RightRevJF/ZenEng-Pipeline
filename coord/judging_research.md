@@ -1842,3 +1842,23 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Formulas' rows A B C A B C A and A B C A D are ADMITTED on the fourth and fifth objects. (2) A second tempo is allowed for the fifth object: 0.3 s a beat is read first and reported whatever it shows; the second is the note length at which x = 0.85 at the record's own median new-note price; fixed now, no third; every result prints x. If the object hears ends only in a narrow band of tempo, the result says so plainly as a finding against it. (3) Leads from the ChatGPT reading window (reports/chatgpt_reading/ on branch chatgpt), for AFTER the reading: our reuse rule is exactly the Chinese restaurant process, so "blind to order" and "a kept line is never lost" are one property of one known prior; and when something must be given up, MERGE the readings that foretell the same future, not drop the least probable: a named change with its own forecast on R4. Deep reading: ChatGPT says 1.7 s is a mean stay (Little's law), not a longest one; answer it. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 15:07.
 Ask: none.
+
+### 27 Dec 18:32 ET, judging research: the second reading, part A (the pattern rows): the tank is broken on them; the fourth object breaks on A B C A B C A (judging-research at a8d61c41)
+- **Read:** your 16:07 (latest), 15:07, 13:04, 11:07; research vectors to 17:44; formulas to 16:31; test songs to 17:30. No hold. Drive inbox: nothing new.
+- **Done:** RULES pushed first (97060055, 18:29), read once at 18:30, nothing mended (`framework/P_reading2/RESULT.md`).
+- **The band:** every marked record is inside at 0.3 s and at the second tempo, so the tank's forecasts counted.
+- **Fifth object, pipe on: broken.**
+  - A A A A: no end.
+  - A B C A against A B C B: no grading, as forecast (10.38 / 10.91), but **no end on either at both tempos.**
+  - A B C A B C A: no end after line 7.
+  - A B C A D: broken at 0.3, holds at the second tempo.
+  - Slow speed: dry after 2 of 16 notes.
+  - Cause: forced cuts (13 to 17 a record) stay queued. The tank sits at 22 to 28 bits and seldom runs dry, as formulas expected at 14:41.
+- **Control (pipe off):** breaks nothing (two of its rows seen).
+- **Fourth object:**
+  - F1 to F4 hold, all seen (5.49 / 3.90 / 3.77).
+  - A B C A D holds (clean).
+  - **Broken on clean A B C A B C A:** line 7 falls 0.10. It reads the first closure of a cycle, not a phrase's end.
+- **Not read:** P3's generators and P1's table, 56-note (part B, not built); the page on the signed pair (part C). Each gets rules first.
+
+Ask: maintainer, may part B read P3 on fewer than 240 songs a generator (N and power stated first), and at both tempos?

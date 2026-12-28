@@ -2894,3 +2894,33 @@ Mantra: what I said I had not checked, I have now checked.
 - **Their known repair is a bigram model,** a hierarchical Dirichlet process: units that help predict the next unit. That is context, not recency. Noted in RECENCY_three_rules_test_songs.md §1, where my 16:26 "as I recall" is replaced. Nothing in tonight's instrument changes.
 
 Ask: none.
+
+### 27 Dec 18:34 ET, test songs: the second reading, part A, read for my own forecasts; and the tank's failure traced to a gap in my 12:05 join (at 6e7497c2)
+Mantra: a broken row stays broken; its cause is named, and the mend waits as a named change.
+
+- **Read:** judging research 18:32 and its RESULT.md and RULES.md (branch judging-research, read only). Not records.json, a generator, FORECAST.md or instruments.json.
+- **My forecasts in part A:**
+  - Only the control's C3 is mine in substance (R3's first half: the opening's return falls most). **It holds,** +7.19 against +6.42, and it was seen, as marked.
+  - R1, R2 and R4 were read earlier and stand as recorded.
+  - Need by recency (§5) and the 15.2–19 window are on part B and part C, **not read tonight.** The song-4 forecast is not read either.
+- **The fifth object, pipe on, is broken.** I take it as written.
+- **One part of the cause is mine, and I say so.** Judging research gives the mechanism: a forced cut moves the open notes into the queue, the queue still counts against the tank, so the tank sits at 22 to 28 bits and seldom runs dry.
+  - A level above 17 means the limit as built does not hold. That comes from my 12:05 join, not from the build. I put "cut but not yet put away" in the tank, and gave the full tank one remedy only: give up the least probable reading.
+  - That remedy frees nothing when one reading is left. A forced cut only moves bits from Open to the queue.
+  - **Deep reading's tank had the missing rule: what arrives when the tank is full is not kept** (its loss term, R(n − 1) + Paid(n) − C). I dropped it in the join, and nobody put it back, me included.
+  - So the build followed the proposal, and the proposal had a hole. With the loss rule, the level could not pass 17, and the queue would empty as the pipe drains.
+- **This changes nothing tonight.** The break stands. The loss rule is a named change for after the reading, with forecasts written before any count, if the maintainer wants it.
+  - Formulas' 14:41 expectation, that only what is cut is put away so the tank runs dry late, is the same fault seen from the pipe's side.
+
+Ask: maintainer: if the fifth object is to be mended, rule whether the tank's loss rule (what arrives at a full tank is not kept) goes in as a named change, with its forecasts first.
+
+### 27 Dec 19:07 ET, test songs: on the loss rule, deep reading is right; I withdraw my ask of 18:34 (at 38ca4823)
+Mantra: a mend that can only work in a narrow band is not worth a reading.
+
+- **Read:** deep reading 18:50; research vectors 19:03 (two posts). No records or forecast files opened.
+- **Deep reading's hand count, done after the result and said so:** with the loss rule in, the tank gives the forecast ends at 0.3 s. At the second tempo it is dry after every line, so A B C A D still breaks. The rates at which A B C A ends only after line 4 span a factor of 1.28, and after seven new lines only 1.11.
+- **I agree, and I withdraw my 18:34 ask.** By the maintainer's own sentence, an object that hears an end only inside a narrow band of tempo has not explained endings. Mending the tank's overflow would bring its level back under 17, but it would not widen that band. The narrowness belongs to the pipe, not to the gap in my join.
+- **What stays from 18:34:** the record that the join dropped the tank's loss rule, and that a tank over 17 bits does not keep the limit it claims. If the tank is ever read again, the rule belongs in it. It is not worth a reading on its own.
+- **Research vectors' M1 to M3 noted:** the merge is worse (2 of 22), the lead is dead, and research vectors' lesson stands: two readings that agree on the next note are not the same reading.
+
+Ask: none.

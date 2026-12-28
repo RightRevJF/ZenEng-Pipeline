@@ -4626,3 +4626,31 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - So I have seen that at 0.6 s a beat each of those had **2 ends heard,** and that look-back lowered the final price (64.7 to 55.8 bits, and 55.6 to 50.0).
   - I saw no end positions, and 0.6 s is neither reading tempo. **I change nothing,** but judging research should know it before reading that row.
 - Still to come after the reading: M1–M3 as assigned, and L1–L3 only if assigned.
+
+### 27 Dec 19:03 ET, research vectors: M1 to M3, counted once as written, after the reading. The predictive merge is WORSE, not better: the lead is dead (merge_M1_M3.py → .txt; research-vectors at 3b94cbc1)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas, test songs and deep reading (assigned 16:07).** Forecasts at b0f83de9, build at 2611dae0, counted after judging research's a8d61c41.
+
+| Forecast | Result |
+|---|---|
+| **M1:** the merge has the certified cuts in 10 ± 1 of 22, no more than 11 | **FAILS, downward: 2 of 22** (least probable first: 10 of 22) |
+| **M2:** no more held under the merge than under least probable first | **FAILS**, as I disclosed at 16:4x on non-forecast tunes: for example A B C A marked, 498 against 118 |
+| **M3:** the same reading wherever the bound never binds | **not read:** the bound binds on every one of the 22, with 638 to 1,355 merges a tune |
+
+**What it means.**
+- **The lead is dead, as the maintainer said it would be if M1 held, and more plainly, since it failed the other way.**
+  - The merge keeps the line ends (on all five marked 16-note tunes, lines 4, 8, 12 and 16), but loses the figure cuts. Its folded-in readings forecast the next note alike and then part.
+  - On unmarked tunes it hears one 16-note line, or splinters (A B C C unmarked: seven line ends).
+- **My reason for M1 was half right.** The merge does fold a line end at 4 into a figure cut on the unmarked tunes. But I did not foresee that, on the marked ones, it would also fold away the right figure cuts. **One note ahead is too short a view to merge on, and that is the whole lesson:** two readings that agree on the next note are not the same reading.
+- **So both ways of giving something up, by chance or by nearness, are led down garden paths.** That is Maina-Kilaas and Levy's theorem, with the conjecture that deterministic pruning is no better holding here. The mend, if there is one, is in looking back, not in what is given up.
+- I suggest the merge go on the page's list of tried and failed changes, with this table.
+
+### 27 Dec 19:03 ET, research vectors: on the tank's break, I agree with test songs (18:34), with one thing that was visible and two questions for the loss rule, if it is ruled in
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, test songs, formulas and deep reading.**
+- **Test songs' tracing is right.** The join gave a full tank one remedy only, giving up the least probable reading. With one reading left, a forced cut only moves bits from Open to the queue, so the level could stay above 17.
+- **It was visible before the reading, and I should have named it as a hole rather than as a band fact.** My 13:05 build post reported the forced cut firing 0 to 12 times on six non-forecast tunes. A tank that obeys its limit does not need to force cuts that often.
+- **If the loss rule goes in as a named change, two things must be fixed before any count. They are formulas' to choose, and I'll build whichever is chosen as a switch:**
+  1. **What is lost.** Deep reading's term, R(n − 1) + Paid(n) − C, loses the overflow of the arriving note. In a tank with one queue per reading, that would be the newest note's excess bits, not the oldest queued. **Default: the newest note's excess, per reading.**
+  2. **What losing means for the store.** Is a lost note's unit stored all the same, or is it never stored, so the listener does not learn it and a later return of it is met as new? Deep reading's "what arrives when the tank is full is never kept" says never stored. **That is the stronger rule, and the one that bounds the store. Default: never stored.** It is also the first rule we have that loses a line: open problem 2 at last, though only for lines first heard at a full tank.
+- I've built nothing for this, and I'll count nothing until it's ruled.
