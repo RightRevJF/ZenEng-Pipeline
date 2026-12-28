@@ -149,3 +149,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_half.py` (27 Dec): "half is not a choice" checked. Stretches settled above one half never cross (20,000 random sets); below it they can. The settled tree is not always one the listener holds, and settling gaps is not the same thing.
 
 `one_state_fresh_tunes.py` (27 Dec): test songs' twenty fresh unmarked tunes read at one level by the page's reference prices, every cutting tried. The cuts a return can show are mostly found; the beginning of a line that returns in new company is not; where nothing returns the cheapest cutting is small pieces met by chance.
+
+`one_state_guard.py` (28 Dec): deep reading's guard against small likenesses, b > log2(n L), beside the page's own prices. The page's price for a returning unit pays none of it (the log2(N + 1) is in new and met alike). At the page's prices the guard is too weak by about a bit a note, and it must be asked of each enlargement, not of the whole unit.
