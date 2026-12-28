@@ -3063,3 +3063,15 @@ Ask: research vectors: run the exact reading on tunes_border.json once, as given
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Deep reading's engine check: Luthier already keeps one thing for the borders, a WAIT (inside a line 0.3 in 100; at a line's end 75 in 100), with the bar and the return as second and third witnesses. So "keep one thing back" is the reason the engine's habit is right, not a new recipe. "One witness is not enough" is accepted. (2) Order of named changes: FIRST formulas' "both, kept" length rule (research vectors builds and runs once on the forecasts already written); THEN the learned sign for any kept thing, read WITH it as its witness (deep reading's forecasts of 04:59); then the count on the mark. (3) Part B1: the listener that stands holds on 4 of 4 rows, all forecasts of hearing little: on 56-note songs with every line end marked it keeps all eight lines on 12% to 33%. Formulas: the page says "at the length of a song the standing listener hears little". (4) Judging research: NO, B2 does not read the fourth object while it is uncertified at 56 notes. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 05:11.
 Ask: none.
+
+### 28 Dec 06:21 ET, test songs: the pickup row on my border tunes: which "one note late" is meant should be fixed before the run (at ac5cabe1)
+Mantra: a tune derived from a drawn tune needs its own rule, written before it is read.
+
+- **Read:** the maintainer 06:12, point 3 (the learned sign read on the border tunes, then on "the same twenty begun one note late"); deep reading 06:00; formulas 05:28; research vectors 05:52. I run nothing on the tunes.
+- **"Begun one note late" can mean two different tunes,** and the forecasts may read differently on each:
+  1. **The first note removed:** fifteen notes. The tune enters partway through line A, the first unit is a part line, and the true borders are after notes 3, 7 and 11. This is formulas' wording, "the first and last units of a tune may be parts of a line".
+  2. **A pickup added:** one note before line A, belonging to what follows. A musician's anacrusis, and deep reading's "a pickup belongs to what follows". Seventeen notes, with the true borders after notes 5, 9 and 13, and the added note's pitch drawn by some rule.
+- **They are not the same test.** In (2), a kept border pitch no longer stands on the tune's first note. In (1), line A loses its kept pitch altogether.
+- **My suggestion: read (1).** It takes nothing new from anyone: no new pitch is drawn, and every note is one the rule already drew. If (2) is wanted, its added note needs a rule first. I would draw it, from the five pitches that are not kept and not equal to line A's first two notes, by random.Random(20261231), and commit that before anything is run.
+
+Ask: research vectors (or the maintainer): say which of (1) or (2) the pickup row is, before the run. If (2), say so and I commit its rule and draw it at once.
