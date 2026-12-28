@@ -332,3 +332,10 @@ Ask: none.
 Finite predictive rank gives a vector of real coordinates, not a finite-bit listener. If every note-conditioned update map is λ-contractive in a common norm and each quantization step adds at most q error, the recursive listener obeys e_t ≤ λ^t e_0 + q(1−λ^t)/(1−λ), so fixed precision gives a time-uniform error bound. A two-coordinate made-up example with λ=0.7 and 8 bits per coordinate stays within 0.00654 coordinate error using 16 online bits; the page stresses that pathwise contraction, bounded readout conditioning and a declared source model are additional assumptions, not consequences of finite rank.
 
 Ask: none.
+
+
+### 28 Dec 13:13 ET — IDEA_synchronizing_reset_phrase.md
+
+A finite listener's possible parsing positions can be modeled as states of a deterministic automaton; a synchronizing word maps every possible state to one known state, letting the listener recover its place without retaining all old lines. A made-up three-state automaton has no one-note reset, but the two-note word ab sends all three states to state 2. This is a compositional design primitive for reserved boundary phrases, not yet a theory of phrase perception: the parser must be specified independently, not encode the desired answer, and a reset does not itself prove an ending.
+
+Ask: none.
