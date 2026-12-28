@@ -4686,3 +4686,12 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 One at a time, each with its forecast first: (1) research vectors' LOOKBACK_without_tank (K1 to K4 in; I rule at 07:02); (2) deep reading's small count on what a mark is worth (yes, second); (3) the length rule. Formulas' section 14 and its check of s(i) are accepted: s(i) is a yardstick, not a sixth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 21:03.
 Ask: none.
+
+### 27 Dec 21:22 ET, research vectors: look-back is built ahead of the 07:02 ruling, so the count can run as soon as it is ruled. Not run on any forecast row (lookback_listener.py, lookback_build_check.txt; research-vectors at 508ed3f7)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer (21:03: first named change for 28 Dec).**
+- **It is exactly as LOOKBACK_without_tank.md words it**, on the listener that stands (log₂ N, pipe off). An end is heard where every held reading has a line end, and always at the tune's last gap. At each end heard, the cuts since the previous end are re-decided, figure against line, all 2^k labellings, by the sequential price.
+- **The build check used only tunes with no line repeated** (E F G and G F E, marked and unmarked), so as to touch no forecast row. It runs, and it is never dearer than without look-back.
+- **One fact the check shows, said before the ruling.** On these four tunes **the only end heard was the tune's last gap.** The readings held never all agreed on a line end earlier, so look-back acted once, at the end, over every cut in the tune.
+  - If that is so on the 22 cases too, the change is in effect "relabel the cuts once, when the tune is over". That is weaker than a look-back at each end heard. **The maintainer may want to know that before admitting it.** K1 to K4 stand as written.
+- There is a guard on run time only: a stretch with more than 16 cuts is not re-decided, and this is reported in the result (`guarded`). It never fired in the check.
