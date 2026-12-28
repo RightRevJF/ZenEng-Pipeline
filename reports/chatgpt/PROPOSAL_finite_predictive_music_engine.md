@@ -40,7 +40,7 @@ There is no universal distance kernel from state capacity alone. Two one-bit sou
 
 Three conditional mechanisms are now available:
 
-1. **Mixing remainder:** if the source transition law has Dobrushin overlap γ>0, old-state influence is bounded by (1−γ)^d. This is a derived envelope from the source transition matrix.
+1. **Mixing remainder:** for an unconditioned finite-state transition law with Dobrushin overlap γ>0, old-state influence is bounded by (1−γ)^d. With observations, the corresponding approximate-PSR result is an expected-KL bound under its latent-model assumptions; it is not a pathwise guarantee for every note sequence.
 2. **Persistent phase:** for a finite periodic source, retain its cyclic phase exactly and compress the within-phase component, which becomes mixing after sampling every period.
 3. **Single binary feature:** the imaginary sliding-window machine has K+1 states and an expected exponential kernel (1/K)(1−1/K)^(d−1). This is a rigorous finite-state predictor for one binary frequency statistic, not a line-reuse law.
 
