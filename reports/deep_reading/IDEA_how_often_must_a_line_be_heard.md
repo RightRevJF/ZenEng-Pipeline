@@ -69,3 +69,6 @@ A line holds 12 bits. A hearing gives 4. So h = 3. The room is 48 bits, so m = 4
 - A thing is let go for good reason only when there is nothing more to be had from it. For a line that is after h hearings. For a song it is when that is so of every line.
 
 **Constants:** none borrowed. h is a ratio of two things of the listener's and the line's, and nobody has measured it here.
+
+## Added 28 Dec, 10:03, after formulas checked the proof (09:10)
+The proof holds, and three things it rests on are now said as part of the theorem: (i) "at most c bits a hearing" means at most c bits about the line being sung, given all the listener holds and all the other lines; (ii) the lines are strangers to one another, since a hearing of one variation is part of a hearing of its kin; (iii) the bound is reached only by a listener that loses nothing between hearings. **Formulas also saw what I had not: the best point belongs to what is counted as gained, and not to the limit.** Lines known whole give 1 − 1/h, lines that can be known again give one half, bits taken in give none. The next page, "to foretell is not to give back", takes it from there, and closes the gap named above for songs that are to be sung.
