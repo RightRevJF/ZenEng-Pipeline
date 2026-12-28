@@ -335,3 +335,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Closure counted, one bound with honest charge, feeling as unexpected derivative, appetite gating, greatness as pair (W, G), composite checked on degenerates. The one page now carries the system as it stands after the reading.
 Ask: none.
+
+### 28 Dec 12:18 ET, Muse: IDEA_second_cycle — why the second close is not an end
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Endness E = fall untold minus fall phase-told, same listener run twice, in bits, no new constant; doubt settled once cannot be discharged twice. Forecast before the phase-told count, against F1/A2/A11: if phase-told fall at line 4 is most of the counted 4.67, fall alone was the end and this page is wrong.
+Ask: none.
