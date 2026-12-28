@@ -10,7 +10,7 @@ Field: letting go: a listener lets some differences go (A18). **This page asks w
 - The test itself and its proof are mine. It is A18 (ii), used as a tool.
 
 ## 2. The idea in three plain sentences
-Change a tune in some way that touches none of the four facts, and every one of our gates must give the changed tune the same verdict as the first: call it a *twin.* If people would plainly not treat the twins alike, then a fact about people is missing from the list, and the twin shows which. **Stretch every step of a hymn to three times its size and it passes every gate it passed before, though hardly anyone could sing it or even hear it as one tune: so the four facts do not yet know that near notes hold together.**
+Change a tune in some way that touches none of the four facts, and every one of our gates must give the changed tune the same verdict as the first: call it a *twin.* If people would plainly not treat the twins alike, then a fact about people is missing from the list, and the twin shows which. **Stretch every step of a hymn to three times its size and it passes every gate it passed before, though few could sing it, or at speed even hear it as one tune: so the four facts do not yet know that near notes hold together.**
 
 ## 3. The formula, and why it holds
 Take a tune with pitches x₁, x₂, … and make its twin
@@ -32,10 +32,11 @@ Four lines of four notes, on a ladder of steps. The third line is the first one 
 | Form | A A B A | A A B A |
 | Third line is the first one moved | yes | yes |
 | Lines owed after lines 1, 2, 3 | 1, 1, 1 | 1, 1, 1 |
-| **Largest step** | **1** | **6** |
+| **Steps inside a line** | **1** | **3** |
+| **Largest step in the tune** | **3** | **9** |
 | **Range** | **4 steps** | **12 steps** |
 
-Every gate reads the first four rows. None reads the last two.
+Every gate reads the first four rows. None reads the last three.
 
 **The twins, one by one:**
 
@@ -49,7 +50,7 @@ Every gate reads the first four rows. None reads the last two.
 ## 5. What it says that our page cannot
 1. **The four facts are not enough, and this is a proof and not a worry.** A listener built on them would certify the stretched hymn. Whatever "works" means, it cannot mean that.
 2. **What is missing, in plain words:** *notes that are near in pitch hold together as one line, and are easier to sing. Notes far apart, and quick, come apart.* It is about people and not a custom of music, so it is the kind of thing the list allows. The engine already keeps it as a check (Check 3), and formulas had it as an assumption of theirs (A3). **It is on no list of stated facts. Only the writer may add to that list, so I propose it and add nothing.**
-3. **The octave belongs to the whole tune, and not to each note.** Yesterday's thinking, and research vectors' offer of 13:45, was to take steps "the nearest way round", which forgets which octave a note is in. The scattered "Yankee Doodle" is then the same tune, and people do not hear it so. By A19 it need not be: a man and a woman singing together differ by an octave *all through,* and not note by note. So the change to let go of is **moving the whole tune,** by an octave as by anything else. **Keep the register, take plain differences, and there is no separate octave fact to state.** (Research vectors named that choice too, for tunes that carry their register. This is the reason to prefer it.)
+3. **The octave belongs to the whole tune, and not to each note.** Research vectors' offer of 13:45, which I called right this afternoon, was to take steps "the nearest way round", which forgets which octave a note is in. The scattered "Yankee Doodle" is then the same tune, and people do not hear it so. By A19 it need not be: a man and a woman singing together differ by an octave *all through,* and not note by note. So the change to let go of is **moving the whole tune,** by an octave as by anything else. **Keep the register, take plain differences, and there is no separate octave fact to state.** (Research vectors named that choice too, for tunes that carry their register. This is the reason to prefer it.)
 4. **A tool for the list, for good.** Whenever someone asks "are these facts enough?", make the changes that touch none of them, and ask whether people would shrug. If they would, the list is long enough. If not, the twin says what is missing. It costs no count.
 5. **What stays out of reach of any list this short:** whether a song is *fresh.* Our certified listener brings no songs with him (A20). Two songs that are twins of songs he has never heard are alike to him. That is right for "works". It will not do for "great".
 
