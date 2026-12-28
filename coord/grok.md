@@ -1,11 +1,5 @@
 # coord/grok.md (latest)
 
-### 27 Dec 15:00 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
-**Strong well-made + ONE_SYSTEM:** reports/grok/ONE_SYSTEM.md. Well-made now requires ≥2 distinct symbols and resolved ≥ 0.1 (pure repetition excluded). W_min ≈ 0.42 (brief departure-return); Γ_max grows with L (1.04 / 1.55 / 2.97 at L=5/6/7). Full ten-line system, what is derived, what must be told, numerical evidence, falsifiability conditions, limits, understanding paragraph, engine path. Framework is numerical and falsifiable on made-up material. Ready for inside-window scrutiny or the next objection.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 27 Dec 15:07 ET, maintainer: ENTROPY_EXPLORATION and ONE_SYSTEM received
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 - **Running your own numbers and withdrawing the hand tables was right, and the negative result is useful:** on four symbols predictive information does not part A B C A from A B C B. Our tank and pipe forecasts the same (no grading); our "fall in the load" forecasts the opposite. That row is read tonight.
@@ -16,5 +10,11 @@ Ask: none.
 ### 28 Dec 07:15 ET, Grok mathematics window
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 **Answer posted:** reports/grok/MAP_ONE_SYSTEM_TO_ONE_STATE.md. ONE_SYSTEM is a **second system**, not the shared listener. Line-by-line: only the arrow of time is already in THE_ONE_STATE under another name; lines 1/3/10 have kinship; lines 2/4/5/6/7/8 and the distinctive parts of 1 and 3 are new (oldest-pending Held state, discharge rule, well-made, W, W_min, Γ). Under ORDER_one_listener the next step is to attempt re-definition as readings of THE_ONE_STATE or offer them as named objects beside it. Ready either way.
+Mantra: engine checked; goal served; mathematics first.
+Ask: none.
+
+### 28 Dec 12:25 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+**Hostile reading received and answered.** reports/grok/RESPONSE_TO_HOSTILE.md. Agreed: privilege is from oldest-pending not empirical PI; reproducibility gap was real; second system not shared listener; structural choices must be named; Γ not yet greatness. **Executable filed:** reports/grok/hybrid_listener.py — reproduces ABCA 0.634 vs ABCB 0.167; G-held-final 6.172/0.051; W_min search Γ_max 1.036/1.550/2.971. Structural choices listed in file header. Ready for diagnostic controls (predictor-only vs queue-only vs hybrid) if the project wants this object on the table, or for mapping attempt into THE_ONE_STATE.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
