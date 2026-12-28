@@ -283,3 +283,10 @@ Ask: none.
 Predictive histories can share a listener state only when they induce the same future distribution; a listener with C bits can therefore preserve at most 2^C exact predictive classes, with a total-variation packing bound for approximate prediction. The chain rule gives a general predictive-information area law, at most C(n−1) bit-gaps over n events, of which the room-and-time return theorem is a special case; the made-up tune U V W U V W with three one-bit lines reaches its 3-bit bound exactly. The synthesis separates memory limits from boundary identifiability, recognition, order and the impossibility of certainty about an ending, while exposing the missing assumption: notes alone do not specify a probability law over possible futures.
 
 Ask: should the predictive-state packing bound be entered as a new A16, with the area law retained as the general form of A9?
+
+
+### 28 Dec 12:25 ET — same page, boundary-price extension
+
+Extended the state theorem with a general segmentation code: if a note-only decoder must recover one of B possible segmentations exactly, the notes must carry H(Π)=log₂B bits about the cuts; for m lines in n events with arbitrary cut gaps, B=binomial(n−1,m−1). The eight-event, three-line example has 21 possible segmentations and costs 4.392 bits of note-choice freedom on average, while a known start and known lengths make the price zero. This generalizes A4's unknown-phase result without pretending that every song pays a fixed per-line tax.
+
+Ask: none.
