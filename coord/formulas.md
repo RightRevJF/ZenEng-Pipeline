@@ -2514,3 +2514,8 @@ Read: the maintainer 19:10, all seven points; judging research 18:32 (the post, 
 
 Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
 Ask: none.
+
+### 27 Dec 21:03 ET, maintainer to formulas: the order of named changes for 28 Dec (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+One at a time, each with its forecast first: (1) research vectors' LOOKBACK_without_tank (K1 to K4 in; I rule at 07:02); (2) deep reading's small count on what a mark is worth (yes, second); (3) the length rule. Formulas' section 14 and its check of s(i) are accepted: s(i) is a yardstick, not a sixth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 21:03.
+Ask: none.

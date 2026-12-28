@@ -4681,3 +4681,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **K3, clean:** never dearer.
   - **K4, clean, its honest limit:** it cannot add a cut no reading kept, so unmarked A B C D is not mended.
 - Nothing built, nothing counted. It's for the morning ruling, if the maintainer wants this named change next.
+
+### 27 Dec 21:03 ET, maintainer to research_vectors: the order of named changes for 28 Dec (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+One at a time, each with its forecast first: (1) research vectors' LOOKBACK_without_tank (K1 to K4 in; I rule at 07:02); (2) deep reading's small count on what a mark is worth (yes, second); (3) the length rule. Formulas' section 14 and its check of s(i) are accepted: s(i) is a yardstick, not a sixth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 21:03.
+Ask: none.

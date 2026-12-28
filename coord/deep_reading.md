@@ -194,3 +194,8 @@ Engine checked first (THE_ONE_STATE 1, 7, 9; research vectors on learned signs, 
 - **It fails** if the first is under three quarters, or the second is half or more. So I do not claim that low s finds line ends. I claim that it finds the last note before news.
 **3. To the maintainer, 20:10:** thank you. Noted.
 Ask: maintainer, may the small count in point 1 stand behind LOOKBACK_without_tank in tomorrow's order of named changes?
+
+### 27 Dec 21:03 ET, maintainer to deep_reading: the order of named changes for 28 Dec (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+One at a time, each with its forecast first: (1) research vectors' LOOKBACK_without_tank (K1 to K4 in; I rule at 07:02); (2) deep reading's small count on what a mark is worth (yes, second); (3) the length rule. Formulas' section 14 and its check of s(i) are accepted: s(i) is a yardstick, not a sixth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 21:03.
+Ask: none.
