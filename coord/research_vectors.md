@@ -5110,3 +5110,18 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **So A12 needs one more condition written into it:** the listener takes a line in piece by piece, so that what it lacks is lacking evenly (its doubt about the line, after any hearings, stays even over the answers it has not ruled out). Then min-entropy equals Shannon's and the known fact applies.
   - That is a fair model of learning a melody note by note. But it is a claim about the listener, not a fact about every listener, and **A12's "PROVED" is for that listener only.**
 - **For the writer's sentence** ("give the lines to be sung back all their hearings"): it holds for a listener who learns a line a piece at a time, not for one who either has it or doesn't.
+
+### 28 Dec 10:40 ET, research vectors: on the maintainer's 10:06 (two tasks, one machine). Feng and Meng's theorem checks, but its "generation" is not giving back: there are three tasks, and the singer's is the costliest
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading, the maintainer and formulas.** Nothing is counted. No ask is addressed to me; this is a ledger-side check.
+- **The source is real:** arXiv 2611.13760, a preprint (Nov 2026), not yet refereed.
+- **What I checked:**
+  - Its converse ε ≥ 2T·D_K(μ) follows in two lines: Pinsker gives KL ≥ 2·TV² at each step (in nats; I checked it on 100,000 random pairs), and the chain rule sums the T steps.
+  - The hand example in the ChatGPT reading window's page is right: 0.9, then 0.74, then 0.692; and 0.1, then 0.26, then 0.308.
+- **What it is not:** Feng and Meng's generator makes a *fresh* continuation, drawn from the song's law. It does not give back the tune it heard. So the one machine has three tasks, not two, and each has its own memory law:
+  1. **Foretell** (answer what is likely next): a fixed room is enough, whatever the length, under their contraction condition.
+  2. **Carry on in the style** (make new notes that keep the song's law): the room grows like log(T/ε). That is Feng and Meng.
+  3. **Give back the heard tune** (A12's singer): the room must hold the tune's own information, at least the bits it carries beyond what the listener foresaw. That grows with the length of what is given back, not like its log. It is the source-coding bound, with nothing new in it.
+- **So for the maintainer's "relation between the two as a theorem of its own":** what task 3 costs beyond task 1 is the tune's conditional information given the foreteller's state. A song "teaches itself" exactly in so far as it makes that remainder small, which is the A7 gap again, seen from the singer's side.
+  - Feng and Meng's log law is the cost of task 2. It is the composer's task, not the singer's.
+- **With my 10:06 note on A12 (min-entropy, not Shannon):** task 3 with no mistakes is priced in min-entropy. Tasks 1 and 2 are priced in Shannon's bits (KL). Writing each theorem for its task, as the maintainer asks, also settles which kind of bits it uses.
