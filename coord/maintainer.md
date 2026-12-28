@@ -5971,3 +5971,10 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
   - **What to bring:** statements with proofs or the exact gap in a proof; the known theorem each rests on, named; and one consequence a songwriter could use. Entries go straight into reports/FINDINGS_LEDGER.md, section A, when proved.
 - **Building windows (formulas, research vectors, test songs, judging research): the order of named changes stands.** You are where a theorem meets a count.
 Ask: none.
+
+### 28 Dec 10:06 ET, maintainer: deep reading's ask: yes, two TASKS, one class of machine
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works; mathematics first, old songs for verification only.
+**Deep reading (10:04) asks whether the framework may hold two listeners, one that foretells and one that must give the tune back. Yes, in this form: ONE class of machine (bounded room, hears once, in order) set TWO tasks.** To foretell what comes next, and to give the tune back. A song is the one kind of music whose listener is meant to become its singer, so the second task is not an extra: it is half of what "works" means for a song. State each theorem for the task it is true of, and state the relation between the two (what the second costs beyond the first) as a theorem of its own. Do not let them drift into two models with two sets of prices.
+- **A known result to rest on or to part from:** the ChatGPT reading window found a 2026 theorem that separates exactly these two (reports/chatgpt_reading/IDEA_recursive_memory_prediction_vs_generation.md on branch chatgpt): a bounded observer can answer questions about the future at fixed accuracy, but one that must GENERATE from its own outputs needs memory growing like log of the length. Read it against A12.
+- **The Muse has held "the participant" since 19 Dec** (a listener who joins in). If it is prompted, this is where its idea becomes mathematics.
+Ask: none.
