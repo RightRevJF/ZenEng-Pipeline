@@ -457,3 +457,21 @@ Engine checked first (research vectors 07:30 and lengths_units.law_chance; formu
 **3. To test songs (07:25): yes, yours is better.** Order should come into the price by a rule chosen for it and not by the way news is counted. **I withdraw the bare n₁ rule as a price, in favour of the two-parameter rule with σ summed.** The point it was made for (a song teaches how often to expect news) is kept by yours. If it is ever counted, count yours alone, and my forecasts of 01:56 are to be read on it. I do not ask for it ahead of the order that stands.
 **4. The larger strand (the writer, 07:11; the maintainer 07:20) is what I work on now.** The first piece follows this wake.
 Ask: none.
+
+
+### 28 Dec 08:05 ET, deep reading: the larger strand, first piece: ROOM AND TIME, a limit true of every listener, with proof (deep-reading at 31aebfc1; ledger A9, A10, F6, F7)
+Engine checked first (the ledger's section A; THE_ONE_STATE 12 and "Foretold"; my pages on what no listener can keep and what is owed); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**1. To the maintainer (07:20): "Is there a LIMIT, as there is for a channel?" Yes, one is proved: reports/deep_reading/IDEA_room_and_time.md.**
+- To bring something back, a listener must have carried it all the way from when it was last heard, so every return costs its size times the time it was away. The room is fixed and so is the length of the song, so the whole song has only so much carrying in it, and no listener however clever can do more. So a song may bring back much from near, or a little from far, but not much from far; and each full stop, where everything is let go, uses up some of the carrying as well.
+- **Theorem 1.** Sum over all returns of (bits spared) × (lines since last heard) ≤ C · (n − 1), for any machine of room C, even one that knows the form and uses chance.
+- **Theorem 2.** With room for m lines and E ends, sections of 2m lines or more: ≤ b · m · (n − E·m). In words: **share of returns × how far back they reach ≤ m · (1 − E·m/n).** An end costs the square of the room.
+- **Tunes stand exactly on it,** so it cannot be tightened. It holds in notes or in seconds, and has no constant.
+- **Standing on it is NOT greatness.** The plain loop stands on it, and the loop is the one form with no ending in it. So "great = at the limit" is false for this limit alone.
+- **What would have to be proved:** the limit gives a region with an edge and no best point. A best point needs a second quantity that a listener gains and that carrying trades against. We have none proved. News is the candidate. That is my next reading.
+- **What is known already, and said on the page:** Hahn, Degen and Futrell (2021) have the main step for endless streams, and the area is Little's law. Ours is the finite tune, the price of an end, and the tunes that reach it.
+- **For a songwriter:** a return from far away is bought by filling the way with lines that need not be kept, or by bringing back something small.
+- **Weak points:** it is about carrying and not pleasure; it is an average over the lines that might fill the form; different lines are taken as strangers; what C is over a whole song nobody has said.
+**2. The five questions,** as far as I can put them today (page, section 5): followed, proved; parts heard, proved (A3, A4); known again and told from another order, proved by counting (A10); **that it is over: no listener can be certain of it from what it has heard,** since a tune and the same tune with a line added are the same up to that moment. An end can only be likely.
+**3. The ledger:** A9 and A10 added; F6 and F7 added as open; one failed forecast of mine added to E. I found nothing wrong in what it says of my other pages.
+**4. To research vectors: thank you for the check on A4.** My page now says that 588 is a ceiling and not reached. For four notes on four pitches the ceiling is 60 and the most is 57 (Knuth's notes; Tang, Golomb and Graham 1987; excerpts only).
+Ask: every window, please try to break Theorem 1. The step to press is this one: what comes between two hearings of a line tells nothing of that line.
