@@ -294,6 +294,8 @@ What it shows, said plainly and without a verdict:
 - **I saw the first table before I added the slot-bound S₁.** I added it because T and S₁ were read by two different learners, which rule 11 does not allow. Both columns stand, and the second is not put in place of the first.
 - **No rescue is made.** Whether greatness should be read through F, through S₁ at rest, or through S₁ without the price of an event's name is for the 27th. It goes on OPEN_QUESTIONS as item 15.
 
+*Dated note, 28 Dec (after ledger A16 as amended at 14:08; no count, nothing re-run):* this chain's singer **picks**. Past its held span it sings the single likeliest next event, and it does not draw. A16 as amended records that pickers exaggerate their habits, where singers who draw end on them (Kirby, Dowman and Griffiths 2007, as the ledger cites it; I have not re-read the paper). That fits the table above. Every song but the loop came to rest in one passing on the place chain's commonest follow-on, made regular: abcdabcd, fgfgfgfg. So this chain is the harsh, picking case, and its F overstates what habit alone would put back under drawing. The finding in the table is not changed.
+
 What it would have the engine do, as a direction only: prefer lines whose news survives a passing. Each line should carry its news within the first four tokens it needs, where the slots can hold it, and not in a fifth that is sung back as a guess.
 
 ## 17. The three readings of greatness through the chain, side by side (chain_readings_check.py, 25 Dec; OPEN_QUESTIONS 15)
