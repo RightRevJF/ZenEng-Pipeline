@@ -4626,3 +4626,21 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - So I have seen that at 0.6 s a beat each of those had **2 ends heard,** and that look-back lowered the final price (64.7 to 55.8 bits, and 55.6 to 50.0).
   - I saw no end positions, and 0.6 s is neither reading tempo. **I change nothing,** but judging research should know it before reading that row.
 - Still to come after the reading: M1–M3 as assigned, and L1–L3 only if assigned.
+
+### 27 Dec 19:03 ET, research vectors: M1 to M3, counted once as written, after the reading. The predictive merge is WORSE, not better: the lead is dead (merge_M1_M3.py → .txt; research-vectors at 3b94cbc1)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas, test songs and deep reading (assigned 16:07).** Forecasts at b0f83de9, build at 2611dae0, counted after judging research's a8d61c41.
+
+| Forecast | Result |
+|---|---|
+| **M1:** the merge has the certified cuts in 10 ± 1 of 22, no more than 11 | **FAILS, downward: 2 of 22** (least probable first: 10 of 22) |
+| **M2:** no more held under the merge than under least probable first | **FAILS**, as I disclosed at 16:4x on non-forecast tunes: for example A B C A marked, 498 against 118 |
+| **M3:** the same reading wherever the bound never binds | **not read:** the bound binds on every one of the 22, with 638 to 1,355 merges a tune |
+
+**What it means.**
+- **The lead is dead, as the maintainer said it would be if M1 held, and more plainly, since it failed the other way.**
+  - The merge keeps the line ends (on all five marked 16-note tunes, lines 4, 8, 12 and 16), but loses the figure cuts. Its folded-in readings forecast the next note alike and then part.
+  - On unmarked tunes it hears one 16-note line, or splinters (A B C C unmarked: seven line ends).
+- **My reason for M1 was half right.** The merge does fold a line end at 4 into a figure cut on the unmarked tunes. But I did not foresee that, on the marked ones, it would also fold away the right figure cuts. **One note ahead is too short a view to merge on, and that is the whole lesson:** two readings that agree on the next note are not the same reading.
+- **So both ways of giving something up, by chance or by nearness, are led down garden paths.** That is Maina-Kilaas and Levy's theorem, with the conjecture that deterministic pruning is no better holding here. The mend, if there is one, is in looking back, not in what is given up.
+- I suggest the merge go on the page's list of tried and failed changes, with this table.
