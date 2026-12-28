@@ -255,6 +255,7 @@ Every statement of ours in bits is made under some law for what a listener expec
 *Checked by test songs, 28 Dec (arithmetic only):* the told rule, 1 over N + 1, is exactly B1's rule for news with its constant at 1. So on a song that is all new it pays log₂ n! **exactly**: 15.30 bits on eight lines, 296.0 on sixty-four, as printed.
 - The three rules on file differ in how fast they expect the number of different lines to grow. Under the told rule it grows like the logarithm of the length: on average 2.7 different lines in eight, 4.7 in sixty-four. Under the learned constant rate it grows in proportion to the length. Under the two-parameter rule it grows like a power of it.
 - **So learning the rate removes a number, but not the choice of how news grows.** That choice is still a law brought to the song, as the entry's "what it is not" says. Which growth people expect would be a fact about them, not a fact about the notes.
+- *Corrected by test songs, 28 Dec, after A21:* the last sentence says too much. Against steady habits the choice need not be made. A21's one rule is within log₂ p(n) bits of every steady law at once, whatever its growth: 4.46 bits on eight lines, 20.7 on sixty-four. I checked p(n) by direct count, and the bound by its argument: under any steady law, every order of the same counts is equally likely. The choice returns only if habits are not steady, and A21 says so.
 
 ---
 
