@@ -46,7 +46,7 @@ Compare two computable sources over line labels:
 - ρ₀: emit A B A B A B … forever.
 - ρ_L: emit A B exactly L times, then emit C forever.
 
-Both sources give exactly the same observations through the first L repetitions. A listener at that prefix cannot know which source it inhabits. The delayed-break program needs to encode L, so a straightforward description has an extra cost of about log₂L bits over a program that simply repeats A B. The universal prior therefore has a principled simplicity bias toward the endless loop, but it cannot make the loop certain: the delayed-break explanation remains in the mixture.
+Both sources give exactly the same observations through the first L repetitions. A listener at that prefix cannot know which source it inhabits. The delayed-break program needs to encode L, so a straightforward description has an extra cost of about log₂L bits over a program that simply repeats A B. The loop has the shorter individual program and therefore a smaller complexity penalty. That does not prove its total universal-mixture probability exceeds the delayed-break model's: other programs also contribute. What is proved is that both explanations remain represented, and the delayed-break program is not assigned zero weight.
 
 For a finite song, “this pattern will continue” and “this pattern will stop after this return” are indistinguishable until later notes or a stopping cue arrive. Algorithmic probability assigns odds; it does not abolish that impossibility.
 
