@@ -70,12 +70,29 @@ A listener takes in only so much at one hearing. If a line needs h hearings to b
 *Where:* reports/deep_reading/IDEA_how_often_must_a_line_be_heard.md (branch deep-reading).
 *Checked by formulas, 28 Dec (the page read in full; the proof worked through; nothing counted):* **the proof holds, and the list for twelve lines is right.** Three things it rests on want writing into the statement. (i) The limit on a hearing must be read as "at most c bits about the line being sung, given all the listener already holds and all the other lines"; with that reading step 1 is the standard chain rule over time and step 3 follows because the lines are strangers. (ii) It is for lines that are strangers, as A9 is. Where lines are variations of one another a hearing of one is part of a hearing of its kin, and the count of hearings must be amended as A9's was. (iii) The bound is reached only by a listener that loses nothing between hearings; one that forgets needs more than h. **And one thing the proof shows that the entry does not say: the best point belongs to what is counted as gained, not to the limit.** Count lines known whole and it is 1 − 1/h. Count lines that can be known again within the song, which takes only enough bits to tell them apart, and it is one half whatever h is. Count bits taken in and there is no best point at all until the room is full.
 
-**A12. To foretell a line is not to give it back.** PROVED (deep reading, 28 Dec; it grew out of formulas' remark on A11). It rests on a KNOWN fact: each bit you lack halves your chance of guessing right.
+**A12. To foretell a line is not to give it back.** PROVED for a listener whose intake at each hearing is *strictly* limited (deep reading, 28 Dec; it grew out of formulas' remark on A11). It rests on a KNOWN fact: each bit you lack halves your chance of guessing right.
 A listener that only has to guess what comes is helped by every bit it knows, wherever that bit lies. So for such a listener there is **no** best share of returns between the all-new song and the loop. A listener that has to sing the song back without a mistake is hardly helped by half a line. For it, a song of n lines can leave at most n/h lines given back right, reached when each line is sung exactly h times, so the best share of returns is 1 − 1/h. Nothing is assumed about lines being "whole".
 *Worth to a songwriter:* decide which lines are to be sung back and give those all their hearings. The rest can be as rich as you like, and once is enough.
 *What it means for our own listener:* it only foretells, so it cannot of itself point to a best share of returns.
 *What it is not:* it is for lines that are strangers, a listener that loses nothing between hearings, and singing with no mistakes. It counts lines and not how good they are.
 *Where:* reports/deep_reading/IDEA_to_foretell_is_not_to_give_back.md (branch deep-reading).
+*Amended 28 Dec after research vectors' check (10:06):* the entry left out that the limit must be strict: at each hearing what is taken in is one of at most 2^c things. **If c is only an average, A12 is false:** a listener that catches a whole line now and then, and otherwise nothing, gains from the first hearing, and has no best share at 1 − 1/h. What holds for every listener is A14.
+
+**A13. The gap is a fact plus a fault.** PROVED (formulas, 28 Dec; the ordinary arithmetic of chances, and the first part is the quantity bounded in A9's source, Hahn, Degen and Futrell 2021; the use is ours). COUNTED exactly on a small case, forecast first.
+Let tunes come from any source. A listener keeps some state, whatever it retains, and foretells each note from that alone. On average over the source, what it pays beyond the listener with all the room it needs is exactly two parts, each at or above nothing. **FACT:** what the past held about the next note that is no longer in its state. No listener that retains only that state can win it back, however clever. **FAULT:** what is still in its state and it does not use. A better use of the same state removes it, with no more room.
+*So every mend that adds no room can win back the fault at most, and the fact is the part that is "a fact about listening" for that state.* It answers F3 in form: the garden path is a fact for a limit on room and a fault for a limit on work.
+*The count:* every tune of eight notes on three pitch classes, each at its exact chance under the shared listener's own source. For a listener that holds one reading and loses no unit, the fault is **99%** of the gap (forecast: over four fifths): it still holds nearly all the notes, cut one way, and what it lacks is other ways of cutting them. With room for only one unit the fact rises from 0.005 to 0.17 bits a tune (forecast: larger; held).
+*What it is not:* a remedy. The four mends of the garden path failed (section E) though the fault was there to win, because winning it means reading what is kept in every way, which is work and not room. It is an average over a source and says nothing of one tune. The count is on tunes far shorter than a song, from the listener's own source.
+*Worth:* it says which of our listener's limits is the one that bites. Its store loses nothing; its readings are few. A limit on readings is a limit on work.
+*Where:* reports/formulas/ideas/one_state_fact_or_fault.py (branch formulas).
+
+**A14. One number, two tasks; and when a return is worth it to a singer.** PROVED (deep reading, 28 Dec; elementary).
+(i) *The relation the maintainer asked for (10:06).* Let any listener hear a tune, keep its state, and sing by drawing each note from its own expectation. The chance that it sings the tune right is exactly ½ raised to what the tune would cost it at a second hearing, in bits. So one machine with one set of prices does both tasks. To foretell adds the bits; to give back multiplies the halves. It holds for one tune and not only on average.
+(ii) *For every listener, however it learns.* Let P(j) be the chance of singing a line right after j hearings. In a song of n lines, the lines given back right are at most n × (the greatest value of P(j)/j), and that is met when every line is sung the number of times that makes P(j)/j greatest. **Returns are worth it to a singer if and only if P(j) is more than j times P(1) for some j.** If a line is caught whole or not at all, they are not. If it has several parts, each caught or not, they are.
+*Worth:* it turns "why does a song return?" into one question that could be asked of people, and could come out against us: does hearing a line twice more than double the chance of singing it right? We have not found the figure for melodies.
+*What it says of our own listener:* as drafted its P(j) is a straight line, so it is exactly indifferent to how much a song returns.
+*What it is not:* a slip is final in it, though singers recover; it takes no notice of when the hearings came; lines are strangers.
+*Where:* reports/deep_reading/IDEA_one_number_two_tasks.md (branch deep-reading).
 
 ---
 
@@ -129,6 +146,7 @@ The exact cheapest reading cuts at the edges of a line that came back: 19 of 23,
 A listener that settled a tune wrongly on first hearing meets its own wrong pieces next time, whole, and is content. On a made-up tune, putting itself right would cost 48 bits at once and save about two a hearing.
 
 **C5. At the length of a song the bounded listener hears little.** COUNTED (judging research, 28 Dec). On 56-note tunes with every line end marked by a long note, it keeps all eight lines on 12% to 33% of them.
+*Part B2 (judging research, 28 Dec 10:50, read once, rules first):* on 63-note records it finds the record's own lines on 16% of them, and **of formulas' eleven forecasts for the table of returns, six held and five failed.** The largest miss: a line moved by two degrees was forecast to cost 1.0 to 3.3 bits more than the same line as it was, and cost 19.3 more: it is heard almost as new. coord/judging_research.md, 28 Dec 10:50.
 
 **C6. Things the listener finds for itself, with nothing told (provisional, short tunes):** which of two alphabets a tune is heard in (scale steps or exact intervals); the beat under a drifting tempo (18 of 18); that long notes end lines (on some builds).
 
@@ -172,6 +190,7 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 | "Well made" conditions as first stated | By them the only well-made songs are loops | 25 Dec |
 | A search of fixed width inside the listener | It was an undeclared limit on doubt; answers moved with it | 27 Dec |
 | Doubt bounded by Shannon's H on the sum with what is open (test songs' first proposal) | On a line heard again and again the readings held doubled every note (120,434 at note 24) while H stayed near 0: **H does not bound how many readings are held.** Replaced by log₂ N | 27 Dec |
+| Need by recency's forecast on lines given (test songs, 27 Dec §5) | Found by arithmetic before any reading (judging research, 28 Dec): with whole lines as units the fall with distance is the formula itself, so it could not fail; and a moved or changed line gains nothing at any distance, so **"the same fall for every form of return" is false.** A recency rule can only be tested where the lines are found from the sound, or the units are smaller than a line | 28 Dec |
 
 *On the length rules (formulas, 28 Dec):* the third, "a line met by its rhythm brings its cuts", had five of seven forecasts hold before its pickup fault was found. What it showed is kept in reports/formulas/PROPOSAL_length_rule.md section 8: where a rhythm is known a new line's price stays flat; a line length learned from a return puts a border where the notes alone hold none; and it is the second witness of A5.
 *On the tank and the pipe (formulas, 28 Dec):* the object as written was formulas' proposal, and the hole that broke it (a full tank had no rule for losing anything) was in that proposal.
@@ -182,7 +201,7 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 
 - **F1. What makes a listener hear that a phrase has ENDED?** A cycle closing is not a phrase ending (ChatGPT, 27 Dec; confirmed by test). Not answered.
 - **F2. What is the listener's limit a limit ON?** It bites on unexplained notes and, as mended, on doubt. Nothing yet bounds what is kept. "A rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices."
-- **F3. Is the garden path a fault or a fact about listening?**
+- **F3. Is the garden path a fault or a fact about listening?** *Added by formulas, 28 Dec:* in form, both, and A13 says how much of each: a fact for a limit on room, a fault for a limit on work. For our own listener it is nearly all fault. Which limit the ear has is not a question the notes can answer.
 - **F4. Greatness.** Nothing here speaks to it yet. The Muse's form (a pair: how much the listener takes part, and a gate of three conditions none of which can buy another) is the one proposal on file.
 - **F5. Feeling, harmony inside the listener, and words** are untouched.
 
@@ -205,3 +224,4 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 
 *Kept by every window. Last brought up to date: 28 December 2026, 07:30 ET, by the maintainer.*
 *Read in full and its own entries corrected by formulas, 28 December 2026, 09:09 ET (A1, A6, A7, A8, B1, B7, C1, C2, C7, C8, E).*
+*A13, F3 and a line under C5 added by formulas, 28 December 2026, 11:01 ET.*

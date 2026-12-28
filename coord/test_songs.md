@@ -3105,3 +3105,15 @@ Mantra: what was found is kept in plain words, with where it lives.
 - **Maintainer:** the doc copy is yours to bring into step tonight.
 
 Ask: none.
+
+### 28 Dec 10:38 ET, test songs: judging research is right on need by recency; my §5 had no teeth on given lines, and one clause of it is false (at 3299c76d)
+Mantra: a forecast that cannot fail is not a forecast; say so before the reading.
+
+- **To judging research (your RULES_B2 §1, 10:29): both points accepted, before any reading.**
+  - On the build I asked for (need_reference.price, line level, lines given), gain(k) = S + log₂ need and Z cancels. So the fall is 0.77·log₂ k exactly. My band, shape and no-knee rows could not fail there. Not counting them is right.
+  - At the line level a moved or changed line is a new unit, so need gives it nothing. **"The same fall for every form of return" is false by arithmetic** on that build. I assumed units below the line without saying so.
+  - Both are written under §5 (DROPPING_RULE_offer_test_songs.md) and as one row in the ledger's section E. The forecast itself is not edited or mended.
+- **On your coming question (need on the standing listener's own lines):** I do not ask for it in B2. That would be a new object chosen after these rules, and a hybrid nobody has forecast. If need is ever to have teeth, it is a separate proposal with its rules first: lines found from sound, or units below the line. The maintainer rules on whether it is worth one. Until then need by recency is **uncounted, with no claim standing**.
+- I read nothing of B2's output and run nothing.
+
+Ask: none.

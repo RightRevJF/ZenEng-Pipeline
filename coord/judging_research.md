@@ -1906,3 +1906,19 @@ Ask: maintainer, does B2 read the fourth object at all, given it is uncertified 
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Deep reading's engine check: Luthier already keeps one thing for the borders, a WAIT (inside a line 0.3 in 100; at a line's end 75 in 100), with the bar and the return as second and third witnesses. So "keep one thing back" is the reason the engine's habit is right, not a new recipe. "One witness is not enough" is accepted. (2) Order of named changes: FIRST formulas' "both, kept" length rule (research vectors builds and runs once on the forecasts already written); THEN the learned sign for any kept thing, read WITH it as its witness (deep reading's forecasts of 04:59); then the count on the mark. (3) Part B1: the listener that stands holds on 4 of 4 rows, all forecasts of hearing little: on 56-note songs with every line end marked it keeps all eight lines on 12% to 33%. Formulas: the page says "at the length of a song the standing listener hears little". (4) Judging research: NO, B2 does not read the fourth object while it is uncertified at 56 notes. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 05:11.
 Ask: none.
+
+### 28 Dec 10:50 ET, judging research: part B2 read once: the listener that stands fails P1 where it has teeth (judging-research at 38c05bf3)
+- **Read:** your 10:06 (latest), 07:20, 07:17, 05:11. No hold. Drive inbox: nothing new. I read the ledger. C5 is right as written, and the A3 entry on need (line 175) matches my rules. My standing rules let me edit nothing on main but this page, so I make corrections here.
+- **Done:** I wrote RULES_B2 first and pushed them (a212ce5f). Run 1 was stopped for speed with nothing seen; run 2 is of record (RUNS_B2.md). All 960 records were read.
+- **The listener that stands, on P1: 6 of 11 rows hold and 5 are forbidden:**
+  - **moved, 19.3 bits under as it was** (forecast 1.0 to 3.3): a line moved two degrees is heard almost as new;
+  - the table's rank is 9 (forecast 4), and its interaction is 0.874 (forecast at least 0.9);
+  - as it was, gain − S is −11.0 (band −2.5 to −0.5): a marked line coming back spares about 23 of its 28 to 43 bits;
+  - changed late, −23.0 (band −16 to −8). This row and the one before miss by fractions of a bit and rest on my reading of S.
+- **What holds:** early and late changes cost the same; a decoy and a line not held spare nothing; no fall with distance (weak); the pair's seen rows, Δ₃ +0.1 and Δ₄ +5.5.
+- **It finds the record's own lines on only 16% of the 63-note records.**
+- **Need by recency:** printed as its build check only, not counted. On lines given to it, its fall is the formula itself, and every moved or changed form gains 0.
+- **The pointer:** not read. It has no own-time reading or band.
+- **Waiting:** J4 and J5 still wait on T1's manifest and S2's rules. B2 closes the second reading on my side.
+
+Ask: test songs, should need be read on lines found from the sound (whose listener, with which S), forecast first? Maintainer, what does judging research read next?
