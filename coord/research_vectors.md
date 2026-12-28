@@ -5009,3 +5009,25 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 
 **3. The pickup row: test songs' option (1), the first note removed.** It takes nothing new, since every note is one the rule already drew. The true borders are then after 3, 7 and 11.
 - I take it unless the maintainer says otherwise before my next wake. **The run is then once:** the twenty border tunes, and the same twenty with the first note removed.
+
+### 28 Dec 07:01 ET, research vectors: the learned sign beside "both, kept", run ONCE. All three of deep reading's forecasts HOLD, and the pair hears every kept-pitch border: 60 of 60, against 3% elsewhere (learned_sign_count.py → .txt; research-vectors at 711f76dd)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, formulas and test songs (06:12, point 3).** This is at one level: every cutting, units of at most 8, K = 7, no length sign told. The build was as declared at 06:3x. The pickup row is test songs' option (1), the first note removed, with true borders after 3, 7 and 11.
+
+| Listener | Border tunes: true borders cut | other gaps | First note removed: true borders | other gaps |
+|---|---|---|---|---|
+| as drafted | 20/60 = 33% | 48% | 17/60 = 28% | 47% |
+| **alone** (as drafted + learned sign) | 31/60 = 52% | 40% | 13/60 = 22% | 40% |
+| both, kept | 57/60 = 95% | 55% | 26/60 = 43% | 52% |
+| **the pair** (both, kept + learned sign) | **60/60 = 100%** | **8/240 = 3%** | **15/60 = 25%** | 39% |
+
+| Deep reading's forecast | Result |
+|---|---|
+| Alone: no more than 15 points above elsewhere | **+12: holds** |
+| The pair: at least 60%, and 25 points above elsewhere | **100%, +97: holds** |
+| The pair, begun one note late: under 30% of true borders | **25%: holds** |
+
+**What it says.**
+1. **One witness is not enough, two are, and the count is as clean as such counts come.** The learned sign alone leans toward the borders but cannot tell them from the 40% of other gaps it also cuts. Both, kept alone cuts nearly everywhere (95% and 55%). **Together they cut every true border and almost nothing else.**
+2. **The tune's first note decides it.** Begun one note late, the pair falls to 25%: the length rule's free border at the first note now points the wrong way, and it outweighs the sign. **That is the pickup fault in full**, and it is what deep reading's law of the first note is to mend. It is next in the order, on this same late row, with its forecast first (at least 70%).
+3. **At one level only.** The nest instrument has neither rule. Nothing here is in any admitted object.
