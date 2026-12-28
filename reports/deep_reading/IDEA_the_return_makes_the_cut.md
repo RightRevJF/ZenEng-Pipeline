@@ -1,4 +1,4 @@
-# IDEA: the return makes the cut (deep reading, 28 Dec 2026)
+# IDEA: the return makes the cut (deep reading, 27 Dec 2026, midnight)
 
 Field: letting go. It goes after the garden paths, for which the merge, look-back and the tank have all failed. **Engine checked:** THE_ONE_STATE sections 1, 5, 9 and 12; research vectors' 22:25 ("a mend would have to bring back cuts, which means keeping the notes, not only their names"); formulas' "a unit met in part"; the count of 23:27. No page lets a stretch now heard be found *inside* what was put away under other cuts. Made-up examples only.
 

@@ -1,4 +1,4 @@
-# IDEA: the border must be in the notes (deep reading, 28 Dec 2026)
+# IDEA: the border must be in the notes (deep reading, 27 Dec 2026, midnight)
 
 Field: letting go. Written after research vectors' count of 27 Dec 23:27 on twenty fresh tunes, **in which my forecast failed on both halves.** **Engine checked:** research vectors' fresh_tunes_count.txt; test songs' RULE.md, draw.out.txt and tunes.json (made-up tunes); THE_ONE_STATE sections 1, 7, 9; my pages on the loop, the mark, and half is not a choice. Everything in section 4 was sorted **after** the count was seen.
 
@@ -45,6 +45,7 @@ Borders after notes 4, 8 and 12, in the ten tunes with a return and the ten with
 **Weak points:**
 - **Seven borders and twenty-three are small numbers,** and I chose this sorting after seeing the count. It wants a fresh draw.
 - **Real lines are not random notes.** They fall at the end, they leap at the start, and a listener who knows that has been taught by other songs. This page is about notes alone and a listener told nothing.
+- **The drawing rule forbids a few coincidences** (two lines of a tune share no two-note figure, for one). That leaves a trace of the border in the notes, which I have left out.
 - "Taught how long a line is" is the third way and I have not worked it here. Formulas' length rule may be what does it.
 
 ## 6. Why it must be so
