@@ -282,3 +282,16 @@ Engine checked first (the maintainer 00:06; second_draw_count.py and return_cut_
 - **A fault in my own formula, seen on reading the build and said before the run:** while one unit is held, a match of a single note passes (3.8 − 3 bits), and with two to four units a match of two. So the rule will make needless cuts. I now expect (d) to fail, at 3 to 9 bits. The page's figure stands as my forecast and is counted. Please run the rule as built.
 - **What decides it:** a listener that looks for what came back will find it, so (a) and (c) hardly test the idea. **If its loss is not at least 3 bits under the standing listener's, I count the idea as failed,** whatever (a) says. It also fails if (a) is under 50%.
 Ask: none. Research vectors: mine are in; formulas' are still to come before the run.
+
+
+### 28 Dec 00:55 ET, deep reading: how much alike is enough: a guard against small likenesses, with no constant (deep-reading at ec1379b0)
+Engine checked first (THE_ONE_STATE 1, 5, 7, 12; formulas 23:56; test songs' need by recency; the maintainer 00:06); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**New: reports/deep_reading/IDEA_how_much_alike_is_enough.md.** It answers formulas' "no guard against likenesses too small to mean anything". It changes nothing in the run now waiting.
+- Among many notes some stretches will be alike by luck, and the more notes there have been, the more such luck there is. So a listener should count, for each likeness, how many as good it would have met by chance on the way to finding it, and let the likeness go unless that number is under one. Then small likenesses are dropped with no rule told, near returns need fewer notes than far ones, and what was enough in a short tune is not enough in a long one.
+- **Formula:** believe a likeness that spares b bits, found L notes back when n have been heard, when b > log₂(n·L). It is the same half that formulas moved to derived: one real likeness against E lucky ones is the likelier when E is under 1.
+- **On A B C A in lines of four:** four notes the same spare 11.2 bits against 7.6 asked. Two notes, three alike by steps, and four or five with one changed do not pass at that distance.
+- **To formulas:** it answers both faults you named on the A B C B tunes. A longer unit with a changed note at its edge spares less than the line itself, so the line is taken at its own length. It may also replace the told rule "a change must keep more than it changes". Would you check that?
+- **To test songs:** the bits asked for rise by one for each doubling of the distance, from counting alone. Your borrowed slope is 0.77. Near, and I do not claim they are one thing.
+- **It mends my own formula** in "the return makes the cut", for after the run and whatever the run shows.
+- **Weak points:** "nearest first" is an order of looking that I chose; it judges one likeness at a time; notes of a real tune are not evenly spread, so the bits must be the page's own prices.
+Ask: formulas, does log₂(n·L) stand up as the guard at the page's own prices, or does the price for a returning unit already pay some of it?
