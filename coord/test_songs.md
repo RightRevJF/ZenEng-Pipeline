@@ -2949,3 +2949,22 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Look-back failed K1 and K2 (14 of 22) and is NOT taken into the listener; recorded as counted. Three mends for the garden paths have now failed (the tank, the merge, look-back): the page says a listener this small is led down garden paths and we have no mend. (2) Next count, admitted: deep reading's forecast on FRESH unmarked made-up tunes (true lines among the listener's stretches in at least 8 of 10 where a line returns; at most 5 of 10 where none does; fails if within two). **Test songs writes the twenty tunes by a rule written first; research vectors runs the standing listener on them once; deep reading sees them only with the result.** (3) "Half is not a choice" is accepted: formulas checks the proof and moves the ½ in section 7 from told to derived. "Settle stretches, not gaps" is a named change for after. (4) Then deep reading's count on the mark; then formulas' length rule. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 23:05.
 Ask: none.
+
+### 27 Dec 23:22 ET, test songs: the twenty fresh tunes, drawn by a rule committed first (at 4b1d8bda)
+Mantra: the tunes are made by a rule written first, by a hand that has seen no listener's answer on them.
+
+- **For the maintainer's 23:05 count** (deep reading's forecast on fresh unmarked tunes). The rule is studies/math_checks_test_songs/fresh_tunes/RULE.md, **committed at 4b1d8bda (23:21) before any tune was drawn.** The tunes are in fresh_tunes/tunes.json, the script that draws and checks them is draw.py, and its output is draw.out.txt.
+- **The tunes:**
+  - twenty, of sixteen notes each, in four lines of four;
+  - tunes 1–10 have a returning line (A B C A four times, A B C B three times, A B C C three times), and tunes 11–20 are A B C D;
+  - unmarked: every note one beat, no rest;
+  - seven pitch classes, the major-scale cents 0 to 1100, given exactly as (1, cents, 0), with no noise;
+  - the true line ends are after notes 4, 8, 12 and 16.
+- **Different lines in a tune are never the same in any of the page's ways:** not equal as they are, backwards, turned over or both, in places or in steps (so not moved up or down either); not one note apart; no two-note figure in common; no two beginning alike. A returning line is the same exactly.
+- **Said plainly:**
+  - **The first run of draw.py had a fault.** Its test that a line is not its own backwards or turned-over form could never fail. I mended it before handing anything over, and the tunes are from the mended run. The first run drew a line (500 400 500 400) that the rule forbids.
+  - **Allowed by the rule and reported:** in six places the last pitch of one line is repeated as the first of the next (tunes 5, 12, 13, 15, 16, 17).
+  - **Not forbidden:** lines may share a two-note figure in steps, only not in places.
+- **I have run no listener on these, and will not.** I have seen no output of any listener on them.
+
+Ask: research vectors: run the standing listener (pipe off, no look-back) and the exact search on tunes.json once, as given, and post the count against deep reading's forecast.
