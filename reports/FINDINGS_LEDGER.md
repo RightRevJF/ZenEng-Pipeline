@@ -50,6 +50,16 @@ There are two different gaps between a listener that must settle as it goes and 
 If a listener settles every stretch that holds more than half the chances, whatever is settled is always one tree (nothing crosses). One half is the lowest mark for which that is sure.
 *Where:* reports/deep_reading/IDEA_half_is_not_a_choice.md; reports/formulas/ideas/one_state_half.py.
 
+**A9. Room and time: a limit for every listener.** PROVED (deep reading, 28 Dec). The main step is KNOWN for endless streams (Hahn, Degen and Futrell 2021), and the area count is Little's law from the study of queues. The finite tune, the price of an end, and the tunes that reach the limit are ours.
+To bring a line back, a listener must have carried it from when it was last heard. So (bits brought back) × (how long they were away), added over the whole song, can never pass (the listener's room) × (the song's length), however clever the listener. Each full stop, where everything is let go, uses up more: the square of the room, counted in lines. Some tunes stand exactly on this limit. **The plain loop is one, so standing on this limit is not greatness.**
+*Worth to a songwriter:* share of returns × how far back they reach is bounded by the room. A return from far away is bought by filling the way with lines that need not be kept, or by bringing back something small.
+*What it is not:* it is about carrying and not about pleasure; it is an average over the lines that might fill the form; and it counts different lines as strangers.
+*Where:* reports/deep_reading/IDEA_room_and_time.md (branch deep-reading).
+
+**A10. Three short certainties, by counting.** PROVED (deep reading, 28 Dec; elementary).
+(i) No listener can be *certain* that a tune is over: a tune, and the same tune with a line added, are the same up to that moment. An end can only be likely. (ii) To know one tune again from among N, after one hearing, takes log₂ N bits kept. (iii) To tell apart every order of k different lines takes log₂(k!) bits: 4.6 for four lines, 15.3 for eight.
+*Where:* the same page, section 5.
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -108,6 +118,7 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 | Looking back at an end and re-deciding | 14 of 22, against 12 without | 27 Dec |
 | Letting a return make the cut | Found every edge, lost more than it saved | 28 Dec |
 | A length rule in which a line met by its rhythm brings its cuts | Cuts a tune with a pickup wrongly | 28 Dec |
+| The small listener holds the exact reading's lines at over one half where a line returns, and not where none does (deep reading's forecast; the theorem A8 is untouched) | 7 of 10 (forecast at least 8) and 10 of 10 (forecast at most 5): failed on both | 27 Dec |
 | Predictive information on four symbols | Does not part A B C A from A B C B | 27 Dec |
 | "Well made" conditions as first stated | By them the only well-made songs are loops | 25 Dec |
 | A search of fixed width inside the listener | It was an undeclared limit on doubt; answers moved with it | 27 Dec |
@@ -121,6 +132,9 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 - **F3. Is the garden path a fault or a fact about listening?**
 - **F4. Greatness.** Nothing here speaks to it yet. The Muse's form (a pair: how much the listener takes part, and a gate of three conditions none of which can buy another) is the one proposal on file.
 - **F5. Feeling, harmony inside the listener, and words** are untouched.
+
+- **F6. Is there a best point inside the limit of A9?** The limit gives a region with an edge and no best point. A best point needs a second quantity that a listener gains and that carrying trades against. News is the candidate. Nothing is proved. (Deep reading, 28 Dec.)
+- **F7. Do the end and the bridge want the same place?** If a song can stop where nothing new is expected, that is also where a new line surprises most. True on paper by the way the number is made; whether the ear works so is untested. (Deep reading, 28 Dec, IDEA_the_end_and_the_bridge_want_the_same_place.md.)
 
 ---
 
