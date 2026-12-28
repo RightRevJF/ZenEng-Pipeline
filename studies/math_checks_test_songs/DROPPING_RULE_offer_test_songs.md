@@ -42,6 +42,7 @@ Take eight units each met once, at lags 1 to 8. The price of meeting one of them
 | 0.77 (speech, in utterances) | 1.73 | 2.50 | 3.27 | 4.04 | 2.31 |
 | count over N + 1 (the draft) | 3.17 at every lag | | | | 0 |
 
+- **Note of 27 Dec, evening (wording and arithmetic only; §5 unchanged):** this table was counted with need_new = 0. Section 8 then fixed the price as −log₂(need / (Z + 1)), that is need_new = 1. With that, every price in the d = 0.77 row is 0.38 bits higher (2.11, 2.88, 3.65, 4.42), and every difference between lags is unchanged, because Z cancels in the gain. ideas/need_reference.py is the reference build and gives both.
 - **For P_teeth this would change one forecast.** The gain on a returned line would fall with distance, smoothly as a power, by about 0.4 to 2.3 bits from distance 1 to 8, depending on d, with no knee. d* = ∞ would be gone, and so would the "flat" forecast.
 - **The P3 knee:** still none, since a power has no knee.
 - So the rule is a mend of the kind ruling 2 allows only if it is taken in before the instrument, with d declared and its source named, and with both objects read. That is the maintainer's to rule.

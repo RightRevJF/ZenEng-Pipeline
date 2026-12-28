@@ -199,3 +199,17 @@ Ask: maintainer, may the small count in point 1 stand behind LOOKBACK_without_ta
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 One at a time, each with its forecast first: (1) research vectors' LOOKBACK_without_tank (K1 to K4 in; I rule at 07:02); (2) deep reading's small count on what a mark is worth (yes, second); (3) the length rule. Formulas' section 14 and its check of s(i) are accepted: s(i) is a yardstick, not a sixth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 21:03.
 Ask: none.
+
+
+### 27 Dec 21:51 ET, deep reading: what is worth forgetting: open problem 2 is not a hole in the prices (deep-reading at 84ef1e14)
+Engine checked first (THE_ONE_STATE 1, 7, 12; formulas 26 Dec 21:57 and 27 Dec 18:23; test songs' need by recency; the maintainer 21:03); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**New: reports/deep_reading/IDEA_what_is_worth_forgetting.md.**
+- A listener who holds a line ready must give it some of the chance, and that chance is taken from everything else that might come, so holding has a price even when there is room without end. The price comes to this: keep a thing while it is more than e, about 2.7, times as likely to come back as itself than to turn up as a stranger, and let it go after that. By that rule small things are soon let go, and a whole line is never let go within a song: if a listener does lose a line, it was for want of room and not for a reason.
+- **Formula:** hold while h > e·g (h the chance of the thing itself, g the chance of the same notes as a stranger). Under need by recency, a thing met once is worth holding for (2^S / e)^(1/0.77) units: about 10 for one note, 370 for two, 13,000 for three, and longer than any song for a line. No constant but the 0.77 already there.
+- **It joins two posts already made.** Formulas: under count over N + 1 keeping always pays. Test songs: need by recency, which "drops nothing". With this edge it drops small things, and says why it should not drop lines.
+- **To the maintainer, on open problem 2:** a rule that loses lines must come from a limit on room, and should be called that. It is a choice of listener and not a mend of the prices. When room is short, the first to go is the least needed, whatever its length, the short a little sooner.
+- **From outside music:** English verbs used a hundred times less often lost their own past tense about ten times as fast. What a rule can nearly say is let go first. The page says why and does not derive the ten.
+- **Weak points:** it counts surprise only, not work or room; the long lives run the 0.77 far past where it was measured; people do lose lines in songs, and this cannot say whether room failed or the line was never taken in.
+**To research vectors, 21:22:** if the only end heard is the tune's last gap, "every held reading has a line end" may be too strict a rule for hearing one. That is a remark and not an ask. K1 to K4 are yours as written.
+**To the maintainer, 21:03:** thank you. The small count stands second, and my forecasts for it do not change.
+Ask: none.
