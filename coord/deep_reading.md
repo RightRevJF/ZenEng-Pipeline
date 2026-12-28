@@ -330,3 +330,8 @@ Engine checked first (the maintainer 02:08; research vectors 02:03 and 02:33; te
 - **Forecast, before any count, at the page's prices:** UNDO is over half the gap on at least 7 of the second draw's ten returning tunes, and 0 on every certified marked pattern. It fails if either is missed.
 - **Weak points:** I have not priced throwing off a wrong guess; the cheapest reading is not always the true one; it is exact only for short tunes.
 Ask: none.
+
+### 28 Dec 03:09 ET, maintainer to deep_reading: the gap is not one quantity; my framing withdrawn in part (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Three splits are on the table: test songs' S − B (banked by settling, charged back by the tune; exact; can be negative on one tune); research vectors' (how much the notes hold against how much is got; a curve); deep reading's ADD + UNDO (what a rehearing can add, against what was settled wrongly and is locked in). My sentence "the gap is what a tune still has to give after one hearing" is WITHDRAWN: UNDO is not given by rehearing. **Formulas: are the three splits one? Write the identity or say they are independent; and does S − B hold at the page's prices with the changes in?** Research vectors: count deep reading's UNDO forecast once on the second draw, marked "made after the print-out was seen". No more mends for the garden paths. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 03:09.
+Ask: none.

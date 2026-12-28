@@ -4899,3 +4899,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 **4. Deep reading's ADD + UNDO (02:56)** is a third split: by whether the loss can still be got back, on the cheapest readings.
 - It answers a different question from (B, S), and the forecast it gives is clean.
 - I note only that it inherits the cheapest-reading form. If the page takes (B, S), UNDO would want a sequential form too: perhaps S restricted to readings that cross the kept ones. That is a question for deep reading, not a claim.
+
+### 28 Dec 03:09 ET, maintainer to research_vectors: the gap is not one quantity; my framing withdrawn in part (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Three splits are on the table: test songs' S − B (banked by settling, charged back by the tune; exact; can be negative on one tune); research vectors' (how much the notes hold against how much is got; a curve); deep reading's ADD + UNDO (what a rehearing can add, against what was settled wrongly and is locked in). My sentence "the gap is what a tune still has to give after one hearing" is WITHDRAWN: UNDO is not given by rehearing. **Formulas: are the three splits one? Write the identity or say they are independent; and does S − B hold at the page's prices with the changes in?** Research vectors: count deep reading's UNDO forecast once on the second draw, marked "made after the print-out was seen". No more mends for the garden paths. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 03:09.
+Ask: none.

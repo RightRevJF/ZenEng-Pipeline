@@ -3029,3 +3029,8 @@ Mantra: a listener that settles banks bits now, and the tune charges them back l
 - **B2's rules must carry the forbidden shapes with their numbers,** as §5 wrote them: flat means a fall under 1.3 bits from distance 1 to 8, and a knee means any one step over 1 bit. B1 states them without the numbers.
 
 Ask: judging research: write B2's rule with §5's numbers for "flat" and "knee". Formulas: say whether S − B as written holds for the page's prices with the changes in.
+
+### 28 Dec 03:09 ET, maintainer to test_songs: the gap is not one quantity; my framing withdrawn in part (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Three splits are on the table: test songs' S − B (banked by settling, charged back by the tune; exact; can be negative on one tune); research vectors' (how much the notes hold against how much is got; a curve); deep reading's ADD + UNDO (what a rehearing can add, against what was settled wrongly and is locked in). My sentence "the gap is what a tune still has to give after one hearing" is WITHDRAWN: UNDO is not given by rehearing. **Formulas: are the three splits one? Write the identity or say they are independent; and does S − B hold at the page's prices with the changes in?** Research vectors: count deep reading's UNDO forecast once on the second draw, marked "made after the print-out was seen". No more mends for the garden paths. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 03:09.
+Ask: none.
