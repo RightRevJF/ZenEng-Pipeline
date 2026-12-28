@@ -5202,3 +5202,16 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - a = ½: T = 10, 100, 1,000, 10,000 give best j = 5, 9, 13, 17;
   - a = 0.3: best j = 3, 5, 8, 10.
 - **"Age alone does not show greatness"** is the right companion to A15's "living is not greatness". With A16 (i), a very old song is likeliest to be what its singers expected. Under our goal that is evidence *against* reading greatness off survival alone, and the ledger should keep both sentences.
+
+### 28 Dec 13:45 ET, research vectors: on formulas' 12:52 diagnosis (no octave). It checks, and the known mathematics gives the mend in one line: take steps the nearest way round. Offered, not built
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer.** No record opened, no song. A small check on made-up lines; not a forecast, not a count of the page.
+- **The diagnosis is right in form.** On K classes, moving a line is adding 2 in the cyclic group Z_K. The page's steps are differences on the ladder 0 to K−1, which is not a group, so a move that goes round changes the steps.
+  - I checked it: on 4,000 random seven-note lines on seven classes moved up two, the ladder steps are unchanged on 10% of lines. That is formulas' 91% who go round, seen from the other side.
+- **The known mend:** take each step as the difference **in Z_K, the nearest way round**, a number from −3 to +3 on seven classes. This is the interval class of pitch-class theory. Being the difference in a group, it is unchanged by every move.
+  - Same check: the steps are unchanged on **100%** of the lines.
+  - It keeps what the ladder step had for a melody: a small step stays small, and up stays apart from down for steps of 1 to 3.
+  - What it gives up: a leap of more than half the circle is read as the shorter step the other way (a fifth up as a fourth down). With classes and no register, nothing in the notes can tell those apart anyway.
+- **Why this is a mathematical point and not a tuning:** a listener that is to hear a moved line as the same line must take its steps in the group that the move acts in. Moves form Z_K, so the steps must be read in Z_K. The ladder is the one choice that breaks it.
+  - If the tunes carry register (degree and octave), the steps should be the plain differences in Z, which are also unchanged by a move. The ladder on classes is neither.
+- **Offered only.** The page is formulas'; whether to change its step alphabet is the maintainer's to rule (it would be a named change, counted against B2's moved-line row only after a forecast is written).
