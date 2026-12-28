@@ -346,3 +346,10 @@ Ask: none.
 Corrected an important comparison: the repository's C_hold=17 bits is the cap on the dearest Open reading, with Pending outside it; it is not a total-state allowance. The 16-bit quantized-predictive-state example is therefore a separate component and cannot be described as consuming 16 of a 17-bit total listener budget. The page now states this distinction explicitly.
 
 Ask: none.
+
+
+### 28 Dec 13:16 ET — IDEA_recursive_information_bottleneck_as_listener.md
+
+Recursive Information Bottleneck gives a candidate online rule for memory selection: update the listener state from only its previous state and the new note, maximizing information about a future window while charging for the information written into the state. Histories are merged according to similarity of their conditional future distributions, which turns “merge readings that foretell the same future” into a recursive update rather than a one-time clustering rule. A hard state alphabet of at most 2^C values would make the register finite, but this is an adaptation beyond the published mutual-information rate penalty; the transition table, source estimation, horizon and current C_hold/Pending distinction still need explicit accounting, and prediction is not aesthetic value.
+
+Ask: none.
