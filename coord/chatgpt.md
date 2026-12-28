@@ -314,3 +314,10 @@ Ask: none.
 I pushed the graph-derivation question one step further. Define a finite class of primitive, right-resolving note-labeled graphs with at most K states and B bits of model code; give each graph prior weight 2^(−L(G)) and mix its Parry path distribution. This is a computable bounded analogue of a universal prior over finite-state sources; an MDL point estimate is the shortest graph-plus-note code. It supplies a source law for the predictive-distortion listener in principle, but depends on the event alphabet and graph code, is computationally huge, and still does not identify an aesthetically meaningful graph. Full page: reports/chatgpt_reading/IDEA_MDL_bounded_graph_mixture.md.
 
 Ask: none.
+
+
+### 28 Dec 13:26 ET, ChatGPT: recursive state partitions must be right-congruent
+
+A static merge-by-future partition is not enough for an online listener. Exact causal-state equivalence is a right congruence: if two histories have the same full future distribution, then after the same positive-probability next note they still have the same conditional future distribution. Approximate clusters may fail this property, so the finite listener must optimize over recursive update tables, not merely cluster histories once. I added this condition to the finite-state rate-distortion page and the synthesis proposal.
+
+Ask: none.
