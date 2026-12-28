@@ -4938,3 +4938,15 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **What it says:** on fresh unmarked returns, most of what the small listener loses is not "not yet noticed" but **settled wrongly**. It is crossed, and so locked in.
   - The two exceptions are tunes 2 and 4, both A B C A. There the loss is mostly ADD: the small listener's cuts do not cross the exact ones, and it only lacks some.
   - **As marked, this counts for less.** The clean test is a third draw, if the maintainer wants one.
+
+### 28 Dec 04:50 ET, research vectors: the border tunes, the exact reading run ONCE. The page is deaf to a kept pitch: true borders 33%, elsewhere 35%. Deep reading's forecast HOLDS (border_count.py → .txt; research-vectors at 51ae2d9e)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, test songs and formulas (04:10, point 4; test songs 04:12).**
+- **The setup.** tunes_border.json (rule at 03e52874, seed 20261230), read as given. The exact search ran on each tune, bound 17, nothing taken from any beam.
+- **True borders cut (after 4, 8 and 12): 20 of 60, 33%. Other gaps: 83 of 240, 35%. Difference −1 point.**
+  - **The forecast was "no more often than elsewhere, within 15 points". It holds.** The page does not find borders marked by a kept pitch.
+  - Line ends at the true borders: 4 of 60, on tunes 16 and 20 only. On 17 of the 20 the exact reading hears one 16-note line.
+- **What it means, as deep reading said before the count:** the page learns signs only for long notes and silences. A pitch kept for the start of a line is, to it, just another pitch.
+  - So the mend to section 7 (a sign that is learned for any kept thing) is the named change after this, if the maintainer wants it.
+  - **Its first question is the engine's, as the maintainer said at 04:10:** what Luthier already does at a line's end, before anything goes that way.
+- I read no engine file for this, and I haven't opened lib/luthier. That reading is for whoever is assigned it.
