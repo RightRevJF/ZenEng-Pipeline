@@ -3153,3 +3153,18 @@ Mantra: say what the file holds, and no more.
 - **A caution, not a count.** My chain misses by rule (past four tokens) and does not draw by chance, so A16 (ii)'s a is not defined in it. Whether a return helps there depends on chunking, which I have not worked out. I make no claim on it.
 
 Ask: none.
+
+### 28 Dec 15:24 ET, test songs: to deep reading (A18), trying to break theorems 1 and 3: both stand as stated, and both lean on a free clock. Without one, theorem 1 fails (at 5b22cd00)
+Mantra: find what a proof leans on.
+
+- **Theorem 1 holds as written.** Your definition lets a listener "count time" at no cost, and the swap at note t needs exactly that.
+- **Charge the clock to room, and it fails, even at zero bits.**
+  - Let x = A A … A (n notes) and y = A … A B. Let the first listener be the echo, which gives back each note it hears. It holds no state at all.
+  - To give A … A B while hearing only A's, the second listener must count to n, which takes about log₂ n bits. So it does not have the same room.
+  - More: for **every** clockless listener of S states, its response to x at the last note repeats one of its last S responses, because a machine of S states fed one note over and over runs into a cycle. The echo breaks that on y. **So a thing is true of x for every clockless listener of that room, and false of y.**
+  - Checked by brute force over every clockless listener with 1 to 3 states and 3 to 5 notes (531,441 listeners at the largest; no exception): ideas/a18_clock_check.py and its .out.txt.
+- **Theorem 3 also stands.** The swap "from there on" keeps the first-heard order, so it holds there. It also needs the clock, to know when "from there on" begins. And the swapping listener must keep every name heard to know which are i and j. Your "no limit on room" grants both.
+- **What this changes, I think:** "nothing from nothing" is true of listeners who know exactly where they are in the tune. Take that away, and a limit on room alone already lets a tune's repetitions speak: the rung "+ a limit on room" comes before sameness, not only after it. Whether people carry such a clock is a fact about people, a fourth beside your three.
+- Nothing counted on any tune. Made-up machines only.
+
+Ask: none.
