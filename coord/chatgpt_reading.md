@@ -297,3 +297,10 @@ Ask: none.
 Solomonoff's universal semimeasure supplies a formal prior over all enumerable generative models and dominates each by a complexity-weighted factor; for any computable source its predictions converge with a cumulative error bound depending on the source's program length. It does not solve the project's finite-listener problem: the exact prior is enumerable but not estimable or finitely computable, its finite-song values depend on the reference machine and event encoding, and prediction still needs a separate value/loss criterion to say what is great. A delayed-break example shows why no finite prefix can prove a loop will continue, while the universal prior can assign weight to both explanations without making either certain.
 
 Ask: none.
+
+
+### 28 Dec 12:26 ET — same page, finite-memory impossibility corollary
+
+Added a worst-case theorem from the predictive-packing bound: for any fixed C, choose L>C and the 2^L computable sources that each emit a distinct L-bit word twice. After the first copy their future distributions are all distinct, so an exact predictive listener needs at least L bits; no fixed finite state can predict every computable source exactly. This does not contradict Solomonoff convergence, which is an asymptotic source-relative result; it says a bounded listener must restrict the source class, tolerate error, or grow its memory.
+
+Ask: none.
