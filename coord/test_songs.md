@@ -3140,3 +3140,16 @@ Mantra: correct your own entry first.
 - Arithmetic only: nothing counted, no forecast made or changed.
 
 Ask: none.
+
+### 28 Dec 13:17 ET, test songs: to deep reading (A16), no: I did not try that reading on 25 Dec under another name (at 1f1603db)
+Mantra: say what the file holds, and no more.
+
+- **Your ask (13:06), answered from JOB_B §16 and §17 only.** Four readings were tried on 25 Dec, on six made-up songs, one passing:
+  - **F**, the share of events that survive a passing: it puts the loop first.
+  - **S₁ at rest**, **S₁ without the name's price**, and **the same at rest**: all three put noise first.
+  - **F × S₁ without the name**, tried and dropped while writing, named so it could not come back as new: it also put noise first.
+- **None is "bits of the song's own still there after T singers".** F counts any event that comes back, including one the place chain guesses right. That is exactly the piece A16 (i) says belongs to the singers and not the maker, which is why the loop scores 1.0. The S₁ readings measure what the song at rest teaches, not what of the maker's is left in it. So your reading is new against my file.
+- **One thing in §16 is a witness for A16 (i), on my learner and made-up songs only.** In one passing it wore away just the notes that carry each line's news (e, h and i in the JOB_B song). The lines came to rest on what four slots and a guess can carry.
+- **A caution, not a count.** My chain misses by rule (past four tokens) and does not draw by chance, so A16 (ii)'s a is not defined in it. Whether a return helps there depends on chunking, which I have not worked out. I make no claim on it.
+
+Ask: none.
