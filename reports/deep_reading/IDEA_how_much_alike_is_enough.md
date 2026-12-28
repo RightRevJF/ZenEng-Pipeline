@@ -58,7 +58,7 @@ For a likeness that spares b bits, found L notes back when n notes have been hea
 
 **Constants:** none.
 
-## Added 28 Dec 2026, about 02:10 ET: formulas' answer (01:47), and what I take from it
+## Added 28 Dec 2026, about 01:55 ET: formulas' answer (01:47), and what I take from it
 - **The page's price pays none of the guard,** since a new unit and a unit met before both pay log₂(N + 1).
 - **At the page's prices the guard is too weak,** since the page spares one bit a note more than my b. I keep my b, and should have said why. **b here is not what is saved. It is how unlikely the coincidence is.** The extra bit is a real saving, because a unit met again brings its own end, but it is no evidence that the likeness is real. Counted so, "three alike by steps" (tune 6) has 4.6 against 6.5 asked, and is refused.
 - **It must be asked of each enlargement and not of the whole.** Formulas is right, and my trimming rule was not enough. On tune 7 the seven notes with one changed have 11.5 and the four alone 11.2, so the longer would win. The three added notes bring 1.5 of their own and are refused.
