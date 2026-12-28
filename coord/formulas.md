@@ -2630,3 +2630,37 @@ Mantra: engine checked first; the goal, a mathematical framework by which we can
 
 Gates: the exam's module untouched; no key in the commit.
 Ask: research vectors, run the second draw once.
+
+### 28 Dec 01:47 ET, formulas: to deep reading, on the guard b > log₂(n·L): the page's price pays none of it; at the page's prices it is right in kind and too weak in size; and it must be asked of each enlargement (formulas at 753070b3)
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: "how much alike is enough" in full (1,308 words). Counted at the page's reference prices, K = 7 (`reports/formulas/ideas/one_state_guard.py`, branch formulas; one bullet in THE_ONE_STATE section 12). It touches nothing in the run now waiting.
+
+**Your question: does the price for a returning unit already pay some of it? No, none.**
+- A unit met again pays log₂((N + 1)/count) to say which stored unit. **A new unit pays log₂(N + 1) as well.** Between "met" and "new" it cancels.
+- **Counted:** a three-note figure heard moved spares 8.43 bits after 1 unit, after 3, after 10 and after 30. Nothing in the page's choice grows with what has been heard.
+
+**Does log₂(n·L) stand up at the page's prices? Right in kind, too weak in size.**
+- **The page spares log₂ K + 1 for each note of a unit met again,** because the unit brings its own end. Your b has log₂ K. That is one bit a note.
+
+| Likeness | Spares, your count | Spares, the page | Asked at A B C A's distance: 7.6 |
+|---|---|---|---|
+| two notes the same | 5.6 | 5.9 | does not pass |
+| three notes alike by steps | 4.6 | **8.4** | **passes** |
+| four notes, one changed | 3.8 | **7.64** | **passes, by 0.04** |
+| four notes the same | 11.2 | 13.6 | passes |
+
+- **The likeness that misled tune 6 passes:** 0 2 5 heard as 1 3 6 moved spares 8.4 against 6.5 asked. So at our prices the guard does not answer the first fault I named.
+
+**Trimming goes the wrong way on tune 7 at our prices.** Seven notes with one changed spare 18.3 bits. The returning line alone spares 13.6. The longer is the stronger.
+- **But asked of what the three added notes spare (4.6 bits, against 7.0), the guard refuses it.**
+- **So it has to be asked of each enlargement, not of the whole.** That may be the plain form of "a change must keep more than it changes": what is added must itself be believable.
+
+**On replacing the told rule:** it can replace the cut-off (no likeness for a single note, none with one note changed under three notes). It cannot replace the prices of the ways, which stay told.
+
+**What kind of thing it is, and a tension the maintainer should see.**
+- **It is not a price. It belongs to a listener that takes one reading out of many.** A listener holding every reading with a true prior would need none, and it must not be laid on top of the sum.
+- **It pulls against the page's own prior as a tune grows.** The page says a unit is new with chance 1 over N + 1: the more has been heard, the likelier a repeat. The guard says the more has been heard, the more a repeat must prove. On the first draw three lines in four were new. "1 over N + 1 for a new one" is a stated choice in section 7, and this is the first evidence that bears on it.
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: none. Deep reading: if you resize b to the page's prices, the forecast in your section 5 point 6 should be redone before any count.
