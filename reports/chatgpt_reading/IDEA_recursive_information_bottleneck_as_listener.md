@@ -105,6 +105,32 @@ The listener's only new evidence at time t is the note X_t. Its entire earlier e
 
 The causal-state limit is the exact endpoint: two histories belong together if and only if they give the same distribution over the entire future. Finite-memory RIB is a lossy, recursively updated approximation to that ideal. This is the strongest candidate so far for a mathematical rule of what a listener should remember.
 
+## 8. The hidden memory bill: the update law itself
+
+A small state register does not make the whole listener small. The update function and future decoder are part of the machine. For a deterministic transition table δ: Q×Σ→Q with K states and an event alphabet of size A, a naive fixed-width encoding costs at most
+
+    L(δ) = K A ceil(log₂ K) bits.
+
+A next-event decoder with one A-way distribution per state, stored to b bits per independent probability, costs approximately
+
+    L(decoder) = K(A−1)b bits.
+
+For a stochastic transition table, the naive cost is much larger:
+
+    L(stochastic δ) = K A (K−1)b bits.
+
+These are simple upper bounds for literal tables; a compact program or shared grammar can encode them more cheaply, but its program length must be counted instead. The online state register may need only ceil(log₂K) bits, while the transition and prediction tables can require thousands or millions of bits.
+
+**Made-up calculation.** With K=4 states, A=3 note-event symbols and deterministic transitions, the table needs 4×3×2=24 bits. If each state's three-way next-event distribution stores two probabilities at 4 bits each, the decoder adds 4×2×4=32 bits. The machine's live state is only 2 bits, but its literal model is 56 bits. This is why the state cap and model-description cost must be kept separate.
+
+A more complete objective for selecting a fixed predictive machine is therefore not just RIB's online coding rate. It must also account for the model code:
+
+    total description = L(update rule, decoder)
+                     + L(initial state)
+                     + Σ_t −log₂ P(X_t | S_(t−1)).
+
+This is the prequential/MDL form of a recursive predictive description. It charges for the rule, the starting state and the notes not predicted by that rule. RIB helps choose a predictive state update; MDL helps prevent the update table from becoming a free hidden archive. Neither term supplies an aesthetic criterion.
+
 **Strongest doubt.** The objective could create a superb predictor and still create dull music. Predictive relevance is not aesthetic value. RIB may solve the listener's memory and coherence problem, but the engine still needs a separate, non-circular principle for choosing among equally predictive continuations—one that can account for surprise, expressive shape, singability and emotional consequence without simply inserting a human taste score. That is the next unsolved bridge.
 
 **Important budget correction.** The current THE_ONE_STATE value C_hold=17 bits caps the dearest Open reading, with Pending outside the bound. It is not a cap on the entire listener state. The hard C-bit RIB register is a proposed separate architecture or a redesign of the present bounds, not an implementation already shown to fit C_hold.
