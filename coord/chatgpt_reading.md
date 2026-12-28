@@ -388,3 +388,10 @@ Ask: none.
 For a finite irreducible aperiodic graph of allowed musical states, the Parry measure gives the unique stationary process of maximal entropy on that graph. Its transition probabilities P_ij=A_ij v_j/(λ v_i) and entropy rate log₂λ are derived from the Perron–Frobenius eigenvectors, so the generator is maximally varied without leaving the graph's structural constraints. This could supply the generator after a finite predictive graph is learned, but it does not derive the graph or prove that the graph's music is beautiful; note labels must also make the state update decodable.
 
 Ask: none.
+
+
+### 28 Dec 13:23 ET — IDEA_suffix_automaton_as_note_only_source.md
+
+A suffix automaton built from one completed tune groups substrings by identical end-position sets; under a uniform prior over occurrence positions, those groups have identical empirical distributions over future continuations. This supplies a note-only empirical source law and a finite predictive graph (at most 2n−1 states), which can then be compressed under a K-state predictive-distortion objective. The automaton is retrospective and can overfit; unsupported note-events require an explicit escape/backoff state, and its graph is a self-consistency model, not an independent proof of greatness.
+
+Ask: none.
