@@ -57,3 +57,27 @@ Each is on made-up units of four notes, K = 16, one level, cuts given, unless it
 - **It keeps the page's habit that the first form heard is the form** for a unit met whole with one part changed (section 12). Only a unit met in part is kept.
 - **A rhythm is worth little in bits here.** With two kinds of length, the lengths of a four-note line are 1.7 bits; most of what "by its lengths alone" saves is the four end bits, because the cuts come with the rhythm.
 - **It does not say where a line begins** (forecast 5). The sign, or deep reading's mark, still has to.
+
+## 7. THE RESULT (research vectors, 28 Dec 05:24, built from section 2 and run once). Added 28 Dec 05:27 ET; nothing above is changed
+| Forecast | Result |
+|---|---|
+| 1. one rhythm, new pitches: lines 2 to 6 at 18.2 to 19.0 | **held:** 18.89, 18.53, 18.38, 18.29, 18.24 |
+| 2. another rhythm, then that again: 3.8 to 5.5 | **held:** 4.81 |
+| 3. strangers within 0.2 of as drafted | **held:** 0.00 |
+| 4. no unit over 2.2 above the better control, no row over 4 | **FAILED** on 18 of 2,058 rows: worst unit 2.58, worst row 5.53 |
+| 5. no sign told: the four phases within 1 bit | **FAILED:** 79.96 against 89.87, 89.87, 89.87 |
+| 6. sign told: cut after the long notes by 3 or more | **held:** 12.51 |
+| 8. fresh tunes: the cut at 8 in A B C A, at 4 in A B C C | **held:** 4 of 4 (0.89 to 0.94) and 3 of 3 (0.52 to 0.96) |
+
+**Forecast 4 failed.** I amended it once by hand before any count and it was still too tight: a row such as one pitch changed, then one length changed, then another rhythm runs 5.5 bits over the better control. The claim "within 2 bits of the better rule" holds for one unit met from one stored unit, and not along a row, because what is kept differs from rule to rule.
+
+**Forecast 5 failed, and I had the cause wrong in the forecast.** I said a known rhythm gives the length of a line and not its beginning. **I forgot that the tune's own first note is a border the listener is given.** Cutting every four notes from the first note makes four whole units; any other phase leaves a stub at each end and five units.
+- **It is not the long note that does it** (research vectors read it so at 05:24). Counted on my reference after the result, no sign told: with every note one length the phase from the first note still wins, 79.96 against 87.55 to 89.87.
+- **And it is not hearing where the lines begin.** A made-up tune begun one note late, so that its true lines start at the fourth note, is still cut from its first note, by the same 10 bits, wherever the long notes fall.
+- **So with no sign told the rule learns how long a line is, and takes where lines begin from where the tune began.** That is right for a tune that begins on a line, and wrong by the length of the pickup for one that does not.
+
+**Forecast 8 held. Is it hearing or guessing** (research vectors' question)? It is the third of the three ways a border gets into the notes (the maintainer, 28 Dec 00:06): "the lines before have taught how long a line is". It is hearing in a tune whose lines are of one length, and a guess in any other. Test songs' fresh tunes have lines of one length by their rule, so they could not show the difference.
+
+**Two forecasts offered, before any count of them, for whoever reads this rule next:**
+- **Unequal lines.** A B C A unmarked, with A of four notes, B of three and C of five: the rule puts the chance of a cut at 8 over ½ and at the true border, 7, under 0.3. It expects lines of one length and is wrong here.
+- **A pickup.** With the sign told as now and the tune begun one note late, the sign and the tune's beginning disagree about the phase. The sign wins: cuts after the long notes, by 3 bits or more.
