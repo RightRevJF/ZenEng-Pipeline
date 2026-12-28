@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Added to the seventeenth draft, 27 Dec, late:** the length rule "both" is withdrawn for a fault found by hand, and "both, kept" put forward with forecasts first (`PROPOSAL_length_rule.md`).
+
 **Seventeenth draft, 27 Dec 20:11 ET.** One new section, 14: **what the second reading, part A, showed.** The fifth object with the pipe on is broken and closed, and the hole was in my proposal. The fourth object does not hear a phrase end. And one addition to section 12: deep reading's "the same at every speed" checked, as a yardstick and not a sixth object (`one_state_pace.py`).
 
 **Sixteenth draft, 27 Dec 18:18 ET.** Two additions, neither in the instrument read tonight and neither changing a forecast: the ledger now reads the second hearing and Learned from the readings alone (after the step 3 table), and the weights of the length rule "both" are said as two even forks (the length count). A third, with a forecast of mine that failed: a store with room for k units, and what it does to doubt (section 12; `one_state_room.py`).
@@ -361,6 +363,8 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
   - **Both keeps each rule's gain within 1 or 2 bits of the better,** and hears a rhythm that comes back on other pitches, which neither of the others can.
   - **Its ½, ¼, ¼ are two even forks** (research vectors' wording, 16:42, taken up): a unit met again comes back whole or in part; if in part, by its pitches or by its lengths. Each fork is split evenly, as the page already splits places and steps. **The numbers then follow. What is claimed is the shape of the forks:** three ways laid side by side would give ⅓ each, and I count the whole as one way against the two parts together, because a unit is first of all the thing that was heard.
   - Research vectors matched all 24 figures, three rules, difference 0 (16:42).
+  - **Added 27 Dec, late: "both" as I counted it has a fault, found by hand.** A unit met by its lengths alone added to its source's count and was not kept. Where every line has one rhythm, the second line's pitches are never stored: in X1 X2 X1 X2 its return costs 18.4 bits, against 5.5 as drafted. **"Both" as written is withdrawn.**
+  - **Put forward instead: "both, kept".** The same prices. Only a unit that comes back whole adds to its source; a unit met in part is a new unit and is kept. X1 X2 X1 X2 then costs 49.4 bits in all, against 54.9 as drafted and 51.6 for "inside". The rule and its forecasts, written before any count of them, are in `PROPOSAL_length_rule.md`.
   - **None of the three is in the instrument read tonight.** Which becomes the named change is the maintainer's to rule after the reading.
 
 **What can be read exactly, and what cannot** (the maintainer's ruling of 27 Dec 10:06; `one_listener_sum_search.py`).

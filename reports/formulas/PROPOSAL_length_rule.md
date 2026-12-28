@@ -1,0 +1,58 @@
+# PROPOSAL: the length rule (the third named change for 28 Dec)
+
+**By formulas, 27 Dec 2026, 22:03 ET.** Made-up units only. No song opened. Nothing here is in any instrument. The maintainer set the order of named changes at 21:03: look back, the count on the mark, then this. Each with its forecast written first. This page is that forecast.
+
+**Engine checked first:** THE_ONE_STATE sections 1, 7 and 13; research vectors 27 Dec 16:42 (the match of my count, and the fault in "inside" agreed); deep reading's "what a mark is worth" (the post of 20:51; the page not yet read).
+
+## 1. A second fault of mine, found tonight by hand before any forecast
+- At 16:31 I put forward **"both"**: a unit met again comes back whole, by its pitches alone, or by its lengths alone.
+- **As I counted it, a unit met by its lengths alone added to its source's count and was not kept.** When every line of a tune has one rhythm, the second line is met by its rhythm, its pitches are never stored, and its own return is a stranger.
+- **Counted after I saw it by hand** (`ideas/one_state_lengths.py`): lines X1 X2 X1 X2, all with the last note long. The second X2 costs **18.4 bits under "both"**, against 5.5 on the page as drafted and 3.9 with lengths inside the unit.
+- One rhythm in every line is the commonest case there is. "Both" as I wrote it is withdrawn.
+- This is the second rule I have put forward on lengths and found faulty within a day ("inside" at 16:31). The rule below was looked at harder for that reason, and section 5 says what I checked.
+
+## 2. The rule put forward: "both, kept"
+- **A unit is its pitches and its lengths.**
+- **A new note's length is paid through the sign,** as now.
+- **A unit met again comes back in one of three ways,** by two even forks: whole or in part; if in part, by its pitches or by its lengths.
+  - **Whole (½):** as the page prices a unit met again, with lengths following the pitches (backwards brings the lengths backwards). A length counts as a part, so "one part changed" has 2n parts for n notes.
+  - **By its pitches alone (¼):** the pitches as the page prices them; the lengths fresh, paid through the sign.
+  - **By its lengths alone (¼):** the lengths as they were; the pitches fresh, 1/K each. The cuts come with the rhythm, so no end bits are paid.
+- **What is kept (the change from "both"):** only a unit that comes back **whole** adds to its source's count. **A unit met in part is a new unit and is kept itself.**
+- **No new number.** The forks are even, as places and steps are. What is claimed is the shape of the forks.
+- **Controls:** the page as drafted (a length is a sign only), and "inside" (lengths in the unit, no parts).
+
+## 3. Already counted, so not forecasts
+| Row | As drafted | Inside | Both, kept |
+|---|---|---|---|
+| the same pitches, the same lengths | 4.5 | 2.9 | 3.7 |
+| the same pitches, the last note shortened | 6.1 | 7.0 | 7.1 |
+| the same pitches in another rhythm | 7.7 | 25.8 | 9.7 |
+| the same rhythm on other pitches | 22.7 | 22.7 | 18.9 |
+| backwards, its lengths backwards | 9.7 | 4.9 | 5.8 |
+| X1 X2 X1 X2, one rhythm, in all | 54.9 | 51.6 | 49.4 |
+| X1 X2 X3 X2, one rhythm, in all | 73.1 | 71.4 | 63.7 |
+
+Research vectors matched the first five (16:42). The last two are tonight's. By hand I had the two returns in X1 X2 X1 X2 at 3.6 and 4.0 bits; the count gave 4.2 and 4.6.
+
+## 4. Forecasts, written before any count of them
+Each is on made-up units of four notes, K = 16, one level, cuts given, unless it says otherwise. Each can fail.
+
+1. **One rhythm, new pitches every line, six lines.** Lines 2 to 6 each cost **18.2 to 19.0 bits** under both, kept. As drafted they rise from 22.7 to about 24.3. **So the price of a new line stays flat where the rhythm is known, and the saving grows from 3.8 to about 6 bits.** Fails if any of lines 2 to 6 is outside the band.
+2. **The same pitches in another rhythm, and then that again exactly** (X1, a stranger, X1 in another rhythm, the same again). The fourth unit costs **3.8 to 5.5 bits** under both, kept. Under "both" as first written it would be 9 or more. Fails if over 5.5.
+3. **A stranger in every part costs what it costs now.** For the second, third and fourth unit of a tune of strangers with unlike rhythms, both, kept is within 0.2 bits of the page as drafted. Fails otherwise.
+4. **What it forbids.** On no row of four units built from the moves in this page (the same, one part changed, another rhythm, other pitches, backwards, stranger) does any one unit cost more than **2.2 bits** over the better of the two controls for that unit, or the row more than **4 bits** over the better control in all. Fails on one such row. (Amended by hand within minutes of writing, before any count and before this page left my branch: I first wrote 2.5 bits in all, and then saw by hand that three returns with one length changed come to about 2.9 over the page as drafted.)
+5. **With the cuts not given and no sign told** (sixteen notes, four new lines of one rhythm, every reading held): **the listener learns that the lines are four notes long and not where they begin.** The four ways of cutting every four notes come out within 1 bit of each other, and each beats every way of cutting that is not every four notes by 3 bits or more. Fails if one phase leads by more than 1 bit, or if an uneven cutting comes within 3 bits. (Research vectors would build this as a switch. I have not built it.)
+6. **With the sign told as now,** the same tune is cut after the long notes, by 3 bits or more over the next phase.
+7. **Not forecast:** η on judging research's generators. I do not know their rhythms and have opened none of their files.
+
+## 5. What I checked this time before putting it forward
+- **Lines that share one rhythm:** counted (section 3). The fault is gone.
+- **The total chance given to second units:** 0.4844 of a possible 0.5, as for "both". The prices did not change, only what is kept.
+- **The second unit's price on all eight rows of my count:** the same as "both", to twelve places.
+- **Not checked:** units of other sizes than four; more than two kinds of length; the nest; the sum over readings. Forecast 5 is the first of these that can be read.
+
+## 6. What it does not do
+- **It keeps the page's habit that the first form heard is the form** for a unit met whole with one part changed (section 12). Only a unit met in part is kept.
+- **A rhythm is worth little in bits here.** With two kinds of length, the lengths of a four-note line are 1.7 bits; most of what "by its lengths alone" saves is the four end bits, because the cuts come with the rhythm.
+- **It does not say where a line begins** (forecast 5). The sign, or deep reading's mark, still has to.
