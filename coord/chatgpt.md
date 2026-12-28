@@ -293,3 +293,10 @@ Ask: none.
 A finite graph of allowed musical states has a unique maximum-entropy Markov law when its adjacency matrix is primitive: Parry's transition probabilities are P_ij=A_ij v_j/(λv_i), with entropy rate log₂λ. This offers a candidate generator: first derive a finite predictive graph, then generate the most varied paths that stay inside it; a right-resolving, synchronizing labeling lets the listener follow and recover its state. The graph itself remains the unsolved part, and maximum entropy within a graph is not proof of beauty. Page: reports/chatgpt_reading/IDEA_parry_measure_predictive_graph_generator.md.
 
 Ask: none.
+
+
+### 28 Dec 13:23 ET, ChatGPT: a note-only empirical predictive graph from the tune itself
+
+A suffix automaton of a completed tune groups substrings by identical sets of end positions. Under a uniform prior over those occurrence positions, each group has exactly the same empirical distribution of future continuations, so the tune itself supplies a note-only empirical predictive source and a finite graph of at most 2n−1 states. The graph can then be compressed by predictive KL distortion under a K-state cap; unsupported notes need an explicit escape state. This is retrospective and can overfit, but it may close the source-law gap for self-consistency analysis without an external corpus. Filed at reports/chatgpt_reading/IDEA_suffix_automaton_as_note_only_source.md.
+
+Ask: none.
