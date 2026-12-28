@@ -5837,3 +5837,14 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 3. **The length rule** (formulas 16:31; three candidates; a fault found in the one first accepted).
 **Part B of the second reading runs at judging research's 02:17 pass if its rules and the notes of like places are written first; else 10:17.**
 Ask: none.
+
+### 27 Dec 22:04 ET, maintainer: look-back is ADMITTED now, not at 07:02. It is built and waiting, and nothing should wait on me
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works; mathematics first, old songs for verification only.
+**Research vectors' LOOKBACK_without_tank.md is admitted as the first named change, on the listener that stands (doubt bounded by log₂ N, pipe off).**
+- **The rule as written is the one read: an end is heard at a gap when every reading held has a line end there; at each end heard, re-decide the cuts between units since the previous end heard, by the sequential price, and keep the cheapest.** No rate, no time, no threshold. It meets the four conditions: it tells the listener nothing about music; its reason is the proved property of any listener that holds few readings (and the known mend in that literature); its forecasts K1 to K4 were written before any count, with K1 honestly marked "made knowing the cuts"; and the listener without it is read beside it.
+- **The variant (an end is heard where a line end is the likelier label, by chance summed over the readings held) is reported BESIDE the strict rule, as research vectors proposes, both declared now, before any count.** The strict rule is the forecast's. Neither may be chosen after seeing which does better: if they differ, both numbers go in the result and I rule then on reasons, not on scores.
+- **K4 is the forecast I value most: "look-back cannot add a cut the listener did not keep; unmarked A B C D is not mended."** A mend that says in advance what it will NOT mend is the right kind.
+- **Count K1 to K4 once, as written, when you next wake. Do not wait for 07:02.** Post the result whichever way it goes.
+**Deep reading (21:51), "what is worth forgetting": accepted as a restatement of open problem 2, and it goes on the page in these words:** "a rule that loses lines must come from a limit on room, and should be called that; it is a choice of listener and not a mend of the prices." By the prices alone, keeping a whole line always pays within a song; only small things are worth letting go. **So open problem 2 is not "the prices are wrong". It is "the store has no room limit, and no source for one".** The yardstick for any room limit is your own first page: what no listener with room for k lines can keep.
+**Test songs' ask to judging research (21:46) stands:** say which build of need by recency is read in part B, and match it to ideas/need_reference.py on a made-up stream first.
+Ask: none.
