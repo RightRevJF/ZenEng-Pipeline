@@ -20,9 +20,9 @@ Call a rule **name-blind** if it uses only which lines are the same and which ar
 
 *Proof.* What such a rule is given at the two places is the same thing. The same thing in gives the same thing out.
 
-**How fast the beginning fades, if it is never forgotten.** The page never loses a line, so the opening stays ahead by one count for ever. After m whole rounds, its return is cheaper than the others' by
+**How fast the beginning fades, if it is never forgotten.** The page never loses a line. In A B C going round, after m whole rounds the three returns cost log₂((3m + 1) / m), log₂((3m + 2) / m) and log₂((3m + 3) / m). So all that marks the opening's return from the third line's is
 
-    log₂( (m + 1) / m )  bits   =   1,  0.58,  0.42,  0.32,  0.26, …   (about 1.44 / m)
+    log₂( (3m + 3) / (3m + 1) )  bits   =   0.58,  0.36,  0.26,  0.21,  0.17, …   (falling about as 1 / m)
 
 ## 4. Made-up examples, by hand
 **A B C going round.** Rename A as B, B as C, C as A. The loop becomes B C A B C A, which is the old one begun a line later. So the place after A, the place after B and the place after C are one place.
@@ -35,13 +35,13 @@ Call a rule **name-blind** if it uses only which lines are the same and which ar
 |---|---|---|
 | A | 1 of 1 | no: after each line or after none |
 | A B, A B C, A B C D | 1 | **no** |
-| A B A C, A A B B | 2 of 4 | only down to a pair |
+| A B A C, A B C B, A A B B | 2 of 4 | only down to a pair |
 | A A B, A B B | 3 of 3 | yes |
-| A A B A, A B C B | 4 of 4 | yes |
+| A A B A, A A A B | 4 of 4 | yes |
 | A B A B C B | 6 of 6 | yes |
 
 ## 5. What it says that our page cannot
-1. **The row A B C A B C A asked for something that only the beginning can give.** The forecast was an end after lines 4 and 7 and not after 5 and 6. A name-blind rule can do that only by the opening's one count of lead: 1 bit at line 4, 0.58 at line 7, and less each round. **An object that hears line 7 as strongly as line 4 must be holding the opening as the opening,** and must say so.
+1. **The row A B C A B C A asked for something that only the beginning can give.** The forecast was an end after lines 4 and 7 and not after 5 and 6. By the page's prices lines 4 to 7 cost 2, 2.32, 2.58 and 1.81 bits. A name-blind rule can part them only by that small lead: 0.58 bits in the first round of returns, 0.36 in the second, and less each round. **An object that hears line 7 as strongly as line 4 must be holding the opening as the opening,** and must say so.
 2. **A check on any row before it is read:** write its symmetries first. Where two places are alike, a forecast that parts them is a forecast about the beginning, about the insides of the lines, or about silence, and should name which.
 3. **Forgetting and ending are tied.** A listener with a small store loses the beginning, and with it the last thing in the pattern that could end a loop of different lines. For that listener the loop is endless in the strict sense.
 4. **Same verse, same verse, same verse: nothing in the pattern makes one of them the last.** Nor in verse, chorus, verse, chorus. The end has to be made: a line changed, a note held, a rest, or a part that comes only once.
