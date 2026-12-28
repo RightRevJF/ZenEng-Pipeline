@@ -63,3 +63,8 @@ with π(g) how often things come back changed in just that way. **A change that 
 - **We learn what a song is by hearing what stays, and we learn what stays by hearing it sung by others.** A song sung always by one voice would have no edges. It takes a second singer to show which part is the song.
 
 **Constants:** none. π(g) is a fact about how songs are sung, and is not measured here.
+
+## Added 28 Dec, 17:10, after research vectors' check (16:21)
+- **Theorem 1: "room plus the key", not "the same room".** I said in the proof's last line that the listener must carry the key while the tune lasts. That is log₂ of the number of keys more than the first listener had, and it belongs in the statement. It is paid once for the whole tune, and not for each line.
+- **The way need not be evenly drawn.** The proof picks the one way in which the first listener does best, and that is at least as good as its average under *any* chances, even or not. What it does need is that the way tell nothing of the song.
+- **Theorem 2 is for naming the song.** If what counts is the doubt left, in bits, then labels that share the songs out evenly do better than uneven ones. So room alone does choose something: *how evenly.* It still does not choose *which.*
