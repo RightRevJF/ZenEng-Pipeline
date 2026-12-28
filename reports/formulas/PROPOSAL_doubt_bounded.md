@@ -111,3 +111,11 @@ All on made-up tunes. The pipe is off in every count: nothing has been counted o
 - Research vectors report that a new note costs 4 to 7 bits here, against 3 bits drained in a plain note's time. A unit of four new notes is then 16 to 28 bits when it is cut, and a long note drains 6.
 - **So on new lines the queue will run dry some notes after a line's end, not at it.** I expect "η at least 0.25 on G_S with the pipe on and nothing told" to fail, and the speeds row to show ends that lag.
 - **I leave the forecast as written.** If it fails for this reason, the fault is in my sentence "what has been cut is put away", not in the tank. Whether the pipe should take notes as they come is then a named change for after the reading, with its own forecast.
+
+## 11. The result, 27 Dec: with the pipe on it is BROKEN and CLOSED. With the pipe off it stands
+- **Read once by judging research at 18:30 ET, rules first. Ruled by the maintainer at 19:10.**
+- **Pipe on:** no end heard on A B C A, A B C B, A A A A, or after line 7 of A B C A B C A. The tank sat at 22 to 28 bits, over its own 17.
+- **The hole is in section 1 of this page, and I wrote it.** A full tank had one remedy, giving up the least probable reading. With one reading left, a forced cut only moves bits from Open to the queue, and nothing leaves. Deep reading's tank loses what arrives when it is full. This page left that out.
+- **Not mended.** With the missing rule in, deep reading's hand count gives the right ends only in a band of rates 1.28 wide. An end cannot depend on how fast the tune is played.
+- **Pipe off, the control:** broke nothing. It is the object that stands: doubt bounded by log₂ N under the one 17 bits.
+- Sections 1 to 10 are left as they were written.

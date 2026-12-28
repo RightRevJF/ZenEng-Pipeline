@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Seventeenth draft, 27 Dec 20:11 ET.** One new section, 14: **what the second reading, part A, showed.** The fifth object with the pipe on is broken and closed, and the hole was in my proposal. The fourth object does not hear a phrase end. And one addition to section 12: deep reading's "the same at every speed" checked, as a yardstick and not a sixth object (`one_state_pace.py`).
+
 **Sixteenth draft, 27 Dec 18:18 ET.** Two additions, neither in the instrument read tonight and neither changing a forecast: the ledger now reads the second hearing and Learned from the readings alone (after the step 3 table), and the weights of the length rule "both" are said as two even forks (the length count). A third, with a forecast of mine that failed: a store with room for k units, and what it does to doubt (section 12; `one_state_room.py`).
 
 **Fifteenth draft, 27 Dec 16:30 ET.** Two additions, neither in the instrument read tonight and neither changing a forecast: where the order of hearing enters the price (section 12; `one_state_order.py`), and the counted answer to whether a note's length is part of a unit (`one_state_lengths.py`).
@@ -432,6 +434,14 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
   - **What it costs:** a line that comes back after m others is a stranger unless there is room for about m + 1 to m + 3 units. X Y Z W X Y Z W costs 100 to 107 bits at room 1 to 3, and 68.7 at room 4.
   - **A small room also makes news cheaper.** A new unit costs log₂(N + 1) more as the store fills, and a listener that holds little pays less for a stranger (X Y Z X: 51.6 bits at room 1, 53.1 at room 2).
   - **So the two open problems are one in the mechanism too:** let the store lose lines, and most doubt settles with no rule for settling it. Not all of it.
+- **The least pace, s(i) (deep reading, "the same at every speed", written after the second reading's result and marked so; checked 27 Dec, `one_state_pace.py`).** s(i) is the largest, over every stretch that finishes at i, of bits paid over beats. The lower it stands, the larger the end.
+  - **It is a yardstick, not a sixth object.** It prices nothing and keeps nothing. It reads Paid from a listener and beats from the notes, so each named object has its own s.
+  - **Its identity holds:** a tank with a pipe of c and no ceiling is dry after i exactly when s(i) ≤ c. 31,884 places on 2,000 random rows, no disagreement. So it is the tank at every speed at once, as claimed.
+  - **The late-return row, with the page's prices:** the returning A stands at 3.32 bits a beat after two other lines, 3.55 after three, 3.83 after five. A later return is a smaller end, as deep reading says. The fourth object says the opposite (the fall grows). No made-up row can say which is right.
+  - **At a return the largest stretch is the whole tune so far.** There s is only the mean of everything paid since the beginning over the beats since the beginning. It is the whole past that speaks, not the return.
+  - **On new lines s rises** (4.00, 4.20, 4.32), because the page charges log₂(N + 1) more for each new unit. So s is low only where something cheap is followed by something dear: the last place before news.
+  - **It does not hear an end that is followed by a return.** With the cuts not given, on A B C A in lines of four notes, the last held two beats, s stood low at notes 4, 8 and 16, and at a stray note 10. It missed note 12, the end of the third line, because the returning line after it is cheap.
+  - **It brings time onto the page with no constant.** A long note or a rest lowers s by adding beats. On that one tune the told price of a long note changed nothing in where s stood low. If that holds more widely, the sign for a long note need not be told.
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
 
@@ -654,3 +664,16 @@ For the instrument, where a line's price is not 5 bits, the forecast is in these
 - Section 10 has said since the first draft that a reading chosen with the whole song in view is not a listener.
 - **So the signed pair parts the page from the pointer as judging research designed it.**
 - **One caution for the build:** the cost of the cheapest reading is not the page's V. They differ by −log₂ of that reading's chance. On the pair's shortest record (14 notes) every state can be held, so V can be read exactly as a sum there.
+
+## 14. What the second reading, part A, showed
+Judging research read the pattern rows once at 18:30 ET on 27 Dec, its rules pushed first, nothing mended. The maintainer ruled at 19:10. I have read the posts. I have not opened judging research's records or files.
+
+- **The fifth object with the pipe on, the tank and the pipe, is broken.** It heard no end on A B C A or A B C B at either tempo, none on A A A A, and none after line 7 of A B C A B C A. The tank sat at 22 to 28 bits, above its own limit of 17.
+- **The proposal was mine, and the hole was in it.** I put "what is cut but not yet put away" in the tank and gave a full tank one remedy: give up the least probable reading. With one reading left, a forced cut only moves bits from Open to the queue. Deep reading's tank had the rule I left out: what arrives at a full tank is not kept. Test songs traced it within the hour. Research vectors had reported the forced cut firing up to 12 times a tune at 13:05, and I ruled the four choices with that figure in front of me.
+- **My forecasts for it.** One held: A B C A and A B C B read alike (10.38 and 10.91). The others failed: an end after the returning line, an end on four identical lines, the tempo rows. At 14:41 I said I expected ends to come late. They did not come at all, and I did not foresee a tank standing over its own limit.
+- **It is not mended.** Deep reading worked its own tank by hand with the missing rule in. It gives the right ends at one tempo and an end after every line at the other: a band of rates 1.28 wide. The maintainer ruled it closed. **What it leaves: an end cannot depend on how fast the tune is played.**
+- **The fifth object with the pipe off stands.** Doubt bounded by log₂ N under the one 17 bits broke nothing. It is led down garden paths on 10 of 22 cases, and no rule for what to give up mends that: merging readings with like futures gave 2 of 22.
+- **The fourth object, the fall in the present's load, grades returns and marks the first closing of a cycle. It does not hear a phrase end.** Its grading held (5.49, 3.90, 3.77; those rows had been seen). A B C A D held. **It broke on A B C A B C A: line 7 falls 0.10.** I offered that row. The fourth object is mine.
+- **ChatGPT's reading window had said so at 13:33, from the mathematics alone:** a cycle closing is not a phrase ending. Deep reading added why at 19:50: a loop moved on by one line is the same loop, so nothing that sees only same and different can part one place in it from another.
+- **Open problem 1, hearing an end, is as open tonight as it was this morning. So is open problem 2, a kept line is never lost.**
+- **Not read:** the 56-note records (part B) and the signed pair (part C). The page as drafted stays not read on long records, for the reason in section 13.
