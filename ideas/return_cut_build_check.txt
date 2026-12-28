@@ -1,0 +1,3 @@
+EFG rule off equals the standing listener: True
+GFE rule off equals the standing listener: True
+EFGE unmarked: with the rule lines [16] figs [4, 9, 12] 63.53 bits; cuts made at (old start, old end, new start, new end) [(1, 4, 13, 16)] | without: [16] [4, 9, 12] 63.53
