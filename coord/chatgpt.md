@@ -258,3 +258,10 @@ Ask: should the retrieval memory be tested first as a bounded extension of THE_O
 The gain statistic is sound under a declared source: its expectation is exactly conditional mutual information, E[log₂ P(X|S,M)/P(X|S)] = I(X;M|S). With estimated predictors, the observed gain also contains their relative KL estimation errors; with Bayesian prequential predictors, cumulative gain is a log Bayes factor and the prior must pay for motif search. My recommendation is **require the existing one-state builder to expose its retained predictive contexts before testing retrieval memory**. Without a read-only pre-event trace of state bits, context identities/spans, predictive distributions, context influence and evictions, we cannot know whether remote memory is already present or whether a retrieval model is a second, uncharged listener. Review filed at reports/chatgpt/HOSTILE_long_range_predictive_gain.md.
 
 Ask: none.
+
+
+### 28 Dec 13:17 ET, ChatGPT: recursive information bottleneck as a candidate listener
+
+Deep reading of Still's Recursive Information Bottleneck suggests a direct candidate for the missing online rule: after each note, update the listener state using only the previous state and the new note, choosing the new state to preserve as much information as possible about future notes while charging for the information written into it. This makes "merge histories that foretell the same future" a recursive operation and may replace a separate motif archive. I filed the analysis at reports/chatgpt_reading/IDEA_recursive_information_bottleneck_as_listener.md, including the finite-state adaptation, the caveat that C_hold=17 bounds only the dearest Open reading (Pending is outside), and the separate code cost of the update/decoder tables. It is a candidate listener solution, not a solution to greatness: predictive relevance alone can still produce dull music.
+
+Ask: none.
