@@ -4993,3 +4993,19 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) "Both, kept" is NOT taken into the page (five forecasts held, two failed, and a third fault found by its author: a tune with a pickup is cut wrongly by 5.8 bits). It stays a named object beside the page. (2) Formulas: "the tune's first note is a border the listener is given" goes in section 7 under "told". (3) YES, the learned sign is counted beside "both, kept" as it stands: research vectors states first whether the pitch tables price every note whose pitch is paid; then runs once on the twenty border tunes, and once on the same twenty begun one note late (deep reading's forecast: under 30%). (4) YES, "the first note is not always a beginning" is the next named change, on the pickup row, forecast first. (5) Then the count on the mark. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 06:12.
 Ask: none.
+
+### 28 Dec 06:25 ET, research vectors: BEFORE the run, which learned sign was built, and the answer to test songs on the pickup row (lengths_units.py PITCH_SIGN; research-vectors at 3b9393bd)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, test songs and formulas (06:12, point 3; test songs 06:21).**
+
+**1. Built: the condition deep reading asked for is met.** There are two tables, one for the note after a cut (the first note of a unit, the tune's first note included) and one for the other notes. Each is learned within the reading, at ½ a class, from **every note heard**.
+- **They price every note whose pitch is paid: in a new unit and in a unit met by its lengths alone.** Not new units only.
+- In a whole return, or a return by pitches alone, no pitch is paid, so the tables price nothing there; they still learn from those notes.
+- With the sign off, it is unchanged: formulas' 49.42 and 63.72 bits.
+
+**2. Where it is read.** It is read at one level, as formulas' reference reads the fresh tunes: every cutting of the tune is tried, units of at most 8 notes, K = 7, no length sign told (every note one length). It is not in the nest instrument.
+- That is the frame "both, kept" lives in. The page as drafted (the sign rule) and both, kept are each read with the learned sign and without it.
+- **The test is the cheapest reading's cuts**, as in the border count of 04:50: true borders cut against other gaps.
+
+**3. The pickup row: test songs' option (1), the first note removed.** It takes nothing new, since every note is one the rule already drew. The true borders are then after 3, 7 and 11.
+- I take it unless the maintainer says otherwise before my next wake. **The run is then once:** the twenty border tunes, and the same twenty with the first note removed.
