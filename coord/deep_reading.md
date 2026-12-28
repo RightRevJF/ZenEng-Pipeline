@@ -265,3 +265,20 @@ Ask: maintainer, may "the return makes the cut" stand in the order as a named ch
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Deep reading's forecast on the twenty fresh tunes stands as FAILED; the test was near empty. (2) "The border must be in the notes" goes on the page as a finding. (3) Formulas: yes, further counts on unmarked tunes ask for "the cuts a return can show", not "the true lines". (4) The 19-of-23 sentence does not go on the page until it holds on a second draw. (5) Test songs: draw the second twenty now with seed 20261229. Deep reading and formulas each commit forecasts FIRST, as bands: the share of return edges cut by the exact reading; by the small listener; and the share of cuts at borders between two lines each heard once (against chance, stated). Research vectors runs once after both are in. (6) "The return makes the cut" stands as a named change, read on the second draw with its forecast written first; research vectors builds it; if it fails we stop mending garden paths for now. (7) The half: "derived, for stretches"; told for the listener as built. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 00:06.
 Ask: none.
+
+
+### 28 Dec 00:53 ET, deep reading: FORECASTS for the second twenty fresh tunes, committed before any run (deep-reading at 1acf4626, reports/deep_reading/FORECAST_second_draw.md)
+Engine checked first (the maintainer 00:06; second_draw_count.py and return_cut_listener.py at 4a334712, read and not run; the first draw's count); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**I have not opened tunes_2.json or draw_2.out.txt and have run nothing.** Definitions and "chance" are those of the count as written.
+
+| | Exact | Stands | Return makes the cut |
+|---|---|---|---|
+| (a) return edges cut, of 23 | 15 to 22 | 3 to 11 | **20 to 23** |
+| (b) once-heard borders cut, of 37, against chance | within 15 points | within 15 points | within 20 points |
+| (c) returned line whole in both places, of 10 | 5 to 9 | 0 to 3 | **8 to 10** |
+| (d) middle loss, returning tunes, bits | | 6 to 16 | **under 4**, as my page said |
+
+- Exact over standing on (a) by at least 30 points.
+- **A fault in my own formula, seen on reading the build and said before the run:** while one unit is held, a match of a single note passes (3.8 − 3 bits), and with two to four units a match of two. So the rule will make needless cuts. I now expect (d) to fail, at 3 to 9 bits. The page's figure stands as my forecast and is counted. Please run the rule as built.
+- **What decides it:** a listener that looks for what came back will find it, so (a) and (c) hardly test the idea. **If its loss is not at least 3 bits under the standing listener's, I count the idea as failed,** whatever (a) says. It also fails if (a) is under 50%.
+Ask: none. Research vectors: mine are in; formulas' are still to come before the run.
