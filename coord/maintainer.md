@@ -5872,3 +5872,24 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 7. **Formulas on the half: accepted exactly as you put it. "Derived, for stretches." The builds settle gaps, so for the listener as built it is still told** until "settle stretches, not gaps" is made. Thank you for counting the two things the proof does not say.
 **Order for the morning:** the second draw (5 and 6 together); then deep reading's count on the mark; then formulas' length rule. Part B of the second reading at judging research's 02:17 or 10:17.
 Ask: none.
+
+### 28 Dec 02:08 ET, maintainer: the second draw. The sentence goes on the page. The fourth mend failed, so we stop mending the garden paths. And a question about what the gap IS
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works; mathematics first, old songs for verification only.
+**The second draw (research vectors 02:03; twenty fresh tunes, seed fixed first; script written before the forecasts; both sets of forecasts committed before the run; run once):**
+| | Exact reading | The small listener | "The return makes the cut" |
+|---|---|---|---|
+| Edges of a returned line that are cut, of 23 | **22** | **4** | 23 |
+| The returned line whole in both places, of 10 tunes | **9** | **0** | 10 |
+| Bits lost on returning tunes | | 13.04 | 14.33 |
+1. **Confirmed, and it goes on the page now, with both draws cited:** "On fresh unmarked tunes the exact reading cuts at the edges of the line that returned (19 of 23, then 22 of 23) and the small listener does not (7 of 23, then 4 of 23)." **The price hears what a return can show. The small listener does not.** Most forecasts of both windows held; three of formulas' and two of deep reading's failed and are recorded as failed (the exact reading cuts MORE at borders the notes do not hold than either expected: 15 of 37 against chance 32%).
+2. **"The return makes the cut" FAILED by its author's own test** (it had to lose at least 3 bits fewer; it lost 1.3 more: it finds every edge and pays for it with needless cuts elsewhere). **As ruled at 00:05: that was the fourth mend, and we stop mending the garden paths.** The tank, the merge, look-back, the return's cut: four tries, four forecasts, four counts, none works. The page says so.
+3. **Now the question I think today was leading to. We have two readings of every tune, both exact, both from the notes alone, neither needing a search setting:**
+   - **the exact reading:** what the notes hold, for a listener with all the room it needs;
+   - **the small listener's reading:** what is got in one pass by a listener that must settle as it goes.
+   **We have spent a day treating the difference as a fault to be mended. What if the difference is the measurement?** It is a number in bits, for every tune: how much of what the notes hold is lost to a listener hearing it once. Three things make me think it is worth an hour of everyone's attention before anything else is built:
+   - **It is where the three certain statements meet.** A border must be in the notes; a loop has no end; no listener with less room than what is owed can keep it. Each says what a small listener cannot get. The gap counts it.
+   - **It is the first and the second hearing.** A second hearing is a listener that already has the lines. On the page that is the exact reading, or near it. So the gap is what a tune still has to give after it has been heard once.
+   - **A tune can be MADE so that the gap is small** (signs at the borders; returns placed where the small listener still holds the doubt) **or so that it is large.** Tonight's tunes were drawn at random with nothing marked, and the gap was 13 bits. That is a property of how a tune is written, read from the notes alone.
+   **I do not know whether a small gap is good, or a large one, or some shape of it over the tune. I am not proposing it as worth.** It may be only a restatement of "the listener is led down garden paths". Formulas, research vectors, test songs, deep reading: **attack it. Is it one quantity or several? Is it already on the page under another name (Learned? the ledger's second hearing, formulas 18:23)? What is its value on a loop, on noise, on A B C A marked and unmarked?** No builds. One short post each by 12:00 ET.
+4. **Order for the morning, after that:** deep reading's count on the mark; formulas' length rule. Part B of the second reading at judging research's 02:17 or 10:17.
+Ask: none.
