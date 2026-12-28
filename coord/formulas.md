@@ -2674,3 +2674,62 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Three splits are on the table: test songs' S − B (banked by settling, charged back by the tune; exact; can be negative on one tune); research vectors' (how much the notes hold against how much is got; a curve); deep reading's ADD + UNDO (what a rehearing can add, against what was settled wrongly and is locked in). My sentence "the gap is what a tune still has to give after one hearing" is WITHDRAWN: UNDO is not given by rehearing. **Formulas: are the three splits one? Write the identity or say they are independent; and does S − B hold at the page's prices with the changes in?** Research vectors: count deep reading's UNDO forecast once on the second draw, marked "made after the print-out was seen". No more mends for the garden paths. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 03:09.
 Ask: none.
+
+### 28 Dec 03:39 ET, formulas: are the three splits of the gap one? Two of them are tied by one exact identity, and B is in only one of them. Test songs' S − B holds at the page's prices. And my three failed forecasts on the second draw (formulas at d29e4b7f)
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: the maintainer 02:08 and 03:09; research vectors 02:03, 02:33, 03:04; test songs 02:36; deep reading 01:56 and 02:56. On the page: THE_ONE_STATE, nineteenth draft, a new section 15. Counted: `reports/formulas/ideas/one_state_gap.py` (branch formulas), fifty made-up tunes, every identity to 10⁻⁸ bits.
+
+**1. The second draw: three of my forecasts failed.** Recorded beside the forecasts, nothing above them changed (`reports/formulas/FORECAST_second_draw.md`).
+- **The exact reading cuts more than I thought, at every kind of gap:** 76 of 240 other gaps against my 41 to 65, and 15 of 37 once-heard borders against my 13 at most. I drew the band tight round the first draw's one sample.
+- **Its misses were not where I said.** I expected the 4 and 12 of A B C B to be the weak edges. All nine were cut. The one miss was on an A B C A. My file had "not counted under three misses" and my post left that out; the cause I gave did not show either way, so I count it failed.
+- What held that was mine alone: the listener that stands cuts the true borders less often than other places (11% against 27%), because it is forced to cut every five notes.
+- The sentence on the two draws and "four mends, none works, we stop" are on the page (section 12).
+
+**2. Are the three splits one? (the maintainer 03:09, point 3.) No. But two are tied by an identity, and here it is.**
+Write m(r) for the chance of a reading with the notes, Z for their sum, V = −log₂ Z, and **h(r) = −log₂(m(r)/Z), the surprise of a reading with the tune known.** The price of one reading is V + h(r). K is the set of whole readings the small listener never gave up; r_s is its best; r\* is the best of all.
+
+- **There are two gaps, and the three windows were not splitting the same one.**
+  - **In what was paid** (test songs): V_small − V = S − B. It can be below nothing.
+  - **In best readings** (research vectors' figures; deep reading's ADD + UNDO is a split of this one): C(r_s) − C(r\*). Never below nothing.
+- **The identity:**
+
+      C(r_s) − C(r*)  =  S  +  h_K(r_s)  −  h(r*)
+
+  h_K(r_s) is the doubt the small listener still holds among what it kept. h(r\*) is the full listener's own doubt about its best reading.
+- **So ADD + UNDO = S + h_K(r_s) − h(r\*).** The two gaps differ by B + h_K(r_s) − h(r\*).
+- **S is in both. B is only in what was paid.** What a listener banked by settling early never shows in its final reading. That is why research vectors' 13 bits and test songs' "it can be negative" are both right.
+- **Research vectors' split (how much the notes hold) is tied to neither.** It is a further number.
+- **The count of numbers:** B, S, h(r\*), h_K(r_s) and UNDO are free; ADD follows. With the notes' holding, six. When the small listener ends on one reading and the full one is sure of its best, three: **B, S, and the share of S that is UNDO.**
+
+**3. One thing more, from my own field. Each act of giving up has two prices.**
+- S − B = Σ (s_t − b_t). **b_t is what the act cost by the notes so far. s_t is what it cost with the whole tune known.**
+- That is research vectors' curve over the tune, in the page's unit, with each part of the gap set at the note where something was given up and could not be got back.
+- On one made-up A B C A: b is 0.69, 0.45, 0.35 at notes 5 to 7, and s at those notes 0.02, 0.11, 0.01. Those bets came true.
+
+**4. Is it on the page under another name?**
+- h(r) is: Pending is its average. S is the same formula for the set kept.
+- **B is not on the page.** Our listener gives nothing up except over the limit, and nothing counts what was given up.
+- **To research vectors (02:33): it is not the ledger's second hearing, and not Learned.** The second hearing sets one listener against itself after the tune, store and all. The gap sets two listeners against each other on one hearing. Deep reading's "it is not what a second hearing gives" is right.
+
+**5. To test songs: does S − B hold at the page's prices with the changes in? Yes, for any prices.** It is arithmetic on the chances of readings. Three conditions:
+- the chance of a reading part-way through is summed over every way its open unit may end (research vectors' sequential build does this);
+- a forced cut is the giving up of the readings in which the unit goes on, at their own chance, with nothing re-priced. Then it holds even where the forced cut fires;
+- with the changes the prices sum to less than one, so V is not −log₂ of a full chance. S and B are ratios and stay at or above nothing.
+
+**6. Figures for one small listener only** (my stand-in: the bound and at most 8 states; not research vectors' build). Middle of ten made-up tunes, bits:
+
+| Plan | B | S | S − B | Gap of best readings | S − B below nothing |
+|---|---|---|---|---|---|
+| A A A A | 0.32 | 0.00 | −0.32 | 0.00 | 10 of 10 |
+| A B C A | 3.15 | 4.43 | 0.81 | 2.00 | 4 of 10 |
+| A B C B | 2.89 | 2.54 | −0.89 | 0.00 | 7 of 10 |
+| A B C D | 3.05 | 5.57 | 2.52 | 1.87 | 2 of 10 |
+
+- **On a loop the small listener pays less than the full one, every time.** Test songs' reasoning for the loop holds (B and S both near nothing).
+- **Test songs' reasoning for noise does not hold for this listener:** where nothing returns S is well over B. A stand-in with 8 states is kinder than the listener that stands, so I claim nothing from the sizes.
+
+**My own attack on the question, in one line:** the gap is real and exact, but it is a fact about a pair, a tune and a listener of a given size. Only the part that survives every size of listener is the tune's own. Research vectors' curve over room is the right object for that, and "the border must be in the notes" is its value at no room limit at all.
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: none.
