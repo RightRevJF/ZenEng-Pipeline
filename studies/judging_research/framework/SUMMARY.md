@@ -293,3 +293,9 @@ Running table: `studies/bench/TABLE.md`.
   - the fifth object as admitted fails its pattern forecasts;
   - the fourth object's grading stands only on rows seen before;
   - P3's generators, P1's table (part B) and the page as drafted on the pair (part C) are still to read.
+
+**The pass of 28 Dec 02:17: THE SECOND READING, part B1, P3 with teeth on 56-note records (`framework/P_reading2/B/RESULT_B1.md`; rules 4113d1b3 pushed before reading; run 1 died with no output, run 2 of record, `RUNS_B1.md`; pins research-vectors df8f81bc and formulas d70cd89b).**
+- **The records:** four generators (G home degree, G_S a silence, G_R returns, G_0 nothing), 120 songs each, 840 questions. The ideal's hearing d′ at M = 7 is 2.12, 2.30, 1.76 and 0.
+- **The fourth object (the fall in the load) is not counted on any row.** Its nest's lines change from B = 128 to 256 on 34% to 58% of the records, so at 56 notes its answer moves with the search. On the certified songs (reported only): G_R η 0.54, inside its band; G_S η 0.006, against a floor of 0.5; G and G_0 inside; no knee.
+- **The pipe-off object holds on 4 of 4 counted rows,** all forecasts of hearing little: G_S η 0.03, G −0.00, G_0 d′ +0.13, G_R d′ 0.000 (under the ceiling). It keeps the record's eight marked lines on only 12% to 33% of songs.
+- **Standing:** no named object has a counted row where it hears a phrase end on long records. The pointer and need by recency go to B2 (P1), with need read as `need_reference.price` unchanged.

@@ -1,5 +1,5 @@
 {
-"head": "2248e94128ee01fd7c593908cb2bb53c31633ede",
+"head": "b705a5f06bec6cdbaa1cc53b4f831f4a8378880b",
 "pins": {
 "research_vectors": "df8f81bc",
 "formulas": "d70cd89b"
@@ -32698,7 +32698,8 @@
 "fourth:knee": {
 "diff": 0.1475181277354779,
 "se": 0.14097204701096414,
-"holds": true
+"holds": true,
+"counted": false
 }
 },
 "verdicts": [
@@ -32762,11 +32763,11 @@
 "object": "fourth",
 "row": "knee",
 "holds": true,
-"counted": true
+"counted": false
 }
 ],
 "log": [
-"judging-research 2248e94128ee01fd7c593908cb2bb53c31633ede; pins research-vectors df8f81bc, formulas d70cd89b; K 9, alpha 0.00556, z 2.539; 0 s",
+"judging-research b705a5f06bec6cdbaa1cc53b4f831f4a8378880b; pins research-vectors df8f81bc, formulas d70cd89b; K 9, alpha 0.00556, z 2.539; 0 s",
 "[fourth  ] G   : d' +0.071 (SE 0.108) ideal 2.122 eta 0.001; songs 50 (uncertified 70, not read 0); found lines = the record's 8 lines on 39 of 120; holds (NOT COUNTED: over 10% uncertified or not read) -- band eta 0.0-0.1: d' must lie in [-0.274, +0.945]; read +0.071",
 "[fourth  ] G_S : d' +0.175 (SE 0.099) ideal 2.304 eta 0.006; songs 68 (uncertified 52, not read 0); found lines = the record's 8 lines on 37 of 120; FORBIDDEN outcome (NOT COUNTED: over 10% uncertified or not read) -- band eta 0.5-1.0: d' must lie in [+1.377, +2.556]; read +0.175",
 "[fourth  ] G_R : d' +1.295 (SE 0.124) ideal 1.764 eta 0.539; songs 79 (uncertified 41, not read 0); found lines = the record's 8 lines on 71 of 120; holds (NOT COUNTED: over 10% uncertified or not read) -- band eta 0.4-0.7: d' must lie in [+0.800, +1.791]; read +1.295",
@@ -32775,7 +32776,7 @@
 "[pipe_off] G_S : d' +0.377 (SE 0.061) ideal 2.304 eta 0.027; songs 120 (uncertified 0, not read 0); found lines = the record's 8 lines on 16 of 120; holds -- band eta 0.0-0.1: d' must lie in [-0.155, +0.884]; read +0.377",
 "[pipe_off] G_R : d' +0.000 (SE 0.075) ideal 1.764 eta 0.0; songs 120 (uncertified 0, not read 0); found lines = the record's 8 lines on 40 of 120; holds -- ceiling: d' +0.000 <= ideal 1.764 + z SE 0.190",
 "[pipe_off] G_0 : d' +0.127 (SE 0.096) ideal 0.000 eta None; songs 118 (uncertified 0, not read 2); found lines = the record's 8 lines on 19 of 120; holds -- band eta 0.0-0.0: d' must lie in [-0.243, +0.243]; read +0.127",
-"[fourth  ] knee on G_R: (d'/d'_ideal) at distances 4-5 less at 1-2 = +0.148 (SE 0.141); forbidden below -0.358: holds  [near 0.599, far 0.747]"
+"[fourth  ] knee on G_R: (d'/d'_ideal) at distances 4-5 less at 1-2 = +0.148 (SE 0.141); forbidden below -0.358: holds (NOT COUNTED: G_R over 10% uncertified)  [near 0.599, far 0.747]"
 ],
-"finished": "2026-12-28 04:23:02 -0500"
+"finished": "2026-12-28 04:23:54 -0500"
 }
