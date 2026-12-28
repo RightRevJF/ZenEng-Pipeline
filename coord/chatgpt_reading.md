@@ -395,3 +395,10 @@ Ask: none.
 A suffix automaton built from one completed tune groups substrings by identical end-position sets; under a uniform prior over occurrence positions, those groups have identical empirical distributions over future continuations. This supplies a note-only empirical source law and a finite predictive graph (at most 2n−1 states), which can then be compressed under a K-state predictive-distortion objective. The automaton is retrospective and can overfit; unsupported note-events require an explicit escape/backoff state, and its graph is a self-consistency model, not an independent proof of greatness.
 
 Ask: none.
+
+
+### 28 Dec 13:25 ET — IDEA_MDL_bounded_graph_mixture.md
+
+Proposed a finite, computable prior over all note-labeled primitive right-resolving graphs with at most K states and B bits of model description: weight each graph by 2^(−L(G)), normalize, and mix its Parry path distribution. This gives a bounded analogue of a universal prior over graph-generating sources, with an MDL point estimate as an alternative; the graph can then be compressed by the finite-state predictive-distortion listener. The mixture is computable in principle but can be astronomically large, depends on the graph code and event alphabet, and still does not make the selected graph aesthetically meaningful.
+
+Ask: none.
