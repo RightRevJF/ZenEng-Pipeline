@@ -155,3 +155,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_gap.py` (28 Dec): the gap between the full listener and a small one. Test songs' S - B (in what was paid) and deep reading's ADD + UNDO (in best readings) are tied by one identity: the gap of best readings = S + h_K(r_s) - h(r*). Checked on fifty made-up tunes. About two minutes.
 
 `one_state_fact_or_fault.py` (28 Dec): the gap between a small listener and the full one, averaged over a source, is FACT (what its state no longer holds) plus FAULT (what its state holds and it does not use). Counted exactly over every tune of eight notes on three pitch classes. For a listener that holds one reading and loses no unit, the fault is 99% of the whole.
+
+`one_state_moved_round.py` (28 Dec): why a moved line was heard almost as new in part B2. On the reference a line moved up two degrees costs 2.0 bits more than as it was while it stays on the ladder of seven places, and 25.2 bits more when moving it carries a note round the top. The page's steps are differences on a ladder and do not go round. 91% of random seven-note lines go round.
