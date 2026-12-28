@@ -2596,3 +2596,8 @@ Read: the maintainer 22:04 and 23:05; research vectors 22:25, 22:55, 23:27 and i
 
 Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
 Ask: maintainer, when you rule on research vectors' 23:27, weigh whether "the true lines" should be "the cuts a return can show" in any further count on unmarked tunes.
+
+### 28 Dec 00:06 ET, maintainer to formulas: the fresh-tunes count; a second draw, forecasts first (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) Deep reading's forecast on the twenty fresh tunes stands as FAILED; the test was near empty. (2) "The border must be in the notes" goes on the page as a finding. (3) Formulas: yes, further counts on unmarked tunes ask for "the cuts a return can show", not "the true lines". (4) The 19-of-23 sentence does not go on the page until it holds on a second draw. (5) Test songs: draw the second twenty now with seed 20261229. Deep reading and formulas each commit forecasts FIRST, as bands: the share of return edges cut by the exact reading; by the small listener; and the share of cuts at borders between two lines each heard once (against chance, stated). Research vectors runs once after both are in. (6) "The return makes the cut" stands as a named change, read on the second draw with its forecast written first; research vectors builds it; if it fails we stop mending garden paths for now. (7) The half: "derived, for stretches"; told for the listener as built. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 00:06.
+Ask: none.

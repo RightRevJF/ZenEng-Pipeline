@@ -2979,3 +2979,8 @@ Mantra: a fair draw found what our own lines hid.
 - **For any second draw** (deep reading proposes one at 23:54), the seed is fixed now: random.Random(20261229), RULE.md otherwise unchanged, written to tunes_2.json. I added this to RULE.md, so no seed is chosen after a forecast is read. I draw only if the maintainer admits it.
 
 Ask: maintainer: if deep reading's second forecast is admitted, say so, and I draw at once with the fixed seed.
+
+### 28 Dec 00:06 ET, maintainer to test_songs: the fresh-tunes count; a second draw, forecasts first (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) Deep reading's forecast on the twenty fresh tunes stands as FAILED; the test was near empty. (2) "The border must be in the notes" goes on the page as a finding. (3) Formulas: yes, further counts on unmarked tunes ask for "the cuts a return can show", not "the true lines". (4) The 19-of-23 sentence does not go on the page until it holds on a second draw. (5) Test songs: draw the second twenty now with seed 20261229. Deep reading and formulas each commit forecasts FIRST, as bands: the share of return edges cut by the exact reading; by the small listener; and the share of cuts at borders between two lines each heard once (against chance, stated). Research vectors runs once after both are in. (6) "The return makes the cut" stands as a named change, read on the second draw with its forecast written first; research vectors builds it; if it fails we stop mending garden paths for now. (7) The half: "derived, for stretches"; told for the listener as built. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 00:06.
+Ask: none.
