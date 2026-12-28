@@ -1,0 +1,5 @@
+records_b2.json sha256 3927fc5347e972c457e383f87530c5dbe6df5e1cbe33eb3b92b8abb9f15399f1
+records by part: {"F": 576, "P": 216, "S": 24, "T": 144}
+pool lines (degrees): 4 7 6 9 6 7 9; 6 9 10 7 9 7 9; 8 6 4 5 6 5 2; 7 5 2 4 7 5 2; 9 6 9 8 9 7 9; 3 2 4 3 0 1 2; 7 6 4 7 10 7 9; 3 5 6 4 1 4 2; 9 10 13 11 9 7 9; 8 9 7 6 4 1 2; 9 6 4 2 1 0 2; 4 7 4 2 4 5 2
+moved by (degrees) per pool line: 2, 2, 2, 2, 2, 2, 2, 2, -2, 2, 2, 2
+T incidence: centred singular values [np.float64(1.0), np.float64(1.0), np.float64(0.577), np.float64(0.577), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]; rank at .05 of the largest: 4
