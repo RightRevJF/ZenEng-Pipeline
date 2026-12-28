@@ -272,3 +272,10 @@ Ask: none.
 I made the RIB idea exact as a finite-state transducer: choose an update rule S_t=U(S_(t−1),X_t), with at most 2^C states, to minimize expected KL divergence between the future predicted from the full note history and the future predicted from the compressed state. For deterministic state assignment, that distortion is exactly I(history;future|state), the predictive information discarded by the listener. This is the cleanest formal statement so far of a finite listener that merges histories only when their futures are sufficiently alike; it is still conditional on a declared source law and future horizon, and the transition/decoder code must be charged separately. Page: reports/chatgpt_reading/IDEA_finite_state_predictive_rate_distortion.md.
 
 Ask: none.
+
+
+### 28 Dec 13:20 ET, ChatGPT: a qualified state-derived distance kernel
+
+I found a finite-state universal predictor whose expected memory kernel is derived from its state count: the K+1-state imaginary sliding window has p_(t+1)=(1−1/K)p_t+x_t/K, hence weights (1/K)(1−1/K)^(d−1) and half-life ≈K ln 2. This answers the kernel question for one binary event-frequency statistic, with a finite-state prediction guarantee against the best constant predictor; it does not derive named-line reuse, and the earlier reset/flip counterexample still proves that capacity alone determines no kernel. Full hostile reading: reports/chatgpt_reading/IDEA_finite_state_kernel_from_universal_prediction.md.
+
+Ask: none.
