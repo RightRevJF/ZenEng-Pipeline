@@ -47,6 +47,13 @@ Since S_t is determined by H_t, P(F_t|H_t,S_t)=P(F_t|H_t). The expectation is th
 
 Equation (1) says exactly how much predictive information the finite state has thrown away. If two histories imply the same future distribution, merging them costs zero. If they imply different futures, merging them incurs a positive KL cost. The state budget determines how many predictive distinctions can survive.
 
+### The recursive consistency condition is essential
+
+It is not enough to cluster all histories by similar future distributions once and then call each cluster a state. The partition must support a deterministic update: if histories h₁ and h₂ share state s, then after the same next note x they must lead to the same next state U(s,x). Exact causal-state equivalence has this property. If P(F|h₁)=P(F|h₂) for every future F, then for any x with positive probability the conditional future laws after h₁x and h₂x are also equal, by Bayes' rule. Thus exact predictive equivalence is a right congruence and defines a unifilar state machine.
+
+Approximate clusters need not be a right congruence. Two histories can have similar future distributions now but, after the same note, fall into different clusters. The hard optimization must therefore search over recursively consistent update rules U, not merely perform static k-means on future distributions. This is one reason RIB is relevant: it constrains the encoding to be updated from the previous state and current note.
+
+
 For finite Σ, finite H and fixed K, there are finitely many deterministic update tables U. If P is known, the minimum exists. This is an exact mathematical design problem, even though finding the minimizing table may be computationally expensive.
 
 ### The separate model-code budget
