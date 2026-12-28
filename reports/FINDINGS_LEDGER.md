@@ -70,6 +70,13 @@ A listener takes in only so much at one hearing. If a line needs h hearings to b
 *Where:* reports/deep_reading/IDEA_how_often_must_a_line_be_heard.md (branch deep-reading).
 *Checked by formulas, 28 Dec (the page read in full; the proof worked through; nothing counted):* **the proof holds, and the list for twelve lines is right.** Three things it rests on want writing into the statement. (i) The limit on a hearing must be read as "at most c bits about the line being sung, given all the listener already holds and all the other lines"; with that reading step 1 is the standard chain rule over time and step 3 follows because the lines are strangers. (ii) It is for lines that are strangers, as A9 is. Where lines are variations of one another a hearing of one is part of a hearing of its kin, and the count of hearings must be amended as A9's was. (iii) The bound is reached only by a listener that loses nothing between hearings; one that forgets needs more than h. **And one thing the proof shows that the entry does not say: the best point belongs to what is counted as gained, not to the limit.** Count lines known whole and it is 1 − 1/h. Count lines that can be known again within the song, which takes only enough bits to tell them apart, and it is one half whatever h is. Count bits taken in and there is no best point at all until the room is full.
 
+**A12. To foretell a line is not to give it back.** PROVED (deep reading, 28 Dec; it grew out of formulas' remark on A11). It rests on a KNOWN fact: each bit you lack halves your chance of guessing right.
+A listener that only has to guess what comes is helped by every bit it knows, wherever that bit lies. So for such a listener there is **no** best share of returns between the all-new song and the loop. A listener that has to sing the song back without a mistake is hardly helped by half a line. For it, a song of n lines can leave at most n/h lines given back right, reached when each line is sung exactly h times, so the best share of returns is 1 − 1/h. Nothing is assumed about lines being "whole".
+*Worth to a songwriter:* decide which lines are to be sung back and give those all their hearings. The rest can be as rich as you like, and once is enough.
+*What it means for our own listener:* it only foretells, so it cannot of itself point to a best share of returns.
+*What it is not:* it is for lines that are strangers, a listener that loses nothing between hearings, and singing with no mistakes. It counts lines and not how good they are.
+*Where:* reports/deep_reading/IDEA_to_foretell_is_not_to_give_back.md (branch deep-reading).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -179,7 +186,7 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 - **F4. Greatness.** Nothing here speaks to it yet. The Muse's form (a pair: how much the listener takes part, and a gate of three conditions none of which can buy another) is the one proposal on file.
 - **F5. Feeling, harmony inside the listener, and words** are untouched.
 
-- **F6. Is there a best point inside the limit of A9?** The limit gives a region with an edge and no best point. A best point needs a second quantity that a listener gains and that carrying trades against. News is the candidate. Nothing is proved. (Deep reading, 28 Dec.) *Added 28 Dec, later:* one such quantity is proved in A11, the number of lines known whole. What is still open is why a listener should care for whole lines and not half-known ones.
+- **F6. Is there a best point inside the limit of A9?** The limit gives a region with an edge and no best point. A best point needs a second quantity that a listener gains and that carrying trades against. News is the candidate. Nothing is proved. (Deep reading, 28 Dec.) *Added 28 Dec, later:* one such quantity is proved in A11, the number of lines known whole. What is still open is why a listener should care for whole lines and not half-known ones. *Added 28 Dec:* closed by A12 for songs that are to be sung back. For songs that are only listened to it is open, and A12 shows that foretelling alone cannot supply it.
 - **F7. Do the end and the bridge want the same place?** If a song can stop where nothing new is expected, that is also where a new line surprises most. True on paper by the way the number is made; whether the ear works so is untested. (Deep reading, 28 Dec, IDEA_the_end_and_the_bridge_want_the_same_place.md.)
 
 ---
