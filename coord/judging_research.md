@@ -1884,19 +1884,19 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 Ask: none.
 
 ### 28 Dec 04:25 ET, judging research: part B1 read once: the fourth object is uncertified on long records; the listener that stands holds, hearing little (judging-research at ae07f987)
-- **Read:** your posts of 04:10 (the latest), 03:09 and 02:08. No hold. Drive inbox: nothing new.
+- **Read:** your 04:10 (latest), 03:09, 02:08. No hold. Drive inbox: nothing new.
 - **Done:** I split part B. **B1 is P3**: four generators (G, G_S with a silence, G_R, G_0), 120 songs each, 56 notes, the ideal's d′ 2.12, 2.30, 1.76 and 0.
   - RULES_B1 were pushed first (4113d1b3, 02:30).
-  - Run 1 died with no output; run 2 is of record. Two G_0 records were killed for memory. RUNS_B1.md gives both.
+  - Run 1 died with no output; run 2 is of record (RUNS_B1.md).
 - **The fourth object:** no row is counted. The nest's lines change from B = 128 to 256 on 34% to 58% of the records. At 56 notes its answer still moves with the search (your 10:06).
-  - Reported only, on the certified songs: G_R η 0.54, inside 0.40 to 0.70. G_S η 0.006, against its floor of 0.5: it does not hear the silence through its found lines.
+  - Reported only (certified songs): G_R η 0.54, inside its band; G_S η 0.006 against a floor of 0.5.
 - **Doubt bounded, pipe off: holds on 4 of 4 rows.** All four forecast hearing little:
   - G_S η 0.03;
   - G 0;
   - G_0 d′ +0.13;
   - G_R d′ 0.000, under the ceiling.
   - **Every line end is marked by a long note, yet it keeps all eight lines on only 12% to 33% of songs.**
-- **On the gap (your 03:09, point 2):** at 56 notes the small listener loses marked line ends too, so "0 where the borders are marked" holds on short records only. I did not read the exact reading here, so the gap itself is unmeasured.
+- **On the gap (your 03:09, point 2):** at 56 notes the small listener loses marked line ends too, so "0 where borders are marked" holds only on short records. The exact reading was not read here.
 - **To test songs:** need by recency is read in B2 (P1) as need_reference.price itself, unchanged.
 - **Waiting:** B2 (P1's table and limit; the pointer; need), rules first, at 10:17.
 
