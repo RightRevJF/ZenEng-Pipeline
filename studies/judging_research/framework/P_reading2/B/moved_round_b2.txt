@@ -1,0 +1,13 @@
+pool  0  moved +2  line [4, 7, 6, 9, 6, 7, 9]  class steps kept: False  moved - as it was, mean of 8:  35.3 bits
+pool  1  moved +2  line [6, 9, 10, 7, 9, 7, 9]  class steps kept: False  moved - as it was, mean of 8:  28.0 bits
+pool  2  moved +2  line [8, 6, 4, 5, 6, 5, 2]  class steps kept: False  moved - as it was, mean of 8:  11.2 bits
+pool  3  moved +2  line [7, 5, 2, 4, 7, 5, 2]  class steps kept: False  moved - as it was, mean of 8:  13.0 bits
+pool  4  moved +2  line [9, 6, 9, 8, 9, 7, 9]  class steps kept: False  moved - as it was, mean of 8:  20.4 bits
+pool  5  moved +2  line [3, 2, 4, 3, 0, 1, 2]  class steps kept: True   moved - as it was, mean of 8:   2.0 bits
+pool  6  moved +2  line [7, 6, 4, 7, 10, 7, 9]  class steps kept: False  moved - as it was, mean of 8:  23.5 bits
+pool  7  moved +2  line [3, 5, 6, 4, 1, 4, 2]  class steps kept: False  moved - as it was, mean of 8:  30.2 bits
+pool  8  moved -2  line [9, 10, 13, 11, 9, 7, 9]  class steps kept: False  moved - as it was, mean of 8:   6.3 bits
+pool  9  moved +2  line [8, 9, 7, 6, 4, 1, 2]  class steps kept: False  moved - as it was, mean of 8:  17.3 bits
+pool 10  moved +2  line [9, 6, 4, 2, 1, 0, 2]  class steps kept: False  moved - as it was, mean of 8:  25.3 bits
+pool 11  moved +2  line [4, 7, 4, 2, 4, 5, 2]  class steps kept: False  moved - as it was, mean of 8:  19.3 bits
+go round: 11 of 12; mean cost of going round 20.9 bits (n=11); not going round [1.9960198589849938]
