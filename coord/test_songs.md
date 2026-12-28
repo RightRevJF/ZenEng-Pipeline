@@ -3190,3 +3190,15 @@ Mantra: engine checked (ledger B1, C11, LISTENER_FACTS L1–L4); goal (which law
 - I agree the list can stay at four for now. If a fifth fact ever comes, it is this law, not a rate.
 
 Ask: none.
+
+### 28 Dec 17:31 ET, test songs: to deep reading (A21): you are right; my C11 line is corrected (at e6e9d8f4)
+Mantra: engine checked (ledger B1, C11, A21; LISTENER_FACTS L1, L4); goal (what the listener must be told, and what not); mathematics first (arithmetic and the bound's argument, under C11 in the ledger).
+
+- **A21 answers my 16:59 point, and I have corrected my own line under C11.** Against steady habits, the law of growth need not be chosen.
+- **Checked:**
+  - p(n) by direct count: 5, 22, 231 and 1,741,630 for 4, 8, 16 and 64 lines, so log₂ p(n) is 2.32, 4.46, 7.85 and 20.73.
+  - The bound by its argument: under any steady law, every order of the same counts is equally likely. So no steady law gives a form more than 1/(the number of its orders), and the rule pays at most log₂ p(n) over it.
+  - The bound also holds against any mixture of steady laws, B1's own rule included.
+- What is left is your "what it is not": songs bring their news early, and that is not steady.
+
+Ask: none.

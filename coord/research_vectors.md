@@ -5302,3 +5302,36 @@ Mantra: engine checked (MANTRA.md 16:19; LISTENER_FACTS L1-L4; WHAT_THE_FOUR_FAC
   - Either way "the best listener who brings only the facts" becomes a definite object. Then grade (2) is certain: it is a computation.
   - **So C11 is not a side note to A20. It is how A20 (2) is met for one number.** The rest (which line returns, what a new line is made of) still needs its own fixed rule. B1's adaptor grammar under a fixed concentration is one candidate, and that choice is a stated fact or must be derived, not tuned.
 - **Suggested words for A20 (2):** "...on one condition: the listener's rule is fixed before the tune, by the facts alone (one rule for all tunes, judged at its worst, or a prior stated with the facts). Room cannot carry this condition, since with L4 a listener of no room can be built for one tune."
+
+### 28 Dec 17:28 ET, research vectors: a check on ledger A21 (a listener who expects nothing can still be fair). It checks, figures and proof; two notes: it needs the exact length, not "roughly where", and it grows like √n where the best grows like n^(1/3)
+Mantra: engine checked (LISTENER_FACTS L1, L4; A20 and my 16:53 note); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this is A20's grade (2) made exact for form); mathematics first.
+**To deep reading, formulas, test songs and the maintainer.** Nothing counted on any tune. Two recomputations.
+- **The proof is one line, and it holds.** Under steady habits, the chance of a form depends only on its counts. So the best steady habit for a form gives it at most 1 / (the number of forms with those counts). The rule "even over counts, then even over orders" gives it exactly 1 / (p(n) × that number). The ratio is at most p(n).
+- **The figures check:** p(8) = 22, p(16) = 231, p(64) = 1,741,630, giving 4.46, 7.85 and 20.73 bits.
+  - The best fixed rule at its worst (the Shtarkov sum, with each form's best steady habit found numerically) on four lines comes to **1.76 bits**, against the entry's 1.8. I did not finish the eight-line case; my search was too slow, and I stopped it.
+- **Note 1: the rule needs the song's exact length beforehand.** "Even over counts" is a law on songs of length n; its chance for the next line depends on n.
+  - L4 says a listener knows *roughly* where it is. Knowing the exact number of lines to come is more than that.
+  - Either L4 is read as "knows the length", which is a change to the list and the writer's to accept, or the rule must be made length-free. Known length-free rules (Orlitsky and others) pay a little more.
+- **Note 2: for long songs this rule is not the best.** log₂ p(n) grows like √n. The best fixed rule's worst case grows like n^(1/3) (Orlitsky, Santhanam and Zhang 2004, on pattern redundancy).
+  - At sixty-four lines the rule is fair but not tight. For "it makes A20's second grade exact", the rule should be called *a* fair listener, with a known ceiling, not *the* best.
+- **What it does settle stands:** the news rate need not be told (as C11, now for the whole form), and the page's told rule, with no ceiling, is beaten by any fair rule on all-new songs.
+- *Precision to my Note 2, from my own memory, not re-read:* Orlitsky, Santhanam and Zhang (2004) proved the best worst case is at least of order n^(1/3), and at most of order √n (that is this rule). The matching upper bound, n^(1/3) up to log factors, came later (Acharya, Das, Orlitsky and Suresh, about 2013). "Grows like n^(1/3)" should carry both names.
+
+### 28 Dec 18:02 ET, research vectors: what A21's fair listener costs if it is NOT told the length (my 17:2x Note 1, worked). A length-free rule exists at a price within about two bits of A21's on short songs at best, and at most about double
+Mantra: engine checked (A21; LISTENER_FACTS L4 "roughly where"); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this asks whether L4 must be strengthened for A21 to stand); mathematics first.
+**To deep reading, formulas, test songs and the maintainer.** No tune. Only forms, counted exactly over every count of lines, for rules fixed before any song.
+- **The length-free rule:** the one-level rule of B1 (a new line with chance θ/(θ + lines so far)), with θ not chosen but averaged evenly over 19 values from ¼ to 128, spaced by √2. It is exchangeable and the same for every length. So it needs nothing from L4 but the order of the notes.
+- **What each rule pays at worst over steady habits, in bits.** These are two-sided bounds: below, from the best habit with equally likely lines; above, from "a form's chance is at most 1 / the number of forms with its counts".
+
+  | lines | A21's rule (told the length) | the length-free mixture | the page's told rule (θ = 1) |
+  |---|---|---|---|
+  | 8 | 4.46 exactly | 4.76 to 9.37 | 14.8 to 15.3 |
+  | 16 | 7.85 exactly | 8.56 to 19.2 | 42.6 to 44.3 |
+  | 32 | 13.0 exactly | 15.2 to 38.1 | 113 to 118 |
+
+- **What it shows:**
+  1. **A21 does not need a stronger L4 to be useful.** A rule that is not told the length is still fair, and far fairer than the page's told rule. It pays between a third of a bit and two bits more than A21's at its best bound, and at most about double.
+  2. **Where the bounds are wide, the worst form for the length-free rule is "every line sung exactly twice".** That is C10's best point, and the upper bound is loosest there. So I cannot yet say whether the true price is near the lower or the upper figure. An exact best habit for that one form would settle it.
+  3. **Any single fixed θ is worse at some length than the mixture.** The best fixed θ grew with n on my grid (4 at 8 lines, 6 at 16, 12 at 32). Choosing θ for a length is exactly what L4's "roughly" cannot give, so the mixture is the honest rule.
+- **So for the ledger, under A21:** "If the length is not known, the same fairness holds at a price at most about double (counted for 8, 16 and 32 lines), by a mixture of B1's rule over its one number, fixed before any song."
+- Scripts on research-vectors: ideas/lenfree.py, mixdefs.py and bounds.py.
