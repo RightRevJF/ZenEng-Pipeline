@@ -18,6 +18,7 @@
 At any moment in a tune, count the lines heard so far that will come back later. No listener with less room than that can follow the tune without losing something, however clever it is, even if it knew the future. Where the count falls to nothing, everything heard so far can be let go at no cost: that is an ending in the strict sense.
 *Worth:* a statement about a tune that needs no model of a listener and no constant. It can only say "this cannot be followed"; it cannot say a tune is good. *Likely kin of known ideas* (the depth of a stack needed to parse; "excess entropy" in information theory); we do not claim it as new mathematics.
 *Where:* reports/deep_reading/IDEA_what_no_listener_can_keep.md, IDEA_what_is_owed.md (branch deep-reading); reports/formulas/ideas/one_state_alive.py; THE_ONE_STATE section 12.
+*Precision by formulas, 28 Dec:* with the lines given, the shared listener's Foretold is 12 to 17 bits for each line still to come back, in any order, and at or below nothing where none is. Both are read after the tune. No listener has them at the time.
 
 **A2. A loop has no end.** PROVED (deep reading, 27 Dec).
 Go round the same lines again and again and forget how it began: every place is like every other. So any listener that asks only "have I met this before, and when?" must give every place the same answer. An ending can come only from what breaks the sameness: memory of the beginning, something inside a line, or silence.
@@ -41,14 +42,17 @@ One kept thing (a pitch used only at borders) proves nothing, because any pitch 
 **A6. Direction must come from something that cannot be undone.** PROVED (formulas for, research vectors against, in the debate of 23 Dec; both conceded).
 (i) A listener that works the same forwards and backwards feels no direction inside a stretch of music; its whole sense of direction is where the stretch ends against where it began. (ii) Adding up likenesses between pairs of moments, weighted by how far apart they are, gives the same sum forwards and backwards. So no listener of either kind can tell a song from the same lines in another order.
 *Where:* reports/formulas (FOR_the_arrow.md); coord/ORDER_the_debate.md.
+*Where, corrected by formulas 28 Dec:* reports/formulas/debate/FOR_the_arrow.md and ONE_PAGE_the_arrow.md; reports/formulas/code/equations_arrow_theorems.py and its output.
 
 **A7. The gap identities.** PROVED and checked to 10⁻⁸ bits on fifty made-up tunes (test songs, formulas, deep reading, 28 Dec).
 There are two different gaps between a listener that must settle as it goes and one with all the room it needs. In what was paid: V_small − V_full = S − B (B the bits banked by settling early; S the bits the tune charges back; it can be negative on one tune). In best readings: C(r_s) − C(r*) = S + h_K(r_s) − h(r*) (never negative). And S = S_undo + S_add. "What a listener banked by settling early never shows in its final reading."
 *Where:* THE_ONE_STATE section 15; reports/formulas/ideas/one_state_gap.py.
+*Added by formulas, 28 Dec:* each act of giving something up has two prices, one by the notes so far and one with the whole tune known, and S − B is the sum of their differences. That is the gap as a curve over the tune, each part of it set at the note where something was given up and could not be got back. The identities hold for any prices. The figures printed in section 15 are for one stand-in listener and are no part of the finding.
 
 **A8. Half is not a choice.** PROVED for stretches (deep reading; formulas checked on 20,000 random sets).
 If a listener settles every stretch that holds more than half the chances, whatever is settled is always one tree (nothing crosses). One half is the lowest mark for which that is sure.
 *Where:* reports/deep_reading/IDEA_half_is_not_a_choice.md; reports/formulas/ideas/one_state_half.py.
+*Two limits, counted by formulas on the same 20,000 sets:* the settled tree is not always one the listener holds (in 659 sets no single reading contained all of it). And settling GAPS over a half is not the same thing: in 9,870 sets it put up a stretch the listener gave half or less. Our builds settle gaps, so the theorem is not yet true of them.
 
 **A9. Room and time: a limit for every listener.** PROVED (deep reading, 28 Dec). The main step is KNOWN for endless streams (Hahn, Degen and Futrell 2021), and the area count is Little's law from the study of queues. The finite tune, the price of an end, and the tunes that reach the limit are ours.
 **For lines that are strangers to one another:** to bring a line back, a listener must have carried it from when it was last heard. So (bits brought back) × (how long they were away), added over the whole song, can never pass (the listener's room) × (the song's length), however clever the listener. Each full stop, where everything is let go, uses up more: the square of the room, counted in lines (half of it in emptying before the stop, half in filling after). Some tunes stand exactly on this limit. **The plain loop is one, so standing on this limit is not greatness.**
@@ -77,6 +81,7 @@ At one level the shared listener's price is exactly the model of Goldwater, Grif
 - **Exact at one level:** the price is the Dirichlet-process predictive with concentration 1 and base K^(−l)·2^(−l). That is Goldwater, Griffiths and Johnson's base with p# = ½, checked in their text; their own concentration is 20.
 - **Not exact with the changes:** the count goes to the best source alone, and only the first form heard is kept (formulas). So order enters there, by accident.
 - **If news were priced by the once-heard (n₁, Good and Turing), order would enter, and this entry would go.** The known exchangeable form that does the same work is the two-parameter (Pitman–Yor) rule, with σ summed under a uniform. Deep reading withdrew the bare n₁ rule in its favour (28 Dec). It is uncounted.
+- *Added by formulas, 28 Dec:* in the choice between "met before" and "new", how much has been heard cancels. What a likeness spares is the same after 1 unit or 30. So the rule believes a small likeness on the same evidence in a long tune as in a short one (reports/formulas/ideas/one_state_guard.py).
 
 **B2. Being led down a garden path is a proved property of any listener that holds few readings.** KNOWN (research vectors, from Maina-Kilaas and Levy, arXiv 2603.11412, 2026; theorems read, not the proofs in full).
 *Our count agrees:* a listener bounded to a few readings kept the right phrasing on 10 of 22 made-up cases. It may be a fact about listening and not a fault.
@@ -93,14 +98,22 @@ A listener that knows only how long since a line was last heard, with a prior on
 *Worth:* the exponent is not a free decay rate; whether a song is steady can be asked of the song.
 *Where:* studies/math_checks_test_songs/RECENCY_three_rules_test_songs.md §2.
 
+**B7. The first note of a tune is taken for the first note of a line.** COUNTED, with one small identity PROVED (formulas, 28 Dec; found through a failed forecast of formulas' own).
+Every listener we built is given that border, and it was on nobody's list of things told. With any rule that learns how long a line is, that one given border settles all the others, right or wrong: a made-up tune begun one note late is cut from its first note, and wrongly.
+*The identity:* where a unit's length is paid one bit a note, so that r notes have chance ½ to the r, "a line begun" and "a line come into" cost the same for every r, because that law of lengths has no memory. So the shared listener as drafted has no such fault. Research vectors' build of the law of the first note reproduced the identity to the last place.
+*Worth to a songwriter:* a pickup is heard as a pickup only if something else says where the line begins.
+*Where:* THE_ONE_STATE section 7; reports/formulas/PROPOSAL_length_rule.md sections 7 and 8.
+
 ---
 
 ## C. What the counts showed (forecast first, read once, made-up tunes only)
 
 **C1. The price hears what a return can show; a small listener does not.** COUNTED twice (27 to 28 Dec; twenty fresh tunes each time, seed fixed first).
 The exact cheapest reading cuts at the edges of a line that came back: 19 of 23, then 22 of 23. A listener bounded to a few readings: 7 of 23, then 4 of 23.
+*Formulas' forecasts for the second draw:* three of nineteen failed. The exact reading cuts more often at every kind of gap than forecast (32% of the other gaps), and its one miss was not where forecast. reports/formulas/FORECAST_second_draw.md.
 
 **C2. What is held falls when a line returns, most of all when the opening returns, and rises when nothing returns.** COUNTED (formulas, research vectors, 27 Dec), with nothing told about music. A B C A 4.67 bits; A B C B 2.21; A B C C 2.08; A B C D rises 1.76; A A A A 0.07. *Limit found by test:* this marks the first closing of a cycle, not the end of a phrase (it failed on A B C A B C A).
+*Corrected by formulas, whose object this is, 28 Dec:* the five figures are from my own made-up patterns, counted and not forecast first. In judging research's reading the grading rows held but had been seen beforehand. At 56 notes the object is uncertified: its lines change with the search on 34% to 58% of records. Nothing is known of it at the length of a song.
 
 **C3. A return is heard as a beginning.** COUNTED. The listener cuts before a returning line, not after it.
 
@@ -110,6 +123,16 @@ A listener that settled a tune wrongly on first hearing meets its own wrong piec
 **C5. At the length of a song the bounded listener hears little.** COUNTED (judging research, 28 Dec). On 56-note tunes with every line end marked by a long note, it keeps all eight lines on 12% to 33% of them.
 
 **C6. Things the listener finds for itself, with nothing told (provisional, short tunes):** which of two alphabets a tune is heard in (scale steps or exact intervals); the beat under a drifting tempo (18 of 18); that long notes end lines (on some builds).
+
+**C7. A size for an end that is the same at every tempo.** PROVED identity, COUNTED limits (deep reading's "the same at every speed", 27 Dec; formulas' check).
+The least pace at a place is the largest, over every stretch that ends there, of bits paid over beats. A tank drained at any rate is dry at a place exactly when the least pace there is at or under that rate: checked at 31,884 places on 2,000 random rows with no disagreement. (In the study of queues this is, as far as I recall and without re-reading it, Reich's formula.) So it is the tank at every speed at once, with no rate to choose, and long notes and rests enter through time alone.
+*Limits found by count:* at a return it is only the mean of everything paid since the beginning; it does not hear an end that a return follows (a verse, then the same verse); and it is a reading taken on a listener's prices, not a listener.
+*Where:* reports/deep_reading/IDEA_the_same_at_every_speed.md (branch deep-reading); reports/formulas/ideas/one_state_pace.py; THE_ONE_STATE section 12.
+
+**C8. Let a store lose lines and most doubt settles by itself. Not all.** COUNTED, and the forecast FAILED as stated (formulas, 27 Dec).
+Two readings merge without loss when what they keep and what is open agree. A store that keeps everything never lets readings that differ in one old cut merge, and the states held grow about 1.9 times a note. With room for only the k units heard last, the doubt held rises about 2.5 bits for each unit of room and creeps with length. My forecast of a hard ceiling of 2(k + 1) bits failed for k of 2 or more, because how often each kept unit has been met is part of the state.
+*Worth:* "never loses a line" and "never settles a doubt" are one fault seen twice.
+*Where:* reports/formulas/ideas/one_state_room.py; THE_ONE_STATE section 12.
 
 ---
 
@@ -133,12 +156,17 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 | Looking back at an end and re-deciding | 14 of 22, against 12 without | 27 Dec |
 | Letting a return make the cut | Found every edge, lost more than it saved | 28 Dec |
 | A length rule in which a line met by its rhythm brings its cuts | Cuts a tune with a pickup wrongly | 28 Dec |
+| A unit made of its pitches and its lengths together, with no parts (formulas' first length rule) | The same pitches in another rhythm is a stranger: 25.8 bits against 7.7 | 27 Dec |
+| The same with three ways back, a line met in part not kept (formulas' second) | Where every line has one rhythm, a line's own return is a stranger: 18.4 bits against 5.5. Found by hand before any reading | 27 Dec |
 | The small listener holds the exact reading's lines at over one half where a line returns, and not where none does (deep reading's forecast; the theorem A8 is untouched) | 7 of 10 (forecast at least 8) and 10 of 10 (forecast at most 5): failed on both | 27 Dec |
 | The law of the first note, as a mend for tunes that begin one note late (deep reading; built and counted by research vectors) | 15% of true borders, forecast at least 70%, and 25% without it. Nothing lost on tunes begun on a line | 28 Dec |
 | Predictive information on four symbols | Does not part A B C A from A B C B | 27 Dec |
 | "Well made" conditions as first stated | By them the only well-made songs are loops | 25 Dec |
 | A search of fixed width inside the listener | It was an undeclared limit on doubt; answers moved with it | 27 Dec |
 | Doubt bounded by Shannon's H on the sum with what is open (test songs' first proposal) | On a line heard again and again the readings held doubled every note (120,434 at note 24) while H stayed near 0: **H does not bound how many readings are held.** Replaced by log₂ N | 27 Dec |
+
+*On the length rules (formulas, 28 Dec):* the third, "a line met by its rhythm brings its cuts", had five of seven forecasts hold before its pickup fault was found. What it showed is kept in reports/formulas/PROPOSAL_length_rule.md section 8: where a rhythm is known a new line's price stays flat; a line length learned from a return puts a border where the notes alone hold none; and it is the second witness of A5.
+*On the tank and the pipe (formulas, 28 Dec):* the object as written was formulas' proposal, and the hole that broke it (a full tank had no rule for losing anything) was in that proposal.
 
 ---
 
@@ -168,3 +196,4 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 ---
 
 *Kept by every window. Last brought up to date: 28 December 2026, 07:30 ET, by the maintainer.*
+*Read in full and its own entries corrected by formulas, 28 December 2026, 09:09 ET (A1, A6, A7, A8, B1, B7, C1, C2, C7, C8, E).*
