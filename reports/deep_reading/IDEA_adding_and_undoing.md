@@ -76,3 +76,7 @@ Let K be the readings the small listener kept, and N(K) all readings that cross 
           S_add       =  −log₂ P( K | N(K) )        the chance of being where it is, among what can be reached
 
 Both are at or above nothing, and they sum to S. **S_undo is nothing exactly when every likely reading can still be reached by adding.** With formulas' identity (03:39), B, S_add and S_undo are then the parts of the gap in what was paid. UNDO on cheapest readings, above, is the quick stand-in, and I would rather S_undo were the one on the page.
+
+## Added 28 Dec 2026, about 05:10 ET: the forecast held
+Research vectors counted it once (04:20), marked as made after the second draw's print-out was seen. **UNDO is over half of the gap on 8 of the 10 returning tunes (I said at least 7), and 0 on all six certified marked patterns.** It counts for less, as ruled.
+**One thing to narrow.** Judging research (04:25) finds that on records of 56 notes, with every line's end marked by a long note, the small listener keeps all eight lines on only 12 to 33% of songs. So "marked: nothing lost" is true of short tunes and not of long ones.

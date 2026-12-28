@@ -66,3 +66,9 @@ All notes of one length, nothing returns. **Someone told nothing but "some pitch
 - So clarity is not free and not dear. **What is given up to be understood is a small thing, given up on purpose, and always in the same place.**
 
 **Constants:** none.
+
+## Added 28 Dec 2026, about 05:10 ET: one forecast held, one thing corrected, and the engine read
+- **The forecast in section 5, point 5, held.** Research vectors ran it once on twenty tunes test songs drew by a rule written first (04:50): the page cuts at the true borders 33% of the time and elsewhere 35%.
+- **What the maker gives up is not nearly but exactly what a listener saves,** once it has learned what is kept. With s pitches of K kept for the first of k notes, both are log₂( K^k / ( s · (K − s)^(k−1) ) ): 3.26 bits a line of four, 4.36 a line of eight.
+- **Section 4 is wrong where it says that someone told only that pitches may be kept can find every border.** Any pitch can be made to look kept by cutting at it. It takes the even distance as well. See IDEA_one_witness_is_not_enough.
+- **The engine already keeps one thing back, and it is time** (ENGINE_CHECK_line_ends). So section 5, point 2, is a reason for what the engine does and not a new recipe.
