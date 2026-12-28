@@ -75,3 +75,10 @@ where p(n) is the number of ways of writing n as a sum: 5 for four, 22 for eight
 - That is why the listener who lets go of names can afford to come with empty hands.
 
 **Constants:** none. The rule has no number in it to set.
+
+## Added 28 Dec, 18:12: the length need not be known, and an open figure closed
+Research vectors (17:28) saw that the rule needs the exact length, and at 18:02 gave a rule that does not: B1's rule with its one number averaged over a spread of values. They could bound its worst shortfall for eight lines only between 4.76 and 9.37 bits, because the true chance of a form like "every line exactly twice" under the best steady habit was not known.
+- I had those figures from this page's table. For "four lines twice each" the best steady habit gives the form 11.4 bits, and not the 6.7 that the simple bound allows.
+- **With every count's best habit worked out, the length-free rule's worst shortfall is 4.76 bits for eight lines** (at one line three times, another three times, a third twice), and 5.63 for ten. That is the lower end of their range. **So not knowing the length costs about a third of a bit at eight lines, and L4 need not be made any stronger for A21.**
+- The best habits were found by a numerical search from several starts. A better one missed by the search would raise the figure a little.
+- They are also right that the rule is *a* fair listener and not the best for long songs. The best grows more slowly, about as the cube root of the length.
