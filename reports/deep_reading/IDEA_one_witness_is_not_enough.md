@@ -61,4 +61,4 @@ On test songs' twenty border tunes, one level, no sign told. The forecasts above
 | "both, kept" alone | 57 of 60 (95%) | 55% | none |
 | the two together | **60 of 60** | **8 of 240 (3%)** | at least 60%, and 25 points above: +97, **held** |
 
-**What it does not show.** These tunes were drawn with two pitches kept strictly for the first notes of lines, all lines the same length, and every tune begun on a line. That is the case the two witnesses are made for. Begun one note late, the same pair cuts 15 of 60 (25%) of the true borders and 39% of the other gaps, which is worse than chance.
+**What it does not show.** These tunes were drawn with two pitches kept strictly for the first notes of lines, all lines the same length, and every tune begun on a line. That is the case the two witnesses are made for. Begun one note late, the same pair cuts 15 of 60 (25%) of the true borders and 39% of the other gaps, so it cuts true borders less often than other gaps.

@@ -60,7 +60,7 @@ Lines of four notes, each beginning on one of two kept pitches. Sixteen notes of
 
 **Constants:** none. One even chance, used once at each end.
 
-## Added 28 Dec, about 07:05: which late row my forecast was worked on, and a forecast I now expect to fail
+## Added 28 Dec, 07:03: which late row my forecast was worked on, and a forecast I now expect to fail
 Written **after** the pair was counted on the late row without this law (15 of 60, 25%: my "under 30%" held), and **before** this law is counted on it.
 
 **The slip is mine.** My hand figures above (1% to 95%) were for a tune begun one note late **and broken off one note into the next line:** pieces of 3, 4, 4, 4, 1. The row that was counted has the first note removed and ends on a line: 3, 4, 4, 4. I said yes to "the same tunes begun one note late" without seeing that these differ. They differ a great deal:
