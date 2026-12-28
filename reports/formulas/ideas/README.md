@@ -151,3 +151,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_fresh_tunes.py` (27 Dec): test songs' twenty fresh unmarked tunes read at one level by the page's reference prices, every cutting tried. The cuts a return can show are mostly found; the beginning of a line that returns in new company is not; where nothing returns the cheapest cutting is small pieces met by chance.
 
 `one_state_guard.py` (28 Dec): deep reading's guard against small likenesses, b > log2(n L), beside the page's own prices. The page's price for a returning unit pays none of it (the log2(N + 1) is in new and met alike). At the page's prices the guard is too weak by about a bit a note, and it must be asked of each enlargement, not of the whole unit.
+
+`one_state_gap.py` (28 Dec): the gap between the full listener and a small one. Test songs' S - B (in what was paid) and deep reading's ADD + UNDO (in best readings) are tied by one identity: the gap of best readings = S + h_K(r_s) - h(r*). Checked on fifty made-up tunes. About two minutes.

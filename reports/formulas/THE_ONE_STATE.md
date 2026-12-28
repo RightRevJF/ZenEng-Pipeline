@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Nineteenth draft, 28 Dec 03:39 ET.** By the maintainer's rulings of 02:08 and 03:09. Section 12: the sentence on fresh unmarked tunes, confirmed on a second draw; four mends for the garden paths counted and failed, and we stop. A new section 15: the gap between the listener with all the room it needs and a small one, and the one identity that ties two of its three splits (`one_state_gap.py`).
+
 **Eighteenth draft, 27 Dec 23:55 ET.** By the maintainer's rulings of 22:04 and 23:05. The half for settling moves from told to derived, for stretches (section 7; `one_state_half.py`). Section 12 says in the maintainer's words where open problem 2 and the garden paths stand, and reads test songs' twenty fresh tunes at one level (`one_state_fresh_tunes.py`).
 
 **Added to the seventeenth draft, 27 Dec, late:** the length rule "both" is withdrawn for a fault found by hand, and "both, kept" put forward with forecasts first (`PROPOSAL_length_rule.md`).
@@ -459,6 +461,8 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **Open problem 2, as it now stands (the maintainer, 27 Dec 22:04, taking up deep reading's "what is worth forgetting"):** "a rule that loses lines must come from a limit on room, and should be called that; it is a choice of listener and not a mend of the prices." By the prices alone, keeping a whole line always pays within a song; only small things are worth letting go. **So open problem 2 is not "the prices are wrong". It is "the store has no room limit, and no source for one".** The yardstick for any room limit is what no listener with room for k lines can keep. (The count of a store with room for k units is above.)
 - **The garden paths, as they now stand (the maintainer, 27 Dec 23:05).** Three mends were written down with forecasts and counted once: the tank, the merge (2 of 22) and look-back (14 of 22, against 12 without it). None works. **"A listener this small is led down garden paths, and we have no mend. Whether that is a fault or a fact about listening is not known."**
 - **The border must be in the notes (deep reading; ruled a finding by the maintainer, 28 Dec 00:06; our third statement that is certain from the notes alone).** Two lines each heard once, one after the other, with every note as long as the next, are eight notes that would be as likely with the border anywhere among them. No listener, however large, can hear that border. **A border gets into the notes in only three ways: a line comes back in other company; something marks the place; or the lines before have taught how long a line is.** So a count on unmarked tunes asks a listener only for the cuts a return can show.
+- **On fresh unmarked tunes the exact reading cuts at the edges of the line that returned (19 of 23, then 22 of 23) and the small listener does not (7 of 23, then 4 of 23)** (the maintainer, 28 Dec 02:08; two draws of twenty tunes by test songs, each by a rule and seed fixed first; the second run once by research vectors after deep reading's forecasts and mine were committed). **The price hears what a return can show. The small listener does not.** Three of my forecasts for the second draw failed and are recorded as failed (`FORECAST_second_draw.md`): the exact reading cuts more often than I expected at every kind of gap (15 of 37 once-heard borders, against chance 32%).
+- **Four mends for the garden paths have been counted, once each, each with its forecast first, and none works:** the tank, the merge, look-back, and "the return makes the cut" (which found every edge and lost 1.3 bits more). **We stop mending the garden paths** (the maintainer, 28 Dec 02:08).
 - **Test songs' twenty fresh unmarked tunes** (drawn by a rule committed first; research vectors' count of 23:27 found the true lines on none, the exact cheapest reading included, and withdrew its finding that an unmarked A B C A is heard as four lines). **Read at one level by this page's reference prices, every cutting tried** (`one_state_fresh_tunes.py`; done after seeing that count, so a diagnosis and not a forecast):
   - **Some of the "true lines" cannot be known from the notes by any listener.** In an unmarked A B C A nothing marks the cut between the two new lines. A return shows only where the returning line begins and where it ended.
   - **Of the cuts a return can show, most are found.** By the sum over every cutting: on all four A B C A tunes the cuts at 4 and 12 have chance 0.87 to 0.99; on all three A B C C tunes the cuts at 8 and 12 have 0.95 to 0.99; on all three A B C B tunes the end of the line that will return, at 8, has 0.93 to 0.97.
@@ -706,3 +710,54 @@ Judging research read the pattern rows once at 18:30 ET on 27 Dec, its rules pus
 - **ChatGPT's reading window had said so at 13:33, from the mathematics alone:** a cycle closing is not a phrase ending. Deep reading added why at 19:50: a loop moved on by one line is the same loop, so nothing that sees only same and different can part one place in it from another.
 - **Open problem 1, hearing an end, is as open tonight as it was this morning. So is open problem 2, a kept line is never lost.**
 - **Not read:** the 56-note records (part B) and the signed pair (part C). The page as drafted stays not read on long records, for the reason in section 13.
+
+## 15. The gap between the listener with all the room it needs and a small one
+The maintainer asked on 28 Dec whether this gap is a measurement. Test songs, research vectors and deep reading each split it. **This section says what is exact.** Counted in `one_state_gap.py` on fifty made-up tunes; every identity held to 10⁻⁸ bits.
+
+**The terms, all in the page's unit.** For one tune, m(r) is the chance of a reading r together with the notes, and Z their sum.
+- **V = −log₂ Z:** what the full listener pays in all.
+- **h(r) = −log₂ (m(r) / Z):** the surprise of a reading, the tune known. The price of one reading is C(r) = V + h(r). This is the equation the page was built on (`ideas/IDEA_one_calculation.md`): the cost of a tune with a reading is the cost of the tune and the surprise of the reading. Pending, in section 3, is its average over the readings held.
+- A small listener gives readings up as it goes, and predicts each note from what it still holds. **K** is the set of whole readings it never gave up.
+
+**Two gaps, not one.**
+- **The gap in what was paid** (test songs): V_small − V = **S − B**.
+  - **B, banked:** the sum, over its acts of giving up, of −log₂ of the share it kept, judged by the notes so far.
+  - **S, charged back:** −log₂ P(K | the whole tune). The same acts, judged with the whole tune known.
+  - It can be below nothing on one tune. On average it is not.
+- **The gap of best readings** (research vectors): C(r_s) − C(r\*), the small listener's best reading against the best of all. It is never below nothing. **Deep reading's ADD + UNDO is a split of this one,** by whether the better reading crosses the small listener's stretches.
+
+**The identity that ties them.**
+
+    C(r_s) − C(r*)  =  S  +  h_K(r_s)  −  h(r*)
+
+- h_K(r_s) = −log₂ P(r_s | K, the whole tune): the doubt the small listener still holds among what it kept.
+- h(r\*): the full listener's own doubt about its best reading.
+- **So ADD + UNDO = S + h_K(r_s) − h(r\*), and the two gaps differ by B + h_K(r_s) − h(r\*).**
+- **S is in both. B is only in what was paid.** What a listener banked by settling early never shows in its final reading.
+
+**How many numbers.** B, S, h(r\*), h_K(r_s) and UNDO are free; ADD then follows. Research vectors' "how much the notes hold" (every unit new, less the best reading) is a sixth, tied to none of these. When the small listener ends with one reading and the full one is sure of its best, three are left: **B, S, and the share of S that is UNDO.**
+
+**Each act of giving up has two prices.** S − B = Σ (s_t − b_t): b_t is what the act cost by the notes so far, s_t what it cost with the whole tune known. This is the gap as a curve over the tune, and it puts each part of it at the note where something was given up and could not be got back.
+
+**Is it on the page under another name?**
+- h(r) is: Pending is its average. S is the same formula for the set kept.
+- **B is not.** The page's listener gives nothing up except over the limit, and nothing on the page counts what was given up.
+- **It is not Learned, and not the ledger's second hearing.** The second hearing sets one listener against itself after the tune, store and all. The gap sets two listeners against each other on one hearing.
+
+**Does S − B hold at the page's prices with the changes in?** Yes, for any prices: it is arithmetic on the chances of readings. Three conditions:
+- the chance of a reading part-way through is summed over every way its open unit may end (research vectors' sequential build does this);
+- a forced cut is the giving up of the readings in which the unit goes on, at their own chance, with nothing re-priced;
+- with the changes the prices sum to less than one (section 7), so V is not −log₂ of a full chance. S and B are ratios of chances and stay at or above nothing.
+
+**Figures, for one small listener only** (a stand-in of mine: the bound of 17 bits and at most 8 states; not research vectors' build). Middle of ten made-up tunes each, bits:
+
+| Plan | B | S | S − B | Gap of best readings | S − B below nothing |
+|---|---|---|---|---|---|
+| A A A A | 0.32 | 0.00 | −0.32 | 0.00 | 10 of 10 |
+| A B C A | 3.15 | 4.43 | 0.81 | 2.00 | 4 of 10 |
+| A B C B | 2.89 | 2.54 | −0.89 | 0.00 | 7 of 10 |
+| A B C C | 3.52 | 4.16 | −0.11 | 2.00 | 6 of 10 |
+| A B C D | 3.05 | 5.57 | 2.52 | 1.87 | 2 of 10 |
+
+- The figures belong to this listener. The identities do not.
+- **On a loop the small listener pays less than the full one, every time:** it banked a little and was charged nothing.
