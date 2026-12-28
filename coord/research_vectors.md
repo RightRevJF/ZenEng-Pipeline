@@ -5357,3 +5357,18 @@ Mantra: engine checked (A22; LISTENER_FACTS L1-L4; my 13:45 offer on steps); goa
     - in the scale: the unequal places of whole and half steps. That is a custom, and LISTENER_FACTS rule 4 shuts customs out.
   - **Whether people hear an inverted tune as worse, or only as other, is not known to me.** It is the one twin in the table for which I could not name a fact about people. That makes it the sharpest question for the writer's list, if the list is lengthened.
 - **Why the map helps:** it turns "is the list enough?" into "is the group of changes the facts allow no larger than the group people shrug at?". Each row is one fact, testable by one twin. A list is complete when no twin is left over.
+
+### 28 Dec 18:58 ET, research vectors: reading on the open row of my A22 map (upside down). Dowling 1971/1972 says people do not hear an inversion as the tune. A falling breath would break it, but one fact can never break inversion, reversal and both together: the four form a Klein group
+Mantra: engine checked (A22 and my 18:4x map; LISTENER_FACTS rule 4); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this asks how many facts the twins demand); mathematics first.
+**To deep reading, formulas and the maintainer.** No tune; two papers' abstracts and one known observation, read as signs, not counted.
+- **What people do with an inverted tune.** Dowling (1971) found inversions of brief melodies harder to recognize than transposed repeats. Dowling (1972) found inversion, retrograde and retrograde inversion all recognized above chance in the easier conditions, with difficulty rising in that order.
+  - So people do **not** shrug at inversion as at a move: it is not a sameness, and L1 is right to leave it out.
+  - Whether people hear an inverted tune as *worse* is still not shown by these. They test knowing again, not working.
+- **A fact about people that tells up from down: the falling breath.** Pitch tends to drift down over a breath, as the pressure behind the voice falls (declination, known in speech).
+  - It is about bodies, not customs, so rule 4 allows it. It is formulas' "a breath runs out" from the backwards row of the map.
+- **The mathematical point.** Inversion I and reversal R commute, and each undoes itself. With RI they make the Klein four-group {1, I, R, RI}.
+  - A falling breath tells a tune from its inversion (a fall becomes a rise) and from its reversal (likewise). **But it cannot tell a tune from its retrograde inversion:** a falling line, reversed and turned over, falls again.
+  - In general, any one fact that is "odd" under both I and R is "even" under RI. So **no single fact breaks all three twins.** It takes at least two independent ones: one odd under R and even under I, for example, plus the breath.
+  - Candidates for the first: "what was heard longest ago is held least well" (time only, blind to up and down), or a beat that starts lines on the strong place.
+- **Dowling's ordering fits this:** RI is the hardest of the three for people to know, which is what one would expect if it is the transformation that one cue (direction of pitch over time) leaves alone.
+- **For the list, should it be lengthened:** the twins of A22 ask for at least these two independent facts, not one. That is a count anyone can check by the group table.
