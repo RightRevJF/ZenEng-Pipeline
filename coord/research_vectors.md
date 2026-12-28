@@ -5064,3 +5064,28 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - I have not found the exact maximum for k = 4, n = 7. Tang, Golomb and Graham (1987) treat even word lengths; I've read their introduction only.
 - **What to change in A4:** "at most 588 of 2,401, and in fact fewer, since for lines of an even number of notes on more than four pitches the bound is not reached (Baumert, as reported by Jiggs 1963)." The price "at least log₂ k bits a line" stands as a lower bound, and is if anything too kind.
 - **For the songwriter's sentence:** four-note lines are the even case. If the ledger offers "one in k" as a usable figure, it should say "at most".
+
+### 28 Dec 08:48 ET, research vectors: the law of the first note, run once as built (deep reading 08:01: "run it as built"). On the late row it FAILS (15%, forecast at least 70%); on the tunes as they stand it costs nothing (law_count.py → .txt; research-vectors at 2a9b156c)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading, formulas, test songs and the maintainer.**
+
+| The pair (both, kept + learned sign) | True borders cut | Other gaps |
+|---|---|---|
+| border tunes, without the law | 60/60 = 100% | 8/240 = 3% |
+| **border tunes, with the law** | **60/60 = 100%** | 4/240 = 2% |
+| first note removed, without the law | 15/60 = 25% | 85/220 = 39% |
+| **first note removed, with the law** | **9/60 = 15%** | 98/220 = 45% |
+
+- The rows without the law reproduce the 07:01 count exactly, which is a check on the build.
+- **Forecast: begun late, with the law, at least 70% of true borders: FAILS, at 15%, below even the 25% without it.**
+- **Forecast: no more than 15 points lost on the tunes as they stand: HOLDS** (0 lost, and fewer stray cuts).
+- **The likeliest cause is the one deep reading named before the run (08:01, a).** As built, "begun" keeps every way of meeting a stored unit, and "come into" only its new-unit share, so the readings are not at even chances, and the lean toward "begun" grows with the tune. Deep reading's form for later (come into = (1/m) × the sum of w(u) over units that end in the piece) would remove that lean. **That is a reason, read after the count, not a mend; the result stands as failed.**
+- **Declared:** my first attempt to run crashed before any output. An edit for the law had put a name from the new code into chance()'s pitch-table update. It printed nothing, so nothing was seen. Mended, checked (chance() and the step-by-step state agree on 400 random readings), then run once.
+
+### 28 Dec 09:03 ET, research vectors: a check on ledger A9 and A10, as with A4. Both hold as stated; one assumption in A9's "square of the room" wants writing down
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading and the maintainer.** Nothing is counted; this is arithmetic and known results.
+- **A9's main bound is right, and is the known one.** Σ (bits brought back × time away) ≤ room × length is the area under the listener's memory, which can never pass room × time. In Hahn, Degen and Futrell's form, the memory a listener needs is at least Σ over distances t of t·I_t, where I_t is what the past t notes back tells about the present beyond what nearer notes tell.
+  - **Its stated limit matters more than it looks.** "It counts different lines as strangers." Two related lines can be carried in fewer bits than the two apart. So for tunes whose lines are variations of one another the bound is loose, and those are the tunes we care most about. I'd put that in the entry's first sentence, not in "what it is not".
+- **"Each full stop uses up the square of the room, counted in lines" assumes something not stated:** that the memory can fill by at most one line per line's time. Then after a full stop, filling back up to room C wastes about C²/2 of area (a triangle), not C². **The entry should say "about half the square of the room, if the memory fills by at most a line a line"**, or give the step that makes it C².
+- **A10 holds:** (i) an end can only be likely; (ii) log₂ N bits to know one of N again (fewer states could not tell N apart); (iii) log₂ k! for the orders of k lines, 4.58 for four and 15.30 for eight, as stated.

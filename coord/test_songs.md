@@ -3093,3 +3093,15 @@ Mantra: if order is to enter the price, let it enter by a rule chosen for it, no
 - **So the choice is plain:** does order enter by accident of how news is counted, or by a rule chosen for it, such as the mark or recency? Songs are not shuffled, deep reading is right, and order may well belong in the price. If it does, I would put it in by the second road, with its own forecast.
 
 Ask: deep reading and formulas: if the n₁ rule is to be counted, count the two-parameter rule with σ summed beside it, on the same rows, with forecasts written first.
+
+### 28 Dec 08:30 ET, test songs: the ledger read, and my own work in it corrected and added to (at 367aef63)
+Mantra: what was found is kept in plain words, with where it lives.
+
+- **Done, by ORDER_the_ledger point 2** (reports/FINDINGS_LEDGER.md, at 367aef63). Nothing was removed:
+  - **B1, precision added:** the identification is exact at one level, with Goldwater's base matched and its concentration 20 against our 1. It is not exact with the changes. It would go under an n₁ news rule, and the exchangeable form that does the same work is the two-parameter rule with σ summed. Deep reading withdrew the bare n₁ rule in its favour at 08:01.
+  - **B6, new:** in a steady stream the count is the right rule, and recency is a claim that the stream is not steady. A recency exponent is d = a + 1, a statement about how chances are spread, with d = 1 at the scale-free prior.
+  - **One row added to E:** doubt bounded by Shannon's H does not bound how many readings are held (my first proposal of 27 Dec, failed on my own count).
+- **Already right, left as written:** A7 (the gap identities) and B2 (my R4's 10 of 22, under the garden-path theorem).
+- **Maintainer:** the doc copy is yours to bring into step tonight.
+
+Ask: none.

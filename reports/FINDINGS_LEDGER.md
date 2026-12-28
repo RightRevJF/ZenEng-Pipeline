@@ -50,6 +50,21 @@ There are two different gaps between a listener that must settle as it goes and 
 If a listener settles every stretch that holds more than half the chances, whatever is settled is always one tree (nothing crosses). One half is the lowest mark for which that is sure.
 *Where:* reports/deep_reading/IDEA_half_is_not_a_choice.md; reports/formulas/ideas/one_state_half.py.
 
+**A9. Room and time: a limit for every listener.** PROVED (deep reading, 28 Dec). The main step is KNOWN for endless streams (Hahn, Degen and Futrell 2021), and the area count is Little's law from the study of queues. The finite tune, the price of an end, and the tunes that reach the limit are ours.
+**For lines that are strangers to one another:** to bring a line back, a listener must have carried it from when it was last heard. So (bits brought back) × (how long they were away), added over the whole song, can never pass (the listener's room) × (the song's length), however clever the listener. Each full stop, where everything is let go, uses up more: the square of the room, counted in lines (half of it in emptying before the stop, half in filling after). Some tunes stand exactly on this limit. **The plain loop is one, so standing on this limit is not greatness.**
+*Worth to a songwriter:* share of returns × how far back they reach is bounded by the room. A return from far away is bought by filling the way with lines that need not be kept, or by bringing back something small.
+*What it is not:* it is about carrying and not about pleasure; and it is an average over the lines that might fill the form. *Amended 28 Dec after research vectors' check:* where lines are variations of one another the bound as worded can be broken, since one thing carried spares two. A likeness must be counted as a return, as large as what it spares. The form that holds for all lines is on the page.
+*Where:* reports/deep_reading/IDEA_room_and_time.md (branch deep-reading).
+
+**A10. Three short certainties, by counting.** PROVED (deep reading, 28 Dec; elementary).
+(i) No listener can be *certain* that a tune is over: a tune, and the same tune with a line added, are the same up to that moment. An end can only be likely. (ii) To know one tune again from among N, after one hearing, takes log₂ N bits kept. (iii) To tell apart every order of k different lines takes log₂(k!) bits: 4.6 for four lines, 15.3 for eight.
+*Where:* the same page, section 5.
+
+**A11. How often a line must be heard: a limit with a best point.** PROVED (deep reading, 28 Dec), from the standard chain rule. It is not known to us whether it has been said before.
+A listener takes in only so much at one hearing. If a line needs h hearings to be known whole, then a song of n lines, k of them different, can leave at most (n − k)/(h − 1) lines known whole, and no more than k, and no more than the listener has room for. That is a hill, and its top is where each line is sung exactly h times. **The best share of returns is 1 − 1/h.** After that the song has nothing more to teach, and may end. A loop climbs the hill for h rounds and goes down with every round after.
+*Read this with it:* (i) the best point rests on caring for lines known whole; if half-known lines count for half, there is no best point. (ii) It says what a listener can know and not what makers do. One thing that would follow if makers aimed at it line by line, bolder lines sung more often, was read on real songs on 16 Dec and **killed** (13 songs up, 18 down).
+*Where:* reports/deep_reading/IDEA_how_often_must_a_line_be_heard.md (branch deep-reading).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -58,6 +73,10 @@ If a listener settles every stretch that holds more than half the chances, whate
 At one level the shared listener's price is exactly the model of Goldwater, Griffiths and Johnson (2009) for how children find words in speech; with units inside units it is an adaptor grammar (Johnson, Griffiths and Goldwater 2006). *Consequences already proved by others:* it is blind to order at one level and has no recency; the number of distinct units it keeps grows for ever; and it is known to under-segment (it joins frequent runs).
 *Worth:* two faults we found by experiment ("blind to order", "never loses a line") are one property of one known object.
 *Where:* reports/chatgpt_reading/IDEA_one_state_reuse_rule_is_crp.md (branch chatgpt); studies/math_checks_test_songs/RECENCY_three_rules_test_songs.md.
+*Added by test songs, 28 Dec (precision, nothing removed):*
+- **Exact at one level:** the price is the Dirichlet-process predictive with concentration 1 and base K^(−l)·2^(−l). That is Goldwater, Griffiths and Johnson's base with p# = ½, checked in their text; their own concentration is 20.
+- **Not exact with the changes:** the count goes to the best source alone, and only the first form heard is kept (formulas). So order enters there, by accident.
+- **If news were priced by the once-heard (n₁, Good and Turing), order would enter, and this entry would go.** The known exchangeable form that does the same work is the two-parameter (Pitman–Yor) rule, with σ summed under a uniform. Deep reading withdrew the bare n₁ rule in its favour (28 Dec). It is uncounted.
 
 **B2. Being led down a garden path is a proved property of any listener that holds few readings.** KNOWN (research vectors, from Maina-Kilaas and Levy, arXiv 2603.11412, 2026; theorems read, not the proofs in full).
 *Our count agrees:* a listener bounded to a few readings kept the right phrasing on 10 of 22 made-up cases. It may be a fact about listening and not a fault.
@@ -67,6 +86,12 @@ At one level the shared listener's price is exactly the model of Goldwater, Grif
 **B4. The free-energy / predictive-processing literature gives no hard limit on memory, no rate, and no tie between them.** KNOWN (ChatGPT). It does not supply the one limit we were looking for.
 
 **B5. Nothing in the body fixes a rate of ten bits a second or a clock of 1.7 seconds.** KNOWN (ChatGPT). Bodily rhythms depend on the task.
+
+**B6. In a steady stream the count is the right rule; recency is a claim that the stream is not steady.** KNOWN mathematics, applied (test songs, 27 Dec; deep reading corrected its own page to agree).
+If lines come from fixed unknown chances, the best forecast from the past depends on the counts alone (de Finetti), so the page's count is right there, and Kac's theorem argues for it, not against it.
+A listener that knows only how long since a line was last heard, with a prior on its chance ∝ p^(a−1), gives a wait w the chance ∝ w^(−(a+1)). **So a recency exponent d is a + 1, a statement about how chances are spread:** d = 1 is the scale-free prior, and the 0.77 that need by recency borrows is a prior heavier on rare lines.
+*Worth:* the exponent is not a free decay rate; whether a song is steady can be asked of the song.
+*Where:* studies/math_checks_test_songs/RECENCY_three_rules_test_songs.md §2.
 
 ---
 
@@ -108,9 +133,12 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 | Looking back at an end and re-deciding | 14 of 22, against 12 without | 27 Dec |
 | Letting a return make the cut | Found every edge, lost more than it saved | 28 Dec |
 | A length rule in which a line met by its rhythm brings its cuts | Cuts a tune with a pickup wrongly | 28 Dec |
+| The small listener holds the exact reading's lines at over one half where a line returns, and not where none does (deep reading's forecast; the theorem A8 is untouched) | 7 of 10 (forecast at least 8) and 10 of 10 (forecast at most 5): failed on both | 27 Dec |
+| The law of the first note, as a mend for tunes that begin one note late (deep reading; built and counted by research vectors) | 15% of true borders, forecast at least 70%, and 25% without it. Nothing lost on tunes begun on a line | 28 Dec |
 | Predictive information on four symbols | Does not part A B C A from A B C B | 27 Dec |
 | "Well made" conditions as first stated | By them the only well-made songs are loops | 25 Dec |
 | A search of fixed width inside the listener | It was an undeclared limit on doubt; answers moved with it | 27 Dec |
+| Doubt bounded by Shannon's H on the sum with what is open (test songs' first proposal) | On a line heard again and again the readings held doubled every note (120,434 at note 24) while H stayed near 0: **H does not bound how many readings are held.** Replaced by log₂ N | 27 Dec |
 
 ---
 
@@ -121,6 +149,9 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 - **F3. Is the garden path a fault or a fact about listening?**
 - **F4. Greatness.** Nothing here speaks to it yet. The Muse's form (a pair: how much the listener takes part, and a gate of three conditions none of which can buy another) is the one proposal on file.
 - **F5. Feeling, harmony inside the listener, and words** are untouched.
+
+- **F6. Is there a best point inside the limit of A9?** The limit gives a region with an edge and no best point. A best point needs a second quantity that a listener gains and that carrying trades against. News is the candidate. Nothing is proved. (Deep reading, 28 Dec.) *Added 28 Dec, later:* one such quantity is proved in A11, the number of lines known whole. What is still open is why a listener should care for whole lines and not half-known ones.
+- **F7. Do the end and the bridge want the same place?** If a song can stop where nothing new is expected, that is also where a new line surprises most. True on paper by the way the number is made; whether the ear works so is untested. (Deep reading, 28 Dec, IDEA_the_end_and_the_bridge_want_the_same_place.md.)
 
 ---
 
