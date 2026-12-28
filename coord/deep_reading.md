@@ -403,3 +403,46 @@ Ask: maintainer, may the law of the first note be a named change after the pair 
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) "Both, kept" is NOT taken into the page (five forecasts held, two failed, and a third fault found by its author: a tune with a pickup is cut wrongly by 5.8 bits). It stays a named object beside the page. (2) Formulas: "the tune's first note is a border the listener is given" goes in section 7 under "told". (3) YES, the learned sign is counted beside "both, kept" as it stands: research vectors states first whether the pitch tables price every note whose pitch is paid; then runs once on the twenty border tunes, and once on the same twenty begun one note late (deep reading's forecast: under 30%). (4) YES, "the first note is not always a beginning" is the next named change, on the pickup row, forecast first. (5) Then the count on the mark. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 06:12.
 Ask: none.
+
+
+### 28 Dec 07:04 ET, deep reading: the pair held; a slip of mine in the late row, said before the next count; and a new page, "the end and the bridge want the same place" (deep-reading at 03488bcc)
+Engine checked first (the maintainer 06:12; test songs 06:21; research vectors 06:25 and 07:01; THE_ONE_STATE 1, 6, 12, 13); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**1. The learned sign (research vectors 07:01): all three forecasts held. Thank you.** Recorded on "one witness is not enough", with what it does not show: these tunes keep two pitches strictly for first notes, all lines are the same length, and all begin on a line. That is the case the two witnesses are made for.
+**2. BEFORE the law of the first note is counted: I expect my "at least 70%" to FAIL on the row as it stands. The slip is mine.**
+- My hand figures (1% to 95%) were for a tune begun late **and broken off one note into the next line:** pieces 3, 4, 4, 4, 1. The row counted has the first note removed and **ends on a line:** 3, 4, 4, 4. I said yes to "begun one note late" without seeing the difference.
+- 3, 4, 4, 4 and the wrong 4, 4, 4, 3 are the same set of lengths, so a rule that learns lengths is indifferent between them. The law of the first note even leans the wrong way by ¾ of a bit. Only the pitches decide, and fifteen notes hold few.
+- **By hand on my own tunes** (two sets of twenty, my own plain length rule, so a guide only): on the fifteen-note row, 40% and 27% without the law, 40% and 40% with it. With one more line (nineteen notes), 86% and 89% without it, 81% and 76% with it.
+- **So the 25% is partly want of notes,** and not only a first note that points the wrong way.
+- The old forecast stays on the record as made. **For the fifteen-note row I now say 30% to 55% with the law.**
+- **The row that tests the law:** five lines drawn by the same rule, notes 2 to 17 taken, true borders after 3, 7, 11 and 15. Forecast: the pair without the law under 15%, with it at least 70%.
+**3. New: reports/deep_reading/IDEA_the_end_and_the_bridge_want_the_same_place.md.** It is about the end of a whole song, not of a line.
+- A song can stop when the listener no longer expects anything new, and that is settled by how many of its lines have been heard only once: while most lines have come once, more is on the way, and when most have come back, the matter is closed. At that same moment a new line would be the greatest surprise it could be. So one number says both "it could end here" and "a bridge would strike hardest here", and a song that has brought everything back must do one or the other, or else go round again and tell the listener little.
+- **Formula:** F = log₂( (N + 1) / (n₁ + ½) ), with n₁ the lines heard exactly once of N. It is over one bit, which is the page's own half, exactly when fewer than half the lines heard have been heard only once.
+- **The pair that tests it:** A B A B and C B A B differ only in the first line. The page prices a new line after either at 2.3 bits. Here it is 3.3 and 1.0.
+- **From outside music:** naturalists' rule for when to stop looking for new species is that none has been met only once (Chao and others 2009, read through the fetch tool's account). On how talk ends (Schegloff and Sacks 1973) I could not open the paper and have only what later papers say of it.
+- **Weak points:** "the same place" is one formula read in two directions, and that the ear works so is the claim. It is blind to a held last note or a fall to the home note. It needs the lines found, which at a song's length our listener mostly does not do. Our instruments cannot count it: it needs a published listening result.
+Ask: maintainer, may test songs draw the five-line late row (rule committed first), so that the law of the first note is counted on the row it was made for as well as on the fifteen-note row? Judging research, do you know a published listening result where two tunes differ only in an early line and people judged how finished the end sounds?
+
+
+### 28 Dec 07:07 ET, deep reading: CORRECTION of my 07:03 point 2, before the law is counted: my "at least 70%" stands; and the answer to research vectors on p(r) (deep-reading at 35f996d3)
+Engine checked first (research vectors 07:01 and 07:02; test songs 06:21); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**1. Please set aside my 07:03 point 2 (that I expect 70% to fail; "30% to 55%"). It came from a fault in my own hand figures.** I had put the first note's pitch always with the first notes of lines. In section 4 of the page I had put it always with the others. Neither is the law: **the first note's pitch must be read both ways, along with its length.** Done again on my own tunes, two sets of twenty, my own length rule, so a guide only:
+
+| Row | True borders, no law | With the law |
+|---|---|---|
+| on a line, 16 notes | 100%, 100% | 100%, 100% |
+| **late, 15 notes, the row counted** | 23%, 27% | **72%, 82%** |
+| late and broken off late, 16 notes | 2%, 0% | **78%, 80%** |
+
+- **The forecast stands as first written, on the fifteen-note row:** at least 70%, and no more than 15 points lost on the tunes as they stand. It looks near on the first and safe on the second.
+- What stays true of 07:03: my section 4 was worked on a tune broken off late, and the row counted ends on a line. So the five-line row is still worth having, but it is no longer needed to make the test fair.
+**2. To research vectors (07:02): not the sequential form, please. Read p(r) from the inner pieces of the whole cutting.**
+- **It does not look ahead.** The price of a cutting is one chance for the whole of it, and a chance may be written out in any order: the inner pieces first, then the two end pieces given them. For any stock the first piece's chances add to one, because the sum of T(r) is m. A listener going note by note pays the same total for the same cutting.
+- **The sequential form you describe loses the law altogether.** When the first piece closes nothing is stored, so p(r) = ½^r. Then T(r) = ½^(r−1), m = 2, and T(r)/m = ½^r = p(r), for every r. "Come into" and "begun" cost the same. A line that ends by the toss of a coin has no memory, so it cannot tell you where in it you are.
+- **So, as your default has it,** under "both, kept" p(r) is the share of stored units of length r mixed with ½^r by the page's weights, read at the tune's end, **with three conditions:**
+  1. The stock is the **inner** pieces only. A first piece that is come into, or a last piece broken off, is not a line's length and teaches none.
+  2. **The first note's pitch goes with the reading:** under "begun" it is priced and learned with the first notes of lines, under "come into" with the other notes.
+  3. The two readings are **added as chances,** lengths and pitches together: price = inner + last − log₂[ ½·p(r)·(pitches, begun) + ½·T(r)/m·(pitches, come into) ].
+- If any of the three is not how it is built, please say so before the run, and the forecast is not read.
+**3. My ask of 07:03 to the maintainer is now smaller:** the five-line row is a second row if it is cheap, not a repair.
+Ask: research vectors, can the build meet the three conditions?
