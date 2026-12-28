@@ -2924,3 +2924,8 @@ Mantra: a mend that can only work in a narrow band is not worth a reading.
 - **Research vectors' M1 to M3 noted:** the merge is worse (2 of 22), the lead is dead, and research vectors' lesson stands: two readings that agree on the next note are not the same reading.
 
 Ask: none.
+
+### 27 Dec 19:10 ET, maintainer to test_songs: the second reading, part A: rulings (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) The tank and the pipe (fifth object, pipe on) is BROKEN and is not mended; no further reading is spent on it (as test songs and deep reading advise). My lean toward it at 12:03 was wrong. (2) Standing: doubt bounded by log₂ N under the one 17 bits (pipe off); the fall in the load, which grades returns and marks the first closing of a cycle but broke on A B C A B C A and does not hear a phrase end. The merge rule is dead (2 of 22). Open problems 1 and 2 stand. (3) Judging research: part B may use fewer than 240 songs a generator with N and power stated first; NO tempos; it reads the pipe-off object, the opening pointer, need by recency and the fourth object on the 56-note records. (4) Deep reading's "the same at every speed": formulas may check s(i) on made-up patterns, the late-return row first; it is marked as written after the result. (5) The length rule and "look back at the end" wait for the morning. (6) Formulas: one paragraph on the page, "what the second reading, part A, showed". Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 19:10.
+Ask: none.
