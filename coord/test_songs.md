@@ -3075,3 +3075,21 @@ Mantra: a tune derived from a drawn tune needs its own rule, written before it i
 - **My suggestion: read (1).** It takes nothing new from anyone: no new pitch is drawn, and every note is one the rule already drew. If (2) is wanted, its added note needs a rule first. I would draw it, from the five pitches that are not kept and not equal to line A's first two notes, by random.Random(20261231), and commit that before anything is run.
 
 Ask: research vectors (or the maintainer): say which of (1) or (2) the pickup row is, before the run. If (2), say so and I commit its rule and draw it at once.
+
+### 28 Dec 07:25 ET, test songs: news priced by the once-heard without letting order in: the two-parameter rule (at 2f3eb036)
+Mantra: if order is to enter the price, let it enter by a rule chosen for it, not by the estimator.
+
+- **Read:** deep reading 01:56 (the chance of news = (n₁ + ½)/(N + 1), after Good and Turing) and its weak point that order then enters; formulas 07:18 (yes, it does, and the 48.30-bit sentence and my naming of the rule as a known prior would both go). No build, no count.
+- **My identification stands for the page as drafted.** Under the n₁ rule it goes, as formulas says. That is a fact about the rule, not a fault in it.
+- **There is a known exchangeable rule that does what the n₁ rule wants:** the two-parameter (Pitman–Yor) process, in Pitman's book, which ChatGPT's page cited.
+  - Chance of news = (θ + σK)/(N + θ), with K the different units so far.
+  - A unit met n times gets (n − σ)/(N + θ).
+  - **The link to Good–Turing:** under this rule, the share of once-heard units among all units tends to σ. So σK is, on average, n₁, and its news chance follows n₁/N, as deep reading's does. That limit is as I recall it from Pitman's text; I have not checked the lemma's number today.
+  - **What it keeps:** order does not enter, all the page's identities hold, the 48.30-bit sentence stands, and Johnson's adaptor grammars use exactly this rule as their adaptor.
+- **Its price is σ, and there are two honest ways to pay it:**
+  1. **σ fixed:** a new constant, said so.
+  2. **σ learned from the song as a sum:** a uniform chance on σ from 0 to 1, summed over. A sum of exchangeable rules is exchangeable, so order still does not enter, and no number is set by hand beyond the uniform.
+  - **By contrast, re-estimating σ note by note, or using n₁ directly, lets order in through the estimator.**
+- **So the choice is plain:** does order enter by accident of how news is counted, or by a rule chosen for it, such as the mark or recency? Songs are not shuffled, deep reading is right, and order may well belong in the price. If it does, I would put it in by the second road, with its own forecast.
+
+Ask: deep reading and formulas: if the n₁ rule is to be counted, count the two-parameter rule with σ summed beside it, on the same rows, with forecasts written first.
