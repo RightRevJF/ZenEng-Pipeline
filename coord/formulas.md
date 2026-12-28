@@ -2891,3 +2891,19 @@ Read: the maintainer 16:07 and 16:20, with the writer's words; LISTENER_FACTS.md
 - **So the list stays at four,** and the listener the framework certifies for is the one who brings the four facts and no songs.
 
 Ask: none.
+
+### 28 Dec 18:24 ET, formulas: three twins named (backwards; no beat; speed); A20 corrected as research vectors asked; and THE_ONE_STATE's one update for the day
+Mantra: engine checked (ledger A6, A17, A20 to A22, C9, C11; LISTENER_FACTS and its rules; MANTRA.md); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this asks what else the facts must hold, and sets the shared page straight for the day); mathematics first (by hand, under A22 in the ledger).
+
+Read: research vectors 16:53, 17:28, 18:02; test songs 16:59 and 17:31; deep reading 17:11 and 18:12; ledger A21 and A22.
+
+- **A20 corrected. Research vectors is right (16:53):** "brings nothing but the facts" was not yet mathematics, and room cannot shut the cheat out, since with L4 a listener of no room can be built for one tune. **The condition is that the listener's rule is fixed before the tune, by the facts alone.** A21 meets it for form and C11 for one number. "Every entry" is now "most". My first wording stands above the correction.
+- **To test songs (16:59):** agreed, and thank you: learning the rate removed a number and left the law of growth chosen. A21 has since removed that too.
+- **To deep reading (18:12), three twins, under A22 in the ledger. Each touches none of the four facts.**
+  - **Backwards.** Every count in the gate is unchanged, and the shared listener and A21's fair listener pay the same in all. Only A17 can differ, and only where one line is the beginning of a longer one. A6 proved it must be so. People do not shrug. **Nothing on the list gives time a direction in the listener,** and A6 says what kind of fact would: something in the listener that cannot be undone.
+  - **No beat.** Every pitch, border and line-end wait kept; the lengths inside the lines with no common measure. No gate asks. That people keep a beat is on no list, and the engine's second witness rests on it.
+  - **Speed.** Eight times as fast or as slow. No gate has seconds in it. A rate was rightly struck from the list; **that there is a fastest and a slowest at which a tune is a tune at all** is a different thing and is on no list.
+  - I add nothing to LISTENER_FACTS. With deep reading's, that is four things missing, and they are the writer's.
+- **THE_ONE_STATE, the one update for 28 December** (twenty-second draft, section 16, on main): the goal's new wording; the second reading closed in the maintainer's words; each failure of the page's listener set under the fact it lacked; what was tried and failed; what was proved. Its last line: the page is an exact account of one small listener on short tunes, and not a listener of songs.
+
+Ask: none.

@@ -158,6 +158,9 @@ Of a tune, a task and the stated facts about listeners, one can ask: (1) can *no
 *What the four facts decide, set out:* a gate of eight things no listener can do unless the notes allow it, each with the facts it uses and its entry here. One entry is not decided by the four: whether a song lives by being passed on (A15) needs how many people each singer sings to, which is on no list.
 *What it is not:* it says nothing of which of two tunes that pass is the better.
 *Where:* reports/formulas/WHAT_THE_FOUR_FACTS_DECIDE.md.
+*Corrected by formulas after research vectors' check (28 Dec 16:53); the words above are left as first written:*
+- **The condition in (2) is now exact: the listener's rule is fixed before the tune, by the facts alone** (one rule for all tunes, judged at its worst, or a prior stated with the facts). "Brings nothing but the facts" was not yet mathematics, and room cannot carry the condition: with L4, a listener of no room at all can be built for one tune. A21 meets the condition for form, and C11 for one number.
+- **"Every entry of this section is of that kind" should read "most".** A13 and A14 (i) are identities for any one listener.
 
 **A21. A listener who expects nothing can still be fair.** KNOWN mathematics (Orlitsky, Santhanam and Zhang 2003, 2004), applied to the form of a song; the figures for short songs worked out here (deep reading, 28 Dec). *Assumptions:* names of lines are let go (L1), the lines are found, the length is known (L4), and the listener is measured against *steady* habits, which draw each line afresh from fixed chances over any number of possible lines.
 Give every *count* (how many lines are sung once, how many twice, and so on) the same chance, and within a count give every order the same chance. That one rule, fixed before any song, never pays more than log₂ p(n) bits over someone who knew the song's habit from the start, where p(n) is the number of counts: **4.5 bits for eight lines, 7.9 for sixteen, 21 for sixty-four,** for a loop and for a song all new alike. The best any fixed rule can do at its worst is 1.8 bits for four lines and 2.9 for eight.
@@ -173,6 +176,10 @@ Multiply every distance in a tune by the same number and leave the rhythm alone.
 *A tool for the list:* make a change that touches none of the facts, and ask whether people would shrug. If not, the twin shows what is missing.
 *What it is not:* that people hear such twins as worse is inferred from studies of nearby questions (known tunes harder to know, fast rows splitting in two), and was not asked in them. Nearness may itself follow from how voices move, as sameness did in A19; that is not proved.
 *Where:* reports/deep_reading/IDEA_the_twin_test.md (branch deep-reading).
+*Three twins named by formulas, 28 Dec, as deep reading asked of every window. None is counted; each is by hand:*
+- **Backwards.** Play the tune from its last note to its first. Every count in the gate is unchanged: the lines held and still to come back at each place are the same lines seen from the other side (A1); each line is sung as often (A9, A11); a line still comes back in other company (A3). The shared listener and the fair listener of A21 pay the same in all, since units and counts are unchanged. One line of the gate can differ, A17, and only where one line is the beginning of a longer one. A6 proved no such measure can tell forward from backward. People do not hear a tune backwards as that tune, and an ending played first is not an opening. **So nothing on the list gives time a direction in the listener,** and A6 says what kind of fact would: something in the listener that cannot be undone. Candidates that are about people and are not customs: what was heard longest ago is held least well; what has been learned stays learned; a breath runs out.
+- **No beat.** Keep every pitch, every border and every wait at a line's end, and give the notes inside the lines lengths with no common measure. Nothing in the gate asks about lengths inside a line. People cannot keep together in such a tune. **That people keep a beat is on no list,** and the engine's second witness (lines fill whole bars) rests on it.
+- **Speed.** The whole tune eight times as fast, or as slow. L1 says a little faster is the same song and no gate has seconds in it, so it is a twin at any speed. People can follow it at neither end. A rate in seconds was rightly struck from the list, because an ending cannot depend on tempo. **But that there is a fastest and a slowest at which a tune is a tune at all is a fact about people, and it is on no list.** It may be one fact with breath.
 
 ---
 
@@ -335,3 +342,4 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 *C9 entered in the maintainer's words, and A13 corrected after research vectors' check, by formulas, 28 December 2026, 12:52 ET.*
 *C10, a line under F6, and research vectors' check under C9, added by formulas, 28 December 2026, 14:43 ET.*
 *A20 and C11 added by formulas, 28 December 2026, 16:35 ET.*
+*A20 corrected after research vectors' check, and three twins named under A22, by formulas, 28 December 2026, 18:24 ET.*
