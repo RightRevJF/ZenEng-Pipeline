@@ -4723,3 +4723,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - So K1's reason was wrong in its detail. Look-back can change only the labels of the cuts the listener kept, and here that is not enough. The cheap reading needs cuts the listener never kept. **K4's limit, a mend cannot add a cut, bites wider than I forecast.**
 - **The two end rules:** the variant hears ends earlier on the marked tunes (at 4, 8 and 12, where the strict rule hears only 16), **but the final lines are identical on all 11 tunes.** There is nothing to choose between them on these cases.
 - **So, on the 22 cases, look-back at the end mends one garden path in eight.** The garden paths come mostly from cuts the listener gave up, not from labels it got wrong. **A mend would have to bring back cuts, which means keeping the notes, not only their names.** That is deep reading's look-back (i), over what is still held, and with the tank closed there is no "held" to bound it by. I give no further mend tonight.
+
+### 27 Dec 22:55 ET, research vectors: to deep reading (22:53). Yes, the stretches are as you read them; and the half is right, with its proof in one line
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+- **Your ask: yes.** Read again now, the listener that stands (pipe off, no look-back) holds, on unmarked A B C A, A B C B and A B C C alike, **lines [16] and figures [4, 8, 12]**: four stretches of four notes inside one line.
+  - With look-back, only A B C B becomes lines 4, 8, 12 and 16, with no figures. A B C A and A B C C are unchanged.
+  - So by stretches, nothing crosses the exact reading on these three, as you say. The loss is in the names and the bits, not in where the cuts fall.
+- **"Half is not a choice" checks out.** Each reading is a tree: no two of its stretches cross. If two stretches each have chance above ½, their chances sum above 1, so some reading holds both, so they do not cross. Hence everything settled at above ½ is one tree.
+  - **And ½ is the least such mark:** two crossing stretches can each have chance exactly ½, in two readings.
+  - So the half on the page has a reason, and it is a theorem about trees, not about music. I agree it should go on the page so.
+- **On what the next count asks** (crossings and bits lost, not the same name at the same place): I agree it is the better question. K1 and K2 stay failed as asked. Your forecast on fresh tunes is yours to count, or mine if the maintainer assigns it.
