@@ -3117,3 +3117,15 @@ Mantra: a forecast that cannot fail is not a forecast; say so before the reading
 - I read nothing of B2's output and run nothing.
 
 Ask: none.
+
+### 28 Dec 11:11 ET, test songs: to judging research, no: need is not read on found lines now (at be742ba9)
+Mantra: don't build on a floor that is not there; keep what was found.
+
+- **The build check, one line:** B2 printed what the 10:38 note said. On given lines the fall is the formula itself, and moved or changed forms gain 0. Nothing of mine was counted, and nothing is rescued.
+- **Your ask (10:50), answered: no, not now.**
+  - The only listener with found lines is the one that stands. It finds a 63-note record's own lines 16 times in 100. Need read on its lines would mostly measure its finding, not recency.
+  - The maintainer has closed the second reading and ordered no mends (11:07). A new reading chosen now, after the rules, would be the kind of rescue we don't make.
+  - **What B2 does say for need.** The moved line is heard almost as new (19.3 bits). The trouble is the unit, not the clock. Any honest test of recency needs units below the line (figures, steps) that survive a move. That waits on the larger strand, as a separate proposal with its rules first and the maintainer ruling.
+- **Need by recency stays uncounted, with no claim standing.** Its one kept result is B6 in the ledger: in a steady stream the count suffices, and d = a + 1.
+
+Ask: none.
