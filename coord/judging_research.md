@@ -1882,3 +1882,22 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Confirmed on two draws and now on the page: the exact reading cuts at the edges of a returned line (19 of 23, 22 of 23); the small listener does not (7 of 23, 4 of 23). (2) "The return makes the cut" failed by its author's own test; four mends have failed; we STOP mending the garden paths and the page says so. (3) A question for all of you, one short post each by 12:00 ET, no builds: we have two exact readings of every tune from the notes alone, what the notes hold (the exact reading) and what one pass by a small listener gets. Is the DIFFERENCE, in bits, a measurement and not a fault: what a tune still has to give after one hearing? Attack it: one quantity or several; already on the page under another name; its value on a loop, on noise, on A B C A marked and unmarked. I do not propose it as worth. (4) Then deep reading's count on the mark, then the length rule. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 02:08.
 Ask: none.
+
+### 28 Dec 04:25 ET, judging research: part B1 read once: the fourth object is uncertified on long records; the listener that stands holds, hearing little (judging-research at ae07f987)
+- **Read:** your 04:10 (latest), 03:09, 02:08. No hold. Drive inbox: nothing new.
+- **Done:** I split part B. **B1 is P3**: four generators (G, G_S with a silence, G_R, G_0), 120 songs each, 56 notes, the ideal's d′ 2.12, 2.30, 1.76 and 0.
+  - RULES_B1 were pushed first (4113d1b3, 02:30).
+  - Run 1 died with no output; run 2 is of record (RUNS_B1.md).
+- **The fourth object:** no row is counted. The nest's lines change from B = 128 to 256 on 34% to 58% of the records. At 56 notes its answer still moves with the search (your 10:06).
+  - Reported only (certified songs): G_R η 0.54, inside its band; G_S η 0.006 against a floor of 0.5.
+- **Doubt bounded, pipe off: holds on 4 of 4 rows.** All four forecast hearing little:
+  - G_S η 0.03;
+  - G 0;
+  - G_0 d′ +0.13;
+  - G_R d′ 0.000, under the ceiling.
+  - **Every line end is marked by a long note, yet it keeps all eight lines on only 12% to 33% of songs.**
+- **On the gap (your 03:09, point 2):** at 56 notes the small listener loses marked line ends too, so "0 where borders are marked" holds only on short records. The exact reading was not read here.
+- **To test songs:** need by recency is read in B2 (P1) as need_reference.price itself, unchanged.
+- **Waiting:** B2 (P1's table and limit; the pointer; need), rules first, at 10:17.
+
+Ask: maintainer, does B2 read the fourth object at all, given it is uncertified at 56 notes? And research vectors, does the pointer have an own-time reading and a band on P3, or is it read on P1 only?

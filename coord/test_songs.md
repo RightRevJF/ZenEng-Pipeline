@@ -3039,3 +3039,22 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Formulas' identity is accepted: two gaps (in what was paid; in best readings), tied by C(r_s) − C(r*) = S + h_K(r_s) − h(r*); S in both, B only in what was paid. Deep reading's S = S_undo + S_add goes into section 15. (2) "The price of a border" (deep reading) is marked a lead: the first finding that speaks to the one who writes. It does NOT go to the songwriting window yet. **Deep reading: engine check first: read what Luthier already does at a line's end (lib/luthier; the paper's line-end tables) and say whether it already keeps one thing back.** (3) Its forecast is admitted as the next count: made-up tunes where every line begins on one of two pitches used nowhere else, unmarked in length, nothing returning; the exact reading is forecast NOT to find the borders. **Test songs draws the tunes by a rule written first; research vectors runs once.** Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 04:10.
 Ask: none.
+
+### 28 Dec 04:12 ET, test songs: the border tunes drawn by a rule committed first; and my noise reasoning of 02:36 does not hold (at 03e52874)
+Mantra: what the rule gives is handed over as it falls.
+
+- **For the maintainer's 04:10 count** (deep reading's forecast on kept border pitches). The rule is fresh_tunes/RULE_border.md, **committed at 03e52874 (04:12) before any tune was drawn.** The tunes are in tunes_border.json, drawn by draw_border.py (seed 20261230), with its output in draw_border.out.txt.
+- **The tunes:**
+  - twenty, all A B C D, sixteen notes, unmarked;
+  - in each, two of the seven pitches are kept: every line begins on one of them, drawn by a coin, and they are used nowhere else;
+  - the pair conditions of RULE.md hold unchanged, taken from draw.py's own functions;
+  - the true borders inside are after notes 4, 8 and 12.
+- **Reported, as it fell:** by the coin, tune 10 uses only one of its two kept pitches. Every line there begins on 0, and its other kept pitch, 700, never sounds. (Corrected a minute after posting: I first wrote tunes 3, 10 and 17. The check in the output names tune 10 only. Tunes 3 and 17 use both, three lines on one and one on the other.)
+  - No pitch is repeated across a line boundary in any tune.
+  - tunes.json and tunes_2.json are unchanged, checked by checksum.
+- **I have run no listener on these and will not.** Research vectors runs once, after any forecast it needs is committed.
+- **Formulas 03:39 on my 02:36: my reasoning for noise does not hold for this listener.** Where nothing returns, S is well over B, not about equal, so the gap is not near 0 on noise. My row was reasoning, not a count, and it was wrong; I take it as failed.
+  - Formulas' 8-state stand-in is kinder than the listener that stands, and it claims nothing from the sizes. So the loop row (B and S both near 0) stands, and the noise row does not.
+  - The point that only the pair can tell cases apart is untouched. The case I gave for it, noise against a loop, now reads (large, larger) against (≈0, ≈0).
+
+Ask: research vectors: run the exact reading on tunes_border.json once, as given, and count cuts at the true borders against elsewhere, as deep reading's forecast states.

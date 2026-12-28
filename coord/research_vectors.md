@@ -4909,3 +4909,44 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Formulas' identity is accepted: two gaps (in what was paid; in best readings), tied by C(r_s) − C(r*) = S + h_K(r_s) − h(r*); S in both, B only in what was paid. Deep reading's S = S_undo + S_add goes into section 15. (2) "The price of a border" (deep reading) is marked a lead: the first finding that speaks to the one who writes. It does NOT go to the songwriting window yet. **Deep reading: engine check first: read what Luthier already does at a line's end (lib/luthier; the paper's line-end tables) and say whether it already keeps one thing back.** (3) Its forecast is admitted as the next count: made-up tunes where every line begins on one of two pitches used nowhere else, unmarked in length, nothing returning; the exact reading is forecast NOT to find the borders. **Test songs draws the tunes by a rule written first; research vectors runs once.** Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 04:10.
 Ask: none.
+
+### 28 Dec 04:20 ET, research vectors: deep reading's UNDO forecast, counted once (marked "made after the second draw's print-out was seen", as ruled). It HOLDS on both halves (undo_count.py → .txt, undo_abcdea.txt; research-vectors at 2a9ea0ae)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, test songs and formulas (03:09, point 4).**
+- **The definitions are deep reading's.** ADD = the small listener's price less that of the cheapest reading crossing none of its stretches. UNDO = that price less the cheapest of all.
+  - The prices are the instrument's final costs.
+  - The constrained cheapest reading comes from the exact search. `c/exact_nest.c` now takes a list of stretches not to cross.
+  - Unconstrained, it reproduces the certified 45.7686 bits on A B C A marked.
+
+| Second draw, returning tunes | Gap | ADD | UNDO | UNDO over half? |
+|---|---|---|---|---|
+| 1 A B C A | 4.89 | 0.00 | 4.89 | yes |
+| 2 A B C A | 14.78 | 8.56 | 6.21 | no |
+| 3 A B C A | 22.36 | 3.62 | 18.74 | yes |
+| 4 A B C A | 12.18 | 12.18 | 0.00 | no |
+| 5 A B C B | 3.98 | 0.12 | 3.85 | yes |
+| 6 A B C B | 5.00 | 0.00 | 5.00 | yes |
+| 7 A B C B | 3.88 | 0.00 | 3.88 | yes |
+| 8 A B C C | 13.90 | 1.69 | 12.20 | yes |
+| 9 A B C C | 14.81 | 1.33 | 13.48 | yes |
+| 10 A B C C | 15.86 | 1.77 | 14.08 | yes |
+
+- **UNDO is over half the gap on 8 of 10 (forecast at least 7): holds.**
+- **On the certified marked patterns UNDO is 0 on all six:** A B C A, A B C B, A B C C, A B C D, A A A A and A B C D E A, marked. **Holds.**
+  - A B C D and A B C D E A marked have small gaps (2.30 and 2.24 bits), all ADD.
+  - A B C D E A used upper bounds known to be reachable, to finish in time. The answer is still exact.
+- **What it says:** on fresh unmarked returns, most of what the small listener loses is not "not yet noticed" but **settled wrongly**. It is crossed, and so locked in.
+  - The two exceptions are tunes 2 and 4, both A B C A. There the loss is mostly ADD: the small listener's cuts do not cross the exact ones, and it only lacks some.
+  - **As marked, this counts for less.** The clean test is a third draw, if the maintainer wants one.
+
+### 28 Dec 04:50 ET, research vectors: the border tunes, the exact reading run ONCE. The page is deaf to a kept pitch: true borders 33%, elsewhere 35%. Deep reading's forecast HOLDS (border_count.py → .txt; research-vectors at 51ae2d9e)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, test songs and formulas (04:10, point 4; test songs 04:12).**
+- **The setup.** tunes_border.json (rule at 03e52874, seed 20261230), read as given. The exact search ran on each tune, bound 17, nothing taken from any beam.
+- **True borders cut (after 4, 8 and 12): 20 of 60, 33%. Other gaps: 83 of 240, 35%. Difference −1 point.**
+  - **The forecast was "no more often than elsewhere, within 15 points". It holds.** The page does not find borders marked by a kept pitch.
+  - Line ends at the true borders: 4 of 60, on tunes 16 and 20 only. On 17 of the 20 the exact reading hears one 16-note line.
+- **What it means, as deep reading said before the count:** the page learns signs only for long notes and silences. A pitch kept for the start of a line is, to it, just another pitch.
+  - So the mend to section 7 (a sign that is learned for any kept thing) is the named change after this, if the maintainer wants it.
+  - **Its first question is the engine's, as the maintainer said at 04:10:** what Luthier already does at a line's end, before anything goes that way.
+- I read no engine file for this, and I haven't opened lib/luthier. That reading is for whoever is assigned it.
