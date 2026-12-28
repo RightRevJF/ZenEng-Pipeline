@@ -5,6 +5,9 @@ import math
 from one_listener_units import given, forms, steps_of, n_starts
 K, P_ONE, P_END, P_IN = 16, 0.125, 0.75, 0.25
 SIGN = [P_END, P_IN]   # the sign as told; [0.5, 0.5] for 'no sign told'
+PITCH_SIGN = False      # deep reading's learned pitch sign (IDEA_one_witness_is_not_enough, 04:59): two tables, the note
+                        # after a cut and the other notes, learned within the reading (KT, 1/2 a class), from every note heard;
+                        # they price every note whose pitch is paid: in a new unit, and in a unit met by its lengths alone
 def signs(lengths):
     p = 1.0
     for i, l in enumerate(lengths):
@@ -30,22 +33,28 @@ def whole(u, s):
     return p
 def chance(units, rule):
     store, N, p = {}, 0, 1.0
+    tab = {True: [0.0] * K, False: [0.0] * K}; tot_t = {True: 0, False: 0}
+    def lp(ps):   # the price of these pitches as paid: K^-len, or by the learned tables (first note after a cut, others)
+        if not PITCH_SIGN: return K ** -len(ps)
+        q = 1.0
+        for i, x in enumerate(ps): f = (i == 0); q *= (tab[f][x] + 0.5) / (tot_t[f] + K / 2)
+        return q
     for u in units:
         up, ul = tuple(x for x, _ in u), tuple(l for _, l in u)
         if rule == "sign":
-            key = up; new = K ** -len(u) * 0.5 ** len(u) / (N + 1); tot = new; best, bp = None, 0.0
+            key = up; new = lp(up) * 0.5 ** len(u) / (N + 1); tot = new; best, bp = None, 0.0
             for s, c in store.items():
                 ps = c / (N + 1) * given(up, s, K); tot += ps
                 if ps > bp: best, bp = s, ps
             p *= tot * signs(ul)
         else:
-            key = u; new = K ** -len(u) * 0.5 ** len(u) * signs(ul) / (N + 1); tot = new; best, bp = None, 0.0; inpart = 0.0
+            key = u; new = lp(up) * 0.5 ** len(u) * signs(ul) / (N + 1); tot = new; best, bp = None, 0.0; inpart = 0.0
             for s, c in store.items():
                 if rule == "inside": g = whole(u, s); gw = g
                 else:
                     sp, sl = tuple(x for x, _ in s), tuple(l for _, l in s)
                     gw = 0.5 * whole(u, s)
-                    g = gw + 0.25 * given(up, sp, K) * signs(ul) + 0.25 * (1.0 if ul == sl else 0.0) * K ** -len(u)
+                    g = gw + 0.25 * given(up, sp, K) * signs(ul) + 0.25 * (1.0 if ul == sl else 0.0) * lp(up)
                 ps = c / (N + 1) * g; tot += ps
                 # "both, kept" (formulas, PROPOSAL_length_rule 22:03): only a unit that comes back WHOLE adds to its
                 # source's count; a unit met in part is a new unit and is kept itself
@@ -57,6 +66,8 @@ def chance(units, rule):
         if best is not None and bp > floor: store[best] += 1
         else: store[key] = store.get(key, 0) + 1
         N += 1
+        if PITCH_SIGN:
+            for i, x in enumerate(up): f = (i == 0); tab[f][x] += 1; tot_t[f] += 1
     return p
 def bits(units, rule): return -math.log2(chance(units, rule))
 if __name__ == "__main__":
