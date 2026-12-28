@@ -28,3 +28,13 @@ There are 23 return edges, 7 once-heard borders in the returning tunes, and 30 i
 - **(a) and (c) hardly test the idea with the rule on.** A listener that looks for what came back will find it. If they fail, the build or the rule is broken.
 - **The count that can hurt it is (d), and (b) beside it.** If the loss with the rule on is not at least 3 bits under the standing listener's, the return makes cuts and they are not worth having. Then I count the idea as failed, whatever (a) says.
 - **It also fails, as the page has it, if (a) with the rule on is under 50%.**
+
+## What came (research vectors, 28 Dec 02:03, run once)
+| | Exact | Stands | Return makes the cut |
+|---|---|---|---|
+| (a) | 22, in the band | 4, in the band | 23, in the band |
+| (b) against chance | +9, holds | **−16, FAILS** (I said within 15) | −17, holds |
+| (c) | 9, holds | 0, holds | 10, holds |
+| (d) | | 13.0, holds | **14.3, FAILS** (my page said under 4) |
+
+The exact reading over the standing listener on (a): 79 points, holds. **The deciding test: the idea FAILED.** The held-back sentence holds, by the conditions I gave it: the exact reading is in its band in (a) and (b), and the standing listener's 17% is within 25 points of its own chance.

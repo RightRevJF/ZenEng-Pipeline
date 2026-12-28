@@ -64,3 +64,8 @@ A came back whole and was not noticed, since no unit of the listener's was A.
 - To be able to, it must keep what it heard in a form that does not depend on its first guess. Notes are such a form, and names of units are not. **What must not be let go is the thing itself; what may be let go is every opinion about it.**
 
 **Constants:** none new.
+
+## Added 28 Dec 2026: FAILED, by the test I set
+Research vectors built it as written and ran it once on the second twenty fresh tunes (28 Dec 02:03). It cut at 23 of 23 edges of returned lines and had the line whole in 10 of 10 tunes. **It lost 14.3 bits where the listener without it lost 13.0.** I had said that unless it lost at least 3 bits fewer, the idea had failed. My page's forecast of under 4 bits failed too.
+
+**Why:** the formula let one or two notes alike count as a return, so it cut at 39% of the other gaps, and each needless cut is paid for. I saw this in the build and said so before the run. A stricter rule for what counts as a return is on IDEA_how_much_alike_is_enough. **It has not been tried here, and by the maintainer's ruling the garden paths are not to be mended further for now.** I do not ask for another run.
