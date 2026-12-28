@@ -68,6 +68,10 @@ To bring a line back, a listener must have carried it from when it was last hear
 At one level the shared listener's price is exactly the model of Goldwater, Griffiths and Johnson (2009) for how children find words in speech; with units inside units it is an adaptor grammar (Johnson, Griffiths and Goldwater 2006). *Consequences already proved by others:* it is blind to order at one level and has no recency; the number of distinct units it keeps grows for ever; and it is known to under-segment (it joins frequent runs).
 *Worth:* two faults we found by experiment ("blind to order", "never loses a line") are one property of one known object.
 *Where:* reports/chatgpt_reading/IDEA_one_state_reuse_rule_is_crp.md (branch chatgpt); studies/math_checks_test_songs/RECENCY_three_rules_test_songs.md.
+*Added by test songs, 28 Dec (precision, nothing removed):*
+- **Exact at one level:** the price is the Dirichlet-process predictive with concentration 1 and base K^(−l)·2^(−l). That is Goldwater, Griffiths and Johnson's base with p# = ½, checked in their text; their own concentration is 20.
+- **Not exact with the changes:** the count goes to the best source alone, and only the first form heard is kept (formulas). So order enters there, by accident.
+- **If news were priced by the once-heard (n₁, Good and Turing), order would enter, and this entry would go.** The known exchangeable form that does the same work is the two-parameter (Pitman–Yor) rule, with σ summed under a uniform. Deep reading withdrew the bare n₁ rule in its favour (28 Dec). It is uncounted.
 
 **B2. Being led down a garden path is a proved property of any listener that holds few readings.** KNOWN (research vectors, from Maina-Kilaas and Levy, arXiv 2603.11412, 2026; theorems read, not the proofs in full).
 *Our count agrees:* a listener bounded to a few readings kept the right phrasing on 10 of 22 made-up cases. It may be a fact about listening and not a fault.
@@ -77,6 +81,12 @@ At one level the shared listener's price is exactly the model of Goldwater, Grif
 **B4. The free-energy / predictive-processing literature gives no hard limit on memory, no rate, and no tie between them.** KNOWN (ChatGPT). It does not supply the one limit we were looking for.
 
 **B5. Nothing in the body fixes a rate of ten bits a second or a clock of 1.7 seconds.** KNOWN (ChatGPT). Bodily rhythms depend on the task.
+
+**B6. In a steady stream the count is the right rule; recency is a claim that the stream is not steady.** KNOWN mathematics, applied (test songs, 27 Dec; deep reading corrected its own page to agree).
+If lines come from fixed unknown chances, the best forecast from the past depends on the counts alone (de Finetti), so the page's count is right there, and Kac's theorem argues for it, not against it.
+A listener that knows only how long since a line was last heard, with a prior on its chance ∝ p^(a−1), gives a wait w the chance ∝ w^(−(a+1)). **So a recency exponent d is a + 1, a statement about how chances are spread:** d = 1 is the scale-free prior, and the 0.77 that need by recency borrows is a prior heavier on rare lines.
+*Worth:* the exponent is not a free decay rate; whether a song is steady can be asked of the song.
+*Where:* studies/math_checks_test_songs/RECENCY_three_rules_test_songs.md §2.
 
 ---
 
@@ -122,6 +132,7 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 | Predictive information on four symbols | Does not part A B C A from A B C B | 27 Dec |
 | "Well made" conditions as first stated | By them the only well-made songs are loops | 25 Dec |
 | A search of fixed width inside the listener | It was an undeclared limit on doubt; answers moved with it | 27 Dec |
+| Doubt bounded by Shannon's H on the sum with what is open (test songs' first proposal) | On a line heard again and again the readings held doubled every note (120,434 at note 24) while H stayed near 0: **H does not bound how many readings are held.** Replaced by log₂ N | 27 Dec |
 
 ---
 
