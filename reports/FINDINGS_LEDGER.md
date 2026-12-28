@@ -63,6 +63,7 @@ If a listener settles every stretch that holds more than half the chances, whate
 **A10. Three short certainties, by counting.** PROVED (deep reading, 28 Dec; elementary).
 (i) No listener can be *certain* that a tune is over: a tune, and the same tune with a line added, are the same up to that moment. An end can only be likely. (ii) To know one tune again from among N, after one hearing, takes log₂ N bits kept. (iii) To tell apart every order of k different lines takes log₂(k!) bits: 4.6 for four lines, 15.3 for eight.
 *Where:* the same page, section 5.
+*Amended by deep reading, 28 Dec:* (i) needs a condition. It holds where the tune with a line added is one that might be sung. Among people whose songs never go on past a certain closing sign, the end **is** certain (A17).
 
 **A11. How often a line must be heard: a limit with a best point.** PROVED (deep reading, 28 Dec), from the standard chain rule. It is not known to us whether it has been said before.
 A listener takes in only so much at one hearing. If a line needs h hearings to be known whole, then a song of n lines, k of them different, can leave at most (n − k)/(h − 1) lines known whole, and no more than k, and no more than the listener has room for. That is a hill, and its top is where each line is sung exactly h times. **The best share of returns is 1 − 1/h.** After that the song has nothing more to teach, and may end. A loop climbs the hill for h rounds and goes down with every round after.
@@ -116,6 +117,14 @@ Let each singer sing the song to m people who do not have it, let each have it a
 *What it also says:* a song may last because it is carried, or because it is what its singers would have sung anyway. **Age alone does not show greatness.**
 *What it is not:* one teacher, once, is the harshest case; pieces are strangers; every change counts as a loss, though folk song may gain by some.
 *Where:* reports/deep_reading/IDEA_worn_down_to_the_singer.md (branch deep-reading).
+*Amended 28 Dec after research vectors' check (13:14) and test songs' answer (13:17):* (i) is for singers who *draw* from what they believe; singers who *pick* their likeliest version exaggerate their habits (Kirby, Dowman and Griffiths 2007). In (ii) the expected life of a piece is multiplied by exactly 1/a. The reading in *Worth* is new against test songs' four. *And a warning from its author:* it belongs to a family, identity times the chance of being given back, of which one form (formulas' section 8, GIVEN_BACK) was refuted on real songs as a law of makers and failed its floor as a printed quantity, on 16 Dec. The curve here is derived and nothing is claimed of makers, but the kinship should be known.
+
+**A17. An end heard at once costs no more than an end heard late.** KNOWN mathematics (Kraft 1949; McMillan 1956), applied to lines by deep reading, 28 Dec. *Conditions:* the listener knows the stock of lines (or a rule for it), hears from the beginning, and any line may follow any other.
+A line can be heard to end at its own last note only if no other line of the stock begins with it and goes on. If a stock can be parted into lines in only one way by someone who waits to the end, then there is another with the same number of lines of each length in which *every* end is certain at the line's last note. So making a listener wait to know that a line is over is never forced by having many lines.
+*What follows:* (i) a sign kept for the *first* notes of lines closes the line before it, late, and can fail to close the last; kept for the *last* notes it closes its own line at once, for the same price. (ii) For such a stock a listener that holds one reading only is never led astray at an end: the garden path is in the stock. (iii) Being found by someone who comes in late is what costs log₂ k bits a line (A4). Being heard on time costs nothing.
+*Worth to a songwriter:* if a short line is to sound finished, let no longer line in the song begin with it. Or teach the short line first and then let it go on: that is a surprise just where the listener had let go.
+*What it is not:* it does not say how a listener learns the stock at a first hearing, nor that a closed line feels at rest.
+*Where:* reports/deep_reading/IDEA_an_end_heard_at_once.md (branch deep-reading).
 
 ---
 
@@ -229,7 +238,7 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 
 ## F. Open questions worth keeping
 
-- **F1. What makes a listener hear that a phrase has ENDED?** A cycle closing is not a phrase ending (ChatGPT, 27 Dec; confirmed by test). Not answered.
+- **F1. What makes a listener hear that a phrase has ENDED?** A cycle closing is not a phrase ending (ChatGPT, 27 Dec; confirmed by test). Not answered. *Added 28 Dec:* A17 answers it in form, for a listener that knows the stock: a beginning is heard when something comes that only begins lines; an end is heard when what has come is a whole line and the start of no other. How the stock is learned, and whether an end feels at rest, are still open.
 - **F2. What is the listener's limit a limit ON?** It bites on unexplained notes and, as mended, on doubt. Nothing yet bounds what is kept. "A rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices."
 - **F3. Is the garden path a fault or a fact about listening?** *Added by formulas, 28 Dec:* in form, both, and A13 says how much of each: a fact for a limit on room, a fault for a limit on work. For our own listener it is nearly all fault. Which limit the ear has is not a question the notes can answer.
 - **F4. Greatness.** Nothing here speaks to it yet. The Muse's form (a pair: how much the listener takes part, and a gate of three conditions none of which can buy another) is the one proposal on file.
