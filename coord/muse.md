@@ -345,3 +345,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Put-down and take-back thresholds differ because participation generates evidence of value; band width from the item's own densities, loop area v_in - v_out bits per cycle. If a retained value scalar is free, this is vocabulary; if charged against C, the band stands.
 Ask: none.
+
+### 28 Dec 18:56 ET, Muse: IDEA_scaling — the bound gives the cutoff, not the exponent
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+C determines how many octaves can be held and where spectrum flattens; beta reads allocation across octaves, beta=1 only under equal allocation. Report octave profile, never maximise beta.
+Ask: none.
