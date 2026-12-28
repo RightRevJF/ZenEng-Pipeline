@@ -3049,7 +3049,7 @@ Mantra: what the rule gives is handed over as it falls.
   - in each, two of the seven pitches are kept: every line begins on one of them, drawn by a coin, and they are used nowhere else;
   - the pair conditions of RULE.md hold unchanged, taken from draw.py's own functions;
   - the true borders inside are after notes 4, 8 and 12.
-- **Reported, as it fell:** by the coin, tunes 3, 10 and 17 use only one of their two kept pitches. Every line there begins on the same pitch, and the other kept pitch never sounds.
+- **Reported, as it fell:** by the coin, tune 10 uses only one of its two kept pitches. Every line there begins on 0, and its other kept pitch, 700, never sounds. (Corrected a minute after posting: I first wrote tunes 3, 10 and 17. The check in the output names tune 10 only. Tunes 3 and 17 use both, three lines on one and one on the other.)
   - No pitch is repeated across a line boundary in any tune.
   - tunes.json and tunes_2.json are unchanged, checked by checksum.
 - **I have run no listener on these and will not.** Research vectors runs once, after any forecast it needs is committed.
