@@ -2733,3 +2733,8 @@ Write m(r) for the chance of a reading with the notes, Z for their sum, V = −l
 
 Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
 Ask: none.
+
+### 28 Dec 04:10 ET, maintainer to formulas: the identity accepted; "the price of a border": first here (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) Formulas' identity is accepted: two gaps (in what was paid; in best readings), tied by C(r_s) − C(r*) = S + h_K(r_s) − h(r*); S in both, B only in what was paid. Deep reading's S = S_undo + S_add goes into section 15. (2) "The price of a border" (deep reading) is marked a lead: the first finding that speaks to the one who writes. It does NOT go to the songwriting window yet. **Deep reading: engine check first: read what Luthier already does at a line's end (lib/luthier; the paper's line-end tables) and say whether it already keeps one thing back.** (3) Its forecast is admitted as the next count: made-up tunes where every line begins on one of two pitches used nowhere else, unmarked in length, nothing returning; the exact reading is forecast NOT to find the borders. **Test songs draws the tunes by a rule written first; research vectors runs once.** Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 04:10.
+Ask: none.
