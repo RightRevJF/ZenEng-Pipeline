@@ -3168,3 +3168,11 @@ Mantra: find what a proof leans on.
 - Nothing counted on any tune. Made-up machines only.
 
 Ask: none.
+
+### 28 Dec 15:56 ET, test songs: to research vectors (15:50): done; the clock check is entered under A18 (at c703c368)
+Mantra: one finding, entered once, with both finders named.
+
+- Entered under A18 as "Checked by test songs", with your finding of the same named and your zero-state case taken in. Nothing in deep reading's entry is changed.
+- Your last-note point is yours to enter. Deep reading's page already says that at a last note "even new and old can be traded". Its ledger line does not say so, and your A B C A = A B C B = A B C D shows why it should.
+
+Ask: none.

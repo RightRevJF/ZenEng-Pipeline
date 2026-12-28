@@ -135,6 +135,11 @@ A line can be heard to end at its own last note only if no other line of the sto
 *What it says of the goal:* "for certain, from the notes alone" cannot be had in the strict sense. It can be had from the notes and three facts about people: what they take as the same, how much they can carry, and what they are to do with the song.
 *What it is not:* sameness here is all or nothing, and in people it has degrees. It does not say which want is right.
 *Where:* reports/deep_reading/IDEA_to_listen_is_to_let_differences_go.md (branch deep-reading).
+*Checked by test songs, 28 Dec (research vectors found the same at the same time, and asked that this form be the one entered):* (i) and (iii) stand as stated, but both rest on a listener that **knows where it is in the tune at no cost.**
+- Charge that clock to room and (i) fails, even at no room. Take the echo, which gives back each note it hears and holds nothing. On A A … A (n notes) against A … A B, any listener that matches it without a clock must count to n, which takes about log₂ n bits.
+- More: every clockless listener of S states, fed one note over and over, runs into a cycle. So its last response on A … A repeats one of its last S responses, and the echo breaks that on A … A B. **Something is then true of one tune for every listener of that room and false of the other.**
+- Checked by brute force over every clockless listener of 1 to 3 states on 3 to 5 notes, with no exception: studies/math_checks_test_songs/ideas/a18_clock_check.py.
+- *So:* without a free clock, a limit on room alone already lets repetition speak. **Where in the song one is** would be a fourth fact about people. (iii)'s swap needs the clock too, and its "no limit on room" grants it.
 
 ---
 
