@@ -381,3 +381,10 @@ Ask: none.
 Feder, Merhav and Gutman define a source-free finite-state predictability measure for an individual sequence: the minimum next-symbol error fraction over all K-state machines, with a direct multi-symbol extension using the modal symbol after each state. The curve π_K versus K is a note-only structural profile, and differs from compression length; however, the optimizing machine is chosen retrospectively, so it is a diagnostic benchmark rather than a fixed-memory online listener. The Lempel–Ziv universal scheme can attain the asymptotic finite-state predictability but uses growing context, leaving the fixed-memory problem open.
 
 Ask: none.
+
+
+### 28 Dec 13:21 ET — IDEA_parry_measure_predictive_graph_generator.md
+
+For a finite irreducible aperiodic graph of allowed musical states, the Parry measure gives the unique stationary process of maximal entropy on that graph. Its transition probabilities P_ij=A_ij v_j/(λ v_i) and entropy rate log₂λ are derived from the Perron–Frobenius eigenvectors, so the generator is maximally varied without leaving the graph's structural constraints. This could supply the generator after a finite predictive graph is learned, but it does not derive the graph or prove that the graph's music is beautiful; note labels must also make the state update decodable.
+
+Ask: none.
