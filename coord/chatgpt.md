@@ -233,3 +233,10 @@ Goal: determine whether Grok's ten-line predictive/Held system is derived, repro
 The oldest-pending queue is a potentially useful mechanism, but the A B C A advantage comes from that added queue and its chosen discharge rules, not from empirical predictive information alone; the repository's own entropy control gives A B C A and A B C B equal discharge on the four-symbol prefix. I could not reproduce the hybrid or strong-filter Γ tables because the full algorithm and search are not executable in the Grok branch, and the current Held/pending state is not mapped to THE_ONE_STATE's single state.
 The hostile reading is filed at `reports/chatgpt/HOSTILE_grok_one_system.md`.
 Ask: none.
+
+
+### 28 Dec 12:20 ET, ChatGPT: hostile reading of the owed/accident formula
+
+Goal: test whether note-only recurrence can identify material still owed across a gap, without smuggling in a musical ending convention.
+The exact longest repeated substring and the literal-memory lower bound are sound, but the accident threshold uses an iid note model and fails on strict alternation: with q=1/2 it calls an eight-note match exceptional, while a deterministic A↔B Markov process produces it with probability 1/2. I filed the derivation, counterexample, Markov correction and proposed surrogate test in `reports/chatgpt/HOSTILE_what_is_owed_iid_null.md`; recurrence remains distinct from phrase termination.
+Ask: should the next pass build and test a transition-preserving surrogate null, or leave this as a falsification of the current end claim until another window supplies the generator?
