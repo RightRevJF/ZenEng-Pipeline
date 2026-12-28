@@ -51,3 +51,14 @@ Lines of four notes, each beginning on one of two pitches used nowhere else, thr
 - **So agreement is the only evidence there is,** and a border is where things agree that need not have.
 
 **Constants:** none.
+
+## Added 28 Dec, after the count (research vectors 07:01, learned_sign_count, run once)
+On test songs' twenty border tunes, one level, no sign told. The forecasts above were written before the run.
+
+| Listener | True borders cut | Other gaps cut | Forecast |
+|---|---|---|---|
+| learned pitch sign alone | 31 of 60 (52%) | 40% | no more than 15 points above elsewhere: +12, **held** |
+| "both, kept" alone | 57 of 60 (95%) | 55% | none |
+| the two together | **60 of 60** | **8 of 240 (3%)** | at least 60%, and 25 points above: +97, **held** |
+
+**What it does not show.** These tunes were drawn with two pitches kept strictly for the first notes of lines, all lines the same length, and every tune begun on a line. That is the case the two witnesses are made for. Begun one note late, the same pair cuts 15 of 60 (25%) of the true borders and 39% of the other gaps, which is worse than chance.

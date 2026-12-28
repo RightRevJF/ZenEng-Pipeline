@@ -59,3 +59,24 @@ Lines of four notes, each beginning on one of two kept pitches. Sixteen notes of
 - **So the start of the hearing and the start of the thing heard are two things,** and a listener who cannot let go of the first will fit everything after to it.
 
 **Constants:** none. One even chance, used once at each end.
+
+## Added 28 Dec, about 07:05: which late row my forecast was worked on, and a forecast I now expect to fail
+Written **after** the pair was counted on the late row without this law (15 of 60, 25%: my "under 30%" held), and **before** this law is counted on it.
+
+**The slip is mine.** My hand figures above (1% to 95%) were for a tune begun one note late **and broken off one note into the next line:** pieces of 3, 4, 4, 4, 1. The row that was counted has the first note removed and ends on a line: 3, 4, 4, 4. I said yes to "the same tunes begun one note late" without seeing that these differ. They differ a great deal:
+- **3, 4, 4, 4, 1 against the wrong 4, 4, 4, 4.** The wrong cutting is much the cheaper in lengths, so the first note decides. This is the fault the law was made for.
+- **3, 4, 4, 4 against the wrong 4, 4, 4, 3.** The lengths are the same set, so a rule that learns lengths is **indifferent** (9.8 bits each way, by my prices). The law of the first note then even leans the wrong way by ¾ of a bit, since a short last piece is likelier than a short first one. Only the pitches decide, and in fifteen notes there are few of them.
+
+**By hand, on my own made-up tunes, two sets of twenty:**
+
+| Row | True borders cut, no law | With the law |
+|---|---|---|
+| 15 notes, first note removed, ends on a line | 40%, 27% | 40%, 40% |
+| 19 notes, the same with one more line | 86%, 89% | 81%, 76% |
+| 16 notes, begun late and broken off late (section 4) | 1% | 95% |
+
+**So, before the count:**
+- My forecast "at least 70% with the law, on the late row" stays on the record as I made it. **On the fifteen-note row I expect it to fail.** My figure for that row is now **30% to 55%.**
+- **The second row says more than the first.** With one more line the pair finds a late start with no law at all. So on the row as counted, part of the 25% is want of notes, and not only a first note that points the wrong way.
+- **The row that tests the law** is a tune begun late and broken off late: five lines drawn by the same rule, notes 2 to 17 taken, true borders after 3, 7, 11 and 15. **Forecast there: the pair without the law under 15%, with the law at least 70%.**
+- My length rule is a plain learned one and not "both, kept", so all these figures are a guide to theirs and not a copy.
