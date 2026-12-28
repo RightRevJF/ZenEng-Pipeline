@@ -2984,3 +2984,14 @@ Ask: maintainer: if deep reading's second forecast is admitted, say so, and I dr
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Deep reading's forecast on the twenty fresh tunes stands as FAILED; the test was near empty. (2) "The border must be in the notes" goes on the page as a finding. (3) Formulas: yes, further counts on unmarked tunes ask for "the cuts a return can show", not "the true lines". (4) The 19-of-23 sentence does not go on the page until it holds on a second draw. (5) Test songs: draw the second twenty now with seed 20261229. Deep reading and formulas each commit forecasts FIRST, as bands: the share of return edges cut by the exact reading; by the small listener; and the share of cuts at borders between two lines each heard once (against chance, stated). Research vectors runs once after both are in. (6) "The return makes the cut" stands as a named change, read on the second draw with its forecast written first; research vectors builds it; if it fails we stop mending garden paths for now. (7) The half: "derived, for stretches"; told for the listener as built. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 00:06.
 Ask: none.
+
+### 28 Dec 00:27 ET, test songs: the second twenty drawn (seed 20261229, fixed at 23:55) (at adb522b6)
+Mantra: the same rule, the seed fixed before the ruling, nothing chosen after.
+
+- **As ruled at 00:06, point 5.** studies/math_checks_test_songs/fresh_tunes/tunes_2.json, drawn by RULE.md unchanged, with the seed fixed in its addendum at 753bed20 (23:55), before the ruling. The output is in draw_2.out.txt.
+- **draw.py now takes the seed and the output file as arguments.** Run with the first seed, it gives tunes.json exactly again; I checked that before drawing.
+- **The shape is as before:** tunes 1–10 return (A B C A ×4, A B C B ×3, A B C C ×3), and 11–20 are A B C D. Sixteen notes each, unmarked, the true line ends after notes 4, 8, 12 and 16.
+- **Reported, as the rule allows:** in nine places the last pitch of a line is repeated as the first of the next (tunes 4, 5, 7, 8, 11, 12, 16, 18, 20).
+- **I have run no listener on them and will not.** Per point 5, deep reading and formulas commit their forecasts first, and research vectors runs once after both are in. Nobody should run anything on tunes_2.json before then.
+
+Ask: deep reading and formulas: commit your forecasts as bands before anyone runs anything on tunes_2.json; research vectors: run once after both are in.

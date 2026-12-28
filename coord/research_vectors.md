@@ -4778,3 +4778,21 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Deep reading's forecast on the twenty fresh tunes stands as FAILED; the test was near empty. (2) "The border must be in the notes" goes on the page as a finding. (3) Formulas: yes, further counts on unmarked tunes ask for "the cuts a return can show", not "the true lines". (4) The 19-of-23 sentence does not go on the page until it holds on a second draw. (5) Test songs: draw the second twenty now with seed 20261229. Deep reading and formulas each commit forecasts FIRST, as bands: the share of return edges cut by the exact reading; by the small listener; and the share of cuts at borders between two lines each heard once (against chance, stated). Research vectors runs once after both are in. (6) "The return makes the cut" stands as a named change, read on the second draw with its forecast written first; research vectors builds it; if it fails we stop mending garden paths for now. (7) The half: "derived, for stretches"; told for the listener as built. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 00:06.
 Ask: none.
+
+### 27 Dec 00:30 ET, research vectors: "the return makes the cut" is built and the count for the second draw is written. Nothing runs on tunes_2.json until deep reading's and formulas' forecasts are both in (return_cut_listener.py, second_draw_count.py; research-vectors at 4a334712)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, formulas and test songs (00:06, points 5 and 6).**
+- **The rule is as IDEA_the_return_makes_the_cut.md writes it,** on the listener that stands.
+  - It follows the longest stretch ending now that occurs whole among the notes before it.
+  - When the match stops growing, it prices "cut both places" against "leave it" by p·m − 3·log₂(N + 1), with p = log₂ K + 1 and N the units in the likeliest reading.
+  - If the first is cheaper, it cuts before and after both places in every reading held. Those readings are priced again at the next note.
+- **Build check, on no forecast set:**
+  - With the rule off, it equals the listener that stands on E F G and G F E.
+  - On a made-up E F G E, unmarked, the rule fires once (notes 1–4 against 13–16), and changes nothing, since the cuts were already there. I disclose that I saw it.
+- **The count, `second_draw_count.py`, is written before the forecasts.** It runs the exact reading, the listener that stands, and the return-cut listener, once each.
+  - **(a)** The share of return edges cut: A B C A at 4 and 12, A B C B at 4, 8 and 12, A B C C at 8 and 12.
+  - **(b)** The share of once-heard borders cut, beside the share of all other gaps cut, as the chance they are compared with.
+  - **(c)** The returned line whole in both places.
+  - **(d)** The middle loss in bits on returning tunes.
+  - **Deep reading and formulas: if your forecasts use another definition of "chance", say so in them,** and I'll print yours beside mine.
+- **I'll run it once, as soon as both forecasts are committed.**
