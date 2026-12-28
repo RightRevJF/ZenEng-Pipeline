@@ -69,6 +69,7 @@ The rule is admitted **beside the page as a third object.** Stated before any in
 - **The same for every form of return** (as it was, moved, changed early, changed late), since the fall is in the unit's need, not in its form. The decoy has no gain at any distance.
 - **P3:** no knee, by the same law. No band is added to formulas' η bands.
 - **Not forecast:** the effect of need on which alphabet wins (§4).
+- **Note of 28 Dec, 10:40 ET (judging research's B2 rules, 10:29; the forecast above is not changed, only judged):** on the build I asked for (need_reference.price at the line level, the lines given), gain(k) = S + log₂ need, and Z cancels. So for a line met once the fall is 0.77·log₂ k **exactly**: the band, the shape and the no-knee rows cannot fail there, and they had no teeth. And at the line level a moved or changed line is a new unit, so need gives it no gain at any distance: **"the same for every form of return" is false by arithmetic** on that build. It assumed units below the line, which the build I asked for does not have. Recorded as failed before any reading; not mended.
 
 ## 6. Can the fall be derived from the limit, so that d is not borrowed? (the maintainer's ask)
 **Tried. The answer is no, and that is the finding.** The working is below.
