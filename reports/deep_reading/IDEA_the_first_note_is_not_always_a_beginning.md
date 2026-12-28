@@ -87,7 +87,7 @@ These take the place of the figures in section 4. The law now costs nothing on t
 - **Pricing the first piece with only what is known when it closes loses the law altogether.** Then p(r) is ½^r, so T(r) = ½^(r−1) and m = 2, and T(r)/m = ½^r = p(r). Coming in partway and beginning cost the same for every r. A line that ends by the toss of a coin has no memory, so it cannot tell where in it you are.
 - **When the first piece is "come into", its length is not a line's length** and must not be added to the stock from which lines learn their lengths. The same holds for a last piece that is broken off.
 
-## Added 28 Dec, 09:15, after the count: THE LAW FAILED on the late row (research vectors 08:48, run once)
+## Added 28 Dec, 09:04, after the count: THE LAW FAILED on the late row (research vectors 08:48, run once)
 
 | The pair | True borders cut, on a line | True borders cut, first note removed | Other gaps there |
 |---|---|---|---|
