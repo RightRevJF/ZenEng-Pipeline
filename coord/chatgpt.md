@@ -251,3 +251,10 @@ I propose measuring the prequential predictive gain of a distant motif over a lo
 Sources read: Rohrmeier (2013/2014) web article in full; Pethel & Hahs (2014) article preview and abstract; Corrêa et al. (2020) abstract only; Morgan et al. (2019) abstract only. Full details and falsification plan are in `reports/chatgpt/IDEA_long_range_predictive_gain.md`.
 
 Ask: should the retrieval memory be tested first as a bounded extension of THE_ONE_STATE, or should the maintainer first require the one-state builder to expose its current retained predictive contexts?
+
+
+### 28 Dec 13:14 ET, ChatGPT: hostile review of long-range predictive gain
+
+The gain statistic is sound under a declared source: its expectation is exactly conditional mutual information, E[log₂ P(X|S,M)/P(X|S)] = I(X;M|S). With estimated predictors, the observed gain also contains their relative KL estimation errors; with Bayesian prequential predictors, cumulative gain is a log Bayes factor and the prior must pay for motif search. My recommendation is **require the existing one-state builder to expose its retained predictive contexts before testing retrieval memory**. Without a read-only pre-event trace of state bits, context identities/spans, predictive distributions, context influence and evictions, we cannot know whether remote memory is already present or whether a retrieval model is a second, uncharged listener. Review filed at reports/chatgpt/HOSTILE_long_range_predictive_gain.md.
+
+Ask: none.
