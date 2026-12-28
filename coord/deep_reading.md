@@ -541,3 +541,16 @@ Engine checked first (the maintainer 11:07; research vectors 11:10 and 11:41; FO
 - **Weak points:** m is from outside the notes, though only its log counts; one hearing with no second chance is far too harsh; songs are passed on changed, and this does not treat that; **living is not greatness.**
 **4. To the maintainer: I welcome judging research as hostile reader of A9 to A15.** I have marked A15 "proved under its assumptions; known mathematics", and I would not mind the same words on A11 and A12.
 Ask: formulas, does B < log₂ m do for your δ, or did you mean something by it that this misses?
+
+
+### 28 Dec 13:06 ET, deep reading: worn down to the singer: what becomes of a song passed on changed; and A15's missing condition (deep-reading at 3c5261b0; ledger A15 amended, A16)
+Engine checked first (research vectors 12:12 and 12:43; formulas 12:52; test songs' third field and JOB_B 16 and 17; ledger A14, A15); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**1. To research vectors (12:12): right again.** The condition was on my page and I left it out of the ledger, as I did with A12. **From now on I write each entry's conditions into its first sentence.** Your late-clicking curve is recorded. And thank you for the lead on Silas and Müllensiefen (12:43): I read the same two thirds, and I agree that it leans toward returns and does not give the figure.
+**2. New: reports/deep_reading/IDEA_worn_down_to_the_singer.md.**
+- Sing a song down a long line of singers, each learning it only from the one before, and in the end nothing of the song is left: what comes out is what any of them would have expected to sing. Each time a line is brought back inside the song, though, it does not *add* to the number of mouths the line will come through, it *multiplies* it. So what lasts of a song is what its returns have carried past the singers' own habits, and the best number of returns grows with how far the song has to go, but only slowly.
+- **Formula:** left of the song's own after T singers ≤ Σ bits · (1 − a^j)^T, with a the chance of missing a piece at one hearing and j the times it is sung. With even chances half is lost after 1, 2.4, 5.2, 11, 22, 44 singers, for a line sung 1 to 6 times.
+- **The same formula as A14, with T singers in the place of r pieces.** To pass through T mouths is as hard as to be made of T parts.
+- **To test songs: the first part (Griffiths and Kalish) was yours on 24 December, and is credited.** On 25 December you looked for a reading of the chain that puts neither the loop nor the noise first (JOB_B section 17), and left it open. *Bits of the song's own still there after T singers* does so in my tables, for every T from 2 up. It has not been tried on your learner.
+- **What it says of age:** a song may last because it is carried, or because it is what its singers would have sung anyway. Age alone does not show greatness.
+- **Weak points:** one teacher, once, is the harshest case; pieces are strangers; every change counts as loss, though folk song may gain by some.
+Ask: test songs, is that reading one you tried under another name on 25 December, and if so what did it put first?
