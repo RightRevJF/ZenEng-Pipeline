@@ -1,0 +1,14 @@
+F1 one rhythm (0, 0, 0, 1), six new lines [(0, 4, 1, 6), (12, 13, 4, 5), (9, 10, 11, 3), (10, 2, 9, 15), (4, 3, 13, 12), (8, 6, 15, 11)]: both,kept lines 2-6 18.89 18.53 18.38 18.29 18.24 (band 18.2-19.0): HOLDS; as drafted 22.66 23.25 23.66 23.98 24.25
+F2 X1, a stranger (8, 9, 10, 3) (0,1,0,0), X1 in rhythm (1,0,0,0), the same again: fourth unit both,kept 4.81 (band 3.8-5.5): HOLDS; 'both' as first written 9.69
+F3 four strangers [(0, 4, 1, 6), (15, 9, 11, 5), (8, 1, 2, 10), (12, 14, 5, 3)] with rhythms [(0, 0, 0, 1), (0, 1, 0, 0), (1, 0, 0, 0), (0, 0, 1, 0)]: units 2-4 both,kept minus as drafted +0.00 +0.00 +0.00 (within 0.2): HOLDS
+F4 2058 rows of four units from the moves: worst unit over the better control 2.58 (at most 2.2), worst row 5.53 (at most 4): FAILS on 18 rows, e.g. [(('one pitch', 1, 'one length', 0, 'another rhythm'), 2.58, 4.51), (('one pitch', 1, 'another rhythm', 0, 'another rhythm'), 2.43, 4.37), (('one length', 0, 'another rhythm', 1, 'one pitch'), 2.0, 4.94)]
+F5 (no sign told: 1/2, 1/2) four new lines [(8, 0, 15, 13), (11, 14, 2, 10), (5, 10, 7, 3), (0, 1, 4, 15)] of rhythm (0, 0, 0, 1): the four phases 79.96 89.87 89.87 89.87 bits (spread 9.91, at most 1); best uneven cutting 83.00 (margin -6.87, at least 3): FAILS
+F6 (the sign told: 3/4, 1/4) same tune: phase after the long notes 77.46, next phase 89.96 (margin 12.51, at least 3; and it must beat every uneven cutting: best uneven 79.90): FAILS
+F8 tune  1 ABCA: chance of a cut at 4, 8, 12: as drafted 0.97 0.26 0.97 | both,kept 0.99 0.93 0.99
+F8 tune  2 ABCA: chance of a cut at 4, 8, 12: as drafted 0.87 0.21 0.99 | both,kept 0.94 0.89 0.99
+F8 tune  3 ABCA: chance of a cut at 4, 8, 12: as drafted 0.96 0.38 0.94 | both,kept 0.98 0.90 0.97
+F8 tune  4 ABCA: chance of a cut at 4, 8, 12: as drafted 0.90 0.25 0.98 | both,kept 0.97 0.94 0.99
+F8 tune  8 ABCC: chance of a cut at 4, 8, 12: as drafted 0.20 0.98 0.99 | both,kept 0.93 0.99 1.00
+F8 tune  9 ABCC: chance of a cut at 4, 8, 12: as drafted 0.21 0.95 0.99 | both,kept 0.96 0.99 1.00
+F8 tune 10 ABCC: chance of a cut at 4, 8, 12: as drafted 0.02 0.97 0.98 | both,kept 0.52 0.88 0.89
+F8: A B C A with the cut at 8 over 1/2: 4 of 4 (at least 3); A B C C with the cut at 4 over 1/2: 3 of 3 (at least 2): HOLDS

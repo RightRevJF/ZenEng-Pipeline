@@ -4,10 +4,11 @@ K = 16; a long note's sign 3/4 at a unit's end, 1/4 inside; unit prices as one_l
 import math
 from one_listener_units import given, forms, steps_of, n_starts
 K, P_ONE, P_END, P_IN = 16, 0.125, 0.75, 0.25
+SIGN = [P_END, P_IN]   # the sign as told; [0.5, 0.5] for 'no sign told'
 def signs(lengths):
     p = 1.0
     for i, l in enumerate(lengths):
-        q = P_END if i == len(lengths) - 1 else P_IN; p *= q if l else 1 - q
+        q = SIGN[0] if i == len(lengths) - 1 else SIGN[1]; p *= q if l else 1 - q
     return p
 def whole(u, s):
     """inside: u and s are tuples of (pitch, length); s met again with its lengths"""
@@ -38,16 +39,22 @@ def chance(units, rule):
                 if ps > bp: best, bp = s, ps
             p *= tot * signs(ul)
         else:
-            key = u; new = K ** -len(u) * 0.5 ** len(u) * signs(ul) / (N + 1); tot = new; best, bp = None, 0.0
+            key = u; new = K ** -len(u) * 0.5 ** len(u) * signs(ul) / (N + 1); tot = new; best, bp = None, 0.0; inpart = 0.0
             for s, c in store.items():
-                if rule == "inside": g = whole(u, s)
+                if rule == "inside": g = whole(u, s); gw = g
                 else:
                     sp, sl = tuple(x for x, _ in s), tuple(l for _, l in s)
-                    g = 0.5 * whole(u, s) + 0.25 * given(up, sp, K) * signs(ul) + 0.25 * (1.0 if ul == sl else 0.0) * K ** -len(u)
+                    gw = 0.5 * whole(u, s)
+                    g = gw + 0.25 * given(up, sp, K) * signs(ul) + 0.25 * (1.0 if ul == sl else 0.0) * K ** -len(u)
                 ps = c / (N + 1) * g; tot += ps
-                if ps > bp: best, bp = s, ps
+                # "both, kept" (formulas, PROPOSAL_length_rule 22:03): only a unit that comes back WHOLE adds to its
+                # source's count; a unit met in part is a new unit and is kept itself
+                score = c / (N + 1) * gw if rule == "both_kept" else ps
+                if rule == "both_kept": inpart = max(inpart, ps - score)
+                if score > bp: best, bp = s, score
             p *= tot
-        if best is not None and bp > new: store[best] += 1
+        floor = max(new, inpart) if (rule == "both_kept") else new   # a whole return must beat new and any part (formulas' code)
+        if best is not None and bp > floor: store[best] += 1
         else: store[key] = store.get(key, 0) + 1
         N += 1
     return p
