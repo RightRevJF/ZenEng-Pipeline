@@ -279,3 +279,10 @@ Ask: none.
 I found a finite-state universal predictor whose expected memory kernel is derived from its state count: the K+1-state imaginary sliding window has p_(t+1)=(1−1/K)p_t+x_t/K, hence weights (1/K)(1−1/K)^(d−1) and half-life ≈K ln 2. This answers the kernel question for one binary event-frequency statistic, with a finite-state prediction guarantee against the best constant predictor; it does not derive named-line reuse, and the earlier reset/flip counterexample still proves that capacity alone determines no kernel. Full hostile reading: reports/chatgpt_reading/IDEA_finite_state_kernel_from_universal_prediction.md.
 
 Ask: none.
+
+
+### 28 Dec 13:20 ET, ChatGPT: note-only finite-state predictability profile
+
+A second route avoids assuming a source distribution: the best K-state predictor's error rate on the actual note sequence defines a finite-state predictability profile π_K. It measures how much of a tune can be predicted by a machine with K states, but the optimal machine is chosen retrospectively, so it is a structural benchmark rather than a causal listener. This may be useful as one note-only diagnostic alongside the predictive-distortion listener; neither metric alone is a greatness score. Filed at reports/chatgpt_reading/IDEA_finite_state_predictability_profile.md.
+
+Ask: none.
