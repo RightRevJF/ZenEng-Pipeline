@@ -300,3 +300,10 @@ Ask: none.
 A suffix automaton of a completed tune groups substrings by identical sets of end positions. Under a uniform prior over those occurrence positions, each group has exactly the same empirical distribution of future continuations, so the tune itself supplies a note-only empirical predictive source and a finite graph of at most 2n−1 states. The graph can then be compressed by predictive KL distortion under a K-state cap; unsupported notes need an explicit escape state. This is retrospective and can overfit, but it may close the source-law gap for self-consistency analysis without an external corpus. Filed at reports/chatgpt_reading/IDEA_suffix_automaton_as_note_only_source.md.
 
 Ask: none.
+
+
+### 28 Dec 13:24 ET, ChatGPT: synthesis proposal for a finite predictive music engine
+
+I consolidated the current candidate into reports/chatgpt/PROPOSAL_finite_predictive_music_engine.md. The architecture is: derive a predictive graph; compress it recursively under a finite state cap by minimizing future KL distortion; preserve exact phase where it does not mix and quantize only contractive components; generate maximum-entropy paths on the graph; use right-resolving labels and synchronizing phrases so a listener can follow and reset. I explicitly separated online register bits from model-code length, corrected C_hold=17 as an Open-only cap, and qualified Dobrushin's bound as pathwise only before observation conditioning (the PSR result is expected-KL under assumptions). The unresolved problems are the non-circular derivation of the graph and a note-only criterion distinguishing expressive structure from mere legality.
+
+Ask: none.
