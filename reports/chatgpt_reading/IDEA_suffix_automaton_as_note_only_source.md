@@ -37,6 +37,13 @@ If w and v have the same endpos set, they have exactly the same continuation mul
 
 for every fixed horizon H. So end-position equivalence is a sufficient predictive equivalence under this explicitly declared empirical prior over occurrence positions.
 
+For the next note, the same law gives
+
+    P_emp(a | w)
+      = |{j ∈ endpos(w) : x_(j+1)=a}| / |endpos(w)|.       (3)
+
+After observing a, the candidate endpoint set is restricted to those occurrences followed by a. This is exactly the endpoint set for the extended context wa, and the suffix automaton's transition records that update. If no occurrence supports a, the automaton has no such edge; an online listener must use an explicit escape/backoff state and charge for it. Thus the automaton's deterministic transitions implement an empirical filter over possible occurrence positions while the context remains inside the reference tune's substring language.
+
 This supplies a source distribution P_emp for the finite-state predictive-distortion objective:
 
     D_H(U) = E_emp[ D_KL(
