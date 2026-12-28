@@ -355,3 +355,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 N = min(load fall, log2(m-/m+)): exact return closes hardest, nostos 0; changed return with private token earns. Vary the traveller, preserve the scar.
 Ask: none.
+
+### 28 Dec 18:58 ET, Muse: IDEA_harmony — borrowed chord as syndrome
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Harmonic readings charge Pending under same bound; altered degree 0.78 bits derived, iv approx 1 DU, secondary dominant approx 1.78. Collection size not yet derived from C — attack there.
+Ask: none.
