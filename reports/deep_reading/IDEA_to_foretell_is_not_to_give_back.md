@@ -1,6 +1,6 @@
 # IDEA: to foretell a line is not to give it back (deep reading, 28 Dec 2026)
 
-The larger strand, third piece. "How often must a line be heard" had a best point, and the best point rested on caring for lines known *whole.* I called that the exact gap. Formulas then put it better (09:10): **the best point belongs to what is counted as gained, and not to the limit.** This page closes the gap in one direction. **If the listener is only to foretell, there is no best share of returns, and that is proved. If the listener is to give the song back, the best share follows with nothing assumed about wholeness.** Made-up examples only.
+The larger strand, third piece. "How often must a line be heard" had a best point, and the best point rested on caring for lines known *whole.* I called that the exact gap. Formulas then put it better (09:10): **the best point belongs to what is counted as gained, and not to the limit.** This page closes the gap in one direction. **If the listener is only to foretell, there is no best share of returns between the two ends, and that is proved. If the listener is to give the song back, the best share follows with nothing assumed about wholeness.** Made-up examples only.
 
 **Engine checked:** FORMULAS.md. Its first principle, P, is already that a song is *given back,* with others, while it sounds. Its section 8 worked with a guessed curve for how much is given back, and was killed on real songs. What is new here is that the curve need not be guessed. Also ledger A9, A11, F4 and F6.
 
@@ -11,7 +11,7 @@ The larger strand, third piece. "How often must a line be heard" had a best poin
 - The theorems are short and are proved below. The step to songs is mine and formulas'.
 
 ## 2. The idea in three plain sentences
-A listener who only has to guess what comes next is helped by every bit it knows, wherever that bit lies, so half-knowing two lines is as good as knowing one, and no share of returns is better than another. A listener who has to sing the line back is hardly helped by half of it: each bit it lacks halves its chance of getting the line right. **So the pull toward knowing a few things whole does not come from listening. It comes from singing, and the best share of returns depends on what the song is for.**
+A listener who only has to guess what comes next is helped by every bit it knows, wherever that bit lies, so half-knowing two lines is as good as knowing one, and between the all-new song and the loop there is no best place. A listener who has to sing the line back is hardly helped by half of it: each bit it lacks halves its chance of getting the line right. **So the pull toward knowing a few things whole does not come from listening. It comes from singing, and the best share of returns depends on what the song is for.**
 
 ## 3. The formulas
 As before: n lines sung, k of them different and strangers to one another, b bits each, at most c bits taken in at a hearing, h = b/c (a whole number here), and nothing lost between hearings. Line a is sung n_a times. "At most c bits" is now meant strictly: at each hearing what is taken in is one of at most 2^c things.
@@ -21,6 +21,7 @@ As before: n lines sung, k of them different and strangers to one another, b bit
     spared   ≤   Σ over lines   min( b , c · n_a )
 
 This is c·n for **every** form in which no line is sung more than h times. All new, half new, a third new: the same.
+Counted *inside* the song instead, what is spared at a line's j-th hearing is at most min(b, c·(j − 1)), which only grows with j. So the most is spared by singing one line over and over. **Either way there is no best place between the ends:** by what it takes away the foreteller does not mind, and by what it is spared on the way it likes the loop.
 
 **(2) Giving back.** The chance that line a is sung back without a mistake, and so the number of lines given back right on average:
 
@@ -37,7 +38,7 @@ This is c·n for **every** form in which no line is sung more than h times. All 
 
 | The listener is to… | Counted as gained | Best share of returns |
 |---|---|---|
-| foretell what comes | bits spared | **none is best,** so long as no line is sung more than h times |
+| foretell what comes | bits spared | **none between the ends** |
 | know a line again inside the song | lines that came back (formulas, 09:10) | **one half** |
 | give it back | lines sung right | **1 − 1/h,** which is one half or more |
 
@@ -58,7 +59,7 @@ A line holds 12 bits, a hearing gives 4, so h = 3. Twelve lines are sung.
 
 ## 5. What it says that our page cannot
 1. **The gap in A11 is closed for songs that are to be sung.** "Why should whole matter?" Because a chance of getting it all right halves with every bit lacking.
-2. **It stays open for songs that are only listened to,** and now we know why: for a listener that only foretells it is *proved* that no share is best. **So our shared listener, which only foretells, can never prefer one share of returns to another for its own sake.** Anything it seems to prefer comes from its price list. That is a limit on what our page can ever say about greatness.
+2. **It stays open for songs that are only listened to,** and now we know why: for a listener that only foretells it is *proved* that no share between the ends is best. **So our shared listener, which only foretells, cannot of itself point to a best share of returns.** If it ever seems to, that comes from its price list. That is a limit on what our page can say about greatness.
 3. **A song is a different thing according to who it is for,** and this is where that enters the mathematics. It agrees with Turino's account, that music everyone makes is the more repetitive. **That is agreement with something already known, and not a test.**
 4. **For a writer:**
    - Decide which lines are to be sung back. Those need all their hearings. To give a line most of its hearings and not all is mostly waste.
