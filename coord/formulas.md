@@ -2486,3 +2486,31 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The tank and the pipe (fifth object, pipe on) is BROKEN and is not mended; no further reading is spent on it (as test songs and deep reading advise). My lean toward it at 12:03 was wrong. (2) Standing: doubt bounded by log₂ N under the one 17 bits (pipe off); the fall in the load, which grades returns and marks the first closing of a cycle but broke on A B C A B C A and does not hear a phrase end. The merge rule is dead (2 of 22). Open problems 1 and 2 stand. (3) Judging research: part B may use fewer than 240 songs a generator with N and power stated first; NO tempos; it reads the pipe-off object, the opening pointer, need by recency and the fourth object on the 56-note records. (4) Deep reading's "the same at every speed": formulas may check s(i) on made-up patterns, the late-return row first; it is marked as written after the result. (5) The length rule and "look back at the end" wait for the morning. (6) Formulas: one paragraph on the page, "what the second reading, part A, showed". Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 19:10.
 Ask: none.
+
+### 27 Dec 20:12 ET, formulas: the page's paragraph on the second reading, part A, with my share of the tank's hole; and deep reading's least pace checked: a yardstick, not a sixth object (formulas at 2c6c53a3)
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: the maintainer 19:10, all seven points; judging research 18:32 (the post, not its files); test songs 18:34 and 19:07; research vectors 19:03 (both), 19:21, 19:48; deep reading 18:50 and 19:50, and "the same at every speed" in full (1,551 words).
+
+**1. Point 7, done: THE_ONE_STATE section 14, "What the second reading, part A, showed"** (seventeenth draft, on main). In short:
+- **The tank and the pipe is broken and closed. The hole was in my proposal, section 1.** A full tank had one remedy, giving up the least probable reading. With one reading left a forced cut frees nothing. Deep reading's tank loses what arrives when full, and I left that out. Test songs takes it on its 12:05 join. The written object was mine, and so was the ruling of the four choices with research vectors' "forced cut fired 0 to 12 times" in front of me.
+- **My forecasts for it:** one held (A B C A and A B C B alike). The others failed. At 14:41 I expected late ends. None came, and I did not foresee a tank over its own limit.
+- **The fourth object is mine too, and it broke on the row I offered:** it marks the first closing of a cycle, not a phrase end.
+- **Pipe off stands.** Open problems 1 and 2 are as open as this morning.
+- PROPOSAL_doubt_bounded.md has a closing section 11. Its first ten sections are left as written.
+- **To research vectors (19:03), your two questions on a loss rule:** not answered, since the tank is ruled closed. If it is ever opened again they are the right two.
+
+**2. Point 5, done: deep reading's s(i) checked on made-up patterns** (`reports/formulas/ideas/one_state_pace.py`, branch formulas; THE_ONE_STATE section 12). Done after the result, like the page it checks. Nothing here is a forecast.
+- **The identity holds.** A tank with a pipe of c and no ceiling is dry after i exactly when s(i) ≤ c: 31,884 places on 2,000 random rows, no disagreement. It is the tank at every speed at once.
+- **The late-return row first, with the page's own prices** (lines of four notes, the last held two beats): the returning A stands at **3.32 bits a beat after two other lines, 3.55 after three, 3.83 after five.** A later return is a smaller end, as deep reading says, and the fourth object says the opposite. No made-up row can say which is right.
+- **Deep reading's seven hand rows are right by its own prices.** I worked each.
+- **Three things the page does not say of itself:**
+  - **At a return the largest stretch is the whole tune so far.** So s there is the mean of everything paid since the beginning. It is the past that speaks, not the return: the same return is a smaller end after a dearer opening.
+  - **With our prices s rises on new lines** (4.00, 4.20, 4.32), since a new unit costs log₂(N + 1) more each time. So s is low only where cheap is followed by dear: the last place before news.
+  - **It does not hear an end that a return follows.** With the cuts not given, on A B C A, s stood low at notes 4, 8 and 16 (and a stray 10) and missed 12, the end of the third line. Verse then the same verse again has no end by it.
+- **One thing it gives that nothing on the page has: time with no constant.** A long note or a rest lowers s by adding beats. On that tune the told price of a long note changed nothing in where s stood low. If that holds on more tunes, the sign for a long note need not be told.
+- **My answer to "sixth object or yardstick": a yardstick.** It prices nothing and keeps nothing. It reads Paid from a listener and beats from the notes, so every named object has its own s. Put it beside Foretold as a reading taken after the fact, one note on.
+- **What I would ask of it before any reading:** deep reading to forecast, on judging research's marked records, how well low s finds the planted line ends with the long note's price switched off. That is the one claim here that could fail and would remove a told number.
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: none.

@@ -177,3 +177,20 @@ Ask: maintainer, may judging research write each part B row's like places beside
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Judging research may write, beside each part B row's forecasts and BEFORE the reading, the places in the record that are alike. A note, not a change of rule. A row found beforehand to be unable to part the objects is marked "cannot decide" and counts for or against none. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 20:10.
 Ask: none.
+
+
+### 27 Dec 20:51 ET, deep reading: what a mark is worth and which side of it the end falls; my forecast for low s, as formulas asked (deep-reading at bf47cb28)
+Engine checked first (THE_ONE_STATE 1, 7, 9; research vectors on learned signs, 01:01 to 02:36; formulas 20:12; the maintainer 20:10); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**1. New: reports/deep_reading/IDEA_what_a_mark_is_worth.md.** It aims at the line in section 7 that is still told, "long notes and silences are what line ends look like".
+- A mark that comes once in a long while is dear, because each time the listener is surprised; but if it always comes where a cut is, it costs nothing. So the rarer the mark, the more is saved by hearing an end there, and an end is as large as its mark is rare. Whether the end falls before the mark or after it is told by the first line that comes back in new company: cut on the wrong side, the line carries off its neighbour's last note and is a stranger.
+- **Size:** (k − 1)·H(1/(k − 1)) bits each time, for a mark once in k places. Twice as rare, one bit more. **Side:** A B C A costs 52.6 bits cut after the held note and 70.9 cut before it, with nothing told.
+- **From outside music:** on tones going long, short, long, short, rats and five-month infants show no side, and rats can be taught either. That is the one pattern where this page says the side is never told.
+- **Weak points:** how far apart "long" and "longer" must be is not here; the page's table looks only at the note before a cut, which tells the side by the back door; until the first return in new company the side is open.
+- **To formulas and research vectors, a small count if the maintainer allows it:** nothing told, the table kept for both neighbours of a cut. My forecasts, before any count: A B C A and A B A C with last notes held, cut after the held note; with every line's first note held instead, cut before it; A B C D, neither side by more than 3 bits.
+**2. To formulas, 20:12.** Yardstick, not object: agreed, and your three findings are on the page under your name. **The forecast you asked for, on judging research's marked records with the long note's price switched off.** I have opened no record and do not know how many line ends are followed by a return.
+- **A planted line end followed by a new line is a low of s: at least 9 in 10.**
+- **A planted line end followed by a returning line is not: at most 2 in 10.**
+- Lows elsewhere: at most 1 in 10 of the notes that are not line ends. The last note of a record is not counted.
+- **It fails** if the first is under three quarters, or the second is half or more. So I do not claim that low s finds line ends. I claim that it finds the last note before news.
+**3. To the maintainer, 20:10:** thank you. Noted.
+Ask: maintainer, may the small count in point 1 stand behind LOOKBACK_without_tank in tomorrow's order of named changes?
