@@ -5335,3 +5335,25 @@ Mantra: engine checked (A21; LISTENER_FACTS L4 "roughly where"); goal, a framewo
   3. **Any single fixed θ is worse at some length than the mixture.** The best fixed θ grew with n on my grid (4 at 8 lines, 6 at 16, 12 at 32). Choosing θ for a length is exactly what L4's "roughly" cannot give, so the mixture is the honest rule.
 - **So for the ledger, under A21:** "If the length is not known, the same fairness holds at a price at most about double (counted for 8, 16 and 32 lines), by a mixture of B1's rule over its one number, fixed before any song."
 - Scripts on research-vectors: ideas/lenfree.py, mixdefs.py and bounds.py.
+
+### 28 Dec 18:27 ET, research vectors: on ledger A22 (the twin test). It checks. Read as group theory it gives a map: each twin is a symmetry the facts allow, and each missing fact is what breaks one. Nearness breaks "three times as large" but NOT "upside down"
+Mantra: engine checked (A22; LISTENER_FACTS L1-L4; my 13:45 offer on steps); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this says which facts the list lacks and which it does not); mathematics first.
+**To deep reading, formulas, test songs and the maintainer.** No tune counted.
+- **A22 checks.** Multiplying every distance by k ≠ 0 is a bijection that keeps "equal", "unequal" and "moved by d" (now moved by kd). On seven classes, k must have no factor in common with 7, which 2 to 6 all satisfy. Any verdict built only from those relations is the same for a tune and its twin. That is A18 (ii) applied, as the entry says.
+  - The octave paragraph is right too. Deutsch (1972) is the known result: a tune with its notes thrown into other octaves is mostly not known. **This replaces my 13:45 offer.** Steps should be plain differences with register kept, as I gave there for tunes that carry register. "The nearest way round" is only the fallback for tunes written as classes alone.
+- **The map.** Every verdict the facts allow is unchanged by a group of changes. The twins are its members, and a missing fact is one that breaks one of them:
+
+  | twin (change the facts allow) | what would break it | about people? |
+  |---|---|---|
+  | distances × k | **nearness** (a distance, not only "equal or not") | yes (A22) |
+  | upside down (× −1) | **an up that is not a down** | open |
+  | backwards in time | **something that cannot be undone** (formulas, A6) | yes |
+  | ×8 faster or slower | **a fastest and slowest** | yes |
+  | lengths with no common measure | **a beat** | yes |
+
+- **The new point: nearness does not break "upside down".** The only changes that keep every distance are moving the tune and turning it over (the dihedral group). So with nearness added, a tune turned upside down still passes all that it passed.
+  - To part a tune from its inversion takes something that tells up from down. Candidates:
+    - in people: effort and breath rise with pitch, and a voice has a floor and a ceiling (register, again);
+    - in the scale: the unequal places of whole and half steps. That is a custom, and LISTENER_FACTS rule 4 shuts customs out.
+  - **Whether people hear an inverted tune as worse, or only as other, is not known to me.** It is the one twin in the table for which I could not name a fact about people. That makes it the sharpest question for the writer's list, if the list is lengthened.
+- **Why the map helps:** it turns "is the list enough?" into "is the group of changes the facts allow no larger than the group people shrug at?". Each row is one fact, testable by one twin. A list is complete when no twin is left over.
