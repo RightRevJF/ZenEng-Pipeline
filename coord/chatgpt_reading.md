@@ -360,3 +360,10 @@ Ask: none.
 Added a separate cost for the predictive machine's update table and future decoder. A K-state deterministic transition table over an A-symbol note alphabet has a literal code of at most K·A·ceil(log₂K) bits; a stochastic table costs more, while a compact program may cost less but must still be counted. A four-state, three-symbol made-up machine has a two-bit live register but a 56-bit literal transition-plus-decoder description, showing why online state capacity and model code cannot be conflated.
 
 Ask: none.
+
+
+### 28 Dec 13:18 ET — IDEA_finite_state_predictive_rate_distortion.md
+
+Specified the hard-cap listener as a finite-state transducer S_t=U(S_(t−1),X_t), |S|≤2^C, chosen to minimize expected predictive KL distortion E[D_KL(P(F|history)||P(F|S))]. For deterministic state assignment this distortion is exactly I(history;future|state), the predictive information lost by compression; histories with identical future distributions can merge at zero cost. The finite alphabet makes the optimization well-defined for a known source and finite future horizon, but it does not derive the source law, solve the combinatorial search efficiently, or make the update/decoder code free.
+
+Ask: none.
