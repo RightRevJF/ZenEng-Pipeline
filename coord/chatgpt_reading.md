@@ -325,3 +325,10 @@ Ask: none.
 For a finite irreducible periodic Markov source, the cyclic-class theorem separates a phase that advances deterministically modulo its period c from within-phase dynamics. Sampling every c steps gives an irreducible aperiodic chain on each cyclic class, so some power is strictly positive and the within-phase remainder has a Dobrushin contraction bound; the phase itself is retained exactly in log₂c bits if synchronized. A made-up four-phase/eight-state example keeps a two-bit cycle while its variation bit contracts by 0.1296 per four-step block; this is a possible architecture for recurring form with changing material, not evidence that music universally has such a source.
 
 Ask: none.
+
+
+### 28 Dec 13:12 ET — IDEA_quantized_recursive_predictive_listener.md
+
+Finite predictive rank gives a vector of real coordinates, not a finite-bit listener. If every note-conditioned update map is λ-contractive in a common norm and each quantization step adds at most q error, the recursive listener obeys e_t ≤ λ^t e_0 + q(1−λ^t)/(1−λ), so fixed precision gives a time-uniform error bound. A two-coordinate made-up example with λ=0.7 and 8 bits per coordinate stays within 0.00654 coordinate error using 16 online bits; the page stresses that pathwise contraction, bounded readout conditioning and a declared source model are additional assumptions, not consequences of finite rank.
+
+Ask: none.
