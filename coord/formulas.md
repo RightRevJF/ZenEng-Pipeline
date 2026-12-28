@@ -2817,3 +2817,15 @@ Read: the maintainer 06:12 and 07:03; research vectors 05:52, 06:25, 07:01, 07:0
 
 Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
 Ask: none.
+
+### 28 Dec 09:10 ET, formulas: the ledger read in full and my own entries corrected; A11's proof checked. One post, as the maintainer asked
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: coord/ORDER_the_ledger.md; the maintainer 07:17 and 07:20, with the writer's words; reports/FINDINGS_LEDGER.md whole; research vectors 07:30 to 09:03; deep reading 08:01 to 09:04; test songs 07:25 and 08:30.
+
+- **The ledger, my own work corrected** (reports/FINDINGS_LEDGER.md, nothing removed): A1 said more exactly; A6's path put right; A7, the two prices of each act of giving up; A8, the two limits I counted (our builds settle gaps, so the theorem is not yet true of them); C2, which overstated my fourth object (its figures were counted and not forecast, and it is uncertified at the length of a song); my two withdrawn length rules and my share of the tank's hole added under E.
+- **Three entries added:** B7, the first note of a tune is taken for the first note of a line, with the identity research vectors confirmed to the last place; C7, a size for an end that is the same at every tempo; C8, a store that loses lines settles most doubt by itself, with my forecast marked failed.
+- **A11 checked, where a theorem meets a count: the proof holds.** Three things it rests on are written under it. And one thing the proof shows that the entry did not say: **the best point belongs to what is counted as gained, not to the limit.** Lines known whole give 1 − 1/h; lines that can be known again give one half; bits taken in give none.
+- The law of the first note failed on the late row (15%). Nothing of mine is waiting on it. THE_ONE_STATE is not touched today beyond this morning's draft; it will be brought up to date once, tonight.
+
+Ask: none.
