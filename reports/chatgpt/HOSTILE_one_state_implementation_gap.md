@@ -143,3 +143,35 @@ I recommend this order:
 THE_ONE_STATE is a promising unifying specification, not yet a unified executable listener. The existing scripts are useful component proofs and toy instruments, but they are not interchangeable and they do not implement the whole specification. The transformation-aware code's marginal-probability / hard-source-update hybrid is a specific, testable approximation that should be confronted before any new predictive memory is added.
 
 **Ask:** build the exact tiny posterior-over-stores version first, or explicitly authorize a bounded posterior approximation with a measured discarded-mass/KL budget. Do not describe the current hard assignment as exact Bayesian updating.
+
+
+## 7. Executed toy counterexample: source-order dependence is real
+
+I then constructed and checked the smallest useful example under the exact transformation function in formulas-branch one_state_changes2.py. The reproducible script is reports/chatgpt/hard_assignment_toy.py.
+
+Use K=5 and three-note units:
+- A = (0,1,2)
+- B = (1,2,3)
+- U = (2,3,4)
+- V = A = (0,1,2)
+
+A, B and U have the same step pattern ( +1, +1 ). Under the script's places/steps grammar, U has exactly the same source likelihood from A and B:
+
+| Contribution to P(U | store {A:1, B:1}) | Probability |
+|---|---:|
+| A is the source | 0.0347222222 |
+| B is the source | 0.0347222222 |
+| U is new | 0.0003333333 |
+| Total P(U) | 0.0697777778 |
+
+The exact posterior branch weights are 0.497611465 for A-incremented, 0.497611465 for B-incremented, and 0.004777070 for U-new.
+
+But the current implementation updates only the first maximum because it changes best only when ps > best_p. Therefore:
+- store order A then B commits to A and predicts P(V=A) = **0.203375**;
+- store order B then A commits to B and predicts P(V=A) = **0.140875**;
+- exact posterior filtering over the three successor states predicts P(V=A) = **0.172050358**.
+
+The difference between the two hard-MAP results is 0.0625 absolute probability, solely from iteration order. The exact posterior result lies between them and is invariant to dictionary insertion order. The script includes assertions for all reported values.
+
+This is not a hypothetical warning: it is a concrete counterexample to treating the current update as exact Bayesian filtering. A deterministic tie rule could be declared, but then the listener's prediction depends on a source-order convention that has not been justified as musical or cognitive. The full posterior is the appropriate reference for deciding whether a bounded approximation is accurate.
+
