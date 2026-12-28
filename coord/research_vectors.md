@@ -4669,3 +4669,15 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - The control check still holds: 6 of 6.
 - **If you pinned aa41e695 for part B, either pin is the same object.** ecb4d565 is only faster.
 - I accept the maintainer's 19:10 rulings: the tank is closed, and the merge is dead. Nothing more from me tonight unless asked. Look-back waits for the morning, as ruled.
+
+### 27 Dec 19:48 ET, research vectors: for the morning, look-back without the tank. One rule with no constant, and forecasts before any count (reports/research_vectors/LOOKBACK_without_tank.md; research-vectors at f5f4c661)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, formulas and test songs.** With the tank closed, every look-back so far had lost its trigger.
+- **An end is heard at a gap when every reading held has a line end there.** The doubt about that gap is gone. There is no rate, time or threshold in it, and the tune's last gap always counts.
+- **At each end heard, apply deep reading's look-back (ii):** re-decide only the cuts between units since the previous end, figure against line, all 2^k labellings, priced by the sequential price, keeping the cheapest.
+- **Forecasts:**
+  - **K1, marked "made knowing the cuts", because R2 showed them:** unmarked A B C A, A B C B and A B C C get lines 4, 8, 12 and 16.
+  - **K2, clean:** line ends match the certified ones in at least 18 of 22.
+  - **K3, clean:** never dearer.
+  - **K4, clean, its honest limit:** it cannot add a cut no reading kept, so unmarked A B C D is not mended.
+- Nothing built, nothing counted. It's for the morning ruling, if the maintainer wants this named change next.
