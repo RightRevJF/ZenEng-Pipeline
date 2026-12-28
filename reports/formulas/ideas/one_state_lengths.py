@@ -13,6 +13,10 @@ and treats the length as a sign only.  Three rules are counted here on made-up u
   both    NOT PUT FORWARD; counted to see.  A unit met again comes back whole (1/2, as `inside`), by its pitches alone
           with fresh lengths paid through the sign (1/4), or by its lengths alone with fresh pitches (1/4): held together,
           as the two alphabets are.  The 1/2, 1/4, 1/4 are told, and are new.
+  both+kept  added 27 Dec 22:xx after a fault found by hand in `both`: there a unit met by its lengths alone adds to
+          its source's count and is not kept, so when every line has one rhythm the second line's pitches are never
+          stored and its own return is a stranger (18.4 bits where the page as drafted pays 5.5).  Here only a unit that
+          comes back WHOLE adds to its source; a unit met in part is a new unit and is kept.  The prices are the same.
 
 Prices and kinds otherwise as one_state_changes2.py, K = 16.  A unit is a tuple of (pitch, length) with length 0 plain,
 1 long.  No song is opened.  Nothing here is in the instrument read tonight.
@@ -68,15 +72,21 @@ def whole(u, s):
     return p
 
 
+def parts(u, s):
+    """`both`: the three ways a stored unit can come back: whole, by its pitches alone, by its lengths alone."""
+    (up, ul), (sp, sl) = split(u), split(s)
+    alone_p = C2.given(up, sp) * signs(ul)
+    alone_l = (K ** -len(up)) if ul == sl else 0.0
+    return 0.5 * whole(u, s), 0.25 * alone_p + 0.25 * alone_l
+
+
 def given(u, s, rule):
     (up, ul), (sp, sl) = split(u), split(s)
     if rule == "sign":
         return C2.given(up, sp) * signs(ul)
     if rule == "inside":
         return whole(u, s)
-    alone_p = C2.given(up, sp) * signs(ul)
-    alone_l = (K ** -len(up)) if ul == sl else 0.0
-    return 0.5 * whole(u, s) + 0.25 * alone_p + 0.25 * alone_l
+    return sum(parts(u, s))
 
 
 def bits(units, rule):
@@ -86,14 +96,18 @@ def bits(units, rule):
         key = up if rule == "sign" else u
         new = (1.0 / (n + 1)) * K ** -len(u) * 0.5 ** len(u) * signs(ul)
         pu, best, best_p = new, None, 0.0
+        in_part = 0.0
         for s, c in store.items():
             full = s if rule != "sign" else tuple((x, 0) for x in s)
-            ps = (c / (n + 1)) * given(u, full, rule)
+            ps = (c / (n + 1)) * given(u, full, rule.replace("+kept", ""))
             pu += ps
+            if rule == "both+kept":             # only a unit that came back WHOLE adds to its source; one met in part is kept itself
+                w, part = parts(u, s)
+                ps, in_part = (c / (n + 1)) * w, max(in_part, (c / (n + 1)) * part)
             if ps > best_p:
                 best, best_p = s, ps
         p *= pu
-        if best is not None and best_p > new:
+        if best is not None and best_p > max(new, in_part):
             store[best] += 1
         else:
             store[key] = store.get(key, 0) + 1
@@ -122,6 +136,14 @@ if __name__ == "__main__":
     print("%-56s %7s %7s %7s" % ("the second unit", "sign", "inside", "both"))
     for name, x in ROWS:
         print("%-56s %7.2f %7.2f %7.2f" % ((name,) + tuple(bits([A, x], r) - bits([A], r) for r in ("sign", "inside", "both"))))
+    r = (0, 0, 0, 1)
+    X1, X2, X3 = unit((0, 4, 1, 6), r), unit((3, 3, 9, 2), r), unit((7, 2, 8, 8), r)
+    print("\nLines that all have one rhythm (the last note long).  Bits paid for each line in turn, and in all:")
+    for name, seq in (("X1 X2 X1 X2", [X1, X2, X1, X2]), ("X1 X2 X3 X2", [X1, X2, X3, X2])):
+        print("   " + name)
+        for rule in ("sign", "inside", "both", "both+kept"):
+            tot = [bits(seq[:i], rule) for i in range(len(seq) + 1)]
+            print("      %-10s %s   in all %.2f" % (rule, "  ".join("%6.2f" % (b - a) for a, b in zip(tot, tot[1:])), tot[-1]))
     print("\nThe first unit alone: %s" % "  ".join("%s %.2f" % (r, bits([A], r)) for r in ("sign", "inside", "both")))
     # the chances given to everything that could be heard as a second unit of four notes, summed
     import itertools

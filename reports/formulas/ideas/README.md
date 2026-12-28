@@ -143,3 +143,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_room.py` (27 Dec): a store with room for the k units heard last, and what it does to doubt. My forecast (at most about 4^(k+1) states, Pending at most 2(k+1) bits) failed as stated for k of 2 or more, because the counts of the units held are part of the state. The doubt held still rises only about 2.5 bits for each unit of room, where with no limit the states grow 1.9 times a note. Runs in about a minute.
 
 `one_state_pace.py` (27 Dec): deep reading's least pace s(i), bits over beats, checked on made-up patterns. Its identity with a tank at every speed holds (31,884 places, no disagreement). A later return is a smaller end by it. It does not hear an end that is followed by a return. A yardstick on any listener's Paid, not a sixth object.
+
+`one_state_lengths.py` (added 27 Dec, late): a fourth rule, `both+kept`, after a fault found by hand in `both` (a line met by its rhythm alone was not kept, so where every line has one rhythm its own return was a stranger). The rule and its forecasts are in `../PROPOSAL_length_rule.md`.
