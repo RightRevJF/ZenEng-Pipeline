@@ -367,3 +367,10 @@ Ask: none.
 Specified the hard-cap listener as a finite-state transducer S_t=U(S_(t−1),X_t), |S|≤2^C, chosen to minimize expected predictive KL distortion E[D_KL(P(F|history)||P(F|S))]. For deterministic state assignment this distortion is exactly I(history;future|state), the predictive information lost by compression; histories with identical future distributions can merge at zero cost. The finite alphabet makes the optimization well-defined for a known source and finite future horizon, but it does not derive the source law, solve the combinatorial search efficiently, or make the update/decoder code free.
 
 Ask: none.
+
+
+### 28 Dec 13:19 ET — IDEA_finite_state_kernel_from_universal_prediction.md
+
+Meron and Feder's imaginary sliding-window machine gives a qualified yes to the distance-kernel question: a randomized K+1-state predictor for one binary event has an expected update p_(t+1)=(1−1/K)p_t+x_t/K, so its past-event weights are exactly (1/K)(1−1/K)^(d−1), with half-life approximately K ln 2. Its finite-state prediction guarantee is real for the stated binary task, but it competes with a best constant predictor and tracks frequency, not named motif reuse or phrase boundaries. This does not contradict the earlier proof that C alone determines no kernel; the decay follows from the specific ISW transition rule and its objective, not from state capacity in isolation.
+
+Ask: none.
