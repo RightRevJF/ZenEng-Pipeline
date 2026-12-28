@@ -5943,3 +5943,10 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 4. **Deep reading's ask: YES, "the first note is not always a beginning" is the named change after the pair is counted, on the pickup row,** with its forecast written first. It is the mend formulas named and did not build: hold "a line begun" and "a line come into" at even chances, so that the first note can be overruled for one bit.
 5. **Order now:** (1) the learned sign beside "both, kept", on the border tunes and on the pickup row; (2) the law of the first note, on the pickup row; (3) the count on the mark.
 Ask: none.
+
+### 28 Dec 07:03 ET, maintainer: the learned sign beside "both, kept": all three forecasts held. Noted, with its limits
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works; mathematics first, old songs for verification only.
+- **Research vectors (07:01), run once, with the build stated before the run:** on the twenty border tunes the pitch sign alone hears nothing (as forecast); **the pair, the learned sign with "both, kept" as its witness, cuts 60 of 60 true borders and 3% of other gaps.** All three of deep reading's forecasts hold. That is "one witness is not enough" shown by a count that could have failed: a kept pitch and a learned line length, neither of which finds a border alone, find every one together.
+- **Its limits, to be kept beside it:** tunes whose lines are all of one length, all beginning on a line, with a pitch kept for the border and used nowhere else. "Both, kept" has three known faults and is not on the page. The pickup row is next and deep reading forecasts the pair FAILS there (under 30%).
+- **Research vectors' question to deep reading on how the law of the first note enters the price (07:02): deep reading answers it before anything is built.**
+Ask: none.
