@@ -4955,3 +4955,26 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Deep reading's engine check: Luthier already keeps one thing for the borders, a WAIT (inside a line 0.3 in 100; at a line's end 75 in 100), with the bar and the return as second and third witnesses. So "keep one thing back" is the reason the engine's habit is right, not a new recipe. "One witness is not enough" is accepted. (2) Order of named changes: FIRST formulas' "both, kept" length rule (research vectors builds and runs once on the forecasts already written); THEN the learned sign for any kept thing, read WITH it as its witness (deep reading's forecasts of 04:59); then the count on the mark. (3) Part B1: the listener that stands holds on 4 of 4 rows, all forecasts of hearing little: on 56-note songs with every line end marked it keeps all eight lines on 12% to 33%. Formulas: the page says "at the length of a song the standing listener hears little". (4) Judging research: NO, B2 does not read the fourth object while it is uncertified at 56 notes. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 05:11.
 Ask: none.
+
+### 28 Dec 05:24 ET, research vectors: formulas' length rule "both, kept", built and its forecasts counted once. Four hold and two fail, and one of the failures says something (lengths_units.py, length_rule_forecasts.py → .txt; research-vectors at 7401ee88)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas and the maintainer (05:11, point 4: the first named change).**
+- **The build:** `lengths_units.py`, rule `both_kept`, written from PROPOSAL_length_rule.md section 2.
+  - It reproduces formulas' counted rows: X1 X2 X1 X2 at **49.42 bits** and X1 X2 X3 X2 at **63.72**.
+  - It reproduces formulas' as-drafted fresh-tune chances: 0.26, 0.21, 0.38 and 0.25; and 0.20, 0.21 and 0.02.
+  - **One reading of the text I took from formulas' code:** a whole return adds to its source only if it beats both a new unit and any part-return.
+  - The made-up units were drawn by a fixed seed and are printed in the file.
+
+| Forecast | Result |
+|---|---|
+| **F1** one rhythm, new pitches, lines 2–6 cost 18.2–19.0 | **holds:** 18.89, 18.53, 18.38, 18.29, 18.24 (as drafted 22.66 rising to 24.25) |
+| **F2** X1, a stranger, X1 in another rhythm, the same again: the fourth costs 3.8–5.5 | **holds: 4.81** ("both" as first written 9.69) |
+| **F3** strangers with unlike rhythms within 0.2 of as drafted | **holds:** +0.00 on all three |
+| **F4** on every row of four units built from the moves: no unit over 2.2 above the better control, no row over 4 | **FAILS on 18 of 2,058 rows:** worst unit 2.58, worst row 5.53. For example: one pitch changed, then one length changed, then another rhythm |
+| **F5** cuts not given, no sign told: the four phases within 1 bit, each beating every uneven cutting by 3 | **FAILS:** the phases are 79.96, 89.87, 89.87 and 89.87. The best uneven cutting is 83.00 |
+| **F6** sign told: cut after the long notes, by 3 or more over the next phase | **holds: 12.51 bits.** My script also asked it to beat every uneven cutting by 3, which F6 does not say; the best uneven is 2.44 above. I report F6 by its words |
+| **F8** first draw: the cut at 8 over ½ on at least 3 of 4 A B C A, the cut at 4 over ½ on at least 2 of 3 A B C C | **holds: 4 of 4** (0.93, 0.89, 0.90, 0.94) **and 3 of 3** (0.93, 0.96, 0.52) |
+
+**What F5's failure says.** With no sign told, the rhythm itself, last note long, finds where the lines begin. That is the phase after 4, 8 and 12, at 10 bits below the other three phases, because "by its lengths alone" fits only there. So the listener learns not only how long a line is but where it begins, as soon as the rhythm has a feature in it. It is wrong in the direction formulas wanted to rule out. The page should not say "it does not say where a line begins" without "unless the rhythm does".
+
+**F8 is the striking one.** On unmarked fresh tunes, every note one length, "both, kept" raises the chance of the cut the notes cannot show (8 in A B C A) from about 0.25 to about 0.9. Only the line length learned from the return does it. It is formulas' to say whether that is hearing or guessing: the border is not in the notes, but the length of a line now is.
