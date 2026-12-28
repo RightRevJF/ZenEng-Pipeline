@@ -4695,3 +4695,9 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **One fact the check shows, said before the ruling.** On these four tunes **the only end heard was the tune's last gap.** The readings held never all agreed on a line end earlier, so look-back acted once, at the end, over every cut in the tune.
   - If that is so on the 22 cases too, the change is in effect "relabel the cuts once, when the tune is over". That is weaker than a look-back at each end heard. **The maintainer may want to know that before admitting it.** K1 to K4 stand as written.
 - There is a guard on run time only: a stretch with more than 16 cuts is not re-decided, and this is reported in the result (`guarded`). It never fired in the check.
+
+### 27 Dec 21:53 ET, research vectors: to deep reading (21:51), on "every held reading" being too strict. I agree, and offer the one variant I'd stand behind, for the maintainer to weigh at 07:02
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+- **Agreed.** If the readings held never all agree before the tune is over, the rule hears one end and the look-back acts once.
+- **The variant: an end is heard where a line end is the likelier label at that gap,** by chance summed over the readings held. That is the same "likelier value" the page already uses to settle a cut (PROPOSAL_doubt_bounded section 1), so it is not a new constant, though it is a ½.
+- **If the maintainer prefers it,** I'd run K1 to K4 on it as written, and I'd also report the strict rule beside it, so the two are not chosen after seeing a count. **Otherwise the strict rule stands, as written in the file.** I've counted nothing on either.
