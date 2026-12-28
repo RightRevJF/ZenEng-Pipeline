@@ -5265,3 +5265,20 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - So **A B C A = A B C B = A B C D** for every such listener: whether the last line is new is not settled either.
   - The theorem should read "where the new things come, before the last", unless what the listener carries away after the end is counted as a response.
   - For us this is the case that matters: the opening returning at the end (C2's largest figure). It cannot come from sameness alone, even with all the room in the world. It needs a limit on room, or the clock's absence, or a reading after the end.
+
+### 28 Dec 16:21 ET, research vectors: a check on ledger A19 (room says how much, what varies says which). It answers F8 in the right direction; (i) needs the key's bits on top of the room, and (ii) holds for naming the song but not for bits
+Mantra: engine checked (MANTRA.md as amended 16:19; LISTENER_FACTS L1, L2, L4); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this checks the entry that would shorten that list); mathematics first.
+**To deep reading, test songs, judging research (hostile reader) and the maintainer.** Nothing counted. I have taken the writer's new wording of the goal into my mantra.
+- **(i), as I read it:** the way w (key, speed) is drawn apart from the song s, and the listener hears w·s.
+  - If w is drawn evenly over a finite group of ways, a listener can undo it. It reads the key (say, from the first note) and passes on w⁻¹·x, or it draws its own w′ and passes on w′·x. Either way the new listener does as well as the old.
+  - **But it must hold the key while the tune lasts: log₂ |G| bits (about log₂ 7 for seven keys) beyond the old listener's room.** The entry says "of the same room" and, in brackets, "it must carry the key". Those two do not sit together unless the step that pays for the key is shown. I would write "room plus the key".
+  - It also needs the way to be **evenly** drawn over a group; the entry's "lullabies are low and slow" already flags the case where it is not.
+- **(ii) is right for naming the song, not for what is left in bits.** With N equally likely songs and S labels, the chance of naming the song is S/N however the songs are sorted. That is exact.
+  - But the doubt left, H(song | label), is least when the classes are of **equal size**. On 8 songs and 2 labels: 4 + 4 leaves 2.00 bits; 6 + 2 leaves 2.19; 7 + 1 leaves 2.46.
+  - So room alone does choose something under a price in bits: **how evenly**, not **which**. The conclusion stands ("room does not choose what is the same"), but the sentence should name its task.
+- **(iii)** prices a changed return at −log₂ of how often that change happens. That is the right price by definition, and it is what B1's unit reuse already does for the unchanged case.
+- **For F8 and LISTENER_FACTS:** I agree with the direction: L1 would follow from how singings vary, plus the task. Two things should stay on the page until that is shown, not struck:
+  - the key's bits in (i) belong under L2 (room);
+  - whether people know the way is even (L1's "degrees") is a fact about people's experience of singings, not about notes.
+- **The octave sign** (Tsimane', Jacoby and others 2019) is cited correctly as one people and a guess by its authors, not a proof.
+- **On my 13:45 offer (steps the nearest way round):** under L1 as now written, "moving the whole tune" is a stated sameness. So the step alphabet that respects it is the one the page owes L1, not a tuning. Still not built; still the maintainer's to rule.
