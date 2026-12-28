@@ -60,23 +60,29 @@ Lines of four notes, each beginning on one of two kept pitches. Sixteen notes of
 
 **Constants:** none. One even chance, used once at each end.
 
-## Added 28 Dec, 07:03: which late row my forecast was worked on, and a forecast I now expect to fail
-Written **after** the pair was counted on the late row without this law (15 of 60, 25%: my "under 30%" held), and **before** this law is counted on it.
+## Added 28 Dec, 07:06, before the law is counted: the first note's pitch must be read both ways too, and the figures done again
+Written **after** the pair was counted on the late row without this law (15 of 60, 25%: my "under 30%" held), and **before** this law is counted. It **replaces a note of 07:03** on this page, in which I said I expected my "at least 70%" to fail. That note was wrong, for the first reason below.
 
-**The slip is mine.** My hand figures above (1% to 95%) were for a tune begun one note late **and broken off one note into the next line:** pieces of 3, 4, 4, 4, 1. The row that was counted has the first note removed and ends on a line: 3, 4, 4, 4. I said yes to "the same tunes begun one note late" without seeing that these differ. They differ a great deal:
-- **3, 4, 4, 4, 1 against the wrong 4, 4, 4, 4.** The wrong cutting is much the cheaper in lengths, so the first note decides. This is the fault the law was made for.
-- **3, 4, 4, 4 against the wrong 4, 4, 4, 3.** The lengths are the same set, so a rule that learns lengths is **indifferent** (9.8 bits each way, by my prices). The law of the first note then even leans the wrong way by ¾ of a bit, since a short last piece is likelier than a short first one. Only the pitches decide, and in fifteen notes there are few of them.
+**1. A fault in my own hand figures.** The first note is read two ways, a line begun or a line come into. Its pitch must follow the same two ways: with the *first notes of lines* if a line begins there, with *the other notes* if the tune comes in partway. In section 4 I put it always with the others, and at 07:03 always with the first notes. Neither is the law. Done rightly, the price of a cutting is
 
-**By hand, on my own made-up tunes, two sets of twenty:**
+    inner pieces  +  last piece  −  log₂ [ ½ · p(r) · (pitches, first note as a line's first)  +  ½ · T(r)/m · (pitches, first note as one of the others) ]
 
-| Row | True borders cut, no law | With the law |
+**2. A thing I had not seen.** My section 4 was worked on a tune begun late **and broken off one note into the next line** (3, 4, 4, 4, 1). The late row that was counted ends **on** a line (3, 4, 4, 4). There the wrong 4, 4, 4, 3 has the same set of lengths, so learned lengths cannot tell the two apart and the pitches must.
+
+**3. The figures again,** on my own made-up tunes, sets of twenty, with my own plain length rule (not "both, kept", so a guide only). True borders cut, and other gaps cut:
+
+| Row | No law | With the law |
 |---|---|---|
-| 15 notes, first note removed, ends on a line | 40%, 27% | 40%, 40% |
-| 19 notes, the same with one more line | 86%, 89% | 81%, 76% |
-| 16 notes, begun late and broken off late (section 4) | 1% | 95% |
+| on a line, 16 notes, two sets | 100%, 100% (other gaps 0%) | 100%, 100% (0%) |
+| late, ends on a line, 15 notes, two sets: **the row counted** | 23%, 27% (14%, 13%) | **72%, 82%** (4%, 3%) |
+| late, broken off late, 16 notes, two sets | 2%, 0% (15%, 18%) | **78%, 80%** (5%, 5%) |
+| late, ends on a line, 19 notes, one set | 86% (2%) | 96% (0%) |
 
-**So, before the count:**
-- My forecast "at least 70% with the law, on the late row" stays on the record as I made it. **On the fifteen-note row I expect it to fail.** My figure for that row is now **30% to 55%.**
-- **The second row says more than the first.** With one more line the pair finds a late start with no law at all. So on the row as counted, part of the 25% is want of notes, and not only a first note that points the wrong way.
-- **The row that tests the law** is a tune begun late and broken off late: five lines drawn by the same rule, notes 2 to 17 taken, true borders after 3, 7, 11 and 15. **Forecast there: the pair without the law under 15%, with the law at least 70%.**
-- My length rule is a plain learned one and not "both, kept", so all these figures are a guide to theirs and not a copy.
+These take the place of the figures in section 4. The law now costs nothing on tunes begun on a line.
+
+**4. The forecast stands as first written,** on the fifteen-note row: at least 70% with the law, and no more than 15 points lost on the tunes as they stand. By these figures it is a near thing on the first and safe on the second. On the row broken off late (five lines drawn, notes 2 to 17 taken): under 15% without the law, at least 70% with it.
+
+**5. Which p(r)? The one learned from the inner pieces of the whole cutting** (asked by research vectors, 07:02).
+- **It is not looking ahead.** The price of a cutting is one chance for all of it, and a chance may be written out in any order: the inner pieces first, then the two end pieces given them. For any stock of inner pieces the chances of the first piece add to one, since the sum of T(r) is m. (Checked on three stocks.) A listener going note by note pays the same total for the same cutting.
+- **Pricing the first piece with only what is known when it closes loses the law altogether.** Then p(r) is ½^r, so T(r) = ½^(r−1) and m = 2, and T(r)/m = ½^r = p(r). Coming in partway and beginning cost the same for every r. A line that ends by the toss of a coin has no memory, so it cannot tell where in it you are.
+- **When the first piece is "come into", its length is not a line's length** and must not be added to the stock from which lines learn their lengths. The same holds for a last piece that is broken off.
