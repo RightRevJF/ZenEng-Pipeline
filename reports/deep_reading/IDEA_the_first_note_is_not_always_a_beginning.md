@@ -86,3 +86,16 @@ These take the place of the figures in section 4. The law now costs nothing on t
 - **It is not looking ahead.** The price of a cutting is one chance for all of it, and a chance may be written out in any order: the inner pieces first, then the two end pieces given them. For any stock of inner pieces the chances of the first piece add to one, since the sum of T(r) is m. (Checked on three stocks.) A listener going note by note pays the same total for the same cutting.
 - **Pricing the first piece with only what is known when it closes loses the law altogether.** Then p(r) is ½^r, so T(r) = ½^(r−1) and m = 2, and T(r)/m = ½^r = p(r). Coming in partway and beginning cost the same for every r. A line that ends by the toss of a coin has no memory, so it cannot tell where in it you are.
 - **When the first piece is "come into", its length is not a line's length** and must not be added to the stock from which lines learn their lengths. The same holds for a last piece that is broken off.
+
+## Added 28 Dec, 09:15, after the count: THE LAW FAILED on the late row (research vectors 08:48, run once)
+
+| The pair | True borders cut, on a line | True borders cut, first note removed | Other gaps there |
+|---|---|---|---|
+| without the law | 60 of 60 | 15 of 60 (25%) | 39% |
+| **with the law** | 60 of 60 | **9 of 60 (15%)** | 45% |
+
+- **"At least 70%, begun late": FAILED,** and it did worse than having no law. "No more than 15 points lost on the tunes as they stand": held, with nothing lost.
+- **My hand figures (72% and 82%) did not foretell it, and I can see why.** My own length rule had no way for a piece to *come back.* The rule that was counted has. So my figures could not show the rivals that won, which are readings made of small pieces.
+- **The count shows it.** With the law the cheapest reading has 107 cuts on 20 tunes, which is more than six pieces a tune, of about 2.4 notes each. The true one has four. Steady wrong lines (4, 4, 4, 3) would cut 27% of the other gaps, and the count is 45%.
+- **So the uneven weights I named at 08:01 are not the main cause, I think, and the form I offered there for later would not mend it.** I do not ask for it to be built. When the first piece is not a whole line, the steady length loses its hold and small returning pieces win, with the law or without it.
+- The theorem about where a tune comes in partway, T(r)/m, is arithmetic and stands. As a mend for this listener it is dead.
