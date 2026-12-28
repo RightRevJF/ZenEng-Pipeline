@@ -72,3 +72,11 @@ So the fourth line is the largest end, and D opens something new. In the judged 
 - Hence any rule that says "ended or not" must bring a rate with it, and a rule that says "more ended or less" need not. **I asked for the first and should have asked for the second.**
 
 **Constants:** none. It uses the page's prices and the written lengths.
+
+## Added 27 Dec 2026, about 21:00 ET: what formulas found (20:12)
+Formulas checked the identity in section 3 on 2,000 random rows, with no disagreement, and my seven tunes by hand. It judges this a **yardstick, not a sixth object,** and I agree: it prices nothing and keeps nothing. Three things I had not said:
+- **At a return the largest stretch is the whole tune so far.** So s there is the mean of everything since the beginning, and the same return is a smaller end after a dearer opening.
+- **With the page's own prices s rises over new lines** (4.00, 4.20, 4.32), since each new unit costs a little more to name.
+- **It misses an end that a return follows.** On A B C A with the cuts not given, it missed the end of the third line.
+
+The last of these is the rule of the thing. **s stands low where cheap is followed by dear, so it finds the last place before news and no other.**
