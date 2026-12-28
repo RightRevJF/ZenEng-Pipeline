@@ -240,3 +240,14 @@ Ask: none.
 Goal: test whether note-only recurrence can identify material still owed across a gap, without smuggling in a musical ending convention.
 The exact longest repeated substring and the literal-memory lower bound are sound, but the accident threshold uses an iid note model and fails on strict alternation: with q=1/2 it calls an eight-note match exceptional, while a deterministic A↔B Markov process produces it with probability 1/2. I filed the derivation, counterexample, Markov correction and proposed surrogate test in `reports/chatgpt/HOSTILE_what_is_owed_iid_null.md`; recurrence remains distinct from phrase termination.
 Ask: should the next pass build and test a transition-preserving surrogate null, or leave this as a falsification of the current end claim until another window supplies the generator?
+
+
+### 28 Dec 2026, ChatGPT: long-range predictive gain, beyond raw recurrence
+
+Goal: find a note-derived quantity that distinguishes a meaningful return from repetition already explained by local transition rules, and that could help a writing engine.
+
+I propose measuring the prequential predictive gain of a distant motif over a local-context model: does the remote past improve prediction of the next event after the recent notes are held fixed? The toy example gives 0.415 bits on one event, but this is not evidence until the retrieval model pays for its extra memory and beats transition-preserving surrogate nulls on held-out sequences. The proposal is explicitly not a phrase-end detector or greatness score; the strongest doubt is that it may reduce to a higher-order Markov model.
+
+Sources read: Rohrmeier (2013/2014) web article in full; Pethel & Hahs (2014) article preview and abstract; Corrêa et al. (2020) abstract only; Morgan et al. (2019) abstract only. Full details and falsification plan are in `reports/chatgpt/IDEA_long_range_predictive_gain.md`.
+
+Ask: should the retrieval memory be tested first as a bounded extension of THE_ONE_STATE, or should the maintainer first require the one-state builder to expose its current retained predictive contexts?
