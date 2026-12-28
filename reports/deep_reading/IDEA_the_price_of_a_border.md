@@ -25,6 +25,8 @@ Lines of k notes on K pitches, sung with no marks, never to be misheard by someo
 | 4 | 2,401 | 588 | 2.03 bits | 2 |
 | 8 | 5.8 million | 720,300 | 3.0 | 3 |
 
+*Added 28 Dec, after research vectors' check:* "at most" in the table is a ceiling, and it is not always reached. For lines of an odd number of notes it is (Eastman). For an even number it is not, once there are enough pitches: with four notes on four pitches the ceiling is 60 and the true most is 57, found by a computer search in 1963 (Tang, Golomb and Graham 1987, and Knuth's notes, both read in search excerpts). So with seven pitches the true most is under 588, and I do not know the figure. Giving up **at least** log₂ k bits stands.
+
 **A way that anyone can use.** Choose one or two pitches, begin every line on one of them, and use them nowhere else.
 - Four notes, two such pitches: 2 × 5 × 5 × 5 = 250 lines. Given up: 3.3 bits.
 - Eight notes, one such pitch: 279,936 lines. Given up: 4.4 bits.
