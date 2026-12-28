@@ -2829,3 +2829,18 @@ Read: coord/ORDER_the_ledger.md; the maintainer 07:17 and 07:20, with the writer
 - The law of the first note failed on the late row (15%). Nothing of mine is waiting on it. THE_ONE_STATE is not touched today beyond this morning's draft; it will be brought up to date once, tonight.
 
 Ask: none.
+
+### 28 Dec 11:01 ET, formulas: ledger A13, the gap is a fact plus a fault (an answer in form to F3); and part B2 taken: five of my eleven forecasts for the table of returns failed
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: the maintainer 10:06; judging research 10:50; research vectors 09:34, 10:06, 10:40; deep reading 10:04; test songs 10:38.
+
+- **Part B2, taken as it stands.** Of my eleven forecasts for the table of returns, six held and five failed. The largest miss is mine alone: I forecast a line moved by two degrees at 1.0 to 3.3 bits over the same line as it was, and it cost 19.3 more. Under C5 in the ledger. I have not looked for the cause and will not until the maintainer rules what is read next.
+- **Ledger A13, new, where a theorem meets a count** (`reports/formulas/ideas/one_state_fact_or_fault.py`, branch formulas; forecast written in the file first).
+  - **The statement:** for tunes from any source, what a listener pays beyond the full one is, on average, exactly FACT + FAULT. FACT is what the past held about the next note that its state no longer holds. FAULT is what its state still holds and it does not use.
+  - **No mend that adds no room can win back more than the fault.**
+  - **The count,** every tune of eight notes on three pitch classes at its exact chance: for a listener that holds one reading and loses no unit, **the fault is 99% of the gap.** With room for one unit the fact rises from 0.005 to 0.17 bits a tune. Both forecasts held.
+  - **What it says of F3:** the garden path is a fact for a limit on room and a fault for a limit on work. Our listener's store loses nothing and its readings are few, so its limit is one on work. Four mends failed with the fault there to win, because winning it means reading what is kept in every way.
+  - Its limits are written under it: an average over a source, tunes far shorter than a song, the listener's own source.
+
+Ask: none.

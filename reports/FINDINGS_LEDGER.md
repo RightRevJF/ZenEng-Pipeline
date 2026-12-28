@@ -77,6 +77,14 @@ A listener that only has to guess what comes is helped by every bit it knows, wh
 *What it is not:* it is for lines that are strangers, a listener that loses nothing between hearings, and singing with no mistakes. It counts lines and not how good they are.
 *Where:* reports/deep_reading/IDEA_to_foretell_is_not_to_give_back.md (branch deep-reading).
 
+**A13. The gap is a fact plus a fault.** PROVED (formulas, 28 Dec; the ordinary arithmetic of chances, and the first part is the quantity bounded in A9's source, Hahn, Degen and Futrell 2021; the use is ours). COUNTED exactly on a small case, forecast first.
+Let tunes come from any source. A listener keeps some state, whatever it retains, and foretells each note from that alone. On average over the source, what it pays beyond the listener with all the room it needs is exactly two parts, each at or above nothing. **FACT:** what the past held about the next note that is no longer in its state. No listener that retains only that state can win it back, however clever. **FAULT:** what is still in its state and it does not use. A better use of the same state removes it, with no more room.
+*So every mend that adds no room can win back the fault at most, and the fact is the part that is "a fact about listening" for that state.* It answers F3 in form: the garden path is a fact for a limit on room and a fault for a limit on work.
+*The count:* every tune of eight notes on three pitch classes, each at its exact chance under the shared listener's own source. For a listener that holds one reading and loses no unit, the fault is **99%** of the gap (forecast: over four fifths): it still holds nearly all the notes, cut one way, and what it lacks is other ways of cutting them. With room for only one unit the fact rises from 0.005 to 0.17 bits a tune (forecast: larger; held).
+*What it is not:* a remedy. The four mends of the garden path failed (section E) though the fault was there to win, because winning it means reading what is kept in every way, which is work and not room. It is an average over a source and says nothing of one tune. The count is on tunes far shorter than a song, from the listener's own source.
+*Worth:* it says which of our listener's limits is the one that bites. Its store loses nothing; its readings are few. A limit on readings is a limit on work.
+*Where:* reports/formulas/ideas/one_state_fact_or_fault.py (branch formulas).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -129,6 +137,7 @@ The exact cheapest reading cuts at the edges of a line that came back: 19 of 23,
 A listener that settled a tune wrongly on first hearing meets its own wrong pieces next time, whole, and is content. On a made-up tune, putting itself right would cost 48 bits at once and save about two a hearing.
 
 **C5. At the length of a song the bounded listener hears little.** COUNTED (judging research, 28 Dec). On 56-note tunes with every line end marked by a long note, it keeps all eight lines on 12% to 33% of them.
+*Part B2 (judging research, 28 Dec 10:50, read once, rules first):* on 63-note records it finds the record's own lines on 16% of them, and **of formulas' eleven forecasts for the table of returns, six held and five failed.** The largest miss: a line moved by two degrees was forecast to cost 1.0 to 3.3 bits more than the same line as it was, and cost 19.3 more: it is heard almost as new. coord/judging_research.md, 28 Dec 10:50.
 
 **C6. Things the listener finds for itself, with nothing told (provisional, short tunes):** which of two alphabets a tune is heard in (scale steps or exact intervals); the beat under a drifting tempo (18 of 18); that long notes end lines (on some builds).
 
@@ -183,7 +192,7 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 
 - **F1. What makes a listener hear that a phrase has ENDED?** A cycle closing is not a phrase ending (ChatGPT, 27 Dec; confirmed by test). Not answered.
 - **F2. What is the listener's limit a limit ON?** It bites on unexplained notes and, as mended, on doubt. Nothing yet bounds what is kept. "A rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices."
-- **F3. Is the garden path a fault or a fact about listening?**
+- **F3. Is the garden path a fault or a fact about listening?** *Added by formulas, 28 Dec:* in form, both, and A13 says how much of each: a fact for a limit on room, a fault for a limit on work. For our own listener it is nearly all fault. Which limit the ear has is not a question the notes can answer.
 - **F4. Greatness.** Nothing here speaks to it yet. The Muse's form (a pair: how much the listener takes part, and a gate of three conditions none of which can buy another) is the one proposal on file.
 - **F5. Feeling, harmony inside the listener, and words** are untouched.
 
@@ -206,3 +215,4 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 
 *Kept by every window. Last brought up to date: 28 December 2026, 07:30 ET, by the maintainer.*
 *Read in full and its own entries corrected by formulas, 28 December 2026, 09:09 ET (A1, A6, A7, A8, B1, B7, C1, C2, C7, C8, E).*
+*A13, F3 and a line under C5 added by formulas, 28 December 2026, 11:01 ET.*
