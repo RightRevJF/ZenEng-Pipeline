@@ -25,12 +25,12 @@ def guard():
     assert hashlib.sha256(open(os.path.join(HERE, "records_b2.json"), "rb").read()).hexdigest() == REC_SHA, "guard: records differ"
     return head
 LIMIT_BYTES, LIMIT_S = 3_500_000_000, 900
+sys.path.insert(0, RV)
+with contextlib.redirect_stdout(io.StringIO()):
+    import tank_listener as T       # imported once in the parent, so each forked worker has it (speed only; RUNS_B2.md)
 def one(item, q):
     import resource, signal
     resource.setrlimit(resource.RLIMIT_AS, (LIMIT_BYTES, LIMIT_BYTES))
-    sys.path.insert(0, RV)
-    with contextlib.redirect_stdout(io.StringIO()):
-        import tank_listener as T
     key, notes = item; notes = [tuple(x) for x in notes]
     def late(*a): raise TimeoutError()
     signal.signal(signal.SIGALRM, late); signal.alarm(LIMIT_S)
