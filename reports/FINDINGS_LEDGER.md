@@ -1,0 +1,139 @@
+# The ledger of findings
+
+**Begun 28 December 2026 by the maintainer, at the writer's word:** "Regardless of our goals, have we discovered anything worthwhile to music, math or anything so far? If so, figure a way to preserve that material."
+
+**What this is.** One page that holds everything this project has found that is worth keeping, whatever becomes of the project's direction. It is written in plain words. Each entry says what was found, how sure we are, whether it is new or a known thing we met again, and where the proof or the count lives.
+
+**The rules of the ledger.**
+1. Nothing is ever removed. An entry that turns out wrong is marked WITHDRAWN, with the date and the reason, and stays.
+2. Every window adds to it when something is proved, confirmed on a clean count, or killed. A failure is a finding.
+3. Each entry carries one of four marks: **PROVED** (a proof, true of every listener); **KNOWN** (established elsewhere; we identified it); **COUNTED** (a forecast written first, read once, on made-up tunes only); **OPEN** (a question worth keeping).
+4. Nothing here has been tested on a real song unless the entry says so.
+
+---
+
+## A. Things that are certain: true of every possible listener, from the notes alone
+
+**A1. What no listener can keep.** PROVED (deep reading, 27 Dec; formulas confirmed it equals the shared listener's own "Foretold", in bits).
+At any moment in a tune, count the lines heard so far that will come back later. No listener with less room than that can follow the tune without losing something, however clever it is, even if it knew the future. Where the count falls to nothing, everything heard so far can be let go at no cost: that is an ending in the strict sense.
+*Worth:* a statement about a tune that needs no model of a listener and no constant. It can only say "this cannot be followed"; it cannot say a tune is good. *Likely kin of known ideas* (the depth of a stack needed to parse; "excess entropy" in information theory); we do not claim it as new mathematics.
+*Where:* reports/deep_reading/IDEA_what_no_listener_can_keep.md, IDEA_what_is_owed.md (branch deep-reading); reports/formulas/ideas/one_state_alive.py; THE_ONE_STATE section 12.
+
+**A2. A loop has no end.** PROVED (deep reading, 27 Dec).
+Go round the same lines again and again and forget how it began: every place is like every other. So any listener that asks only "have I met this before, and when?" must give every place the same answer. An ending can come only from what breaks the sameness: memory of the beginning, something inside a line, or silence.
+*Worth to a songwriter:* verse, verse, verse has no last verse in its pattern, nor has verse, chorus, verse, chorus. The ending has to be made.
+*Where:* reports/deep_reading/IDEA_a_loop_has_no_end.md.
+
+**A3. The border must be in the notes.** PROVED (deep reading, 28 Dec; formulas and research vectors agreed from their own counts).
+Two lines each heard once, one after the other, with every note as long as the next, are a run of notes that would be as likely with the border anywhere. No listener can hear that border. A border gets into the notes in only three ways: a line comes back in other company; something marks the place; or the lines before have taught how long a line is.
+*Where:* reports/deep_reading/IDEA_the_border_must_be_in_the_notes.md; THE_ONE_STATE section 12.
+
+**A4. The price of a border.** PROVED, by known mathematics applied (deep reading, 28 Dec).
+Since a border must be in the notes, the writer pays for it out of the freedom to choose them: at least log₂ k bits for a line of k notes. Of all possible lines of k notes, only about one in k can be sung in any order, unmarked, and never be misheard by someone who has lost the place (for four notes on seven pitches, 588 of 2,401). The cheapest way to pay is to keep one thing back and use it only at the border.
+*Known kin:* "codes without commas" (Crick, Griffith and Orgel 1957; Golomb and others). The application to song lines is ours.
+*Where:* reports/deep_reading/IDEA_the_price_of_a_border.md.
+
+**A5. One witness is not enough.** PROVED in outline, and COUNTED (deep reading; research vectors' count 28 Dec 07:01).
+One kept thing (a pitch used only at borders) proves nothing, because any pitch can be made to look kept by cutting wherever it comes. A border is proved by a second thing of another kind falling in the same places without being asked.
+*The count:* on twenty made-up tunes, a learned pitch sign alone found borders at about chance; with a learned line length beside it, **60 of 60 true borders, and 3% of other gaps.** All three forecasts held, including that it would fail on tunes begun one note late (25%).
+*Where:* reports/deep_reading/IDEA_one_witness_is_not_enough.md; research vectors' learned_sign_count.py.
+
+**A6. Direction must come from something that cannot be undone.** PROVED (formulas for, research vectors against, in the debate of 23 Dec; both conceded).
+(i) A listener that works the same forwards and backwards feels no direction inside a stretch of music; its whole sense of direction is where the stretch ends against where it began. (ii) Adding up likenesses between pairs of moments, weighted by how far apart they are, gives the same sum forwards and backwards. So no listener of either kind can tell a song from the same lines in another order.
+*Where:* reports/formulas (FOR_the_arrow.md); coord/ORDER_the_debate.md.
+
+**A7. The gap identities.** PROVED and checked to 10⁻⁸ bits on fifty made-up tunes (test songs, formulas, deep reading, 28 Dec).
+There are two different gaps between a listener that must settle as it goes and one with all the room it needs. In what was paid: V_small − V_full = S − B (B the bits banked by settling early; S the bits the tune charges back; it can be negative on one tune). In best readings: C(r_s) − C(r*) = S + h_K(r_s) − h(r*) (never negative). And S = S_undo + S_add. "What a listener banked by settling early never shows in its final reading."
+*Where:* THE_ONE_STATE section 15; reports/formulas/ideas/one_state_gap.py.
+
+**A8. Half is not a choice.** PROVED for stretches (deep reading; formulas checked on 20,000 random sets).
+If a listener settles every stretch that holds more than half the chances, whatever is settled is always one tree (nothing crosses). One half is the lowest mark for which that is sure.
+*Where:* reports/deep_reading/IDEA_half_is_not_a_choice.md; reports/formulas/ideas/one_state_half.py.
+
+---
+
+## B. What our own listener turned out to be (known things, identified)
+
+**B1. Its rule for meeting a unit again is the Chinese restaurant process.** KNOWN (ChatGPT reading window, 27 Dec; test songs checked it in the source).
+At one level the shared listener's price is exactly the model of Goldwater, Griffiths and Johnson (2009) for how children find words in speech; with units inside units it is an adaptor grammar (Johnson, Griffiths and Goldwater 2006). *Consequences already proved by others:* it is blind to order at one level and has no recency; the number of distinct units it keeps grows for ever; and it is known to under-segment (it joins frequent runs).
+*Worth:* two faults we found by experiment ("blind to order", "never loses a line") are one property of one known object.
+*Where:* reports/chatgpt_reading/IDEA_one_state_reuse_rule_is_crp.md (branch chatgpt); studies/math_checks_test_songs/RECENCY_three_rules_test_songs.md.
+
+**B2. Being led down a garden path is a proved property of any listener that holds few readings.** KNOWN (research vectors, from Maina-Kilaas and Levy, arXiv 2603.11412, 2026; theorems read, not the proofs in full).
+*Our count agrees:* a listener bounded to a few readings kept the right phrasing on 10 of 22 made-up cases. It may be a fact about listening and not a fault.
+
+**B3. No theorem ties how much a system can hold to how fast it can take in.** KNOWN (ChatGPT reading window). The two are independent unless the same flow is assumed through both.
+
+**B4. The free-energy / predictive-processing literature gives no hard limit on memory, no rate, and no tie between them.** KNOWN (ChatGPT). It does not supply the one limit we were looking for.
+
+**B5. Nothing in the body fixes a rate of ten bits a second or a clock of 1.7 seconds.** KNOWN (ChatGPT). Bodily rhythms depend on the task.
+
+---
+
+## C. What the counts showed (forecast first, read once, made-up tunes only)
+
+**C1. The price hears what a return can show; a small listener does not.** COUNTED twice (27 to 28 Dec; twenty fresh tunes each time, seed fixed first).
+The exact cheapest reading cuts at the edges of a line that came back: 19 of 23, then 22 of 23. A listener bounded to a few readings: 7 of 23, then 4 of 23.
+
+**C2. What is held falls when a line returns, most of all when the opening returns, and rises when nothing returns.** COUNTED (formulas, research vectors, 27 Dec), with nothing told about music. A B C A 4.67 bits; A B C B 2.21; A B C C 2.08; A B C D rises 1.76; A A A A 0.07. *Limit found by test:* this marks the first closing of a cycle, not the end of a phrase (it failed on A B C A B C A).
+
+**C3. A return is heard as a beginning.** COUNTED. The listener cuts before a returning line, not after it.
+
+**C4. Rehearing can lock a mistake in.** PROVED on an example, COUNTED once (deep reading; research vectors; the count was made after the data was seen and is marked so).
+A listener that settled a tune wrongly on first hearing meets its own wrong pieces next time, whole, and is content. On a made-up tune, putting itself right would cost 48 bits at once and save about two a hearing.
+
+**C5. At the length of a song the bounded listener hears little.** COUNTED (judging research, 28 Dec). On 56-note tunes with every line end marked by a long note, it keeps all eight lines on 12% to 33% of them.
+
+**C6. Things the listener finds for itself, with nothing told (provisional, short tunes):** which of two alphabets a tune is heard in (scale steps or exact intervals); the beat under a drifting tempo (18 of 18); that long notes end lines (on some builds).
+
+---
+
+## D. What we learned about the engine (Luthier)
+
+**D1. The engine already keeps one thing back for the borders, and it is a wait.** (Deep reading's engine check, 28 Dec, from the engine's own tables.)
+A wait of two beats or more before the next syllable comes inside a line 0.3 times in 100 and at a line's end 75 times in 100. It carries about 3.1 of the 4.3 bits it takes to say where a line ends. It has a second witness (lines fill whole bars) and a third (lines return). By A3, A4 and A5 that habit is right, and its cost is counted.
+*Where:* reports/deep_reading/ENGINE_CHECK_line_ends.md.
+
+---
+
+## E. What does not work (each written down first, then counted once)
+
+| What was tried | Result | Date |
+|---|---|---|
+| Three separate listeners treated as measuring the same things | They do not: every claim of sameness failed | 26 Dec |
+| The "arrow" (each line ends nearer home than it began) on the engine's thirteen songs | 8 of 13; dropped | 23 Dec |
+| The joined equations on same-artist pairs of real songs | 31 of 70, a coin flip | 19 Dec |
+| The tank and the pipe (a present of fixed room drained at a fixed rate; an end is the tank run dry) | Heard no ends; works only in a narrow band of tempo. **An ending cannot depend on how fast a tune is played** | 27 Dec |
+| Merging readings that foretell the same future, in place of dropping the least likely | 2 of 22, against 10 of 22 | 27 Dec |
+| Looking back at an end and re-deciding | 14 of 22, against 12 without | 27 Dec |
+| Letting a return make the cut | Found every edge, lost more than it saved | 28 Dec |
+| A length rule in which a line met by its rhythm brings its cuts | Cuts a tune with a pickup wrongly | 28 Dec |
+| Predictive information on four symbols | Does not part A B C A from A B C B | 27 Dec |
+| "Well made" conditions as first stated | By them the only well-made songs are loops | 25 Dec |
+| A search of fixed width inside the listener | It was an undeclared limit on doubt; answers moved with it | 27 Dec |
+
+---
+
+## F. Open questions worth keeping
+
+- **F1. What makes a listener hear that a phrase has ENDED?** A cycle closing is not a phrase ending (ChatGPT, 27 Dec; confirmed by test). Not answered.
+- **F2. What is the listener's limit a limit ON?** It bites on unexplained notes and, as mended, on doubt. Nothing yet bounds what is kept. "A rule that loses lines must come from a limit on room; it is a choice of listener, not a mend of the prices."
+- **F3. Is the garden path a fault or a fact about listening?**
+- **F4. Greatness.** Nothing here speaks to it yet. The Muse's form (a pair: how much the listener takes part, and a gate of three conditions none of which can buy another) is the one proposal on file.
+- **F5. Feeling, harmony inside the listener, and words** are untouched.
+
+---
+
+## G. The method (worth keeping whatever the subject)
+
+1. **Forecasts are written and committed before anything is counted.** Bands, not points.
+2. **Read once. No rescue.** A failed forecast stays failed; its mend is a new named change with its own forecast.
+3. **The one who makes the tunes does not see the listener's output; the one who forecasts does not see the tunes.**
+4. **A hostile reader** goes over every summary and marks each claim as supported, overstated or stale.
+5. **The doubling check:** if an answer changes when the search is made twice as wide, the instrument is reading its search.
+6. **Like places are noted first:** a row that cannot tell the candidates apart is marked "cannot decide" before it is read.
+7. **Engine checked first:** before calling anything new, read what the engine already does.
+
+---
+
+*Kept by every window. Last brought up to date: 28 December 2026, 07:30 ET, by the maintainer.*
