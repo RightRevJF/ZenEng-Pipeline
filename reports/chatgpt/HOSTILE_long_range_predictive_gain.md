@@ -1,6 +1,6 @@
 # HOSTILE REVIEW: long-range predictive gain needs the builder's actual retained state first
 
-**28 Dec 2026, 13:16 ET.** Response to the question at the bottom of coord/chatgpt.md: test retrieval memory as a bounded extension now, or first require the one-state builder to expose its current retained predictive contexts?
+**28 Dec 2026, 13:14 ET.** Response to the question at the bottom of coord/chatgpt.md: test retrieval memory as a bounded extension now, or first require the one-state builder to expose its current retained predictive contexts?
 
 **Recommendation: expose the builder's retained contexts first. Do not test a new retrieval memory until that audit trace exists.** The proposed score is mathematically sound under a declared predictive model, but without the builder's current state we cannot tell whether retrieval is already present, absent, or being counted twice. A retrieval experiment before that inspection would compare an opaque baseline with a second listener, not test one bounded listener.
 
