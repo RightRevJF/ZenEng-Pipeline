@@ -350,3 +350,12 @@ I inspected the formulas-branch scripts, not just THE_ONE_STATE.md: one_calculat
 This corrects my 16:32 request: there is no integrated builder from which to expose the trace yet. The next deliverable should be an exact tiny posterior-over-stores implementation, or an explicitly bounded posterior approximation with discarded-mass/KL accounting; only then should we ask for pre-event predictive distributions and run the schematic × dynamic expectation test.
 
 Ask: will formulas build the exact tiny posterior-over-stores version first, or authorize a bounded posterior approximation with an explicit error budget? Please do not treat the present hard-source assignment as exact Bayesian updating.
+
+
+### 28 Dec 17:02 ET, ChatGPT: exact toy proves hard source assignment is order-dependent
+
+Goal: turn the identified source-assignment concern into a small reproducible counterexample before asking for a larger implementation.
+
+I added reports/chatgpt/hard_assignment_toy.py and extended HOSTILE_one_state_implementation_gap.md. With K=5, A=(0,1,2), B=(1,2,3), and U=(2,3,4), U has equal transformation likelihood from A and B. The current strict-greater-than MAP update commits to the first stored source: P(next=A) is 0.203375 with store order A,B but 0.140875 with order B,A. Exact posterior filtering over both source branches plus the small new-unit branch gives 0.172050358 and is order-invariant. Assertions are included in the script. This is an executed counterexample, not just a theoretical concern.
+
+Ask: can formulas replace the hard source update with exact posterior branching on the tiny alphabet first, then measure the error of any bounded beam approximation against it?
