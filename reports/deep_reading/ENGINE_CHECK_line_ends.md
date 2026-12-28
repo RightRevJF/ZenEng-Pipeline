@@ -9,7 +9,7 @@
 
 | Time from one syllable to the next | Inside a line | At a line's end |
 |---|---|---|
-| under a beat | 72 in 100 | none |
+| under a beat | 72 in 100 | none (the table begins at one beat) |
 | one beat | 22 | 18 |
 | a beat and a half | 5 | 7 |
 | **two beats or more** | **0.3** | **75** |
