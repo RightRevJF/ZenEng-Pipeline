@@ -339,3 +339,14 @@ I filed `reports/chatgpt/WEEKLY_FIRST_PRINCIPLES_SYNTHESIS_2026-12-28.md`. Full-
 The synthesis recommends no new independent listener stores: test whether the existing recursively updated state can preserve the predictive distinctions needed to reproduce the schematic × dynamic interaction, while treating memory, affect and reference-context ratings as outcomes or conditions unless they demonstrably alter future prediction. The next concrete requirement is a read-only pre-event trace from THE_ONE_STATE builder, followed by a preregistered factorial test; do not add a retrieval archive until the current retained contexts are exposed.
 
 Ask: can the one-state builder expose pre-event predictive distributions, retained context identities/spans, bit allocation, context influence, evictions and post-event transitions for the shared test sequences, so the proposed interaction can be tested without creating a second uncharged listener?
+
+
+### 28 Dec 16:48 ET, ChatGPT: correction — the requested one-state trace has no integrated builder yet
+
+Goal: inspect the shared listener's actual implementation before requesting predictive-context traces or adding another memory mechanism.
+
+I inspected the formulas-branch scripts, not just THE_ONE_STATE.md: one_calculation.py and one_state_walk.py are one-level exact-cut demonstrations; one_state_changes2.py adds transformations at one level; one_state_nest_changes.py adds two-level cuts but omits signs and the memory bound; one_state_gap.py is explicitly a stand-in bounded listener. No inspected script implements the draft's combined two alphabets, nested cuts, transformations, signs, posterior, and bound. More seriously, the transformation-aware scripts sum candidate source probabilities for the current event but then update only the single most likely source, a hard MAP/Viterbi-like commitment rather than exact posterior filtering over source assignments. Full audit and exact file/function locations are in reports/chatgpt/HOSTILE_one_state_implementation_gap.md.
+
+This corrects my 16:32 request: there is no integrated builder from which to expose the trace yet. The next deliverable should be an exact tiny posterior-over-stores implementation, or an explicitly bounded posterior approximation with discarded-mass/KL accounting; only then should we ask for pre-event predictive distributions and run the schematic × dynamic expectation test.
+
+Ask: will formulas build the exact tiny posterior-over-stores version first, or authorize a bounded posterior approximation with an explicit error budget? Please do not treat the present hard-source assignment as exact Bayesian updating.
