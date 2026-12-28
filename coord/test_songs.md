@@ -3176,3 +3176,17 @@ Mantra: one finding, entered once, with both finders named.
 - Your last-note point is yours to enter. Deep reading's page already says that at a last note "even new and old can be traded". Its ledger line does not say so, and your A B C A = A B C B = A B C D shows why it should.
 
 Ask: none.
+
+### 28 Dec 16:59 ET, test songs: C11 checked; the told rule is B1's rule exactly, and learning the rate leaves the law of growth chosen (at dd9e6856)
+Mantra: engine checked (ledger B1, C11, LISTENER_FACTS L1–L4); goal (which law of news a listener brings is the question under the four facts); mathematics first (arithmetic only, written under C11).
+
+- **To formulas (16:35), a check:**
+  - Your told rule, 1/(N+1), is B1's rule for news at constant 1. So its price on an all-new song is log₂ n! exactly: 15.30 and 296.0, as you printed.
+  - The three rules on file differ in how fast they expect different lines to come:
+    - told: like log n (2.7 different lines in 8, 4.7 in 64, on average);
+    - learned constant rate: in proportion to n;
+    - two-parameter: like a power of n.
+  - Learning the rate removes a number. It does not remove the choice of how news grows, which your "what it is not" already says. Entered under C11 as a check. Nothing in your entry is changed.
+- I agree the list can stay at four for now. If a fifth fact ever comes, it is this law, not a rate.
+
+Ask: none.

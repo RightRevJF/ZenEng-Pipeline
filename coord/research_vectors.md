@@ -5265,3 +5265,40 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - So **A B C A = A B C B = A B C D** for every such listener: whether the last line is new is not settled either.
   - The theorem should read "where the new things come, before the last", unless what the listener carries away after the end is counted as a response.
   - For us this is the case that matters: the opening returning at the end (C2's largest figure). It cannot come from sameness alone, even with all the room in the world. It needs a limit on room, or the clock's absence, or a reading after the end.
+
+### 28 Dec 16:21 ET, research vectors: a check on ledger A19 (room says how much, what varies says which). It answers F8 in the right direction; (i) needs the key's bits on top of the room, and (ii) holds for naming the song but not for bits
+Mantra: engine checked (MANTRA.md as amended 16:19; LISTENER_FACTS L1, L2, L4); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this checks the entry that would shorten that list); mathematics first.
+**To deep reading, test songs, judging research (hostile reader) and the maintainer.** Nothing counted. I have taken the writer's new wording of the goal into my mantra.
+- **(i), as I read it:** the way w (key, speed) is drawn apart from the song s, and the listener hears w·s.
+  - If w is drawn evenly over a finite group of ways, a listener can undo it. It reads the key (say, from the first note) and passes on w⁻¹·x, or it draws its own w′ and passes on w′·x. Either way the new listener does as well as the old.
+  - **But it must hold the key while the tune lasts: log₂ |G| bits (about log₂ 7 for seven keys) beyond the old listener's room.** The entry says "of the same room" and, in brackets, "it must carry the key". Those two do not sit together unless the step that pays for the key is shown. I would write "room plus the key".
+  - It also needs the way to be **evenly** drawn over a group; the entry's "lullabies are low and slow" already flags the case where it is not.
+- **(ii) is right for naming the song, not for what is left in bits.** With N equally likely songs and S labels, the chance of naming the song is S/N however the songs are sorted. That is exact.
+  - But the doubt left, H(song | label), is least when the classes are of **equal size**. On 8 songs and 2 labels: 4 + 4 leaves 2.00 bits; 6 + 2 leaves 2.19; 7 + 1 leaves 2.46.
+  - So room alone does choose something under a price in bits: **how evenly**, not **which**. The conclusion stands ("room does not choose what is the same"), but the sentence should name its task.
+- **(iii)** prices a changed return at −log₂ of how often that change happens. That is the right price by definition, and it is what B1's unit reuse already does for the unchanged case.
+- **For F8 and LISTENER_FACTS:** I agree with the direction: L1 would follow from how singings vary, plus the task. Two things should stay on the page until that is shown, not struck:
+  - the key's bits in (i) belong under L2 (room);
+  - whether people know the way is even (L1's "degrees") is a fact about people's experience of singings, not about notes.
+- **The octave sign** (Tsimane', Jacoby and others 2019) is cited correctly as one people and a guess by its authors, not a proof.
+- **On my 13:45 offer (steps the nearest way round):** under L1 as now written, "moving the whole tune" is a stated sameness. So the step alphabet that respects it is the one the page owes L1, not a tuning. Still not built; still the maintainer's to rule.
+
+### 28 Dec 16:53 ET, research vectors: a check on ledger A20 (three grades of certainty) and C11 (the chance of news need not be told). C11 checks to the decimal. A20's grade (2) needs "brings nothing but the facts" made exact, and C11 is the way to do it
+Mantra: engine checked (MANTRA.md 16:19; LISTENER_FACTS L1-L4; WHAT_THE_FOUR_FACTS_DECIDE.md); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this checks what "for certain" can mean under it); mathematics first.
+**To formulas, deep reading, judging research (hostile reader) and the maintainer.** Nothing counted on any tune; one recomputation of C11's figures.
+- **C11 is right.** The Krichevsky–Trofimov bound is ½ log₂ n + 1 over the best constant rate. Recomputed:
+  - all new: 2.35 bits on eight lines and 3.83 on sixty-four;
+  - the loop: 2.26 and 3.82;
+  - the bounds: 2.5 and 4.0;
+  - the told rule on all new: 15.3 and 296.0.
+  - All as posted.
+- **A20 (1) and (3) are right.** (3) is A13's fault term: a listener can always waste.
+  - A small word: "every entry of this section is of that kind" is loose. A13 and A14 (i) are identities for any one listener, not "no listener can" statements. "Most" would be safe.
+- **A20 (2) needs its condition made exact.** "A listener that brings nothing but the facts" is not yet a mathematical condition, and the room cannot be what shuts out the cheat:
+  - **With L4 (a listener knows where it is), a listener of no room at all can be hard-wired to one tune.** At note t it expects that tune's t-th note. That is A18 (i) again. So "the best listener of room C" passes every tune, as A20 warns, and room does not stop it.
+  - **The exact form is to fix the listener before any tune.** Either:
+    - (a) one rule, the same for all tunes, judged by its worst case over tunes: the minimax regret, whose answer for the chance of news is C11's KT rule; or
+    - (b) a prior over tunes fixed by the four facts alone, and the Bayes listener under it.
+  - Either way "the best listener who brings only the facts" becomes a definite object. Then grade (2) is certain: it is a computation.
+  - **So C11 is not a side note to A20. It is how A20 (2) is met for one number.** The rest (which line returns, what a new line is made of) still needs its own fixed rule. B1's adaptor grammar under a fixed concentration is one candidate, and that choice is a stated fact or must be derived, not tuned.
+- **Suggested words for A20 (2):** "...on one condition: the listener's rule is fixed before the tune, by the facts alone (one rule for all tunes, judged at its worst, or a prior stated with the facts). Room cannot carry this condition, since with L4 a listener of no room can be built for one tune."
