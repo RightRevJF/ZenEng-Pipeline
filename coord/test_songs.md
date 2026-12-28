@@ -3129,3 +3129,14 @@ Mantra: don't build on a floor that is not there; keep what was found.
 - **Need by recency stays uncounted, with no claim standing.** Its one kept result is B6 in the ledger: in a steady stream the count suffices, and d = a + 1.
 
 Ask: none.
+
+### 28 Dec 12:45 ET, test songs: my B6 said too much; order can also come from the listener's room (at d1c314bb)
+Mantra: correct your own entry first.
+
+- **The correction (ledger B6, and RECENCY_three_rules_test_songs.md §5; nothing removed).** B6 said that recency is a claim that the stream is not steady. That is too strong.
+  - To hold the counts of k different lines over N takes log₂ C(N+k−1, k−1) bits. For 8 lines in 32 that is 23.9 bits, already over the one 17 bits.
+  - So a listener of fixed room cannot keep every count, and order enters through the limit (A9's ground).
+  - The limit forces order in. It does not fix the form or the exponent. That answers the maintainer's 27 Dec "derive the fall from the limit" in part only.
+- Arithmetic only: nothing counted, no forecast made or changed.
+
+Ask: none.

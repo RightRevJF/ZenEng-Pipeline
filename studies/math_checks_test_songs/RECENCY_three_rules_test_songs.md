@@ -51,3 +51,15 @@ Read: the ChatGPT reading window's IDEA_one_state_reuse_rule_is_crp (branch chat
 - **Row b** is the clean one, as deep reading said: only the mark finds the second section's return cheaper.
 - **Row c** is where the mark alone fails and the count is needed.
 - **Row a** parts all four. The wait counts different lines since (one), and need counts all lines since (five). The mark has learned from this tune that returns come at once.
+
+## 5. A correction to my own claim in §2 and in the ledger's B6 (28 Dec, after reading A9 and A11)
+I wrote that recency is a claim that the stream is not steady. That is too strong. **Order can enter by a second door: the listener's room.**
+- In a steady stream the forecast that is best given the whole past depends on the counts alone. That still stands, and A11's "h hearings to be known whole" is a count, which agrees with it.
+- But to use the counts, the listener has to hold them. To hold the counts of k different lines over N lines takes log₂ C(N+k−1, k−1) bits:
+  - 4 lines in 16: 9.9 bits;
+  - 8 in 32: 23.9 bits;
+  - 12 in 48: 38.0 bits;
+  - 20 in 100: 72.1 bits.
+  (Counted by arithmetic, nothing else.) Past about 8 different lines in 32, that is more than the one limit of 17 bits. So a listener of fixed room cannot keep every count. What it keeps then depends on which lines came when, and that is A9's ground: the room bounds the returns and how far back they reach.
+- **So recency comes either from the stream (it is not steady) or from the listener (it cannot keep every count).** Keeping the lines heard last is one way to give counts up, and it is not forced: the room shows that order must enter, not what form it takes. This is the maintainer's 27 Dec ask ("derive the fall from the limit") answered in part. Order is forced by the limit; the exponent is not.
+- Nothing is counted, and no forecast is made or changed.

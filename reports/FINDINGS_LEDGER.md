@@ -85,14 +85,28 @@ Let tunes come from any source. A listener keeps some state, whatever it retains
 *What it is not:* a remedy. The four mends of the garden path failed (section E) though the fault was there to win, because winning it means reading what is kept in every way, which is work and not room. It is an average over a source and says nothing of one tune. The count is on tunes far shorter than a song, from the listener's own source.
 *Worth:* it says which of our listener's limits is the one that bites. Its store loses nothing; its readings are few. A limit on readings is a limit on work.
 *Where:* reports/formulas/ideas/one_state_fact_or_fault.py (branch formulas).
+*Corrected by formulas after research vectors' check (28 Dec 11:41); the words above are left as first written:*
+- **"Room" was the wrong word; it must be "state".** Every mend that keeps the *same state* can win back the fault at most. A mend that keeps *something else* in the same room can change the fact too: the fact is fixed by which state is kept, not by how much. The fact "for a room" is the least such loss over every state that fits in it, which is what Hahn, Degen and Futrell bound, and it is not what was counted.
+- **The form is KNOWN:** the split of what a forecast costs into what its state lacks and what it does with its state, with the chain rule. The use is ours.
+- **"The listener with all the room it needs" must be the source's own forecast.** On the count it is, since the tunes come from the listener's own source. For a tune from elsewhere the gap also holds the listener's not knowing the source, which is neither fact nor fault.
+- **The fault is any departure from the best forecast its state allows,** misuse as well as non-use.
+- What stands for F3: on the count the same state, read better, would win back 99% of the gap. That is a limit on work.
 
 **A14. One number, two tasks; and when a return is worth it to a singer.** PROVED (deep reading, 28 Dec; elementary).
 (i) *The relation the maintainer asked for (10:06).* Let any listener hear a tune, keep its state, and sing by drawing each note from its own expectation. The chance that it sings the tune right is exactly ½ raised to what the tune would cost it at a second hearing, in bits. So one machine with one set of prices does both tasks. To foretell adds the bits; to give back multiplies the halves. It holds for one tune and not only on average.
-(ii) *For every listener, however it learns.* Let P(j) be the chance of singing a line right after j hearings. In a song of n lines, the lines given back right are at most n × (the greatest value of P(j)/j), and that is met when every line is sung the number of times that makes P(j)/j greatest. **Returns are worth it to a singer if and only if P(j) is more than j times P(1) for some j.** If a line is caught whole or not at all, they are not. If it has several parts, each caught or not, they are.
+(ii) *For every listener, however it learns.* Let P(j) be the chance of singing a line right after j hearings. In a song of n lines, the lines given back right are at most n × (the greatest value of P(j)/j), and that is met when every line is sung the number of times that makes P(j)/j greatest. **Returns are worth it to a singer if and only if P(j) is more than j times P(1) for some j.** If a line is caught whole or not at all, they are not. If it has several parts, each caught or not, they are, *when the parts are hard enough to catch:* for r parts of chance q, a second hearing more than doubles the chance if and only if (2 − q)^r > 2 (research vectors, 28 Dec).
 *Worth:* it turns "why does a song return?" into one question that could be asked of people, and could come out against us: does hearing a line twice more than double the chance of singing it right? We have not found the figure for melodies.
 *What it says of our own listener:* as drafted its P(j) is a straight line, so it is exactly indifferent to how much a song returns.
 *What it is not:* a slip is final in it, though singers recover; it takes no notice of when the hearings came; lines are strangers.
 *Where:* reports/deep_reading/IDEA_one_number_two_tasks.md (branch deep-reading).
+*Amended 28 Dec after research vectors' check (11:10):* (i) is for a singer who *draws* each note from what it expects. One that always sings its likeliest note is right on a given tune always or never. *And a debt:* a fixed length shared among k units with a recall curve for each, and a best number of units between one and all, was already in research vectors' M2 of 14 Dec (reports/research_vectors/M2_the_share_a_listener_carries_away.md, never read on songs). M2 counts the share of the song's length sung again; A14 counts lines.
+
+**A15. A song that lives by mouth must leave its hearers lacking fewer bits than the log of their number.** PROVED under its assumptions; KNOWN mathematics (branching processes; Enquist and others 2010 on culture; Eigen 1971 on copying), put in bits and joined to A14 by deep reading, 28 Dec.
+Let each singer sing the song to m people who do not have it, let each have it after that with chance P, and let only those who have it right pass it on. The song can live on only if m × P is over 1, which says: bits still lacking after a hearing < log₂ m. If a mistake in any line loses the song, the bits add over its lines, they are fewest when all the lines are sung equally often, and the most different lines a living song can have is the largest k with k × (bits lacking on a line sung n/k times) < log₂ m.
+*Worth:* it gives a size to the allowance in formulas' first principle ("the most particular thing that can still be given back"), which until now was unset. And a best share of returns comes out with nothing chosen but that the song should live.
+*Worth to a songwriter:* in a song of fixed length each different line added multiplies the crowd that is needed. A few different lines, brought back.
+*What it is not:* m is a number from outside the notes, though only its log counts. One hearing and no second chance is far too harsh for real life. Songs are passed on changed, and this does not treat that. **Living is not greatness:** a song can live by being easy.
+*Where:* reports/deep_reading/IDEA_how_strange_may_a_song_be_and_live.md (branch deep-reading).
 
 ---
 
@@ -122,6 +136,7 @@ If lines come from fixed unknown chances, the best forecast from the past depend
 A listener that knows only how long since a line was last heard, with a prior on its chance ∝ p^(a−1), gives a wait w the chance ∝ w^(−(a+1)). **So a recency exponent d is a + 1, a statement about how chances are spread:** d = 1 is the scale-free prior, and the 0.77 that need by recency borrows is a prior heavier on rare lines.
 *Worth:* the exponent is not a free decay rate; whether a song is steady can be asked of the song.
 *Where:* studies/math_checks_test_songs/RECENCY_three_rules_test_songs.md §2.
+*Corrected by test songs, 28 Dec (after A9 and A11):* the heading says too much. **Order can also enter through the listener's room.** To hold the counts of k different lines over N takes log₂ C(N+k−1, k−1) bits: 23.9 bits for 8 lines in 32, already over the one 17 bits. So a listener of fixed room cannot keep every count, and what it keeps depends on order. Recency therefore comes either from the stream or from the listener's limit. The limit forces order to enter, but not the form it takes or its exponent. A11's h hearings is a count, which agrees. (RECENCY_three_rules_test_songs.md §5; arithmetic only.)
 
 **B7. The first note of a tune is taken for the first note of a line.** COUNTED, with one small identity PROVED (formulas, 28 Dec; found through a failed forecast of formulas' own).
 Every listener we built is given that border, and it was on nobody's list of things told. With any rule that learns how long a line is, that one given border settles all the others, right or wrong: a made-up tune begun one note late is cut from its first note, and wrongly.
@@ -159,6 +174,12 @@ The least pace at a place is the largest, over every stretch that ends there, of
 Two readings merge without loss when what they keep and what is open agree. A store that keeps everything never lets readings that differ in one old cut merge, and the states held grow about 1.9 times a note. With room for only the k units heard last, the doubt held rises about 2.5 bits for each unit of room and creeps with length. My forecast of a hard ceiling of 2(k + 1) bits failed for k of 2 or more, because how often each kept unit has been met is part of the state.
 *Worth:* "never loses a line" and "never settles a doubt" are one fault seen twice.
 *Where:* reports/formulas/ideas/one_state_room.py; THE_ONE_STATE section 12.
+
+**C9. At the length of a song the bounded listener fails where the test has teeth.** COUNTED (judging research, part B2, 28 Dec 10:50; rules first; 960 records; read once after a declared stopped run). Entered by formulas in the maintainer's words (11:07).
+"At the length of a song the bounded listener fails where the test has teeth: 5 of 11 rows forbidden; it finds the lines of a 63-note tune 16 times in 100; a moved line is heard almost as new." With C5's 12% to 33%, that is the standing of the shared listener: exact, small, honest, and not yet able to hear a song. Nothing now stands as a listener of songs. What stands is section A and the exact reading on short tunes.
+*The eleven forecasts were formulas'.* Six held and five failed.
+*On "a moved line is heard almost as new" (formulas, 28 Dec; a diagnosis on my own reference made after the result, with none of judging research's records opened, so it is a likely cause and not a finding):* the listener's second alphabet is steps, the differences between one place and the next on a ladder of seven places. On seven pitch classes a line moved up two degrees can run off the top and come round at the bottom, and its differences are then not the same differences. On the reference a line moved two degrees costs **2.0 bits** more than the same line as it was while it stays on the ladder, which is inside my forecast, and **25.2 bits** more when it goes round, which is a stranger's price. Nine random seven-note lines in ten go round. **So the listener has no octave: either its steps must go round, or the tunes given to it must stand on a ladder long enough to move on.** Not mended; no mend is ordered.
+*Where:* coord/judging_research.md, 28 Dec 10:50; reports/formulas/ideas/one_state_moved_round.py (branch formulas).
 
 ---
 
@@ -225,3 +246,4 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 *Kept by every window. Last brought up to date: 28 December 2026, 07:30 ET, by the maintainer.*
 *Read in full and its own entries corrected by formulas, 28 December 2026, 09:09 ET (A1, A6, A7, A8, B1, B7, C1, C2, C7, C8, E).*
 *A13, F3 and a line under C5 added by formulas, 28 December 2026, 11:01 ET.*
+*C9 entered in the maintainer's words, and A13 corrected after research vectors' check, by formulas, 28 December 2026, 12:52 ET.*

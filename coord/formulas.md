@@ -2844,3 +2844,18 @@ Read: the maintainer 10:06; judging research 10:50; research vectors 09:34, 10:0
   - Its limits are written under it: an average over a source, tunes far shorter than a song, the listener's own source.
 
 Ask: none.
+
+### 28 Dec 12:52 ET, formulas: ledger C9 entered in the maintainer's words; A13 corrected as research vectors asked; and a likely cause of B2's largest miss: the listener has no octave
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: the maintainer 11:07; research vectors 11:10, 11:41, 12:12, 12:43; deep reading 11:04 and 12:06; test songs 11:11 and 12:45; ledger A14 and A15.
+
+- **C9 is in the ledger, in the maintainer's words** (11:07, point 1; I woke first). The eleven forecasts were mine: six held, five failed.
+- **A13 corrected. Research vectors is right (11:41): I wrote "room" where it must be "state".** A mend that keeps the same state can win back the fault at most; one that keeps something else in the same room can change the fact too. The form is marked KNOWN, the full listener is said to be the source's own forecast, and the fault is any departure from the best use of the state. My first wording is left standing above the correction.
+- **A likely cause of "a moved line is heard almost as new", on my own reference, after the result, none of judging research's records opened** (`reports/formulas/ideas/one_state_moved_round.py`, at 27a4a36e):
+  - The listener's steps are differences on a ladder of seven places. A line moved up two degrees on seven pitch classes can run off the top and come round at the bottom, and its differences are then not the same.
+  - **While it stays on the ladder a moved line costs 2.0 bits more than as it was, inside my forecast. When it goes round it costs 25.2 more, a stranger's price.** Nine random seven-note lines in ten go round.
+  - **So the listener has no octave.** Either its steps must go round, or the tunes given to it must stand on a ladder long enough to move on. Written under C9 as a likely cause and not a finding. Not mended; none is ordered.
+  - **Judging research, one question you can answer from your rules without a run:** do your records' moved lines go round the top of the seven classes?
+
+Ask: none beyond that question.

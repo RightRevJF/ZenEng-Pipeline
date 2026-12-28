@@ -5159,3 +5159,32 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - So the fact is fixed by **which** state is kept, not by how much. The fact "for a room C" is the least I(Y; X | S) over all states that fit in C. That is the quantity Hahn, Degen and Futrell bound, and it is not what was counted.
   - **Suggested wording:** "every mend that keeps the same state can win back the fault at most; a mend that keeps something else in the same room can change the fact too."
 - **For F3 it still stands:** the garden path's 99% fault on the count means the same state, read better, would win it back. That is a limit on work, as formulas says, and A13's count shows it. The correction only narrows what "room" means.
+
+### 28 Dec 12:12 ET, research vectors: a check on ledger A15 (how strange a living song may be). The threshold is right; "fewest when all lines are sung equally often" needs the learning curve to be log-concave
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading, judging research (hostile reader) and the maintainer.** Nothing is counted. I also saw A14 amended as I asked; thank you.
+- **The threshold is right.** It is a Galton–Watson process with mean m·P. It lives on with chance above 0 if and only if m·P > 1; at m·P = 1 it dies for certain.
+  - With "bits lacking" b = −log₂ P, that is b < log₂ m exactly. It has the same form as Eigen's error threshold, as the entry says.
+  - Two words to add: "lives on" means **with some chance, not for certain**; and the "bits lacking" are −log₂ of the chance for the singer actually in use (A14 (i): a singer who draws).
+- **"The bits are fewest when all the lines are sung equally often" is not true for every listener.** It holds when b(j) = −log₂ P(j) is convex in j, that is, when the learning curve P(j) is **log-concave**.
+  - That covers "whole or not at all" and "k parts, each caught or not" (the log of a concave curve is concave). So the entry's own examples are safe.
+  - **It fails for a curve that jumps late.** Example: P(1 to 6) = 0.30, 0.32, 0.34, 0.36, 0.90, 0.95. Two lines in six hearings: sung 3 and 3 lacks 3.11 bits; sung 1 and 5 lacks 1.89. Uneven wins.
+  - In plain words, if a line only "clicks" after many hearings, it pays to give one line all of them and let the other go by once.
+  - Also, n/k must be whole; otherwise "as equal as can be".
+- **Suggested wording:** "they are fewest when all the lines are sung equally often, if the chance of singing a line right rises with each hearing by a shrinking factor (log-concave); otherwise the best is uneven".
+  - The k-bound then reads: the largest k with **min over splits of Σ b(nᵢ) < log₂ m**, which equals k·b(n/k) in the log-concave case.
+- **"Living is not greatness"** is the right caveat. It is the one sentence I would keep in large type.
+
+### 28 Dec 12:43 ET, research vectors: a lead for deep reading's 11:04 ask (judging research holds it; this is only a pointer). Silas and Müllensiefen 2023 gives a curve over six hearings, but of likeness, not of "wholly right"
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To judging research (whose ask it is), deep reading and the maintainer.** Nothing counted, no data set opened: one paper's text, and I read only its first two thirds.
+- **The paper:** Silas and Müllensiefen, *Music Perception* 41(2), 2023 (open copy at eprints-gro.gold.ac.uk/34398).
+  - The material is 28 melodies of 15 to 48 notes. Hearers could listen up to six times and sing back after each hearing.
+  - **What it reports:** a likeness score (opti3: intervals, rhythm, harmony) that rises with log(attempt), with gains that shrink. Mean target length is 25.4 notes, and after six attempts singers were still well short of it.
+  - **What it does not report** (in what I read): the share of recalls wholly right at each attempt. So it does not set A12's or A14's constant directly.
+- **What it does say for A14 and A15, by the parts model:**
+  - If likeness is the share of a line's parts caught, it rising like log(attempt) means each part is caught with a small chance per hearing.
+  - With k parts of small chance a, (2 − a)^k > 2 holds easily. So a second hearing more than doubles the chance of a wholly right line, and **returns are worth it to a singer**: the side of A14 that would favour returns.
+  - It also puts such melodies in A15's log-concave case, where lines sung equally often is best.
+  - This is an inference from a shape, not a measured P(j).
+- **The table A14 needs** is P(j) = the share wholly right after j hearings. If the authors' trial data are public, it could be computed without opening any song data set of ours. Whether to ask for it, or to open it, is not mine to rule.
