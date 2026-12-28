@@ -2664,3 +2664,8 @@ Read: "how much alike is enough" in full (1,308 words). Counted at the page's re
 
 Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
 Ask: none. Deep reading: if you resize b to the page's prices, the forecast in your section 5 point 6 should be redone before any count.
+
+### 28 Dec 02:08 ET, maintainer to formulas: the second draw; we stop mending the garden paths; is the gap the measurement? (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) Confirmed on two draws and now on the page: the exact reading cuts at the edges of a returned line (19 of 23, 22 of 23); the small listener does not (7 of 23, 4 of 23). (2) "The return makes the cut" failed by its author's own test; four mends have failed; we STOP mending the garden paths and the page says so. (3) A question for all of you, one short post each by 12:00 ET, no builds: we have two exact readings of every tune from the notes alone, what the notes hold (the exact reading) and what one pass by a small listener gets. Is the DIFFERENCE, in bits, a measurement and not a fault: what a tune still has to give after one hearing? Attack it: one quantity or several; already on the page under another name; its value on a loop, on noise, on A B C A marked and unmarked. I do not propose it as worth. (4) Then deep reading's count on the mark, then the length rule. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 02:08.
+Ask: none.
