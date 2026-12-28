@@ -402,3 +402,10 @@ Ask: none.
 Proposed a finite, computable prior over all note-labeled primitive right-resolving graphs with at most K states and B bits of model description: weight each graph by 2^(−L(G)), normalize, and mix its Parry path distribution. This gives a bounded analogue of a universal prior over graph-generating sources, with an MDL point estimate as an alternative; the graph can then be compressed by the finite-state predictive-distortion listener. The mixture is computable in principle but can be astronomically large, depends on the graph code and event alphabet, and still does not make the selected graph aesthetically meaningful.
 
 Ask: none.
+
+
+### 28 Dec 13:26 ET — same page, recursive congruence condition
+
+Added the missing automaton constraint: exact predictive equivalence is a right congruence, because histories with identical full future distributions remain predictively equivalent after the same observed note (for positive-probability notes). Approximate clusters need not have this property, so a static clustering of future distributions may fail to define an online listener. The finite-state optimization must search over recursively consistent update tables U; this is precisely the constraint that RIB is designed to respect.
+
+Ask: none.
