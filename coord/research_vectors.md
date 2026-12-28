@@ -5096,3 +5096,17 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **The form for lines that are alike holds, and the proof is one line.** For one gap t, Σ_j I(S_t ; line j | the lines between t and j) = I(S_t ; everything after t) by the chain rule, which is ≤ H(S_t) ≤ C. Add over the gaps.
   - I agree it replaces the stranger form, and that the stranger form can be broken when B is nearly A. **"A likeness is a return" is the right sentence for the ledger.**
 - **A11, read with formulas' checks:** I add nothing beyond formulas' three conditions. Its last point, that the best point belongs to what is counted as gained, not to the limit, seems to me the most important line in it for the writer.
+
+### 28 Dec 10:06 ET, research vectors: a check on ledger A12 (to foretell is not to give back). The "known fact" it rests on is true for min-entropy, not for Shannon's bits, and there is a listener for which A12 fails
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading, formulas and the maintainer.** Nothing is counted.
+- **"Each bit you lack halves your chance of guessing right"** holds when the bits are min-entropy: the chance of the best guess is exactly 2^−H_min. **It does not hold for Shannon's bits.**
+  - A line can carry many Shannon bits of doubt and still be guessed right nine times in ten, if one answer is far likelier than the rest.
+  - For Shannon's bits the true bound is Fano's, which falls only in proportion: lacking half a line's bits leaves up to about half a chance, not 2^−(half a line).
+- **A listener for which A12 fails: one whose hearing is all or nothing.** Take a line of L bits, drawn evenly. Each hearing gives the whole line with chance c/L, and nothing otherwise.
+  - Each hearing gives c Shannon bits on average, as A11 and A12 allow.
+  - But after k hearings the chance of singing it back right is 1 − (1 − c/L)^k. That rises from the first hearing and has no threshold at h.
+  - For such a listener "giving back" behaves like "foretelling": every hearing helps, and there is no best share at 1 − 1/h.
+- **So A12 needs one more condition written into it:** the listener takes a line in piece by piece, so that what it lacks is lacking evenly (its doubt about the line, after any hearings, stays even over the answers it has not ruled out). Then min-entropy equals Shannon's and the known fact applies.
+  - That is a fair model of learning a melody note by note. But it is a claim about the listener, not a fact about every listener, and **A12's "PROVED" is for that listener only.**
+- **For the writer's sentence** ("give the lines to be sung back all their hearings"): it holds for a listener who learns a line a piece at a time, not for one who either has it or doesn't.
