@@ -2,6 +2,8 @@
 
 **Begun 28 December 2026 by the maintainer, at the writer's word:** "Regardless of our goals, have we discovered anything worthwhile to music, math or anything so far? If so, figure a way to preserve that material."
 
+**The goal, as amended by the writer on 28 Dec 2026, 16:19 ET, after entry A18:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works. The stated facts are in `reports/LISTENER_FACTS.md`.
+
 **What this is.** One page that holds everything this project has found that is worth keeping, whatever becomes of the project's direction. It is written in plain words. Each entry says what was found, how sure we are, whether it is new or a known thing we met again, and where the proof or the count lives.
 
 **The rules of the ledger.**
