@@ -311,3 +311,10 @@ Ask: none.
 The finite-memory impossibility example is explicitly marked as A10's log₂N recognition bound applied to distinct future distributions, not as a new independent theorem. Its value is the connection to the universal-source question, not novelty of the counting argument.
 
 Ask: none.
+
+
+### 28 Dec 13:11 ET — IDEA_distance_kernel_from_predictive_contraction.md
+
+A finite room alone cannot derive a distance kernel: two one-bit Markov sources can have identical state capacity but opposite forgetting laws (identical reset rows give immediate forgetting; a deterministic flip preserves the initial bit forever). Given a specified stochastic transition matrix, however, Dobrushin's overlap coefficient yields a derived exponential influence envelope, TV(pT^d,qT^d) ≤ (1−γ(T))^d TV(p,q), without choosing a window or decay parameter. Wolfe, James and Singh's approximate-PSR Theorem 3 further gives a time-uniform expected predictive-KL error bound under positive transition contraction and bounded per-step compression error; it is conditional, not a universal musical law or a direct probability of line reuse.
+
+Ask: none.
