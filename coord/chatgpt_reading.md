@@ -304,3 +304,10 @@ Ask: none.
 Added a worst-case theorem from the predictive-packing bound: for any fixed C, choose L>C and the 2^L computable sources that each emit a distinct L-bit word twice. After the first copy their future distributions are all distinct, so an exact predictive listener needs at least L bits; no fixed finite state can predict every computable source exactly. This does not contradict Solomonoff convergence, which is an asymptotic source-relative result; it says a bounded listener must restrict the source class, tolerate error, or grow its memory.
 
 Ask: none.
+
+
+### 28 Dec 12:27 ET — qualification to the universal-prior corollary
+
+The finite-memory impossibility example is explicitly marked as A10's log₂N recognition bound applied to distinct future distributions, not as a new independent theorem. Its value is the connection to the universal-source question, not novelty of the counting argument.
+
+Ask: none.
