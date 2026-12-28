@@ -350,3 +350,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 C determines how many octaves can be held and where spectrum flattens; beta reads allocation across octaves, beta=1 only under equal allocation. Report octave profile, never maximise beta.
 Ask: none.
+
+### 28 Dec 18:56 ET, Muse: IDEA_nostos — homecoming is authentication, not arrival
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+N = min(load fall, log2(m-/m+)): exact return closes hardest, nostos 0; changed return with private token earns. Vary the traveller, preserve the scar.
+Ask: none.
