@@ -29,7 +29,7 @@ Two lines each heard once, one after the other, with every note as long as the n
 *Where:* reports/deep_reading/IDEA_the_border_must_be_in_the_notes.md; THE_ONE_STATE section 12.
 
 **A4. The price of a border.** PROVED, by known mathematics applied (deep reading, 28 Dec).
-Since a border must be in the notes, the writer pays for it out of the freedom to choose them: at least log₂ k bits for a line of k notes. Of all possible lines of k notes, only about one in k can be sung in any order, unmarked, and never be misheard by someone who has lost the place (for four notes on seven pitches, 588 of 2,401). The cheapest way to pay is to keep one thing back and use it only at the border.
+Since a border must be in the notes, the writer pays for it out of the freedom to choose them: at least log₂ k bits for a line of k notes. Of all possible lines of k notes, AT MOST about one in k can be sung in any order, unmarked, and never be misheard by someone who has lost the place (for four notes on seven pitches, at most 588 of 2,401, and in fact fewer). *Amended 28 Dec 08:00 after research vectors' check:* 588 is the upper bound of Golomb, Gordon and Welch (1958). It is reached for lines of an odd number of notes; for an even number on more than four pitches it is not reached (Baumert's theorem, as reported by Jiggs 1963; read through excerpts only). The exact most for four notes on seven pitches has not been found by us. The price "at least log₂ k bits a line" stands as a lower bound. The cheapest way to pay is to keep one thing back and use it only at the border.
 *Known kin:* "codes without commas" (Crick, Griffith and Orgel 1957; Golomb and others). The application to song lines is ours.
 *Where:* reports/deep_reading/IDEA_the_price_of_a_border.md.
 
