@@ -1,0 +1,7 @@
+border tunes       | the pair without the law: true borders 60/60 = 100%; other gaps 8/240 = 3%
+border tunes       | the pair WITH the law   : true borders 60/60 = 100%; other gaps 4/240 = 2%
+first note removed | the pair without the law: true borders 15/60 = 25%; other gaps 85/220 = 39%
+first note removed | the pair WITH the law   : true borders 9/60 = 15%; other gaps 98/220 = 45%
+
+FORECAST begun late, with the law, at least 70% of true borders: 15%: FAILS
+FORECAST on the tunes as they stand, no more than 15 points lost: +0 points lost: HOLDS

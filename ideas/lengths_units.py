@@ -67,7 +67,7 @@ def chance(units, rule):
         else: store[key] = store.get(key, 0) + 1
         N += 1
         if PITCH_SIGN:
-            for i, x in enumerate(up): f = (i == 0 and first_begun); tab[f][x] += 1; tot_t[f] += 1
+            for i, x in enumerate(up): f = (i == 0); tab[f][x] += 1; tot_t[f] += 1
     return p
 def bits(units, rule): return -math.log2(chance(units, rule))
 if __name__ == "__main__":
