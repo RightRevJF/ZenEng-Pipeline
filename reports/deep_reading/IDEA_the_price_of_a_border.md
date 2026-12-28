@@ -13,7 +13,7 @@ Search excerpts and first pages, but the main proof is two lines and is below.
 A line of k notes has k places where its border might be heard to fall, and to say which is the right one takes log₂ k bits. **Since a border must be in the notes, the maker has to pay for it out of the freedom to choose them: at least log₂ k bits a line, however it is done.** The cheapest ways all come to the same thing: keep one thing back, and use it only at the border.
 
 ## 3. The formula
-Lines of k notes on K pitches, sung with no marks, never to be misheard by someone who knows which lines there are:
+Lines of k notes on K pitches, sung with no marks, never to be misheard by someone who knows which lines there are but has lost the place:
 
     number of lines that can be used   ≤   ( 1/k ) · Σ over divisors d of k  μ(d) · K^(k/d)   ≈   K^k / k
     freedom given up                   ≥   log₂ k  bits a line
@@ -55,6 +55,7 @@ All notes of one length, nothing returns. **Someone told nothing but "some pitch
 6. **What it forbids:** a set of lines larger than K^k / k that can be sung in any order with no mark and never be misheard.
 
 **Weak points:**
+- **A listener who never loses the place from the first note, and knows that lines are of one length, needs none of this.** That is the first way in the table.
 - **The count is for a listener who knows the lines.** Someone hearing the song for the first time must learn what is being kept, and that takes a few lines.
 - **It supposes lines of one length.** With lengths that vary the sum is different, and I have not worked it.
 - **A real tune is not free notes.** Much of the choice is spent already on key and on small steps, so two bits may be a larger share than it looks.
