@@ -1,0 +1,7 @@
+4 lines, K = 4: log2 of the sum = 1.781
+4 lines, K = 8: log2 of the sum = 1.787
+4 lines, K = 16: log2 of the sum = 1.787
+4 lines, K = 32: log2 of the sum = 1.787
+8 lines, K = 4: log2 of the sum = 2.801
+8 lines, K = 8: log2 of the sum = 2.854
+8 lines, K = 16: log2 of the sum = 2.867
