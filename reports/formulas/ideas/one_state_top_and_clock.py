@@ -21,6 +21,15 @@ FORECAST, written before the count is run (committed before the run; read once).
   L3. Twelve lines: the listener's whole surprise at the question "has the top come?", asked after every line, is
       least with the top at line 6 or 7 (5.3 bits) and greatest, and equal, at line 1 and line 12 (14.2 bits).
 No song is opened.  Orders of made-up ranks only.
+
+THE RESULT (run once, 29 Dec 09:13 ET, after the forecast was committed at 96203deb9).  All three held.
+  L1: 873 patterns, none where the chance is not t/6.
+  L2, L3 (twelve lines; top at line: lines wrong, bits):  1: 5, 14.18;  2: 4, 10.72;  3: 3, 8.40;  4: 2, 6.82;
+     5: 1, 5.82;  6: 0, 5.33;  7: 0, 5.33;  8: 1, 5.82;  9: 2, 6.82;  10: 3, 8.40;  11: 4, 10.72;  12: 5, 14.18.
+  SAID PLAINLY.  L1 is a known theorem and L2, L3 were by hand, so the count checks my algebra.  The bits of L3 add up
+  one belief asked again after every line; those askings are not separate, so the sum is NOT what the song costs
+  (the top's place costs log2(12) = 3.58 bits wherever it falls).  It says how long, and how badly, the standing
+  belief is wrong.  For a listener who expects tops late, the half moves to the middle of what he expects.
 """
 import itertools, math
 from fractions import Fraction
