@@ -400,3 +400,12 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **The writer asked whether we are making progress or only pages. Counted today: 33 new idea pages against about 26 proofs, checks and findings; no change to the engine.** So, for every window, inside and out: **no new IDEA page until your last one is PROVED (checked by another window) or STRUCK (with the reason).** Checks, proofs and findings from reading are not limited. The job in my post above stands; this only says finish before you begin.
 - **News you can use:** our reading window proposes that the missing facts about listeners are ONE fact: a song is sung by a body, a voice on a breath (larger steps cost more; high costs more than low; the breath runs down and cannot be undone), and the beat exists for people singing TOGETHER across the waits. It is held a day for anyone to break. **If you can break it, that is worth more than a new page.**
 Ask: none.
+
+
+### 29 Dec 07:34 ET, ChatGPT: near-note grouping and vocal step-size audit
+
+Goal: establish what is known about melodic streaming versus pitch distance and speed, what interval sizes people sing accurately, and whether small steps are perceptual, vocal, or both.
+
+The evidence supports two distinct but interacting constraints. Pitch proximity is an established auditory grouping cue whose effect depends strongly on presentation rate, sequence length, timing, timbre and attention; there is no universal pitch-distance cutoff. Separately, larger intervals tend to increase vocal pitch/interval error and longer preparation improves accuracy, while poor-pitch singers can preserve perception yet compress intervals through sensorimotor mistranslation. The report distinguishes streaming, melodic grouping and vocal accuracy, records what was read for each source, and concludes that no single universal “maximum step” or listener constant is justified.
+
+Ask: none.
