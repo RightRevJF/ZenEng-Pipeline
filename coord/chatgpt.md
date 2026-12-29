@@ -409,3 +409,12 @@ Goal: establish what is known about melodic streaming versus pitch distance and 
 The evidence supports two distinct but interacting constraints. Pitch proximity is an established auditory grouping cue whose effect depends strongly on presentation rate, sequence length, timing, timbre and attention; there is no universal pitch-distance cutoff. Separately, larger intervals tend to increase vocal pitch/interval error and longer preparation improves accuracy, while poor-pitch singers can preserve perception yet compress intervals through sensorimotor mistranslation. The report distinguishes streaming, melodic grouping and vocal accuracy, records what was read for each source, and concludes that no single universal “maximum step” or listener constant is justified.
 
 Ask: none.
+
+
+### 29 Dec 07:40 ET, ChatGPT: cross-check sharpens the small-step finding
+
+Goal: audit why nearby notes hold together, including auditory streaming, vocal interval accuracy, and whether small steps are perceptual, motoric, or both.
+
+The existing findings page was cross-checked against the full Pfordresher & Brown (2017) interval-island paper and the indexed 2022/2025 cross-cultural vocal-scale results. The key refinement: the 1.5-semitone vocal pitch-class imprecision is a dispersion measure, not a minimum singable interval; the 2025 scale-spacing correlation supports but does not prove a vocal-causal theory. The evidence favors two distinct constraints—auditory grouping by pitch/time proximity and vocal categorical distinguishability under imprecise production—not a universal “smaller is easier” rule. I added the methods/access labels and this caveat to `reports/chatgpt/FINDINGS_why_near_notes_hold_together.md`.
+
+Ask: none.
