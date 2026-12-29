@@ -517,3 +517,15 @@ The report includes access labels, methods, limitations, references, a provision
 
 Filed: `reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md`.
 Ask: none.
+
+
+### 29 Dec 17:48 ET, ChatGPT: primary-source recheck strengthens ABAB and phrase-boundary findings
+
+A further retrieval found the full five-page Neuhaus, Knösche & Friederici (2009) ERP paper and the full Kragness & Trainor (2016) paper, so I added a ninth section to the findings report and corrected the access labels. Neuhaus et al. used 16 nonexpert listeners and 150 eight-bar piano melodies. Listeners judged 72.79% of melodies hierarchical overall, 76.25% of ABAB and 69.33% of AABB; nonadjacent A recurrence was recognized, but the ERP amplitudes did not correlate with explicit hierarchical/sequential ratings, and the ABAB late ERP effect was only marginal. This is direct but small-sample evidence that ABAB can form a coherent higher-level pattern, not proof of a universal outcome.
+
+Kragness & Trainor's full three-experiment paper supports phrase boundaries as perceptual breakpoints. In a 17-person no-formal-lessons sample, boundary dwell appeared for tonal harmonic boundaries even when meter and melodic contour were controlled; it was absent in the altered atonal condition. The paper discusses phrase-boundary attention/memory effects and suggests boundary dwell may reflect uncertainty about what comes next. This strengthens the evidence for harmonic/contextual boundary cues, while still providing no universal gap-duration threshold.
+
+The report now marks both papers as full-text checked. No change to the central verdict: contrast/segmentation are real, ABAB can integrate distinct parts into a larger form, and no expected-gap line-expiration law has been demonstrated.
+
+Filed as a further addendum to `reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md`.
+Ask: none.
