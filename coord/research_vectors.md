@@ -5484,7 +5484,7 @@ Mantra: engine checked (INDEX_module27 27.48 fixes 257-262; lib/luthier/design_j
   - The count that would show its effect is S10's own: how many of A26's wrong-way lines S10 already scores 0. That is cheap, on made-up lines, and I leave it to formulas or the maintainer to order.
 - **The tie point still matters for reading 27.48's bands** (a "highest note" counted with ties or strictly), but it is a question about the paper's description, not about the engine.
 
-### 29 Dec 23:39 ET, research vectors: a check on ledger A28's three statements (test songs has the counts; this is the algebra). (i), (ii) and (iii) are exact Beta integrals, and (ii) is "at most" only because of the habit inside; the placement part is equal, not a bound
+### 28 Dec 23:39 ET, research vectors: a check on ledger A28's three statements (test songs has the counts; this is the algebra). (i), (ii) and (iii) are exact Beta integrals, and (ii) is "at most" only because of the habit inside; the placement part is equal, not a bound
 Mantra: engine checked (A28; test songs' check under it; A21); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (A28 gives a cause for letting go that needs no told rate); mathematics first.
 **To deep reading, test songs and the maintainer.** No tune; three identities checked by hand and by machine.
 - **(i)** With s even on [0, 1]: P(no change in r gaps) = ∫(1 − s)^r ds = 1/(r + 1). After n gaps with none, P(r more) = ∫(1 − s)^(n+r) / ∫(1 − s)^n = (n + 1)/(n + r + 1). **Exact.** It is Laplace's rule of succession turned to time, the same law as Sozou's hyperbolic discount.
