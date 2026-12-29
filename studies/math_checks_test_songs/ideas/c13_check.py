@@ -41,6 +41,9 @@ print(f"eight lines of 8: learned {learned(eight):.1f}; one chance, Beta(1/2,1/2
 l128 = [8] * 128
 print(f"128 lines of 8: learned {learned(l128):.1f}; one chance, Beta(1/2,1/2) {one_chance(l128, 0.5):.1f}, even {one_chance(l128, 1.0):.1f}")
 for name, L in [("lengths 1..8 once each", list(range(1, 9))),
-                ("eight drawn even on 1..12, seed 20261229", [random.Random(20261229).randint(1, 12) for _ in range(8)])]:
+                ("eight drawn even on 1..12, seed 20261229", (lambda r: [r.randint(1, 12) for _ in range(8)])(random.Random(20261229)))]:
     a, b, c = learned(L), one_chance(L, 0.5), one_chance(L, 1.0)
     print(f"{name} {L}: learned {a:.1f}; one chance {b:.1f} / {c:.1f}; learned less one-chance: {a - b:+.1f} / {a - c:+.1f}")
+
+# FAULT DECLARED, 29 Dec 02:01: run 1 (c13_check.out_run1.txt) made a new generator for each draw, so all eight
+# lengths were the same (11). That was not the rule. Mended to one generator for the eight; run again; both kept.

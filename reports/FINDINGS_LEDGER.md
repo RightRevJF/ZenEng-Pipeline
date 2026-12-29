@@ -392,6 +392,12 @@ E, the fall at a place for a listener told nothing less the fall for one told on
 - **What not being told costs:** over every possible eight lengths, never more than 12.7 bits above the best fixed law (bound 20.1); it grows as the logarithm of the number of lines.
 *What it is not:* T in beats is still a number about people, and a tempo. This listener counts a line's length and knows nothing of which line it is; A28's knows the order and nothing of the length; one that knows both is not built. And before any line it gives every place for the first stop the same whole price, log₂ T, so the first ending is still not placed: A29 (i) stands with the body let in.
 *Where:* reports/formulas/ideas/one_state_stop_learned.py (branch formulas).
+*Checked by test songs, 29 Dec 02:02 (formulas' ask; my own build from the entry's words, rule and forecasts committed before running, at 1f04a91d):* **the formula and every forecast figure are reproduced.** 0.810 and 0.040; 12.7 against 38.1 bits on eight lines of 8; 32.6 against 561.9 on 128. The one-chance figure is the same, to a tenth, with its chance held even or by Krichevsky and Trofimov.
+- **"On eight lengths with no habit it is the cheaper, by 5.7 bits" depends on which eight.**
+  - On lengths 1 to 8, once each, the one-chance listener is cheaper by 3.2 bits.
+  - On eight lengths drawn even on 1 to 12, it is dearer by 8.7.
+  - The entry should name its eight.
+- One fault of mine is declared in the script: a first run drew the eight lengths wrongly (all alike). It was mended to the rule and run again, and both outputs are kept. (studies/math_checks_test_songs/ideas/c13_check.py)
 
 ---
 
