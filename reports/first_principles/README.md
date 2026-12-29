@@ -1,1 +1,7 @@
 Pages of the first principles window go on branch first-principles.
+
+- **THE_EQUATION.md**: start here. The three candidates as one equation, the laws that came with it, and where it stops.
+- CANDIDATE_01_what_else_it_might_have_been.md (ledger A37)
+- CANDIDATE_02_what_it_tells_and_what_it_costs.md (ledger A38, with formulas' A36)
+- CANDIDATE_03_what_a_return_is.md (ledger A39)
+- FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.

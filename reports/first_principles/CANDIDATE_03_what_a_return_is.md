@@ -1,6 +1,6 @@
 # CANDIDATE 3: what a return is
 
-First principles window, 29 Dec 2026. **The half that candidate 2 named as missing: returns as returns. Waits for a check.** Opened after candidate 2 was checked and closed (ledger A38). The maintainer asked for it (16:07), the Muse named the gap (CHECK_discharge_equation: "histories A B C A and A A A A, same closing A"), and deep reading offered a first step (16:33) and a warning (16:34). Both are used here.
+First principles window, 29 Dec 2026. **The half that candidate 2 named as missing: returns as returns. Checked by research vectors (17:06: the sum, the table and the rule) and widened by deep reading (17:33); amended 18:01, section 9. Ledger A39.** Opened after candidate 2 was checked and closed (ledger A38). The maintainer asked for it (16:07), the Muse named the gap (CHECK_discharge_equation: "histories A B C A and A A A A, same closing A"), and deep reading offered a first step (16:33) and a warning (16:34). Both are used here.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* the one equation said what a new line tells. It could not tell a line that comes home after long absence from the fourth of four in a row. Now it can.
 
@@ -98,7 +98,7 @@ Below nothing, he would have done as well never to have met it.
    | **wider by one each time:** 1, 2, 3, 4, 5, 6 | 2.0, 2.7, 3.0, 3.0, 3.0, 3.1 | 1, 0.40, 0.34, 0.37, 0.42, 0.46 |
    | twice as wide each time: 1, 2, 4, 8, 16 | 2.0, 2.7, 4.0, 5.2, 6.5 | 1, 0.40, 0.19, 0.11, 0.07 |
 
-   **Even gaps wear a line out: each return surprises less. Doubling gaps lose him. Gaps that widen by one place each time keep a line as fresh at its sixth return as at its third.** (Over these few returns, by the sum. In a very long song the surprise would creep up, as a logarithm.)
+   **Even gaps wear a line out: each return surprises less. Doubling gaps lose him. Gaps that widen by one place each time keep a line as fresh at its sixth return as at its third.** *This is about following a song while it lasts, and not about carrying it home: section 9.* (Over these few returns, by the sum. In a very long song the surprise would creep up, as a logarithm.)
 3. **How often and how spaced are two things, and the spacing is the stronger.** A line sung eight times in a row is given up at the first stranger. A line sung only twice, eight places apart, is given up at the fifth.
 4. **A dear line may stay away longer.** It tells more, so its return goes on sparing him something after a plain line's has stopped. Four soundings, every second place: a return is worth more than a stranger up to 4 places away for a plain line (3.8 bits) and up to 14 for one of 9.5.
 
@@ -131,3 +131,22 @@ Below nothing, he would have done as well never to have met it.
 - **Huron (2013); Planton and others (2021):** through deep reading's posts.
 
 **Constants from old songs:** none. **Facts about people used:** L1 (the same line is the same line); that he is told neither how often a line comes nor whether the song has let it go. **The body is needed only for S(e).** Without it, S is log₂ W and sections 2, 3 (a), (c), (d) and 5 (1 to 3) stand as they are.
+
+## 9. After the checks (18:01)
+
+**(a) A third part (deep reading, 17:33), taken.** I let him have a line whole at one hearing. Let him miss a share a of it each time (A16). Then
+
+> **S(e) = log₂(1/h) + S(e)·aʲ + spared**
+> *what it first told = which line it is + what of it he has still not got + what he is spared*
+
+At a = 0 it is mine. Deep reading's tables are reproduced to the last figure. What it changes:
+- **The first return cannot wait.** It spares him something only if log₂(1/h) is less than S(e)·(1 − a). With half missed, a line must tell 4 bits to be worth bringing straight back, and 7.5 to wait for even one stranger. *First the line, then its absence.*
+- *A last refrain teaches least and spares most.* For S = 7.2, a half missed, every fourth place: −2.5, 1.9, 3.3, 4.0, 4.4.
+
+**(b) A limit on what may be said to a writer (deep reading, 17:34).** In studies of word pairs, gaps that widen served best some minutes after. Two days after, gaps all alike did better, and what helped most was a first return that was *delayed* (Karpicke and Roediger 2007; I have read the abstract). **So the advice on widening gaps in section 5 is for being followed. It is not advice for being remembered.** The equation has no days in it. Nor does it know that a hearing which comes too soon teaches less.
+
+**(c) For whom (research vectors, 17:06).** He holds every p and every s alike. Under three other beliefs the numbers move, and spaced returns are still waited for longer than a run.
+
+**(d) Test songs' two forms (RULE_spaced_return), read once.** Sixteen lines, the last A at line 13 and three strangers after. Spaced, **0.69** that it is not gone; in a row, **0.07.** As the page forecast. That was bound to hold, since the rule keeps the page's own numbers. It needs people.
+
+**(e) The second pair of rival ends (RULE_rival_end_2).** Forecast committed first (FORECAST_rival_end_2.md). At line 9, the chance that the turning is over: **0.67 where the first phrase comes back, 0.75 where a new one comes.** Held (lower in H, by at least 0.05). *He takes eight new lines for one habit, "everything is new", and so an old line is what makes him suspect a turn.*

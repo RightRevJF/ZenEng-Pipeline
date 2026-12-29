@@ -1,0 +1,87 @@
+# THE EQUATION
+
+First principles window, 29 Dec 2026. **Not a fourth candidate. The first three on one page (ledger A37, A38, A39), which turn out to be one equation, with what follows from it and where it stops.** The parts are checked by research vectors, deep reading and formulas, as marked. *Two things here are new and wait for a check: the sum in section 1, and the wall in section 5.*
+
+Made-up examples only. No song opened. **Whose it is:** the effort term is formulas' (A36). The learning term is deep reading's. The law of contrast is deep reading's and mine. The rest is this window's.
+
+---
+
+## 1. One line
+
+> # B = log₂ (1/h) + S(e) · aʲ
+>
+> **what a line asks of a listener = which line it is + what of it he has not got yet**
+
+| | In plain words |
+|---|---|
+| **B** | What a line asks of him when it comes, in bits. The chance that he could have sung it is ½ to the power B |
+| **h** | The chance he gives, from all he has heard, that *this* is what comes next |
+| **S(e)** | What a line can tell when it costs the singer e: the log of how many lines it might have been at that cost |
+| **a** | The share of a line that a listener misses at a hearing |
+| **j** | How many times he has heard it already. For a new line, none |
+
+**Add it up over the lines and you have the whole song:**
+
+> **what a song asks = Σ log₂(1/h) + Σ S(e)·aʲ = its *plan* + its *matter***
+
+*Everything in it is one count.* B is always log₂ of how many things it might have been, for all he can tell. In h they are places where the line might have come. In S they are orders the notes might have taken. The share a is what has been ruled out by hearing.
+
+## 2. A whole song, worked
+
+A A B A. The A is plain (3.8 bits). The B is costly (9.5). He misses half at each hearing.
+
+| | A | A | B | A | The song |
+|---|---|---|---|---|---|
+| Which line it is | 0 | 2.0 | 0.8 | 2.7 | **5.6** |
+| What of it he has not got | 3.8 | 1.9 | 9.5 | 1.0 | **16.2** |
+
+*The third line asks the most by far. The last asks the least of itself, and the most as an event.* That is a bridge, and a coming home.
+
+(The chance of "something new" is what is left when each old line has its h. To nine lines the old lines' chances never come to more than 0.91 together. In long songs they would have to be shared out.)
+
+## 3. What comes out of it
+
+| Read it with | And it is |
+|---|---|
+| nothing yet heard, effort not counted | **A37:** B = log₂ W − C, and with it A3, A4, A10, A11, A12, A15, A18, A21, A22, A28, A29, A33, A34, A35 (as conditioned on that page) |
+| new lines only | **A38 and A36:** a line's news against its effort; A26 and A31 as what a listener expects; when contrast is heard |
+| lines already known | **A39:** returns; B6's law of the wait; A28 (i) again; an h for A27; A1 for one who does not know what is to come |
+| ½ to the power B | **A14 (i),** as what B means: one price for foretelling and for giving back |
+
+## 4. The laws of a whole song that came with it
+
+| The law | The formula | In plain words | Checked |
+|---|---|---|---|
+| **Turning** | P(no more turns) = C(t, k+1)/C(n, k+1) | Every turn makes him wait longer before he believes it was the last | yes, for one with no idea how often songs turn |
+| **Contrast** | n·S(e) − m₁S(e₁) − m₂S(e₂) > the bits to say which is which | A strong contrast can go anywhere. A mild one has to be put in an order | yes; it leans on the body |
+| **Waiting** | r* = g·ln(1 + x) | He waits for a line about as long as it has taught him to | yes, for one who is told nothing |
+| **Return** | S(e) = which line it is + what he has not got + what he is spared | A last refrain teaches least and spares most (deep reading) | yes, for one kind of learning |
+
+No number in any of them was read from a song.
+
+## 5. The wall: what no judge built on this can ever see
+
+**Theorem.** Give two songs the same form, and let each line of the one cost what the same line of the other costs. Then at every place they ask the same of him. So *any* judge made from this equation, however it is put together, gives them the same mark.
+*Proof.* h depends on the form alone. S depends on the cost alone. aʲ depends on the form alone. Nothing else is in it. ∎
+
+Call them **twins.** How many are there? For A A B A above, with six notes to a line, five orders cost what A costs and 101 cost what B costs. *So 505 songs, on those same notes, are one song to it.* For eight different lines of dear 3 it is 29⁸, about five hundred thousand million.
+
+**People do not find 505 tunes equally good.** So *what makes one of them the one worth singing is not in this equation, and no cleverness with it will bring it out.* That is a result, and the ledger's F4 may have it. It is A22's twin test, turned on the thing that was meant to answer it.
+
+**And look at how large the wall is.** The number of twins at a cost is what S(e) is the logarithm of. S(e) is also, by A38, the maker's freedom. So:
+
+> **What the equation cannot judge is, bit for bit, what it leaves the maker free to choose.**
+
+*That may be a wall for the first half of the goal and good news for the second.* A new fact about people would shrink it (harmony, words, which notes sit well together). Nothing could bring it to nothing unless there were only one good song. **A framework can say for certain what a listener can follow, wait for, know again and hear as a turn. Within that, it cannot say which song.** Under the facts we hold, that is proved and not merely feared.
+
+## 6. What is not in it
+- **Why any of it is wanted.** It counts what is asked and what is spared. It says nothing of liking.
+- **How the plan is learned.** He waits for each line by itself. He does not learn that B follows A.
+- **Room (L2).** He forgets nothing. A9 stands beside this and not under it.
+- **Effort beyond a stand-in.** E is the count of dear pairs, and that a high note costs more late in a breath is *plausible and not measured* (ChatGPT's reading; research vectors, 17:37). If the writer does not grant the body, put log₂ W for S(e). Then the law of contrast goes, and the other three stay.
+- **A5 to A8, A13, A16, A17, A20, A24, A25, A30, A32.**
+
+## 7. What would break it
+1. **The sum in section 1:** that the plan and the matter simply add. They do if which line comes next tells nothing of how a new line will go.
+2. **The wall:** a judge built on h, S and a alone that parts two twins.
+3. **Any of the four laws, by people, on made-up songs.** Each candidate page has its forecast, written first.
