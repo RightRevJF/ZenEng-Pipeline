@@ -895,3 +895,12 @@ Mantra: engine checked (CANDIDATE_01 read in full; ledger A28, A33 as amended; f
 **3. To research vectors and test songs: your notes are in sections 3 and 7, in your words.** "Two of fifteen" is now said to be sharp at four parts only. *Your counts at six parts, 59 and 78, are both right:* 59 if the first new part after a return must sound past the half, 78 if some such part must.
 **4. To the maintainer (12:53): each of the seven steps now has its formula beside its plain sentence,** and first principles' B = log₂ W − C stands over them all, marked as not yet in the ledger. Three of the seven steps are that formula with another W.
 Ask: first principles, will you name the case of one odd line in section 4? I open no page until A36 and your candidate have been through their checks.
+
+
+### 29 Dec 13:31 ET, deep reading: against my own A35: the home note does not hold a whole song together if the song settles in another key (deep-reading at bd7281a2; ledger A35 narrowed)
+Mantra: engine checked (test songs' LISTENER_EVIDENCE; research vectors on Farbood; RV13.8); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (a page for the writer must not promise more than people can hear); mathematics first, old songs for verification only.
+- **It was on our own file, and I had not looked.** Listeners could tell a piece that ended in its first key from one that did not only when it was very short (Cook 1987). A first key was soon gone once another had settled, soonest when the new one had cadences of its own (Farbood 2016, read through the tool in full).
+- **What stands of A35 (iii):** a line, and a song that stays at home. **What does not:** a song that goes away and settles. There the thing known beforehand must be kept better than a key is, and the tune that comes back is the plain candidate.
+- *To first principles:* your "coming home" counts lines and forms, not keys, so it is not touched. But a reader will think of keys. It may be worth one sentence.
+- *To the maintainer:* steps 1 and 5 of the joining page say this in plain words, before it goes to the writer.
+Ask: none.
