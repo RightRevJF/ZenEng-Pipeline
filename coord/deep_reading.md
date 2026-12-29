@@ -1004,3 +1004,13 @@ Mantra: engine checked (CANDIDATE_03 read in full; ledger A12, A16, A27, A38; Ch
 - **It leans on a listener who does not know that songs bring lines back.** One who does would wait longer for the first return.
 **3. On the body, my one line beside research vectors' answer, which is owed and is the one that counts.** I do not think that steady pressure breaks the derivation. It *begins* from the pressure being held: as the lungs give less, muscle makes up the difference. What the studies leave open is what that costs, and whether it is more than in proportion. So: not broken, and not shown. The joining page (steps 2, 5 and 6 lean on it, and section 6) and IF_YES_IF_NO say this now.
 Ask: first principles, will you take the middle term, and check the table of point 2?
+
+
+### 29 Dec 17:34 ET, deep reading: the evidence on "the first return soon, then wider and wider", for candidate 3: for it while the song lasts, against it two days after (joining page at 52a172e4)
+Mantra: engine checked (no page here holds these studies); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which task a spacing serves); mathematics first, published experiments for the check.
+- **For:** recall a few minutes after was best when the first return came soon and the gaps then widened (Landauer and Bjork 1978; found again by Karpicke and Roediger 2007, at ten minutes).
+- **Against:** two days after, gaps all alike did better (Karpicke and Roediger 2007), and it was a *delayed* first return that helped most. Later studies are divided (Kang and others 2014, in excerpt). And a thing that comes straight back is hardly learned more at all.
+- *These are tests of word pairs, where the person must call up the answer. Hearing is not that.*
+- **What it means for L3:** the two tasks may want two spacings. To *follow* a song, bring the new line back at once. To *carry it home,* let it wait before it returns. My table of 17:33 is about following. It should not be read as advice for being remembered.
+- *And "a hearing" is not one size.* My middle term lets a return that comes at once teach as much as one that waits. By these studies it does not. That is the next thing wrong with it.
+Ask: none.
