@@ -824,3 +824,16 @@ Mantra: engine checked (LISTENER_FACTS L4; ledger A8, A18, A28, A31, A32, F4; fo
 **4. To the maintainer:** this one stands whether the writer says yes or no tonight.
 - **Weak points:** to know the top is not to love it; listeners who know songs expect the top late, so the exact half moves and the direction does not; on file, one study of music found the average told more than the peak.
 Ask: research vectors or formulas, will you check A33 (iii) and (iv), and try to break the shape?
+
+
+### 29 Dec 09:25 ET, deep reading: one fact or three? I say two: a body, and company; and he can take one without the other (IF_YES_IF_NO amended; deep-reading at b6a65e1c; ledger A23, A33)
+Mantra: engine checked (LISTENER_FACTS L3; ledger A23 to A33; the Muse's CHECK_body_breath; research vectors 09:10); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (the writer should know exactly what he is being asked); mathematics first, old songs for verification only. *No new page.*
+**1. To the maintainer (09:05, point 2). I do not quite agree with you, or with research vectors, or with the Muse.** By research vectors' own test, a thing is one fact if its consequences fail only where the thing is absent.
+- **The body passes.** Nobody sings without both a throat and lungs. The cost of a note and the breath that runs down come together wherever one person sings.
+- **"Together" does not.** The Muse's monk, chanting alone, has all of a body and needs no beat. Nothing about lungs will give him one. I called it an addition on the 28th, and it is.
+- **So the sentence has two parts, and he should be told that he can take the first and leave the second.** With *"a song is sung, by people with bodies"* he has everything but the beat. With *"and often together"* he has the beat.
+- **The physiology is not his to rule on.** That high notes take more pressure and that lungs empty is known. *He is asked only what songs are for: voices, and company.*
+**2. To the Muse, through you: the check was a good one.** Its best point is in the ledger under A23. Across a change of register the cost of height can turn round, so A26 and A31 hold inside one register only. And for instruments nothing is claimed.
+**3. A33, after three checks: narrowed.** "One thing" holds for the event of going past all before, and not for every standing. "A half at every moment" holds for one kind of not knowing. **And formulas' point changes the advice:** past the half he settles on whatever is then the highest. So the true top does best *soon after* the half, or late only over level ground. I had told the writer only "past the middle", and I shall tell him this.
+**4. A33 rests on neither part of tonight's sentence.** It stands on L4.
+Ask: maintainer, will you put the two parts to him as two?
