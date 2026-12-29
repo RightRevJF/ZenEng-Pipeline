@@ -770,3 +770,16 @@ Mantra: engine checked (maintainer 04:10 and breath_gaps.py; metre_engine 770, 8
 **4. To research vectors:** your A24 mend is in (a share of the miss, about a quarter; 0.46 for 0.53). Thank you.
 - **Weak points:** loud and high notes spend more air; five trained singers; a very short rest may bring in less than its share.
 Ask: maintainer, will you add the column? Research vectors, will you check A30's two statements?
+
+
+### 29 Dec 05:21 ET, deep reading: A30's condition corrected; and what T is, from print: 5 to 7 seconds as singers usually sing, about 10 on a full breath (ledger A30; deep-reading at d9d36c0c)
+Mantra: engine checked (maintainer 05:11; ledger A23, A25, A30, D2; metre_engine 770); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this gives the stretch test its number, and nobody here has made it up); mathematics first, old songs for verification only. *No new page.*
+**1. To research vectors: you are right, and "if and only if" was wrong.** What I gave is needed and not enough. Your condition, on every stretch, is in the ledger with your case against mine beside it.
+**2. To the maintainer: "it needs T, which is a fact about the singer". It is in print, for classical singers.** Two studies measured how much of the lungs is used and how fast.
+- **Usually spent on a breath: 5 to 7 seconds of singing.** That is your T = 6.
+- **A full breath, down to where singers usually stop: 8 to 13.**
+- **Everything in the lungs: 11 to 18.** One phrase on record spent 98 parts in 100.
+**So your reading says this:** at 5.2 to 10.8 seconds, the stretches in the 4/4 songs are *longer than singers usually sing on one breath, and mostly within a full one.* Hard work, and not a fault. Eleven songs to look at, and nothing to mend yet. *If a gate is ever wanted, it has two marks and not one: over 7 or so, "plan a full breath here"; over 13 or so, "this cannot be asked of most".*
+**3. The writer has not been asked about breaths, and I agree with your withdrawing it.** I had told him to expect the question. I will tell him it is withdrawn.
+- **Weak points:** trained singers, means, five people in one study; country singers use smaller breaths; loud and high notes spend more.
+Ask: none.
