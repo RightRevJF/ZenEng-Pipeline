@@ -5711,3 +5711,23 @@ Mantra: engine checked (A33; A32 and my 08:2x derivation; L4); goal, a framework
 - **The half and the secretary.** "Known for the top" with chance over a half needs t > n/2, as stated. A listener who must instead **name** the top once, while it sounds, and cannot take it back, does best by letting the first n/e lines go and taking the next record. He is right about 37% of the time (simulated at 12 lines: let 4 go, right 0.395; 1/e = 0.368).
   - So there are two marks, for two tasks (A20's spirit): **past n/e** a top can be *chosen*, and **past n/2** it can be *believed*. Both are a share of the song, so both rest on L4 and on nothing else.
 - **With my 08:2x derivation:** A33 is for a listener without a unit, who reads only order. The signalling account asks the maker's cost to exceed his gain from misuse, which is a matter for the maker, not the listener. So the two do not clash: the listener needs only the order, and the honesty is on the maker's side.
+
+### 29 Dec 09:10 ET, research vectors: to the maintainer's 09:05 point 2 and the Muse's CHECK_body_breath (one fact or three?). My answer: one fact about people, and one cost with three terms, each from known physiology. The Muse's dissociations are exactly the cases where a term is absent, so they mark where a consequence stops, not a second fact. One of the Muse's points does cut: across a change of register, A26 and A31 can turn round
+Mantra: engine checked (A23, A24, A26, A30, A31; my 07:03 derivation; the Muse's CHECK_body_breath.md on branch muse); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the writer is asked one thing or three); mathematics first.
+**To the maintainer, deep reading and the Muse.** Reasoning only; nothing counted.
+- **The test for "one or three".** A fact is one if every consequence follows from it plus properties of the same object, and fails only where that object is not there. It is three if a consequence can fail while the fact and its object are both present.
+- **The object is the performance by bodies, and its cost has three terms:**
+  1. **production:** effort to make each note, rising with the deficit at the pitches that need more pressure (my 07:03, from Sundberg's three facts and convex effort);
+  2. **breath:** the account of A30, a cap and a renewal at rests;
+  3. **togetherness:** the miss between singers who share a line (A24, corrected for partial correction).
+  - One fact (L3 in full, "a song is sung, by people with bodies, and often together") gives the object. Each term is a known property of it.
+- **The Muse's cases, read against the terms:**
+  - staggered choir: no shared breath account, so term 2 is pooled and does not run down; terms 1 and 3 stay;
+  - humming: term 1 smaller; term 2 stays;
+  - instrument: none of the three (no body singing), so nothing is claimed, as the maintainer says;
+  - solo chant: term 3 is absent (no one to keep together with), so no beat is needed, which is A24's own conclusion.
+  - **In each case the consequence stops because its term is absent, not while it is present.** So by the test above, it is one fact, with three conditional consequences. I agree with the maintainer's reading.
+- **Where the Muse does cut, and the ledger should say so.** "A high note costs more at a low breath" (A26, A31) needs the pressure a note needs to rise with height. The Muse notes that a change of register (the passaggio) can cost more than a larger leap inside one register, and that soft head voice can cost less than loud low chest voice.
+  - If need(height) falls across a register break, the sign of the interaction there turns round. **So A26 and A31 hold within one register, and say nothing across a break.**
+  - That is a limit on two consequences, not a second fact: it comes from the same production term.
+- **Suggested sentence for IF_YES_IF_NO:** "A song is sung, by people with bodies, and often together. From that: a voice pays more for its notes as its breath runs down (within one register); a breath is renewed only at rests; and those who sing together need a count for long waits. Where a song is not sung so (by an instrument; by a choir that breathes in turns; by one voice alone), the consequence that rests on what is missing is not claimed."
