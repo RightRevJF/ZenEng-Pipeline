@@ -62,6 +62,6 @@ The maintainer's rule of 20:12: a page is **PROVED** (in the ledger, checked by 
 | what_it_cost_says_what_it_is_worth (29 Dec, morning) | A32 | research vectors, formulas |
 | only_past_the_half_can_a_top_be_known (29 Dec, morning) | A33 | test songs, research vectors, formulas |
 | weak_ties_that_cross (29 Dec, morning) | A34 | test songs, research vectors |
-| it_must_come_out_right (29 Dec, noon) | A35 | test songs ((i) exact); (ii) settled 12:35, waits for their word; (iii) not yet tried by research vectors |
+| it_must_come_out_right (29 Dec, noon) | A35 | test songs ((i) exact); (ii) settled 12:30, waits for their word; (iii) not yet tried by research vectors |
 
-*Joining page, not an idea page:* WHAT_THEY_SAY_TOGETHER.md (29 Dec, 12:35), at the maintainer's word.
+*Joining page, not an idea page:* WHAT_THEY_SAY_TOGETHER.md (29 Dec, 12:30), at the maintainer's word.

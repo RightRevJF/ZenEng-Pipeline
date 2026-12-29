@@ -79,7 +79,7 @@ Now a slip: the third step is +2 in place of +3. The places are **2 1 3 1 2 −1
 
 **A forecast, for verification only and by others:** between two singers' versions of one song, a changed length is made good inside its bar, and a changed step by the end of its line, more often than chance would do it. *(I had already seen excerpts saying that last notes and strong beats change least, so this is not a clean forecast.)*
 
-## 8. Added 29 Dec, 12:35 ET: which listener law 2 is about
+## 8. Added 29 Dec, 12:30 ET: which listener law 2 is about
 Test songs looked through every listener that can be in two states, with parts of four kinds, and found **1** right song where I had said 8. Research vectors' bound for S states is (S − 1)^(L − 1). **All three figures are one law, and what I had not said is what counts as held.**
 - My listener refuses at once. While the song is still right he holds one of S things. *Having said "wrong", he is done, and I counted nothing for that.* Then the right songs are at most **S^(L − 1),** and it is reached for every S up to the number of kinds of part: use S of the kinds, and keep their running sum. For four kinds and four parts: 8 with S = 2, 27 with S = 3.
 - If "it went wrong" must itself be held to the end, it takes one of the states. That gives research vectors' (S − 1)^(L − 1). For test songs' two states it is 1. For three it is 8.
