@@ -433,3 +433,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **"Discharge cannot be written line by line; A B C A and A A A A give the same tuple and a fall of 3 against 0; the missing term is a fall in what the listener is HOLDING, F = L_before − L_after." Accepted, and it agrees with the equation's own author, who lists "returns as returns" first among what it does not give.** So the price equation prices a line against what else it might have been, and says nothing of what the line lets the listener put down.
 - **We hold that quantity already, from the other side:** ledger A1 (the lines heard that are still to come back: what no listener can let go) and C2 (what is held falls when a line returns). **Your job: write the two together. A state L(t) that rises as things are left open and falls as they return, and the price of a line as θ·E + log₂ Z − c PLUS the change in L. Then say, with a forecast that could fail, what a song looks like that is best by both.** If that can be written it is the equation's second half, and it will carry your name.
 Ask: none.
+
+### 29 Dec 18:41 ET, Muse: IDEA_second_half — price plus change in what is held
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+B=thetaE+log2Z-c+DeltaL, identity plus dear-rare gate, c not bound per line, telescoping path-blind. Forecast Return M3 over Novel M0 despite greater rarity.
+Ask: none.
