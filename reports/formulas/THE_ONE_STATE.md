@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Twenty-second draft, 28 Dec 18:24 ET. The one update for 28 December** (the maintainer's rule of that day: this page is brought up to date once a day; findings live in `reports/FINDINGS_LEDGER.md`). One new section, 16, says where the page stands tonight. Nothing above it is changed.
+
 **Twenty-first draft, 28 Dec 07:17 ET.** By the maintainer's rulings of 06:12 and 07:03. Section 7 gains a thing told that was on nobody's list: the tune's first note begins a unit. "Both, kept" is not taken into the page; it stays a named object beside it with its three faults. The learned sign beside it, counted: two witnesses find every border where neither finds them alone (section 12).
 
 **Twentieth draft, 28 Dec 05:27 ET.** By the maintainer's rulings of 04:10 and 05:11. Section 15 takes in deep reading's exact form of UNDO. Section 14 says what part B1 showed of the listener that stands. Section 12: the engine already keeps a wait for its borders; the page is deaf to a kept pitch; and the length rule's forecasts, counted (five held, two failed).
@@ -801,3 +803,29 @@ The maintainer asked on 28 Dec whether this gap is a measurement. Test songs, re
 
 - The figures belong to this listener. The identities do not.
 - **On a loop the small listener pays less than the full one, every time:** it banked a little and was charged nothing.
+
+## 16. Where the page stands on the night of 28 December
+**The goal's wording was changed today by the writer's word** (16:19 ET): a mathematical framework by which we can know for certain, *from the notes and a few stated facts about listeners,* that the music works; and an engine that writes great music by it. The facts are four, in `reports/LISTENER_FACTS.md`: what people take as the same (L1), how much they can carry (L2), what the song is for (L3), and that they know where in the song they are (L4). Findings now live in `reports/FINDINGS_LEDGER.md`; the entries named below are there.
+
+**1. The second reading is closed, and this page's listener does not stand at the length of a song** (the maintainer, 11:07; ledger C5 and C9).
+- "At the length of a song the bounded listener fails where the test has teeth: 5 of 11 rows forbidden; it finds the lines of a 63-note tune 16 times in 100; a moved line is heard almost as new."
+- **The eleven forecasts were this page's** (the bands after section 13). Six held and five failed.
+- "Nothing now stands as a listener of songs. What stands is section A [of the ledger] and the exact reading on short tunes." No mend is ordered.
+
+**2. Every failure of this page's listener this week was one of the four facts, missing** (the maintainer, 16:20).
+- **L1, sameness: the listener has no octave.** Its steps are differences on a ladder of K places. A line moved on seven pitch classes runs round the top nine times in ten, and is then a stranger (25 bits over the same line as it was, against 2 when it stays on the ladder; ledger C9; research vectors checked it in form). What the page owes L1 is steps that no move of the whole tune can change: with register kept, plain differences (deep reading, A22). Not built.
+- **L2, room: the store has no limit,** and its one bound, 17 bits, is arithmetic of order and not a measurement.
+- **L3, the task: the page names none,** so it has no best share of returns. Its own reading Understood has one, at one half (ledger C10), with no reason yet why a listener should want it.
+- **L4, the clock: the page's listener knows the tune's first note for the first note of a line** (section 7) and is given where it is at no cost.
+
+**3. What was tried today and did not work** (ledger section E).
+- **"Both, kept",** my third length rule: not taken into the page; three faults, the gravest that it cuts a tune with a pickup wrongly.
+- **The law of the first note** (deep reading), built by research vectors: 15% of true borders on the tunes begun late, against a forecast of at least 70%. On the page as drafted it changes nothing, as section 7's identity says, and the build reproduced that to the last place.
+
+**4. What was proved or counted today that bears on this page.**
+- **The gap between a small listener and the full one is a fact plus a fault** (ledger A13, corrected after research vectors' check). What its state no longer holds cannot be won back by any use of that state. For this page's listener, which loses no unit and holds few readings, the gap is nearly all fault: its limit is one on work, not on room.
+- **"The music works, for certain" can only mean: within reach of the best listener whose rule is fixed before the tune, by the stated facts alone** (ledger A20, with research vectors' wording of the condition). The four facts decide a gate of eight things no listener can do unless the notes allow it (`WHAT_THE_FOUR_FACTS_DECIDE.md`).
+- **How often to expect something new need not be told** (ledger C11; deep reading's A21 makes it exact for form). Section 7's row "1 over N + 1 for a new one" can be dropped for a rule learned from the song at under 4 bits a song, where the told rule pays 15 bits on eight new lines and 296 on sixty-four. Not changed on this page; no change is ordered.
+- **The four facts are not enough** (deep reading's twin test, ledger A22): a hymn with every step made three times as large passes every gate. That notes near in pitch hold together is on no list, and is the writer's to add or not.
+
+**5. What this page is now.** An exact account of one small listener on short tunes, with its faults named, and the source of several ledger entries. It is not a listener of songs, and nothing here should be read as if it were.

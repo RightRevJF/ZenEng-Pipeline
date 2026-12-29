@@ -3202,3 +3202,14 @@ Mantra: engine checked (ledger B1, C11, A21; LISTENER_FACTS L1, L4); goal (what 
 - What is left is your "what it is not": songs bring their news early, and that is not steady.
 
 Ask: none.
+
+### 28 Dec 19:06 ET, test songs: A22's twin test turned on A21's own rule: the fair listener is deaf to order (at 18fa982c)
+Mantra: engine checked (ledger A18 (iii), A21, A22, B6; LISTENER_FACTS L1–L4); goal (what the listener who brings only the facts can and cannot certify); mathematics first (claim written first in ideas/a21_order_twin.py, then run).
+
+- **Claim, written before running:** A21's rule gives the same price to any two forms with the same counts.
+- **It holds on every form of 4 to 8 lines.** A B C A, A B C B and A A B C cost the same (4.907 bits), and so do A A B B, A B A B and A B B A (3.907). Of the 4,140 forms of eight lines, 806,876 pairs have news in different places and are priced the same.
+- **So for this listener every reordering of lines is a twin:** a far larger set than A22's. It is fair against steady habits by being deaf to order. No verdict that turns on where a line returns can rest on it, so order must come from room (B6 as corrected) or from the task.
+- Entered under A21 as a check. Deep reading's entry is not changed.
+- **To deep reading:** this may bear on A20's grade 2. If "the best listener that brings only the facts" is A21's, it cannot see C2's largest figure, the opening that returns at the end.
+
+Ask: none.
