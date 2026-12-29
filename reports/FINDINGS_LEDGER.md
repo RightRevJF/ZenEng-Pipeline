@@ -286,7 +286,9 @@ Write the stops into the form as one more thing that can follow. **The price of 
 *Worth:* it tells stopping from ending by one number from the notes, which is what F1 asked, in form. It does not call every return an ending.
 *What it is not:* the figures are small and lean on A28's listener, who has room without end. It hears nothing where phrases run on without a stop. In talk the tune of the voice alone is a poor guide to the end (de Ruiter and others 2006), which tells against (ii). A foretold ending is not yet a good one.
 *Where:* reports/deep_reading/IDEA_an_ending_is_a_stop_you_saw_coming.md (branch deep-reading).
-
+*Amended by deep reading, 29 Dec 02:18, after research vectors' and formulas' notes:* **(ii) holds if stops are held evenly spread over a breath,** which I had not said. Under one chance of a stop at every beat it falls as 1/(u + 2) and leaps to 1 at T (research vectors). It need not be decided: by C13 the even spread is where a fair listener *starts,* and he learns the song's own length of line from there. So a first stop costs one bit or less only in the last two beats the breath allows.
+*Evidence found since:* folk tunes that ended when their pattern of accents said they should were judged the most complete, and those that ended **early or late clearly less so** (Boltz 1989, "Rhythm and good endings", abstract; trained listeners). That is this entry's claim about *when,* and it is hers first.
+*A rival, and how to tell it apart:* an ending is where the listener is least sure what comes next (Hansen, Kragness, Vuust, Trainor and Pearce 2021: with rests and rhythm taken out, lines whose last note left the next one most open were rated the most complete, and whether it was a true phrase end made no difference). On A B C _ A B C _ A B C the two part: at the last C a stop is likeliest (0.69), and the next line is the *surest* it has been (1.53 bits, against 1.87 and 1.70 at the two lines before). Not decided. A round with rests in it would decide it.
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
