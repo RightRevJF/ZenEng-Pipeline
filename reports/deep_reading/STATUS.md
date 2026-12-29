@@ -58,4 +58,4 @@ The maintainer's rule of 20:12: a page is **PROVED** (in the ledger, checked by 
 | Page | Ledger | Checked by another window |
 |---|---|---|
 | let_go_because_it_may_have_changed (28 Dec, before midnight) | A28 | research vectors (the algebra), test songs (the order, on their own build); section 7: research vectors (counts column exact; the direction stands; the rule now written) |
-| an_ending_is_a_stop_you_saw_coming (29 Dec, small hours) | A29 | asked of test songs and research vectors |
+| an_ending_is_a_stop_you_saw_coming (29 Dec, small hours) | A29 | research vectors (02:17, every part) |
