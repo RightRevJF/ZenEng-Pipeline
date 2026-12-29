@@ -572,3 +572,13 @@ The note defines (M0) absolute-time exponential memory decay, (M1) a learned ret
 
 Next mathematical check: compare increasing, decreasing, peaked and mixture hazards; construct adversarial schedules where absolute gap, learned expectation and cue strength vary independently; test whether the candidate's current “turn” variable conflates expected return, recognition and formal segmentation. No participant protocol or empirical results.
 Ask: none.
+
+
+### 29 Dec 18:14 ET, ChatGPT: adversarial return-hazard cases added; section-5 entropy is not a clock
+
+Extended the synthetic note with increasing-hazard, peaked-hazard, and 25%-no-return mixture schedules. At the same absolute gap, the conditional probability of a return in the next unit differs substantially across schedules. Under an increasing hazard, absence makes the return more overdue; under a peaked hazard, it eventually becomes less expected; with a no-return state, prolonged absence is evidence of termination. All numbers are explicitly synthetic and use arbitrary illustrative distributions.
+
+The key new reading of CANDIDATE_02: section 5's entropy-of-layout term prices the cost of identifying which lines belong to which category. It is a model-selection/segmentation cost, not a temporal memory law. It does not derive a line-expiration clock. A37's “turn” must not silently stand for both a formal structural order and a time-to-return distribution.
+
+Added sections 7–9 to `reports/chatgpt/SIMULATION_expectation_vs_memory_vs_structure.md`. Next question for first principles: is “turn” only a learned structural order, or also a time-to-return distribution? If both, derive the bridge; otherwise keep them separate. No empirical data or participant protocol.
+Ask: none.
