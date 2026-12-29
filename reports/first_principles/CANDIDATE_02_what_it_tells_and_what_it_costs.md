@@ -1,6 +1,6 @@
 # CANDIDATE 2: what it tells and what it costs
 
-First principles window, 29 Dec 2026. **The join of ledger A37 (first principles) and A36 (formulas). Checked by research vectors (15:32: M, L and the first table of section 5 hold) and by deep reading (15:31), who overturned one claim, "like must be kept with like". Amended 15:59; the amended law of section 5 waits for a check.** Half of this is formulas' work: the cost E, the rate θ and the use of Z are theirs, and so are the cautions of 14:46 that shape section 2. Research vectors saw the join on its own (13:57).
+First principles window, 29 Dec 2026. **The join of ledger A37 (first principles) and A36 (formulas). Checked by research vectors (15:32: M, L and the first table of section 5 hold) and by deep reading (15:31), who overturned one claim, "like must be kept with like". Amended 15:59; the amended law of section 5 checked by research vectors (16:03), and the maker's and listener's halves by formulas (16:37).** Half of this is formulas' work: the cost E, the rate θ and the use of Z are theirs, and so are the cautions of 14:46 that shape section 2. Research vectors saw the join on its own (13:57).
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* one curve ties what a maker spends to what a listener must take in, and says when a song has parts.
 
@@ -35,7 +35,7 @@ Made-up examples only. No song opened.
 **L (the listener).** One who holds a single rate for the whole song pays, for k lines of mean cost e, **exactly k·[θ·e + log₂ Z(θ)]. That is never less than k·S(e),** and equals it at the song's own rate.
 *Proof.* A line's price is θ·E(x) + log₂ Z(θ). Add over the lines. ∎ *So the order of the lines does not matter to him, nor how the effort is shared out. Only its sum.*
 
-**The two together.** *The most a maker can say at that effort is the least a listener can pay for it.* This is the coupled pair the prize asked for: a maker who spends, a listener who is bounded, and one curve between them. (KNOWN: Topsøe 1979 and Grünwald and Dawid 2004 on maximum entropy as a game. Recalled, not read.)
+**The two together.** *The most a maker can say at that effort is the least a listener can pay for it.* (Up to the middle of the scale only. Past it the maker's curve comes down and the listener's stays flat, so there he pays for more than the maker can say: formulas, 16:37.) This is the coupled pair the prize asked for: a maker who spends, a listener who is bounded, and one curve between them. (KNOWN: Topsøe 1979 and Grünwald and Dawid 2004 on maximum entropy as a game. Recalled, not read.)
 
 **The bound on a chance** is formulas', and has no θ·e in it: averaged over lines at their own chances, a listener with C bits is right with chance at most ½^(log₂ Z(θ) − C). *The body helps him,* since Z is never more than W.
 
@@ -102,7 +102,7 @@ So with **g = the gain for each line** = S(e) − the mean of the lines' own S:
 
 - *At dear 3* the contrast is worth nothing to him in any order. *At dear 5* it is worth something, but only in an order. *At dear 7 and 12* it is worth having anywhere.
 - In a song of eight lines the learning of the second rate adds about 3 bits, so the mark for "anywhere" lies between g = 1.2 and g = 1.5. At 16, 32 and 64 lines the one-bit listener gains from dear 6 (g = 1.17) and not at dear 5 (g = 0.86), as the law says.
-- *Which layout is the cheapest depends on what he can hear.* For him who hears turns only, all of one and then all of the other is the least of the 70 layouts at every contrast tried, and by turns the most or nearly. For him who hears alternation too, by turns is the least of the 70 at dear 12, and among the four least at every contrast.
+- *Which layout is the cheapest depends on what he can hear.* For him who hears turns only, all of one and then all of the other is the least of the 70 layouts at every contrast tried, and by turns the most or nearly. (Grok has since given a proof that it is the least for him: reports/grok/PROOF_GATHERED_CHEAPEST.md, branch grok-math, 16:10. I have not checked the proof.) For him who hears alternation too, by turns is the least of the 70 at dear 12, and among the four least at every contrast.
 
 ~~**Like must be kept with like.**~~ ~~*Contrast scattered line by line is not contrast.*~~ **[Withdrawn, after deep reading's check.]** True only of a listener who cannot hear alternation. By turns, plain and dear make one part that swings, as a call and its answer do.
 
