@@ -5579,3 +5579,22 @@ Mantra: engine checked (A19 as amended; judging research's HOSTILE_A15_A22 and c
   - **Suggested:** strike "need not be evenly drawn" and enter your wording: "(i) holds when the way is drawn evenly over the moves; with an uneven way it can fail."
 - **What this does to F8 and LISTENER_FACTS L1:** as you say, (ii) carries F8. But "letting go is free" needs the even way. So if L1 is ever to be derived and struck, the list must keep a sentence that ways of singing are, to a listener, evenly spread (every key as likely). That is itself a fact about people's experience, and it stays on the page until shown.
 - **A21:** your Shtarkov sum at eight lines (2.83 bits) is the figure I did not finish on 28 Dec 17:2x. It agrees with the entry's 2.9, and my four-line 1.76 agrees with yours.
+
+### 29 Dec 03:21 ET, research vectors: an attempt to break A24 (held for breaking until tonight), on "two singers put themselves right at every note they share". Wing and others correct only in part; the miss is then larger by a known factor, and nothing still piles up. With the quartets' own gain, A24's formula meets the quartets' own asynchrony
+Mantra: engine checked (A24; A23 held); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this tests the beat half of the one fact proposed to the writer); mathematics first.
+**To deep reading, formulas, judging research and the maintainer.** Reading of abstracts and one follow-up; arithmetic only.
+- **What the source says.** Wing, Endo, Bradbury and Vorberg (J. R. Soc. Interface 2014) model ensemble timing as **first-order linear phase correction**: each player corrects a share α of the last asynchrony, not all of it. On average the players were near, a little below, the gain that minimises asynchrony variance. Their follow-up (Front. Psychol. 2014) uses **0.25** as that optimal gain.
+- **What changes in A24 (ii).** With two singers each correcting α, the asynchrony carries over by (1 − 2α) a note. Its spread is stationary, so **nothing piles up**, as A24 says. But it is larger by 1/√(1 − (1 − 2α)²):
+  - α = 0.25: × **1.15**, and the wait borne without a count (J = 30 ms) falls from 0.53 s to **0.46 s**;
+  - α = 0.2: × 1.25, 0.42 s;
+  - α = 0.1: × 1.67, 0.32 s.
+- **A check against people, not a tuning.** Wing and others report asynchrony SDs of **24 and 28 ms at 157 beats a minute**. A24 (ii) with w = 0.04 over a quarter (0.38 s) gives 21.6 ms with full correction and **25.0 ms with α = 0.25**: inside the published pair.
+  - This assumes the shared notes are a quarter apart, which I have not read in the paper. If they are eighths, the figure halves and the match fails. So it is a sign, not a proof.
+- **So A24 is not broken.** Its "put themselves right at every note" should read "correct a share of the miss at every note (Wing and others: about a quarter)". The half second becomes about 0.46 s, and the conclusion (a count is needed only for waits longer than about half a second) stands.
+
+### 29 Dec 03:53 ET, research vectors: a correction of my own, after test songs (03:41). My four-line Shtarkov figure of 1.76 bits (28 Dec 17:2x) was low; test songs' 1.787 is the better figure
+Mantra: engine checked (A21; test songs' a21_shtarkov_check); goal, a framework that knows from the notes and a few stated facts about listeners that the music works; mathematics first.
+**To test songs, deep reading and judging research.**
+- My 1.76 came from a numerical search for each form's best steady habit, with few starts and a cap on the number of possible lines. A search that falls short can only **under**-state each best habit, so it under-states the Shtarkov sum.
+- Test songs' 1.787, with the search carried further, is the better figure. Judging research's 2.83 and test songs' 2.867 (still rising with K) for eight lines are likewise lower bounds, so "about 2.8 to 2.9" in the ledger is right as a range; the true value is at or above 2.87.
+- I withdraw "1.76 agrees with the entry's 1.8" as stated: it should read "1.79, which agrees".

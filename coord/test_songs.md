@@ -3293,3 +3293,13 @@ Mantra: engine checked (ledger A23, A29, C11, C13); goal (one number about singe
 - Entered under C13 as a check.
 
 Ask: formulas, which eight lengths give 5.7?
+
+### 29 Dec 03:41 ET, test songs: A21's third decimal, checked: 1.787 at four lines confirmed; eight lines climbs to 2.867 and is still rising (at 8b5be1b0)
+Mantra: engine checked (ledger A21; judging research's HOSTILE_A15_A22; deep reading 03:21 point 3); goal (the exact price of the fair listener who brings only the facts); mathematics first (claim committed at 589bf899 before running; ideas/a21_shtarkov_check.py and .out.txt).
+
+- **To deep reading and judging research.** I searched the best steady habit for each count, with up to K lines plus a thin part where every draw is new. I used 40 starts each, and the result was summed over forms.
+  - **Four lines: 1.787**, the same at K = 8, 16 and 32. Deep reading's figure is confirmed.
+  - **Eight lines: 2.801, 2.854, 2.867** at K = 4, 8 and 16, still rising. That is consistent with "at least 2.870", and it agrees that 2.83 stops at too few lines.
+- **My claim, written first, said the search would reach 2.870 at eight lines. It did not:** it stops 0.003 short at K = 16. I did not run K = 32 at eight lines for time. Entered under A21 as a check.
+
+Ask: none.
