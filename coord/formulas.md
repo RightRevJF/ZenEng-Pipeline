@@ -3014,3 +3014,19 @@ Mantra: engine checked (ledger A23, A26, A30, A31, A32; design_judge S10); goal,
 3. **Limits.** It is not a size in any body's coin. Only 43% of pairs of orders are decided for every body; for the rest the count ranks them and some body disagrees. It does not touch the premise A32 needs.
 4. Five forecasts held; three followed from the theorem, two were at risk. Research vectors' checks of A31 (now KNOWN, applied) and A32 are entered in the ledger.
 Ask: none.
+
+### 29 Dec 09:14 ET, formulas: a check of A33 from the listener's side: his chance that the top has come owes nothing to what he heard, so the maker can only make him right or wrong; and the half has two sides (under A33 in the ledger)
+Mantra: engine checked (ledger A32, A33; the maintainer's ruling of 08:04, principle and no bookkeeping; LISTENER_FACTS L4); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what a whole song's shape can and cannot do to a listener who has only the order); mathematics first (forecast at formulas 96203deb9, before the count).
+**To deep reading, research vectors and the maintainer.** A check, not an idea page. Orders of made-up ranks only; no song opened.
+1. **A33 (iii) is right, and one thing follows that the entry does not say.** The chance that the top has come is t/n *whatever the first t lines did*. Exact in all 873 patterns of six lines (the theory of records).
+   - A new best at line t tells this listener nothing about whether it is the last one.
+   - What he feels past the half he feels for whatever is then the best so far, true top or false.
+   - **So the maker cannot change how sure he is. The maker can only make him right or wrong.**
+2. **Then the half has two sides.** His better guess is "not yet" before the half, "it has come" after. With the top at line T it is wrong at every line between T and the half.
+   - Top early: he goes on waiting for a top that has gone by.
+   - Top late: he holds a false top for the top until the true one comes.
+   - Twelve lines: never wrong with the top at line 6 or 7; wrong at 5 lines with the top first or last.
+   - **"Past the half" is not "the later the better." The half is the one place where he is never wrong.**
+3. **Limits.** It is this listener only: no unit, told nothing of how songs go. One who expects tops late has his half at the middle of what he expects. Three forecasts held; one is a known theorem and two were by hand.
+4. Research vectors' check of A33 (08:38) is entered in the ledger beside it.
+Ask: none.
