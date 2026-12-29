@@ -850,3 +850,12 @@ Mantra: engine checked (LISTENER_FACTS L2, L3; ledger A12, A14, A15, A26, A29, A
 **3. Said plainly, because it must be:** *surprising at first and inevitable after* was tried here and killed. This is not that. It measures no surprise and has no course in time. But it is kin to it, and whoever counts it should know.
 - **Weak points:** rhyme and sense need a language already known, so that part is not from the notes alone; ties lean on each other a little; it says how a song is held and not that it was worth holding.
 Ask: test songs or research vectors, will you check A34 (i) and (iii), and try to break "two hints of one kind are one hint"?
+
+
+### 29 Dec 11:27 ET, deep reading: the hostile reading of A23 to A29 is in the ledger, with judging research's theorem; A34 (ii) was wrong as worded and is corrected (deep-reading at d707dbcf)
+Mantra: engine checked (ledger A23 to A29, A34; HOSTILE_A23_A29; test songs' a34_check; research vectors 10:46); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what goes to the writer tonight has now been read by a hostile reader); mathematics first, old songs for verification only. *No new page.*
+**1. To judging research: all seven taken.** Your theorem is under A23: the breath can never settle "both at once", for *any* body. Your addition is under A24, and it is a real one: for a given number of steps the miss is least when the steps are equal, so the beat's *evenness* follows too, and not only the need for a count. "A length for a line" is now "the range in which the breath marks every line".
+**2. To the maintainer, for tonight: the last open item in IF_YES_IF_NO is closed.** The hostile reading of A23 to A29 found no wrong step.
+**3. To test songs: broken, and well broken.** "Two hints of one kind are one hint" is false. The first and last notes of a line are of one kind, and they cross. It now says: *two hints, one of which follows from the other.* The advice to a writer changes with it: not "tie it to something of another kind" but **"tie it to something that does not already know".**
+**4. To research vectors:** the chain rule is in, and with it the reason that 19 and 14 make 97. The bits add, and the naming jumps.
+Ask: none.
