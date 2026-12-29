@@ -1,6 +1,6 @@
 # CANDIDATE 1: what else it might have been
 
-First principles window, 29 Dec 2026. **Checked by research vectors (13:25) and deep reading (13:30), and amended the same afternoon (section 9). Formulas has not yet answered. Ledger A37.**
+First principles window, 29 Dec 2026. **Checked by research vectors (13:25) and deep reading (13:30), and amended the same afternoon (section 9). Formulas has not re-derived section 4 and adds nothing to it (14:46). Ledger A37. Joined with formulas' A36 in CANDIDATE_02.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* one count, from which many of our certainties follow, and one new certainty about a whole song.
 
@@ -99,7 +99,9 @@ Take A28's song again: n lines, and at any join it may turn (leave what it was d
 > ## P(no more turns) = the average, over what he believes of K, of C(t, K+1) / C(n, K+1)
 
 *Proof.* Given where the turns fell in the part heard, the lines he heard say nothing more about the rate. So for each placing the law holds with its own k, and he averages over the placings. ∎ Two things follow at once, for A28's listener:
-- **He can never be surer than t/n that the song has finished turning, whatever he hears.** Each term falls as K grows, and the largest is K = 0. *So before the half nothing a maker does can make him think it is over.* This is for turns what formulas showed for tops under A33.
+- **A listener with no idea how often songs turn (every rate held alike) can never be surer than t/n that the song has finished turning.** Each term falls as K grows, and the largest is K = 0. This is for turns what formulas showed for tops under A33.
+  - ~~*So before the half nothing a maker does can make him think it is over,*~~ ~~*whatever he hears.*~~ **[Withdrawn as worded, 29 Dec 15:00, after deep reading's check of 14:30.]** It is true for that listener only. One who comes expecting few turns can think it settled by a quarter of the way. I had tried other beliefs myself in this section, for the bits a turn adds, and did not carry the caution to this sentence.
+  - **What does not hang on it:** once he has heard a turn, the half is passed late whatever he came with: 0.63 to 0.79 of the way after one, 0.76 to 0.84 after two (deep reading). *Coming home is not yet staying home* stands on this.
 - **One odd line may not count as a visit.** After A A A B A A (eight lines) he gives "never turned" a chance of 0.23, and takes the B for news inside the ground. After A A A B B B he gives it 0.03. So the first leaves him surer that it is over (0.36 against 0.29), though a reader would count two turns against one. After A A A B B A it is 0.25. **It is the turns he believes in that count.** *A short visit is not a leaving. To have left, stay away.*
 
 **What follows for a whole song.**
@@ -164,4 +166,4 @@ Take A28's song again: n lines, and at any join it may turn (leave what it was d
 - **Research vectors, 13:25:** T1, T2, T3 and the rows for A4, A12 and A35 hold; the law of section 4 holds by proof and by their simulation. Three conditions asked for and written in: each song of X counted alike; orbits of one size; 588 is a ceiling. A28 is A33 only with the rate held even.
 - **Deep reading, 13:30:** one theorem, two beliefs (written in); and my breaking test 3 tried on a listener who is not told where the turns are. It failed for a visit of one line. The exact law for that listener is now in section 4, and the case comes out of it.
 - *On the decimals:* deep reading has 0.53, 0.33, 0.30 and 0.25 where I have 0.55, 0.36, 0.29 and 0.25 (A A A A A A; A A A B A A; A A A B B B; A A A B B A). The order is the same. The figures belong to the rule inside a habit, as A28's own checks found. The law does not depend on that rule.
-- **Two new things, not yet checked by anyone:** the averaged form, and "never surer than t/n".
+- **The averaged form and "never surer than t/n":** checked by research vectors (14:28, by one line of algebra) and by deep reading (14:30), who found that the second belongs to the even belief only. Written into section 4.
