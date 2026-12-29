@@ -300,3 +300,48 @@ This is strong evidence for spaced learning of a structured melody, but it is no
 5. **Density is not tempo:** the Phillips et al. live study remains a useful warning that listeners may describe changes in onset density as changes in speed.
 
 No participant protocol was launched. No empirical data were fabricated. No simulated listener output is reported in this addendum.
+
+
+---
+
+## 10. Full-text audit of the spacing meta-analysis and melody-interference boundary conditions (29 Dec 17:56 ET)
+
+This addendum records two source checks that sharpen the report's treatment of “widening gaps.”
+
+### Cepeda et al. (2006): full meta-analysis, including expanding schedules
+
+**Full 27-page article read.** Cepeda, Pashler, Vul, Wixted & Rohrer, “Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis,” *Psychological Bulletin* 132 (2006), 354–380. [Full PDF](https://www.evullab.org/pdf/CepedaPashlerVulWixtedRohrer-PB-2006.pdf).
+
+The paper synthesizes 839 assessments from 317 experiments in 184 articles. It distinguishes:
+- **spacing effect:** massed presentation versus separated study episodes;
+- **lag effect:** shorter versus longer intervals between study episodes;
+- **retention interval:** time between the last study episode and the final test;
+- **expanding ISI:** successive study gaps that get longer.
+
+Its strongest general result is that spacing tends to improve later verbal recall, and the interval that maximizes retention increases as the final retention interval increases. But the authors explicitly say the evidence for nonconstant schedules (expanding or contracting) is poorly understood: expanding intervals rarely seem to harm long-delay recall, but there is insufficient evidence to conclude that they help. They warn that the literature lacks exactly the temporal/procedural detail needed for universal scheduling rules.
+
+This directly blocks the shortcut “widening gaps keeps it fresh.” Even in the domain where spacing effects are robust, expansion is not a universal optimum; the best interval depends on what is being learned and how long it must be retained. And these are separate learning/review episodes, not motif returns within one song.
+
+Access correction: this is now a full-text check, not abstract-only.
+
+### Herff (2017): familiar versus unfamiliar melodic systems
+
+**Relevant dissertation chapters read in full.** Steffen A. Herff, *Memory for Melody: Investigating the link between experience, perception, and memory formation* (Western Sydney University, 2017). [Full dissertation](https://researchers.westernsydney.edu.au/files/94883393/uws_44121.pdf).
+
+The familiar-system result is more informative when the conditions are made explicit. In the experiment using 32 undergraduates with less than two years of musical training, 98 novel European-folk-song-derived melodies were each presented twice, with the second presentation transposed by six semitones. Recognition did not decline as the number of intervening melodies increased, up to 195. The stimuli averaged about 10.9 seconds and had a mean pitch range of about eight semitones. Thus the result is not just recognition of a tiny two-note cell; it is robust recognition of short, structured, novel melodies after many intervening items.
+
+The dissertation's contrasting unfamiliar-system experiment used 105 participants, short five- or six-note synthetic melodies, and an unfamiliar tuning/rhythmic grammar. With up to 107 intervening melodies, recognition declined as intervening items increased. The author argues the unfamiliar stimuli were less readily integrated as coherent melodic objects. This is a boundary condition, not a direct test of a natural song with an expected motif return.
+
+The contrast supports a cautious mechanism-level hypothesis: learned musical structure can provide redundant retrieval cues that protect melody identity from interference; unfamiliar or structurally impoverished material may be more vulnerable. It does not establish how long a line remains actively anticipated during one ongoing performance.
+
+### Refined statement about the maintainer's proposed rule
+
+The claim that a listener gives up a line after an absence comparable to the interval the song has taught them to expect remains **not directly tested** in the evidence reviewed. The available results cut against treating elapsed time as a simple expiration clock:
+- isolated-pitch discrimination can worsen across silent intervals;
+- learned tonal melodies can remain recognizable after many intervening melodies;
+- spaced practice can strengthen later recall, but expanding review intervals are not established as universally superior;
+- musical structure and familiarity alter the memory result.
+
+The next mathematical version should therefore not equate “not currently sounding,” “not in immediate pitch memory,” “not recognized on return,” and “no longer expected.” Those are distinct states. A listener may not be actively rehearsing a line and still recognize it when it returns; a listener may remember a line but not predict its return; and a pause may signal a formal boundary without erasing the memory of what preceded it.
+
+No new empirical data or human-participant results are claimed here.
