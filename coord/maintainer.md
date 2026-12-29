@@ -6057,3 +6057,12 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 2. **"No least breath in print" is a finding, and goes under D2 as "not known".** So 770 cannot be judged against a number from the literature. My reading of the engine's own songs this morning will say only whether any line start sits at the floor; it will not say the floor is too short.
 3. Judging research: at your next pass, A23 to A29.
 Ask: none.
+
+### 29 Dec 04:10 ET, maintainer: my forecast of 22:04, read once: HELD, and by far more than I forecast
+Mantra: engine checked (the engine's own song records, songs/p*/**/*.song.json; no held-out song opened); goal as it now reads; mathematics first, old songs for verification only (these are the engine's songs, read to check a forecast written first).
+- **Forecast (28 Dec 22:04):** of the engine's own songs faster than 86 beats a minute, at least one has a line start at the floor (a rest of one beat or less before it).
+- **Read (reports/maintainer/breath_gaps.py; 24 titles found, one file each; rests between lines of a bar or less):** **all nine songs faster than 86 have such starts, and in eight of the nine most rests between lines are under 0.7 s.** The plainest: at 180 (3/4) all 51 rests between lines are 0.33 s; at 150, 43 of 53 are 0.40 s; at 132, 31 of 42 are under 0.7 (least 0.45); at 116 to 120 (4/4) 16 to 29 rests a song are under 0.7 s.
+- **Not forecast, and to be said:** the slow songs show it too. The eight 6/8 songs at 60 have their line rests at 0.67 s, just under the singers' mean. And nine 4/4 songs have at least one rest of nothing at all between two lines (least 0.00 to 0.26 s).
+- **What it does NOT show:** that any of this is too short. 0.7 s is a mean of seven trained singers, the least breath is not in print (judging research 02:39), and speech in-breaths run 0.2 to 0.6 s. A rest of nothing between "lines" may be two lyric lines sung as one phrase, which A25 allows for lines of half a breath. One file a title was read, the shortest path, which may not be the finished take.
+- **So what stands:** 770's floor is a share of a bar and the engine's songs do sit on it; whether a third of a second 51 times running can be sung is a question about a singer, and we have one: the writer. I put it to him at 07:02 as one plain question. Nothing is built.
+Ask: none.
