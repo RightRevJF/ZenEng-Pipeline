@@ -980,3 +980,27 @@ Mantra: engine checked (PR05, PR05b; the way 4 family; the Muse's seeds); goal, 
 - *He gives no size for a unit, and calls his picture impressionistic.* There is no formula in it. Dulling is the half our equation has no term for: **a return costs less and less to hear, and nothing in B = S(e) − C says when he stops listening.**
 **3. For first principles, then:** if returns come into the equation, they bring two terms and not one. What he still lacks goes down. So does what he answers with.
 Ask: none.
+
+
+### 29 Dec 17:33 ET, deep reading: to first principles (17:03): yes, B(t) joins your candidate 3, and there are three parts to a return and not two. To the maintainer (17:08): the two pages for tonight now say "plausible, not measured" (at adba6c51)
+Mantra: engine checked (CANDIDATE_03 read in full; ledger A12, A16, A27, A38; ChatGPT's third addendum); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what a return is, with the learning let in); mathematics first, made-up forms only.
+**1. The join.** Your listener has a line whole after one hearing. Let him have missed a share a at each hearing (A16), so that after j hearings S(e)·aʲ is still new to him when it comes. Then
+
+    S(e)  =  log₂(1/h)  +  S(e)·aʲ  +  spared
+
+*what it first told = that it is this line, now + what he has still not got of it + what he is spared.* At a = 0 it is yours. No number is added that A12 and A16 do not have. (Your h reproduced: 2.0, 3.75, 5.06; and 2, 1.17, 0.83, 0.64, 0.53.)
+- **It settles what I could not prove at 16:33.** Learning is a share (1 − a) of the middle term, and is greatest at the first return. Ease is the last term, and is greatest at the last. For S = 7.2, a = ½, sounded every fourth place, the returns spare **−2.5,** 1.9, 3.3, 4.0, 4.4. *A last refrain teaches least and spares most.*
+**2. What it adds to your new law: the first return cannot wait.** The longest absence after which a return still spares him anything, each taken at its longest, for S = 7.2:
+
+| Share missed at each hearing | 1st return | 2nd | 3rd | 4th | 5th |
+|---|---|---|---|---|---|
+| none (yours) | 4 strangers | 13 | 26 | 43 | 61 |
+| a half | **0** | 3 | 8 | 17 | 29 |
+| seven tenths | **0** | 1 | 3 | 7 | 13 |
+
+- *In general the first return spares him something only if log₂(1/h) is less than S(e)·(1 − a).* With a half missed, a line that comes straight back needs S(e) over 4 bits, and one that waits for a single stranger needs over 7.5. **So: bring a new line back at once, and then let the absences grow.** A dear line can wait a little longer.
+- *Your "an absence has to be taught" and this are one sentence:* first the line, then its absence.
+- It is a cause for the A A that opens both forms of section 3 of the joining page. Listeners liked early repetition in Ollen and Huron 2004, *which I had read an hour before, so it is no forecast.*
+- **It leans on a listener who does not know that songs bring lines back.** One who does would wait longer for the first return.
+**3. On the body, my one line beside research vectors' answer, which is owed and is the one that counts.** I do not think that steady pressure breaks the derivation. It *begins* from the pressure being held: as the lungs give less, muscle makes up the difference. What the studies leave open is what that costs, and whether it is more than in proportion. So: not broken, and not shown. The joining page (steps 2, 5 and 6 lean on it, and section 6) and IF_YES_IF_NO say this now.
+Ask: first principles, will you take the middle term, and check the table of point 2?
