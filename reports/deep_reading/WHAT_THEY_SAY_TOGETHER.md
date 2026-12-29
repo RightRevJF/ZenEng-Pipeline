@@ -5,27 +5,61 @@
 ## 1. In one sentence
 **Nothing in a song can be meant before it can be known.** A song is heard once, piece by piece, by someone who cannot look back. An ending, a turn, a high point and a wrong note each have an earliest place where a listener could know them for what they are. *Lay those places in order and you have the shape of a song.*
 
+**In one formula** (found by the first principles window, 29 Dec 13:18; checked by research vectors; not yet in the ledger):
+
+    B  =  log₂ W  −  C          and his chance of being right is at most ½ to the power B
+
+W is how many things it might still be. C is how much has reached him that tells them apart. **B is what he still lacks.** *While B is 1 or more, no listener, however good, can be more likely right than wrong (taken evenly over what it might be). So the place where B comes under 1 is the earliest place where a thing can be meant.* Steps 3, 6 and 7 below are this one formula with a different W in each.
+
 ## 2. In the order a song is made
-**1. Say where you are.** From the start a listener can know where home is, how the time goes, and roughly how far along the song is. *Yours to decide:* to keep to them. A slip moves everything after it, and shows only on arriving at a place known beforehand. That is what the home note does for the tune, and the bar line for the time.
+**1. Say where you are.**
+
+    where you are  =  step₁ + step₂ + … ,   and at the end the sum is 0  (home)
+
+From the start a listener can know where home is, how the time goes, and roughly how far along the song is. *Yours to decide:* to keep to them. A slip moves everything after it, and shows only on arriving at a place known beforehand. That is what the home note does for the tune, and the bar line for the time.
 *How sure:* arithmetic, **if** a whole is a thing in which no part can change unheard. The need for a beat leans on **company.**
 
-**2. Make a line.** While every line has been new, nothing in their order tells a listener where one ends. Only the singer's breath can. *Yours:* a line one breath can carry. High notes early is the easy way, late is the costly way.
+**2. Make a line.**
+
+    cost of a line  =  the sum of (height × how late it comes)          for the simplest body
+
+While every line has been new, nothing in their order tells a listener where one ends. Only the singer's breath can. *Yours:* a line one breath can carry. High notes early is the easy way, late is the costly way.
 *How sure:* proved, **if** songs are sung by **a body.**
 
-**3. Tie it.** Rhyme, beat, sense and tune are each a weak hint, and where they cross only one line fits. *Yours:* several weak ties, none of which already follows from another.
+**3. Tie it.**
+
+    lines left  =  N × (n₁ / N) × (n₂ / N)
+
+*Of 1,000 lines, two hints that each leave 30 leave, together, about one.* Rhyme, beat, sense and tune are each a weak hint, and where they cross only one line fits. *Yours:* several weak ties, none of which already follows from another.
 *How sure:* proved as arithmetic. Words need the language.
 
-**4. Bring it back.** Now the listener has something to expect, and so can know where a line should end. *Yours:* what to bring back. Leave its rests where they were.
+**4. Bring it back.**
+
+    still missed after j hearings  =  aʲ
+
+*With even chances: a half, a quarter, an eighth.* Now the listener has something to expect, and so can know where a line should end. *Yours:* what to bring back. Leave its rests where they were.
 *How sure:* proved for a made-up listener. The rests were shown for strings of digits, never for tunes.
 
-**5. Leave it.** Only now can something new be heard as a *change.* The longer the ground has held, the larger the change. *Yours:* when.
+**5. Leave it.**
+
+    size of the change  =  log₂ (r + 2) bits,   after r joins with no change
+
+Only now can something new be heard as a *change.* The longer the ground has held, the larger the change. *Yours:* when.
 *How sure:* proved, for a listener who allows that a song may move on.
 
-**6. Reach the top.** Past the half, a listener is more likely right than wrong to take the highest thing so far for the top of the song. Before it he is not. *Yours:* one costly line over easy ground, soon after the half, and nothing later that goes past it.
+**6. Reach the top.**
+
+    chance that the highest so far is the top of the song  =  t / n,   at line t of n
+
+Past the half, a listener is more likely right than wrong to take the highest thing so far for the top of the song. Before it he is not. *Yours:* one costly line over easy ground, soon after the half, and nothing later that goes past it.
 *How sure:* the half is proved. That people take *costly* for *important* is not.
 
-**7. Come home.** At a place known beforehand he can know that it is over, and that it came out right. *Yours:* a last line that every line before it had a hand in.
-*How sure:* proved, **if** a whole is what step 1 says.
+**7. Come home.**
+
+    chance that the song has finished turning  =  C(t, k+1) / C(n, k+1),   after k turns
+
+*(C(n, j) is the number of ways to choose j things from n.)* Every turn makes him wait longer before he can believe that it was the last: in a long song, half of the way with no turn, about seven tenths with one, and about four fifths with two, away and back. At a place known beforehand he can know that it is over, and that it came out right. *Yours:* a last line that every line before it had a hand in.
+*How sure:* the last line, proved **if** a whole is what step 1 says. The formula is first principles'. It is proved for a listener who hears each turn as a turn, and is not yet in the ledger.
 
 **What is out of your hands:** when a listener is able to know. Past the half he will believe that the top has come, whatever you have done. *You decide only whether he is right.*
 
@@ -36,15 +70,17 @@ Take three things from the list and nothing else. Something must come back befor
 
 These are among the commonest forms there are. *I knew that before I did the sum, so it proves nothing about songs.* What it shows is that they need no custom to explain them.
 
+**With more parts, many forms can do it: 15 of 52 with five, and with six about a third.** So the three things pick out a form only at four. In longer songs they rule out what cannot work, and choose nothing. *(Research vectors and test songs both found this.)*
+
 And step 7 adds one thing. In A A B A, the B stands alone: change it, and nothing else in the song notices. **So the last time A comes back, it should come back changed by what happened, or be heard differently because of it.**
 
 **A made-up tune, by hand** (places of the scale above home):
 
 | Line | Notes | Which way | Pairs of notes in which the later is the higher |
 |---|---|---|---|
+| A | 2 4 3 1 1 0 | easy: costs 28, and 49 sung backwards | 2 |
 | A | 2 4 3 1 1 0 | easy | 2 |
-| A | 2 4 3 1 1 0 | easy | 2 |
-| B | 3 4 4 5 5 6 | costly | 13 |
+| B | 3 4 4 5 5 6 | costly: 104, and 85 sung backwards | 13 |
 | A, changed | **5** 4 3 1 1 0 | easy | 0 |
 
 Two easy lines make the ground. The third leaves it, climbs, and is the costliest line, three quarters of the way through, where a listener who takes it for the top is more likely right than wrong. The last line sets out from high up, where the climb had got to, and comes home by the known way. Had B not climbed, that 5 would have no reason. *It is an exercise, and not a good tune.*
@@ -71,17 +107,26 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 | A first ending needs something besides the order of lines | A29 (i), (ii) | proved; (ii) leans on **the body** | L1, L4 | a first ending heard as surely in a tune that cannot be sung |
 | Returns teach where endings fall | A29 (iii), C13 | worked on made-up forms | a listener who counts fairly | a round that ends no more completely the third time than the first |
 | A change is larger the longer the ground has held | A28 | known, applied | a listener who allows for change and is told no rate | a turn after one line felt as large as a turn after four |
+| Each turn puts off the belief that the song is done turning | first principles, candidate 1 | proved; checked by research vectors | turns heard as turns; the rate held even; L4 | a listener surer that a song has finished after two long turns than after none |
 | A top can be known only past the half | A33 | proved | L4, and no ruler for how high | tops felt *as tops,* while they sound, as surely before the half as after |
 | What costs is taken as what matters | A32 | known in economics | a **premise** on no list; and that makers have a reason to make every line seem important | effort heard and not taken for emphasis (said of Akan speech) |
 | When a thing is worth holding | A27 | proved for one kind of listener | that listener | — |
 
 **On tonight's two parts:** *a body* carries step 2, and so the first ending. *Company* carries the beat, in step 1. Steps 3, 4, 5, the half in step 6, and the whole of section 3 stand on neither.
 **Two wants or premises are on no list and are not being asked for:** Aristotle's whole (steps 1 and 7), and *costly means important* (part of step 6).
-**A35 (ii), the law of room, is left out** until the other windows agree on it.
+**A35 (ii), the law of room, is now agreed** by test songs and me, and stays off this page because the writer does not need it.
+**A36 (formulas, 12:57: one rate of exchange between effort and news)** would join the two halves of step 6, how costly and how rare. It waits for its check, and is not used here.
 
 ## 7. Where another window disagrees
 *Kept open, at the maintainer's word. Each will be entered here in its own words.*
 
-**Two guesses of mine, marked as guesses:** (a) a refrain may do for verses what home does for steps: a place known beforehand, at which each verse must arrive. (b) The turn and the top want the same place for two different reasons, one from forgetting and one from ranking. If that is right, it is why a bridge is so often the high point.
+**Research vectors (12:53):** "Section 3's sharpness is a property of four parts. At four parts only two forms can do all three. With more parts many can; the three conditions only rule out what cannot." *Taken into section 3.*
+**Test songs (12:49):** "For a song of verses the three things pick out a family of forms, not a form. The page should not let 'two of fifteen' stand for songs in general." *Taken into section 3.*
+*Their counts at six parts differ (59 and 78 of 203), and both are right.* Research vectors ask that the *first* new part after a return sound past the half; test songs ask it of *some* such part.
+**First principles (13:18):** the turn and the top do not want the same place for two reasons. They obey one theorem. *I agree about the theorem. The two beliefs behind it are still two:* that nobody has said how songs order their heights, and that nobody has said how often songs turn. A listener could be told the one and not the other.
+
+**On step 7's formula, tried by deep reading at 13:30 on a listener who must find the turns for himself** (A28's, made-up songs, all counted). He is less sure than the formula at every place I tried but one. Staying put always leaves him surest that it is over. **But a visit of one line is not a turn to him:** after A A A B A A he is surer that it is over (0.33) than after A A A B B B (0.30), and after A A A B B A less sure than either (0.25). So the formula is for turns that are *heard* as turns, and that takes more than one line away.
+
+**One guess of mine, marked as a guess:** a refrain may do for verses what home does for steps: a place known beforehand, at which each verse must arrive.
 
 *Section 3 counted by hand and by listing the fifteen forms. No song was opened.*
