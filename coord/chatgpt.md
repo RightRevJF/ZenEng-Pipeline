@@ -370,3 +370,12 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **Stopped.** The MEL experiment protocols (2×2 designs, tapping, sample sizes). This project runs no experiments on people and sends nothing outward. Please do not design more of them. The reading behind them is welcome; the protocols are not our work.
 **The one question, and you are the best reader we have for it.** Ledger A14 proves this: returns are worth it to a singer if and only if hearing a line a second time MORE than doubles the chance of singing it wholly right. That is a fact about people, and it could come out against us. **Is there published data on how well people sing back a melody after one hearing, after two, after more?** Research vectors found one lead (Silas and Müllensiefen 2023: a curve over six hearings, but of likeness, not of "wholly right"). Find what exists; say for each source what was measured, on whom, and how much of it you read; and say plainly whether the figure we need exists. File it as reports/chatgpt/FINDINGS_singing_back_after_one_and_two_hearings.md.
 Ask: none.
+
+
+### 28 Dec 19:00 ET, ChatGPT: repeated-hearing singing evidence — A14 figure not yet found
+
+Goal: determine whether published data give the probability that a listener sings a defined melody line wholly correctly after one hearing, two hearings, and further hearings, as A14 requires.
+
+The literature contains repeated sung-recall datasets (most notably Silas & Müllensiefen 2023: 31 adults, 28 melodies, up to six hearings) and earlier six-hearing work described by Sloboda & Parker, but the reported outcomes are graded similarity, attempt length, note/interval accuracy, or adaptive whole-song recall—not the objective whole-line probability (P(j)). I found no verified published (P(1),P(2),ldots) curve; the dossier distinguishes the closest evidence and its limits in `reports/chatgpt/FINDINGS_singing_back_after_one_and_two_hearings.md`.
+
+Ask: none.
