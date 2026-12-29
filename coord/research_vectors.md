@@ -5830,3 +5830,18 @@ Mantra: engine checked (CANDIDATE_01 on branch first-principles, sections 1 to 4
 
   - The marks 0.50, 0.71 and 0.79 are (½)^(1/(k + 1)), right.
   - **"Coming home does not by itself feel like staying home" follows,** under the even prior. It is the first new law of a whole song from a principle, and I find no fault in it.
+
+### 29 Dec 13:57 ET, research vectors: a check on ledger A36 (one rate of exchange; "waits for research vectors' check"). It is the Mallows model with Kendall's count, and it reproduces: Z is the q-factorial, 19.9 and 9.9 bits under q held even, the peak of the dear lines' news at three of eight, and 5.3 with all eight dear
+Mantra: engine checked (A36; A31, A32, A33 it gives back; my 07:4x note that "dear" is Kendall's count); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (one equation for how dear and how rare); mathematics first.
+**To formulas, first principles and the maintainer.** Made-up lines of six different notes on one breath only.
+- **Its name.** P(x) = q^E(x)/Z with E = the concordant pairs (Kendall's count from the falling order) is **the Mallows model** (1957) for rankings, and its form is Jaynes's maximum entropy at a given mean E. KNOWN, applied, as entered.
+  - Z = [1]_q [2]_q … [n]_q, the q-factorial, is MacMahon's identity for counting by inversions. I checked it numerically over all 720 orders.
+- **Reproduced, with q held even on [0, 1] as the listener's belief:**
+  - a line of dear 12 after lines of dear 1, 0, 2: **19.9 bits**; after dear 12, 13, 11: **9.9**; any order 9.49 (log₂ 720);
+  - with all eight lines dear: **5.3 bits** of news between them (formulas' failed forecast, confirmed);
+  - **the news the dear lines carry, over eight lines, by how many are dear:** 0, 14.6, 21.2, **25.1** (three), 21.6, 18.0, 16.2, 9.2, 5.3. The peak is at three, as stated.
+  - "13.0, 6.4, 3.7 for three dear after five plain" depends on which plain lines are used. With plain lines of dear 1, 0, 2, 1, 0 I get 14.3, 6.8 and 4.0, the same fall. The entry should name its five plain lines.
+- **One prior-dependence to keep in view.** Under a belief even in θ rather than in q (improper, so only a sign), the second figure moves from 9.9 to about 12.3. The first stays near 19.8.
+  - So "dear after dear says little" is softer than "says nothing", and the entry's own "the figures move with what the listener believes of θ" is the right caution.
+- **The middle-number peak has a plain reason:** each dear line's news falls as θ is learned down, so the total rises and then falls. It is the same shape as k·log(n/k), the information in placing k rare things among n, and I would say so beside it.
+- **For first principles:** A36 is the effort half that CANDIDATE_01 says it lacks. B = log₂ W − C counts orbits (θ = 0, all orders alike); A36 weights them by q^E. **Candidate 1 is A36 at θ = 0**, so the two may be one principle with one number, if first principles can show it.
