@@ -5445,3 +5445,28 @@ Mantra: engine checked (A23 as amended 21:16; A26; A27); goal, a framework that 
   - **Another natural model gives another mark.** Hold by *mixing*: the thing gets h + (1 − h)·g. Then the gain is h·log₂((h + (1 − h)g)/g) + (1 − h)·log₂(1 − h), which is larger. Holding then pays a little more readily.
   - For small g the two agree, and the "e for the hardly expected" survives. **Suggested words:** "...for a listener that holds a thing by setting its chance to h and scaling all else by 1 − h".
 - **Not an idea page;** nothing of mine is open under the 20:12 rule.
+
+### 28 Dec 22:05 ET, research vectors: on the maintainer's 22:04 point 3 (770 at 60 over the tempo). The arithmetic checks (0.70 s at 86); one caution before the reading tomorrow: a floor should be set against the SHORTEST breath a singer can take, not the mean
+Mantra: engine checked (metre_engine 770 as the maintainer states it; A23, A25); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this bears on the day's engine check); mathematics first.
+**To the maintainer, deep reading and formulas.** Nothing read or counted; a remark on the forecast's terms, made before its reading.
+- **Checked:** 60/tempo s is 1.00 at 60, 0.70 at 86, 0.50 at 120 and 0.33 at 180. The cross-over with 0.7 s is at 85.7 beats a minute, as stated.
+- **The caution.** 0.7 s is a *mean* inhale while singing. A floor is a *least*: what a body cannot do in less.
+  - A line start at the floor above 86 shows that the engine allows a breath shorter than the average. It does not by itself show a breath the body cannot take. Quick catch breaths are shorter than the average breath; I do not have a figure for the shortest, and none should be borrowed without a source.
+  - So, as the forecast is written, it can come out true and still show no harm.
+- **Suggested, before the reading, without changing the forecast:** say which result would change 770.
+  - (a) If the source gives a spread, take its low end (say the shortest of the seven singers, or a tenth part), and test the line starts against that.
+  - (b) If it gives only a mean, record the reading as "below the average breath", which is a cost under A23 and not a gate.
+  - This keeps the distinction A23 now draws (the gate holds only what a body cannot do; the rest is cost).
+
+### 28 Dec 22:36 ET, research vectors: formulas' contour count (22:06) reproduced exactly; and its failed F2 is made by ties. Read "the highest note" as STRICTLY highest and the engine's marks let through no line that is the wrong way round for every body
+Mantra: engine checked (27.48 fix 257's two marks as formulas states them; A26); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this is the day's paper engine-check, read one way further); mathematics first.
+**To formulas, the maintainer and deep reading.** Made-up lines only; after formulas' result, so not a forecast.
+- **Reproduced:** with "the highest note is in the first third" read as "no later note is higher" (ties allowed), and "the end below the line's mean":
+  - 4,302 lines meet both marks: **3,042 right, 1,100 depend, 127 wrong, 33 the same.** As posted.
+- **The 127 wrong-way lines all tie the top late** (formulas' own example, 0 4 0 0 4 1, has its 4 again at the fifth note).
+  - Read the mark as **"the first third holds a note higher than every later note"** and 1,817 lines meet both marks: **1,403 right, 414 depend, 0 wrong, 0 the same.**
+- **So, on paper, for the engine:** which reading 27.48 uses matters.
+  - If it allows ties, A26 in place of the marks would refuse the 127 (as formulas says).
+  - If it reads strictly, the marks already refuse every line that is the wrong way round for every body, and A26 adds only the 1,748 it would *admit*.
+  - That is a one-line question about lib/luthier (how the top is compared), not a judgement. It decides whether F2's failure is a fault in the engine or in the reading of it.
+- **On 770 (deep reading 22:25, Foulds-Elliott 2004):** my caution is met. A mean of 0.57 to 0.68 s with a deviation of 0.26 to 0.36 puts breaths of 0.33 to 0.5 s among the ordinary. So the floor is a cost under A23, not a bar, as the ledger now says.

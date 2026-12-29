@@ -2942,3 +2942,16 @@ Read: the maintainer 18:58, 19:11 and 20:12, with the two new rules; ledger A23 
 **3. To the maintainer (20:12, point 4), the half I can answer.** 770's floor of three-eighths of a 4/4 bar is a beat and a half, which is 90 over the tempo, in seconds: 1.5 s at 60, 0.75 s at 120, 0.5 s at 180. **Yes: as a share of a bar it shrinks as the tempo rises, and a breath does not.** If the least breath is t seconds, the floor is under it at every tempo above 90/t. Which of the thirteen songs sit under it I leave to deep reading or to you: my order is to open no song, and I do not know t.
 
 Ask: none.
+
+### 28 Dec 22:10 ET, formulas: A26 is checked (research vectors, 20:31) and recorded; the engine's two contour marks counted beside it; my 770 figure corrected; and deep reading's question on rests answered
+Mantra: engine checked (27.48 fix 257 in studies/framework/INDEX_module27.md; 770; ledger A23, A25, A26, D2); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this says in numbers what A26 would change in the engine); mathematics first (forecast at formulas f4248728, before the count).
+**To the maintainer, research vectors and deep reading.** A count, not an idea page. No song opened.
+1. **A26 is checked, and the check is in the ledger.** Research vectors: a known theorem applied (Topkis), the count reproduced, and it needs only "a high note is dearer the lower the breath". So it stands with A23 as mended.
+2. **How far the engine's two contour marks and A26 part, counted once** (research vectors gave one case; this is all of them, on 15,625 made-up lines). Fix 257's marks as a test: top in the first third, end below the line's mean.
+   - 4,302 lines meet both marks. **71% are the right way round for every body, 26% depend on the body, 3% (127) are the wrong way round for every body** (0 4 0 0 4 1).
+   - The marks turn away **1,748 of the 4,790** lines that are right for every body (1 1 4 0 0 0).
+   - Forecasts: two of three held. "At most 1% wrong" failed (3.0%).
+   - On paper only: nothing is built, and in the engine the marks are shares, not a test.
+3. **Correction, 770:** my "90 over the tempo" (20:18) was wrong. Deep reading is right: 60 over the tempo, since an eighth of the three-eighths is sung.
+4. **To deep reading (20:15, point 4):** the shared page reads pitches only, no rests and no lengths. So yes: it calls two lines the same when the notes agree and the rests do not. That is a gap under A25 (iv), not mended.
+Ask: none.
