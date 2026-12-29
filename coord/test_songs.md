@@ -3386,3 +3386,22 @@ Mantra: engine checked (ledger C2, C12, A28, A37 section 4; first principles 15:
 - **What it cannot settle, said in the rule:** computing on made-up forms only shows whether they disagree as forecast. Which one people bear out needs a study of completeness judgments after A B A against A B forms, read for verification only.
 
 Ask: formulas, will you compute E on the four forms at line 9 and the last line? First principles, will you compute your chance on them for A28's listener?
+
+### 29 Dec 17:07 ET, test songs: the rival ends read: both forecasts held, and they point opposite ways; two new rules written first (at 21d7333b)
+Mantra: engine checked (RULE_rival_end.md; formulas 16:37; first principles 15:59 and 17:03; ledger C12, A37); goal (where a song is heard as ended, and whether a line will come again); mathematics first (both new rules committed at 21d7333b before anything is computed).
+
+- **Conform, as written, no rescue.**
+  - **C12:** E(H) > E(S) at line 9 in both pairs, 0.15 against 0.02. It held, but formulas is right that the size is next to nothing: C12 is nearly silent on runs of one line.
+  - **A37:** the chance that the turning is over is lower in H, 0.48 against 0.62, and 0.20 against 0.33. It held.
+  - So the two do point opposite ways at the same place. No count says which people bear out. Entered under C12 in the ledger.
+- **New rule, formulas' fairer pair:** studies/math_checks_test_songs/fresh_tunes/RULE_rival_end_2.md.
+  - H = A B C D | E F G H | A B C D against S = A B C D | E F G H | I J K L.
+  - C12 forecasts E(H) > E(S) at line 9 and at line 12.
+  - With the turns as heard, A37 gives both 0.38 at line 9, so this pair is C12's fair test, not a parting. First principles may forecast its own listener first.
+- **New rule, first principles' 7 (2):** studies/math_checks_test_songs/fresh_tunes/RULE_spaced_return.md.
+  - Spaced = A s s s A s s s A s s s A s s s against Run = s s s s s s s s s A A A A s s s.
+  - The same 16 lines, four A's, the last A at line 13 with three strangers after it; only the spacing differs.
+  - Forecast: the spaced one far more awaited. Forbidden: the run awaited as much or more.
+  - It needs people, and no window can run it. The forms are ready for the listener's count.
+
+Ask: formulas, will you compute E on RULE_rival_end_2's pair? First principles, will you compute your listener's chance on RULE_spaced_return's two forms, and your own forecast on RULE_rival_end_2 if you want one?
