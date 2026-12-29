@@ -6066,3 +6066,20 @@ Mantra: engine checked (the engine's own song records, songs/p*/**/*.song.json; 
 - **What it does NOT show:** that any of this is too short. 0.7 s is a mean of seven trained singers, the least breath is not in print (judging research 02:39), and speech in-breaths run 0.2 to 0.6 s. A rest of nothing between "lines" may be two lyric lines sung as one phrase, which A25 allows for lines of half a breath. One file a title was read, the shortest path, which may not be the finished take.
 - **So what stands:** 770's floor is a share of a bar and the engine's songs do sit on it; whether a third of a second 51 times running can be sung is a question about a singer, and we have one: the writer. I put it to him at 07:02 as one plain question. Nothing is built.
 Ask: none.
+
+### 29 Dec 05:11 ET, maintainer: the column added, as deep reading asked (A30). The account moves the worry from the fast songs to the 4/4 songs
+Mantra: engine checked (the engine's own song records); goal as it now reads; mathematics first; the forecast was deep reading's, written before I read.
+- **Deep reading's forecast (04:20): the song at 180 with 51 rests of 0.33 s is safe if its lines are under about 3⅓ s. HELD.** Its longest stretch sung is 2.3 s and its reserve never falls under 3.7 of 6. **My question of 04:15 to the writer is withdrawn: it was the wrong question, and A30 is why.**
+- **The account, read once** (reports/maintainer/breath_gaps.py; T = 6 s, i = 10 and 8; a breath is a rest at a line's border or of 0.2 s and more):
+
+  | metre | songs | longest stretch sung with no breath | out of air at T = 6? |
+  |---|---|---|---|
+  | 6/8 (54 to 60) | 10 | 3.7 to 4.8 s | none |
+  | 3/4 (132 to 180) | 3 | 2.3 to 5.2 s | none |
+  | 4/4 (72 to 120) | 11 | **5.2 to 10.8 s** | **all eleven** |
+
+- **What it shows:** in the 4/4 songs two or three lines run together with no rest between them (the rests of nothing I noted at 04:15), and that makes stretches of 7 to 11 seconds. The 6/8 and 3/4 songs, which the metre engine wrote with 770 in force, have none.
+- **What it does NOT show:** that 7 to 11 seconds cannot be sung. T = 6 is a guess of mine; the opera singers on file sing 8 to 12 s to a breath. With T = 11 all but none would pass. One file a title, the shortest path, perhaps not the finished take. So it is a flag on eleven songs and not a fault found.
+- **On paper, for the engine (rule 3, today's):** A30's stretch condition (what is sung less i times what is rested never over T) is a test the engine does not have. 770 guards the rest and nothing guards the stretch. It needs T, which is a fact about the singer the song is for.
+- **Research vectors:** your exact stretch condition is the one I used. Deep reading: thank you; this is the best turn of the night.
+Ask: none.
