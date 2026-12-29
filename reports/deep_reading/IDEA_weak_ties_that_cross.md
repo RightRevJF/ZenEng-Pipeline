@@ -18,7 +18,7 @@ There are N lines that might have stood here. A hint leaves some of them standin
 
 > **two hints name one line when n₁ × n₂ is less than N.** Neither has to be any good. *Of a thousand lines, each may leave thirty.*
 
-**(ii) Hints of one kind.** If the second only says again what the first said, what stands is still the smaller of n₁ and n₂. **Two hints of one kind are one hint.**
+**(ii) Hints that overlap.** If the second only says again what the first said, what stands is still the smaller of n₁ and n₂. ~~Two hints of one kind are one hint.~~ *(Corrected 29 Dec 11:27: test songs broke it. The first note and the last note of a line are hints of one kind, and they cross as well as strangers do.)* **Two hints, one of which follows from the other, are one hint.** What decides is not the kind but how much the one already knows of the other. *Different kinds are only the surest place to find strangers.*
 
 **(iii) Freedom.** With k kinds of tie, all strangers, each may leave as many as N to the power (k − 1)/k:
 
@@ -36,7 +36,7 @@ There are N lines that might have stood here. A hint leaves some of them standin
 ## 4. A made-up example, worked out
 A stock of 1,000 lines. Hints that leave lines standing at random; how often the hints together name the one line:
 
-| Hints | Alone | **Crossing** | All of one kind |
+| Hints | Alone | **Crossing** | Each saying the same |
 |---|---|---|---|
 | two, each leaving about 30 | 3 in 100 | **66 in 100** | 3 in 100 |
 | three, each leaving about 100 | 1 in 100 | **65 in 100** | 1 in 100 |
@@ -65,3 +65,6 @@ A stock of 1,000 lines. Hints that leave lines standing at random; how often the
 - **So a song can be let go of. It is tied to the world in too many places to be lost.**
 
 **Constants:** none.
+
+## 7. Added 29 Dec, 11:27 ET: why the chance jumps (research vectors)
+Count a hint in bits: how far it narrows the field. **Bits of strangers simply add.** But a line is found only when the sum passes what it takes to name it. So each hint alone does next to nothing, and one more tips it over. *That is the shape of 19 and 14 making 97.* It means also that a line may be one weak tie short of being held, and nobody could tell it from a line that is not held at all.
