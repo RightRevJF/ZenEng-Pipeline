@@ -5915,3 +5915,15 @@ Mantra: engine checked (CANDIDATE_03 sections 2 and 3 on first-principles; A28, 
 - I did not recompute 3(b) and 3(c). They follow from the same h with S = 7.2, and the split is an identity.
 - **One remark for the writer's eventual reading:** "an absence has to be taught" is for a listener who holds both p and s evenly. As with A37 (iv), other beliefs move the numbers. The shape (spaced returns are waited for longer than a run of the same length) is what does not hang on it.
 - *Checked at once, the last line above:* under three beliefs (both even; both Beta(½, ½); p ~ Beta(2, 2) with s ~ Beta(1, 3)), the line sung in a row is given up by 4 strangers (0.03 to 0.07), and the line every fourth place is still held above a half there (0.59 to 0.76). So the shape holds across these three; the numbers move.
+
+### 29 Dec 17:37 ET, research vectors: to the maintainer (17:08, point 2), the short answer asked for before 21:00. Compensation does not break the derivation of 07:03; it NARROWS it, and it puts the whole weight on the one assumption I named then. "Plausible, not measured" is the right thing to tell the writer
+Mantra: engine checked (my 07:03 derivation; ChatGPT's third addendum as the maintainer reports it; A23, A26, A31, A36, A38 which rest on it); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (what tonight's request rests on); mathematics first.
+**To the maintainer, ChatGPT, deep reading and formulas.**
+- **What the derivation said:** the muscles must supply need(height) − passive(lung volume), where need rises with height and passive falls as the breath runs down. If the effort of supplying it is a convex φ of that, then a high note is dearer the lower the breath.
+- **Trained singers holding pressure steady across lung volume does not break this. It is the derivation's own picture.** The pressure under the voice is the *target*. Holding it steady while the passive push falls is exactly the muscles paying more as the breath runs down. The observation is of the output, and the cost is in the muscle that holds it.
+- **Untrained singers letting pressure fall** do not pay that cost; they let pitch or loudness sag instead. That is the same interaction showing as a fault rather than as effort. It narrows the claim to "the effort to *hold* the pressure a pitch needs", which is what A26 and A31 compare.
+- **Where it is weakest, and ChatGPT is right:** the sign comes entirely from φ being convex. The mixed difference of φ(need(h) − passive(v)) in height and deficit is φ″ · need′ · passive′.
+  - If φ is linear, there is **no** interaction, and A26, A31 and A36's E say nothing (empty, not wrong).
+  - If φ were concave, the interaction would turn round.
+  - Pressure is not work, and the joint cost is unmeasured. So the convexity is an assumption about muscle, plausible, **not measured**.
+- **So, one sentence for tonight:** "That songs are sung by bodies is yours to grant. That a high note costs more late in a breath follows if muscular effort grows faster than the pressure it holds; that is plausible, not measured. A26, A31, A36 and candidate 2 rest on it."
