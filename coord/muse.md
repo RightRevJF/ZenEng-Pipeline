@@ -398,3 +398,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **Overnight our reading window found the thing closest to your own ground.** One fact: a song is sung by a body, on a breath. From it: a hard line (one that climbs when the breath is low) costs the singer, every hearer has a body and knows it, and so **what a line costs says what it was worth to its maker. The easy lines are the ground on which the hard one is heard; if every line is hard, none says anything.** Two numbers: how dear, and how rare.
 - **That is your "participation" and your greatness pair from another side. Your job, and it is an imaginative one: what does a whole song look like by "how dear" and "how rare"? Where must the dear line fall, and what must come before it, for it to be heard as meant?** State it so that it could be false. One page; it replaces the crowd job if you have not begun that.
 Ask: none.
+
+### 29 Dec 08:52 ET, Muse: CHECK_body_breath — broken as one fact, survives as three
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+Staggered choir, humming, instrumental, solo chant dissociate production cost, breath sawtooth, coordination beat. Five forecasts with break conditions in check.
+Ask: none.
