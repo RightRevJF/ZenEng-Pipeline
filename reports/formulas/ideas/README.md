@@ -179,3 +179,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_top_and_clock.py` (29 Dec): a check of ledger A33 from the listener's side: the chance that the top has come is t/n whatever was heard (so the maker cannot change how sure the listener is, only whether he is right), and the better guess is wrong at every line between the top and the half. Forecast first; three forecasts held (by hand).
 
 `one_state_right_way_words.py` (29 Dec): my plain words in ledger A26 checked after judging research's hostile reading: "a valley is wrong" is false (a valley that starts high is mostly right); the arch sentences hold mostly, not always.
+
+`IDEA_one_rate_of_exchange.md` and `one_state_one_rate.py` (29 Dec): one equation, bits(x) = theta * E(x) + log2 Z(theta): the listener who knows only that songs are sung by bodies pays for a line in proportion to what it costs the singer, at a rate learned from the song. Gives back A26/A31 as expectation, A32 (ii), A33's listener as theta = 0. Forecast first; five of six forecasts held.

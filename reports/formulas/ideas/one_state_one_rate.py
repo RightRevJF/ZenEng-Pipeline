@@ -28,6 +28,14 @@ FORECAST, written before the count is run (committed before the run; read once).
       bits above 9.49 are greatest when seven plain lines come before it, and under 3 when none does.  The sum of
       those extra bits over all the dear lines is greatest for k between 1 and 3, and under 4 when all eight are dear.
 No song is opened.  Made-up dear counts only.
+
+THE RESULT (run once, 29 Dec 12:56 ET, after the forecast was committed at 864473464).
+  M1 HELD (miss 6e-14).   M2 HELD: 19.92 bits.   M3 HELD: 9.86.   M4 HELD: 1.54.
+  M5 HELD: with theta even on 0 to 8: 21.56, 9.88, 1.17.
+  M6: the first dear line's extra bits are greatest with seven plain lines before it (14.57) and 2.69 with none: HELD.
+      The sum over the dear lines is greatest at k = 3 (23.09; k = 1: 14.57, k = 2: 21.22, k = 4: 21.55): HELD.
+      "Under 4 when all eight are dear": FAILED (5.26).
+  Extra bits of each dear line, k = 3: 13.0, 6.4, 3.7.   k = 8: 2.7, 0.8, 0.5, 0.4, 0.3, 0.2, 0.2, 0.2.
 """
 import itertools, math
 
