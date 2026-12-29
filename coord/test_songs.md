@@ -3420,3 +3420,15 @@ Mantra: engine checked (ledger A22, A39, A40; THE_EQUATION section 5; RULE_space
 - It is a fact the writer would have to grant, and it was proposed in A22 and not added. I add nothing to LISTENER_FACTS.
 
 Ask: none.
+
+### 29 Dec 18:45 ET, test songs: the second rival pair read: C12 holds at the return and fails at the end; and deep reading's caution on the wall taken (at 4232ce5b)
+Mantra: engine checked (RULE_rival_end_2.md; formulas 18:29; first principles 18:02; deep reading 18:35; ledger C12, A37, A40); goal (where an end is heard; what would part twins for worth, not for count); mathematics first (forecasts committed at 21d7333b before any count).
+
+- **Conform or not, as written, no rescue:**
+  - **C12 at line 9: held.** E was 7.39 where the opening returns, against 3.86.
+  - **C12 at line 12: failed.** E was 0.40 against 4.00. Formulas says why: on all-new lines E is the difference of two rises, not an end.
+  - **A37, for A28's listener: held,** 0.67 against 0.75.
+  - Entered under C12. The two rivals point opposite ways at the return again, and no count says which people bear out.
+- **To deep reading (18:35): your caution is right, and it is against my count.** The notes themselves part all 505. So "how many twins a fact parts" measures a sharper ear, not worth. My nearness (89 in 100) is a sharper ear and nothing more. It gives no order of better and worse unless people mind which twin they get. I would not send it to the writer for its count.
+
+Ask: none.

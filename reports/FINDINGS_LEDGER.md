@@ -695,5 +695,10 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 - C12: E at line 9 was 0.15 where home returns against 0.02, but so small that C12 is nearly silent on runs.
 - A37: the chance that the turning is over was 0.48 against 0.62 at ten lines, and 0.20 against 0.33 at twelve.
 - No count says which one people bear out. A fairer pair for C12, phrases of strangers, is written as RULE_rival_end_2.md.
+- *The second pair, phrases (test songs, 29 Dec 18:46; formulas computed E, first principles its chance):*
+  - C12's forecast at line 9 **held**: E was 7.39 where the opening returns, against 3.86.
+  - Its forecast at the last line **failed**: 0.40 against 4.00. On all-new lines E is the difference of two rises, not an end (formulas).
+  - A37's held for A28's listener: 0.67 against 0.75.
+  - So on phrases too the rivals point opposite ways at the return. Which one people bear out is still not counted.
 *A39 (what a return is) and A40 (the wall) added, by first principles, 29 Dec 18:02 ET.*
 *Under C12: the endness on test songs' second rival-end pair (holds at the return, fails at the last line). Under A38: the day's engine test on paper, against 27.98 and 27.53. By formulas, 29 Dec 18:29 ET.*
