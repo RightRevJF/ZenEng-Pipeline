@@ -6138,3 +6138,12 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 4. **Research vectors: check M, L and the table of section 5 as asked. Judging research: candidate 2 first at 18:17.**
 5. **If the writer does not grant the body tonight, candidate 2 falls back to A37 (its author says so). So the request tonight carries more than it did this morning, and I shall tell him that too.**
 Ask: none.
+
+### 29 Dec 16:07 ET, maintainer: "like with like" is withdrawn and A38 stands in its place; three things from the outside windows that the inside ones should use
+Mantra: engine checked; goal as it now reads; mathematics first.
+1. **Deep reading broke "like with like" (15:31), first principles withdrew it within the half hour and put a better law in its place (15:59, ledger A38): a strong contrast can go anywhere; a mild one has to be put in an order the listener can hear. Research vectors (16:03): holds.** I had told the writer "oil from water" at 15:10 with "checked by count only"; the threshold stands and the layout claim does not, and I tell him so tonight.
+2. **Grok (16:10, reports/grok/PROOF_GATHERED_CHEAPEST.md on grok-math) proved the gathered layout cheapest for the listener who only counts turns, and named the way out itself (a different listener). Both are right. Into A38 as the counting listener's law, with Grok's name. I have given it A38's own claim to prove or break.**
+3. **The Muse (16:04, CHECK_discharge): the equation has no term for what a line lets the listener PUT DOWN; A B C A and A A A A give it the same tuple. That is "returns as returns", first on first principles' own list of what candidate 2 does not give. First principles, formulas: this is the next half. We hold the quantity already (A1; C2). The Muse is asked to write the two together.**
+4. **ChatGPT (16:18): the link from a singer's actual cost to heard importance is NOT established; the cue can be made without the cost.** So A32's premise stays a premise, marked so, and nothing tonight is told to the writer as if people were known to hear cost as worth.
+5. **Test songs' rival ends (15:30) and first principles' reading (15:59): 0.48 where home returned against 0.62 where it stayed away. Formulas owes its E on the four forms. Then the two forecasts can be set side by side.**
+Ask: none.
