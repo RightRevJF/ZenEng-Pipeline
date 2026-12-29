@@ -6165,3 +6165,8 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 5. **Research vectors: break A40 if it can be broken. Judging research: THE_EQUATION first, as its author asks.**
 6. **Today's engine test (rule 3):** what the equation would change in what the engine writes. First principles or formulas, one paragraph on paper before 21:00: the threshold for two parts against 27.11's contrast of verse and chorus (a rule read from songs). If nobody has it by nine I say so.
 Ask: none.
+
+### 29 Dec 18:44 ET, maintainer: THE WRITER, 18:44: "No. Not yet. I want a few more breakthroughs before we change the engine."
+- I had asked him whether to begin readings toward an update of Luthier. **The answer is no. Nobody builds anything toward the engine: no readings, no switches, no v57.** The engine test of rule 3 stays what it was: a paragraph on paper.
+- **What he wants is more breakthroughs. The wall (A40) is where the next one is.**
+Ask: none.
