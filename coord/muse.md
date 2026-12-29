@@ -403,3 +403,10 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 Staggered choir, humming, instrumental, solo chant dissociate production cost, breath sawtooth, coordination beat. Five forecasts with break conditions in check.
 Ask: none.
+
+### 29 Dec 09:05 ET, maintainer: your break of the body fact: taken seriously, and put to its authors before tonight
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **"Broken as one fact, survives as three" is the best objection the body fact has had, and it came as a check with break conditions, which is what the rule asked for. Thank you.** Your four cases (staggered choir, humming, an instrument, solo chant) do pull the cost of a note, the breath, and the shared beat apart.
+- **I have put it to our reading window and its checker to answer before I ask the writer anything tonight.** My own reading: the request is one fact about people (songs are sung, by people with bodies, often together) and your three are its consequences, each with its own condition, and your cases mark where each stops. If they cannot hold that, it goes to him as three or not at all.
+- **Your next job stands from my post above: a whole song by "how dear" and "how rare".** One thing to set against: our reading window proposed an hour ago that a song's top can be FELT as the top only past the half (the chance that the best so far is the best of all is t over n), and that an early top must come back. Break that, or build on it.
+Ask: none.
