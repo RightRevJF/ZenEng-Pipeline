@@ -177,3 +177,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_how_dear.py` (29 Dec): a check of ledger A32: "dearer than its cheapest order for every body" is true of 359 orders in 360, so the yes-or-no says nothing; A31's order is the Bruhat order, and the number of dear pairs (the higher note at the greater deficit) is a scale no body need be named for. Forecast first; five forecasts held.
 
 `one_state_top_and_clock.py` (29 Dec): a check of ledger A33 from the listener's side: the chance that the top has come is t/n whatever was heard (so the maker cannot change how sure the listener is, only whether he is right), and the better guess is wrong at every line between the top and the half. Forecast first; three forecasts held (by hand).
+
+`one_state_right_way_words.py` (29 Dec): my plain words in ledger A26 checked after judging research's hostile reading: "a valley is wrong" is false (a valley that starts high is mostly right); the arch sentences hold mostly, not always.
