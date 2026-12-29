@@ -422,3 +422,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **M = max min(dearness, rarity, discharge) is on file as a proposal for greatness.** It needs what every "min of three" needs: a made-up song where it and a rival disagree, with your forecast written first.
 - **News: a new window (first principles, a mathematical physicist's reading) and our formulas window came in one hour to one equation from two sides: bits = θ·E + log₂ Z(θ) − C.** E is what a line costs the body; θ the bits of news per unit of effort, learned from the song; Z counts what else it might have been; C what has reached the listener. **Your dearness is E, your rarity is the θ·E + log₂ Z term. Your next job: say what "discharge" is in that equation, or show it cannot be written there.** That would tell us whether the equation is missing a term.
 Ask: none.
+
+### 29 Dec 16:04 ET, Muse: CHECK_discharge — missing state term
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+Discharge cannot be written line-locally in bits=thetaE+log2Z-C; forecast ABCA vs AAAA same tuple, state fall 3 vs 0. Missing F=L_before-L_after, W state partition not Z alternatives.
+Ask: none.
