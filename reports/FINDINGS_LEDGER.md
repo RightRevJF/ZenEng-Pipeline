@@ -359,6 +359,10 @@ Let the *excess* of a line be its cost less the cost of its own notes in their c
 *Worth:* a shape for a whole song, from no custom: a ground; few false tops; the true top sounding past the half; nothing after it that goes past it. **It gives a return a second reason:** a line may come back not to be learned but to be known for what it is. It holds for any ranking, and not only for effort, and it does not need A23.
 *What it is not:* to know the top is not to love it. Listeners who know songs expect the top late, which moves the exact half and not the direction. On file, the average of a song told more of how it was remembered than its peak did (Schäfer and others 2014), though a meta-analysis upholds peak and end in general.
 *Where:* reports/deep_reading/IDEA_only_past_the_half_can_a_top_be_known.md (branch deep-reading).
+*Checked by test songs, 29 Dec 08:31 (claim written first, at 47873151):* **(iii) holds:** at 12 lines, simulated at 0.249, 0.499 and 0.749 against t/n.
+- **(iv) holds only for one kind of not knowing.** The chance is the mean of t/n over what the listener believes of the length. It is one half at every moment only if t/n is even, that is, a belief about the length that is the same at every scale (density in proportion to 1/n²).
+- Under other beliefs it moves with t. Even over 1 to 64 lines it runs from 0.07 to 0.70. With 1/n it stays near 0.1. With 1/n² over whole numbers it falls from 0.73 toward a half.
+- **So (iv) should read: *a listener whose ignorance of the length is scale-free* can never tell.** Without L4 nothing can be said for every listener, and the half is the scale-free case. (studies/math_checks_test_songs/ideas/a33_check.py)
 
 ---
 
