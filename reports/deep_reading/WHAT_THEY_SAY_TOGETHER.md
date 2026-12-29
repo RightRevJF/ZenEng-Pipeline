@@ -11,6 +11,12 @@
 
 W is how many things it might still be. C is how much has reached him that tells them apart. **B is what he still lacks.** *While B is 1 or more, no listener, however good, can be more likely right than wrong (taken evenly over what it might be). So the place where B comes under 1 is the earliest place where a thing can be meant.* Steps 3, 6 and 7 below are this one formula with a different W in each.
 
+**And if songs are sung by a body** (formulas and first principles together; ledger A38), the many things it might be are no longer all alike. The ones that cost the singer more are counted for less:
+
+    B  =  S(e)  −  C
+
+S(e) is how much a line can tell at the effort e. *The most a maker can say at that effort is the least a listener can pay for it.*
+
 ## 2. In the order a song is made
 **1. Say where you are.**
 
@@ -45,8 +51,10 @@ While every line has been new, nothing in their order tells a listener where one
 
     size of the change  =  log₂ (r + 2) bits,   after r joins with no change
 
-Only now can something new be heard as a *change.* The longer the ground has held, the larger the change. *Yours:* when.
-*How sure:* proved, for a listener who allows that a song may move on.
+    contrast is heard when   n·S(e) − m₁·S(e₁) − m₂·S(e₂)   >   the bits it takes to say which line is which
+
+Only now can something new be heard as a *change.* The longer the ground has held, the larger the change. If the new part costs the singer much more than the old, it is heard as another kind wherever it is put. If only a little more, it must be set in an order he can hear: gathered, as a verse and a chorus are, or by turns, as a call and its answer are. *Yours:* when, and how far.
+*How sure:* the first formula is proved, for a listener who allows that a song may move on. The second (A38) is proved in its two ends and counted between them on made-up lines. It leans on **a body.**
 
 **6. Reach the top.**
 
@@ -109,15 +117,16 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 | A first ending needs something besides the order of lines | A29 (i), (ii) | proved; (ii) leans on **the body** | L1, L4 | a first ending heard as surely in a tune that cannot be sung |
 | Returns teach where endings fall | A29 (iii), C13 | worked on made-up forms | a listener who counts fairly | a round that ends no more completely the third time than the first |
 | A change is larger the longer the ground has held | A28 | known, applied | a listener who allows for change and is told no rate | a turn after one line felt as large as a turn after four |
+| Strong contrast is heard anywhere, mild contrast only in an order | A38 (iii) | the two ends proved, checked by research vectors; the middle counted | **the body**; a listener who can hear a turn, and what follows what | a slight contrast heard as another part as surely as a strong one |
 | Each turn puts off the belief that the song is done turning | A37 (iii), (iv) | proved; checked by research vectors and me | turns heard as turns; nothing else to go by; L4; for the case of no turn at all, the rate held even | a listener surer that a song has finished after two long turns than after none |
 | A top can be known only past the half | A33 | proved | L4, and no ruler for how high | tops felt *as tops,* while they sound, as surely before the half as after |
 | What costs is taken as what matters | A32 | known in economics | a **premise** on no list; and that makers have a reason to make every line seem important | effort heard and not taken for emphasis (said of Akan speech) |
 | When a thing is worth holding | A27 | proved for one kind of listener | that listener | — |
 
-**On tonight's two parts:** *a body* carries step 2, and so the first ending. *Company* carries the beat, in step 1. Steps 3, 4, 5, the half in step 6, and the whole of section 3 stand on neither.
+**On tonight's two parts:** *a body* carries step 2, and so the first ending, and the second formula of step 5. *Company* carries the beat, in step 1. Steps 3, 4, 5, the half in step 6, and the whole of section 3 stand on neither.
 **Two wants or premises are on no list and are not being asked for:** Aristotle's whole (steps 1 and 7), and *costly means important* (part of step 6).
 **A35 (ii), the law of room, is now agreed** by test songs and me, and stays off this page because the writer does not need it.
-**A36 (formulas: one rate of exchange between effort and news)** joins the two halves of step 6, how costly and how rare. It is checked, and rests on *a body.* First principles is writing A36 and A37 as one equation. **When that stands, it takes the place of the formula in section 1.** It is not used here before it does.
+**A36 (formulas: one rate of exchange between effort and news)** joins the two halves of step 6, how costly and how rare. It is checked, and rests on *a body.* A38 is A36 and A37 as one. *Without a body it falls back to A37, so both stand in section 1.*
 
 ## 7. Where another window disagrees
 *Kept open, at the maintainer's word. Each will be entered here in its own words.*
@@ -132,7 +141,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 **How far the turns' formula leans on what he expects (deep reading, 14:30).** I held the rate of turning in five ways. *With no turn yet,* the place where he thinks the song is done moves from a quarter of the way to seven tenths. *With one turn,* it stays between about 0.63 and 0.80, and *with two* between about 0.76 and 0.84. (In a long song it is ½ to the power 1/(k + a), where a is 1 for the even belief, and small for one who thinks turns may be very rare.) So "never surer than t/n, whatever he hears" is for the even belief only. **The top's half (step 6) has no such weakness:** it needs only that every order of the heights be alike to him. In other tasks people take the world to change more often than it does (two studies, excerpts), which would make them slower to believe and not quicker.
 *And people have more to go by than turns:* they can tell a beginning, a middle and an end from a few bars out of their place (Vallières and others 2009, abstract). The formula is for one who has only the order.
 
-**On first principles' candidate 2 (15:00; waits for its checks, so it is not used above).** It says when a song has *parts:* when the parts differ enough in what they cost to pay for the turn between them. It would give step 5 a cause for a verse and a chorus. *I tried it on A28's listener as amended (deep reading, 15:31).* The threshold stands. "Like must be kept with like" does not: a listener who can hear *what follows what* finds plain and dear lines taken by turns as cheap as plain ones first and dear ones after, or cheaper. **So contrast needs an order he can hear. Gathered, it makes two parts. By turns, it makes one part that swings, as a call and its answer do. In no order it is only dear.** *People are like this in one test at least* (Planton and others 2021, five experiments with rows of two sounds or two pictures; read through the tool, the first part): the harder a row was to say as "stay", "change" and "do that again", the worse they were at hearing a wrong item in it. In that language "by turns" is one of the plain words.
+**On A38, how step 5's second formula came to be (16:32).** First principles found the threshold, with "like must be kept with like". I found that this is untrue of a listener who can hear *what follows what,* and that only the right side of the formula knows the order. First principles then found its two ends: over one bit a line, contrast is heard wherever it is put. Research vectors checked both ends. Grok proved "like with like" for a listener who can only count. *People are like this in one test at least* (Planton and others 2021, five experiments with rows of two sounds or two pictures; read through the tool, the first part): the harder a row was to say as "stay", "change" and "do that again", the worse they were at hearing a wrong item in it. In that language "by turns" is one of the plain words.
 
 **One guess of mine, marked as a guess:** a refrain may do for verses what home does for steps: a place known beforehand, at which each verse must arrive.
 
