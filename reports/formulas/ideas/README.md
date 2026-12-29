@@ -161,3 +161,7 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_understood.py` (28 Dec): where the page's own Understood is greatest. Over all 4,140 forms of eight stranger lines it is a hill with its top at four different lines each sung twice (69.8 bits, in any order), nothing for a song that is all new, 29% of the top for a loop of one line. A candidate answer to ledger F6 for a listener that only listens.
 
 `one_state_expect_news.py` (28 Dec): what it costs to be told nothing and learn from the song how often a new line comes. Learned: at most half of log2 n and one bit a song (2.3 bits at eight lines, 3.8 at sixty-four). The page's told rule on a song that is all new: 15.3 bits at eight lines, 296 at sixty-four.
+
+`one_state_endness.py` (28 Dec): the Muse's "endness" E (the fall in load told nothing, less the fall told the phase), counted once as its author wrote it. Six of its seven forecasts hold; E on A B C D is +3.24 where at or below nothing was forecast. At every return the phase-told fall is exactly nothing, so E there is the fall itself.
+
+`one_state_right_way_round.py` (28 Dec): when a line costs no more to sing than the same line backwards for every body that pays more for height the lower its breath. An exact condition, proved, and checked on all 15,625 lines of six notes on five heights: 31% are the right way round for every body, 31% the wrong way, 38% depend on the body.
