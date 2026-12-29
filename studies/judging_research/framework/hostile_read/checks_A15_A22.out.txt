@@ -1,0 +1,38 @@
+== A15: the table, and 'one chance in three of never dying out'
+  k= 1 B=  0.00 bits  m must exceed 1.0
+  k= 2 B=  0.18 bits  m must exceed 1.1
+  k= 3 B=  1.12 bits  m must exceed 2.2
+  k= 4 B=  3.08 bits  m must exceed 8.5
+  k= 5 B=  6.52 bits  m must exceed 91.9
+  k= 6 B=  9.96 bits  m must exceed 996.6
+  k=12 B= 48.00 bits  m must exceed 281,474,976,710,656.0
+  m=10, P=0.1181, mean 1.181, survival 0.318
+  Jensen example: half the hearers lack 0 bits, half lack 10; mean 5 bits;
+    mean chance 0.5005 = 1.00 bits; with m=4 (log2 m = 2): mP = 2.00 > 1, lives, though mean bits 5 > 2
+== A16: expected life of a piece, two ways of counting (a = 1/2)
+  j=1: singers who keep it   1.00; counting the one who loses it   2.00; half-life   1.0
+  j=2: singers who keep it   3.00; counting the one who loses it   4.00; half-life   2.4
+  j=3: singers who keep it   7.00; counting the one who loses it   8.00; half-life   5.2
+  j=4: singers who keep it  15.00; counting the one who loses it  16.00; half-life  10.7
+  j=5: singers who keep it  31.00; counting the one who loses it  32.00; half-life  21.8
+  j=6: singers who keep it  63.00; counting the one who loses it  64.00; half-life  44.0
+  best j by T: {1: 1, 2: 2, 4: 3, 8: 5, 16: 6, 100: 9, 1000: 13}
+  twelve lines of 12 bits, bits left:
+    T= 1 [12.0, 23.6, 33.8, 42.0, 54.0, 72.0]
+    T= 3 [12.0, 22.9, 29.7, 32.2, 30.4, 18.0]
+    T=10 [12.0, 20.5, 18.9, 12.6, 4.1, 0.1]
+    T=30 [11.9, 15.0, 5.2, 0.9, 0.0, 0.0]
+== A19 (i): a counterexample when the way is not evenly drawn
+  way-keeping listener: 0.900; best listener that ignores the way: 0.200
+  with keys drawn evenly the way-keeping one also falls to 0.2
+== A21: profiles, and the best fixed rule at its worst (Shtarkov sum over patterns)
+  n=4: profiles 5 -> log2 = 2.32;  Shtarkov log2 = 1.76
+  n=8: profiles 22 -> log2 = 4.46;  Shtarkov log2 = 2.83
+  told rule, all new: 8 lines 15.3, 64 lines 296.0
+  p(16) = 231, log2 7.85; p(64) log2 = 20.73
+== A22: a stretch by 3 on twelve classes is not a twin
+  3*4 mod 12 = 0  (a major third above the first note lands on it)
+== A22 added count: lines on five heights, one per key, and what sameness of steps leaves open
+  n=4: lines 369  bits 8.5  open after sameness of steps 7.2  (of notes 5.2)
+  n=6: lines 11,529  bits 13.5  open after sameness of steps 9.2  (of notes 6.2)
+  n=8: lines 325,089  bits 18.3  open after sameness of steps 9.8  (of notes 6.5)
