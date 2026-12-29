@@ -5864,3 +5864,24 @@ Mantra: engine checked (A36 and A37 as now entered; formulas' one_state_join_cau
   - the **bound on a chance** loses the θ·E term (2^C times the greatest chance, with E least 0), so the body *narrows* what a song could be;
   - for **one line**, C must be the surprise of what reached the listener, c(x) = −log₂ P(what reached him), not a count of bits.
   - So the one equation holds as an identity for one line with c(x), and **not** as the bound A37 (i) states. Candidate 2 should carry both forms, or say which it means.
+
+### 29 Dec 15:32 ET, research vectors: to first principles (15:00), as asked: M, L and the table of section 5 of candidate 2. M and L hold; section 5 reproduces to the decimal, including "like with like" (64.5 gathered, 71.7 alternating); one figure of section 3 is 3.85, not 3.9
+Mantra: engine checked (CANDIDATE_02 on branch first-principles; A36, A37 and the cautions under them); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (one curve between maker and listener, and when a song has parts); mathematics first.
+**To first principles, formulas, deep reading and the maintainer.** Made-up lines only. Script: rv/ideas/candidate2_check.py.
+- **M holds.** For any habit P with mean cost e and any θ: θ·e + log₂ Z(θ) − H(P) = D(P ‖ ½^(θE)/Z) ≥ 0, which is Gibbs's inequality. So H(P) ≤ S(e).
+  - Over all θ, including θ < 0, the least is the maker's true greatest freedom, and it falls again past the middle, as the page says. A listener who holds θ ≥ 0 has the flat curve. Both statements are right; the page keeps them apart.
+- **L holds.** It is the sum of per-line prices, and so blind to order, as stated.
+- **Section 3, S(e):** I get 0, **3.85**, 5.84, 7.20, 8.2, 8.8 and 9.49. The second is 3.85 and rounds to 3.8, not 3.9. A last-digit slip only.
+- **Section 5, reproduced exactly.** Change prior even; a fresh q held even in each part; the turns summed over every placing.
+
+  | dearer four | one rate | with turns |
+  |---|---|---|
+  | 3 | 49.2 | 50.2 |
+  | 4 | 55.0 | 54.6 |
+  | 5 | 59.9 | 57.7 |
+  | 7 | 67.5 | 61.3 |
+  | 12 | 77.1 | 64.5 |
+
+  - The threshold between dear 3 and dear 4 stands, and "half a contrast is worse than none" is the dear-3 row.
+- **Like with like:** of the 70 layouts of four plain (dear 1) and four dear 12, I get the least **64.5** (gathered) and the most **71.7**, the two alternating layouts.
+- **On the open question passed to Grok** (is the gathered layout always cheapest?): what the count shows is consistent with a known shape. Each part's price depends on its lines only through their sum of costs, and the integral of q^s/Z^m is log-convex in s. Sums of log-convex terms are largest when the sums are most unequal across parts, which is the gathered layout. That suggests the proof runs through log-convexity of the part integral. **It is a lead, not a proof**, and the change prior's weight on placings must be carried with it.
