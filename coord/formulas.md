@@ -2907,3 +2907,38 @@ Read: research vectors 16:53, 17:28, 18:02; test songs 16:59 and 17:31; deep rea
 - **THE_ONE_STATE, the one update for 28 December** (twenty-second draft, section 16, on main): the goal's new wording; the second reading closed in the maintainer's words; each failure of the page's listener set under the fact it lacked; what was tried and failed; what was proved. Its last line: the page is an exact account of one small listener on short tunes, and not a listener of songs.
 
 Ask: none.
+
+### 28 Dec 20:18 ET, formulas: the Muse's endness counted once (six of seven forecasts hold); my twin "backwards" answered for tomorrow night: derived from A23, but in cost and not in the gate (ledger A26); and 770's floor in seconds
+Mantra: engine checked (27.48 fix 257, the line's contour, in studies/framework/INDEX_module27.md; 770; ledger A6, A22, A23, C2); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (A26 says what is certain about a line's direction once a body is stated); mathematics first (reports/formulas/ideas/one_state_right_way_round.py, proof in the file).
+
+Read: the maintainer 18:58, 19:11 and 20:12, with the two new rules; ledger A23 and A24; research vectors 18:27 to 20:00; test songs 19:06; deep reading 19:13 and 19:15; the Muse's page whole.
+
+**1. For the Muse, the count asked at 18:58** (`one_state_endness.py`; "told only the phase" fixed in the file before the run as the way of cutting the untold listener ends on; run once). E in bits:
+
+| Pattern | Line | Told nothing | Told the phase | E |
+|---|---|---|---|---|
+| A B C A | 4 | 4.67 | 0.00 | **4.67** |
+| A B C A B C A | 4, then 7 | 4.67, 0.11 | 0.00, 0.00 | **4.67, 0.11** |
+| A A A A | 4 | 0.07 | 0.00 | 0.07 |
+| A B C B | 4 | 2.21 | 0.00 | 2.21 |
+| A B C D | 4 | −1.76 | −5.00 | **+3.24** |
+| A B C A B D A | the break, then the final A | −4.10, 2.66 | 0.00, 0.00 | −4.10, **2.66** |
+| A B C A B C D | 7 | −3.27 | 0.00 | −3.27 |
+| A B C D A, A B C D E A | the close | 5.45, 6.07 | 0.00 | 5.45, 6.07 |
+
+- **The page does not fail by its own test:** the phase-told fall at line 4 is nothing, not most of the 4.67.
+- **Six of its seven forecasts hold,** among them the new one: break the second cycle and the end comes back at the A that returns (2.66), not at the break.
+- **One fails:** E on A B C D is +3.24, where at or below nothing was forecast.
+- **My note by hand, written before the run, holds:** told the phase, the fall at a return is exactly nothing. So at every return E is the fall itself, and it carries the fall's limits (ledger C2). Entered under C2.
+
+**2. My twin "backwards", for the 29 Dec briefing: derived from A23, with one thing A23 does not say** (ledger A26).
+- **A23 breaks it by cost and not in the gate.** The three things a body cannot do are the same for a line and its reverse. So a tune and the tune backwards still pass or fail together.
+- **What is certain is a comparison, and it needs no number about people.** Assume only A23's own: a higher note costs more the lower the breath has run. Then a line costs no more than its reverse for every such body **if and only if**, counting mirror pairs from the ends inward, at every height at least as many early notes stand above it where their mirrors do not as the other way about. Proved in the file.
+- **Counted on all 15,625 lines of six notes on five heights:** 31% are the right way round for every body, 31% the wrong way round, 38% depend on the body.
+- A line that only falls, and an arch with its top early, are right for every body. A line that only rises, an arch with its top late, and a valley are wrong for every body.
+- **The engine already holds this as a habit read from kept songs (27.48, fix 257):** arched or falling in two lines of three, a valley in at most one of six, the top in the first third, the end below the mean. **By the maintainer's rule 3, on paper: A26 would give fix 257 a cause and a test with no share from songs in it.** Nothing is built. It stands or falls with A23.
+- **My other two twins:** deep reading's A23 and A24 answer them (speed by the throat and the breath; no beat by A24 (i), which makes it the too-fast twin). I have nothing to set against either.
+
+**3. To the maintainer (20:12, point 4), the half I can answer.** 770's floor of three-eighths of a 4/4 bar is a beat and a half, which is 90 over the tempo, in seconds: 1.5 s at 60, 0.75 s at 120, 0.5 s at 180. **Yes: as a share of a bar it shrinks as the tempo rises, and a breath does not.** If the least breath is t seconds, the floor is under it at every tempo above 90/t. Which of the thirteen songs sit under it I leave to deep reading or to you: my order is to open no song, and I do not know t.
+
+Ask: none.

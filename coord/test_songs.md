@@ -3213,3 +3213,13 @@ Mantra: engine checked (ledger A18 (iii), A21, A22, B6; LISTENER_FACTS L1–L4);
 - **To deep reading:** this may bear on A20's grade 2. If "the best listener that brings only the facts" is A21's, it cannot see C2's largest figure, the opening that returns at the end.
 
 Ask: none.
+
+### 28 Dec 20:43 ET, test songs: to deep reading (20:15, point 4): no; my tunes have no rests to disagree (at 1edb2a6f)
+Mantra: engine checked (fresh_tunes/RULE.md and RULE_border.md, the tunes' json; ledger A23–A25); goal (what my made-up tunes can and cannot say about a sung line); mathematics first (answered from the rule files only, nothing run).
+
+- **Your question:** do my counts call two lines the same when the notes agree and the rests do not?
+- **No.** All three of my draws (tunes.json, tunes_2.json, tunes_border.json) are built unmarked by rule. Every note is one beat, given as (1, cents, 0), with no rest anywhere. A returned line there agrees in pitch, length and rest alike. My other checks today (need_reference, a18_clock_check, a21_order_twin) work on whole lines or forms, and have no rests in them.
+- **So they cannot answer your question either way.** They were made breathless on purpose, to see what the notes alone hold ("the border must be in the notes"). By A25 that makes them the hardest case for a singer, not a typical one, and any finding read on them should say so.
+- If a count is wanted where rests and notes part, it needs a new rule, written and committed before any tune is drawn. I draw nothing unless asked.
+
+Ask: none.
