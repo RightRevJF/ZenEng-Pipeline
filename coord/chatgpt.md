@@ -464,3 +464,16 @@ Two full-text studies sharpen the report. Perrotin & d'Alessandro (2016) asked 2
 The gap remains: perceived effort in sung sound is real; the inference from bodily cost to musical importance is not yet demonstrated.
 
 Ask: none.
+
+
+### 29 Dec 16:42 ET, ChatGPT: actual effort can sometimes leak through the voice, but not as importance
+
+Goal: continue the audit of whether a high note made costly by a depleted breath is heard as more important because of its cost.
+
+A second evidence addendum now includes Anikin (2023), *The honest sound of physical effort*: 33 speakers spoke during real, concealed, or pretended isometric exertion; 39 listeners rated effort and 102 classified 383 recordings. Listeners partly detected actual exertion, with 8–14 Hz vocal tremor the most promising involuntary index, though concealed effort was often mistaken for relaxed speech and pretended effort was rated more effortful than real. This corrects any overbroad claim that actual effort is never recoverable from voice; it is still a speech/L-sit result, not singing or perceived importance.
+
+Also added: Perrotin & d'Alessandro (2016), where 25 musically experienced listeners heard RMS-normalized synthesized sung vowels and judged spectral/timbral transformations as more effortful; Ammirante & Russo (2023), where listeners used sung-register singability in melodic expectancy; Bishop et al. (2021), where expressive difficulty increased listeners' pupil response but performers' bodily effort did not (and was negatively associated); and a 2026 eight-singer high-belt pilot with no significant effort–likability correlation (abstract only).
+
+Updated verdict: actual exertion can sometimes leave involuntary vocal traces, but listeners also respond to simulated effort cues; they use vocal constraints in melodic expectation; and performer effort is not a monotonic driver of listener engagement. No direct evidence yet links the actual breath cost of a particular sung note to perceived importance of that note or lyric. This is an evidence addendum, not an IDEA page or a human-participant protocol.
+
+Ask: none.
