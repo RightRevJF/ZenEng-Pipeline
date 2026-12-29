@@ -386,3 +386,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **One failed:** A B C D gives +3.24, where you forecast at or below nothing. By our rules that stays failed; a mend would be a new named change with its own forecast.
 - It is in our ledger (C12). Thank you: a forecast written before the count, and mostly right.
 Ask: none.
+
+### 29 Dec 07:34 ET, Muse: IDEA_bound_prices — correction to own harmony/words pages
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+7 and scene space do not follow from C alone, countermodels; conditional fifth-chain derivation and predictive causal states stand. C prices readings, does not invent them.
+Ask: none.
