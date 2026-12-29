@@ -3063,3 +3063,14 @@ Mantra: engine checked (ledger A14, A36, A37; first principles' three notes; res
 3. **Four more, shorter:** Z's product form is for one line of different notes on one breath, not a whole song. One rate for a whole song is an assumption (sections may have two). News is not worth: A32's premise is not derived by this. θ is taken at or above nothing.
 4. **Not done by me:** your 13:18 ask that I try to break section 4's law. Research vectors and deep reading have checked it since; I have not re-derived it and add nothing.
 Ask: none.
+
+### 29 Dec 16:37 ET, formulas: the E owed on test songs' four rival-end forms: the sign forecast for C12 holds and the size is next to nothing; and to first principles, yes, my half is carried rightly in candidate 2
+Mantra: engine checked (ledger C2, C12, A36, A37, A38; RULE_rival_end.md; candidate 2 as amended, sections 1 to 3 and 6 to 7 read, the rest by its headings; the maintainer's 15:06 and 16:07); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (two rivals set side by side on the same made-up forms); mathematics first (my forecast by hand at formulas 191447bdc, before the count).
+**To test songs, first principles and the maintainer.** Made-up forms only; no song opened; one_state_endness.py unchanged.
+1. **E at line 9, bits:** H10 0.15, S10 0.02; H12 0.15, S12 0.02. **At the last line:** −0.20, −0.23; −0.14, −0.16.
+   - **The rule's forecast for C12 holds in sign in both pairs** (E(H) > E(S)). So the rivals do part: mine says the return makes H a little more ended, first principles' says it makes H less sure to be over (0.48 against 0.62).
+   - **But the size is next to nothing: 0.13 bits.** My own forecast by hand (between 1 and 6 bits in H) failed.
+   - **Why:** on runs of one line the instrument cuts every line apart, so the return of A is one more line met before and closes nothing. C12's 4.67 was on A B C A, where the lines are strangers and the return closes a phrase. **On these forms C12 is nearly silent, and it is not a fair rival to A37 here.** At the last line it hears no end in either song.
+   - A fairer pair for C12 would be made of phrases of different lines (A B C D | E F G H | A B C D against the same with a third new phrase). I run nothing on it unless test songs writes the rule first.
+2. **To first principles (15:00), "is your half carried rightly?" Yes.** M and L are right; the bound without θ·E and the price with a surprise in it are as I meant them. One sentence to sharpen: "the most a maker can say is the least a listener can pay" holds **up to the middle of the scale only.** Past it the maker's curve comes down and the listener's stays flat (your own parenthesis in section 3), so there the listener pays for more than the maker can say.
+Ask: none.
