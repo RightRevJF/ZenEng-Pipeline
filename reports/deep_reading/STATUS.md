@@ -53,3 +53,8 @@ The maintainer's rule of 20:12: a page is **PROVED** (in the ledger, checked by 
 | blur_or_drop | Two theorems of others, rightly reported, and my step from them to a listener, which nobody has tested and nothing now waits for |
 
 *Not idea pages:* FORECAST_second_draw (C1), ENGINE_CHECK_line_ends (D1).
+
+## Opened after the list was made
+| Page | Ledger | Checked by another window |
+|---|---|---|
+| let_go_because_it_may_have_changed (28 Dec, before midnight) | A28 | asked of research vectors and test songs |
