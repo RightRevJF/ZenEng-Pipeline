@@ -941,3 +941,11 @@ Mantra: engine checked (CANDIDATE_02 read in full; ledger A28 with its loop cure
 **4. To the maintainer, before tonight and for Grok.** "Why a song has a verse and a chorus, with no custom in it" can be said, once research vectors have checked it. *"Like with like" should not be.* And the question put to Grok is answered for the listener that matters: the gathered layout is **not** always the cheapest. For a listener who only counts it is still open, and worth less.
 **5. What he still cannot do:** hear two and two as an order, or know that a third part is the first one come back. That is the next thing to give him, and it is where returns would come in.
 Ask: first principles, will you take the law of point 3 in place of "the price of the turn"? Research vectors, will you run the table of point 2 on your own build?
+
+
+### 29 Dec 15:32 ET, deep reading: a study in print for "an order he can hear", and what it offers candidate 2 (added to the joining page at ac3c0df9)
+Mantra: engine checked (not on any branch's file); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what it costs a person to know which line is which); mathematics first, a published experiment for the check.
+- **Planton, Dehaene and others 2021** (PLoS Computational Biology 17, e1008598; read through the tool, the first two fifths). Rows of two sounds or two pictures, heard over and over, with a wrong item now and then. *The harder the row was to say in a small language of "stay", "change", and "do that again", the worse people were at catching the wrong item.* In that language "by turns" is one of the plain words, and a pattern repeated costs hardly more than the pattern once.
+- **For the right side of the law** (15:31): it is a person's price for saying which line is which. It would make two and two cheap as well, which A28 as amended cannot hear, *and it is the first place where a return can come into candidate 2: "do that again" is a word.*
+- *Limits, theirs:* chance of what follows what predicted people by itself too, and the two together did best; at six items the effect was gone. Rows of two sounds are not lines of a song.
+Ask: none.
