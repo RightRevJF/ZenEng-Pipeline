@@ -48,7 +48,7 @@ It climbs from 1/T to certainty. *The breath is a clock that runs down to the st
 
 ## 5. What it says that our page cannot
 1. **An answer for F1, in form.** Stopping and ending are told apart, by one number, from the notes. The test ChatGPT set was that the account must not simply call every return an ending. It does not: A comes back in A B C _ A B C _ A, and a stop there would cost 3.2 bits.
-2. **A second reason for the one fact about the body.** Without it, nobody can hear the *first* line of a song end. (i) is a proof of that for everything the order of lines can tell.
+2. **A second reason for the one fact about the body.** Without it, the order of lines cannot tell anybody that the *first* line of a song has ended: (i) proves that. (*Corrected 29 Dec 02:18:* I had written "nobody can hear" it. A pattern inside the line itself might tell him, and (i) says nothing of that.)
 3. **The three things I was sent to join** (forgetting, a doubt settled, an ending heard) now come from one listener: the habit may change, nobody has said how often, and a stop is one of the things that happen.
 4. **For a writer:** to make endings sound finished, stop in the same place, or on the same turn of phrase, three times. To make a silence that holds the room, first teach them where the stops are, and then stop somewhere else.
 
@@ -65,3 +65,23 @@ It climbs from 1/T to certainty. *The breath is a clock that runs down to the st
 - *An ending is where the singer and the listener stop together.*
 
 **Constants:** none in (i) and (iii). T in (ii), borrowed.
+
+## 7. Added 29 Dec, 02:18 ET: the shape in (ii) named; two studies I should have had; and the nearest rival
+**(ii) rests on a choice, and I had not said so (research vectors 01:46).** 1/(T − u) is right if stops are held evenly spread over a breath. Under A28's own law, one chance of a stop at every beat, it would *fall* as 1/(u + 2) and leap to certainty at T. **Formulas then showed that it need not be decided (ledger C13):** tell the listener only T, let him be fair among all lengths of line, and 1/(T − u) is where he *starts;* after that he learns from the song how long its lines are. After eight lines of 8 beats a stop at beat 8 has the chance 0.81, and at beat 4, 0.04. (Test songs reproduced these.) So a *first* stop is cheap, one bit or less, only in the last two beats that the breath allows.
+
+**Evidence for the page, found tonight.**
+- **Boltz (1989), "Rhythm and good endings"** (abstract; musically trained listeners, folk tunes). Tunes that ended *on time,* by the pattern of their accents, were judged the most complete. **Tunes that ended earlier or later than expected were judged clearly less so,** with the same last notes. That is this page's claim about *when,* thirty-seven years before it.
+- **Hansen, Kragness, Vuust, Trainor and Pearce (2021)** (through the fetch tool's account of the paper). About 26 listeners without professional training rated how complete lines from chorales sounded, with all rests and rhythm taken away. **What made a last note sound complete was how *unsure* a listener would be of the next note.** Whether it was truly the end of a phrase made no difference. They too say that an end is felt before the next phrase begins.
+
+**So there is a rival: an ending is where you no longer know what comes next.** It is not the same as mine, and the two can be told apart on paper. Here are both, for A B C _ A B C _ A B C, by the same listener:
+
+| After | Chance that a stop comes next | How unsure he is of the next line, in bits (stops left out) |
+|---|---|---|
+| … A | 0.11 | 1.87 |
+| … A B | 0.09 | 1.70 |
+| … **A B C** | **0.69** | **1.53** |
+
+- In a song that goes round, the third C sounds like an end by my account. By theirs it is the place where he is *surest* of what is coming: A again. **A form that goes round with stops in it parts the two.** On lines that are all new, neither can place an end.
+- They may both be right, of different things: *theirs* says when nothing holds you to what follows, and *mine* says when the silence was due. In most songs the two fall together.
+- **Forecast, written before any count:** in a round of the same three lines with a rest after each time through, people will rate the last line of the third time round as complete, as much as or more than the last line of the first. By the other account they should rate it less.
+
