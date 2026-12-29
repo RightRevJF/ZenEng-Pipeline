@@ -397,3 +397,119 @@ This evidence also blocks a simplistic model of cost. Pitch height can make a su
 Sources added:
 - **Perrotin, O. & d'Alessandro, C. (2016).** “Vocal Effort Modification for Singing Synthesis.” *Interspeech 2016*, pp. 1235–1238. Full six-page paper read; N=25 musically experienced listeners; 90 RMS-normalized sung-vowel stimuli from two professional singers.
 - **Anikin, A. (2023).** “The Honest Sound of Physical Effort.” *PeerJ*, 11:e14944. DOI: 10.7717/peerj.14944. Full article read; 33 speakers, 39 effort-rating listeners, 102 forced-choice listeners; speech under real, concealed and pretended physical exertion. Audio, data and R scripts are openly available at the OSF link in the paper; no data or code reanalysis was performed here.
+
+
+---
+
+## Addendum 2: actual exertion can sometimes leak through the voice; sung constraints and simulated effort (29 December 2026)
+
+A further targeted search found a crucial qualification: Gussenhoven's Effort Code is not the only route by which listeners can infer effort. In speech under intense physical load, involuntary vocal instability can reveal real exertion even when the speaker tries to conceal it. I also located two directly relevant singing-perception studies that sharpen the boundary between singability, perceived vocal effort, and meaning.
+
+### F. Anikin (2023): listeners can sometimes infer actual physical effort from involuntary vocal cues
+
+Anikin, A. (2023). “The honest sound of physical effort.” *PeerJ*, 11, e14944. DOI: 10.7717/peerj.14944.
+
+**Access:** full open-access article inspected, including methods, results, discussion, and data-availability statement.
+
+- 33 speakers (15 women, 18 men; mean age 28) produced the same neutral sentence in four conditions: relaxed, real physical effort, concealed effort, and pretended effort.
+- Real effort involved a brief isometric L-sit-like hold while speaking; concealed effort used the same hold but speakers were asked to sound normal; pretended effort involved speaking while relaxed but acting as though exerting themselves.
+- The study contained 319 original recordings; listeners heard 383 original and manipulated recordings.
+- 39 listeners rated perceived effort; 102 listeners classified samples as relaxed, actual effort, pretended effort, or concealed effort.
+- Loudness, pitch and pressed/tense voice quality increased under real exertion, but these cues were substantially under voluntary control: speakers could imitate or suppress much of them.
+- Vocal tremor in the 8–14 Hz range was most pronounced under real and concealed effort and was harder to suppress or imitate.
+- Continuous effort ratings increased relative to relaxed speech for real effort (+0.19 on a 0–1 scale), pretended effort (+0.33), and concealed effort (+0.10). Adding tremor to relaxed speech raised effort ratings (+0.08).
+- Forced-choice classification accuracy across four conditions was 32.8% against 25% chance. Relaxed speech was correctly identified 65% of the time; concealed effort was often mistaken for relaxed speech (43%).
+- The author argues that the tremor is an honest *index* of actual bodily load, not necessarily an evolved communicative signal.
+
+**What changes:** the report should not imply that actual effort is never recoverable from a voice. In some physical tasks, listeners can partly infer real exertion from involuntary vocal traces. But this is a limited result: a brief, strenuous whole-body isometric task during speech, not a singer's respiratory depletion during a melodic phrase. It measures perceived exertion, not perceived importance, value, sincerity, or expressive meaning.
+
+The study also strengthens the distinction between:
+- conventional effort cues that can be imitated (pitch, loudness, pressed quality);
+- possible physiological indices that are harder to control (8–14 Hz tremor);
+- the listener's inference about the speaker's actual state.
+
+Full text and open data/code: https://pmc.ncbi.nlm.nih.gov/articles/PMC10078454/ and https://osf.io/pxdhq/
+
+### G. Perrotin & d'Alessandro (2016): listeners can hear simulated vocal effort in singing even when loudness is controlled
+
+Perrotin, O., & d'Alessandro, C. (2016). “Vocal Effort Modification for Singing Synthesis.” *INTERSPEECH 2016*, 1235–1239. DOI: 10.21437/Interspeech.2016-1096.
+
+**Access:** full five-page conference paper inspected.
+
+- The source corpus contained two professional singers (one male baritone and one female soprano), producing three vowels at several pitch levels with *pianissimo* and *fortissimo* instructions.
+- Fifteen natural low/high effort pairs were used to create 90 stimuli, including transformed versions of low-effort samples.
+- 25 listeners (17 men, 8 women; mean age 21; mean 11 years of musical experience) rated perceived vocal effort on a 1–5 soft-to-loud scale.
+- The stimuli were RMS-normalized, so the transformations were compared at equal overall loudness; differences lay in timbre/spectral characteristics.
+- Harmonic enrichment and spectral-envelope morphing made soft sung vowels sound more effortful. The transformed samples could approach the perceived effort of naturally loud singing.
+- Pitch level itself also had a substantial effect on perceived effort (reported η² = .24); stimulus type had η² = .29.
+
+**What it establishes:** perceived effort in a sung voice can be created by controllable acoustic/timbral changes, without requiring the original singer to perform the transformed take at that higher effort. Pitch height also biases effort judgments. Thus listeners can hear an effort-like sound in singing, but the perceived level is not a transparent meter of the singer's actual cost.
+
+This is especially relevant to a notes-only engine: note height and interval do not uniquely determine vocal effort; timbre, spectral tilt, harmonic enrichment, vowel and register all influence what the listener hears.
+
+Full paper: https://www.isca-archive.org/interspeech_2016/perrotin16_interspeech.pdf
+
+### H. Ammirante & Russo (2023): listeners use singability to shape melodic expectation
+
+Ammirante, P., & Russo, F. A. (2023). “Towards a Vocal Constraints Model of Melodic Expectancy: Evidence from Two Listening Experiments.” *Music & Science*. DOI: 10.1177/20592043231179410.
+
+**Access:** full open-access article inspected, including both experiments, methods, results, discussion, and references.
+
+- Experiment 1: 48 nonmusician undergraduates rated probe tones continuing four unfamiliar Acadian folk-song fragments. The fragments were heard as sung, piano, or electronic renditions; half the probe tones were in the female modal register and half above it.
+- In the sung condition, probe tones within the modal register received higher goodness-of-fit ratings than the same pitches in the instrumental conditions; upper-register probe tones received lower ratings in the sung condition. Explicit singability ratings correlated strongly with goodness-of-fit ratings for sung renditions (r = .87), more strongly than for electronic (r = .67) or piano (r = .56).
+- Experiment 2: 102 participants across sung/instrumental × modal/upper conditions rated uncertainty about how melodies would continue. For upper-register fragments, uncertainty was higher for piano than sung renditions, consistent with listeners expecting fewer possible continuations under vocal constraints.
+- The authors explicitly acknowledge that the explicit “how hard does the last tone make it to continue the melody?” question may not have been interpreted by every listener as perceived vocal effort.
+- They also state that indicators of effort beyond pitch register were deliberately minimized in the sung stimuli.
+
+**What it establishes:** listeners use the *singability* of a sung continuation when forming melodic expectations. Vocal constraints can shape which notes seem like plausible continuations. This is directly relevant to the project's claim that the body constrains melody.
+
+**What it does not establish:** that listeners infer the singer's actual breath cost, or that a less singable note is heard as more important. The study measured melodic fit, uncertainty, and singability—not emphasis, value, arousal, or expressive importance.
+
+Full article and stimuli: https://journals.sagepub.com/doi/10.1177/20592043231179410 and https://osf.io/y7zmt/
+
+### I. Bishop, Jensenius & Laeng (2021): listeners do not simply respond to more performer bodily effort with more attention
+
+Bishop, L. B., Jensenius, A. R., & Laeng, B. (2021). “Musical and Bodily Predictors of Mental Effort in String Quartet Music: An Ecological Pupillometry Study of Performers and Listeners.” *Frontiers in Psychology*, 12, 653021. DOI: 10.3389/fpsyg.2021.653021.
+
+**Access:** full open-access article inspected, including both experiments, results and discussion.
+
+- Experiment 1 tracked four student string-quartet performers (one woman, three men, ages 19–20; 13–16 years' training) with pupillometry, motion capture and audio/video.
+- Experiment 2 measured pupil responses in 16 trained musician listeners hearing audio recordings of the quartet's concert performance.
+- Performer bodily effort was operationalized using head/arm motion, sound level and performers' technical-difficulty ratings; expressive difficulty was separately rated.
+- For performers, bodily effort and expressive difficulty stimulated pupil dilation.
+- For listeners, expressive difficulty increased pupil dilation, but the performers' head/arm motion and technical-difficulty ratings had negative effects on pupil size. The authors explicitly state this was contrary to their prediction that bodily effort would “sound through” the music and demand increased mental effort.
+
+Pupil dilation is a measure related to attention/mental effort and arousal, not a direct rating of meaning or importance. The study is instrumental, and the performer sample is only four people. Still, it is a useful counterexample to the assumption that greater physical effort by the performer automatically makes the listener more engaged. Listeners may respond more to expressive difficulty than to the amount of work the performer expends.
+
+Full article: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.653021/full
+
+### J. A 2026 high-belt pilot directly tests effort and likability, but is far too small for a verdict
+
+The Voice Foundation's 30 October 2026 abstracts list includes “Give me the money… notes! Comparing Perception of Vocal Effort in High Treble Contemporary Musical Theater Singers Across Populations.”
+
+**Access:** conference abstract only, not a peer-reviewed article.
+
+- Eight emerging or professional belters each sang a 16-bar excerpt including D5 three times.
+- Singers rated their own effort and likability; one professional casting director rated effort and likability for each singer's preferred take.
+- No comparisons were statistically significant. Singer-rated effort and likability were not significantly correlated (r = .18, p = .67).
+- The casting director rated effort lower than the singers did for six of eight singers; listener likability ratings often differed from singer self-ratings.
+- Data collection was ongoing, with a target of 20 singers and four casting directors.
+
+This is directly relevant in topic, but the sample is very small, there is only one listener/rater in the casting-director role, and it measures likability rather than musical/lyrical importance. It is preliminary evidence of a gap between singer-side effort and listener-side evaluation, not a decisive negative result.
+
+Source: https://voicefoundation.org/view/abstracts-list-admin/?pagenum=10&sort%5B18%5D=asc
+
+### Updated synthesis: the actual-cost inference is possible, but only under some acoustic conditions
+
+The evidence now supports a more nuanced causal map:
+
+1. **Actual effort can generate acoustic effects.** In speech under strenuous whole-body load, some effects (pitch, loudness, pressed quality) are controllable; tremor can be harder to suppress and may reveal actual exertion.
+2. **Perceived effort can be simulated.** Gussenhoven's speech code and Perrotin & d'Alessandro's singing-synthesis study show that listeners respond to acoustic forms that can be produced without the corresponding original physiological cost.
+3. **Listeners use vocal constraints even when they are not rating effort.** Ammirante & Russo show that sung-register singability affects melodic expectancy.
+4. **Listener engagement is not a monotonic function of performer effort.** Bishop et al. found expressive difficulty increased listeners' pupil response while performer bodily effort did not; it was negatively associated in their listening data.
+5. **The semantic step is still missing.** None of these studies shows that a high note made costly by a depleted breath is interpreted as more important *because of that cost*.
+
+The strongest revised statement is:
+> Listeners can infer actual physical effort from some involuntary vocal indices in strenuous speech; they can also infer effort from controllable acoustic cues in singing. They use singability to constrain expectations for sung melodies. But no study found here shows that listeners convert a note's actual breath-dependent cost into a judgment that the note or lyric matters more.
+
+This corrects the earlier report's overly broad implication that actual effort is never inferable from voice, while preserving the conclusion that the high-note/low-breath-to-importance link is unknown.
