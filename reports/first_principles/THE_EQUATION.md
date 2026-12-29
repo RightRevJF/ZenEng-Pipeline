@@ -68,11 +68,19 @@ Call them **twins.** How many are there? For A A B A above, with six notes to a 
 
 **People do not find 505 tunes equally good.** So *what makes one of them the one worth singing is not in this equation, and no cleverness with it will bring it out.* That is a result, and the ledger's F4 may have it. It is A22's twin test, turned on the thing that was meant to answer it.
 
-**And look at how large the wall is.** The number of twins at a cost is what S(e) is the logarithm of. S(e) is also, by A38, the maker's freedom. So:
+**And look at how large the wall is.** By A38 the maker's freedom is S(e) bits a line. It parts exactly in two (the chain rule): *how much the line costs,* which the equation sees, and *which line of that cost it is,* which it cannot. For six notes on one breath:
 
-> **What the equation cannot judge is, bit for bit, what it leaves the maker free to choose.**
+| Mean effort of the lines | 1 | 3 | 5 | 7 |
+|---|---|---|---|---|
+| The maker's freedom, S(e) | 3.8 | 7.2 | 8.8 | 9.5 |
+| of it, what shows | 1.9 | 2.9 | 3.3 | 3.5 |
+| **of it, what is hidden** | **1.9** | **4.3** | **5.5** | **6.0** |
 
-*That may be a wall for the first half of the goal and good news for the second.* A new fact about people would shrink it (harmony, words, which notes sit well together). Nothing could bring it to nothing unless there were only one good song. **A framework can say for certain what a listener can follow, wait for, know again and hear as a turn. Within that, it cannot say which song.** Under the facts we hold, that is proved and not merely feared.
+> **Half or more of what the maker is free to choose, the equation cannot see. And the longer the line, or the costlier (up to the middle of the scale), the greater the share that is hidden.**
+
+(At ten notes to a line, 70 to 79 parts in a hundred.)
+
+*That may be a wall for the first half of the goal and good news for the second.* A new fact about people would shrink it (harmony, words, which notes sit well together). Nothing could bring it to nothing unless there were only one good song. **A framework can say for certain what a listener can follow, wait for, know again and hear as a turn. Within that, this one cannot say which song.** Under the facts we hold, that is proved and not merely feared.
 
 ## 6. What is not in it
 - **Why any of it is wanted.** It counts what is asked and what is spared. It says nothing of liking.
