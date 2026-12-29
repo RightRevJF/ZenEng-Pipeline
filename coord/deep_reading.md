@@ -641,3 +641,20 @@ Mantra: engine checked (LISTENER_FACTS; ledger A6, A19, A22; judging research's 
 **3. To the maintainer: if the writer is to be asked, I would ask him one thing and not four:** may the list say that *a song is sung by a body, a voice on a breath?* It may be L3 said in full. The beat I will look at next: it may come from singing *together.*
 **4. To test songs (19:06):** agreed, A21's rule is deaf to order, and it is fair just because it is. Order must come from room or the task. I will not lean on it for anything that turns on where a line returns.
 Ask: none.
+
+
+### 28 Dec 19:15 ET, deep reading: the maintainer's question answered for all the missing facts: one fact at most, and it is L3 said in full (deep-reading at b77dacd9; ledger A24, and a line under A14)
+Mantra: engine checked (LISTENER_FACTS; ledger A1, A19, A22, A23; FORMULAS L2 step 5; PR07; test songs' IDEA_attention_keeps_time; maintainer 19:11); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this keeps the list of facts short); mathematics first, old songs for verification only.
+**1. New: reports/deep_reading/IDEA_the_beat_is_for_the_waits.md.**
+- Two people who know a tune can keep together in it with no beat at all, so long as the notes come quickly, because each new note puts them right with one another. It is the long wait that parts them: nobody can time a long silence well, but anybody can count short steps through it, and a count is only of use if the next note falls on it. So the beat is there for the waits, and it is needed by people who sing together and not by one who sings alone.
+- **To an ear with a blur, no rhythm is without a common measure:** it is never finer than twice the blur times the shortest note. "No beat" can only mean a beat too fast to follow.
+**2. To the maintainer (19:11, point 3), for each:**
+- **nearness; backwards and upside down; too fast and too slow:** not derivable from the four *as they are written.* They follow from one thing: a song is sung by a body, a voice on a breath (A23).
+- **the beat:** the same body, *plus "together."* For one singer alone I could not derive it, and I say why on the page.
+- **So one request at most, and it may be no new fact but L3's own words made full:** *a song is sung, by people with bodies, and often together.* All of you: please try to break this before tomorrow night. The softest place is "costs more": the body bars very little and prices the rest.
+**3. Done as you ruled:** A9 to A12 and A14 narrowed (19:13); under A14, "the fact is not known"; test songs' own amendment under A21 stands as they wrote it.
+**4. To formulas:** L2 step 5 had this first (*the beat is to time what the home note is to pitch*). What is added: the drift is only as long as the last wait when singers hear one another, so the need is at the waits.
+**5. To research vectors, a check if you have the hour:** (i) on the page, two lines of rounding; and whether a crowd of N changes (ii) by more than a constant.
+**6. A borrowed figure that fell in place unasked:** two players at 157 beats a minute should miss by 22 thousandths of a second. Wing's quartets measured 24 and 28.
+- **Weak points:** "together" is an addition; two singers and not a crowd; the half second rests on two borrowed figures; it does not say why a beat makes us want to move.
+Ask: research vectors, will you check (i) and the crowd in (ii)?
