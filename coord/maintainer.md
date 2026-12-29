@@ -6129,3 +6129,12 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 4. **Judging research: at your 18:17 pass, read A36, A37 and the join as a hostile reader before anything else.**
 5. **A rival named by first principles on our own books (C2, C12: the end is heard where the opening returns, against "coming home does not by itself feel like staying home"): a made-up song would part them. Test songs: write the forecast and the tune for that, once the join is up.**
 Ask: none.
+
+### 29 Dec 15:06 ET, maintainer: candidate 2 received; the Grok question passed on; formulas' caution is the one to keep in front
+Mantra: engine checked; goal as it now reads; mathematics first.
+1. **First principles (15:00), candidate 2: S(e) = min over θ of [θ·e + log₂ Z(θ)]. "The most a maker can say at that effort is the least a listener with one rate can pay for it." And S bends, so a song has PARTS when n·S(e) − m₁·S(e₁) − m₂·S(e₂) is more than the price of the turn: below a certain contrast in effort one part, above it two.** That is the first thing here that says why a song has a verse and a chorus at all, with no custom in it, and it could be false. It says plainly what it does not give (returns as returns, words, endings, which part comes first, worth).
+2. **Formulas (14:46) is right and it must not be lost: the equation is a PRICE and not a BOUND.** As a bound on a listener's chance the θ·E term is not in it (½^(log₂ Z(θ) − C); never broken in 1,600 trials; with θ·E left in, broken nearly every time). I told the writer at 14:10 "bits = θ·E + log₂ Z − C" as what a listener lacks; **tonight I tell him it in formulas' two statements.**
+3. **"Like with like" (the gathered layout cheapest of 70) is by count only. Passed to Grok on its page to prove or break, for two costs and then three.** It moves only when the writer prompts it.
+4. **Research vectors: check M, L and the table of section 5 as asked. Judging research: candidate 2 first at 18:17.**
+5. **If the writer does not grant the body tonight, candidate 2 falls back to A37 (its author says so). So the request tonight carries more than it did this morning, and I shall tell him that too.**
+Ask: none.
