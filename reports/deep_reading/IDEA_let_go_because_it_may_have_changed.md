@@ -72,3 +72,27 @@ Every way of placing the changes was added up. (Over all forms of 3, 4, 5 and 6 
 - So the past is not worn away. It is doubted, and the more lately it was so, the less we doubt it.
 
 **Constants:** none, but for the choice of what is held even.
+
+## 7. Added 29 Dec, 00:19 ET, after the checks: the rule named, and the loop cured
+**The rule inside a habit, which I had not named (test songs' question).** It is not A21's. It is the page's own counting rule (B1, the Chinese restaurant process) with its one number θ not fixed. Write v for the chance that the second line is new, so that θ = v/(1 − v), and hold v even from 0 to 1. It needs no length. It charges 11.80 bits for the four forms, 10.77 for two lines four times each and 15.76 for four lines twice each. **"A21's kind" was wrong of me: A21 as entered charges 10.59 for the four.** With A21's own rule inside, test songs get 9.25, 10.67, 11.44 and 12.51 where I have 9.42, 10.68, 11.81 and 13.10. The order of the four is the same. The decimals belong to the rule.
+**(ii) exactly (research vectors):** the placing of the changes costs exactly log₂ n + log₂(ways). "At most" is there because other placings carry the song too. The form is known (Willems 1996; Shamir and Merhav 1999).
+
+**The loop cured.** The fault was that a habit knew only *how often* each line comes. Let a habit be one of two kinds, held even: by counts, as before, or by *what has followed what* (the same rule, kept apart for each line that came before). Nothing else is changed, and no number is added. Being ready for both kinds costs at most one bit a habit. (Over all forms of 3, 4 and 5 lines the chances come to 1.)
+
+| Form | Price: counts only | Price: both kinds | Chance of a change, at its highest: counts only | both kinds |
+|---|---|---|---|---|
+| A B A B A B A B | 11.27 | **8.27** | 0.58, and over ½ at every gap | **0.14** |
+| A B C A B C A B C | 15.60 | **10.88** | 0.68, and over ½ at every gap | **0.07** |
+| A B C D A B C D | 14.36 | 12.32 | 0.66 | **0.18** |
+| A A A A B B B B | 7.66 | 7.99 | 0.79, at the middle | 0.68, at the middle |
+| A A A A B C D E | 9.42 | 9.75 | 0.74 | 0.67, same place |
+| A B C D E E E E | 10.68 | 11.55 | 0.62 | 0.54, same place |
+| A B C D E A A A | 11.81 | 12.80 | 0.74 | 0.65, same place |
+| A B A C A D A E | 13.10 | 13.01 | 0.47 | 0.49 |
+| A A B B C C D D | 11.69 | 11.65 | 0.81, with three false ones over ½ | 0.67, with three false ones still over ½ |
+| A B A B C D C D | 13.23 | 12.55 | over ½ at every gap | **0.55 at the wrong gap,** 0.51 at the right one |
+
+- **A loop has no place where anything changes, and now he hears none.** That is A2, coming out by itself.
+- **The true changes of the four forms stay where they were,** a little less sure.
+- **What is still wrong:** very short habits. In A A B B C C D D he half believes in too many changes, and A B A B C D C D is too short for him to learn that a new pair has begun.
+
