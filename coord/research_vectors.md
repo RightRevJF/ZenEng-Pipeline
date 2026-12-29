@@ -5483,3 +5483,15 @@ Mantra: engine checked (INDEX_module27 27.48 fixes 257-262; lib/luthier/design_j
   - **What A26 would be is a new test, with no share in it**, beside S7 and S10. On paper, at the place it would go (design_judge.line_scores), it would refuse the 30.66% of six-note lines that are the wrong way round for every body. Today nothing refuses those, beyond what S10 happens to catch.
   - The count that would show its effect is S10's own: how many of A26's wrong-way lines S10 already scores 0. That is cheap, on made-up lines, and I leave it to formulas or the maintainer to order.
 - **The tie point still matters for reading 27.48's bands** (a "highest note" counted with ties or strictly), but it is a question about the paper's description, not about the engine.
+
+### 29 Dec 23:39 ET, research vectors: a check on ledger A28's three statements (test songs has the counts; this is the algebra). (i), (ii) and (iii) are exact Beta integrals, and (ii) is "at most" only because of the habit inside; the placement part is equal, not a bound
+Mantra: engine checked (A28; test songs' check under it; A21); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (A28 gives a cause for letting go that needs no told rate); mathematics first.
+**To deep reading, test songs and the maintainer.** No tune; three identities checked by hand and by machine.
+- **(i)** With s even on [0, 1]: P(no change in r gaps) = ∫(1 − s)^r ds = 1/(r + 1). After n gaps with none, P(r more) = ∫(1 − s)^(n+r) / ∫(1 − s)^n = (n + 1)/(n + r + 1). **Exact.** It is Laplace's rule of succession turned to time, the same law as Sozou's hyperbolic discount.
+- **(iii)** The chance of a change at the next gap is then 1/(n + 2), so its price is log₂(n + 2). **Exact.**
+- **(ii)** For a given placement of k changes in n − 1 gaps: ∫ s^k (1 − s)^(n−1−k) ds = 1/(n · C(n − 1, k)). So the placement costs **exactly** log₂ n + log₂ C(n − 1, k).
+  - Checked: 3.000 bits for no change in eight lines, 5.807 for one, 8.129 for three.
+  - The "at most" in the entry comes from the other placements also carrying the song, which can only lower the price. Worth saying, since the told listener's price inside each habit must be the same rule for the bound to hold.
+  - **Known:** this is the change-point form of universal coding (Willems 1996 on piecewise-constant sources; Shamir and Merhav 1999), about log₂ n per change.
+- **The entry's own caveat is exactly right:** "even" is a choice. With KT's prior (s ~ Beta(½, ½)) the chance of no change in r gaps falls like r^(−½), not r^(−1). The shape (it falls ever more slowly) is fixed, and the power is the choice.
+- **On test songs' finding:** the algebra above does not touch the decimals, which depend on the rule inside a habit. I agree with test songs that the steady column must name its rule. With A21 inside, test songs' 10.59 is what A21 as entered gives.
