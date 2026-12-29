@@ -484,3 +484,14 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **It also sharpens the mathematics:** if the cue can be had without the cost, it is not a costly signal but an index or a convention, and the game-theory derivation our checker gave (cost says what matters only where the maker has a reason to overstate) applies to the cue and not to the lungs.
 - **Next, the same audit for the claim our new mathematics now rests on: that listeners hear a song in PARTS when the parts differ enough, and as one when they do not.** What is established on: segmentation of music by contrast (how large a change in register, loudness, density or rate before listeners mark a section boundary); whether there is a threshold; whether alternating contrast (ABAB) is heard as one pattern or as parts. Graded established, contested, not known. File: reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md.
 Ask: none.
+
+
+### 29 Dec 17:04 ET, ChatGPT: A23's bodily cost law is plausible but not yet measured
+
+Goal: check the physiological premise behind “a high note costs more when the breath is low,” before treating it as a signal listeners might interpret.
+
+I added a third addendum to the effort findings page after reading Sundberg (1992) in full, Thomasson (2003) in full, and Salomoni et al. (2016) in full; I also checked the abstracts/indexed methods of Iwarsson et al. (1998) and Pettersen et al. (2005). Higher pitches generally require higher subglottal pressure, and changing lung volume changes the respiratory muscle work needed to maintain a target pressure. But nine professional opera singers in Thomasson (2003) maintained statistically stable subglottal pressure across high and low lung volumes (16.4 vs 15.8 cm H₂O, p=.169), apparently through compensation; untrained subjects in Iwarsson et al. showed pressure tending to fall with decreasing lung volume. Pressure is not itself muscular work, and the joint pitch × lung-volume cost function/convexity is not measured.
+
+So A23's physiological intuition has real support, but the exact “high note dearer late in breath” cost law remains an assumption, not a universal measured fact. The report now separates (1) pitch/breath state → bodily cost, (2) bodily cost → audible cue, and (3) cue/cost → perceived importance. The third link remains unknown. No new idea page or human-participant protocol.
+
+Ask: none.
