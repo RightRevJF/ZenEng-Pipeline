@@ -69,3 +69,24 @@ A phrase of seven notes, 2 4 5 4 2 1 0, all of length one but the last, which is
 - A breath goes out once. That is why a phrase has a shape.
 
 **Constants:** none stated. The breath, the range and the speed of a voice are measurable, and are not measured here.
+
+## 7. Added 28 Dec, 21:30 ET, after research vectors' attempt to break the upside-down row: the breath tells it too, and no claim about height is needed
+**The doubt (research vectors 19:29 and 21:02):** if a voice's cost is a bowl, cheap in the middle and dear at both ends, a tune turned over about the middle costs the same. One study of the least pressure to sound finds such a bowl.
+**What I had left out:** the singer may choose the key. By L1 a tune moved up or down is the same tune, so what counts is the cost in its *best* key. And A23's own claim, that a high note is dearer the lower the breath has run, bears on this twin as well.
+
+A line has heights x₁ … x_n. In key k it costs Σ f(xᵢ + k) + Σ g(xᵢ + k, i). Here f is *any* cost of height whatever, a rise, a bowl, an uneven bowl. And g is any cost by which a high note is dearer the later it comes.
+
+**(a) Balanced lines: true of every body.** Call a line balanced if turning it over gives the same heights, each as many times. Then in every key the f parts are equal, whatever f is, and only g is left. So: **a balanced line costs no more than itself upside down, for every such body, if and only if from every place on, at every height, no more of its notes stand at or above that height than of its upside-down's.** *(If: every such g is a sum of charges on "this high or higher, this late or later", plus parts that cancel, which is A26's step. It holds key by key, so it holds for the best key. Only if: take a body with a wall that fixes the key, and one such charge.)*
+
+**(b) Any line, with an even bowl: exact.** Let f be a·height² and g be b·height·place. In their best keys the line and its upside-down differ by exactly
+
+> **cost(line) − cost(upside down) = 2b · C,  where C = Σ (xᵢ − mean height)(i − mean place).**
+
+So the line that *falls* on the whole is the right way up, and the bowl has nothing to say. *Checked on 3,000 made-up lines: the largest miss was 3 parts in 10¹⁴.*
+
+*Counted on formulas' 15,625 lines of six notes on five heights:* 2,125 are balanced, and of those 560 are the right way up for every body, 560 the wrong way, 5 the same and 1,000 depend on the body. With an even bowl every line is settled but the 3% that neither rise nor fall. *No right-way-up line was dearer than its upside-down under 200 random bodies (12,000 tries).*
+
+**What is left of the doubt:** a line that is not balanced, in a voice whose bowl is *uneven,* where the bowl may pull against the breath. There no verdict holds for every body.
+**The third twin, both turned at once,** leaves C as it was. So the breath and an even bowl cannot hear it. Stopping can (research vectors' own table: slowing before the stop breaks it).
+**So of the two cues A23 needs, both come from the breath and the stop, and the claim that high is dearer than low can be dropped.** That is the claim the physiology was split on.
+**What does not change:** all of this is comparison. The gate still passes both.

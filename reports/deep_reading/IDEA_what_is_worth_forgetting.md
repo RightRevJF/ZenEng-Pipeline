@@ -65,3 +65,9 @@ A song has some tens of lines. **Within it nothing of three notes or more ever r
 
 ## Added 28 Dec 2026, about 01:55 ET: one sentence here holds only for the page's chance of news
 I wrote that a whole line is never worth letting go within a song. **That rests on chances that do not learn whether this song returns.** If the chance of a return is read off the song, a line of four notes is worth letting go after about 110 new units with no return at all, and shorter things much sooner (IDEA_a_song_teaches_how_often_to_expect_news). In a song that returns at all it stands. So the sentence now on the page, "a rule that loses lines must come from a limit on room", is true of the page as priced and not of every honest listener.
+
+## Added 28 Dec, 21:35 ET: the part of this page that is proved, now ledger A27
+**Claim.** A listener that could hold a thing at no cost of room should hold it if and only if h/g > (1 − h)^(−(1 − h)/h). Here h is the chance, at this moment, that the thing comes next, and g is the chance he would give the same notes without holding it.
+**Proof.** Holding it saves log(h/g) if it comes, which has chance h. If it does not come, everything else has had its chance cut by the share 1 − h, and costs log(1/(1 − h)) more. So holding pays exactly when h·log(h/g) > (1 − h)·log(1/(1 − h)). Divide by h.
+**The mark on the right** is e (2.718…) as h goes to nothing, 2.37 at a quarter, 2 at a half, 1.29 at nine tenths, and 1 when the thing is certain. It only falls. **So "hold it while it is more than e times as likely as a stranger" is always safe, whatever h is; and a thing no likelier than a stranger is never worth holding.** *Checked on 200,000 random pairs: no failure.*
+**What is not proved, and is struck:** the length of life, 2^S / e to the power 1/0.77. It rests on a borrowed exponent (B6).
