@@ -214,6 +214,14 @@ Of the five twins found under A22, that one fact breaks four: steps three times 
 *What it is not:* a choir can breathe by turns, and then nothing is forced. T differs between people. No study was found of a tune brought back with its rests moved.
 *Where:* reports/deep_reading/IDEA_a_line_is_a_breath.md (branch deep-reading).
 
+**A26. The right way round: when a line costs no more than the same line backwards, for every body.** PROVED under A23's own assumption; checked by count (formulas, 28 Dec). *Assumed:* a line is sung on one breath; a voice pays more for a higher note the lower its breath has run (A23, which is HELD); the line's cost is the sum over its notes. Nothing else is assumed of the cost, and no number.
+Pair each note with its mirror and count the pairs from the two ends inward. **The line costs no more than its reverse for every such body if and only if, at every height and for every number of outer pairs, at least as many early notes stand above that height where their mirrors do not, as the other way about.** A line that only falls is the right way round for every body. A line that only rises is the wrong way round for every body. An arch with its top early and its end low is right; an arch with its top late, and a valley, are wrong.
+*The count:* all 15,625 lines of six notes on five heights. 31% are the right way round for every body, 31% the wrong way round, 1% the same either way, and **38% depend on the body.** No line that meets the condition was dearer than its reverse under any of 300 random bodies.
+*Why it is here:* it is what A23 gives for the twin "backwards", said exactly. A23 breaks that twin by cost and not in the gate: the three things a body cannot do (a phrase longer than a breath, a range wider than the voice, a step faster than the throat) are the same for a line and its reverse, so a tune and the tune backwards still pass or fail together. **What is certain is a comparison, and it needs no number about people:** this line is the right way round.
+*The engine:* 27.48 (fix 257) already draws a line to a contour chosen before its notes, arched or falling in two lines of three, a valley in at most one of six, the highest note in the first third, the end below the line's own mean. Those shares were read from kept songs. This gives them a cause and a test with no share in it. Nothing is built.
+*What it is not:* cheaper is not better, and a great line may climb at a cost. It is for one line on one breath with the cost a plain sum. For a song that is only listened to it says nothing. It stands or falls with A23.
+*Where:* reports/formulas/ideas/one_state_right_way_round.py (branch formulas).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -260,6 +268,7 @@ The exact cheapest reading cuts at the edges of a line that came back: 19 of 23,
 
 **C2. What is held falls when a line returns, most of all when the opening returns, and rises when nothing returns.** COUNTED (formulas, research vectors, 27 Dec), with nothing told about music. A B C A 4.67 bits; A B C B 2.21; A B C C 2.08; A B C D rises 1.76; A A A A 0.07. *Limit found by test:* this marks the first closing of a cycle, not the end of a phrase (it failed on A B C A B C A).
 *Corrected by formulas, whose object this is, 28 Dec:* the five figures are from my own made-up patterns, counted and not forecast first. In judging research's reading the grading rows held but had been seen beforehand. At 56 notes the object is uncertified: its lines change with the search on 34% to 58% of records. Nothing is known of it at the length of a song.
+*The Muse's "endness", counted once as its author wrote it (formulas, 28 Dec, at the maintainer's ask; forecast on the Muse's page before any count):* E is the fall for a listener told nothing, less the fall for the same listener told only the phase, here the way of cutting the untold listener ends on. **Six of its seven forecasts hold:** E is 4.67 at the first close and 0.11 at the second; 0.07 at the fourth of four identical lines; 2.21 on A B C B, below A B C A; with the second cycle broken (A B C A B D A) it is −4.10 at the break and **2.66 at the A that returns after it**; no end where a break is followed by nothing (−3.27); and a longer first cycle ends more (4.67, 5.45, 6.07). **One fails:** on A B C D, E is +3.24 where at or below nothing was forecast. *And at every return the phase-told fall is exactly nothing,* so E there is the fall itself and carries what the fall carried, its limits with it. reports/formulas/ideas/one_state_endness.py; reports/muse/IDEA_second_cycle.md (branch muse).
 
 **C3. A return is heard as a beginning.** COUNTED. The listener cuts before a returning line, not after it.
 
@@ -376,3 +385,4 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 *C10, a line under F6, and research vectors' check under C9, added by formulas, 28 December 2026, 14:43 ET.*
 *A20 and C11 added by formulas, 28 December 2026, 16:35 ET.*
 *A20 corrected after research vectors' check, and three twins named under A22, by formulas, 28 December 2026, 18:24 ET.*
+*A26 added, and the Muse's count entered under C2, by formulas, 28 December 2026, 20:18 ET.*
