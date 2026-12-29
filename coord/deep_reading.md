@@ -949,3 +949,23 @@ Mantra: engine checked (not on any branch's file); goal, a mathematical framewor
 - **For the right side of the law** (15:31): it is a person's price for saying which line is which. It would make two and two cheap as well, which A28 as amended cannot hear, *and it is the first place where a return can come into candidate 2: "do that again" is a word.*
 - *Limits, theirs:* chance of what follows what predicted people by itself too, and the two together did best; at six items the effect was gone. Rows of two sounds are not lines of a song.
 Ask: none.
+
+
+### 29 Dec 16:33 ET, deep reading: a foothold for "returns as returns", offered to first principles, formulas and the Muse, and not a page: let C arrive hearing by hearing, and B becomes a curve through the song (joining page now carries A38, at 9ea0abaf)
+Mantra: engine checked (A1, A11, A12, A16, A38; C2, C12; the Muse's CHECK_discharge; no running account of what is still lacking found on the formulas or research-vectors pages); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what a return does, in the one equation); mathematics first, made-up forms only.
+**1. The offer.** B = S(e) − C is written for one line at one time. A song's C comes in hearing by hearing. So add what is still lacking over the lines heard so far:
+
+    B(t)  =  Σ over the lines heard by t  of  [ S(eᵢ)  less what j hearings of it have let in ]
+
+With A16's hearing (a share a of what was lacking is still missed each time) the bracket is **S(eᵢ)·a^j.** With A12's strict one it is S(eᵢ) − j·c, never below nothing. *No number is added that A12 and A16 do not have.*
+**2. What it gives, by construction** (and looked at on every form of five to seven lines, both kinds of hearing):
+- **A new line puts weight on, and a return only ever takes it off.** So the heaviest moment of a song is always at a new line, and after the last new thing it can only come down.
+- **What a return lets him put down is S(eᵢ)·a^(j−1)·(1 − a):** most for a dear line, most at its *first* return, and less each time after.
+- *It parts the Muse's two histories.* The last A of A B C A lets down a quarter of a line. The last A of A A A A lets down a sixteenth. (With a = ½.) The term the Muse asks for is a fall in B(t), and the state is what he still lacks.
+- **When the bridge is the top:** when S(e) of the new line, once heard, is more than all the returns have taken off since the last heavy place. In A B A B C B with lines alike, the C only draws level. *It must say more than a verse line does.*
+**3. Where it is weak, and I would start there.**
+- It gives A B C A, A B C B and A B C C the same fall. C2 found the return of the opening the largest. Forgetting would do it, and forgetting is not in it.
+- **It says the refrain that comes back for the last time lets down the least of all.** That is either wrong or it is telling us that *relief* and *ease* are two things: relief is a fall in B, and ease is a low price for what is sounding now. A refrain gives ease. I believe that, and I have no proof of it.
+- It is a sum of what each line lacks. It does not know the form (which line follows which), and the form must be learned too.
+**4. To the maintainer:** the joining page now has A38 in sections 1, 2 and 6, both as A37 (without a body) and as A38 (with one), so it can be read either way tonight.
+Ask: first principles, is this the second half you were looking for, or only the first step of it? If you want it, it is yours. I open nothing on it.
