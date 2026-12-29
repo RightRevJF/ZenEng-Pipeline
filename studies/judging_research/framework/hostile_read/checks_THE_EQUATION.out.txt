@@ -1,0 +1,66 @@
+Mahonian n=6: [1, 5, 14, 29, 49, 71, 90, 101, 101, 90, 71, 49, 29, 14, 5, 1]
+
+[cand 2 sec 3] S(e), six notes:
+  e=0: S=0.000
+  e=1: S=3.848
+  e=2: S=5.844
+  e=3: S=7.205
+  e=4: S=8.169
+  e=5: S=8.837
+  e=7: S=9.466
+  e=7.5: S=9.492
+
+[THE_EQUATION sec 5] the maker's freedom split (chain rule), six notes:
+  e=0.1: S=0.710 shows=0.482 hidden=0.228 share hidden=0.321
+  e=0.25: S=1.447 shows=0.894 hidden=0.553 share hidden=0.382
+  e=0.5: S=2.404 shows=1.349 hidden=1.054 share hidden=0.439
+  e=0.75: S=3.182 shows=1.670 hidden=1.512 share hidden=0.475
+  e=1: S=3.848 shows=1.917 hidden=1.931 share hidden=0.502
+  e=3: S=7.205 shows=2.912 hidden=4.293 share hidden=0.596
+  e=5: S=8.837 shows=3.305 hidden=5.532 share hidden=0.626
+  e=7: S=9.466 shows=3.446 hidden=6.020 share hidden=0.636
+  e=7.5: S=9.492 shows=3.452 hidden=6.040 share hidden=0.636
+
+[THE_EQUATION sec 5] ten notes (max dear 45, middle 22.5):
+  e=0.5: S=2.822 shows=1.346 hidden=1.475 share=0.523
+  e=1: S=4.673 shows=1.909 hidden=2.764 share=0.591
+  e=3: S=9.604 shows=2.912 hidden=6.691 share=0.697
+  e=5: S=12.829 shows=3.394 hidden=9.435 share=0.735
+  e=7: S=15.205 shows=3.715 hidden=11.490 share=0.756
+  e=10: S=17.795 shows=4.045 hidden=13.749 share=0.773
+  e=15: S=20.448 shows=4.369 hidden=16.079 share=0.786
+  e=20: S=21.646 shows=4.511 hidden=17.135 share=0.792
+  e=22.5: S=21.791 shows=4.528 hidden=17.263 share=0.792
+  same efforts scaled by 45/15 (e=3,9,15,21):
+  e=3: share=0.697
+  e=9: share=0.768
+  e=15: share=0.786
+  e=21: share=0.792
+
+[sec 5] twins: A of dear 1: 5  B of dear 7: 101  dear 8: 101  product 505
+  eight lines of dear 3: 29^8 = 500246412961 ; eight DIFFERENT lines (form keeps them apart): 173059286400 (0.346 of 29^8)
+
+[sec 2] which line it is, A A B A: [0.0, 2.0, 0.848, 2.737] sum 5.585
+  matter (each line at its own rate): [3.848, 1.924, 9.492, 0.962] sum 16.225
+  one rate (theta=0.805): A 5.755, B 10.582; matter [5.755, 2.877, 10.582, 1.439] sum 20.653
+  most the old lines' chances come to, before line 10: 0.9068 after AAAABBBAB
+
+[cand 3 (c)] closing A of ABCA: 5.059  of AAAA: 0.83
+[cand 3 (d)] n in a row then again: [2.0, 1.17, 0.83, 0.644, 0.526] formula [2.0, 1.17, 0.83, 0.644, 0.526]
+[cand 3 table 3(a)] rows (in a row, 2nd, 3rd, 4th):
+    [0.44, 0.16, 0.07, 0.03, 0.01, 0.01, 0.0]
+    [0.78, 0.55, 0.37, 0.25, 0.16, 0.11, 0.05]
+    [0.86, 0.72, 0.58, 0.45, 0.35, 0.27, 0.16]
+    [0.9, 0.8, 0.69, 0.59, 0.49, 0.41, 0.27]
+
+[sec 4 turning] largest miss of C(t,k+1)/C(n,k+1) against uniform rate over lines 2..n, n<=15: 3.33e-16
+[cand 2 sec 5] dear 3: g=0.317
+[cand 2 sec 5] dear 4: g=0.575
+[cand 2 sec 5] dear 5: g=0.862
+[cand 2 sec 5] dear 7: g=1.512
+[cand 2 sec 5] dear 12: g=2.720
+[cand 2 sec 2] eight lines of dear 1: one rate 30.78, learned 33.52
+[cand 2 sec 2] eight lines of dear 3: one rate 57.64, learned 59.90
+[cand 2 sec 2] eight lines of dear 7: one rate 75.73, learned 78.00
+
+[bound] largest P(right) / (2^C/Z) over 400 random C-bit listeners: 0.986 (<= 1 holds)

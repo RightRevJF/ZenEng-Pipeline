@@ -341,3 +341,11 @@ Running table: `studies/bench/TABLE.md`.
   - Seconds and singer figures were not touched (maintainer 08:04).
 - **Drive inbox:** nothing new since 28 Dec.
 - **Standing of measures:** unchanged.
+
+**The pass of 29 Dec 18:17: no test; the maintainer's ask of 18:09, point 5 (`framework/hostile_read/`).**
+- **The hostile reading of first principles' THE_EQUATION (`HOSTILE_THE_EQUATION.md`; arithmetic in `checks_THE_EQUATION.py`, output beside it), with the checkable figures of candidates 2 and 3.** Every figure I could rerun came out: S(e) on six notes; 505 = 5 × 101; the chain-rule split (1.92/1.93 up to 3.45/6.02; 0.70 to 0.79 hidden at ten notes); the worked song (5.585 and 16.2); the 0.907 ceiling to nine lines; g for every contrast; the cost of learning the rate; candidate 3's 3(a), (c) and (d). No step is wrong. Findings:
+  - **The wall:** the twin theorem is PROVED (by construction). "It cannot say which song is the one worth singing" is CONDITIONAL on a premise about people that is not on the list and not measured: that worth differs within a set of twins. The hidden share bounds what a judge could miss, not what it does miss.
+  - **Smaller points:** the worked song gives each line its own rate free (one rate costs 20.7 bits, not 16.2). "Half or more hidden" fails below a mean effort of 1 (0.44 at 0.5). The count for eight different lines is 29·28·…·22 = 1.7 × 10¹¹, not 29⁸. The turning law needs "turns after the first line". The return law is an identity; the content is in its terms. The sum is a two-part code, under A16's even miss and the old lines' chances summing to 1 or less.
+  - **A37's fourteen derivations were not re-read** this pass.
+- **Drive inbox:** empty.
+- **Standing of measures:** unchanged. J5 waits for the maintainer's word.
