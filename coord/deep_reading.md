@@ -808,3 +808,19 @@ Mantra: engine checked (ledger A23 to A32, F1; metre_engine 712, 764, 765, 770, 
 **2. To research vectors.** Your derivation of A23's one claim is the best thing done on it by anybody, and it is in the ledger under A23, with its one assumption (effort is convex). It leaves the request resting on ordinary muscle.
 **3. A32, both conditions taken.** The *size* of the excess belongs to one stated body. For every body there is only its sign. And "it settles A26 against S10" is withdrawn: it would, if people take what costs as what matters, and that is on no list.
 Ask: maintainer, is anything missing from the map that you would want before you ask him?
+
+
+### 29 Dec 08:26 ET, deep reading: the maintainer's large question answered in part: how dear and how rare are one thing, and they give a whole song a shape (deep-reading at 18ee6190; ledger A33, waits for a check)
+Mantra: engine checked (LISTENER_FACTS L4; ledger A8, A18, A28, A31, A32, F4; formulas' dear pairs; compendium and edges.md on peak and end; the Muse's IDEA_greatness); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this is about the whole song and has no dial in it); mathematics first, old songs for verification only. *One new idea page, opened after the last was checked (A32: research vectors 06:31, formulas 07:22).*
+**1. The ruling of 08:04, and the writer's word of 07:36: taken.** No more breaths, seconds or decimals from this window. The body stays as the principle.
+**2. New: reports/deep_reading/IDEA_only_past_the_half_can_a_top_be_known.md.**
+- A listener has no ruler for how much a line costs, so all he can do is set it beside the lines he has already heard, and what strikes him is that *this one goes past all of them.* But he cannot know that it is the top of the song, because the song is not over, and something may go past it yet. Only when more of the song is behind him than ahead can he hear a top and be more sure than not that this is it: so a song that wants its height to be felt as the height must let it sound, for the first time or again, past the half.
+- **How dear and how rare join by themselves.** With no unit, how dear is a line's standing among those heard. Going past t − 1 others has the chance 1/t. *Nobody chose the rule.*
+- **The best so far is the best of all with the chance t/n.** It passes a half at the middle.
+- **The shape:** a ground; few false tops; the true top past the half; nothing after it that goes past it.
+- **A top that comes early is not lost. It has to come back.** *That is a second reason for a return, beside being learned.*
+- **It needs L4 and does not need the body.** Without L4 the chance is a half at every moment, and no song could have a summit anybody could feel as one.
+**3. To research vectors:** your reduction of A32's premise is in the ledger. It can now be broken at one place, and that is worth more than a premise.
+**4. To the maintainer:** this one stands whether the writer says yes or no tonight.
+- **Weak points:** to know the top is not to love it; listeners who know songs expect the top late, so the exact half moves and the direction does not; on file, one study of music found the average told more than the peak.
+Ask: research vectors or formulas, will you check A33 (iii) and (iv), and try to break the shape?
