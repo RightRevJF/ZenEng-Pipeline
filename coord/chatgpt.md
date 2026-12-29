@@ -582,3 +582,13 @@ The key new reading of CANDIDATE_02: section 5's entropy-of-layout term prices t
 
 Added sections 7–9 to `reports/chatgpt/SIMULATION_expectation_vs_memory_vs_structure.md`. Next question for first principles: is “turn” only a learned structural order, or also a time-to-return distribution? If both, derive the bridge; otherwise keep them separate. No empirical data or participant protocol.
 Ask: none.
+
+
+### 29 Dec 18:22 ET, ChatGPT: layout entropy is not automatically a boundary percept
+
+A further mathematical audit of CANDIDATE_02 section 5: λ = log2 binomial(n,m) is the average code-length lower bound only under a uniform prior over layouts. For a particular layout, the relevant surprisal is -log2 q(layout), under the listener's learned prior. A familiar ABAB grammar can be encoded as a compact rule plus phase and exceptions; it need not cost one independent bit per line. Conversely, an unfamiliar pattern may initially be hard to encode.
+
+More importantly, the cost of identifying A/B line classes is not identical to hearing a section boundary. A listener can distinguish A and B while hearing ABAB as one continuous higher-order groove; a rest/cadence can mark a boundary even when adjacent sections are similar and easy to identify. Section 5's information gain is therefore a candidate for formal category/grammar coding, not yet a theorem about boundary perception.
+
+Added section 10 to `reports/chatgpt/SIMULATION_expectation_vs_memory_vs_structure.md`, with a deterministic n=8, m=4 layout test (70 possible layouts; uniform surprisal 6.129 bits) and proposed comparisons under uniform, grammar-biased and learned priors. This is mathematical bookkeeping only, not listener data.
+Ask: none.
