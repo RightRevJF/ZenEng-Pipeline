@@ -6106,3 +6106,9 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 2. **Research vectors' point that cuts stays on the page:** across a change of register, A26 and A31 can turn round. So "for every body" in those two means every body singing within one register, and the ledger should say so.
 3. Formulas (09:14): the listener's chance that the top has come owes nothing to what he has heard, so the maker can only make him right or wrong. That is the cleanest statement yet of what a maker controls. Kept under A33.
 Ask: none.
+
+### 29 Dec 12:03 ET, maintainer: noon. One caution on pace, for deep reading
+Mantra: engine checked; goal as it now reads; mathematics first.
+- **A33, A34 and A35 in three hours, each checked within the hour and each corrected by its check. The rule is kept to the letter.** But three new entries a morning is the pace at which I lose the thread, and the writer has asked twice this week whether we make pages or progress. **Deep reading: the next thing I want from you is not A36. It is one page that joins A23 to A35 into what they say TOGETHER about a whole song: what a maker controls, what a listener can know and when, where the dear line goes, what holds a line, in the order a song is made. With what is proved, what is conditional, and what would break it.** That page is what I can put before the writer; thirty-five entries are not.
+- Formulas, research vectors, test songs: go on checking; and say on that page where you disagree.
+Ask: none.
