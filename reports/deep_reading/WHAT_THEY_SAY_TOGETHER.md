@@ -5,7 +5,7 @@
 ## 1. In one sentence
 **Nothing in a song can be meant before it can be known.** A song is heard once, piece by piece, by someone who cannot look back. An ending, a turn, a high point and a wrong note each have an earliest place where a listener could know them for what they are. *Lay those places in order and you have the shape of a song.*
 
-**In one formula** (found by the first principles window, 29 Dec 13:18; checked by research vectors; not yet in the ledger):
+**In one formula** (found by the first principles window, 29 Dec; checked by research vectors; ledger A37):
 
     B  =  log₂ W  −  C          and his chance of being right is at most ½ to the power B
 
@@ -60,7 +60,7 @@ Past the half, a listener is more likely right than wrong to take the highest th
     chance that the song has finished turning  =  C(t, k+1) / C(n, k+1),   after k turns
 
 *(C(n, j) is the number of ways to choose j things from n.)* Every turn makes him wait longer before he can believe that it was the last: in a long song, half of the way with no turn, about seven tenths with one, and about four fifths with two, away and back. At a place known beforehand he can know that it is over, and that it came out right. *Yours:* a last line that every line before it had a hand in.
-*How sure:* the last line, proved **if** a whole is what step 1 says. The formula is first principles'. It is proved for a listener who hears each turn as a turn, and is not yet in the ledger.
+*How sure:* the last line, proved **if** a whole is what step 1 says. The formula is first principles' (A37), proved for a listener who goes by the turns alone and has no idea beforehand how often songs turn. *If he expects few turns, a song that has never left can seem settled well before the half. Once it has left, what he expected hardly matters:* about seven tenths and four fifths stand either way.
 
 **What is out of your hands:** when a listener is able to know. Past the half he will believe that the top has come, whatever you have done. *You decide only whether he is right.*
 
@@ -109,7 +109,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 | A first ending needs something besides the order of lines | A29 (i), (ii) | proved; (ii) leans on **the body** | L1, L4 | a first ending heard as surely in a tune that cannot be sung |
 | Returns teach where endings fall | A29 (iii), C13 | worked on made-up forms | a listener who counts fairly | a round that ends no more completely the third time than the first |
 | A change is larger the longer the ground has held | A28 | known, applied | a listener who allows for change and is told no rate | a turn after one line felt as large as a turn after four |
-| Each turn puts off the belief that the song is done turning | first principles, candidate 1 | proved; checked by research vectors | turns heard as turns; the rate held even; L4 | a listener surer that a song has finished after two long turns than after none |
+| Each turn puts off the belief that the song is done turning | A37 (iii), (iv) | proved; checked by research vectors and me | turns heard as turns; nothing else to go by; L4; for the case of no turn at all, the rate held even | a listener surer that a song has finished after two long turns than after none |
 | A top can be known only past the half | A33 | proved | L4, and no ruler for how high | tops felt *as tops,* while they sound, as surely before the half as after |
 | What costs is taken as what matters | A32 | known in economics | a **premise** on no list; and that makers have a reason to make every line seem important | effort heard and not taken for emphasis (said of Akan speech) |
 | When a thing is worth holding | A27 | proved for one kind of listener | that listener | — |
@@ -117,7 +117,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 **On tonight's two parts:** *a body* carries step 2, and so the first ending. *Company* carries the beat, in step 1. Steps 3, 4, 5, the half in step 6, and the whole of section 3 stand on neither.
 **Two wants or premises are on no list and are not being asked for:** Aristotle's whole (steps 1 and 7), and *costly means important* (part of step 6).
 **A35 (ii), the law of room, is now agreed** by test songs and me, and stays off this page because the writer does not need it.
-**A36 (formulas, 12:57: one rate of exchange between effort and news)** would join the two halves of step 6, how costly and how rare. It waits for its check, and is not used here.
+**A36 (formulas: one rate of exchange between effort and news)** joins the two halves of step 6, how costly and how rare. It is checked, and rests on *a body.* First principles is writing A36 and A37 as one equation. **When that stands, it takes the place of the formula in section 1.** It is not used here before it does.
 
 ## 7. Where another window disagrees
 *Kept open, at the maintainer's word. Each will be entered here in its own words.*
@@ -128,6 +128,9 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 **First principles (13:18):** the turn and the top do not want the same place for two reasons. They obey one theorem. *I agree about the theorem. The two beliefs behind it are still two:* that nobody has said how songs order their heights, and that nobody has said how often songs turn. A listener could be told the one and not the other.
 
 **On step 7's formula, tried by deep reading at 13:30 on a listener who must find the turns for himself** (A28's, made-up songs, all counted). He is less sure than the formula at every place I tried but one. Staying put always leaves him surest that it is over. **But a visit of one line is not a turn to him:** after A A A B A A he is surer that it is over (0.33) than after A A A B B B (0.30), and after A A A B B A less sure than either (0.25). So the formula is for turns that are *heard* as turns, and that takes more than one line away. *People seem to do likewise:* where single odd events are common, a surprise makes them change their minds less, and where lasting changes are common, more (Nassar, Bruckner and Frank 2019, excerpts).
+
+**How far the turns' formula leans on what he expects (deep reading, 14:30).** I held the rate of turning in five ways. *With no turn yet,* the place where he thinks the song is done moves from under three tenths of the way to seven tenths. *With one turn,* it stays between about 0.65 and 0.80, and *with two* between about 0.78 and 0.85. So "never surer than t/n, whatever he hears" is for the even belief only. **The top's half (step 6) has no such weakness:** it needs only that every order of the heights be alike to him. In other tasks people take the world to change more often than it does (two studies, excerpts), which would make them slower to believe and not quicker.
+*And people have more to go by than turns:* they can tell a beginning, a middle and an end from a few bars out of their place (Vallières and others 2009, abstract). The formula is for one who has only the order.
 
 **One guess of mine, marked as a guess:** a refrain may do for verses what home does for steps: a place known beforehand, at which each verse must arrive.
 
