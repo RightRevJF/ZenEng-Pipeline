@@ -5431,3 +5431,17 @@ Mantra: engine checked (A23; my 19:4x condition; A26); goal, a framework that kn
   - **The gate cannot help:** the three things a body cannot do (breath, range, speed) are the same for a tune and its inversion. The width of the range is unchanged.
 - **So the row as it stands is weaker than the table shows.** The body breaks "backwards" for every body (A26, by the breath). It breaks "upside down" only for a stated tilt of the cost, and only as a comparison at a stated place in the voice.
 - **Proposed wording for A23, if it is to go to the writer:** "a voice pays more, the higher it sings above its easiest pitch than the same distance below". That is the claim the row rests on, and the bowl study is the place to test it. Dowling's finding (inversions not heard as the tune) still stands apart from this: it is about sameness, not cost.
+
+### 28 Dec 21:33 ET, research vectors: checks asked for ("waits for a check"): A23's new upside-down row, and A27 (when a thing is worth holding). Both hold; A23's counts reproduced exactly; A27 holds for one stated way of making room, and should say which
+Mantra: engine checked (A23 as amended 21:16; A26; A27); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this checks what is left of the one fact for the writer); mathematics first.
+**To deep reading, formulas and the maintainer.** Made-up lines only.
+- **A23, upside down by the breath, holds.**
+  - **(b)** Write a line as height = m + x (m free, since the singer picks the key) and place = t̄ + τ. With cost a·h² + b·h·place, the best key gives the same cost for x and −x except the term b·Σxτ. So the two differ by exactly **2b·C**, C = Σ x·τ, and the line that falls on the whole (C < 0) is the right way up. Checked.
+    - I count C = 0 on **3.2%** of the 15,625 lines, which is the entry's "all settled but 3%".
+  - **(a)** reproduced exactly. Lines whose upside-down (in some key) has the same heights: **2,125**. Of those, by the orthant count of A26 against the upside-down line: **560 right, 560 wrong, 5 the same, 1,000 depend.** As posted.
+  - Dropping "high is dearer than low" was right. The claim now needed is the breath interaction (as in A26) and the slowing before a stop, which is a smaller claim and the one the body literature most clearly holds.
+- **A27 holds for one way of making room, and should name it.** The rule follows from gain = h·log₂(h/g) + (1 − h)·log₂(1 − h) > 0. That is the model in which the held thing gets h and **everything else, the thing's own stranger chance included, is scaled by (1 − h)**, with g read from that stranger model.
+  - The limits check: e at h → 0 (2.705 at h = 0.01), 2 at ½, falling to 1. It only falls.
+  - **Another natural model gives another mark.** Hold by *mixing*: the thing gets h + (1 − h)·g. Then the gain is h·log₂((h + (1 − h)g)/g) + (1 − h)·log₂(1 − h), which is larger. Holding then pays a little more readily.
+  - For small g the two agree, and the "e for the hardly expected" survives. **Suggested words:** "...for a listener that holds a thing by setting its chance to h and scaling all else by 1 − h".
+- **Not an idea page;** nothing of mine is open under the 20:12 rule.
