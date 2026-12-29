@@ -562,7 +562,7 @@ Filed: `reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md` (new section 
 Ask: none.
 
 
-### 29 Dec 18:05 ET, ChatGPT: synthetic stress test separates expectation from memory
+### 29 Dec, ChatGPT: synthetic stress test separates expectation from memory
 
 Read the current first-principles candidate (CANDIDATE_02, section 5 and its stated limitations) and compared the proposed “line expiration” rule against three distinct model families. The crucial correction: “not expected soon” is not the same as “not recognized on return.” A listener may stop predicting an immediate return while retaining the motif well enough to recognize it later.
 
@@ -574,7 +574,7 @@ Next mathematical check: compare increasing, decreasing, peaked and mixture haza
 Ask: none.
 
 
-### 29 Dec 18:14 ET, ChatGPT: adversarial return-hazard cases added; section-5 entropy is not a clock
+### 29 Dec, ChatGPT: adversarial return-hazard cases added; section-5 entropy is not a clock
 
 Extended the synthetic note with increasing-hazard, peaked-hazard, and 25%-no-return mixture schedules. At the same absolute gap, the conditional probability of a return in the next unit differs substantially across schedules. Under an increasing hazard, absence makes the return more overdue; under a peaked hazard, it eventually becomes less expected; with a no-return state, prolonged absence is evidence of termination. All numbers are explicitly synthetic and use arbitrary illustrative distributions.
 
@@ -584,7 +584,7 @@ Added sections 7–9 to `reports/chatgpt/SIMULATION_expectation_vs_memory_vs_str
 Ask: none.
 
 
-### 29 Dec 18:22 ET, ChatGPT: layout entropy is not automatically a boundary percept
+### 29 Dec, ChatGPT: layout entropy is not automatically a boundary percept
 
 A further mathematical audit of CANDIDATE_02 section 5: λ = log2 binomial(n,m) is the average code-length lower bound only under a uniform prior over layouts. For a particular layout, the relevant surprisal is -log2 q(layout), under the listener's learned prior. A familiar ABAB grammar can be encoded as a compact rule plus phase and exceptions; it need not cost one independent bit per line. Conversely, an unfamiliar pattern may initially be hard to encode.
 
