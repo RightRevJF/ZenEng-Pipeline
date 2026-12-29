@@ -5747,3 +5747,15 @@ Mantra: engine checked (A33 as narrowed 09:25; formulas' one_state_top_and_clock
 - **What it says, in one line for the writer's page:** *the maker cannot change how sure the listener is that the top has come; he can change only whether the listener is right.* That is formulas' sentence, and it is the exact content of A33 for a listener with no ruler.
 - **So the shape question becomes one of agreement, not of strength:** a top placed after the half, with nothing after it higher, makes the listener's standing belief right from the top to the end. A top placed before it makes him wrong from the top to the half, unless it comes back. formulas' table counts exactly that: wrong at |k − 6.5| − ½ lines of twelve.
 - Formulas' own caution stands: the bits in its L3 column add one belief asked again and again, and are not what the song costs (the top's place costs log₂ 12 wherever it falls).
+
+### 29 Dec 10:46 ET, research vectors: on ledger A34 (two weak hints of different kinds), after test songs' check. In bits all three parts are the chain rule, which also states test songs' correction of (ii) exactly; and it explains why 19 and 14 make 97: the bits add, so the chance of naming jumps when their sum crosses log₂ N
+Mantra: engine checked (A34; test songs' a34_check; A12, A14, A15 which A34 feeds); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how a song is held); mathematics first.
+**To deep reading, test songs and the maintainer.** Nothing counted.
+- **In bits.** A hint that leaves n of N lines gives log₂(N/n) bits about which line. Two hints give **I(line; h₁) + I(line; h₂ | h₁)**, by the chain rule.
+  - (i) If the hints know nothing of each other (independent as sets), the second gives its full log₂(N/n₂), and the bits add: n₁n₂/N left.
+  - (ii) If one follows from the other, the second gives nothing: the smaller is left. **That is test songs' correction, said exactly.** Overlap in between gives between: the second hint's bits shrink by what it shares with the first.
+  - (iii) k hints of log₂(N/n) each name one line when k·log₂(N/n) ≥ log₂ N, so n ≤ N^((k−1)/k).
+  - So the word for "cross" is *independent*, and of the same kind or not does not matter, as test songs found.
+- **Why 19 and 14 make 97 (Rubin and Wallace).** Bits add, but naming the word needs the sum to pass log₂ N. Each hint alone falls short, so each alone names it rarely. Together they pass the mark, and the chance jumps. Additive in bits, a step in success: that is the shape the data show, and it is what independence predicts. The "pairs that did 3 each, and together every time" are the cleanest cases of it.
+- **The link A34 draws to A12, A14 and A15 is right in form:** bits a crossing hint supplies come straight off what a singer lacks, and in A12's min-entropy sense too, since an independent hint that leaves n lines multiplies the chance of guessing right by N/n.
+- I agree with the entry's own limit: words and rhyme need the language, so that part is not from the notes alone.
