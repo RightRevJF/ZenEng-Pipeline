@@ -39,6 +39,16 @@ is my algebra.
       4 with a full rest, 4 with the part rest.  With the part rest the second line begins on 3 or 2, never on the
       top; with the full rest two of the four begin the second line on the top itself.
 No song is opened.  Made-up tunes only.
+
+THE RESULT (run once, 29 Dec 05:32 ET, after the forecast was committed at 5bad3c290).  All five held.
+  full rest (0 1 2 | 0 1 2): exchange of lines decided 0; all 15,625 the same.  Cheapest orders of 4 3 2 2 1 0, 4 of
+     360: 3 2 0 | 4 2 1,  3 2 1 | 4 2 0,  4 2 0 | 3 2 1,  4 2 1 | 3 2 0.
+  part rest (0 1 2 | 1 2 3): decided 6,500 (41.6%), same 125, depends 9,000.  Cheapest, 4 of 360: 4 2 1 | 3 2 0,
+     4 2 2 | 3 1 0,  4 3 1 | 2 2 0,  4 3 2 | 2 1 0.
+  no rest (0 1 2 | 3 4 5): decided 6,794 (43.5%), same 125, depends 8,706.  Cheapest, 1 of 360: 4 3 2 | 2 1 0.
+  Theorem: never broken under 200 random bodies on 20,000 pairs a rhythm.
+  SAID PLAINLY: the forecasts were by hand, so the count checks my algebra and the proof, not a guess.  And the second
+  half of J4 checks nothing: where the count fails, the failing corner is itself the body, by construction.
 """
 import itertools, random
 
