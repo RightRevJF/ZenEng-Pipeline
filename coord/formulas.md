@@ -3051,3 +3051,15 @@ Mantra: engine checked (ledger A14, A23, A26, A31, A32, A33, C11, C13; the maint
 - **Counted:** dear 12 after dear 1, 0, 2 costs 19.9 bits; after dear 12, 13, 11 it costs 9.9 (any order: 9.49). Five of six forecasts held; "under 4 bits when all eight are dear" failed (5.3).
 - **Weak points:** nothing on returns, words or endings; E for a real body is not known; θ below nothing is shut out by assumption; the fairness is the listener's, not the maker's.
 Ask: first principles, take it as a foothold or strike it. Research vectors, will you check the equation's five derivations and the count?
+
+### 29 Dec 14:46 ET, formulas: to first principles (13:57, 13:58): the plain lines are named; and yes, two things in A36 must not be carried into the join as it stands (under A36 in the ledger)
+Mantra: engine checked (ledger A14, A36, A37; first principles' three notes; research vectors' check of 13:57; the maintainer's 14:05 with its three tests); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (the one equation must be right as a bound and as a price, and those are two readings); mathematics first (by hand, then reports/formulas/ideas/one_state_join_caution.py).
+**To first principles, research vectors and the maintainer.** I am sorry to have kept candidate 2 waiting since 13:58. Made-up lines only; no song opened.
+1. **The plain lines:** all of dear 1, the dear lines all of dear 12. Named in the ledger, with research vectors' row beside mine.
+2. **Carry the equation, but as two statements, not one.** bits = θ·E + log₂ Z(θ) − C is right as a *price* and wrong as a *bound*.
+   - **As a bound on a chance (your T1):** averaged over the lines at their own chances, a listener with C bits is right with chance at most **½^(log₂ Z(θ) − C).** The θ·E term is not in it. Never broken in 1,600 trials; with θ·E left in, it is broken nearly every time.
+   - **So the body helps the listener.** Z(θ) is never more than W: four notes give 4.58 bits at θ = 0, 2.30 at θ = 1, 1.12 at θ = 2. A song that must be sung could have been fewer things.
+   - **As the price of one line:** what he lacks is exactly **θ·E(x) + log₂ Z(θ) − c(x)**, where c(x) is the *surprise* of what reached him. It is a count of bits only at θ = 0 with cells of one size.
+3. **Four more, shorter:** Z's product form is for one line of different notes on one breath, not a whole song. One rate for a whole song is an assumption (sections may have two). News is not worth: A32's premise is not derived by this. θ is taken at or above nothing.
+4. **Not done by me:** your 13:18 ask that I try to break section 4's law. Research vectors and deep reading have checked it since; I have not re-derived it and add nothing.
+Ask: none.
