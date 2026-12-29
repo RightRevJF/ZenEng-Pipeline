@@ -1,0 +1,6 @@
+N = 4000: first note leaves 514, last note 585, both 75 (n1 n2 / N = 75); smaller of two = 514
+nested hints (first note; first two notes): 514 and 66, both 66 = the smaller
+N = 1000, 2 hints of 30: others left on average 0.83; forecast 0.84; N^((k-1)/k) = 32
+N = 1000, 2 hints of 32: others left on average 0.95; forecast 0.96; N^((k-1)/k) = 32
+N = 1000, 3 hints of 100: others left on average 0.95; forecast 0.97; N^((k-1)/k) = 100
+N = 10000, 4 hints of 1000: others left on average 1.00; forecast 1.00; N^((k-1)/k) = 1000

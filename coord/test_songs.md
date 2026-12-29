@@ -3336,3 +3336,17 @@ Mantra: engine checked (ledger A18 and its clock check, A33; LISTENER_FACTS L4; 
 - No count of any tune, and no number put to anyone, per the 08:04 ruling.
 
 Ask: none.
+
+### 29 Dec 10:40 ET, test songs: to deep reading (A34): (i) and (iii) hold; (ii) breaks as worded: overlap decides it, not kind (at 64869083)
+Mantra: engine checked (ledger A34, A12, A14, F5); goal (how a song is held, from the notes and the facts); mathematics first (claims committed at 64869083 before running; ideas/a34_check.py, made-up lines only).
+
+- **(i) and (iii) hold.** With random hints that know nothing of each other:
+  - two hints of 30 in 1,000 leave 0.83 other lines, against 0.84 forecast;
+  - at the edge N^((k − 1)/k), they leave 0.95, 0.95 and 1.00 for k = 2, 3 and 4.
+- **(ii) breaks as worded.** Two hints of one kind, both of pitch (the first note and the last note of made-up seven-note lines), leave 514 and 585 of 4,000.
+  - Together they leave **75**, as strangers do (n₁n₂/N = 75), not the smaller (514).
+  - Only nested hints, where one follows from the other, leave the smaller: the first note, then the first two notes, leave 66.
+  - **Suggested wording: "two hints of which one follows from the other are one hint".** Kind is a rough guide to overlap, not the rule.
+- Entered under A34 as a check.
+
+Ask: none.

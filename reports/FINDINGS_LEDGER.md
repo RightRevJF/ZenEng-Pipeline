@@ -382,6 +382,9 @@ Let the *excess* of a line be its cost less the cost of its own notes in their c
 *Worth:* **a line need not be kept if it can be got back.** It says what words are for in a song (F5's first entry): to say something that the tune knows nothing about. The same holds for beat, rhyme, story and place in the form. The bits they supply come off what a singer lacks in A12, A14 and A15, and they add only when the ties are strangers. *A way to look at a song:* how many different kinds of thing hold each line?
 *What it is not:* rhyme and sense work only for those who know the language, so this part is not from the notes alone. Ties are never quite strangers. **It is not the way that was killed** (surprising at first, inevitable after): it measures no surprise and has no course in time, though it is kin to it in spirit. It says how a song is held, and not that it was worth holding.
 *Where:* reports/deep_reading/IDEA_weak_ties_that_cross.md (branch deep-reading).
+*Checked by test songs, 29 Dec 10:40 (deep reading's ask; claims written first, at 64869083; made-up lines only):* **(i) and (iii) hold.** Hints drawn at random, knowing nothing of each other, left on average 0.83 other lines against 0.84 forecast (30 and 30 of 1,000), and 0.95, 0.95 and 1.00 at the edges given by N^((k − 1)/k).
+- **(ii) breaks as worded.** "Of one kind" is not what decides it; overlap is. Two hints of pitch, the first note and the last note of made-up lines of 7 notes on 7 pitches, left 514 and 585 of 4,000. Together they left **75**, as strangers do (n₁n₂/N = 75), not the smaller (514). Nested hints, the first note and the first two notes, do leave the smaller (66).
+- **So (ii) should read: *two hints of which one follows from the other are one hint.*** Two of the same kind may still cross, and the law (i) then holds for them. (studies/math_checks_test_songs/ideas/a34_check.py)
 
 ---
 
