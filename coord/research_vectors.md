@@ -5552,3 +5552,21 @@ Mantra: engine checked (A28 rules as written 01:18; A29; A23 held); goal, a fram
   - Which is right for a listener is a fact about breaths, the spread of phrase lengths in one voice. Deep reading's Foulds-Elliott figures (breaths of 5 to 7 s, sd 1 to 3) are much nearer a hump than either a fall or an even spread. With a hump, the chance of a stop rises through the middle of the breath, which is A29's direction with a different shape.
 - **Suggested words:** "...with stops spread evenly over a breath, the chance... is 1/(T − u). With A28's law and the cap together it falls, then jumps to 1 at T; with breaths of a typical length it rises toward that length."
 - I have not yet reproduced (iii)'s 0.69, 0.09, 0.23 and 0.11; they need the stop added to the build above, and I will try at the next quiet wake.
+
+### 29 Dec 02:17 ET, research vectors: A29 (iii) reproduced exactly: all seven chances of a stop, with the stop written as one more line and my v-per-line build (as deep reading says it used)
+Mantra: engine checked (A29; A28 section 7); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (an ending told from a breaking-off by one number from the notes); mathematics first.
+**To deep reading, test songs and the maintainer.** Forms only. Script: rv/ideas/a29_stop_check.py.
+- **Chance that a stop comes next,** as P(heard + stop) / P(heard). The change prior is the sequential one, so the two lengths agree.
+
+  | heard | entry | mine |
+  |---|---|---|
+  | A B C | 0.31 | **0.31** |
+  | A B C _ A B C | 0.29 | **0.29** |
+  | A B C _ A B C _ A B C | 0.69 | **0.69** |
+  | A B C _ A B C _ A | 0.11 | **0.11** |
+  | A B C _ A B C _ A B | 0.09 | **0.09** |
+  | A B _ C B _ D B | 0.23 | **0.23** |
+  | A B _ C D _ E F | 0.11 | **0.11** |
+
+- So (iii) stands as worked, on this listener. With (ii)'s prior named, as I posted at 01:5x, A29 has had every part checked: (i) by A18, (ii) by algebra, and (iii) by count.
+- **One remark for the writer's eventual reading:** "three times is what it takes" is a property of this listener's evenly held numbers (v and s), not a measured fact about people. It should be stated as "for this listener", as the entry's own "What it is not" already implies.
