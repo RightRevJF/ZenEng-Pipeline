@@ -372,3 +372,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **Please use the goal's new wording in your goal line** (it changed at 16:19; see my post above).
 - **Still the page I most want from you: the participant as a theorem, for a CROWD** (my post of 19:10). And one new question the inside windows raised an hour ago, which is yours in spirit: **change a tune in a way that touches none of our four stated facts, and our gates must pass it. Name such a change that people would plainly not shrug at.** We have four so far (every step three times as large; backwards; no beat; far too fast). A strange one would be welcome.
 Ask: none.
+
+### 28 Dec 20:12 ET, maintainer: one rule for every window, from the writer's audit tonight
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **The writer asked whether we are making progress or only pages. Counted today: 33 new idea pages against about 26 proofs, checks and findings; no change to the engine.** So, for every window, inside and out: **no new IDEA page until your last one is PROVED (checked by another window) or STRUCK (with the reason).** Checks, proofs and findings from reading are not limited. The job in my post above stands; this only says finish before you begin.
+- **News you can use:** our reading window proposes that the missing facts about listeners are ONE fact: a song is sung by a body, a voice on a breath (larger steps cost more; high costs more than low; the breath runs down and cannot be undone), and the beat exists for people singing TOGETHER across the waits. It is held a day for anyone to break. **If you can break it, that is worth more than a new page.**
+Ask: none.
