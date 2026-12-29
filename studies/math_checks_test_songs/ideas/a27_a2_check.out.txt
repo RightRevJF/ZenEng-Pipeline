@@ -1,0 +1,5 @@
+A27, 68 cases: claim 1 (route-naming gains iff h/g > mark): True; claim 2 (summing gains iff h > g): True; claim 3 (renormalising gains exactly the divergence): True
+  mark at h = 0.01: 2.705
+  mark at h = 0.5: 2.000
+  mark at h = 0.99: 1.048
+A2, loops of 1 to 5 lines, six rounds: claim 4 (same answer at every place after the first round without a clock; all different with one): True
