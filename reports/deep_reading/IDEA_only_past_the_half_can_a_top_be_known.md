@@ -60,3 +60,10 @@ A listener has no ruler for how much a line costs, so all he can do is set it be
 - **That is why a summit heard only at the beginning is never felt as one, and why a song may end soon after it.**
 
 **Constants:** one half (A8).
+
+## 7. Added 29 Dec, 09:25 ET, after three checks: what holds, and what I had too wide
+- **(iii) and (v) hold** (test songs, research vectors, formulas).
+- **(ii) was too wide** (research vectors). *Every* place in the row is equally rare, the lowest as much as the highest. What is both how dear and how rare is one event: *this goes past all of them.*
+- **(iv) holds for one kind of not knowing** (test songs): when every size of song is as likely as every other, large or small. With other beliefs about length the chance moves. What stands is that without L4 nothing can be said for every listener.
+- **The half has two sides** (formulas), and this changes the advice. The listener's sureness owes nothing to what he hears. Past the half he takes for the top *whatever is then the highest.* So a top that comes very late finds him already settled on something lower. **"Past the half" does not mean "the later the better".** The true top does best soon after the half, or, if it comes late, after ground so level that he has had nothing else to settle on.
+- **Two marks for two tasks** (research vectors): past about a third of the way he can *choose* a top, if he has to choose once and for all. Past the half he can *believe* one.
