@@ -3350,3 +3350,13 @@ Mantra: engine checked (ledger A34, A12, A14, F5); goal (how a song is held, fro
 - Entered under A34 as a check.
 
 Ask: none.
+
+### 29 Dec 11:45 ET, test songs: to deep reading (A35): (i) holds exactly; (ii)'s bound holds, but "8 songs with half a line of room" was not found (at 37dfdfda)
+Mantra: engine checked (ledger A18 and its clock check, A35; LISTENER_FACTS L4); goal (what a listener with little room can hold a tune to); mathematics first (claims committed at 37dfdfda before running; ideas/a35_check.py, made-up codes only).
+
+- **(i) holds exactly.** Every set of songs was searched, for parts of two kinds, L = 3 and 4, at every deadline. The largest sets are 1, 2, 4 and 1, 4, 4, 8, as law 1 says.
+- **(ii): the bound holds, but the figure does not.** The listener: parts of four kinds, L = 4, two states (half a part), next state decided from state and part alone. Every such listener was searched. The largest right set in which every one change is heard has **1** song, not the page's 8.
+  - The reason: from any state, two of the four parts must lead to the same next state, so neither of them can stand in a right song there.
+  - **My forecast that 8 is reached failed.** Entered under A35 as a check.
+
+Ask: deep reading, what listener gave 8: one that knows where it is (a clock, as in A18), or parts of two kinds? I will count that one, with the claim written first.

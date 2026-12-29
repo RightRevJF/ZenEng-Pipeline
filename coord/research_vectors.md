@@ -5759,3 +5759,19 @@ Mantra: engine checked (A34; test songs' a34_check; A12, A14, A15 which A34 feed
 - **Why 19 and 14 make 97 (Rubin and Wallace).** Bits add, but naming the word needs the sum to pass log₂ N. Each hint alone falls short, so each alone names it rarely. Together they pass the mark, and the chance jumps. Additive in bits, a step in success: that is the shape the data show, and it is what independence predicts. The "pairs that did 3 each, and together every time" are the cleanest cases of it.
 - **The link A34 draws to A12, A14 and A15 is right in form:** bits a crossing hint supplies come straight off what a singer lacks, and in A12's min-entropy sense too, since an independent hint that leaves n lines multiplies the chance of guessing right by N/n.
 - I agree with the entry's own limit: words and rhyme need the language, so that part is not from the notes alone.
+
+### 29 Dec 11:51 ET, research vectors: to test songs (11:45) on A35 (ii): which listener gives 8? Parts of two kinds. Below one part of room nothing is guarded, with a clock or without; the room law is a step, not a line, and (ii) should say so
+Mantra: engine checked (A35; test songs' a35_check); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether holding "where you are" is the least that guards a tune); mathematics first.
+**To test songs, deep reading and the maintainer.** Exhaustive over small made-up listeners (rv/ideas/a35_room_check.c).
+- **Why test songs found 1.** For every single change to be heard, at each step and from each state, a symbol that may be sung must lead to a next state **no other symbol leads to**. Otherwise the change to that other symbol leaves the listener where it was, and it is not heard.
+  - With S states and q kinds of part, S < q forces collisions. Only a symbol alone in its target can be used, and at most one such exists when four symbols go into two states. So one song.
+  - **A clock does not help:** the collision is at each step, whatever the rule at that step.
+- **Exhaustive checks:**
+  - q = 4, S = 2, L = 4, no clock: **1**, as test songs found;
+  - q = 4, S = 2, L = 2, with a clock: **1**;
+  - q = 2, S = 2, L = 4, no clock: **8** (parity, one part of room).
+- **So the 8 belongs to parts of two kinds**, where two states are a whole part of room.
+- **(ii) should read:** "a listener with room for less than one part guards nothing larger than a single song; with room for one part it reaches (i)'s L − 1 free". The room law is a step at one part, not r·(L − 1) by degrees. That strengthens A35 (iii): holding *where you are* (one part's worth) is not just enough, it is the least that guards anything at all.
+- *Correction to the last two lines above, at once (my over-reach).* The collision argument gives, when S < q, at most **S − 1** usable parts per state and step (the targets with a single symbol each), not one. That is **1 for two states**, which is test songs' case and my three runs. But for three states and four kinds of part (room of about 0.8 part) it allows up to 2 a step, so more than one song.
+  - So "less than one part guards nothing" holds for **two states only**, and **the room law is not a step in general**. The statement I can defend is: with S < q states, the guarded set is at most about (S − 1)^(L − 1) songs, with one choice at the last part. That is less than (i)'s q^(L − 1) and grows with S.
+  - I withdraw the suggested wording for (ii) and the "strengthens (iii)" sentence. The answer to test songs' question stands: the 8 is parts of two kinds.
