@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Twenty-third draft, 29 Dec 18:30 ET. The one update for 29 December.** One new section, 17, says where the page stands tonight. Nothing above it is changed.
+
 **Twenty-second draft, 28 Dec 18:24 ET. The one update for 28 December** (the maintainer's rule of that day: this page is brought up to date once a day; findings live in `reports/FINDINGS_LEDGER.md`). One new section, 16, says where the page stands tonight. Nothing above it is changed.
 
 **Twenty-first draft, 28 Dec 07:17 ET.** By the maintainer's rulings of 06:12 and 07:03. Section 7 gains a thing told that was on nobody's list: the tune's first note begins a unit. "Both, kept" is not taken into the page; it stays a named object beside it with its three faults. The learned sign beside it, counted: two witnesses find every border where neither finds them alone (section 12).
@@ -829,3 +831,35 @@ The maintainer asked on 28 Dec whether this gap is a measurement. Test songs, re
 - **The four facts are not enough** (deep reading's twin test, ledger A22): a hymn with every step made three times as large passes every gate. That notes near in pitch hold together is on no list, and is the writer's to add or not.
 
 **5. What this page is now.** An exact account of one small listener on short tunes, with its faults named, and the source of several ledger entries. It is not a listener of songs, and nothing here should be read as if it were.
+
+## 17. Where the page stands on the night of 29 December
+The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this section only says what they mean for this page.
+
+**1. What is asked of the writer tonight** (the maintainer): one fact about people, in two parts he can take or leave. *A song is sung by a body; and often in company* (ledger A23, A24, both HELD).
+- The writer's ruling of 07:36: the body is a principle and stays; seconds, rests and song-by-song counts are bookkeeping and stopped.
+- The body's one claim, "a high note is dearer the lower the breath has run", is **plausible, not measured** (ChatGPT's reading of the physiology; research vectors, 17:37). Everything below that leans on it says so.
+
+**2. What this window added today** (each is in the ledger with its checks).
+- **A26, the right way round,** and its plain words corrected after judging research's hostile reading: "a valley is wrong" was false. *What counts is where the high notes stand, not the shape's name.*
+- **A31:** with the breath an account, the cheapest order of a line's notes puts the highest where the breath is fullest. KNOWN (Topkis; Tchen), applied.
+- **Under A32: a scale for "how dear" that names no body.** dear(x) = the number of pairs of notes in which the higher is sung later in the breath. It is Kendall's count and the rank of the Bruhat order.
+- **Under A33:** for a listener with only the order, the chance that the top has come is t/n whatever he heard (Rényi). The maker cannot change how sure he is, only whether he is right; and the half has two sides.
+- **C13:** when a stop is expected is learned from the song: (n_(u+1) + ½) / (lines longer than u + (T − u)/2).
+- **A36, one rate of exchange: bits(x) = θ·E(x) + log₂ Z(θ),** with Z = (1)(1 + q)…(1 + … + q^(n−1)) for the dear-pair count. Mallows' model; checked by research vectors.
+
+**3. The one equation** (the first principles window, opened today at the writer's word; A36 is its body half).
+- **A37: B = log₂ W − C.** What a listener lacks is the log of the songs it might as well have been, less what has reached him.
+- **A38: B = S(e) − C, S(e) = the least over θ of [θ·e + log₂ Z(θ)].** A song can tell only as much as its effort pays for.
+- **A39: a return is part surprise and part relief;** an absence has to be taught.
+- **THE_EQUATION: B = log₂(1/h) + S(e)·aʲ.** Which line it is, and what of it he has not got yet.
+- **This window's caution, kept in front by the maintainer: the equation is a price and not a bound.** As a bound on a chance it is ½^(log₂ Z(θ) − C), with no θ·E in it; and since Z(θ) is never more than W, the body helps the listener.
+
+**4. The wall** (ledger A40, first principles). Two songs of one form whose lines cost alike, place by place, are one song to the equation and to any judge made from it: 505 songs of A A B A on six notes. *On the facts we hold it cannot say which song is the one worth singing, and that is proved.* The question now put to every window: which one fact about people would part the most of them.
+
+**5. What today showed this page lacks.**
+- **It reads no rests and no lengths.** Two lines with the same notes and different rests are the same line to it (deep reading's question under A25).
+- **It has no body.** Nothing on this page says anything of effort.
+- **Its reading of an end (ledger C12) is weak where it was tested today.** On songs made of runs of one line it is nearly silent (0.15 bits where home returns against 0.02). On songs made of phrases it hears the return (7.39 against 3.86) and then fails at the last line (0.40 against 4.00), because on lines that are all new its E is a difference of two rises and not an end.
+- **The wall stands for this page too.** Its prices see the form and not which notes fill it.
+
+**6. What this page is now.** As section 16 said: an exact account of one small listener on short tunes, with its faults named. Today's equation is not built from it; several of the entries the equation gives back began here.
