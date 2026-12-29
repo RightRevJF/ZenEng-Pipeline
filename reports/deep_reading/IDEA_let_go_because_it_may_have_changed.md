@@ -47,8 +47,8 @@ Every way of placing the changes was added up. (Over all forms of 3, 4, 5 and 6 
 | Form | Steady | May change | |
 |---|---|---|---|
 | A A A A B B B B | 10.77 | **7.66** | a change at the middle, 0.79 |
-| A A B B C C D D | 15.76 | **11.69** | changes at the three borders, 0.72, 0.77, 0.81 |
-| A B C D A B C D | 15.76 | 14.36 | a change where the A returns, 0.66 |
+| A A B B C C D D | 15.76 | **11.69** | highest at the three borders, 0.72, 0.77, 0.81; but three false ones are over ½ too (0.68, 0.62, 0.56) |
+| A B C D A B C D | 15.76 | 14.36 | highest where the A returns, 0.66; but four other gaps are over ½ (0.51 to 0.58) |
 | A B A B A B A B | 10.77 | 11.27 | **a fault: every gap comes out between 0.54 and 0.58** |
 
 **How soon.** For A A A A B B B B, the chance of a change at the middle is 0.64 when the first B has been heard, then 0.74, 0.77, 0.79. For A A A A B C D E it goes the other way, 0.64, 0.61, 0.52, 0.38, as the change is seen to have come a line sooner. *A doubt is settled by what follows.*
@@ -61,7 +61,7 @@ Every way of placing the changes was added up. (Over all forms of 3, 4, 5 and 6 
 
 **Weak points, the largest first:**
 - **It hears that something new has *begun*. It never hears that something has *ended*,** because it must wait for the next line. The last end of a song is beyond it. F1 stands.
-- **A loop of two lines is cut everywhere.** The habits inside it know nothing of order, so A B A B looks like endless change. That is wrong, and to mend it the habit itself would have to know what follows what.
+- **It hears too many changes where lines differ much.** A loop of two lines is cut everywhere, and in A A B B C C D D three gaps inside the pairs come out over a half as well. The habits inside it know nothing of order, so A B A B looks like endless change. That is wrong. The *highest* places are the right ones in these examples, but one half is not a safe mark here. To mend it the habit itself would have to know what follows what.
 - **"Even" is a choice.** Held even in another way, s gives another power of r (with the usual alternative, about one over the square root). B6 said the same of recency. What does *not* depend on the choice is the shape: fast at first, then slower and slower, with no rate in it.
 - He keeps every line and every placing of the changes. He is not a bounded listener. What he lets go of is the *weight* of things and not the things.
 - It works on whole lines, handed to it.
