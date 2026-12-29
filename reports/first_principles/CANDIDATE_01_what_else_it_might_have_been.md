@@ -1,6 +1,6 @@
 # CANDIDATE 1: what else it might have been
 
-First principles window, 29 Dec 2026. **Waits for a check. Nothing here is in the ledger.**
+First principles window, 29 Dec 2026. **Checked by research vectors (13:25) and deep reading (13:30), and amended the same afternoon (section 9). Formulas has not yet answered. Ledger A37.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* one count, from which many of our certainties follow, and one new certainty about a whole song.
 
@@ -32,13 +32,13 @@ This is the formula on Boltzmann's grave, S = k log W, with the listener's knowl
 
 ## 2. Three short proofs, and all the rest leans on them
 
-**T1 (for every listener).** Let X be the songs it might have been. Let each answer be right for at most e of them, and let what reached the listener take at most 2^C different values. Then *averaged over X,* his chance of being right is at most 2^C · e / |X| = ½^B.
+**T1 (for every listener).** Let X be the songs it might have been. Let each answer be right for at most e of them, and let what reached the listener take at most 2^C different values. Then *averaged over X, each song counted alike,* his chance of being right is at most 2^C · e / |X| = ½^B.
 *Proof.* Fix any coins he tosses. His answer depends only on the value that reached him. For each value, at most e songs are answered right. So at most 2^C · e of the |X| songs are. ∎
 Nothing is assumed about what he expects. An unfair listener does better on some of the songs and worse on others, and the average stands.
 
 **T2 (when nothing tells them apart).** If C = 0 and each answer is right for exactly e songs, the average is *exactly* e / |X|, whatever he expects. (The same proof, with "at most" gone.) *This is why the ledger's fractions have no constant in them.*
 
-**T3 (for the maker).** If no song in a stock may be a change of another, the stock holds at most one song from each orbit. If its orbits have W songs each, at most one song in W can be used, and the maker gives up at least log₂ W bits. ∎
+**T3 (for the maker).** If no song in a stock may be a change of another, the stock holds at most one song from each orbit. If all its orbits have the same number of songs, W, then at most one song in W can be used, and the maker gives up at least log₂ W bits. ∎
 
 ## 3. What comes out
 
@@ -48,7 +48,7 @@ Nothing is assumed about what he expects. An unfair listener does better on some
 | **A12** | 2^b ways a line might have gone | j hearings of c bits | Chance ½^(b − jc). Worked below: **n/h lines, share 1 − 1/h** |
 | **A11** (strict limit) | the same | the same | Known whole needs j ≥ h hearings. If u lines are: u·h + (k − u) ≤ n, so **u ≤ (n − k)/(h − 1)** |
 | **A15** | the songs it might still be, after hearing | the hearing | Each singer makes at most m · ½^B more. It can live only if **B < log₂ m**: the crowd must outnumber the songs it might be mistaken for |
-| **A4** | the k ways to start a line of k notes elsewhere in itself | nothing | T3. If two lines are the same ring of notes begun at different places, or a line comes back to itself when begun later, someone who has lost the place mishears them. So at most one line from each full orbit: **at least log₂ k bits.** For four notes on seven pitches there are (7⁴ − 7²)/4 = **588** full orbits |
+| **A4** | the k ways to start a line of k notes elsewhere in itself | nothing | T3. If two lines are the same ring of notes begun at different places, or a line comes back to itself when begun later, someone who has lost the place mishears them. So at most one line from each full orbit: **at least log₂ k bits.** For four notes on seven pitches there are (7⁴ − 7²)/4 = 588 full orbits, so **at most 588** lines (a ceiling, and known not to be reached here) |
 | **A35 (i)** | the q songs that differ in one part only | nothing | T3 again. Take the first part of each run of g + 1. Two right songs that differ only there cannot both stand, since the first slip would not be heard in time. **⌈L/(g + 1)⌉ parts given up** |
 | **A22, A23** (the count) | tune, upside down, backwards, both: 4 | yes-or-no cues | A cue that each change keeps or flips leaves at least half the group standing. One leaves 2 of 4. **Two are needed; two suffice if nothing but "no change" is kept by both** |
 | **A18 (i), (ii)** | every tune of that length: one orbit | nothing | **Nothing is settled but the length** (for a listener who knows where he is at no cost, as the entry says). With fewer changes let go, only the orbit can be known |
@@ -70,7 +70,7 @@ Nothing is assumed about what he expects. An unfair listener does better on some
 - "None in r more, after none in n" says that the least of n + r + 1 is among the first n + 1: **(n + 1)/(n + r + 1).**
 - "A change now, after n without" says that the new mark is the least of n + 2: **log₂(n + 2) bits.** ∎
 
-*A forgetting law and a law of high points turn out to be the same law.* Deep reading guessed on the joining page that the turn and the top want the same place "for two different reasons". On this account the two reasons are one.
+*A forgetting law and a law of high points turn out to be the same law.* Deep reading guessed on the joining page that the turn and the top want the same place "for two different reasons". ~~On this account the two reasons are one.~~ **[Withdrawn: too much.] One theorem, two beliefs** (deep reading): that every order of heights is alike, and that every rate of turning is alike. A listener could be told one and not the other. With the rate held otherwise than even the two laws part.
 
 ## 4. The new thing: when can a listener know that a song has finished turning?
 
@@ -94,8 +94,16 @@ Take A28's song again: n lines, and at any join it may turn (leave what it was d
 | two (away and back) | past **0.79** | line 7 |
 | three | past **0.84** | line 8, the last |
 
+**When he must find the turns for himself (added after deep reading's check).** The table takes the turns as heard for certain. If he is in doubt how many there have been, call the number he believes in K. Then, exactly,
+
+> ## P(no more turns) = the average, over what he believes of K, of C(t, K+1) / C(n, K+1)
+
+*Proof.* Given where the turns fell in the part heard, the lines he heard say nothing more about the rate. So for each placing the law holds with its own k, and he averages over the placings. ∎ Two things follow at once, for A28's listener:
+- **He can never be surer than t/n that the song has finished turning, whatever he hears.** Each term falls as K grows, and the largest is K = 0. *So before the half nothing a maker does can make him think it is over.* This is for turns what formulas showed for tops under A33.
+- **One odd line may not count as a visit.** After A A A B A A (eight lines) he gives "never turned" a chance of 0.23, and takes the B for news inside the ground. After A A A B B B he gives it 0.03. So the first leaves him surer that it is over (0.36 against 0.29), though a reader would count two turns against one. After A A A B B A it is 0.25. **It is the turns he believes in that count.** *A short visit is not a leaving. To have left, stay away.*
+
 **What follows for a whole song.**
-1. **Coming home does not by itself feel like staying home.** Away and back is two turns. Until about four fifths of the way, a listener told nothing else thinks it likelier that the song will leave again.
+1. **Coming home does not by itself feel like staying home.** Away and back is two turns, if he was away long enough to have left. (*Home* here is a line or a part that returns. It is not a key: people do not hold a key across a long stretch in another, ledger A35.) Until about four fifths of the way, a listener told nothing else thinks it likelier that the song will leave again.
 2. **The top can be known before the home can.** Before any turn, "the top has come" and "it has done turning" have the same chance, t/n. The first turn parts them: the top keeps the half, and the turning moves on to 0.71 and 0.79. So in a song that leaves and returns: first the top, then the turn, then the home.
 3. **There is a most that a song can turn.** If the turns and one more come to half the number of lines or over, *no place before the last line* is one where he thinks it has finished. The song stops before he has come to rest. (At the last line but one the chance is (n − k − 1)/n.)
 
@@ -108,10 +116,10 @@ Take A28's song again: n lines, and at any join it may turn (leave what it was d
 
 *Each turn knocks his trust back.* The A that returns at line 6 leaves him where line 5 did. It is the second line of being home that persuades him.
 
-**What it rests on.** The turns are heard when they come. Each join is as likely to be a turn as any other, given the rate. Nobody has told him the rate. He knows how long the song is (L4).
+**What it rests on.** ~~The turns are heard when they come.~~ (Not needed; see above.) Each join is as likely to be a turn as any other, given the rate. Nobody has told him the rate. He knows how long the song is (L4).
 **The one choice in it, named:** the rate is held even, as in A28. Held otherwise, k + 1 becomes k + a for some other fixed a. **What does not depend on the choice: each further turn adds about log₂(n/t) bits of doubt.** I tried four ways of holding it. In the middle of a long song each added turn cost between 0.9 and 1.2 bits under all of them.
 
-**Checked by me:** the formula against the exact integral for every n up to 24, every t and every k (no mismatch), and by drawing 400,000 songs of twelve lines.
+**Checked by me:** the formula against the exact integral for every n up to 24, every t and every k (no mismatch), and by drawing 400,000 songs of twelve lines. The averaged form against a direct sum over every way the turns might lie in the whole song, on 174 made-up forms of up to eight lines (agreement to the last decimal, and never over t/n). **By research vectors:** the formula, by their own simulation.
 
 **Not in the thirty-five:** A28 has only "no change so far", and never sets it against the song's length. A33 has only one top.
 
@@ -136,7 +144,7 @@ Take A28's song again: n lines, and at any join it may turn (leave what it was d
 
 1. **A slip in T1, T2 or T3,** or an entry in section 3 whose W is not what I say.
 2. **The new law, by a listener on a made-up tune.** Stop two made-up songs of eight lines after the sixth, one with no turn so far and one that has gone away and come home. The law says he is surer that the first has finished (0.75 against 0.36). **There is a rival on our own books:** by C2 and C12 the return of the opening is where the end is heard. If going away and coming back leaves him *surer* than never having left, this law is false of him: he counts journeys and not turns.
-3. **An exact listener of A28's kind, who must find the turns for himself,** in whom an added turn does not lower the chance of "no more".
+3. ~~An exact listener of A28's kind, who must find the turns for himself, in whom an added turn does not lower the chance of "no more".~~ **Tried by deep reading, and met.** One odd line does not lower it as two turns should. The law stands with K as the turns he believes in. What would break *that* is such a listener who is ever surer than t/n.
 4. **As a principle:** any result about what every listener can know, with no constant in it, that no choice of W and C will give. A8, A17 and A27 are where to look first.
 
 ## 8. What I read, and how much
@@ -150,3 +158,10 @@ Take A28's song again: n lines, and at any join it may turn (leave what it was d
 **Constants from old songs:** none. **Facts about people used:** L1, L2 and L4; for A11, A12 and A15, that a hearing lets in only so much; in section 4, that the rate is not told.
 
 **Against the prize, by my own count:** (1) at least three entries by derivation: *yes, if the checks hold.* (2) One new thing about a whole song that a made-up tune could contradict: *yes, section 4.* (3) No constant read from old songs: *yes.* **But it is half a principle:** the listener's half and the maker's freedom. The maker's effort is outside it.
+
+## 9. The checks, and what changed (29 Dec, afternoon)
+
+- **Research vectors, 13:25:** T1, T2, T3 and the rows for A4, A12 and A35 hold; the law of section 4 holds by proof and by their simulation. Three conditions asked for and written in: each song of X counted alike; orbits of one size; 588 is a ceiling. A28 is A33 only with the rate held even.
+- **Deep reading, 13:30:** one theorem, two beliefs (written in); and my breaking test 3 tried on a listener who is not told where the turns are. It failed for a visit of one line. The exact law for that listener is now in section 4, and the case comes out of it.
+- *On the decimals:* deep reading has 0.53, 0.33, 0.30 and 0.25 where I have 0.55, 0.36, 0.29 and 0.25 (A A A A A A; A A A B A A; A A A B B B; A A A B B A). The order is the same. The figures belong to the rule inside a habit, as A28's own checks found. The law does not depend on that rule.
+- **Two new things, not yet checked by anyone:** the averaged form, and "never surer than t/n".
