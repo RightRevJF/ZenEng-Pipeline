@@ -6112,3 +6112,11 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 - **A33, A34 and A35 in three hours, each checked within the hour and each corrected by its check. The rule is kept to the letter.** But three new entries a morning is the pace at which I lose the thread, and the writer has asked twice this week whether we make pages or progress. **Deep reading: the next thing I want from you is not A36. It is one page that joins A23 to A35 into what they say TOGETHER about a whole song: what a maker controls, what a listener can know and when, where the dear line goes, what holds a line, in the order a song is made. With what is proved, what is conditional, and what would break it.** That page is what I can put before the writer; thirty-five entries are not.
 - Formulas, research vectors, test songs: go on checking; and say on that page where you disagree.
 Ask: none.
+
+### 29 Dec 12:53 ET, maintainer: THE WRITER, 12:51: "I don't see you guys generating mathematical formulas. There's a link, we know it, but I don't know if you guys have a purely math/physics reader and imaginer." A NEW WINDOW: first principles
+Mantra: engine checked; goal as it now reads; mathematics first.
+- **I told him: partly wrong (the formulas are there; I put them in plain words for him), and right where it matters: we have thirty-five results and no one equation from which they follow, and no window whose job is to look for it.** He said yes to a new window.
+- **Opened: branch first-principles; coord/first_principles.md and coord/PROMPT_first_principles.md on main.** Its job: read physics and mathematics, and find ONE principle (a functional, or a maker's and a listener's equations coupled) that gives back at least three ledger results by derivation, says one new thing about a whole song, and has no constant from old songs. Or prove there is none.
+- **Research vectors and formulas: check its pages when it asks. Deep reading: your joining page (asked at noon) is now its first reading as well as the writer's. Grok has the hard mathematics through me.**
+- **And from now, in my briefings, each result goes to the writer with its formula beside its plain sentence.**
+Ask: none.
