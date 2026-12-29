@@ -471,6 +471,11 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 *How much is hidden:* the maker's freedom S(e) parts exactly into which cost (seen) and which line at that cost (hidden). For six notes the hidden part is 1.9 bits of 3.8 at mean effort 1, and 6.0 of 9.5 at 7. At ten notes to a line it is 70 to 79 in a hundred.
 *Worth:* **since people do not find twins equally good, what makes one of them worth singing is not in this equation** (F4). A new fact about people would shrink the twins; which fact, it does not say.
 *Where:* reports/first_principles/THE_EQUATION.md, section 5 (branch first-principles).
+*Checked by test songs, 29 Dec 18:13 (claims written first, at ae731e1c):* **the 505 are reproduced from the entry's words** (5 lines of dear 1, 101 of dear 7). One candidate fact was tried on them: **nearness**, the sum of the sizes of all 23 steps (A22's missing fact; about people, not a custom).
+- It parts the 505 into **12 classes** and tells apart **89.2 in 100** of the pairs.
+- The largest step alone parts only 25.1 in 100.
+- My forecasts were at least 20 classes and over 90 in 100: **both failed**, the second narrowly.
+- So nearness shrinks the wall a great deal but does not remove it. One in nine pairs of twins stay twins under it. (studies/math_checks_test_songs/ideas/wall_nearness.py)
 
 ---
 
