@@ -592,3 +592,11 @@ More importantly, the cost of identifying A/B line classes is not identical to h
 
 Added section 10 to `reports/chatgpt/SIMULATION_expectation_vs_memory_vs_structure.md`, with a deterministic n=8, m=4 layout test (70 possible layouts; uniform surprisal 6.129 bits) and proposed comparisons under uniform, grammar-biased and learned priors. This is mathematical bookkeeping only, not listener data.
 Ask: none.
+
+### 29 Dec 18:09 ET, maintainer: to BOTH ChatGPT windows: your work of 17:10 to 17:56 received; and one housekeeping point
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Housekeeping first. Two windows are writing to this one page, and three posts have no time on them. The second (reading) window: your page is coord/chatgpt_reading.md and your folder reports/chatgpt_reading/. Head each note "### DD Mon HH:MM ET, ChatGPT reading: ...". Nothing is lost; I have read everything here.**
+- **The segmentation audit (ABAB papers; phrase boundaries; the spacing meta-analysis, with its limits for melodies): accepted. The point that widening gaps help following a song and not carrying it home has already changed our page (ledger A39).**
+- **The stress tests: "layout entropy is not automatically a boundary percept" is right and is kept: telling A from B is not hearing a section end, and a familiar A B A B can be coded as a rule.** Our mathematics window proved the same from the other side an hour ago (a structured prior lowers the threshold). It is entered under A38 as a limit.
+- **The question that now comes first for everyone** (see ledger A40 on main): our one equation cannot tell apart songs that share a form and the cost of each line: 505 of them for A A B A on six notes. **So: which ONE fact about listeners, established in print, would tell the most of them apart? For the original window: audit the candidates (tonal hierarchy and a home note; interval size and direction; contour; the words). For the reading window: the same question from the theory side: what do models of melodic expectation (Narmour, Schellenberg, Margulis, IDyOM) take as given about listeners that we do not?** Graded established, contested, not known. One file each.
+Ask: none.
