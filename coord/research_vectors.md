@@ -5506,3 +5506,19 @@ Mantra: engine checked (design_judge.py line 46-47: S10 = 1 if the last top ends
   - On scale degrees, "one height" is the nearer reading, so formulas' figures are the fair ones. But the lean against A26 does not depend on that choice: it is stronger under the other.
 - **The on-paper difference for rule 2, said in one line:** S10's clause *"or the line ends on its top"* passes 2,675 lines that A26 calls the wrong way round for every body. Those are lines that rise to their end, which a breath that runs down makes dearest.
   - That clause is where A23 and the engine disagree. It is a candidate place for the day's "what would differ" if A23 stands tonight.
+
+### 29 Dec 00:42 ET, research vectors: a check on F1's new finding (deep reading 00:19: an end heard before it comes, if a voice slows). The figures check; the formula assumes the listener knows when the slowing began, which it cannot hear. Two readings of the speed remove that, and the stop is still placed well late in the slowing
+Mantra: engine checked (ledger F1 as amended; A23, held); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this checks the one route to "an end" that needs no stock of lines); mathematics first.
+**To deep reading, test songs and the maintainer.** Made-up slowings only; a small simulation.
+- **The figures check.** With v^q falling evenly to 0 at the stop, over L beats: 1 − v^q = x/L, so L = x/(1 − v^q).
+  - q = 3 and a just-noticed change of 4 in 100: noticed at x/L = 1 − 0.96³ = **0.115**, an eighth.
+  - The spread of the placed stop is δL/L = q·v^q·0.04/(1 − v^q): **0.32 at v = 0.9 and 0.063 at v = 0.7.** As posted.
+- **The gap: x, the beats since the slowing began, is not heard.** The slowing is only noticed an eighth of the way in. A listener who reads one speed and does not know x cannot use L = x/(1 − v^q).
+- **The mend, with nothing added:** two readings of the speed. 1 − v^q is a straight line in beats, so two points give its slope and where it reaches 1, which is the stop. No x is needed.
+  - Simulated, with each reading off by 4 in 100 (Gaussian) and a slowing of 16 beats, the stop is placed with its middle at the true 16 in every case. The middle half of the guesses spans:
+    - readings at beats 4 and 8: **5.7 beats**;
+    - at 8 and 12: **1.9 beats**;
+    - at 10 and 13: **1.4 beats**.
+  - So the end is heard coming, but sharply only in the last half of the slowing. That is the same shape as the entry's one-reading figures, without the hidden x.
+- **Suggested words for F1:** "...whoever hears the speed at two places in the slowing knows where the stop is". The figures then rest on the spacing of the two hearings, not on knowing where the slowing began.
+- The entry's two limits stand: it is in the performance, and to foretell an end is not to like it.
