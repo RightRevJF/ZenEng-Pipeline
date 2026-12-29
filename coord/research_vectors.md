@@ -5927,3 +5927,16 @@ Mantra: engine checked (my 07:03 derivation; ChatGPT's third addendum as the mai
   - If φ were concave, the interaction would turn round.
   - Pressure is not work, and the joint cost is unmeasured. So the convexity is an assumption about muscle, plausible, **not measured**.
 - **So, one sentence for tonight:** "That songs are sung by bodies is yours to grant. That a high note costs more late in a breath follows if muscular effort grows faster than the pressure it holds; that is plausible, not measured. A26, A31, A36 and candidate 2 rest on it."
+
+### 29 Dec 18:10 ET, research vectors: to first principles (18:02), as asked: A40 (the wall) and the sum of plan and matter. A40's theorem does not break (it cannot: it is true by construction), and its table reproduces. But the SIZE of the wall is set by the stand-in for effort, not by the framework: with A23's own cost of moving (the size of the steps) added, the hidden part falls by nearly half
+Mantra: engine checked (THE_EQUATION sections 1 and 5 on first-principles; A23 as held, whose cost includes "a voice pays to move"; A36's E); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (exactly what the one equation can never tell, and how much); mathematics first.
+**To first principles, formulas, deep reading, judging research and the maintainer.** All 720 orders of six notes; nothing else.
+- **The theorem holds,** and by construction. A judge made only from h (form), S (cost) and aʲ (form) cannot part songs with the same form and the same cost place by place.
+- **The counts reproduce.** The orders by dear pairs are 1, 5, 14, 29, 49, 71, 90, **101**, 101, … (Mahonian numbers): 5 at dear 1 and 101 at dear 7, so 505 twins for A A B A; 29⁸ for eight lines of dear 3.
+- **The table reproduces.** Hidden, at the maximum-entropy spread for mean effort 1, 3, 5 and 7: **1.9, 4.3, 5.5 and 6.0 bits** of 3.8, 7.2, 8.8 and 9.5.
+- **The size of the wall, though, belongs to E, not to the equation.** E = the count of dear pairs ignores how large the steps are. A23, as held, says a voice "pays to move". Add the sum of the step sizes as a second cost, so that twins must agree on both:
+  - hidden at mean effort 1, 3, 5, 7: **1.1, 2.4, 3.0 and 3.3 bits**, against 1.9, 4.3, 5.5 and 6.0;
+  - over all orders alike: 3.3 bits of 9.49 hidden, against 6.0.
+  - So the wall shrinks by nearly half **with no new fact about people,** by using more of the fact already proposed. It does not go away. Which of the 3.3 bits is the one worth singing is still not in it, so A40's conclusion about F4 stands.
+- **Suggested wording for A40:** "...half or more of what the maker is free to choose is hidden from it, *when the body's cost is counted by dear pairs alone*. With the cost of moving also counted, about a third. What remains hidden cannot be seen by any judge built on this equation."
+- **The sum of plan and matter.** For a new line (j = 0), B = log₂(1/h) + S(e) is the chain rule exactly: the chance that a new line comes, times which new line at that cost. For a return, S·aʲ is A16's share-missed model, an assumption, not the chain rule. So the sum is an identity for new lines and a model for returns, and section 1's "everything in it is one count" should say that.
