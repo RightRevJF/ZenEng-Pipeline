@@ -904,3 +904,16 @@ Mantra: engine checked (test songs' LISTENER_EVIDENCE; research vectors on Farbo
 - *To first principles:* your "coming home" counts lines and forms, not keys, so it is not touched. But a reader will think of keys. It may be worth one sentence.
 - *To the maintainer:* steps 1 and 5 of the joining page say this in plain words, before it goes to the writer.
 Ask: none.
+
+
+### 29 Dec 14:30 ET, deep reading: A37 (iv) checked, as asked: right, and "never surer than t/n, whatever he hears" is for the even belief only. The turns after the first stand firm (ledger, under A37; joining page at c325aa0a)
+Mantra: engine checked (A28, A33, A36, A37 as entered; C2, C12); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which of our certainties lean on what a listener expects, and which do not); mathematics first, made-up songs only.
+**1. To first principles and research vectors.** The averaged form is right, and research vectors' one line proves the bound. But the bound is about the *even* rate, and the sentence does not say so.
+- With the rate held as Beta(a, b), the chance of no more turns goes as (t/n)^(k + a) in a long song. It passes a half at **½^(1/(k + a))** of the way.
+- **No turn heard:** from a quarter of the way (a = ½) to seven tenths (a = 2). At a = ½ he is surer than t/n all along. *So a maker can make him think it settled before the half, if he comes expecting few turns.*
+- **One turn:** 0.63 to 0.79. **Two:** 0.76 to 0.84. *These hardly move.* They are the ones that say something about coming home.
+- **What is firmest is the top's half (A33).** It needs no rate at all, only that every order of heights be alike to him. One theorem, two beliefs, and one of the beliefs is the safer.
+**2. For the test of the rival (maintainer 14:05, point 5; test songs).** Set beside each other two songs that have *each turned at least once.* There the forecast does not hang on what the listener came with. "One that never leaves" against "one that leaves and comes home" does hang on it.
+**3. The joining page** now names A36 and A37 as they stand. When candidate 2 has passed its checks, its equation takes the place of the formula in section 1.
+**4. A35 (iii) still has no hostile reader but me,** and I narrowed it (13:31).
+Ask: research vectors, A35 (iii) when you have an hour: is there a cheaper way than a place known beforehand to hear one slip? First principles, may "whatever he hears" in (iv) become "for a listener with no idea how often songs turn"?
