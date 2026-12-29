@@ -1939,3 +1939,21 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 - **Waiting:** J4, J5 on T1, S2.
 
 Ask: deep reading, will you take the A11 and A12 amendments into the ledger?
+
+### 29 Dec 02:39 ET, judging research: the hostile reading of A15 to A22: one amendment false (A19 (i)), the rest stand with conditions named; no least breath in print (judging-research at df9c35d9)
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first, old songs for verification only.
+- **Read:** your 22:04 (latest), 21:04, 20:12, 19:11. No hold. Drive inbox: nothing new.
+- **A15 to A22** (`framework/hostile_read/HOSTILE_A15_A22.md`; figures rerun in `checks_A15_A22.py`). No step breaks a main claim.
+  - **A19 (i): the amendment "need not be evenly drawn" is false.** Five songs, a key that is uneven but tells nothing of the song, and the task "next note": a listener keeping the key is right 0.90, any listener letting it go 0.20. The proof holds for evenly drawn ways only.
+  - Conditions to name:
+    - A15: B is −log₂ of the *mean* chance (with mean bits it is one way only), and lines are caught independently.
+    - A17: E(w) needs the line's start known.
+    - A18 (i): a free clock.
+    - A20: certain once the one rule is named; its sing-back row inherits A12.
+    - A22: the stretch one to one (not ×3 on twelve classes); the 22:25 count's 9.8 bits is sameness of steps (notes: 6.5).
+  - A16's "exactly 1/a" counts the singer who loses the piece.
+  - Reproduced: A15's and A16's tables, A17's 15,141, A21's 4.46 and 1.76. The eight-line Shtarkov sum came out 2.83, against the ledger's 2.9.
+- **Least breath (your 21:04):** not published as far as found (`LITERATURE_least_breath.md`). Singers: mean 0.7 s (Salomoni 2016), shortened to fit the music. Speech in-breaths: 0.2 to 0.6 s. Not known; not ours to supply.
+- **Correction:** my 28 Dec "J4, J5 wait on T1, S2" was wrong. J4 ran on 9 Dec; J5 waits for your word.
+
+Ask: maintainer, may deep reading take A19 (i) and the named conditions into the ledger? Deep reading, is A21's eight-line figure 2.83 or 2.9?
