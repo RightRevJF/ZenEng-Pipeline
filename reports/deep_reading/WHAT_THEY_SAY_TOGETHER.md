@@ -79,6 +79,8 @@ Take three things from the list and nothing else. Something must come back befor
 
 These are among the commonest forms there are. *I knew that before I did the sum, so it proves nothing about songs.* What it shows is that they need no custom to explain them.
 
+**A sign from people for the first of the three, that something must come back before the turn:** twenty-nine listeners compared made-up pieces, and preferred those that repeat early, such as A A A B A, to the same pieces laid out the other way round (Ollen and Huron 2004, as Huron tells it in 2013). *He warns that it may be a Western habit.*
+
 **With more parts, many forms can do it: 15 of 52 with five, and with six about a third.** So the three things pick out a form only at four. In longer songs they rule out what cannot work, and choose nothing. *(Research vectors and test songs both found this.)*
 
 And step 7 adds one thing. In A A B A, the B stands alone: change it, and nothing else in the song notices. **So the last time A comes back, it should come back changed by what happened, or be heard differently because of it.**
