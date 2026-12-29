@@ -55,6 +55,6 @@ A1 to A22, A27, A28, A29 (i) and (iii), **A33 (the shape of a whole song)**, and
 The framework would be about *listeners* only: what can be held, told apart, and learned. It would be sound, and it would be deaf to up and down, to before and after, and to the first time a tune comes to rest. **That is a thing one could choose.** It would suit music that nobody sings.
 
 ## Still open under it, to be said if it is asked
-- Judging research has not yet read A23 to A29 as a hostile reader.
+- ~~Judging research has not yet read A23 to A29 as a hostile reader.~~ *Done, 29 Dec 10:17: no wrong step; conditions named and entered.*
 - The physiology is of trained singers, mostly.
 - A choir can breathe by turns. A fiddle has no breath.
