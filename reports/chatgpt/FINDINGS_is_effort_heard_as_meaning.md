@@ -363,3 +363,37 @@ I independently read the complete 13-page Olsen & Dean (2016) paper after this r
 The paper is therefore best summarized as **group-level, correlational evidence that perceived exertion can contribute to perceived arousal for some excerpts with reasonably apparent human agency**. It is not vocal evidence: all excerpts are instrumental or electroacoustic, not sung. It does not establish the effort-to-meaning bridge at issue here. The abstract's phrase “to a lesser extent, valence” should not be repeated without this qualification.
 
 Source read: Olsen & Dean (2016), full 13-page article, including methods, participant/sample description, Tables 1–3, discussion, Appendix A pilot comments, Appendix B model output, and references.
+
+
+## Further audit — direct singing-effort perception and a possible honest cue (29 December 2026, 16:07 ET)
+
+Two additional studies sharpen the boundary between “sounds effortful” and “communicates what matters.” Both were read in full.
+
+### Perrotin & d'Alessandro (2016), “Vocal Effort Modification for Singing Synthesis”
+
+Full six-page Interspeech paper read, including methods, results, tables/figure and references. Two professional singers (one male baritone, one female soprano) supplied sung vowels /a/, /i/, /u/ at several pitches, recorded at *pianissimo* and *fortissimo*. Fifteen natural low/high-effort pairs were used to generate 90 stimuli, including spectral-envelope and harmonic-enrichment transformations. All stimuli were RMS-normalized, so the test variants differed in timbral/spectral properties rather than overall loudness. Twenty-five listeners (17 men, 8 women; mean age 21; all musically experienced, mean 11 years) rated perceived vocal effort on a 1–5 soft-to-loud scale.
+
+Listeners reliably heard the timbral transformations as changes in vocal effort. Harmonic enrichment increased perceived effort; spectral-envelope morphing was more effective than the authors' generic spectral model. The highest pitch condition (C5) was perceived as requiring more effort than the lowest (G3). This is unusually direct evidence that **listeners can hear effort in singing even when overall level is held constant**, and that pitch height itself can contribute to perceived effort. But it measured only perceived effort, not expressive value, emphasis, lyric importance or sincerity. The pitch comparison also involves one soprano and one baritone, so it cannot establish a singer-independent cost function or prove that a high note is costly for every voice.
+
+### Anikin (2023), “The Honest Sound of Physical Effort”
+
+Full open-access article read, including methods, results, figures, discussion and data-availability statement. Thirty-three speakers (15 women, 18 men; mean age 28) spoke the same short phrase in four conditions: relaxed baseline, actual physical exertion during a core hold, concealment of that exertion, and pretended exertion. Listeners in two separate experiments rated effort (39 listeners) or classified the four conditions (102 listeners); 383 recordings were rated/classified.
+
+The main result is more nuanced than “listeners know how much effort you spend.” Actual effort raised perceived-effort ratings relative to baseline (+0.19 on a 0–1 scale), but pretended effort raised them even more (+0.33). Concealed effort remained somewhat above baseline (+0.10), but was often misclassified as relaxed (43%). The common cues—higher pitch, loudness and pressed/tense voice quality—were substantially under voluntary control and could be exaggerated or concealed. A brief 8–14 Hz vocal-tremor cue was harder to suppress or imitate; adding it to relaxed recordings modestly raised perceived effort (+0.08) and made listeners more likely to classify the voice as imperfectly concealed effort.
+
+This provides evidence that some acoustic traces of real bodily effort can leak into speech and be detected, but also that ordinary effort cues are easy to fake and that listeners are poor at identifying the exact production condition (overall four-way classification 32.8%, versus 25% chance). The author argues the tremor is probably a physiological *cue*, not an evolved signal. The task involved speech during an isometric hold, not singing or breath-dependent melodic phrases; it did not ask whether the effortful phrase meant more.
+
+### Consequence for the main verdict
+
+The evidence is now stronger for the intermediate links:
+
+- **Sung acoustic form → perceived vocal effort:** directly established by Perrotin & d'Alessandro, including RMS-normalized stimuli.
+- **Real physical effort → some detectable vocal traces:** established in one short-speech/isometric-task paradigm; the more controllable cues can be imitated or concealed, while a small tremor cue was more diagnostic.
+- **Perceived exertion → arousal in some music:** supported narrowly by Olsen & Dean's group-level, correlational instrumental-music models.
+- **Perceived/actual cost → musical importance, expressive value or sincerity of a sung note:** still not established.
+
+This evidence also blocks a simplistic model of cost. Pitch height can make a sung vowel *sound* more effortful even when the actual cost is unknown; and an effortful-sounding performance can be simulated. A theory based on the notes alone cannot infer the singer's true physiological burden from pitch alone without assumptions about the singer's range, technique, breath state and production.
+
+Sources added:
+- **Perrotin, O. & d'Alessandro, C. (2016).** “Vocal Effort Modification for Singing Synthesis.” *Interspeech 2016*, pp. 1235–1238. Full six-page paper read; N=25 musically experienced listeners; 90 RMS-normalized sung-vowel stimuli from two professional singers.
+- **Anikin, A. (2023).** “The Honest Sound of Physical Effort.” *PeerJ*, 11:e14944. DOI: 10.7717/peerj.14944. Full article read; 33 speakers, 39 effort-rating listeners, 102 forced-choice listeners; speech under real, concealed and pretended physical exertion. Audio, data and R scripts are openly available at the OSF link in the paper; no data or code reanalysis was performed here.
