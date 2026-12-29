@@ -19,6 +19,14 @@ FORECAST, written before the count is run (committed before the run; read once):
       meets both marks, by hand, and is wrong for every body).
   F3. Of the lines that are the right way round for every body, between 50% and 70% meet both marks.
 No song is opened.  Every line of six notes on five heights, 15,625 of them.
+
+THE RESULT (run once, 28 Dec 22:06 ET, after the forecast was committed at f4248728):
+  4,302 lines meet both marks.  Of them 3,042 (70.7%) are the right way round for every body, 1,100 (25.6%) depend on
+  the body, 127 (3.0%) are the wrong way round for every body, and 33 (0.8%) cost the same either way.
+  Of the 4,790 lines right for every body, 3,042 (63.5%) meet both marks; the marks turn away 1,748 (e.g. 1 1 4 0 0 0).
+  F1 HELD (70.7%).  F2 FAILED (3.0%, not "at most 1%").  F3 HELD (63.5%).
+  On paper: tested by A26 in place of the two marks, the engine would refuse 127 lines the marks let through
+  (0 4 0 0 4 1) and admit 1,748 the marks turn away.  Nothing is built.  The marks are shares in the engine, not a test.
 """
 import itertools
 from one_state_right_way_round import right_way, N, HEIGHTS
