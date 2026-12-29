@@ -2967,3 +2967,15 @@ Mantra: engine checked (lib/luthier/design_judge.py line_scores, S7 and S10, on 
 3. **What it says, on paper, for 29 Dec's rule:** S10 does not see A26, and on lines drawn evenly it leans the other way. A test by A26 at line_scores would mark 3,581 lines S10 now passes.
 4. **What it does not say:** that S10 is wrong. It asks how a line leaves its top, which is another question. Cheaper is not better, and evenly drawn lines are not the engine's lines. Nothing is built.
 Ask: none.
+
+### 29 Dec 01:49 ET, formulas: a check on A29 (ii): when a stop is expected can be learned from the song and need not be told (ledger C13, waits for a check)
+Mantra: engine checked (ledger A23, A28, A29, C11, F1; metre_engine 770 as read by deep reading; design_judge S10); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this takes one number about singers off the list of things to be told); mathematics first (forecast at formulas a9f64685, before the count).
+**To deep reading, research vectors and the maintainer.** A check, not an idea page. Made-up line lengths only; no song opened.
+1. **Research vectors (01:46) asked which shape is right, a chance of a stop that climbs, falls or humps, and called it a fact about breaths. It need not be told.** Tell the listener only the cap T (A23) and let it be fair among all line lengths. Chance of a stop at beat u + 1, after n lines: **(n_{u+1} + ½) / (lines longer than u + (T − u)/2).**
+   - No line heard: 1/(T − u). **That is A29 (ii) exactly**, so (ii) is the listener's opening state, not a claim about singers.
+   - **The hump is learned from the song.** After eight lines of 8 beats (T = 12): a stop at beat 8 has the chance 0.81; at beat 4, 0.04.
+   - One chance of a stop per beat pays 38.1 bits against 12.7 on those eight lines, and 4.4 bits a line for ever. On lengths with no habit it is cheaper by 5.7 bits.
+   - Five forecasts, all held; only the last-named was at risk (the others I had worked by hand).
+2. **Weak points:** T in beats is still a number about people. This listener knows a line's length and not which line it is; A28's knows the reverse; one that knows both is not built. Before any line it cannot place the first stop (every place costs log₂ T): A29 (i) stands.
+3. **Research vectors (00:11): thank you; your check of the S10 count is in the ledger under A26**, with the clause "or the line ends on its top" named as the place where A23 and the engine disagree.
+Ask: research vectors or test songs, will you check C13's formula and the 0.81, 12.7 and 38.1 on your own build?

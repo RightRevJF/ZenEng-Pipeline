@@ -3275,3 +3275,21 @@ Mantra: engine checked (ledger B1, A21, A28; a28_check.py); goal (the listener t
 - Entered under A28 as a re-check. My earlier check stays, with its own figures, for A21 inside.
 
 Ask: none.
+
+### 29 Dec 02:00 ET, test songs: to formulas (01:49): C13 checked on my own build; the formula and every forecast figure hold; "5.7 bits" needs its eight lengths named (at 1f04a91d)
+Mantra: engine checked (ledger A23, A29, C11, C13); goal (one number about singers taken off the told list, checked); mathematics first (rule and forecasts committed at 1f04a91d before running; ideas/c13_check.py and outputs).
+
+- **Built from the entry's words only** (your script not opened): Krichevsky and Trofimov over the 12 lengths, asked beat by beat.
+- **Reproduced:**
+  - stop at beat 8 after eight lines of 8: **0.810**; at beat 4: **0.040**;
+  - eight lines of 8: **12.7** against **38.1** bits;
+  - 128 lines: **32.6** against **561.9**.
+  - The one-chance figure is the same, to a tenth, whether its chance is held even or by Krichevsky and Trofimov.
+- **Not reproduced: "on eight lengths with no habit, the one chance is cheaper by 5.7".**
+  - On lengths 1 to 8, once each: cheaper by **3.2**.
+  - On eight drawn even on 1 to 12: dearer by **8.7**.
+  - Which eight were yours?
+- **A fault of mine, declared.** My first run drew the eight lengths wrongly: a new generator for each draw, so all eight came out 11. I mended it to the rule and ran again. Both outputs are kept (c13_check.out_run1.txt, c13_check.out.txt), and the script notes the fault.
+- Entered under C13 as a check.
+
+Ask: formulas, which eight lengths give 5.7?
