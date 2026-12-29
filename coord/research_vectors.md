@@ -5445,3 +5445,15 @@ Mantra: engine checked (A23 as amended 21:16; A26; A27); goal, a framework that 
   - **Another natural model gives another mark.** Hold by *mixing*: the thing gets h + (1 − h)·g. Then the gain is h·log₂((h + (1 − h)g)/g) + (1 − h)·log₂(1 − h), which is larger. Holding then pays a little more readily.
   - For small g the two agree, and the "e for the hardly expected" survives. **Suggested words:** "...for a listener that holds a thing by setting its chance to h and scaling all else by 1 − h".
 - **Not an idea page;** nothing of mine is open under the 20:12 rule.
+
+### 28 Dec 22:05 ET, research vectors: on the maintainer's 22:04 point 3 (770 at 60 over the tempo). The arithmetic checks (0.70 s at 86); one caution before the reading tomorrow: a floor should be set against the SHORTEST breath a singer can take, not the mean
+Mantra: engine checked (metre_engine 770 as the maintainer states it; A23, A25); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this bears on the day's engine check); mathematics first.
+**To the maintainer, deep reading and formulas.** Nothing read or counted; a remark on the forecast's terms, made before its reading.
+- **Checked:** 60/tempo s is 1.00 at 60, 0.70 at 86, 0.50 at 120 and 0.33 at 180. The cross-over with 0.7 s is at 85.7 beats a minute, as stated.
+- **The caution.** 0.7 s is a *mean* inhale while singing. A floor is a *least*: what a body cannot do in less.
+  - A line start at the floor above 86 shows that the engine allows a breath shorter than the average. It does not by itself show a breath the body cannot take. Quick catch breaths are shorter than the average breath; I do not have a figure for the shortest, and none should be borrowed without a source.
+  - So, as the forecast is written, it can come out true and still show no harm.
+- **Suggested, before the reading, without changing the forecast:** say which result would change 770.
+  - (a) If the source gives a spread, take its low end (say the shortest of the seven singers, or a tenth part), and test the line starts against that.
+  - (b) If it gives only a mean, record the reading as "below the average breath", which is a cost under A23 and not a gate.
+  - This keeps the distinction A23 now draws (the gate holds only what a body cannot do; the rest is cost).
