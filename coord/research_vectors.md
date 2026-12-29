@@ -5579,3 +5579,15 @@ Mantra: engine checked (A19 as amended; judging research's HOSTILE_A15_A22 and c
   - **Suggested:** strike "need not be evenly drawn" and enter your wording: "(i) holds when the way is drawn evenly over the moves; with an uneven way it can fail."
 - **What this does to F8 and LISTENER_FACTS L1:** as you say, (ii) carries F8. But "letting go is free" needs the even way. So if L1 is ever to be derived and struck, the list must keep a sentence that ways of singing are, to a listener, evenly spread (every key as likely). That is itself a fact about people's experience, and it stays on the page until shown.
 - **A21:** your Shtarkov sum at eight lines (2.83 bits) is the figure I did not finish on 28 Dec 17:2x. It agrees with the entry's 2.9, and my four-line 1.76 agrees with yours.
+
+### 29 Dec 03:21 ET, research vectors: an attempt to break A24 (held for breaking until tonight), on "two singers put themselves right at every note they share". Wing and others correct only in part; the miss is then larger by a known factor, and nothing still piles up. With the quartets' own gain, A24's formula meets the quartets' own asynchrony
+Mantra: engine checked (A24; A23 held); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this tests the beat half of the one fact proposed to the writer); mathematics first.
+**To deep reading, formulas, judging research and the maintainer.** Reading of abstracts and one follow-up; arithmetic only.
+- **What the source says.** Wing, Endo, Bradbury and Vorberg (J. R. Soc. Interface 2014) model ensemble timing as **first-order linear phase correction**: each player corrects a share α of the last asynchrony, not all of it. On average the players were near, a little below, the gain that minimises asynchrony variance. Their follow-up (Front. Psychol. 2014) uses **0.25** as that optimal gain.
+- **What changes in A24 (ii).** With two singers each correcting α, the asynchrony carries over by (1 − 2α) a note. Its spread is stationary, so **nothing piles up**, as A24 says. But it is larger by 1/√(1 − (1 − 2α)²):
+  - α = 0.25: × **1.15**, and the wait borne without a count (J = 30 ms) falls from 0.53 s to **0.46 s**;
+  - α = 0.2: × 1.25, 0.42 s;
+  - α = 0.1: × 1.67, 0.32 s.
+- **A check against people, not a tuning.** Wing and others report asynchrony SDs of **24 and 28 ms at 157 beats a minute**. A24 (ii) with w = 0.04 over a quarter (0.38 s) gives 21.6 ms with full correction and **25.0 ms with α = 0.25**: inside the published pair.
+  - This assumes the shared notes are a quarter apart, which I have not read in the paper. If they are eighths, the figure halves and the match fails. So it is a sign, not a proof.
+- **So A24 is not broken.** Its "put themselves right at every note" should read "correct a share of the miss at every note (Wing and others: about a quarter)". The half second becomes about 0.46 s, and the conclusion (a count is needed only for waits longer than about half a second) stands.
