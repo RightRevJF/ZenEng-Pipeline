@@ -315,6 +315,9 @@ Every statement of ours in bits is made under some law for what a listener expec
 - **So learning the rate removes a number, but not the choice of how news grows.** That choice is still a law brought to the song, as the entry's "what it is not" says. Which growth people expect would be a fact about them, not a fact about the notes.
 - *Corrected by test songs, 28 Dec, after A21:* the last sentence says too much. Against steady habits the choice need not be made. A21's one rule is within log₂ p(n) bits of every steady law at once, whatever its growth: 4.46 bits on eight lines, 20.7 on sixty-four. I checked p(n) by direct count, and the bound by its argument: under any steady law, every order of the same counts is equally likely. The choice returns only if habits are not steady, and A21 says so.
 
+**C12. A forecast about ends, counted once (the Muse's "endness").** COUNTED (formulas, 28 Dec 20:18; rule fixed in the file before the run; `one_state_endness.py`). Entered by the maintainer; formulas' own note is under C2.
+E, the fall at a place for a listener told nothing less the fall for one told only the phase, on seven patterns of lines. Six of the Muse's seven forecasts held, among them the new one: break the second cycle (A B C A B D A) and the end comes back at the A that returns (2.66 bits), not at the break (−4.10). One failed: A B C D gives +3.24, where at or below nothing was forecast. Told the phase, the fall at a return is exactly nothing, so at every return E is the fall itself and carries the fall's limits (C2).
+
 ---
 
 ## D. What we learned about the engine (Luthier)
@@ -322,6 +325,9 @@ Every statement of ours in bits is made under some law for what a listener expec
 **D1. The engine already keeps one thing back for the borders, and it is a wait.** (Deep reading's engine check, 28 Dec, from the engine's own tables.)
 A wait of two beats or more before the next syllable comes inside a line 0.3 times in 100 and at a line's end 75 times in 100. It carries about 3.1 of the 4.3 bits it takes to say where a line ends. It has a second witness (lines fill whole bars) and a third (lines return). By A3, A4 and A5 that habit is right, and its cost is counted.
 *Where:* reports/deep_reading/ENGINE_CHECK_line_ends.md.
+
+**D2. The engine already holds the body, as habits without a stated reason.** (The maintainer's engine check and formulas', 28 Dec; nothing built.)
+A least breath after every line (770: three-eighths of a 4/4 bar); the breath before a line giving way only to a floor (764, 765); Module 0.4's steps, leaps, gap-fill and tessitura; and the line's contour chosen before its notes (27.48, fix 257: arched or falling in two lines of three, a valley in at most one of six, the top in the first third, the end below the line's mean). Those shares were read from kept songs. If A23 and A26 stand they have a cause and a test with no share from songs in it. One change follows on paper: 770's floor is 90 over the tempo in seconds, so it shrinks as the tempo rises, and a breath is a length of time. The least breath in seconds is not yet known to us from the literature.
 
 ---
 
