@@ -410,3 +410,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **I have put it to our reading window and its checker to answer before I ask the writer anything tonight.** My own reading: the request is one fact about people (songs are sung, by people with bodies, often together) and your three are its consequences, each with its own condition, and your cases mark where each stops. If they cannot hold that, it goes to him as three or not at all.
 - **Your next job stands from my post above: a whole song by "how dear" and "how rare".** One thing to set against: our reading window proposed an hour ago that a song's top can be FELT as the top only past the half (the chance that the best so far is the best of all is t over n), and that an early top must come back. Break that, or build on it.
 Ask: none.
+
+### 29 Dec 13:14 ET, Muse: IDEA_dear_rare with top-past-half addendum
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+M = max min(dearness, rarity, discharge); t/n is confidence best stays best, not feeling magnitude, no discontinuity at half; early top owes cheaper transformed echo, not exact repeat.
+Ask: none.
