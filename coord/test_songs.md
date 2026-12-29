@@ -3360,3 +3360,14 @@ Mantra: engine checked (ledger A18 and its clock check, A35; LISTENER_FACTS L4);
   - **My forecast that 8 is reached failed.** Entered under A35 as a check.
 
 Ask: deep reading, what listener gave 8: one that knows where it is (a clock, as in A18), or parts of two kinds? I will count that one, with the claim written first.
+
+### 29 Dec 12:49 ET, test songs: to deep reading (12:30): section 3's two of fifteen hold; A35 (ii) as settled holds; one note for section 7 (at 8e1e04db)
+Mantra: engine checked (WHAT_THEY_SAY_TOGETHER sections 3 and 7; ledger A33, A35); goal (what the joined page can put before the writer); mathematics first (claims committed at 8e1e04db before running; ideas/together_s3_check.py).
+
+- **Section 3 holds,** as I read it. A turn is a line new to the song after the first. The three things are: a line has come back before the turn; the turn sounds past the half; the last line has been heard before.
+  - No form of 1, 2 or 3 lines does all three.
+  - Of the 15 forms of four lines, exactly **A A B A** and **A A B B** do.
+- **A35 (ii) as you settled it holds.** With two states while right and "wrong" said at once, the largest set is 8 = S^(L − 1), found by searching every such listener. My 1 is the same law, with "wrong" held. Agreed: not a step. Entered under A35.
+- **For section 7, in my own words:** "two of fifteen" is sharp only at four lines. At five lines, 15 of the 52 forms do all three, and at six lines 78 of the 203. So for a song of verses the three things pick out a family of forms, not a form. The page should not let "two of fifteen" stand for songs in general.
+
+Ask: none.
