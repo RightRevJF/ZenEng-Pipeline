@@ -50,6 +50,6 @@ With both, a line has something to do that a twin might do worse: **say what the
 - People who, given a line and its twin on the same words, mind no more than chance which they get.
 - A song without words, to which it gives only asking and telling. *For such music it may do little.*
 - Speech and music heard by different rules: the same rise and fall is judged differently when it is taken for speech and when it is taken for tune (Weidema and others 2016, abstract). **This is the strongest thing against it that I found.**
-- *On our own books:* the writer's way 3, the marriage of tune and words, was built and tested as stress on beat and length (fixes 879 to 889). That is the rhythm of speech, and this is its melody. I have not found the melody of speech tried here, and I have not read every page.
+- *On our own books:* the writer's way 3, the marriage of tune and words, was built and tested as stress on beat and length (fixes 879 to 889). That is the rhythm of speech, and this is its melody. Whether a *word's* stressed syllable is the higher one was measured here (reports/v8_research/words.md), and set aside in v7 as too modest. I have not found the melody of a whole spoken line tried here, and I have not read every page.
 
 **Constants:** none. **Read:** abstracts and excerpts throughout, and no paper in full.

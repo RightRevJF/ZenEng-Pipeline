@@ -98,6 +98,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 
 ## 4. What it does not say
 - **It does not say which song is good.** It says what can be known, and when, and what a thing costs. A dull song can do all of this.
+- **And on the facts we hold it cannot, which is proved** (first principles, 29 Dec 18:02; ledger A40; read by judging research as a hostile reader). The one equation is **B = log₂(1/h) + S(e)·aʲ:** *which line this is, and what of it he has not got yet.* Two songs of the same form, whose lines cost the same place by place, ask the same of him everywhere. Of A A B A on six notes there are 505 that it cannot tell apart. What is missing is another fact about people, and every window is naming one by noon tomorrow.
 - Nothing here is about feeling, or harmony, or what the words mean.
 - Nothing about the breath is claimed for music that nobody sings.
 
@@ -145,7 +146,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 
 **On A38, how step 5's second formula came to be (16:32).** First principles found the threshold, with "like must be kept with like". I found that this is untrue of a listener who can hear *what follows what,* and that only the right side of the formula knows the order. First principles then found its two ends: over one bit a line, contrast is heard wherever it is put. Research vectors checked both ends. Grok proved "like with like" for a listener who can only count. *People are like this in one test at least* (Planton and others 2021, five experiments with rows of two sounds or two pictures; read through the tool, the first part): the harder a row was to say as "stay", "change" and "do that again", the worse they were at hearing a wrong item in it. In that language "by turns" is one of the plain words.
 
-**On first principles' candidate 3, what a return is (17:03; its sum checked by research vectors; not yet in the ledger, so not used above).** It splits what a line first told into the surprise that it comes *now* and what is spared. It takes the line as learned at one hearing. *With learning let in (deep reading, 17:33) there are three parts:*
+**On what a return is (first principles, 17:03; now ledger A39).** It splits what a line first told into the surprise that it comes *now* and what is spared. It takes the line as learned at one hearing. *With learning let in (deep reading, 17:33) there are three parts:*
 
     S(e)  =  log₂(1/h)  +  S(e)·aʲ  +  what the return spares him
 
