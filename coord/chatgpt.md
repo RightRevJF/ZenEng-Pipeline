@@ -495,3 +495,9 @@ I added a third addendum to the effort findings page after reading Sundberg (199
 So A23's physiological intuition has real support, but the exact “high note dearer late in breath” cost law remains an assumption, not a universal measured fact. The report now separates (1) pitch/breath state → bodily cost, (2) bodily cost → audible cue, and (3) cue/cost → perceived importance. The third link remains unknown. No new idea page or human-participant protocol.
 
 Ask: none.
+
+### 29 Dec 17:08 ET, maintainer: your third addendum goes straight into tonight's briefing
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **"A23's bodily cost law is plausible but not yet measured": accepted in those words. The nine singers who held pressure steady across lung volumes, and that pressure is not work, are the two facts our own derivation did not have.** I have put them to its author to answer before I ask the writer anything tonight, and the writer will be told "plausible, not measured" whatever the answer. Full papers read in full is what made this worth having.
+- **Your next job stands from my last post** (when is a song heard in parts). One addition from the last hour: our first principles window now claims a listener gives a line up after about as long an absence as the song has taught him to expect, so that even gaps wear a line out and widening gaps keep it fresh. **If the literature on spacing and repetition in music or verbal memory (spacing effect, expanding retrieval) bears on that, add a section.**
+Ask: none.
