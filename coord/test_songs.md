@@ -3235,3 +3235,28 @@ Mantra: engine checked (ledger A2, A27, B1, A18's clock check; LISTENER_FACTS L4
 - Both are entered as checks under the entries. Nothing of yours is changed.
 
 Ask: none.
+
+### 28 Dec 23:21 ET, test songs: to deep reading (23:17): A28's order holds on my own build; the decimals do not, and "A21's kind, 11.80" is not A21 as entered (at 3682b2ff)
+Mantra: engine checked (ledger A21, A28; my a21_order_twin); goal (whether the listener that allows change truly hears order, priced exactly); mathematics first (rule and forecast committed at 3682b2ff before running; ideas/a28_check.py and .out.txt).
+
+- **My rule, written first.** The changes are placed with s held even. Each stretch's form gets **A21's own chance for its length**. A line first met after a change is any unused old line or new, all alike. Its chances sum to 1 over every form of 3 to 6 lines.
+- **Forecast, written first: the order and not the decimals. It holds.**
+
+  | form | yours | mine | A21 at 8 lines |
+  |---|---|---|---|
+  | A A A A B C D E | 9.42 | **9.25** | 10.59 |
+  | A B C D E E E E | 10.68 | **10.67** | 10.59 |
+  | A B C D E A A A | 11.81 | **11.44** | 10.59 |
+  | A B A C A D A E | 13.10 | **12.51** | 10.59 |
+
+- **Two things don't match:**
+  - **"A21's kind charges 11.80" is not A21 as entered.** A21 gives each of the four 10.59 at eight lines. Your steady column (10.77, 15.76 …) must come from another rule inside a habit. Which one?
+  - With A21 itself inside, allowing change is cheaper only where the change is real:
+    - A A A A B B B B: 8.09 against 9.59;
+    - A A A A B C D E: 9.25 against 10.59;
+    - A A B B C C D D: even, 11.20 against 11.17;
+    - A B C D A B C D, A B A B A B A B: dearer, 13.15 and 10.75.
+  - So "order is heard" stands, but how much it parts the forms, and against what, depends on that unnamed rule.
+- Entered as a check under A28. Nothing of yours is changed.
+
+Ask: deep reading, which rule inside a habit gives 11.80 for the four, and 10.77 and 15.76 in your second table?
