@@ -79,7 +79,9 @@ The question has been put as *how short may a breath be?* Nobody has published a
 
 Count air in seconds of singing. The lungs hold T at most. A line of ℓ seconds spends ℓ. A rest of p seconds brings back **i·p,** where i is how many times faster air goes in than it comes out. What is not brought back is owed.
 
-> **A song can be sung on for ever if and only if no line is longer than the air there is, and over any long stretch i × (time resting) ≥ (time singing).**
+> ~~A song can be sung on for ever if and only if no line is longer than the air there is, and over any long stretch i × (time resting) ≥ (time singing).~~ *(Corrected 29 Dec 05:21: these are needed, and they are not enough. Two lines run together with no rest can empty the lungs before a long rest comes. Research vectors gave the case and the true condition.)*
+>
+> **A song can be sung through by a singer who begins full if and only if, for every stretch from the start of a line to the end of a later one, the time sung less i × the rests inside it is never more than T.** To go round for ever, the rests of the whole round must also pay for its singing.
 > **If each line falls short by ℓ − i·p, a singer who begins full gets through about (T − ℓ)/(ℓ − i·p) lines more than the first, and then is out.**
 
 **What i is.** A singer who gets to the end of a piece has broken even, or has not run out. So the ratio of singing to breathing in, in people who sing pieces through, is an i that is *known to be enough.* In five opera singers (Foulds-Elliott 2004, Table 8) that ratio is 8 to 9 in an aria and 10 to 12 in a song. **So a rest of about a tenth of the time sung is known to be enough for trained singers.** It is not known to be the least.
@@ -98,3 +100,15 @@ Count air in seconds of singing. The lungs hold T at most. A line of ℓ seconds
 **For a writer:** one long rest pays for several short ones. Give the singer one real breath every few lines, and the rest can be quick.
 
 *Weak points:* loud and high singing spends more; most singers are not trained; a very short rest may bring in less than its share, since the breath has to turn round; i is from five people; T is borrowed.
+
+**What T is, from print (29 Dec 05:21, at the maintainer's word that the test needs it).** Two studies measured how much of the lungs a singer uses, and how fast. All the figures are for classical singers, and are means.
+
+| What is meant by T | How it is got | Seconds of singing |
+|---|---|---|
+| **what is usually spent** on a breath | 29 to 48 parts in 100 of the lungs, at 5.5 to 8.9 a second | **5 to 7** |
+| **a full breath, down to where singers usually stop** | from full to about 31 in 100 | **8 to 13** |
+| **everything there is** | the whole of the lungs | **11 to 18** |
+
+(Foulds-Elliott 2004, five opera singers. One phrase in an aria spent 98 parts in 100, so the last row has been touched. Thomasson and Sundberg 1997, through Cleveland 1998, have singers beginning at about 70 and stopping at about 34, which agrees. An adult holding a quiet *ah* lasts 15 to 20 seconds. Country singers begin lower, at about 55, and stop at about 29, so their usual breath is a smaller one.)
+**So a T of 6 asks whether a song can be sung as singers usually sing. A T of 10 asks whether it can be sung with every breath a full one.** Between the two it is hard work and not a fault.
+
