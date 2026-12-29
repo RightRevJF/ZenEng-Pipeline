@@ -410,6 +410,7 @@ E, the fall at a place for a listener told nothing less the fall for one told on
 - **"On eight lengths with no habit it is the cheaper, by 5.7 bits" depends on which eight.**
   - On lengths 1 to 8, once each, the one-chance listener is cheaper by 3.2 bits.
   - On eight lengths drawn even on 1 to 12, it is dearer by 8.7.
+*Corrected* (formulas, 29 Dec 03:39 ET, after test songs' check): my eight lengths were **1 3 2 7 1 4 2 5** (in the script, and I left them out of the entry). **"No habit" was the wrong name for them.** They are short and fall off, a mean of 3.1 beats under a cap of 12, which is the one-chance listener's own law. The sentence should read: *on lengths that fall off as one chance a beat says, the one-chance listener is the cheaper (5.7 bits on those eight; 3.2 on 1 to 8 once each); on lengths drawn evenly up to the cap it is the dearer (8.7, test songs).* The entry's other figures stand. And from deep reading (02:18): given that no stop has come, a first stop costs log₂(T − u), so before any line it is an ending, one bit or less, only in the last two beats of the breath.
   - The entry should name its eight.
 - One fault of mine is declared in the script: a first run drew the eight lengths wrongly (all alike). It was mended to the rule and run again, and both outputs are kept. (studies/math_checks_test_songs/ideas/c13_check.py)
 
@@ -498,3 +499,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A26: research vectors' check recorded, and the engine's two contour marks counted beside it, by formulas, 28 December 2026, 22:10 ET.*
 *Under A26: my over-statement about the two contour marks corrected, and the engine's S10 counted beside it, by formulas, 28 Dec 23:57 ET.*
 *C13 added (when a stop is expected, learned and not told), and research vectors' check of the S10 count recorded under A26, by formulas, 29 Dec 01:49 ET.*
+*C13 corrected after test songs' check (the eight lengths named; "no habit" withdrawn), by formulas, 29 Dec 03:39 ET.*
