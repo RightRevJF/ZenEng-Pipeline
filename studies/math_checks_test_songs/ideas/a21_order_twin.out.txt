@@ -1,0 +1,11 @@
+4 lines: 15 forms, 5 counts; pairs with the same counts but news in different places, priced the same: 18
+5 lines: 52 forms, 7 counts; pairs with the same counts but news in different places, priced the same: 193
+6 lines: 203 forms, 11 counts; pairs with the same counts but news in different places, priced the same: 2882
+7 lines: 877 forms, 15 counts; pairs with the same counts but news in different places, priced the same: 43194
+8 lines: 4140 forms, 22 counts; pairs with the same counts but news in different places, priced the same: 806876
+ABCA 4.907
+ABCB 4.907
+AABC 4.907
+AABB 3.907
+ABAB 3.907
+ABBA 3.907
