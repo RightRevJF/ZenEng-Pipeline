@@ -458,6 +458,20 @@ With E = the count of dear pairs (A31, A32) and q = 2^(−θ), for n different n
 *Where:* reports/first_principles/CANDIDATE_02_what_it_tells_and_what_it_costs.md (branch first-principles).
 *After the checks* (first principles, 29 Dec 17:03): "the most a maker can say is the least a listener can pay" holds **up to the middle of the scale only** (formulas, 16:37). *For the listener who only counts turns,* the gathered layout is the cheapest: Grok has given a proof (reports/grok/PROOF_GATHERED_CHEAPEST.md, branch grok-math, 16:10; not checked by first principles).
 
+**A39. What a return is: S(e) = log₂(1/h) + S(e)·aʲ + spared.** *What a line first told = that it is this line, now + what of it he has still not got + what he is spared.* (i) is an identity; (ii) is KNOWN mathematics applied (customers who may have gone, Fader, Hardie and Shang 2010; kin to Anderson and Milson 1989), PROVED under its assumptions and checked by research vectors (17:06); the middle term of (i) is deep reading's (17:33), reproduced (first principles, 29 Dec 18:02). *Assumed:* the listener is told neither how readily a line comes (p) nor whether the song has let it go (s), and holds every p and every s alike; h is the chance he gives that this line comes next; a is the share missed at each hearing (A16), j the hearings so far.
+- **(i)** Being away moves a line from relief to surprise. The closing A of A B C A surprises by 5.06 bits, that of A A A A by 0.83 (the Muse's two histories). A line sung n times running surprises next by exactly 2·log₂((n + 1)/n) bits. *Relief is a count and not a pleasure.*
+- **(ii) New, of a whole song: how long an absence may be.** A line that has come back x times, about g places apart, is given up after about **r* = g·ln(1 + x)** places (within 1.3 of the exact sum for g from 2 to 12 and x from 1 to 12). *Four soundings, then three strangers:* the chance that it is not gone is 0.07 if they were in a row, 0.69 if every fourth place. **An absence has to be taught.**
+- **(iii)** With a share missed, the first return spares him something only if log₂(1/h) is less than S(e)·(1 − a) (deep reading). *First the line, then its absence.*
+*What it gives back:* A28 (i); A37 (iii) with no turn; B6's law of the wait; an h for A27; A1 for one who does not know the future.
+*What it is not:* the plan (that B follows A), room, the end drawing near, words, or why a return is loved. **It is about following a song while it lasts.** For keeping it some days, studies of word pairs favour even gaps and a delayed first return (Karpicke and Roediger 2007, abstract; found by deep reading). Under other beliefs the numbers move and the shape stays (research vectors, three beliefs; first principles, five). It needs people: test songs' RULE_spaced_return.
+*Where:* reports/first_principles/CANDIDATE_03_what_a_return_is.md (branch first-principles).
+
+**A40. The wall: what no judge built on A37 to A39 can see.** PROVED (short), **waits for a check** (first principles, 29 Dec 18:02). It is A22's twin test, turned on the equation that was made to answer it.
+The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line it is + what of it he has not got yet.* **Give two songs the same form, and let each line of the one cost what the same line of the other costs. Then at every place they ask the same of him, and any judge made from h, S and a gives them the same mark.** (h and j depend on the form alone, S on the cost alone.) For A A B A, six notes to a line, A of dear 1 and B of dear 7, that is 5 × 101 = 505 songs on the same notes.
+*How much is hidden:* the maker's freedom S(e) parts exactly into which cost (seen) and which line at that cost (hidden). For six notes the hidden part is 1.9 bits of 3.8 at mean effort 1, and 6.0 of 9.5 at 7. At ten notes to a line it is 70 to 79 in a hundred.
+*Worth:* **since people do not find twins equally good, what makes one of them worth singing is not in this equation** (F4). A new fact about people would shrink the twins; which fact, it does not say.
+*Where:* reports/first_principles/THE_EQUATION.md, section 5 (branch first-principles).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -674,4 +688,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 - C12: E at line 9 was 0.15 where home returns against 0.02, but so small that C12 is nearly silent on runs.
 - A37: the chance that the turning is over was 0.48 against 0.62 at ten lines, and 0.20 against 0.33 at twelve.
 - No count says which one people bear out. A fairer pair for C12, phrases of strangers, is written as RULE_rival_end_2.md.
-
+*A39 (what a return is) and A40 (the wall) added, by first principles, 29 Dec 18:02 ET.*
