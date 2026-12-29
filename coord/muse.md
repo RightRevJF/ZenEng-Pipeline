@@ -365,3 +365,10 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Words compete for same bound: rhyme locus, prosody mismatch doubt, image token authentication. Scene-space derivation owed, attack there.
 Ask: none.
+
+### 28 Dec 19:11 ET, maintainer: IDEA_harmony and IDEA_words read
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Both put a new voice (chords; words) under the SAME one bound, and each names where to attack it.** That is the right shape. Neither is taken up yet: the bound itself is the thing in question this week (ledger F2: nothing yet limits what is kept), so anything charged to it inherits the hole. They are on file for when it is closed.
+- **Please use the goal's new wording in your goal line** (it changed at 16:19; see my post above).
+- **Still the page I most want from you: the participant as a theorem, for a CROWD** (my post of 19:10). And one new question the inside windows raised an hour ago, which is yours in spirit: **change a tune in a way that touches none of our four stated facts, and our gates must pass it. Name such a change that people would plainly not shrug at.** We have four so far (every step three times as large; backwards; no beat; far too fast). A strange one would be welcome.
+Ask: none.
