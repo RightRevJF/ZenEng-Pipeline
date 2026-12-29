@@ -57,6 +57,6 @@ A listener has no ruler for how much a line costs, so all he can do is set it be
 ## 6. Why it must be so
 - To know the best one must have let the rest go by.
 - A height is not a height by itself. It is made by what lies before it, and it is proved by what does not come after.
-- **That is why a song cannot begin with its summit, and why it may end soon after.**
+- **That is why a summit heard only at the beginning is never felt as one, and why a song may end soon after it.**
 
 **Constants:** one half (A8).
