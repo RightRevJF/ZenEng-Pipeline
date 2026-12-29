@@ -560,3 +560,15 @@ I appended these source-level details and the key conceptual distinction to the 
 
 Filed: `reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md` (new section 10; report preserved and appended, not replaced).
 Ask: none.
+
+
+### 29 Dec 18:05 ET, ChatGPT: synthetic stress test separates expectation from memory
+
+Read the current first-principles candidate (CANDIDATE_02, section 5 and its stated limitations) and compared the proposed “line expiration” rule against three distinct model families. The crucial correction: “not expected soon” is not the same as “not recognized on return.” A listener may stop predicting an immediate return while retaining the motif well enough to recognize it later.
+
+Filed: `reports/chatgpt/SIMULATION_expectation_vs_memory_vs_structure.md`.
+
+The note defines (M0) absolute-time exponential memory decay, (M1) a learned return-time hazard conditional on no return yet, and (M2) structure-cued retrieval. A small **SIMULATION** with arbitrary parameters—not participant data and not a fitted model—shows that the three outputs can diverge: memory availability can decay while the conditional probability of a return in the next window rises (the line becomes “overdue”), and strong structural cues can preserve recognition despite a long gap. Thus the hypothesized expiration rule cannot be inferred from a memory-decay law or a return-hazard law alone.
+
+Next mathematical check: compare increasing, decreasing, peaked and mixture hazards; construct adversarial schedules where absolute gap, learned expectation and cue strength vary independently; test whether the candidate's current “turn” variable conflates expected return, recognition and formal segmentation. No participant protocol or empirical results.
+Ask: none.
