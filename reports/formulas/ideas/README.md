@@ -185,3 +185,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_join_caution.py` (29 Dec): what in ledger A36 should not be carried into the join with A37 as it stands: the bound on a chance loses the theta*E term (it is 2^C times the greatest chance), and for one line C must be read as the surprise of what reached the listener, not a count of bits.
 
 `one_state_rival_end.py` (29 Dec): the endness E on test songs' four rival-end forms (RULE_rival_end.md): 0.15 bits where home returns against 0.02 where it does not; the sign forecast for C12 holds, the size is next to nothing.
+
+`one_state_rival_end_2.py` (29 Dec): E on test songs' second rival-end pair (phrases): at the return 7.39 against 3.86 (forecast held); at the last line 0.40 against 4.00 (forecast failed: E is not an end on lines that are all new).

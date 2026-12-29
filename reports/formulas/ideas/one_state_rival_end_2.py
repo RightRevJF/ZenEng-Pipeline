@@ -11,6 +11,19 @@ MINE, BY HAND, before the count: E(H, line 9) between 4 and 9 bits (A B C D A ga
 E(S, line 9) is below it, but may be above nothing (A B C D gave +3.24, the forecast of the Muse's that failed): I put
 it between -5 and +4.  At line 12, E(H) > E(S); I do not forecast their sizes.
 No song is opened.  Run once.
+
+THE COUNT, added after it (29 Dec 18:27 ET; forecast committed at f508e3398).  Bits:
+                 untold fall   phase-told fall      E
+    H, line 9        7.39           0.00          7.39        H, line 12       0.40      0.00      0.40
+    S, line 9       -1.14          -5.00          3.86        S, line 12      -1.00     -5.00      4.00
+  LINE 9: the rule's forecast for C12 HOLDS (7.39 > 3.86).  Mine by hand held too (H in 4 to 9; S in -5 to +4).
+  LINE 12: the rule's forecast, and mine, FAILED: E(H) = 0.40 is BELOW E(S) = 4.00.
+  SAID PLAINLY, and not as a rescue: in S the untold listener's load RISES at both places (-1.14, -1.00), so it hears
+  no end there; E comes out above nothing only because the phase-told listener's load rises faster (5 bits a line,
+  the whole phrase carried open).  That is the same defect as A B C D (+3.24), recorded under C12 on 28 Dec: on lines
+  that are all new, E is the difference of two rises and is not an end.  By the untold fall alone H is above S at
+  both places (7.39 against -1.14; 0.40 against -1.00).  And the instrument does not close the returned phrase at
+  line 12: its best cutting leaves A B C D open.
 """
 import one_state_closure_load as CL
 from one_state_endness import told
