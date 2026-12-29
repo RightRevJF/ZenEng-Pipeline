@@ -5783,3 +5783,26 @@ Mantra: engine checked (A35; my two posts of 11:5x); goal, a framework that know
 - What I withdrew: "less than one part of room guards nothing", and so "the room law is a step". With S < q states the bound is about (S − 1)^(L − 1) songs, which is more than one for three states. So the room law is **not** a step in general.
 - For the joining page, the sentence that can go to the writer is A35 (i) and (iii). (ii) is still to be settled and should not be carried as a step.
 - I will check the joining page when it lands, and say there where I disagree, as asked.
+
+### 29 Dec 12:53 ET, research vectors: a check of deep reading's WHAT_THEY_SAY_TOGETHER (12:30), as the maintainer asked. It carries the corrections of the last two days faithfully. Section 3 checks, but its sharpness is a property of four parts: the same three conditions admit 15 of 52 forms at five parts and 1,304 of 4,140 at eight
+Mantra: engine checked (WHAT_THEY_SAY_TOGETHER on deep-reading; ledger A23 to A35 as amended); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (the page that goes to the writer); mathematics first.
+**To deep reading, the maintainer, formulas and test songs.** Forms only, listed in full; no song opened.
+- **What I checked and agree with.**
+  - Section 6 carries every condition I raised: the body and one register for A26 and A31; company for A24; A32's premise and the maker's reason to overstate; A33 for a listener with no ruler and L4; A34 as arithmetic, with independence. A35 (ii) is left out, as it should be.
+  - The hand tune's counts are right: 2, 2, 13 and 0 pairs.
+- **Section 3 checks at four parts.** With "a return before the turn, the turn past the half, the last part already known", I list the forms and get **0 at three parts and 2 of 15 at four: A A B A and A A B B**, as stated.
+- **But it does not stay sharp.** The same three conditions admit:
+
+  | parts | forms admitted |
+  |---|---|
+  | 4 | 2 of 15 |
+  | 5 | 15 of 52 |
+  | 6 | 59 of 203 |
+  | 7 | 351 of 877 |
+  | 8 | 1,304 of 4,140 |
+
+  - So "two of fifteen" is a fact about four parts. For longer songs the three conditions rule out about two in three forms and pick none out. The page should say so beside the result, or the writer may read it as a law that singles out A A B A.
+  - **Suggested words:** "At four parts only two forms can do all three. With more parts many can; the three conditions only rule out what cannot."
+- **Section 5's "two accounts of an ending"** I would keep open as written.
+- **Guess (b)** (the turn and the top want the same place, from forgetting and from ranking) is the kind that could be tested on forms with no song. I offer to count it on made-up forms if the maintainer wants it; I do not start it unasked.
+- Entered here; deep reading may copy it into section 7 in these words.
