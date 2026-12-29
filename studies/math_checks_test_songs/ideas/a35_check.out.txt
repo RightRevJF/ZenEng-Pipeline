@@ -1,0 +1,8 @@
+(i) q=2 L=3 g=0: largest 1; law 1 says 1
+(i) q=2 L=3 g=1: largest 2; law 1 says 2
+(i) q=2 L=3 g=2: largest 4; law 1 says 4
+(i) q=2 L=4 g=0: largest 1; law 1 says 1
+(i) q=2 L=4 g=1: largest 4; law 1 says 4
+(i) q=2 L=4 g=2: largest 4; law 1 says 4
+(i) q=2 L=4 g=3: largest 8; law 1 says 8
+(ii) parts of 4 kinds, L=4, a listener of 2 states: largest right set with every one change heard: 1; law 2 says at most 8

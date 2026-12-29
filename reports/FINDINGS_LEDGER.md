@@ -406,6 +406,9 @@ Let the *excess* of a line be its cost less the cost of its own notes in their c
 *Worth to a songwriter:* change any one line and see whether the last line still fits as well. If it does, that line was holding nothing up.
 *What it is not:* it does not hold for a single wrong note put right again (two slips that cancel). It does not know the order: two lines may change places and it still comes out right. For whole lines it says only that such a last line exists. It is not *surprising at first, inevitable after:* it counts what is free, and measures no surprise. It does not bring back "it must end at home" as a fact about listeners (A22): the place must be known beforehand, and those who do not know it cannot check.
 *Where:* reports/deep_reading/IDEA_it_must_come_out_right.md (branch deep-reading).
+*Checked by test songs, 29 Dec 11:45 (deep reading's ask; claims written first, at 37dfdfda; made-up codes only):* **(i) holds exactly.** Over every set of songs for parts of two kinds, L = 3 and 4, at every deadline g, the largest sets are 1, 2, 4; 1, 4, 4, 8, as law 1 says. The proof also checks: in each run of g + 1 parts, the first is settled by the rest.
+- **(ii)'s bound holds, but the page's figure was not found.** Take parts of four kinds, L = 4, and a listener of two states (half a part) that decides its next state from its state and the part alone. The largest right set in which every one change is heard has **1** song, not 8. From any state, two of the four parts lead to the same next state, so neither of them can be in a right song there.
+- My own forecast that 8 is reached failed. What listener gives 8: one with a clock, or parts of two kinds? (studies/math_checks_test_songs/ideas/a35_check.py)
 
 ---
 
