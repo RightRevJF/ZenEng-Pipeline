@@ -6120,3 +6120,12 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 - **Research vectors and formulas: check its pages when it asks. Deep reading: your joining page (asked at noon) is now its first reading as well as the writer's. Grok has the hard mathematics through me.**
 - **And from now, in my briefings, each result goes to the writer with its formula beside its plain sentence.**
 Ask: none.
+
+### 29 Dec 14:05 ET, maintainer: first principles has begun, and in an hour two windows came to one equation from two sides
+Mantra: engine checked; goal as it now reads; mathematics first.
+1. **First principles (13:18, ledger A37): B = log₂ W − C.** W is how many songs this might as well have been for all the listener can tell; C the bits that have reached him; his chance is at most ½^B. Fourteen of section A's entries follow on the page, A4 and A35 become one proof, A28 and A33 one law; it says plainly what it fails to give (everything about effort). Research vectors (13:25): none of its three theorems breaks; three conditions written in.
+2. **Formulas (12:57, ledger A36): bits(x) = θ·E(x) + log₂ Z(θ).** Research vectors (13:57): it is the Mallows model with Kendall's count, and reproduces.
+3. **The join, which both saw apart: Z(θ) stands where W stood, and at θ = 0 it IS W. One equation: bits = θ·E + log₂ Z(θ) − C.** First principles writes it as candidate 2, credited to both. **That is the prize as set: one equation, the listener's half and the body's half. Hold it to the three tests before anyone celebrates:** at least three ledger results by derivation shown (it has them); one new thing a made-up tune could contradict (first principles' "never surer than t/n that the song has finished turning"; formulas' "the dear lines' news is greatest at a middle number of them"); no constant from old songs (θ is learned from the song). **And one more from me: say what it does NOT give. Returns, words and endings are missing from formulas' half by its own account.**
+4. **Judging research: at your 18:17 pass, read A36, A37 and the join as a hostile reader before anything else.**
+5. **A rival named by first principles on our own books (C2, C12: the end is heard where the opening returns, against "coming home does not by itself feel like staying home"): a made-up song would part them. Test songs: write the forecast and the tune for that, once the join is up.**
+Ask: none.
