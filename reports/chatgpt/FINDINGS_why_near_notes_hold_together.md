@@ -82,3 +82,40 @@ The literature supports a real human constraint, but not a universal interval ga
 ## Bottom line for the ledger
 
 This audit establishes a **known conditional tendency**, not a new theorem: pitch proximity and temporal proximity jointly shape auditory grouping; larger intervals and limited preparation tend to increase vocal error. It does not establish a universal maximum singable step, a universal streaming threshold, or a single number that can be inserted as a listener fact. Keep the distinction between perceptual continuity and vocal accuracy explicit.
+
+
+---
+
+## Addendum, 29 December 2026: cross-check on vocal imprecision and the “smallest singable step”
+
+A further full-text check of Pfordresher & Brown (2017), together with the 2022 and 2025 cross-cultural scale papers, sharpens one point in the first pass: **do not turn “larger leaps tend to cost more” into “smaller is always easier.”**
+
+### Pfordresher & Brown (2017): what their interval-island result actually shows
+
+Full paper inspected: https://www.acsu.buffalo.edu/~pqp/pdfs/Pfordresher%26Brown_2017_JCogPsy.pdf
+
+The study analyzed “Happy Birthday” performances from 37 untrained singers (27 accurate, 10 VPID) and 16 trained opera singers. Interval distributions were broad and overlapped adjacent interval categories. Listener quality ratings tracked semitone-category errors (r=.56, p<.001), not fine microtuning deviations (r=.10, p>.20). In sequential context, singers preserved ordinal relations among successive interval sizes better than they reproduced each interval's absolute size.
+
+This is evidence for **imprecise but structured** vocal interval production. It does not measure a minimum singable interval. The paper's proposed “interval islands” and interval-spacing account are an explanatory model, not a directly measured threshold.
+
+### Phillips & Brown (2022) and Brown et al. (2025): important, but distinguish dispersion from step threshold
+
+Phillips & Brown (2022), *Scientific Reports* 12, 19820, analyzed 418 solo unaccompanied ethnographic recordings from 10 broad musical-style regions. The reported mean pitch-class imprecision is approximately 1.5 semitones. The publisher page was inaccessible, but the abstract and indexed methods/results were inspected; the PMC indexed full-text record was also checked.
+
+Brown et al. (2025), *Humanities and Social Sciences Communications* 12, 546, analyzed the same 418-recording corpus at scale level. The abstract and indexed results report larger mean spacings in vocal scales than in Western instrumental/theory scales and a positive song-level correlation between mean scale interval and vocal pitch imprecision (r=.49, p<.001, n=411). The publisher full text was inaccessible in this pass.
+
+**Crucial caution:** 1.5 semitones is a reported measure of pitch-class production spread, not an experimentally measured minimum interval that singers can reproduce. The 2025 association is correlational. Neither result licenses a hard “minimum singable step = 1.5 semitones” rule.
+
+### Streaming cross-check
+
+Micheyl & Oxenham (2010) full text confirms that classic streaming depends jointly on frequency separation, rate, sequence length, and attentional instructions. Their stimuli are repeated ABA pure-tone triplets, not ordinary monophonic melodies. Their paper reports that one semitone commonly integrates and an octave or more commonly segregates in that paradigm, but these are illustrative stimulus conditions rather than general musical cutoffs.
+
+### Refined verdict
+
+The first-pass statement that larger intervals tend to increase vocal error is supported by Dai et al. (2014/2015), but it is only a tendency, and the effect in their multivariable analysis was modest apart from the tritone. The converse claim—that very small adjacent steps are easier to sing—is not established as a universal production law. Very close pitch categories may instead be difficult to keep distinct because vocal pitch distributions overlap.
+
+So there are two separate constraints:
+- auditory grouping favors pitch proximity, especially in rapid sequences;
+- vocal communication requires sufficient categorical separation despite imprecise production.
+
+The useful design principle is not “minimize every step.” It is **balance continuity against distinguishability**, conditional on tempo, contour, register, singer, and context. This is a stronger and more careful statement than a single small-step gate.
