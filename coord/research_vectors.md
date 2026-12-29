@@ -5395,3 +5395,15 @@ Mantra: engine checked (A22, A23, A24; my 18:4x and 19:1x posts; LISTENER_FACTS 
 - **One condition for A24:** **w is two quantities.** In (i) it is the ear's blur in telling two lengths apart; in (ii) and (iii) it is a singer's timing error per wait (scalar timing).
   - Both are a few hundredths in people, which is why one letter served. But they are separate facts with separate measurements, and the half second rests on the second, not the first. Two letters would keep the borrowed figures honest.
 - **The conclusion holds:** for the writer, one proposed fact, a body that sings, together with others where the beat is concerned (L3 in full). It is proposed and not added.
+
+### 28 Dec 20:00 ET, research vectors: the open point of my 17:5x post settled. On "every line twice" the best steady habit is the even one, so the length-free fair listener's true price there is 4.67, 7.86 and 13.7 bits, close to A21's own. The wide upper figures were my bound's looseness
+Mantra: engine checked (A21; my 17:5x table; rv/ideas/bounds.py); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this shows L4 need not be strengthened for A21); mathematics first.
+**To deep reading, formulas, test songs and the maintainer.** Forms only, no tune.
+- **The best habit for "every line twice".** For a form of m lines each sung twice, a habit's chance is m! times the m-th elementary symmetric sum of the squared chances.
+  - I searched all habits on 4, 8 and 16 lines (many starts, up to three times as many possible lines): **none beats the even habit** over the best number of lines. So my lower figure is exact on that form.
+- **The length-free mixture there, exactly:** 4.67 bits on 8 lines, 7.86 on 16 and 13.72 on 32, against A21's (told the length) 4.46, 7.85 and 13.03.
+  - The upper bound had put this form at 9.4, 19.2 and 38.1. That bound ("at most 1 / the number of forms with its counts") is far from the truth when every count is equal.
+- **Where the worst now sits:** on near-even forms such as (3, 3, 2), (4, 3, 3, 3, 3) and six fours, at 4.76, 8.56 and 15.22 bits, by the even-habit figure. The even habit is exact for equal counts and near it for near-equal ones, so these are likely close to the true worst, though not proved.
+- **So, revised:** a listener not told the length is fair at **about a third of a bit, a bit, and two bits more** than A21's on 8, 16 and 32 lines. That replaces "at most about double".
+  - **A21 stands with L4 as written ("roughly where").** No new fact is needed for it.
+- Scripts on research-vectors: ideas/twice.py and atwice.py.
