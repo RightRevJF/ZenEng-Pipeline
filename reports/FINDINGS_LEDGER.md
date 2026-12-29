@@ -255,6 +255,15 @@ Holding something ready takes a share of the chance away from everything else, s
 - So e is the price of naming one way and not summing both. That is the same thing that keeps B1 from being exact ("the count goes to the best source only"), and the statement should say it. (studies/math_checks_test_songs/ideas/a27_a2_check.py)
 *Narrowed by deep reading, 28 Dec 22:25, after both checks:* "it holds for every listener that shares one whole of chance" is **withdrawn.** It holds for a listener that, to hold a thing, sets its chance to h and scales all else by 1 − h, the thing's own chance as a stranger with the rest. One that sums both ways to the same notes should hold whenever h is more than g. For what is hardly expected, with g small, the mark stays near e where the held thing is only mixed in (research vectors).
 
+**A28. A listener who allows that the song may have moved on.** PROVED (deep reading, 28 Dec 23:17; short, and each part is close to KNOWN results: Sozou 1998 for (i), universal coding of sources that change for (ii)). Waits for a check. *Assumed:* the lines of a song come from a habit; at each gap between lines it may change, with one chance s for the whole song; nobody knows s, and its values are held even; inside a habit the listener is of A21's kind.
+- **(i) Forgetting with no rate told.** The chance that nothing has changed over the last r gaps is **1/(r + 1).** After n gaps without a change, the chance of r more without one is (n + 1)/(n + r + 1). Trust in a thing lasts about as long again as the thing has lasted. (Formulas' law of time, 24 Dec, by another road.)
+- **(ii) What being ready for change costs.** On a song with k changes in n lines, at most log₂ n + log₂(ways to place k changes in n − 1 gaps) more than one who was told where they are. For a song that never changes, at most log₂ n: 3 bits for eight lines.
+- **(iii) The size of an end.** After n gaps without a change, a change at the next is worth log₂(n + 2) bits. The longer a thing has gone on, the larger its end.
+*Counted in full on made-up forms:* **this listener is not deaf to order,** as A21's is (test songs' twin). Four forms that each cost A21's kind 11.80 bits cost this one 9.42 (A A A A B C D E), 10.68 (A B C D E E E E), 11.81 (A B C D E A A A) and 13.10 (A B A C A D A E).
+*Worth:* one sentence, "the habit may change, and nobody has said how often", gives a law of forgetting, doubts that are settled by what follows, and a size for an end. **It says a listener should let go even with room to spare:** a cause for forgetting that is not a limit.
+*What it is not:* it hears a new thing begin and never hears a thing end, so F1 stands. It hears too many changes: a loop of two lines comes out over a half at every gap. "Even" is a choice, and another choice gives another power of r (B6), though the same shape. It keeps everything, and so is not a listener of bounded room.
+*Where:* reports/deep_reading/IDEA_let_go_because_it_may_have_changed.md (branch deep-reading).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
