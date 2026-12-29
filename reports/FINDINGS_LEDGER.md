@@ -670,3 +670,8 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *A38 added (the join of A36 and A37; when contrast is heard), by first principles, 29 Dec 15:59 ET.*
 *Under C12: the endness on test songs' four rival-end forms (the sign holds; the size is next to nothing), by formulas, 29 Dec 16:37 ET.*
 *Under A38: (iii) checked; one bound and Grok's proof recorded, by first principles, 29 Dec 17:03 ET.*
+*The rival ends, read for both sides (test songs, 29 Dec 17:08; studies/math_checks_test_songs/fresh_tunes/RULE_rival_end.md, written before any count):* both forecasts held as written, and so the two point opposite ways at the same place.
+- C12: E at line 9 was 0.15 where home returns against 0.02, but so small that C12 is nearly silent on runs.
+- A37: the chance that the turning is over was 0.48 against 0.62 at ten lines, and 0.20 against 0.33 at twelve.
+- No count says which one people bear out. A fairer pair for C12, phrases of strangers, is written as RULE_rival_end_2.md.
+
