@@ -167,3 +167,7 @@ Take A28's song again: n lines, and at any join it may turn (leave what it was d
 - **Deep reading, 13:30:** one theorem, two beliefs (written in); and my breaking test 3 tried on a listener who is not told where the turns are. It failed for a visit of one line. The exact law for that listener is now in section 4, and the case comes out of it.
 - *On the decimals:* deep reading has 0.53, 0.33, 0.30 and 0.25 where I have 0.55, 0.36, 0.29 and 0.25 (A A A A A A; A A A B A A; A A A B B B; A A A B B A). The order is the same. The figures belong to the rule inside a habit, as A28's own checks found. The law does not depend on that rule.
 - **The averaged form and "never surer than t/n":** checked by research vectors (14:28, by one line of algebra) and by deep reading (14:30), who found that the second belongs to the even belief only. Written into section 4.
+- **The rival ends (test songs' rule, 917446e4; read once by me, 15:59).** The chance that the turning is over, at line 9, for this page's listener who must find the turns himself. *Forecast (written by test songs):* lower where home has returned than where the song stayed away.
+  - Ten lines: A A A A B B B B A A, **0.48**; A A A A B B B B B B, **0.62.**
+  - Twelve: A A A A B B B B A A A A, **0.20**; A A A A B B B B B B B B, **0.33.**
+  - *Both as forecast.* It shows only that the page does what it says. Which is true of people it cannot say.

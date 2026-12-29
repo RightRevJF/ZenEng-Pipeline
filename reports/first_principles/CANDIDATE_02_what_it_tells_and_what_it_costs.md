@@ -1,6 +1,6 @@
 # CANDIDATE 2: what it tells and what it costs
 
-First principles window, 29 Dec 2026. **The join of ledger A37 (first principles) and A36 (formulas). Waits for a check.** Half of this is formulas' work: the cost E, the rate θ and the use of Z are theirs, and so are the cautions of 14:46 that shape section 2. Research vectors saw the join on its own (13:57).
+First principles window, 29 Dec 2026. **The join of ledger A37 (first principles) and A36 (formulas). Checked by research vectors (15:32: M, L and the first table of section 5 hold) and by deep reading (15:31), who overturned one claim, "like must be kept with like". Amended 15:59; the amended law of section 5 waits for a check.** Half of this is formulas' work: the cost E, the rate θ and the use of Z are theirs, and so are the cautions of 14:46 that shape section 2. Research vectors saw the join on its own (13:57).
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* one curve ties what a maker spends to what a listener must take in, and says when a song has parts.
 
@@ -47,7 +47,7 @@ Six different notes on one breath. E is the count of *dear pairs* (the higher no
 
 | Mean effort e | 0 | 1 | 2 | 3 | 4 | 5 | 7½ |
 |---|---|---|---|---|---|---|---|
-| S(e), bits a line | **0** | 3.9 | 5.8 | 7.2 | 8.2 | 8.8 | **9.5** = log₂ 720 |
+| S(e), bits a line | **0** | 3.8 | 5.8 | 7.2 | 8.2 | 8.8 | **9.5** = log₂ 720 |
 
 It rises steeply, then flattens. **The first bit of freedom is cheap and the last is dear.** Everything below comes from that bend. (Past the middle the maker's curve comes down again to nothing, since the line that only climbs is one line. A listener who takes the body to be a body never expects that, and his curve stays flat.)
 
@@ -61,57 +61,64 @@ It rises steeply, then flattens. **The first bit of freedom is cheap and the las
 
 At S = log₂ W = h·c this is A12's 1 − 1/h. *In words: the more a song's lines cost, the more often they must come back to be sung back, up to the middle of the scale, and no more after it.* It is for a level song, and for a listener who takes in the same from every hearing. **That last is doubtful for an odd line; see section 7.**
 
-## 5. The new thing: when a song has parts
+## 5. The new thing: when contrast is heard as contrast
 
-L said that for a listener with one rate, order is nothing. Now let him be A28's listener: *the song may have moved on.* He may hear a turn, and after it learn a new rate. Is it worth his while?
+L said that for a listener with one rate, order is nothing. Now let him allow that the lines may be of two kinds, plain and dear, each with a rate of its own. Is it worth his while?
 
 **What he gains.** Let m₁ lines cost e₁ on average and m₂ lines cost e₂, and e be the mean of all n. With one rate he pays n·S(e). With two he pays m₁·S(e₁) + m₂·S(e₂). S bends, so the second is less.
-**What it costs him.** To say where the turn is, and to learn a second rate.
+**What it costs him.** To say which line is which, and to learn a second rate.
 
-> ## A song has two parts, for this listener, when
-> ## n·S(e) − m₁·S(e₁) − m₂·S(e₂)  >  the price of the turn
+> ## Contrast is heard, by this listener, when
+> ## n·S(e) − m₁·S(e₁) − m₂·S(e₂)  >  the bits it takes to say which line is which
 
-**In one sentence: a new part is heard only when it differs enough in effort to pay for the turn.**
+*(The right side is deep reading's mending, 15:31. I had "the price of the turn", which is one case of it.)*
 
-*This is how oil parts from water.* Each part gains by being all of one kind, and pays for the surface between them. A small difference stays mixed. A large one separates. And it separates into as few pieces as it can, because every surface costs.
+**And the right side has a law of its own, by A37.** With m₂ dear lines among n there are C(n, m₂) layouts, so W = C(n, m₂).
+- **(a) For every listener:** averaged over the layouts, to say which line is which takes at least **log₂ C(n, m₂)** bits. *Proof.* The mean of −log₂ of any chances over W cases is least when they are alike, and then it is log₂ W. ∎ In a long song that is h(share of dear lines) a line, and h is never over 1.
+- **(b) It need never take much more, in any order.** A listener who spends one bit a line, "plain or dear?", can say any layout whatever.
 
-**And one number has two owners again.** The left side is also the freedom the *maker* gives up by not spreading his effort evenly (M, with S concave). **What contrast costs the maker in freedom is what it saves the listener.**
+So with **g = the gain for each line** = S(e) − the mean of the lines' own S:
 
-**Worked, on eight lines of six notes: four plain (dear 1) and four dearer.** *Bits, summed over every way the turns might lie. The price of the turn is not put in by hand; it comes out.*
+> **g over 1 bit: contrast is heard wherever the dear lines are put.**
+> **g under h: it pays only in an order he can hear, and no listener can hear them all.**
 
-| The four dearer lines | One rate | He may hear turns, plain four then dear four | Saved | Chance he hears a turn at the join |
-|---|---|---|---|---|
-| dear 3 | **49.2** | 50.2 | −1.0 | 0.38 |
-| dear 4 | 55.0 | **54.6** | 0.4 | 0.61 |
-| dear 5 | 59.9 | **57.7** | 2.2 | |
-| dear 7 | 67.5 | **61.3** | 6.2 | 0.91 |
-| dear 12 | 77.1 | **64.5** | 12.6 | **0.97** |
+**In one sentence: a strong contrast can go anywhere; a mild one has to be put in an order.**
 
-*Below a certain contrast there is one part. Above it there are two.*
+*What counts as an order belongs to the listener,* but by (a) not without limit: whoever finds some layouts cheap must find others dear.
 
-**Like must be kept with like.** The same eight lines (dear 1 and dear 12) in all 70 layouts:
+*Oil and water, still.* What the physicist calls the entropy of mixing is just this h. Where the two kinds differ by more than the mixing is worth, they are two wherever they lie. Where they differ by less, they show only if something sets them in order: all of one and then all of the other, like oil on water, or by turns, like the two kinds in a grain of salt (deep reading's picture).
 
-| Layout | Bits |
-|---|---|
-| plain four, dear four (either first) | **64.5**, the least of the 70 |
-| two and two and two and two | 69.0 |
-| one and one, all through | **71.7**, the most of the 70 |
+**And one number has two owners again.** The left side is also the freedom the *maker* gives up by not spreading his effort evenly (M, with S concave). **What contrast costs the maker in freedom is what it can save the listener.**
 
-The first is the least of the 70 at every contrast I tried (seven of them), and under both beliefs about the rate that I tried. The last is the most, or within a few hundredths of a bit of it, at all seven. *This is a count and not a proof.* With one, two or three dear lines of the eight, the cheapest place for them is together at an end. In the last he hears a turn at every join (0.94 or more), and so no part at all.
+**Worked, on eight lines of six notes: four plain (dear 1) and four dearer.** Two listeners, both A28's. *He who hears turns* knows only that the song may move on. *He who hears turns and alternation* may also learn what follows what (A28 as amended; deep reading's build, which I have reproduced to the last place). Bits:
+
+| The four dearer lines | g, a line | One rate | Hears turns: plain four, dear four | Hears both: plain four, dear four | by turns | in no order | One bit a line |
+|---|---|---|---|---|---|---|---|
+| dear 3 | 0.32 | **49.2** | 50.2 | 50.7 | 51.0 | 51.3 | 56.2 |
+| dear 4 | 0.58 | 55.0 | **54.6** | 55.0 | 55.4 | 56.1 | 59.9 |
+| dear 5 | 0.86 | 59.9 | **57.7** | 58.1 | 58.4 | 59.7 | 62.5 |
+| dear 7 | 1.51 | 67.5 | **61.3** | 61.9 | 61.9 | 64.4 | 65.4 |
+| dear 12 | 2.72 | 77.1 | **64.5** | 65.6 | 64.8 | 70.3 | 67.9 |
+
+- *At dear 3* the contrast is worth nothing to him in any order. *At dear 5* it is worth something, but only in an order. *At dear 7 and 12* it is worth having anywhere.
+- In a song of eight lines the learning of the second rate adds about 3 bits, so the mark for "anywhere" lies between g = 1.2 and g = 1.5. At 16, 32 and 64 lines the one-bit listener gains from dear 6 (g = 1.17) and not at dear 5 (g = 0.86), as the law says.
+- *Which layout is the cheapest depends on what he can hear.* For him who hears turns only, all of one and then all of the other is the least of the 70 layouts at every contrast tried, and by turns the most or nearly. For him who hears alternation too, by turns is the least of the 70 at dear 12, and among the four least at every contrast.
+
+~~**Like must be kept with like.**~~ ~~*Contrast scattered line by line is not contrast.*~~ **[Withdrawn, after deep reading's check.]** True only of a listener who cannot hear alternation. By turns, plain and dear make one part that swings, as a call and its answer do.
 
 **What follows for a whole song.**
-1. **Verse and chorus need no custom to explain that they are two things.** A listener who knows that songs are sung by bodies, and that a song may move on, does best to hear two, if they cost the singer differently enough.
-2. **Contrast scattered line by line is not contrast.** It is the same lines at the greatest price.
-3. **Half a contrast is worse than none.** A second part a little dearer than the first costs him a doubt and saves him nothing.
+1. **That a song has contrasting parts needs no custom to explain it.** A listener who knows that songs are sung by bodies does best to hear two kinds of line, if they cost the singer differently enough.
+2. **Half a contrast is worse than none.** Lines a little dearer than the rest cost him a doubt and save him nothing.
+3. **A middling contrast is the maker's to place.** It is there for the listener if it is set in an order, and lost if it is strewn.
+4. **A strong one is free of order.** It may come anywhere, and he will know it.
 
-**Tried for leaning on my choices.**
-- *What he believes of the rate beforehand:* two beliefs. The threshold moves (from dear 4 to dear 5, for parts of four lines over a ground of dear 1; further over a dearer ground). That there is one does not.
-- *How long the parts are:* from two lines to twelve it hardly moves. In principle long parts can differ by less, since the gain grows with length and the price of a turn only with its logarithm. At the length of a song that is not worth saying to a writer.
-- *How many notes in a line:* five, six and eight notes: thresholds of 4, 4 and 5 for parts of four lines.
+**Tried for leaning on my choices.** Two beliefs about the rate beforehand: the threshold moves (from dear 4 to dear 5 over a ground of dear 1), and that there is one does not. Five, six and eight notes in a line: thresholds of 4, 4 and 5. Parts of two lines to twelve: it hardly moves.
+
+**A lead, and not a claim.** "Which line is which" is itself a row of names, that is, a *form,* one storey up. So its price is A37's question asked of the song's plan and not of its lines. A return ("do that again") would come in there, as deep reading saw in Planton and others (2021). *The same law may hold at every storey, from the note to the line to the verse.* Not worked.
 
 ## 6. What it fails to give
 
-- **Returns as returns.** Every line here is a stranger. A chorus that comes back *the same* is cheaper for that reason too (A37's side), and the two savings are not added up here. Nor does this listener know that a third part may be the first one again.
+- **Returns as returns.** Every line here is a stranger. A chorus that comes back *the same* is cheaper for that reason too (A37's side), and the two savings are not added up here. Nor do these listeners know that a third part may be the first one again, or hear two and two as an order.
 - **Words, and endings** (A29, C2).
 - **A5 to A8, A13, A16, A17, A20, A24, A25, A27, A30.** Not derived. The breath as a clock is not here: only effort is.
 - **How the parts are heard when the effort is alike.** By L1, a part can also be known by its rhythm or its tune. The same argument would run with another cost in place of E; that is not shown.
@@ -121,8 +128,8 @@ The first is the least of the 70 at every contrast I tried (seven of them), and 
 
 ## 7. What would break it
 
-1. **A slip in M or L,** or a case where the gathered layout is not the cheapest at strong contrast.
-2. **People.** Eight made-up lines, all different, on the same six notes and in the same rhythm. *Forecast, written before anyone has tried it:* with four falling lines and then four climbing ones, a new part is heard at the join more than anywhere else; with the same lines one and one about, at no one place more than another; with a second four only a little dearer, nowhere. **If the slight contrast is heard as a new part as surely as the strong one, the threshold is false of people.** If they place the join as well in the scattered song, "like with like" is.
+1. **A slip in M, L, (a) or (b).** ~~Or a case where the gathered layout is not the cheapest at strong contrast.~~ (Deep reading found one.)
+2. **People.** Eight made-up lines, all different, on the same six notes and in the same rhythm. *Forecast, written before anyone has tried it:* with four falling lines and then four climbing ones, a new part is heard at the join more than anywhere else; with the same lines one and one about, at no one place more than another; with a second four only a little dearer, nowhere. **If the slight contrast is heard as a new part as surely as the strong one, the threshold is false of people.** *Added with the amended law, also before any trial:* let the dear lines be strewn in no order, and ask which lines were the odd ones. With a strong contrast people should do about as well as when the same lines are in order. With a middling one they should do worse. **If order helps the strong contrast as much as the middling one, the amended law is false of people.**
 3. **A rival from the study of memory, against section 4 (3).** In a list, the one odd thing is usually remembered *better* (von Restorff 1933; Hunt 1995). By price alone a climbing line needs more hearings in a plain song than in a wild one (a line of dear 12 costs 22.5 bits after five lines of dear 1, and 9.7 after five of dear 12). *If people sing the odd line back sooner, then a hearing lets in more of an odd thing than of a common one, and "k·S(e)/c hearings" holds only for a level song.* I think that is likely, and I do not rest the principle on it. Section 5 is about prices and does not use it.
 4. **A listener who hears parts by what returns, and not by effort** (C2, C3). A song whose lines return in one place and whose effort changes in another would part the two.
 
@@ -131,7 +138,7 @@ The first is the least of the 70 at every contrast I tried (seven of them), and 
 | The test | My own count |
 |---|---|
 | At least three entries by derivation | *Yes:* A37's fourteen and A36's, and A12 widened. Most were derived on those two pages, and I do not count them twice |
-| One new thing about a whole song that a made-up tune could contradict | *Yes:* section 5, a least contrast for two parts, and like kept with like |
+| One new thing about a whole song that a made-up tune could contradict | *Yes:* section 5, a least contrast, and a second mark above which order no longer matters |
 | No constant read from old songs | *Yes.* Two beliefs are choices (every rate of turning alike; every q = ½^θ alike). Both are named, and one was varied here |
 | What it does not give (the maintainer, 14:05) | Section 6 |
 
@@ -141,5 +148,7 @@ The first is the least of the 70 at every contrast I tried (seven of them), and 
 - **On Z, S and the bend between them** (the Legendre transform, and why no habit beats ½^(θE)/Z): excerpts of arXiv 0712.1002, 0806.1147 and 2604.17531. The proof in section 2 is the standard one.
 - **On the odd item in a list:** excerpts (doi 10.3758/MC.37.2.175; *Distinctiveness and Memory,* its abstract). Hunt 1995 and von Restorff 1933 by name only.
 - **Mallows 1957, Jaynes 1957, Topsøe 1979, Grünwald and Dawid 2004:** recalled, not read. Oil and water: common knowledge.
+
+**Added 15:59:** Planton and others (2021), through deep reading's account (15:32). The entropy of mixing: from what I know.
 
 **Facts about people used:** a song is sung by a body (A23, proposed to the writer and not yet given); L2 for C; that the song may have moved on (A28). **If the writer does not grant the body, section 1 falls back to A37 and section 5 goes.**
