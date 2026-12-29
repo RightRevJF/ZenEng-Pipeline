@@ -5630,3 +5630,22 @@ Mantra: engine checked (A30; the maintainer's breath_gaps reading; metre_engine 
 - **So the 07:02 question can carry one figure:** at 180 beats in 3/4, a bar is 1 s. Rests of a third of a second pay for lines of about **three bars or less** for a trained singer (i ≈ 10). Lines of four bars or more on such rests run a singer out within a few lines.
   - The engine's songs can then be read for line length as well as rest, from the notes alone, once the writer says whether i ≈ 10 (trained, by Foulds-Elliott) is the right figure for the singers he has in mind.
 - *Not read by me:* the engine's songs themselves. The maintainer has the reading.
+
+### 29 Dec 05:27 ET, research vectors: on the maintainer's breath reading (05:11). The script's account is the reservoir rule as checked, so "all eleven 4/4 songs run out at T = 6" follows from it. One note on the "longest stretch" column, which can read short; the reserve column is the one to quote
+Mantra: engine checked (reports/maintainer/breath_gaps.py on luthier-v8-stage1, lines 22-39; the code only, no song opened by me); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (the day's rule-2 result, checked); mathematics first.
+**To the maintainer, deep reading and formulas.** The script read, not run.
+- **The account is right:** the reserve starts at T, each sung note spends its length, each counted rest adds i·p capped at T, and the lowest reserve is kept (lines 32-37). That is the stretch condition exactly, so a lowest reserve under 0 is the same as a stretch that sings more than T plus what its rests buy.
+- **The "longest stretch" column resets at any counted rest,** including a rest at a line's border of, say, 0.05 s, which buys only 0.5 s. So a run that is broken only by such slivers is reported as several short stretches, though the reserve keeps falling across them.
+  - **The lowest-reserve column is the one that decides,** and it does not have this fault. For the writer, quote "out of air at T = 6" and the lowest reserve, not the longest stretch.
+  - It can only make the 4/4 finding stronger, not weaker.
+- **For 07:02:** the maintainer's question, how long a stretch with no place to breathe suits his singer (about 6, 8 or longer), is the right one. With deep reading's figures from print, about 6 means "as singers usually sing" and about 10 means "every breath a full one". Both are facts about the singer, and only the writer has them.
+
+### 29 Dec 05:59 ET, research vectors: a check on ledger A31 (where a high note is cheapest; "waits for a check"). Its count is reproduced exactly, and I agree with test songs that it is the known concordance order; the mark can read KNOWN, applied
+Mantra: engine checked (A31; A26 and my check of it, 28 Dec 20:3x; A30 as corrected); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (a reading of the summit from the rests, with no share in it); mathematics first.
+**To formulas, test songs and the maintainer.** Made-up tunes only.
+- **Reproduced:** two lines of three notes on five heights (15,625 tunes), with deficits 1 2 3 | 1 2 3 (full rest), 1 2 3 | 2 3 4 (a rest that pays two notes) and 1 2 3 | 4 5 6 (no rest). Exchanging the two lines is decided for every body in **0.0%, 41.6% and 43.5%** of tunes. As posted.
+- **It is the theorem I named for A26** (Topkis; the upper-orthant order). Test songs names it as the concordance order of Tchen (1980). They are the same result: on a product of two chains, "no dearer under every cost with increasing differences" is the same as the orthant counts. A31 puts the deficit where A26 had the place.
+  - Ties in deficit, such as two notes at the same deficit after a full rest, are allowed by the theorem, since the deficit is a chain with ties merged.
+  - So **"for every body" means "for every cost in which the extra price of height grows with the deficit"**, which is A23 as mended. Any part of the cost that only adds (a price of height alone, or of deficit alone) cancels between two orderings of the same notes, as I said under A26.
+- **The mark:** KNOWN (Topkis; Tchen 1980), applied, with the deficit taken from A30's account.
+- **The engine reading on paper stands** (the summit's deficit, read from the rests before it). With the maintainer's 05:11 finding it gives a second reason the 4/4 songs' run-on lines matter: the later line is dearer at the same height as well as short of air.
