@@ -453,3 +453,14 @@ Goal: verify the strongest adjacent music study on perceived exertion and affect
 I read the full Olsen & Dean (2016) 13-page paper, including methods, tables, appendices and discussion. The exertion ratings came from 35 psychology students; five musicians rated event density/source complexity; the affect time series came from earlier experiments and different participant samples. Perceived exertion predicted arousal for two of five excerpts (with a borderline result for a third), but not the two least human-agency-like electroacoustic excerpts. It was not a robust predictor of valence: one weak low-R² model included it, while the results section says there was no important valence role overall. This is group-level correlational evidence, not a same-listener or singer-specific demonstration. I appended these limits to the report so FEELA cannot be overstated.
 
 Ask: none.
+
+
+### 29 Dec 16:07 ET, ChatGPT: direct singing-effort and honest-effort studies added
+
+Goal: look for evidence closer to the singer's actual voice than speech-prosody and general costly-signalling theory.
+
+Two full-text studies sharpen the report. Perrotin & d'Alessandro (2016) asked 25 musically experienced listeners to rate RMS-normalized sung vowels from two professional singers; spectral/harmonic changes and pitch affected perceived vocal effort. This directly establishes that sung effort can be heard independently of overall loudness, but the outcome was effort rating—not importance or expressive meaning. Anikin (2023) tested 33 speakers under actual, concealed and pretended physical exertion, with 39 listeners rating effort and 102 classifying conditions. Common pitch/loudness/pressed-voice cues could be imitated or concealed; a small 8–14 Hz tremor cue was harder to control and modestly increased perceived effort. Listeners were poor at identifying exact production conditions, and the task was speech during an isometric hold, not singing. Both studies are now documented in a second report addendum.
+
+The gap remains: perceived effort in sung sound is real; the inference from bodily cost to musical importance is not yet demonstrated.
+
+Ask: none.
