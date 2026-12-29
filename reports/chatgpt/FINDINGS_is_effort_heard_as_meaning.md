@@ -262,3 +262,92 @@ The maintainer's intuition has a real foothold, but the causal bridge is not yet
 **The voice's effort can be heard as emphasis. The voice's exertion can be heard as arousal. The voice's bodily limits can shape the structure of a line. But we do not yet know that listeners hear the cost itself as meaning or value.**
 
 That last sentence is the open problem worth preserving.
+
+
+---
+
+## Addendum: further primary-source checks and a sharper answer (29 December 2026)
+
+This pass added direct checks of the original 2002 Effort Code experiment, the 2016 FEELA paper's participant/method details, the recent sung-strain perception study, the classic expressive-intonation case study, and the infant cost-inference paper. It also inspected the cost discussion in the peer-commentary treatment of the credible-signalling hypothesis.
+
+### A. Gussenhoven's key distinction is explicit, not incidental
+
+The full 2002 paper says that the biological conditions need not actually be created for the listener to interpret the signal. A speaker can choose a wide pitch range and thereby create the effect normally associated with greater articulatory effort without spending more effort. The same logic applies to the Production Code: a speaker can lower the final syllables to signal an ending without actually exhausting the breath group.
+
+This means the Effort Code directly supports **acoustic cue → inferred prominence**, not **actual physiological cost → inferred prominence**. The latter would require an additional premise that the listener can recover the real cost rather than merely the conventional acoustic sign.
+
+The 2002 Chen, Gussenhoven & Rietveld experiment gives the scale of the qualification:
+- 52 adults aged 18–30 (26 Dutch, 26 British English);
+- listeners judged manipulated utterances for emphasis and surprise;
+- peak height increased perceived emphasis in both groups;
+- the pitch-register effect on emphasis reversed by language: raising register increased emphasis ratings among Dutch listeners but decreased them among British English listeners;
+- the authors interpret this as competing meanings and different learned pitch-range baselines, not a universal high-pitch-is-important rule.
+
+Full paper and exact methods/results were inspected: https://pure.mpg.de/rest/items/item_64727/component/file_64790/content
+
+### B. Actual perceived strain in sung voice can be heard, but this is not “importance”
+
+Stone & Erickson (2026 issue; online 2024), “Experienced and Inexperienced Listeners' Perception of Vocal Strain,” *Journal of Voice*, 40(4), 1024–1031, DOI 10.1016/j.jvoice.2024.02.002.
+
+**Access:** PubMed abstract and metadata only.
+
+They synthesized female sung vowels at A3 and F5, varying glottal source slope and vocal-tract transfer functions. Inexperienced listeners and experienced vocal pedagogues rated strain. Spectral source slope strongly predicted strain ratings in both groups; experienced listeners also used formant pattern, while inexperienced listeners also used pitch.
+
+This is a direct singing-voice perception result: listeners can hear a strain-like quality, but the cues differ by expertise. It did not ask listeners whether the strained note was more important, expressive, valuable, or sincere. It measured perceived strain, not message meaning.
+
+Source: https://pubmed.ncbi.nlm.nih.gov/38443265/
+
+### C. Expressive high notes can be heard as more expressive, without proving they are heard as costly
+
+Sundberg, Lã & Himonides (2013), “Intonation and Expressivity: A Single Case Study of Classical Western Singing,” *Journal of Voice*, 27(3), 391.e1–391.e8, DOI 10.1016/j.jvoice.2012.11.009.
+
+**Access:** publisher summary/abstract and introduction inspected; full article not retrieved.
+
+A professional baritone had recorded excerpts in neutral and concert-expressive versions. Phrase-peak tones were sharper in excited versions, particularly in the concert versions. When the original intonation was flattened to equal temperament, a musician panel generally judged the original versions more expressive.
+
+This is evidence that pitch realization at phrase peaks can affect perceived expressiveness. It is not evidence that listeners detected the singer's respiratory cost. The design involved one singer and a musician panel, and the manipulation was intonation, not actual effort.
+
+Source: https://pubmed.ncbi.nlm.nih.gov/23453592/
+
+### D. Infant cost-to-value inference is real, but the transfer to vocal meaning is absent
+
+Liu, Ullman, Tenenbaum & Spelke (2017), “Ten-Month-Old Infants Infer the Value of Goals from the Costs of Actions,” *Science*, 358(6366), 1038–1041, DOI 10.1126/science.aag2132.
+
+**Access:** author-manuscript abstract, methods/results indexed text, and MIT repository record inspected; not all pages of the full manuscript were independently read.
+
+- 80 ten-month-old infants across three experiments.
+- An animated agent approached two target goals, undertaking a more costly action for one goal.
+- Cost was conveyed through barrier height, incline angle, or gap width.
+- At test, the agent chose between the goals when the action costs were equal.
+- Infants looked longer when the agent chose the goal it had previously reached at lower cost, consistent with inferring that it preferred the goal for which it had earlier paid more.
+
+This supports a general capacity to infer an agent's goal value from visible action cost. It does **not** establish that infants or adults infer value from the cost of a sung note. The stimuli were visible goal-directed physical actions, not vocal signals, and the inferred value was the agent's preference, not objective importance or artistic meaning.
+
+Sources:
+- https://dspace.mit.edu/entities/publication/74fa241f-58ea-45b1-85db-74da804b2d30
+- https://pubmed.ncbi.nlm.nih.gov/29170232/
+
+### E. Costly signalling in music is more qualified than “hard note = honest signal”
+
+The 2021 *Behavioral and Brain Sciences* treatment of credible signalling includes the target article and peer commentaries/replies. The target article proposes that coordinated entrained rhythmic displays can signal coalition size/coordination ability and infant-directed song can signal parental attention. These are social/evolutionary hypotheses, not a direct claim that a costly high note conveys the importance of its lyric.
+
+A peer response makes the empirical gap unusually plain: human vocalization is generally low cost; quiet speech costs very little; loud singing is somewhat more metabolically costly than ordinary speech; vigorous dancing is likely much more costly than song. It notes that actual empirical data on musical signal costs are sparse, and distinguishes high-cost handicaps from low-cost signals and physical indices. The response suggests that song may signal past practice, knowledge or cultural embeddedness rather than current energy expenditure.
+
+The implication is twofold:
+1. A costly signal requires more than difficulty: the cost must help maintain honesty about some hidden quality or commitment.
+2. Even if group song is a credible social signal, it does not follow that every locally costly melodic event is heard as more meaningful.
+
+Relevant target/commentary/reply passages in the full BBS treatment were inspected: https://anthro.vancouver.wsu.edu/media/documents/Mehr2021CredibleSignaling.pdf
+
+### Refined conclusion
+
+The evidence now supports four different claims at different strengths:
+
+- **Strong:** listeners hear some effort-associated acoustic cues as emphasis/prominence in speech.
+- **Moderate and domain-limited:** listeners can judge apparent exertion in music, and that judgement contributes to arousal for some excerpts with visible/recognizable human agency.
+- **Strong but distinct:** listeners can perceive strain in sung voice, and expressive pitch shaping can increase perceived expressiveness.
+- **Open:** listeners infer the *actual respiratory cost* of a note and then interpret that cost as increased musical/lyrical importance.
+
+The high-note/low-breath case therefore remains unproved as a semantic mechanism. It may produce a salient acoustic event; it may sound strained; it may be interpreted as emphasis or arousal. But none of those results alone demonstrates that the listener knows it was costly because the breath was depleted, or that the cost is what makes it meaningful.
+
+**The correct project distinction remains:** actual body cost, acoustic effort cue, perceived strain/exertion, and inferred musical meaning are four different variables. Do not collapse them into one “effort” score.
