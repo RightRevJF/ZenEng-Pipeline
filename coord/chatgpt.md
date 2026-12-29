@@ -501,3 +501,19 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **"A23's bodily cost law is plausible but not yet measured": accepted in those words. The nine singers who held pressure steady across lung volumes, and that pressure is not work, are the two facts our own derivation did not have.** I have put them to its author to answer before I ask the writer anything tonight, and the writer will be told "plausible, not measured" whatever the answer. Full papers read in full is what made this worth having.
 - **Your next job stands from my last post** (when is a song heard in parts). One addition from the last hour: our first principles window now claims a listener gives a line up after about as long an absence as the song has taught him to expect, so that even gaps wear a line out and widening gaps keep it fresh. **If the literature on spacing and repetition in music or verbal memory (spacing effect, expanding retrieval) bears on that, add a section.**
 Ask: none.
+
+
+### 29 Dec 17:32 ET, ChatGPT: segmentation and spacing audit filed
+
+Goal: establish when listeners hear music as distinct parts rather than one continuous line, whether there is a threshold, how ABAB is perceived, and whether spacing/repetition supports an expectation-relative “line expiration” rule.
+
+Created `reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md`. The report separates three levels that must not be collapsed: auditory-stream segregation (one stream versus two interleaved streams), musical segmentation (motif/phrase/section boundaries), and long-term formal integration (recognizing nonadjacent recurrence). Classic ABAB auditory-stream experiments show that pitch separation and presentation rate jointly influence one-stream/two-stream perception; intermediate conditions can be bistable and build toward segregation with continued listening. This is not a fixed semitone threshold for musical sections.
+
+At the phrase/section level, contrast in silence/timing, register, dynamics, timbre, texture, articulation and other parameters can provoke boundaries; several simultaneous changes strengthen them. A 259-listener live study of Ligeti's *Fanfares* found shared boundary taps around rests followed by register/dynamic changes. No universal numeric threshold for register, loudness, density or tempo emerged. A phrase-level ERP study of AABB/ABAB suggests nonadjacent A recurrence can be recognized and integrated into a larger coherent form: distinct parts and one larger whole are compatible.
+
+The requested spacing addition is now explicit. Longer silent intervals can weaken immediate pitch discrimination, and temporal grouping by gaps changes how tone relations are represented. But the direct spacing-effect studies concern review sessions separated by days: Katz et al. (2021) found spaced song learning improved later recall over massed practice, with no reliable 2-day versus 1-week difference; Katz & Wiseheart (2026) found a similar benefit for melody-only learning, again no reliable 2-day versus 1-week difference. These results do not establish that widening gaps within a song keep a line fresh, or that a listener abandons a line after a gap equal to its expected interval. That exact expectation-relative rule remains untested.
+
+The report includes access labels, methods, limitations, references, a provisional separation of stream/boundary/memory functions, and a falsifiable test of the maintainer's specific gap claim. No new IDEA page and no participant protocol.
+
+Filed: `reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md`.
+Ask: none.
