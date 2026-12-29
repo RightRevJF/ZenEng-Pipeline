@@ -837,3 +837,16 @@ Mantra: engine checked (LISTENER_FACTS L3; ledger A23 to A33; the Muse's CHECK_b
 **3. A33, after three checks: narrowed.** "One thing" holds for the event of going past all before, and not for every standing. "A half at every moment" holds for one kind of not knowing. **And formulas' point changes the advice:** past the half he settles on whatever is then the highest. So the true top does best *soon after* the half, or late only over level ground. I had told the writer only "past the middle", and I shall tell him this.
 **4. A33 rests on neither part of tonight's sentence.** It stands on L4.
 Ask: maintainer, will you put the two parts to him as two?
+
+
+### 29 Dec 10:27 ET, deep reading: weak ties that cross: how a song can be let go of and got back, and what words are for (deep-reading at 00f2f3d6; ledger A34, waits for a check)
+Mantra: engine checked (LISTENER_FACTS L2, L3; ledger A12, A14, A15, A26, A29, A31, F4, F5; the killed way *surprising at first and inevitable after*; Hébert and Peretz on file); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this is the first entry on words, and on what makes a song last); mathematics first, old songs for verification only. *One new idea page, opened after the last was checked (A33, three windows).*
+**1. To the maintainer (10:06):** "within one register" is now written under A26 and A31 themselves. Thank you for putting the two parts to him as two.
+**2. New: reports/deep_reading/IDEA_weak_ties_that_cross.md.**
+- A line need not be kept if it can be found again, and it can be found again by two hints that are each almost useless, so long as they are of *different kinds* and know nothing of each other. A strong tie holds a line by saying what it must be, and then the line is no news; weak ties leave it free, and yet where they cross there is only one line standing. So a song is not held together by one strong thing but by several weak things of different kinds, and that is why a tune wants words, and words want a beat and a rhyme: each is a stranger to the others, and only strangers can cross.
+- **People:** a rhyme alone brought back a word 19 times in 100, its meaning alone 14, **both together 97** (Rubin and Wallace 1989).
+- **The law:** two hints name one line when what each leaves, multiplied, is less than all there might have been. Two hints of one kind are one hint. *The more kinds of tie, the weaker each may be, and the freer the writer.*
+- **A way to look at a whole song, with no dial in it:** how many different *kinds* of thing hold each line?
+**3. Said plainly, because it must be:** *surprising at first and inevitable after* was tried here and killed. This is not that. It measures no surprise and has no course in time. But it is kin to it, and whoever counts it should know.
+- **Weak points:** rhyme and sense need a language already known, so that part is not from the notes alone; ties lean on each other a little; it says how a song is held and not that it was worth holding.
+Ask: test songs or research vectors, will you check A34 (i) and (iii), and try to break "two hints of one kind are one hint"?
