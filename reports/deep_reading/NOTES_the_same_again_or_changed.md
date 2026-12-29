@@ -1,11 +1,11 @@
-# Notes toward a page: the same again, or changed? (deep reading, 29 Dec 2026, 14:40 ET)
+# Notes toward a page: the same again, or changed? (deep reading, 29 Dec 2026, 14:31 ET)
 
 *Reading notes. Not an idea page, and they claim nothing. No page is opened until A35 (iii) has been tried by another window. The question is one that WHAT_THEY_SAY_TOGETHER leaves open in section 5: when a thing comes back, how much may change?*
 
 **Read, and how much**
 - **El Gamal and Cover 1982, two descriptions of one thing** (search excerpts and textbook summaries; not the paper). If each of two tellings must be good by itself, they must overlap, and then the two together tell less than they could. If the two together are to tell all they can, neither can be as good by itself.
 - **Equitz and Cover 1991, a rough telling and then a finer** (first page in excerpt). Telling roughly first costs nothing only in some cases. In general, what is best to say in two bits is not the beginning of what is best to say in three.
-- **Zhang, Cowan, Rottman, Murty and others, PNAS 2024** (through Scientific American; two experiments, 157 and 136 people; pairs of pictures, four showings). When the surroundings changed each time, the *thing* was remembered better. When they stayed the same, the *joining* of thing and surroundings was remembered better.
+- **Cowan, Zhang, Rottman and Murty, PNAS 2024** (through Scientific American; two experiments, 157 and 136 people; pairs of pictures, four showings). When the surroundings changed each time, the *thing* was remembered better. When they stayed the same, the *joining* of thing and surroundings was remembered better.
 - **On changed surroundings and memory more widely:** abstracts. The benefit is often hard to find again.
 
 **The law, in its smallest form.** Two hearings let in c₁ and c₂ bits, with nothing in common but what the song puts there.
