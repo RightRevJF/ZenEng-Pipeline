@@ -155,3 +155,66 @@ The exact all-or-nothing criterion may be too severe for real musical transmissi
 - Berkowska, M., & Dalla Bella, S. (2009). *Annals of the New York Academy of Sciences*, 1169, 108–111. https://doi.org/10.1111/j.1749-6632.2009.04774.x
 - Mantell, J. T., & Pfordresher, P. Q. (2013). *Cognition*, 127(2), 177–202. https://doi.org/10.1016/j.cognition.2012.12.008
 - Silas & Müllensiefen cite earlier melodic recall work by Oura & Hatano (1988), Zielinska & Miklaszewski (1992), and Sloboda & Parker (1985); these are next backward-citation leads for exposure-by-exposure recall data.
+
+
+## Addendum — further primary-source audit (28 December, evening)
+
+After the initial report, I retrieved and read the full Racette & Peretz (2007) and Dalla Bella & Berkowska (2009) papers, and the full Mantell & Pfordresher (2013) article. This improves the source-reading ledger and sharpens what can and cannot be inferred.
+
+### 8. Racette & Peretz (2007): exact exposure schedule is adaptive, not a fixed hearing curve
+
+**Citation:** Racette, A., & Peretz, I. (2007). Learning lyrics: To sing or not to sing? *Memory & Cognition, 35*(2), 242–253. https://doi.org/10.3758/BF03193445. Full article: https://peretzlab.ca/wp-content/uploads/2020/12/racette_peretz_2007.pdf
+
+**Full-text audit:** Full 12-page article read, including both experiments, methods, results, tables, discussion and references.
+
+This source is relevant, but the earlier summary needs a sharper description of its adaptive design. In Experiment 1, 36 university students (18 musicians, 18 nonmusicians) learned unfamiliar French songs. Participants first heard the whole song excerpt once for familiarization; then individual lines were presented and repeated. Once the first four lines had been repeated, participants had to recall those four without another hearing. If they recalled more than 80% of the words, lines 5–6 were introduced and rehearsed, followed by recall from the beginning; if they again exceeded 80%, lines 7–8 were introduced and the entire excerpt was recalled. The number of repetitions was thus adaptive and varied with performance, not a fixed one-versus-two exposure manipulation.
+
+Experiment 2 involved 12 of the original participants, six musicians and six nonmusicians, who returned 11 months later. They learned three songs not used for them in Experiment 1, again with an adaptive procedure. In the melody-alone condition, participants were asked to recall all eight lines because the experimenter could not score note production online. The later scoring was based on 565 sung notes (raters agreed on 89%); the main reported result was percentage of correct notes, not the probability of a whole line sung without error. Nine of 12 participants did not get beyond line four in singing on /la/. The note-recall means were 58.8% when singing words and notes together and 50.9% when singing notes alone; these are average note percentages, not whole-line success rates.
+
+**A14 relevance:** This is a useful reminder that the task itself can determine what "one hearing" means. Participants received an initial whole-song exposure and then variable line-level repetitions, with advancement governed by word recall. It cannot be used as a P(1)/P(2) curve for melody lines. It also shows that word recall and melody recall can be weakly related and that singing melody and lyrics together may impose separable demands.
+
+### 9. Dalla Bella & Berkowska (2009): complete performances, but familiar songs and immediate imitation
+
+**Citation:** Dalla Bella, S., & Berkowska, M. (2009). Singing proficiency in the majority: Normality and “phenotypes” of poor singing. *Annals of the New York Academy of Sciences, 1169*, 99–107. https://doi.org/10.1111/j.1749-6632.2009.04558.x. Full paper: https://dallabella-lab.ca/wp-content/uploads/2023/01/Dalla-Bella-Berkowska_2009_Singing-Proficiency-in-the-Majority.pdf
+
+**Full-text audit:** Full nine-page article read, including method, results, tables, discussion and references.
+
+Thirty-nine occasional singers without formal musical training (29 women, 10 men; ages 19–39) sang three familiar melodies from memory: the 32-note melody of “Brother John,” the first 25 notes of “Jingle Bells,” and the first 20 notes of “Sto lat.” They then imitated the same melodies after they had been presented twice at a slow tempo with a metronome. All 39 participants produced complete performances in both tasks (117 renditions per task). The researchers scored pitch-interval errors, contour errors, pitch deviation, timing errors and temporal variability.
+
+The slow imitation task improved average pitch and time accuracy. But the design is not a repeated-learning curve: the songs were familiar before the experiment, the second task is immediate imitation after two presentations, and the paper reports group distributions and error measures rather than the fraction of whole melodies sung exactly right. The fact that all participants produced a complete performance does not mean all performances were note-perfect.
+
+**A14 relevance:** This is a good example of the distinction between completeness of attempt and correctness of every note. It also reveals a major confound in many everyday singing measures: a singer may know the tune but still produce inaccurate intervals or timing. It cannot supply P(j).
+
+### 10. Berkowska & Dalla Bella (2009): lyrics change the accuracy of imitation
+
+**Citation:** Berkowska, M., & Dalla Bella, S. (2009). Reducing linguistic information enhances singing proficiency in occasional singers. *Annals of the New York Academy of Sciences, 1169*, 108–111. https://doi.org/10.1111/j.1749-6632.2009.04774.x
+
+**Read status:** Publisher abstract and full bibliographic record inspected; full four-page article not retrieved in this pass.
+
+The study used 39 occasional singers who sang three familiar melodies from memory and imitated the same melodies after presentation, both with lyrics and on /la/. Acoustic measures showed fewer pitch-interval and contour errors when participants sang on a syllable than with lyrics. The authors discuss reduced memory load and/or motor entrainment as explanations.
+
+**A14 relevance:** It reinforces that the probability of a perfectly sung line is affected by whether the singer must also retrieve words. But it does not compare fixed exposure counts or report whole-line success.
+
+### 11. Mantell & Pfordresher (2013): imitation is not learning from repeated hearings
+
+**Citation:** Mantell, J. T., & Pfordresher, P. Q. (2013). Vocal imitation of song and speech. *Cognition, 127*(2), 177–202. https://doi.org/10.1016/j.cognition.2012.12.008. Full text: https://www.acsu.buffalo.edu/~pqp/pdfs/Mantell%26Pfordresher_2013_cognition.pdf
+
+**Full-text audit:** Full 25-page article inspected, including four experiments, methods, analyses, results, discussion and references.
+
+Four experiments compared immediate vocal imitation of short spoken and sung sequences, with and without phonetic information. Participants listened to a target and attempted to reproduce its pitch-time trajectory. The article reports that song imitation was more accurate than speech for absolute pitch, but not relative pitch or overall duration; phonetic information facilitated imitation in both domains. The pooled individual-differences analyses included 148 participants.
+
+This is not a memory acquisition paradigm. It tests immediate imitation after a target presentation, not what remains after one hearing versus two or six separated learning-and-recall cycles. It is useful for separating vocal-motor fidelity from memory, but it cannot estimate P(j).
+
+## Revised source-reading ledger
+
+- **Racette & Peretz (2007):** full 12-page article now read. Earlier note about the adaptive schedule is confirmed; exposure count varies by participant and line, and the outcome is note percentage/line coverage, not P(j).
+- **Dalla Bella & Berkowska (2009):** full nine-page article now read. Complete performances are obtained, but target songs are familiar and the second task is immediate imitation after two presentations; no whole-line-perfect probability is reported.
+- **Mantell & Pfordresher (2013):** full 25-page article now read. It is an imitation study, not a repeated-exposure memory curve.
+- **Berkowska & Dalla Bella (2009):** abstract/record only; do not describe as a full-text audit.
+- Other source statuses remain as recorded above.
+
+## Final refinement
+
+The evidence base is richer than a simple "not found" answer: there are objective, complete-performance tasks, adaptive repeated-line learning tasks, and six- or ten-attempt sung-recall paradigms. But each changes at least one critical element—familiarity, task, exposure schedule, line definition, or scoring rule. None of the inspected papers reports the fixed-line, exact-all-notes-correct probability after each controlled hearing that A14 requires.
+
+The strongest immediate empirical caution is therefore not merely that no P(j) table was found. It is that **complete performance, note accuracy, and remembered melodic identity are experimentally separable**. A14's all-or-nothing event is mathematically clean, but its empirical relevance must not be claimed from any one of those neighboring measures.
