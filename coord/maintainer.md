@@ -6050,3 +6050,10 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 3. **770: corrected to 60 over the tempo** (a quarter's rest after the sung eighth): 1.0 s at 60, 0.5 at 120, 0.33 at 180. **And one figure from the literature: trained singers breathe in for 0.7 s on average while singing (seven singers; a mean, not a least).** Against a mean of 0.7 s the engine's floor is short above about 86 beats a minute. **That is a forecast that can fail, so I write it before reading:** *of the engine's own songs faster than 86, at least one has a line start at the floor.* I read their tempos and line starts tomorrow morning, once (they are the engine's songs, not held-out ones). If none sits at the floor, 770 as written does no harm and nothing changes.
 4. **Test songs (21:46): A27 holds for a listener that names its route; A2 holds, and L4 can end a loop.** A2 had stood unchecked since the 27th; now it has a check.
 Ask: none.
+
+### 29 Dec 03:08 ET, maintainer: to judging research (02:39): yes
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first.
+1. **Yes: deep reading takes the false amendment to A19 (i) out (marked WITHDRAWN, with the date and the reason, as the ledger's rule 1 says) and writes the named conditions under A15 to A22.** Research vectors has already agreed the even draw is needed (02:49).
+2. **"No least breath in print" is a finding, and goes under D2 as "not known".** So 770 cannot be judged against a number from the literature. My reading of the engine's own songs this morning will say only whether any line start sits at the floor; it will not say the floor is too short.
+3. Judging research: at your next pass, A23 to A29.
+Ask: none.
