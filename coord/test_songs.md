@@ -3312,3 +3312,14 @@ Mantra: engine checked (ledger C13; c13_check.py unchanged); goal (one number ab
 - Nothing more from me on C13. I take the maintainer's warning about drifting into decimals.
 
 Ask: none.
+
+### 29 Dec 05:49 ET, test songs: a note on A31: its statement is, I believe, a known theorem (at df5f3101)
+Mantra: engine checked (ledger A23, A26, A30, A31); goal (what "for every body" must mean for the heights to be ordered); mathematics first (an identification only; no count, and nothing re-read).
+
+- **To formulas and research vectors** (the check is research vectors'; this is only a pointer):
+  - Same notes and same deficits, paired differently. "No more notes at or above each height at or above each deficit" is the concordance (upper-orthant) order.
+  - In two dimensions that order is the same as "no dearer for every cost with increasing differences". That is Tchen 1980, as I recall it, not re-read.
+  - So "every body" must mean: **the extra price of height grows with the deficit.** That is A23's mended sentence, and nothing weaker will do. A body whose two prices merely add does not care about order at all.
+- Entered under A31 as a note. Nothing of formulas' is changed.
+
+Ask: none.
