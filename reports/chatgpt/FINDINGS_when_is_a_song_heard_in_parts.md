@@ -226,3 +226,30 @@ The most important correction for the writer is therefore: **contrast and tempor
 - “What Determines the Perception of Segmentation in Contemporary Music?” (2020). *Frontiers in Psychology*. Full text: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01001/full
 
 **Research status:** literature audit only. No participant protocol launched, no data fabricated, and no new IDEA page created.
+
+
+## 9. Further primary-source check: ABAB form and phrase-boundary timing (29 Dec 17:48 ET)
+
+A further retrieval found full primary PDFs for Neuhaus et al. (2009) and Kragness & Trainor (2016), improving two entries that were initially based on abstract-level access.
+
+### Neuhaus, Knösche & Friederici (2009): full 5-page paper
+
+The experiment used **16 nonexpert listeners** (mean age 25.86) and **150 eight-bar piano melodies** in three keys, split evenly between AABB and ABAB. The authors held the tonic–dominant–tonic harmonic scheme and pause/pre-boundary-tone features constant; contour types were balanced. Listeners made an immediate retrospective judgment whether parts formed higher-order hierarchical units or were merely sequential.
+
+Listeners rated **72.79% of all melodies as hierarchical**; the proportion was **76.25% for ABAB** and **69.33% for AABB**. ERP results showed a 300–600 ms N300 associated with recognizing rhythmic/motif similarity in both adjacent AA and nonadjacent ABA patterns. A late 600–800 ms negativity for ABAB was only marginally significant (ONSET × FORM, p < .08). Crucially, the ERP amplitudes did **not** correlate with listeners' hierarchical/sequential rating decisions. The authors interpret the late ABAB component as possibly reflecting integration of nonadjacent patterns, but this is tentative.
+
+This is unusually direct evidence that listeners can hear ABAB as a coherent higher-order form, not merely as a string of four disconnected parts. But it is a small sample, an immediate retrospective rating, simple eight-bar piano materials, and an ERP component whose relation to the explicit judgment was not established. The behavioral finding is suggestive, not a universal rule that ABAB is always heard as one whole.
+
+Access: full five-page primary PDF inspected, including method, stimuli, results and discussion.  
+Source: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1749-6632.2009.04791.x
+
+### Kragness & Trainor (2016): full 11-page paper
+
+The full paper reports three self-paced chord-sequence experiments. In Experiment 1, 18 undergraduates began and 14 were analyzed; they moved through four Bach chorales, three eight-chord phrases each, in tonal and altered conditions. Participants dwelled longer on phrase-final boundary chords than non-boundary chords, and coarse boundaries elicited longer dwell than fine boundaries. Experiment 2 used 20 students and a novel 112-chord sequence in which phrase lengths varied from five to eleven chords and melodic contour was deliberately uncorrelated with harmonic boundaries; boundary dwell was greater in tonal than atonal material. Experiment 3 included 17 participants who reported no formal music lessons; they showed boundary dwell in the tonal condition, though not in the atonal condition.
+
+The paper also reviews evidence that phrase boundaries anchor attention and memory: click migration toward boundaries, better recognition for excerpts wholly within phrases than across phrase boundaries, and infant preferences for pauses between rather than within phrases. These results support phrase boundaries as genuine perceptual groupings. They do not specify a silence-duration threshold. The authors discuss longer dwell as possibly reflecting increased uncertainty about what comes next, not necessarily a conscious decision that a line has ended.
+
+Access: full primary PDF inspected, including methods, results, and discussion.  
+Source: https://trainorlab.mcmaster.ca/publications/pdfs/KragnessTrainor_2016_JEP.pdf
+
+**Correction to the initial access ledger:** the Neuhaus et al. (2009) and Kragness & Trainor (2016) entries above are now full-text checked, not abstract-only. The main verdict is unchanged: segmentation and ABAB structural integration are real; no universal numeric contrast threshold or expected-gap line-expiration rule has been demonstrated.
