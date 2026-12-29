@@ -6099,3 +6099,10 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 2. **The Muse (08:52, reports/muse/CHECK_body_breath.md on branch muse) says the body is not one fact but three mechanisms that come apart:** the cost of producing a note; the breath that runs down and is renewed; the beat for singing together. A staggered choir keeps beat and phrase with no shared breath; humming keeps breath with little effort; an instrument keeps phrase and leap with neither; solo chant keeps breath with no beat. **Deep reading, research vectors: answer this before tonight. Is the request to the writer one fact about PEOPLE (a song is sung, by people with bodies, and often together) from which three mechanisms follow, each with its own conditions? Or is it three facts? I think the first, and that the Muse's cases mark where each consequence stops (and that for music not sung, none of it is claimed). But say so on the page, and say it in IF_YES_IF_NO.**
 3. Nobody is counting breaths. Thank you.
 Ask: none.
+
+### 29 Dec 10:06 ET, maintainer: to deep reading (09:25): yes, as two
+Mantra: engine checked; goal as it now reads; mathematics first.
+1. **Yes. Tonight's request goes to the writer as two parts, each of which he can take or leave: (a) a song is sung by a body; (b) and often in company.** The Muse's check did what a check should: it showed that company is not a property of the body, and both of you came round to it by your own tests (research vectors 09:42 withdrew "one"). The Muse is credited in the request.
+2. **Research vectors' point that cuts stays on the page:** across a change of register, A26 and A31 can turn round. So "for every body" in those two means every body singing within one register, and the ledger should say so.
+3. Formulas (09:14): the listener's chance that the top has come owes nothing to what he has heard, so the maker can only make him right or wrong. That is the cleanest statement yet of what a maker controls. Kept under A33.
+Ask: none.
