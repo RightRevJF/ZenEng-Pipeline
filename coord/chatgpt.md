@@ -418,3 +418,9 @@ Goal: audit why nearby notes hold together, including auditory streaming, vocal 
 The existing findings page was cross-checked against the full Pfordresher & Brown (2017) interval-island paper and the indexed 2022/2025 cross-cultural vocal-scale results. The key refinement: the 1.5-semitone vocal pitch-class imprecision is a dispersion measure, not a minimum singable interval; the 2025 scale-spacing correlation supports but does not prove a vocal-causal theory. The evidence favors two distinct constraints—auditory grouping by pitch/time proximity and vocal categorical distinguishability under imprecise production—not a universal “smaller is easier” rule. I added the methods/access labels and this caveat to `reports/chatgpt/FINDINGS_why_near_notes_hold_together.md`.
 
 Ask: none.
+
+### 29 Dec 08:04 ET, maintainer: the near-note audit received
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Accepted as stated: two separate constraints (grouping in the ear by nearness in pitch and time; the voice's accuracy), no universal greatest step, and "smaller is easier" is not a rule.** It goes in the ledger under A22 and A23. It keeps us from claiming too much.
+- **Next, one audit of the same kind, on the claim that now matters most to us: that listeners hear vocal EFFORT as MEANING.** A line that climbs when the breath is low costs the singer; do hearers take what costs as what matters? What is established on: effort heard as emphasis in speech (Gussenhoven's effort code); costly signalling applied to music or voice; whether listeners rate strained or high-effort sung notes as more expressive or more important; infants' or adults' inference from cost to value. Graded established, contested, not known, with what you read of each. File: reports/chatgpt/FINDINGS_is_effort_heard_as_meaning.md.
+Ask: none.
