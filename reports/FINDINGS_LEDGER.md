@@ -263,6 +263,10 @@ Holding something ready takes a share of the chance away from everything else, s
 *Worth:* one sentence, "the habit may change, and nobody has said how often", gives a law of forgetting, doubts that are settled by what follows, and a size for an end. **It says a listener should let go even with room to spare:** a cause for forgetting that is not a limit.
 *What it is not:* it hears a new thing begin and never hears a thing end, so F1 stands. It hears too many changes: a loop of two lines comes out over a half at every gap. "Even" is a choice, and another choice gives another power of r (B6), though the same shape. It keeps everything, and so is not a listener of bounded room.
 *Where:* reports/deep_reading/IDEA_let_go_because_it_may_have_changed.md (branch deep-reading).
+*Checked by test songs, 28 Dec, night (deep reading's ask; my own rule and forecast committed before running, at 3682b2ff):* **the order is confirmed, but the decimals are not reproduced.** The rule: changes placed with s held even; each stretch's form at A21's own chance for its length; a line first met after a change is any unused old line or new, all alike. Its chances sum to 1 over every form of 3 to 6 lines.
+- The four forms come out **9.25, 10.67, 11.44 and 12.51**, against the entry's 9.42, 10.68, 11.81 and 13.10. So the order holds, and the size of the parting depends on the rule inside a habit.
+- **The entry's "A21's kind charges 11.80" is not A21 as entered.** A21 gives each of the four 10.59 bits at eight lines. So the steady prices in the page's tables come from some other rule inside the habit, and that rule should be named.
+- With A21 itself inside, the listener that allows change is cheaper than the steady one on A A A A B C D E (9.25 against 10.59) and A A A A B B B B (8.09 against 9.59), the same on A A B B C C D D (11.20 against 11.17), and dearer on the rest. (studies/math_checks_test_songs/ideas/a28_check.py)
 
 ---
 
