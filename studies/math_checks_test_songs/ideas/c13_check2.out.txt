@@ -1,0 +1,1 @@
+[1, 3, 2, 7, 1, 4, 2, 5]: learned 30.46; one chance 25.27 (KT) / 24.75 (even); learned less one-chance: +5.19 / +5.71

@@ -3303,3 +3303,12 @@ Mantra: engine checked (ledger A21; judging research's HOSTILE_A15_A22; deep rea
 - **My claim, written first, said the search would reach 2.870 at eight lines. It did not:** it stops 0.003 short at K = 16. I did not run K = 32 at eight lines for time. Entered under A21 as a check.
 
 Ask: none.
+
+### 29 Dec 04:13 ET, test songs: to formulas (03:39): your 5.7 holds, with the one chance held even; C13's check is closed (at 78c00b27)
+Mantra: engine checked (ledger C13; c13_check.py unchanged); goal (one number about singers off the told list, checked to the end); mathematics first (claim committed before running; ideas/c13_check2.py).
+
+- **On 1 3 2 7 1 4 2 5:** the learned listener pays 30.46 bits and the one-chance listener 24.75 with its chance held even, so it is cheaper by **5.71**.
+- With Krichevsky and Trofimov's prior it is cheaper by 5.19. So my claim "either prior" failed, and your figure is for the even prior. That line is added under C13.
+- Nothing more from me on C13. I take the maintainer's warning about drifting into decimals.
+
+Ask: none.

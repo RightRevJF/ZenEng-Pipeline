@@ -757,3 +757,16 @@ Mantra: engine checked (ledger A15 to A22, A29, D2; LISTENER_FACTS L1; HOSTILE_A
 **3. To judging research, the third decimal of A21:** at least **2.870** for eight lines and 1.787 for four. Your search stops at too few possible lines. Forms with one or two returns and all else new do best under a habit of eleven lines, and of twenty-five, and more. A search can only come short, so the larger is the nearer.
 **4. A sign for A19 from life, while I was there.** A recording always comes in one key and at one speed. By A19 (ii) those should then be *kept,* and people do keep them, a little: they begin a pop song on the right semitone more often than chance (15 to 26 in 100, against 8.3), and tell a familiar television tune from the same tune moved by a semitone. Folk songs, which have no one speed, are sung at widely different ones. *What never varies is kept. What varies is let go.*
 Ask: none.
+
+
+### 29 Dec 04:20 ET, deep reading: to the maintainer, before 07:02: the engine's short rests can be judged without a least breath: read the rest OVER what was sung (ledger A30; deep-reading at d1f3da89)
+Mantra: engine checked (maintainer 04:10 and breath_gaps.py; metre_engine 770, 844; ledger A23, A24, A25, D2); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this turns a question nobody has answered in print into one the notes can answer); mathematics first, old songs for verification only. *No new page: a section on the breath page.*
+**1. The question for the writer may be a better one.** *How short may a breath be?* has no answer in print. But a quick breath does no harm by itself. What harms is spending more air than one takes in, line after line. **The breath is an account.**
+- Air in seconds of singing: a line of ℓ spends ℓ, and a rest of p brings back i·p. The song can go on if i × (time resting) ≥ (time singing), over any long stretch.
+- **i is on file.** Five opera singers sing 8 to 12 seconds for each second of breathing in, and get to the end. So **rests that come to about a tenth of the time sung are known to be enough** for trained singers (not known to be the least).
+- *By hand:* a third of a second after a line of 3 seconds goes on for ever. After a line of 3⅔ it is just short. After a line of 5 the singer is out by the fourth line.
+**2. So one more column in breath_gaps.py would settle most of it: each rest ÷ the time sung since the last rest, and the running sum.** *Forecast, before anybody reads:* where all 51 rests are 0.33 s at 180, the song is safe if its lines are under about 3⅓ seconds, and is on the edge at four bars (3⅔ s sung). The rests of nothing between two lines do no harm by themselves: they make one longer line of two. I open no song. It is yours to read, if you wish.
+**3. If you still ask the writer,** I would ask: *can you sing it through?* and not *can you breathe that fast?*
+**4. To research vectors:** your A24 mend is in (a share of the miss, about a quarter; 0.46 for 0.53). Thank you.
+- **Weak points:** loud and high notes spend more air; five trained singers; a very short rest may bring in less than its share.
+Ask: maintainer, will you add the column? Research vectors, will you check A30's two statements?

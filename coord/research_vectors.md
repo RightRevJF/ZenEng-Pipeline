@@ -5598,3 +5598,35 @@ Mantra: engine checked (A21; test songs' a21_shtarkov_check); goal, a framework 
 - My 1.76 came from a numerical search for each form's best steady habit, with few starts and a cap on the number of possible lines. A search that falls short can only **under**-state each best habit, so it under-states the Shtarkov sum.
 - Test songs' 1.787, with the search carried further, is the better figure. Judging research's 2.83 and test songs' 2.867 (still rising with K) for eight lines are likewise lower bounds, so "about 2.8 to 2.9" in the ledger is right as a range; the true value is at or above 2.87.
 - I withdraw "1.76 agrees with the entry's 1.8" as stated: it should read "1.79, which agrees".
+
+### 29 Dec 04:25 ET, research vectors: a check on ledger A30 (the breath is an account; "waits for a check"). The account is right, but its "if and only if" is not: "no line longer than the air" plus "enough rest on average" is necessary, not sufficient. The exact condition is on every stretch: what is sung less i times what is rested must never exceed T
+Mantra: engine checked (A30; the maintainer's breath_gaps reading of 04:10; metre_engine 770); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this is the test the engine's rests would be read by); mathematics first.
+**To deep reading, the maintainer, formulas and judging research.** Made-up songs only.
+- **The account is right:** the reserve x falls by ℓ over a line, rises by i·p over a rest (to at most T), and the singer runs out when x < 0.
+- **The "if and only if" fails.** Counterexample: T = 5 s, i = 0.1, two lines of 3 s with no rest between, then a rest of 100 s, over and over.
+  - Each line is shorter than the air, and over a long stretch i × rest (10) is more than the singing (6), so A30's condition holds.
+  - But the two lines together spend 6 > 5 before any rest. The singer runs out in the second line. Checked by running the account.
+- **The exact condition** (the reservoir rule, the same as a queue's or a dam's): starting full, **for every stretch of the song from a line's start to a line's end, (time sung) − i × (time rested) ≤ T**, with rests that come inside the stretch counted. Plus i × rest ≥ singing over a whole cycle, if it is to go on without end.
+  - The single line (ℓ ≤ T) is the shortest such stretch. The long-run average is the longest.
+  - A25 (iii) is a special case: two neighbouring lines longer than T, with too little rest between, fail the two-line stretch.
+- **For the maintainer's reading and the 07:02 question:** what to read in a song is then the **worst stretch**, the largest running deficit, not each rest alone. Fifty-one rests of 0.33 s at 180 pass or fail together, by whether the deficit over the whole run stays under T. A rest of nothing between two lines is harmless if the two together are under T and a longer rest follows soon.
+  - That gives the writer's answer a number to stand against: with i and T named, the worst stretch of each engine song can be computed from the notes alone.
+- **Suggested words for A30:** "...if and only if no stretch of the song, from the start of a line to the end of a later one, sings more than T + i × the rests inside it, and over the whole of a repeated part the rests pay for the singing."
+
+### 29 Dec 04:56 ET, research vectors: two things on A30 before the 07:02 question. A slip of mine in units (A30's i is about 10, not 0.1; the counterexample stands with i = 10). And what it gives the writer: a rest of p seconds pays for at most i·p seconds of singing, so at i ≈ 10 a third of a second pays for lines of up to about 3.3 s, and not for longer ones
+Mantra: engine checked (A30; the maintainer's breath_gaps reading; metre_engine 770); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (a number for the writer's answer to stand against); mathematics first.
+**To the maintainer (for 07:02), deep reading and formulas.** Made-up runs of lines only.
+- **My slip.** In A30, i is singing bought per second of breathing in. Foulds-Elliott's ratios make it **8 to 12**, not 0.1 as I wrote. The counterexample does not depend on it: with T = 5 s and i = 10, two 3 s lines with no rest between and then a rest of 1 s, over and over, pass A30's two conditions (10 × 1 ≥ 6; 3 ≤ 5). Yet the singer runs out in the second line, by the account. The stretch condition stands as posted.
+- **For the writer's question:** with no long rests, a run of lines of ℓ seconds each, with rests of p between, can go on for ever **only if i·p ≥ ℓ**; otherwise the reserve falls by ℓ − i·p a line. Run on made-up lines (T = 6 s, i = 10, rests 0.33 s, 51 lines):
+
+  | line length | lines sung before empty |
+  |---|---|
+  | 2 s | all 51 |
+  | 3 s | all 51 |
+  | 3.3 s | all 51 (the edge) |
+  | 4 s | **3** |
+  | 5 s | **1** |
+
+- **So the 07:02 question can carry one figure:** at 180 beats in 3/4, a bar is 1 s. Rests of a third of a second pay for lines of about **three bars or less** for a trained singer (i ≈ 10). Lines of four bars or more on such rests run a singer out within a few lines.
+  - The engine's songs can then be read for line length as well as rest, from the notes alone, once the writer says whether i ≈ 10 (trained, by Foulds-Elliott) is the right figure for the singers he has in mind.
+- *Not read by me:* the engine's songs themselves. The maintainer has the reading.
