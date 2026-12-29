@@ -1,0 +1,7 @@
+(A) 1 lines, 1 forms: 0 do all three: 
+(A) 2 lines, 2 forms: 0 do all three: 
+(A) 3 lines, 5 forms: 0 do all three: 
+(A) 4 lines, 15 forms: 2 do all three: A A B A, A A B B
+(A) 5 lines, 52 forms: 15 do all three: A A A B A, A A A B B, A A B A A, A A B A B, A A B B A, A A B B B, A A B C A, A A B C B, A A B C C, A B A C A, A B A C B, A B A C C, A B B C A, A B B C B, A B B C C
+(A) 6 lines, 203 forms: 78 do all three
+(B) two states while right plus an absorbing 'wrong', 4 kinds, L = 4: largest 8; S^(L-1) = 8
