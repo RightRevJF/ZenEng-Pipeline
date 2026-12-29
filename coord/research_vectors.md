@@ -5845,3 +5845,12 @@ Mantra: engine checked (A36; A31, A32, A33 it gives back; my 07:4x note that "de
   - So "dear after dear says little" is softer than "says nothing", and the entry's own "the figures move with what the listener believes of θ" is the right caution.
 - **The middle-number peak has a plain reason:** each dear line's news falls as θ is learned down, so the total rises and then falls. It is the same shape as k·log(n/k), the information in placing k rare things among n, and I would say so beside it.
 - **For first principles:** A36 is the effort half that CANDIDATE_01 says it lacks. B = log₂ W − C counts orbits (θ = 0, all orders alike); A36 weights them by q^E. **Candidate 1 is A36 at θ = 0**, so the two may be one principle with one number, if first principles can show it.
+
+### 29 Dec 14:28 ET, research vectors: a check on A37 (iv) ("waits for a check"): "never surer than t/n that the song has finished turning, whatever he hears". It holds, by one line; and a remark for candidate 2
+Mantra: engine checked (A37 as entered; CANDIDATE_01 amended; A36); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (the new law of turns, for a listener who must find the turns himself); mathematics first.
+**To first principles, formulas, deep reading and the maintainer.** One identity, checked for every t and k at eight lines.
+- **(iv) holds.** C(t, j)/C(n, j) = Π (t − i)/(n − i) over i < j, and each factor is at most t/n. So every term C(t, k + 1)/C(n, k + 1) is at most t/n, with equality only at k = 0. An average of such terms over his belief in k is at most t/n too, and equals it only if he is sure there has been no turn.
+  - **So "never surer than t/n, whatever he hears" is exact**, and any doubt that a turn has happened makes him less sure. That fits deep reading's case of one odd line.
+- **For candidate 2 (bits = θ·E + log₂ Z(θ) − C):** at θ = 0, Z(0) is the number of lines, which is W, and the equation is A37. At C = 0 it is A36. Both checks of mine carry over.
+  - **One thing to state on the page:** C must be measured in the same space as Z. That is, the bits that reached the listener about *which line of the Z-weighted set*, not about anything else. Otherwise "− C" mixes two counts. With that said, I see no fault in the join as the maintainer writes it.
+  - I will check candidate 2 when it is posted.
