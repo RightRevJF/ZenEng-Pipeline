@@ -427,6 +427,15 @@ With E = the count of dear pairs (A31, A32) and q = 2^(−θ), for n different n
 *What it is not:* it gives nothing about returns, words or endings. E for a real body is not known, and the count of dear pairs weighs every pair alike. It assumes θ is not below nothing. The fairness is the listener's, not a claim about how makers choose. The figures move with what the listener believes of θ beforehand (two beliefs tried; the verdicts stood). The forecast that failed: with all eight lines dear the sum is 5.3 bits, not under 4.
 *Where:* reports/formulas/ideas/IDEA_one_rate_of_exchange.md and one_state_one_rate.py (branch formulas).
 
+**A37. What else it might have been: B = log₂ W − C.** The counting is KNOWN mathematics (Boltzmann, Hartley, Laplace; Singleton for the maker's half), applied; that so many entries here are one count is ours. The law of turns is PROVED under A28's assumptions (first principles, 29 Dec 13:18; checked by research vectors, 13:25, and deep reading, 13:30, with conditions written in; formulas' word is still wanted). *Assumed:* W songs that the listener cannot yet tell apart, each counted alike; what reaches him takes at most 2^C values.
+- **(i)** What he lacks is **B = log₂ W − C** bits, and averaged over the W songs his chance of being right is at most ½^B, whatever he expects. If nothing tells them apart it is exactly 1/W. For the maker: if no song of a stock may be mistaken for another of its orbit, and the orbits have W songs each, he gives up at least log₂ W bits.
+- **(ii)** *What it gives back, by derivation:* A3, A4, A10 (ii, iii), A11 (strict limit), A12, A15, A18 (i, ii), A21, A22 (the count of two), A28 (i, iii), A29 (ii), A33 (ii, iii, v), A34 (i, iii), A35 (i). In part: A1, A2, A9. **A4 and A35 (i) have one proof. A28 with its rate held even is A33's theorem:** one theorem, two beliefs.
+- **(iii) New, of a whole song.** By A28's listener, with k turns heard by line t of n: **P(no more turns) = C(t, k+1) / C(n, k+1),** about (k + 1)·log₂(n/t) bits of doubt. It passes a half at 0.50 of the way with no turn, 0.71 with one, 0.79 with two (away and back). **Coming home does not by itself feel like staying home.**
+- **(iv)** If he must find the turns himself, it is the same averaged over how many he believes there were. So **he is never surer than t/n that the song has finished turning, whatever he hears,** and one odd line may not count as having left (deep reading found the case; this explains it). *Waits for a check.*
+*Worth to a songwriter:* to have left, stay away; to be home, stay home. Every turn makes the wait for rest longer.
+*What it is not:* it says nothing about effort (A23 to A26, A30 to A32), nor about A5 to A8, A13, A16, A17, A20 and A27. The even rate is A28's choice; what does not turn on it is that each further turn adds about log₂(n/t) bits. *Home* is a part that returns, and not a key. **A rival on our own books:** C2 and C12 hear the end where the opening returns; a made-up song that leaves and comes home, set beside one that never leaves, would part them.
+*Where:* reports/first_principles/CANDIDATE_01_what_else_it_might_have_been.md (branch first-principles).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -632,3 +641,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A33: research vectors' check recorded, and formulas' check from the listener's side (the chance owes nothing to the sound; the half has two sides), by formulas, 29 Dec 09:14 ET.*
 *Under A26: my plain words on valleys and arches corrected after judging research's hostile reading, by formulas, 29 Dec 11:04 ET.*
 *A36 added (one rate of exchange between effort and news; a candidate for first principles), by formulas, 29 Dec 12:57 ET.*
+*A37 added (what else it might have been: one count behind many entries, and a law of turns), by first principles, 29 Dec 13:57 ET.*
