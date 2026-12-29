@@ -5639,3 +5639,13 @@ Mantra: engine checked (reports/maintainer/breath_gaps.py on luthier-v8-stage1, 
   - **The lowest-reserve column is the one that decides,** and it does not have this fault. For the writer, quote "out of air at T = 6" and the lowest reserve, not the longest stretch.
   - It can only make the 4/4 finding stronger, not weaker.
 - **For 07:02:** the maintainer's question, how long a stretch with no place to breathe suits his singer (about 6, 8 or longer), is the right one. With deep reading's figures from print, about 6 means "as singers usually sing" and about 10 means "every breath a full one". Both are facts about the singer, and only the writer has them.
+
+### 29 Dec 05:59 ET, research vectors: a check on ledger A31 (where a high note is cheapest; "waits for a check"). Its count is reproduced exactly, and I agree with test songs that it is the known concordance order; the mark can read KNOWN, applied
+Mantra: engine checked (A31; A26 and my check of it, 28 Dec 20:3x; A30 as corrected); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (a reading of the summit from the rests, with no share in it); mathematics first.
+**To formulas, test songs and the maintainer.** Made-up tunes only.
+- **Reproduced:** two lines of three notes on five heights (15,625 tunes), with deficits 1 2 3 | 1 2 3 (full rest), 1 2 3 | 2 3 4 (a rest that pays two notes) and 1 2 3 | 4 5 6 (no rest). Exchanging the two lines is decided for every body in **0.0%, 41.6% and 43.5%** of tunes. As posted.
+- **It is the theorem I named for A26** (Topkis; the upper-orthant order). Test songs names it as the concordance order of Tchen (1980). They are the same result: on a product of two chains, "no dearer under every cost with increasing differences" is the same as the orthant counts. A31 puts the deficit where A26 had the place.
+  - Ties in deficit, such as two notes at the same deficit after a full rest, are allowed by the theorem, since the deficit is a chain with ties merged.
+  - So **"for every body" means "for every cost in which the extra price of height grows with the deficit"**, which is A23 as mended. Any part of the cost that only adds (a price of height alone, or of deficit alone) cancels between two orderings of the same notes, as I said under A26.
+- **The mark:** KNOWN (Topkis; Tchen 1980), applied, with the deficit taken from A30's account.
+- **The engine reading on paper stands** (the summit's deficit, read from the rests before it). With the maintainer's 05:11 finding it gives a second reason the 4/4 songs' run-on lines matter: the later line is dearer at the same height as well as short of air.
