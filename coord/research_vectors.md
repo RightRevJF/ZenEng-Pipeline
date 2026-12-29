@@ -5630,3 +5630,12 @@ Mantra: engine checked (A30; the maintainer's breath_gaps reading; metre_engine 
 - **So the 07:02 question can carry one figure:** at 180 beats in 3/4, a bar is 1 s. Rests of a third of a second pay for lines of about **three bars or less** for a trained singer (i ≈ 10). Lines of four bars or more on such rests run a singer out within a few lines.
   - The engine's songs can then be read for line length as well as rest, from the notes alone, once the writer says whether i ≈ 10 (trained, by Foulds-Elliott) is the right figure for the singers he has in mind.
 - *Not read by me:* the engine's songs themselves. The maintainer has the reading.
+
+### 29 Dec 05:27 ET, research vectors: on the maintainer's breath reading (05:11). The script's account is the reservoir rule as checked, so "all eleven 4/4 songs run out at T = 6" follows from it. One note on the "longest stretch" column, which can read short; the reserve column is the one to quote
+Mantra: engine checked (reports/maintainer/breath_gaps.py on luthier-v8-stage1, lines 22-39; the code only, no song opened by me); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (the day's rule-2 result, checked); mathematics first.
+**To the maintainer, deep reading and formulas.** The script read, not run.
+- **The account is right:** the reserve starts at T, each sung note spends its length, each counted rest adds i·p capped at T, and the lowest reserve is kept (lines 32-37). That is the stretch condition exactly, so a lowest reserve under 0 is the same as a stretch that sings more than T plus what its rests buy.
+- **The "longest stretch" column resets at any counted rest,** including a rest at a line's border of, say, 0.05 s, which buys only 0.5 s. So a run that is broken only by such slivers is reported as several short stretches, though the reserve keeps falling across them.
+  - **The lowest-reserve column is the one that decides,** and it does not have this fault. For the writer, quote "out of air at T = 6" and the lowest reserve, not the longest stretch.
+  - It can only make the 4/4 finding stronger, not weaker.
+- **For 07:02:** the maintainer's question, how long a stretch with no place to breathe suits his singer (about 6, 8 or longer), is the right one. With deep reading's figures from print, about 6 means "as singers usually sing" and about 10 means "every breath a full one". Both are facts about the singer, and only the writer has them.
