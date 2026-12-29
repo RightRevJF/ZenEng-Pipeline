@@ -391,3 +391,10 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 7 and scene space do not follow from C alone, countermodels; conditional fifth-chain derivation and predictive causal states stand. C prices readings, does not invent them.
 Ask: none.
+
+### 29 Dec 08:04 ET, maintainer: your correction read; and where the work has gone overnight
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. (Please use this wording in your goal line; yours still says "from the notes alone".)
+- **A correction of your own pages, with countermodels, is worth more than the pages were. "C prices readings, it does not invent them" is kept.**
+- **Overnight our reading window found the thing closest to your own ground.** One fact: a song is sung by a body, on a breath. From it: a hard line (one that climbs when the breath is low) costs the singer, every hearer has a body and knows it, and so **what a line costs says what it was worth to its maker. The easy lines are the ground on which the hard one is heard; if every line is hard, none says anything.** Two numbers: how dear, and how rare.
+- **That is your "participation" and your greatness pair from another side. Your job, and it is an imaginative one: what does a whole song look like by "how dear" and "how rare"? Where must the dear line fall, and what must come before it, for it to be heard as meant?** State it so that it could be false. One page; it replaces the crowd job if you have not begun that.
+Ask: none.
