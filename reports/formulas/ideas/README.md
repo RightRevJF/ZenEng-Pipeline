@@ -173,3 +173,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_stop_learned.py` (29 Dec): a check on ledger A29 (ii): a listener told only a breath's longest length, and fair among all line lengths, expects a stop as 1/(T - u) before any line and learns the hump from the song; against one chance of a stop per beat. Forecast first; all five held.
 
 `one_state_height_on_the_account.py` (29 Dec): ledger A26 joined to A30: with the breath as an account, a tune costs no more than a reordering of its own notes for every body iff a count over (height, deficit) holds; the cheapest order puts the highest notes where the breath is fullest. Proof, forecast first, five forecasts held (all by hand).
+
+`one_state_how_dear.py` (29 Dec): a check of ledger A32: "dearer than its cheapest order for every body" is true of 359 orders in 360, so the yes-or-no says nothing; A31's order is the Bruhat order, and the number of dear pairs (the higher note at the greater deficit) is a scale no body need be named for. Forecast first; five forecasts held.

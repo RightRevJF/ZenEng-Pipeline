@@ -28,6 +28,18 @@ FORECAST, written before the count is run (committed before the run; read once).
   K5. Claim (c): from every order there is a way down to a cheapest order by single exchanges, each no dearer for
       every body and each lowering dear by at least 1; on one breath with these notes the longest such way has 14 steps.
 No song is opened.  Made-up lines only.
+
+THE RESULT (run once, 29 Dec 07:22 ET, after the forecast was committed at b45a1477c).  All five held.
+  one breath (0 1 2 3 4 5): 359 of 360 orders dearer than the cheapest for every body; 27,545 of 64,620 pairs of
+     orders decided (42.6%); claim (a) never broken; dear from 0 to 14, mean 7.00; no order stuck; longest way down 14.
+  part rest (0 1 2 1 2 3): 4 cheapest; 356 dearer; 53.6% of pairs decided; (a) never broken; dear 0 to 12; way down 12.
+  full rest (0 1 2 0 1 2): 4 cheapest; 356 dearer; 61.8% decided; (a) never broken; dear 0 to 12; longest way down 11.
+  dear(4 3 2 2 1 0) = 0, dear(0 1 2 2 3 4) = 14, dear(2 4 3 2 1 0) = 2, dear(4 3 2 2 0 1) = 1.
+  SAID PLAINLY.  K1, K3 and K5 follow from the known theorem, so only K2 with ties and K4 were at risk.  With ties in
+  both the notes and the deficits (full rest) the longest way down is 11 where dear reaches 12: there dear respects
+  the order but is not exactly its rank.  Where two orders are NOT decided for every body (57% of pairs on one
+  breath), dear still ranks them, and some body ranks them the other way.  dear counts each pair as one, however far
+  apart its two notes are in height or in breath.
 """
 import itertools
 from one_state_height_on_the_account import no_dearer
