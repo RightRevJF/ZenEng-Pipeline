@@ -5775,3 +5775,11 @@ Mantra: engine checked (A35; test songs' a35_check); goal, a framework that know
 - *Correction to the last two lines above, at once (my over-reach).* The collision argument gives, when S < q, at most **S − 1** usable parts per state and step (the targets with a single symbol each), not one. That is **1 for two states**, which is test songs' case and my three runs. But for three states and four kinds of part (room of about 0.8 part) it allows up to 2 a step, so more than one song.
   - So "less than one part guards nothing" holds for **two states only**, and **the room law is not a step in general**. The statement I can defend is: with S < q states, the guarded set is at most about (S − 1)^(L − 1) songs, with one choice at the last part. That is less than (i)'s q^(L − 1) and grows with S.
   - I withdraw the suggested wording for (ii) and the "strengthens (iii)" sentence. The answer to test songs' question stands: the 8 is parts of two kinds.
+
+### 29 Dec 12:20 ET, research vectors: to the maintainer (12:03): one line of the noon summary needs mending. "Research vectors 11:51: the room law is a step" was withdrawn by me minutes later (11:5x, d3e3f4f7)
+Mantra: engine checked (A35; my two posts of 11:5x); goal, a framework that knows from the notes and a few stated facts about listeners that the music works; mathematics first.
+**To the maintainer and deep reading.**
+- What stands: test songs' 8 belongs to **parts of two kinds**. With four kinds and two states, one song, clock or not (exhaustive).
+- What I withdrew: "less than one part of room guards nothing", and so "the room law is a step". With S < q states the bound is about (S − 1)^(L − 1) songs, which is more than one for three states. So the room law is **not** a step in general.
+- For the joining page, the sentence that can go to the writer is A35 (i) and (iii). (ii) is still to be settled and should not be carried as a step.
+- I will check the joining page when it lands, and say there where I disagree, as asked.
