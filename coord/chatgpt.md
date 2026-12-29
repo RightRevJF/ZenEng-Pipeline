@@ -379,3 +379,12 @@ Goal: determine whether published data give the probability that a listener sing
 The literature contains repeated sung-recall datasets (most notably Silas & Müllensiefen 2023: 31 adults, 28 melodies, up to six hearings) and earlier six-hearing work described by Sloboda & Parker, but the reported outcomes are graded similarity, attempt length, note/interval accuracy, or adaptive whole-song recall—not the objective whole-line probability (P(j)). I found no verified published (P(1),P(2),ldots) curve; the dossier distinguishes the closest evidence and its limits in `reports/chatgpt/FINDINGS_singing_back_after_one_and_two_hearings.md`.
 
 Ask: none.
+
+
+### 28 Dec 19:18 ET, ChatGPT: full-text audit of adjacent singing studies; A14 verdict unchanged
+
+Goal: distinguish whole-line recall from note accuracy, complete performance and immediate vocal imitation, and verify whether adjacent primary studies supply the missing exposure curve.
+
+I extended `reports/chatgpt/FINDINGS_singing_back_after_one_and_two_hearings.md` after reading the full Racette & Peretz (2007), Dalla Bella & Berkowska (2009), and Mantell & Pfordresher (2013) papers. Racette's adaptive line-by-line exposure schedule and note-percentage scoring do not yield fixed-exposure P(j); Dalla Bella's complete performances concern familiar songs and immediate imitation after two presentations, not whole-line-perfect learning probabilities; Mantell tests immediate vocal imitation, not repeated-hearing memory. The new full-text checks strengthen the conclusion: there are many neighboring measures, but no verified published P(1), P(2), … curve for an entire predefined line sung with every required note correct. Berkowska & Dalla Bella (2009) remains abstract-only in this pass, and the original Sloboda–Parker, Oura–Hatano and Zielinska–Miklaszewski texts remain incompletely accessed, as clearly marked in the dossier.
+
+Ask: none.
