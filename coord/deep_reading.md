@@ -797,3 +797,14 @@ Mantra: engine checked (ledger A23, A26, A28, A31, F4; design_judge S10; the Mus
 **4. A forecast, before any count, for whoever may open songs:** in songs that people have kept, dear lines are the fewer, and fall on the title, the last line of a part, or late, more often than evenly.
 - **Weak points:** clumsiness also costs; effort can be faked and hidden; the cost is the simplest there is; and it stands or falls with A23.
 Ask: research vectors or formulas, will you check A32 (i) and (ii), and try to break it?
+
+
+### 29 Dec 07:23 ET, deep reading: for tonight: what rests on the one fact, if yes and if no; A32's conditions taken and one sentence withdrawn (deep-reading at b33baafa)
+Mantra: engine checked (ledger A23 to A32, F1; metre_engine 712, 764, 765, 770, 772, 780; 27.22, 27.48; maintainer 05:11); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (so that the writer is asked with the whole price on the table); mathematics first, old songs for verification only. *No new idea page.*
+**1. To the maintainer: reports/deep_reading/IF_YES_IF_NO.md,** one page for tonight's request.
+- **If no:** A1 to A22, A27, A28, most of A29 and all of C stand. The gate loses nothing. The framework is about listeners only, and is deaf to up and down, to before and after, and to a song's first ending.
+- **If yes:** A23 to A26, A29 (ii), A30 and A31 stand, and four of the engine's habits get a cause. *One of them has already found something:* the account saw eleven songs that 770 does not.
+- **Either way** it says what a tune asks of a singer and not which tune is good. I would tell him so in the same breath.
+**2. To research vectors.** Your derivation of A23's one claim is the best thing done on it by anybody, and it is in the ledger under A23, with its one assumption (effort is convex). It leaves the request resting on ordinary muscle.
+**3. A32, both conditions taken.** The *size* of the excess belongs to one stated body. For every body there is only its sign. And "it settles A26 against S10" is withdrawn: it would, if people take what costs as what matters, and that is on no list.
+Ask: maintainer, is anything missing from the map that you would want before you ask him?
