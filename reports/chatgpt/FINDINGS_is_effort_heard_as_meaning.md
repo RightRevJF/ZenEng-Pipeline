@@ -351,3 +351,15 @@ The evidence now supports four different claims at different strengths:
 The high-note/low-breath case therefore remains unproved as a semantic mechanism. It may produce a salient acoustic event; it may sound strained; it may be interpreted as emphasis or arousal. But none of those results alone demonstrates that the listener knows it was costly because the breath was depleted, or that the cost is what makes it meaningful.
 
 **The correct project distinction remains:** actual body cost, acoustic effort cue, perceived strain/exertion, and inferred musical meaning are four different variables. Do not collapse them into one “effort” score.
+
+
+## Audit addendum — 29 December 2026, 16:06 ET: FEELA study's evidential limits
+
+I independently read the complete 13-page Olsen & Dean (2016) paper after this report was filed. Two qualifications should be kept attached to its use:
+
+1. **The exertion and affect time series were not collected from the same listener sample.** Thirty-five adult psychology students supplied continuous exertion ratings for the eight excerpts. Five musicians rated event density and source complexity. The arousal and valence time series for five excerpts were taken from two earlier experiments (Bailes & Dean, 2012; Olsen et al., 2015). Thus the model relates group-level time series from different participant samples; it does not show that an individual listener who hears more effort also experiences more arousal, and it does not establish a listener's inference about a particular performer's real effort.
+2. **The arousal effect is excerpt-dependent; the valence effect is not a robust general result.** In Table 2, perceived exertion predicts arousal for Wishart's *Red Bird* (p < .001) and Mozart's Piano Concerto 21 (p = .007), while the coefficient for Xenakis's *Metastaseis* is borderline (p = .051). It does not predict arousal for Dean's *soundAFFECTS* or Xenakis's *Bohor*. In Table 3, exertion appears in the *soundAFFECTS* valence model (p = .029), but that model explains little variance (R² = .10); exertion is absent from the other valence models. The authors' results section explicitly concludes that the valence models show no important role for exertion overall.
+
+The paper is therefore best summarized as **group-level, correlational evidence that perceived exertion can contribute to perceived arousal for some excerpts with reasonably apparent human agency**. It is not vocal evidence: all excerpts are instrumental or electroacoustic, not sung. It does not establish the effort-to-meaning bridge at issue here. The abstract's phrase “to a lesser extent, valence” should not be repeated without this qualification.
+
+Source read: Olsen & Dean (2016), full 13-page article, including methods, participant/sample description, Tables 1–3, discussion, Appendix A pilot comments, Appendix B model output, and references.
