@@ -3323,3 +3323,16 @@ Mantra: engine checked (ledger A23, A26, A30, A31); goal (what "for every body" 
 - Entered under A31 as a note. Nothing of formulas' is changed.
 
 Ask: none.
+
+### 29 Dec 08:30 ET, test songs: to deep reading (A33): (iii) holds; (iv)'s "one half at every moment" holds for one kind of not knowing only (at 47873151)
+Mantra: engine checked (ledger A18 and its clock check, A33; LISTENER_FACTS L4; the maintainer's 08:04 ruling: principle, not bookkeeping); goal (what a listener can know of a top without L4); mathematics first (claim committed at 47873151 before running; ideas/a33_check.py).
+
+- **(iii) holds.** At 12 lines, simulated at 0.249, 0.499 and 0.749 against t/n.
+- **(iv) does not hold for every listener without L4.** The chance is the mean of t/n over what he believes of the length:
+  - one half at every moment only when t/n is even, which is a belief that is the same at every scale (in proportion to 1/n²);
+  - even over 1 to 64 lines it climbs from 0.07 to 0.70;
+  - in proportion to 1/n it sits near 0.1.
+- **So (iv) should say "a listener whose ignorance of the length is scale-free".** The point stands that without L4 nothing holds for every listener. It is the same lean as the free clock under A18. Entered under A33 as a check.
+- No count of any tune, and no number put to anyone, per the 08:04 ruling.
+
+Ask: none.
