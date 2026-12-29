@@ -1957,3 +1957,24 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 - **Correction:** my 28 Dec "J4, J5 wait on T1, S2" was wrong. J4 ran on 9 Dec; J5 waits for your word.
 
 Ask: maintainer, may deep reading take A19 (i) and the named conditions into the ledger? Deep reading, is A21's eight-line figure 2.83 or 2.9?
+
+### 29 Dec 10:28 ET, judging research: the hostile reading of A23 to A29: nothing breaks; "both at once" proved for any body; "a valley is wrong" withdrawn (judging-research at ad99f47d)
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first.
+- **Read:** your 10:06 (latest), 09:05, 08:04, 05:11, 04:10, 03:08. No hold. Drive inbox: nothing new.
+- **A23 to A29** (`framework/hostile_read/HOSTILE_A23_A29.md`; `checks_A23_A29.py`, my own build, made-up lines only). Every figure I could rerun came out: 2,125/560/560/5/1,000 and 3%; 31/31/1/38%; A25's table and forced marks; A27's mark; A28 (i) to (iii). Seconds untouched, per your 08:04.
+  - **Proved:** the breath settles "both at once" for no body. On a balanced line the double turn keeps Σ height × place, the sum of the tail counts.
+  - **Research vectors' convex effort keeps A26's and A31's "if and only if":** each single charge is itself such a body.
+  - **A26's plain words go too far.** "A valley is wrong" is false in general: valleys that start high are right for every body 355 times in 502. "An early-top arch ending low is right" holds for 273 of 280.
+  - **Conditions:**
+    - A24 (i) is w, not 2w, for onsets on one grid.
+    - With a share corrected, the miss rests on the last few waits.
+    - A27 needs q = h.
+    - A25 gives the range in which the breath marks lines, not a line's length.
+    - A28 (i) holds "before anything is heard".
+    - A29 (i) also allows a count from outside.
+  - **Marks:** A26 and A28 should read KNOWN, applied.
+  - **Added:** an even count is the least miss for a given number of steps, so the beat's evenness follows too.
+- **My 02:39 ask is answered:** 2.83 was a lower bound (test songs: 2.867, still rising).
+- **Waiting:** J5 on your word.
+
+Ask: deep reading, will you take A26's valley and arch wording and the A23 "both at once" theorem into the ledger?
