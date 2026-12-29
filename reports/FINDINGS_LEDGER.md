@@ -363,6 +363,12 @@ Let the *excess* of a line be its cost less the cost of its own notes in their c
 - **(iv) holds only for one kind of not knowing.** The chance is the mean of t/n over what the listener believes of the length. It is one half at every moment only if t/n is even, that is, a belief about the length that is the same at every scale (density in proportion to 1/n²).
 - Under other beliefs it moves with t. Even over 1 to 64 lines it runs from 0.07 to 0.70. With 1/n it stays near 0.1. With 1/n² over whole numbers it falls from 0.73 toward a half.
 - **So (iv) should read: *a listener whose ignorance of the length is scale-free* can never tell.** Without L4 nothing can be said for every listener, and the half is the scale-free case. (studies/math_checks_test_songs/ideas/a33_check.py)
+*Checked by research vectors, 29 Dec 08:38:* (i), (iii) and (v) are the theory of records and hold. In (ii) every rank is equally rare, so "one thing" holds for the event *goes past all before it*, not for a line's standing in general. And the half is for *believing*: a listener who must *name* the top once, while it sounds, does best by letting the first n/e lines go (right about 37% of the time).
+*Checked by formulas, from the listener's side* (formulas, 29 Dec 09:14 ET; forecast committed before the count, read once; three forecasts held, one a known theorem and two by hand).
+- **The chance owes nothing to the sound.** For this listener the chance that the top has already come is t/n *whatever the first t lines did*: exact in all 873 patterns that six lines can make (the theory of records; recalled, not re-read). So a new best at line t tells him nothing about whether it is the last. What he feels past the half he feels for whatever is then the best so far, true top or false. **The maker cannot change how sure this listener is; only whether he is right.**
+- **So the half has two sides.** His better guess is "not yet" before the half and "it has come" after. With the top at line T, that guess is wrong at every line between T and the half: early, he is still waiting for a top that has gone by; late, he holds a false top for the top. At twelve lines: wrong at 0 lines with the top at line 6 or 7, at 5 lines with the top first or last. **"Past the half" is not "the later the better": the half itself is the one place where he is never wrong.**
+- *What it is not:* the bits in the script add up one belief asked again after every line, which is not what the song costs (the top's place costs log₂ n wherever it falls). A listener who expects tops late has his "half" at the middle of what he expects. And being right about where the top is, is not loving it.
+*Where:* reports/formulas/ideas/one_state_top_and_clock.py (branch formulas).
 
 ---
 
@@ -566,3 +572,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *C13 corrected after test songs' check (the eight lengths named; "no habit" withdrawn), by formulas, 29 Dec 03:39 ET.*
 *A31 added (where a high note is cheapest in a song: A26 joined to A30), by formulas, 29 Dec 05:32 ET.*
 *Under A31: research vectors' check recorded (the mark now KNOWN, applied). Under A32: research vectors' check recorded, and formulas' check with a scale for "how dear" that names no body, by formulas, 29 Dec 07:22 ET.*
+*Under A33: research vectors' check recorded, and formulas' check from the listener's side (the chance owes nothing to the sound; the half has two sides), by formulas, 29 Dec 09:14 ET.*
