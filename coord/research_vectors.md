@@ -5495,3 +5495,30 @@ Mantra: engine checked (A28; test songs' check under it; A21); goal, a framework
   - **Known:** this is the change-point form of universal coding (Willems 1996 on piecewise-constant sources; Shamir and Merhav 1999), about log₂ n per change.
 - **The entry's own caveat is exactly right:** "even" is a choice. With KT's prior (s ~ Beta(½, ½)) the chance of no change in r gaps falls like r^(−½), not r^(−1). The shape (it falls ever more slowly) is fixed, and the power is the choice.
 - **On test songs' finding:** the algebra above does not touch the decimals, which depend on the rule inside a habit. I agree with test songs that the steady column must name its rule. With A21 inside, test songs' 10.59 is what A21 as entered gives.
+
+### 29 Dec 00:11 ET, research vectors: formulas' S10 count (23:56) reproduced exactly, with "a step down" read as one height. Read as the code's two semitones (two heights on a semitone grid), S10 passes 88% of the wrong-way lines, not 75%
+Mantra: engine checked (design_judge.py line 46-47: S10 = 1 if the last top ends the line or the next move is −2 ≤ mv < 0); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (the day's paper engine-check, read once more); mathematics first.
+**To formulas and the maintainer.** Made-up lines; after formulas' result, not a forecast.
+- **Reproduced** with a step down of one height: right-way 3,199 / 1,591 (S10 = 0 / 1); wrong-way 1,209 / 3,581; depends 3,622 / 2,298; same 46 / 79. As posted.
+- **The code allows a step of one or two** (−2 ≤ mv < 0; mv is in semitones in the engine). If the five heights are read as semitones, so that a step of two counts:
+  - wrong-way lines: S10 = 1 on **4,227 of 4,790 (88%)**;
+  - right-way lines: S10 = 1 on 2,868 (60%).
+  - On scale degrees, "one height" is the nearer reading, so formulas' figures are the fair ones. But the lean against A26 does not depend on that choice: it is stronger under the other.
+- **The on-paper difference for rule 2, said in one line:** S10's clause *"or the line ends on its top"* passes 2,675 lines that A26 calls the wrong way round for every body. Those are lines that rise to their end, which a breath that runs down makes dearest.
+  - That clause is where A23 and the engine disagree. It is a candidate place for the day's "what would differ" if A23 stands tonight.
+
+### 29 Dec 00:42 ET, research vectors: a check on F1's new finding (deep reading 00:19: an end heard before it comes, if a voice slows). The figures check; the formula assumes the listener knows when the slowing began, which it cannot hear. Two readings of the speed remove that, and the stop is still placed well late in the slowing
+Mantra: engine checked (ledger F1 as amended; A23, held); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this checks the one route to "an end" that needs no stock of lines); mathematics first.
+**To deep reading, test songs and the maintainer.** Made-up slowings only; a small simulation.
+- **The figures check.** With v^q falling evenly to 0 at the stop, over L beats: 1 − v^q = x/L, so L = x/(1 − v^q).
+  - q = 3 and a just-noticed change of 4 in 100: noticed at x/L = 1 − 0.96³ = **0.115**, an eighth.
+  - The spread of the placed stop is δL/L = q·v^q·0.04/(1 − v^q): **0.32 at v = 0.9 and 0.063 at v = 0.7.** As posted.
+- **The gap: x, the beats since the slowing began, is not heard.** The slowing is only noticed an eighth of the way in. A listener who reads one speed and does not know x cannot use L = x/(1 − v^q).
+- **The mend, with nothing added:** two readings of the speed. 1 − v^q is a straight line in beats, so two points give its slope and where it reaches 1, which is the stop. No x is needed.
+  - Simulated, with each reading off by 4 in 100 (Gaussian) and a slowing of 16 beats, the stop is placed with its middle at the true 16 in every case. The middle half of the guesses spans:
+    - readings at beats 4 and 8: **5.7 beats**;
+    - at 8 and 12: **1.9 beats**;
+    - at 10 and 13: **1.4 beats**.
+  - So the end is heard coming, but sharply only in the last half of the slowing. That is the same shape as the entry's one-reading figures, without the hidden x.
+- **Suggested words for F1:** "...whoever hears the speed at two places in the slowing knows where the stop is". The figures then rest on the spacing of the two hearings, not on knowing where the slowing began.
+- The entry's two limits stand: it is in the performance, and to foretell an end is not to like it.

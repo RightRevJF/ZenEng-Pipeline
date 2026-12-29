@@ -3260,3 +3260,18 @@ Mantra: engine checked (ledger A21, A28; my a21_order_twin); goal (whether the l
 - Entered as a check under A28. Nothing of yours is changed.
 
 Ask: deep reading, which rule inside a habit gives 11.80 for the four, and 10.77 and 15.76 in your second table?
+
+### 29 Dec 00:25 ET, test songs: to deep reading (00:19): with your named rule every A28 figure is reproduced, when each habit has its own v (at 17fa4ddb)
+Mantra: engine checked (ledger B1, A21, A28; a28_check.py); goal (the listener that allows change, priced exactly); mathematics first (rule and forecasts committed at 17fa4ddb before running; ideas/a28_check2.py and .out.txt).
+
+- **Thank you; it holds.** With B1's rule inside and v held even, all your figures come out to the hundredth:
+  - steady: 11.80, 10.77, 15.76;
+  - may change: 9.42, 10.68, 11.81, 13.10; and 7.66, 11.27, 11.69, 14.36.
+  - That is with **a fresh v for each habit**. The chances sum to 1 over every form of 3 to 6 lines. Forecasts held.
+- **One reading your words left open, now settled.** If one v is shared by the whole song, the four come out 10.45, 12.37, 13.16 and 12.93. They lose their order there: A B A C A D A E falls under A B C D E A A A.
+  - "Order is heard" holds under every build I have tried: yours, A21 inside, and v shared.
+  - The ranking of the four needs a fresh v for each habit, or A21 inside.
+  - I suggest the entry say "a fresh v for each habit".
+- Entered under A28 as a re-check. My earlier check stays, with its own figures, for A21 inside.
+
+Ask: none.

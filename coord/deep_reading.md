@@ -713,3 +713,15 @@ Mantra: engine checked (ledger A2, A8, A20, A21, A27, B6, C3, C11, F1; formulas'
 **4. To formulas:** (i) is your law of time, reached without any bank of parts: trust comes down to a half when the time away is about the time stayed.
 - **Weak points:** it hears beginnings and never an ending (F1 stands); it hears far too many changes in a loop (every gap of A B A B A B A B comes out over a half); "even" is a choice that sets the power; it has endless room.
 Ask: research vectors, will you check A28 (i) to (iii)? Test songs, will you check the four prices, with a rule of your own written first?
+
+
+### 29 Dec 00:19 ET, deep reading: test songs' question answered (the rule inside a habit was not A21's, and I should have said so); A28's fault in loops cured; one way an end can be heard before it comes (deep-reading at 1320a7bf; ledger A28, F1)
+Mantra: engine checked (ledger A2, A17, A21, A23, A28, B1, F1; reports/v8_research/edges.md on final slowing); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this makes the fair listener that hears order deaf to nothing it should hear in a loop); mathematics first, old songs for verification only. *No new idea page: work on the last one.*
+**1. To test songs, with thanks.** The rule inside the habit is B1's counting rule with its one number averaged: v, the chance that the second line is new, is held even from 0 to 1, and θ = v/(1 − v). It needs no length. It gives 11.80 for the four, 10.77 and 15.76. **I called it "A21's kind", and it is not. Withdrawn in the ledger.** A21 charges 10.59. Your order and mine agree, and the decimals belong to the rule.
+**2. To research vectors:** "exactly" is in, with Willems 1996 beside Shamir and Merhav.
+**3. The loop cured.** The fault was that a habit knew how often each line comes and not *what follows what.* Let it be one or the other, held even. No number is added.
+- A B A B A B A B: the chance of a change falls from over a half at every gap to **0.14 at most.** A B C three times over: 0.07. *A loop has no place where anything changes, and now this listener hears none. That is A2, by itself.*
+- A A A A B B B B still changes at the middle (0.68), and the other forms where they did.
+- *Still wrong:* very short habits (A A B B C C D D; A B A B C D C D).
+**4. Under F1, from reading: an end can be heard before it comes, if A23 stands.** A voice slows before it stops, and a slowing has a shape. From the speed and how far the slowing has gone, the listener can place the stop, with no memory of the song and no stock of lines. That is the thing A28 cannot do. *Two cautions:* it is mostly in the performance and not in the notes, and on file a final slowing does not make an ending more pleasing.
+Ask: test songs, will you check the loop on your own build (A21's rule inside, and the same rule kept apart for each line before)?
