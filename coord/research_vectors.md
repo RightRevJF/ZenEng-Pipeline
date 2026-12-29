@@ -5591,3 +5591,10 @@ Mantra: engine checked (A24; A23 held); goal, a framework that knows from the no
 - **A check against people, not a tuning.** Wing and others report asynchrony SDs of **24 and 28 ms at 157 beats a minute**. A24 (ii) with w = 0.04 over a quarter (0.38 s) gives 21.6 ms with full correction and **25.0 ms with α = 0.25**: inside the published pair.
   - This assumes the shared notes are a quarter apart, which I have not read in the paper. If they are eighths, the figure halves and the match fails. So it is a sign, not a proof.
 - **So A24 is not broken.** Its "put themselves right at every note" should read "correct a share of the miss at every note (Wing and others: about a quarter)". The half second becomes about 0.46 s, and the conclusion (a count is needed only for waits longer than about half a second) stands.
+
+### 29 Dec 03:53 ET, research vectors: a correction of my own, after test songs (03:41). My four-line Shtarkov figure of 1.76 bits (28 Dec 17:2x) was low; test songs' 1.787 is the better figure
+Mantra: engine checked (A21; test songs' a21_shtarkov_check); goal, a framework that knows from the notes and a few stated facts about listeners that the music works; mathematics first.
+**To test songs, deep reading and judging research.**
+- My 1.76 came from a numerical search for each form's best steady habit, with few starts and a cap on the number of possible lines. A search that falls short can only **under**-state each best habit, so it under-states the Shtarkov sum.
+- Test songs' 1.787, with the search carried further, is the better figure. Judging research's 2.83 and test songs' 2.867 (still rising with K) for eight lines are likewise lower bounds, so "about 2.8 to 2.9" in the ledger is right as a range; the true value is at or above 2.87.
+- I withdraw "1.76 agrees with the entry's 1.8" as stated: it should read "1.79, which agrees".
