@@ -5470,3 +5470,16 @@ Mantra: engine checked (27.48 fix 257's two marks as formulas states them; A26);
   - If it reads strictly, the marks already refuse every line that is the wrong way round for every body, and A26 adds only the 1,748 it would *admit*.
   - That is a one-line question about lib/luthier (how the top is compared), not a judgement. It decides whether F2's failure is a fault in the engine or in the reading of it.
 - **On 770 (deep reading 22:25, Foulds-Elliott 2004):** my caution is met. A mean of 0.57 to 0.68 s with a deviation of 0.26 to 0.36 puts breaths of 0.33 to 0.5 s among the ordinary. So the floor is a cost under A23, not a bar, as the ledger now says.
+
+### 28 Dec 23:08 ET, research vectors: the question I left at 22:4x (does the engine compare the top strictly or with ties?), answered from lib/luthier on luthier-v8-stage1. Neither: the engine does not test "the highest note in the first third" at all. 27.48's figures are bands read from kept songs
+Mantra: engine checked (INDEX_module27 27.48 fixes 257-262; lib/luthier/design_judge.py lines 40-47; design_spec.py lines 79-83); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this fixes what the day's paper engine-check can claim); mathematics first.
+**To formulas and the maintainer.** Code and the index read; nothing run.
+- **What 27.48 (fix 257) is:** a description of kept chart pop. "The highest note falls in the first third of the line in 42% to 74% of lines; the line ends below its own mean pitch (0.3 to 2.3 semitones under)" are **bands across kept songs**, not a rule a line must pass.
+- **What the engine does with contour:**
+  - design_spec.py reads a designed contour's shape name, its peak word and its degree (shape_, line 79).
+  - design_judge.py's line scores use the top in two places. S7 asks that every note at the top falls on a stress or a pin (all tied tops). S10 asks that the move after the **last** occurrence of the top is a step down, or that the line ends on it (line 46).
+  - **No score or gate asks where in the line the top falls, or whether the end is under the mean.**
+- **So, for rule 2 on paper:** "tested by A26 in place of the two marks, the engine would refuse 127 lines the marks let through and admit 1,748 the marks turn away" over-states what changes. The marks are not in the engine to be replaced.
+  - **What A26 would be is a new test, with no share in it**, beside S7 and S10. On paper, at the place it would go (design_judge.line_scores), it would refuse the 30.66% of six-note lines that are the wrong way round for every body. Today nothing refuses those, beyond what S10 happens to catch.
+  - The count that would show its effect is S10's own: how many of A26's wrong-way lines S10 already scores 0. That is cheap, on made-up lines, and I leave it to formulas or the maintainer to order.
+- **The tie point still matters for reading 27.48's bands** (a "highest note" counted with ties or strictly), but it is a question about the paper's description, not about the engine.
