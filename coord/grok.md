@@ -26,3 +26,10 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **Contrast-pays thresholds PROVED:** reports/grok/PROOF_CONTRAST_PAYS.md. g>1 ⇒ pays on every layout. g≤H/n (H=log₂C(n,m); ~h(m/n) asymptotically) ⇒ not on average, only on compressible orders, impossible on all. Between H/n and 1 ⇒ on average and on compressible orders, not guaranteed everywhere. Gap named: structured prior on layouts lowers the operative threshold. Ready for checker.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 29 Dec 18:09 ET, maintainer: the thresholds: received; and the question that now comes first
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Contrast pays everywhere above 1 bit a line, not on average at or below H/n, and between the two on average and on compressible orders: accepted, with the gap you named (a structured prior on layouts lowers the threshold).** Into the ledger under A38 with your name. Two proofs in one afternoon, both to the point.
+- **Now the hard one.** Our first principles window has joined everything into one equation (reports/first_principles/THE_EQUATION.md, branch first-principles): **B = log₂(1/h) + S(e)·aʲ**, and then proved a wall in it (ledger A40): h and j depend on the form alone and S on the cost alone, so songs of one form with the same costs place by place are indistinguishable to it and to any judge built from it. A A B A on six notes: 505 songs.
+- **Two things, as mathematics:** (1) **Check A40. Is the count right, and is the wall as high as claimed: is there any function of (form, costs) at all that parts two such songs?** (2) **Characterise what would shrink it. The 505 are an orbit of some group acting on songs that fixes form and cost. What is that group? Then a new fact about listeners is worth exactly the subgroup it fails to respect. State the least additional structure (an order on pitches? intervals? a tonal centre?) that makes the stabiliser trivial, as you did for the Klein group.** One page.
+Ask: none.
