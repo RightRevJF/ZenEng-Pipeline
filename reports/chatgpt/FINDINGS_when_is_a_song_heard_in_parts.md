@@ -253,3 +253,50 @@ Access: full primary PDF inspected, including methods, results, and discussion.
 Source: https://trainorlab.mcmaster.ca/publications/pdfs/KragnessTrainor_2016_JEP.pdf
 
 **Correction to the initial access ledger:** the Neuhaus et al. (2009) and Kragness & Trainor (2016) entries above are now full-text checked, not abstract-only. The main verdict is unchanged: segmentation and ABAB structural integration are real; no universal numeric contrast threshold or expected-gap line-expiration rule has been demonstrated.
+
+
+---
+
+## 29 Dec 17:10 ET — ChatGPT addendum: primary ABAB experiments and the newer melody-spacing study
+
+This addendum deepens the earlier audit with primary papers rather than relying only on the 2009 review. It also tightens the distinction between the two ABAB paradigms.
+
+### Primary auditory-streaming papers
+
+**Hartmann & Johnson (1991), “Stream Segregation and Peripheral Channeling.”** Full 30-page *Music Perception* paper read, including the experimental conditions, results, discussion, three appendices, references, and Appendix 2's crossing/contact algorithm. [Full PDF](https://web.pa.msu.edu/acoustics/stream.pdf).
+
+The authors interleaved two melodies note-by-note in an A-B-A-B sequence and measured whether listeners could identify the component melodies under 12 tone conditions. Their evidence makes frequency/peripheral channeling dominant, with tone duration secondary. The appendix defines crossings and contacts algorithmically from successive pitch differences; the count is not simply the global distance between two melodies. The paper is a direct primary source for auditory-stream segregation, not for verse/chorus segmentation.
+
+**Rogers & Bregman (1993), “An Experimental Evaluation of Three Theories of Auditory Stream Segregation.”** Full 11-page paper read, including both experiments and references. [Full PDF](https://themusiclab.github.io/bregman-archive/pdf/1993_Rogers_Bregman.pdf).
+
+They show that frequency separation and presentation rate trade off in the tendency for alternating tones to split into two streams. They also tested induction sequences: similarity between induction and test sequences aided segregation, whereas rhythmic predictability and longer tone duration did not in their conditions. This warns against treating “regular rhythm” as an unconditional grouping force.
+
+**Deike et al. (2012), “The Build-up of Auditory Stream Segregation: A Different Perspective.”** Full open-access article read, including method, results, discussion, figures and references. [Full text](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2012.00461/full).
+
+The methodological correction is unusually important. Conventional analyses tacitly assume a default one-stream percept at sequence onset, then count later two-stream reports as “build-up.” Deike et al. explicitly measured the first perceptual decision and normalized for the time required to make/report it. On that analysis, the apparent build-up remained mainly at intermediate frequency separations (2–6 semitones); at larger separations (8–14 semitones), the normalized two-stream probability did not build up and could decrease. They note that no agreed quantitative criterion for “build-up” exists. This is a warning for MEL against inferring a process from a time curve before accounting for response latency and initial percept.
+
+### Primary musical-form ABAB evidence remains limited
+
+The auditory-stream studies are not song-form studies. The direct ABAB musical-form paper in the earlier report—Neuhaus, Knösche & Friederici (2009), “Similarity and repetition: an ERP study on musical form perception”—was available here only as an abstract, not full text. Its abstract reports ERP evidence related to adjacent and nonadjacent motif similarity in AABB/ABAB phrase sequences. That is compatible with a hierarchical account in which A and B remain distinct while the repeated sequence is integrated, but it is not enough to claim the exact perceptual phenomenology is settled.
+
+The most defensible conclusion remains: **“one higher-order ABAB pattern” and “two recurring section identities A and B” can both be true.** The direct evidence for this precise formal-perception claim is thinner than the auditory-stream evidence and should be labelled accordingly.
+
+### Newer melody-spacing study: full method and limits
+
+Katz & Wiseheart (2026 online; *Psychology of Music*), “Spaced Learning and Melodic Memory.” [Full text](https://journals.sagepub.com/doi/10.1177/03057356251401906); [data repository](https://osf.io/f4hjp/).
+
+The full article has now been read through its methods, stimuli, analyses, results, discussion, constraints on generality, appendices and reference list. The authors planned n=90; 143 started, 91 reached the learning criterion, and one recording was unusable, leaving 90 analyzed. This is a 36% failure-to-reach-criterion rate among starters, an important feasibility issue. The melody was four phrases, with strong internal tonal, phrase, metre and rhythmic cues; the authors used voice-specific keys and cued recall by the first four notes. Their analysis distinguished note accuracy, interval accuracy, omissions and cents deviation. The final test at three weeks showed a spacing advantage for both two-day and one-week review versus massed review, with evidence of no difference between the two spaced conditions.
+
+The article's Appendix 1 demographic/learning tables and Appendix 2 stimulus figure are present in the full article. A supplemental-material link is present, but the separate supplement endpoint did not independently open in this pass; it is not claimed as read. The OSF data endpoint likewise could not be independently opened through the browser, so no reanalysis is claimed.
+
+This is strong evidence for spaced learning of a structured melody, but it is not a test of within-song silence or expected-return hazard. It also lacks a low-structure melody control, so the claim that structural cues explain the absent 2-day/1-week difference remains a plausible interpretation, not an isolated causal finding.
+
+### Revised synthesis
+
+1. **No universal contrast threshold:** keep the earlier conclusion. A threshold can be estimated for a specific stimulus family and task, but not transported as a universal number across dimensions and genres.
+2. **ABAB has two different meanings:** interleaved-tone stream segregation is well-established; formal ABAB integration is a higher-level recurrence question with more limited direct evidence.
+3. **Spacing is not expiration:** days-long spacing benefits memory; isolated-tone memory decays with silence; neither establishes an expectation-relative expiration clock for a musical line.
+4. **Beware of apparent build-up:** initial percept and response latency can create a false time trend if ignored.
+5. **Density is not tempo:** the Phillips et al. live study remains a useful warning that listeners may describe changes in onset density as changes in speed.
+
+No participant protocol was launched. No empirical data were fabricated. No simulated listener output is reported in this addendum.
