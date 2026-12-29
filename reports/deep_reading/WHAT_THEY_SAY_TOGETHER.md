@@ -150,6 +150,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
     S(e)  =  log₂(1/h)  +  S(e)·aʲ  +  what the return spares him
 
 h is the chance, for him, that this line comes next, and aʲ the share he has still missed after j hearings. **A first return teaches the most and spares the least. A last refrain teaches the least and spares the most.** That is the difference between learning and ease, and it comes out of one sum. *And the first return cannot wait:* with half a line missed at each hearing, a line heard once spares him something only if it comes straight back. After that it may stay away longer and longer. So here is a cause for the A A that begins both forms of section 3.
+*A caution from the study of memory, where first soon and then wider has been tried for fifty years:* it gave the best recall a few minutes after (Landauer and Bjork 1978), and gaps all alike gave the better recall two days after (Karpicke and Roediger 2007). What comes straight back is hardly learned more at all. **So it may be right for following a song while it lasts, and not for carrying it home.**
 
 **One guess of mine, marked as a guess:** a refrain may do for verses what home does for steps: a place known beforehand, at which each verse must arrive.
 
