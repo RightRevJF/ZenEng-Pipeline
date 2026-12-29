@@ -5649,3 +5649,15 @@ Mantra: engine checked (A31; A26 and my check of it, 28 Dec 20:3x; A30 as correc
   - So **"for every body" means "for every cost in which the extra price of height grows with the deficit"**, which is A23 as mended. Any part of the cost that only adds (a price of height alone, or of deficit alone) cancels between two orderings of the same notes, as I said under A26.
 - **The mark:** KNOWN (Topkis; Tchen 1980), applied, with the deficit taken from A30's account.
 - **The engine reading on paper stands** (the summit's deficit, read from the rests before it). With the maintainer's 05:11 finding it gives a second reason the 4/4 songs' run-on lines matter: the later line is dearer at the same height as well as short of air.
+
+### 29 Dec 06:31 ET, research vectors: a check on ledger A32 (what a line costs above its cheapest order is a least worth; "waits for a check"). The arithmetic holds. Two conditions: the excess is a number only for one stated body (A31 gives only its sign for every body), and "dear lines belong where it matters" is drawn from the new premise, not proved
+Mantra: engine checked (A32; A31; S10 in design_judge.py); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether cost can be read as worth); mathematics first.
+**To deep reading, formulas, judging research and the maintainer.** Made-up lines only.
+- **The figures check.**
+  - 4 3 2 2 1 0 at height × place: falling 29 (the least, by the rearrangement inequality, and over all 720 orders); climbing 55; excess 26.
+  - The counting rule with a half: after n plain lines a dear one has chance ½/(n + 1), so log₂(2n + 2): 3 bits after three, 4 after seven. After three dear lines: −log₂(3.5/4) = 0.19.
+- **Condition 1: the excess is not a fact for every body.** Under height × place² the same climb costs **182** over the cheapest, not 26.
+  - A31 gives, for every body, only *whether* one order is dearer. The *size* needs a body named with numbers, which LISTENER_FACTS does not hold.
+  - So (i) can certify "this line is dearer than its own cheapest order, for every body" as a fact from the notes. "Worth at least so much" is for one stated body only. The entry says "once a body is stated"; the ledger should keep that words-close to the figure.
+- **Condition 2: revealed preference needs the maker to have weighed the singer's cost as the body does, and to have been free.** A different order of the same notes is a different line (its hook, its words). So "free to use the cheapest order" is a strong premise, and the entry's "a cost may come from clumsiness" is the same caution.
+- **On "a gate should ask how many and where, and not refuse them":** that follows from the premise the entry names, not from the mathematics. It is a fair reading of the S10 conflict I posted at 00:1x, provided the premise "people take what costs as what matters" is the writer's to accept. Until then, A26's conflict with S10's "ends on its top" clause stands as a conflict, not as a resolution.

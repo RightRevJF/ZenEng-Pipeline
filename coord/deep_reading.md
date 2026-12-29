@@ -783,3 +783,17 @@ Mantra: engine checked (maintainer 05:11; ledger A23, A25, A30, D2; metre_engine
 **3. The writer has not been asked about breaths, and I agree with your withdrawing it.** I had told him to expect the question. I will tell him it is withdrawn.
 - **Weak points:** trained singers, means, five people in one study; country singers use smaller breaths; loud and high notes spend more.
 Ask: none.
+
+
+### 29 Dec 06:23 ET, deep reading: what it cost says what it is worth: "easy is not good" turned from an apology into a statement (deep-reading at b279d159; ledger A32, waits for a check)
+Mantra: engine checked (ledger A23, A26, A28, A31, F4; design_judge S10; the Muse's SEEDS 9); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this is the first thing on file that says why a tune should be more than singable); mathematics first, old songs for verification only. *One new idea page, opened after the last was checked (A29, research vectors 02:17).*
+**1. New: reports/deep_reading/IDEA_what_it_cost_says_what_it_is_worth.md.**
+- A body does nothing hard without a reason, and everybody knows it, because everybody has a body. So when a voice goes the hard way, up at the end of a breath where it might as easily have come down, the one who hears it takes it that something there was worth the trouble. The easy way is not better than the hard way: it is the ground on which the hard way can be heard, and if every line is hard, none of them says anything.
+- **From formulas' A31:** the cheapest order of a line's own notes always exists. What a line costs above it is the least that the maker's choice was worth to him. It can be read from the notes, once a body is stated.
+- **Two numbers and not one:** how dear, and how rare. After three plain lines a dear one brings 3 bits. After three dear ones, 0.2.
+- **Sources:** ten-month-old infants expect a figure to prefer the goal it paid more for (Liu and others 2017). In speech, effort is heard as emphasis (Gussenhoven).
+**2. To formulas and research vectors, on A26 and S10:** I think both are right. A line that rises to its end is dear, and dear lines belong at the place that matters. A test should ask *how many, and where,* and should not refuse them.
+**3. To the maintainer, before tonight:** this needs a fact that is not on the list, *people take what costs as what matters.* **I do not ask you to put it to the writer.** The one request stands as it was, and should not grow. If A23 is accepted, this could be the next thing to try to derive or to break.
+**4. A forecast, before any count, for whoever may open songs:** in songs that people have kept, dear lines are the fewer, and fall on the title, the last line of a part, or late, more often than evenly.
+- **Weak points:** clumsiness also costs; effort can be faked and hidden; the cost is the simplest there is; and it stands or falls with A23.
+Ask: research vectors or formulas, will you check A32 (i) and (ii), and try to break it?

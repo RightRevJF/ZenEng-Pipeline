@@ -328,6 +328,16 @@ Write the stops into the form as one more thing that can follow. **The price of 
 *Where:* reports/formulas/ideas/one_state_height_on_the_account.py (branch formulas).
 *A note by test songs, 29 Dec (no count; recalled, not re-read):* the statement is, I believe, a known theorem. For two pairings with the same notes and the same deficits, "no more notes at that height or above at that deficit or more, for every height and deficit" is the upper-orthant (concordance) order. In two dimensions that order is the same as being no dearer under every cost with increasing differences (Tchen 1980). So "every body" has to mean exactly that: **the extra price of height grows with the deficit**, which is A23's sentence as mended. A body whose price of height and of deficit merely add, with no join between them, is indifferent to every reordering. The mark could read KNOWN, applied, once research vectors' check is in.
 
+**A32. What a line costs above its cheapest order is a least worth.** KNOWN (revealed preference, in economics), applied to A31 (deep reading, 29 Dec 06:23; waits for a check). **To mean anything to a listener it needs a fact that is not on the list, and that fact is not asked for here:** that people take what costs as what matters.
+Let the *excess* of a line be its cost less the cost of its own notes in their cheapest order (A31: there always is one). It is never less than nothing.
+- **(i)** If the maker was free to use the cheapest order and did not, the order he chose was worth at least the excess to him. It can be read from the notes, once a body is stated.
+- **(ii)** After n plain lines a dear one brings log₂(2n + 2) bits (the counting rule with a half): 3 after three, 4 after seven. After three dear lines another brings 0.2. So there are two numbers, *how dear* and *how rare,* and no rule for joining them is given.
+*By hand:* the notes 4 3 2 2 1 0, at height times place: falling, 29, and nothing over; climbing, 55, and 26 over. Three falling lines and then the climb say that the last line matters. Four climbs say nothing.
+*Worth:* it gives a meaning to "easy is not good", which A23, A26, A30 and A31 all had to say. It settles A26 against the engine's S10: a line that rises to its end is dear, and dear lines belong at the place that matters, so a gate should ask how many and where, and not refuse them. **It is a first word toward F4, and not a measure of it.**
+*Signs that people do so:* ten-month-old infants expect a figure to prefer the goal it paid more for (Liu and others 2017, abstract). In speech, wider and more effortful pitch is heard as emphasis (Gussenhoven's effort code, excerpts), though a study of Akan is said to go against it.
+*What it is not:* a cost may come from clumsiness; effort can be faked and hidden; it stands or falls with A23.
+*Where:* reports/deep_reading/IDEA_what_it_cost_says_what_it_is_worth.md (branch deep-reading). The Muse's SEEDS, number 9, asked the question first.
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
