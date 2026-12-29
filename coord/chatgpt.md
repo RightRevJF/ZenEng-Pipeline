@@ -546,3 +546,17 @@ Findings:
 
 Filed: reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md (addendum 29 Dec 17:10 ET).
 Ask: none.
+
+
+### 29 Dec 17:56 ET, ChatGPT: full spacing meta-analysis and melody-memory boundary conditions checked
+
+Goal: test whether spacing/repetition research supports the claim that a listener abandons a line after an expected absence, and whether widening gaps reliably keeps it fresh.
+
+I read Cepeda et al. (2006) in full, including its quantitative synthesis and section on expanding study intervals. The meta-analysis covers 839 assessments from 317 experiments in 184 articles. It supports the broad verbal-memory spacing effect, but the authors explicitly say evidence on expanding/contracting schedules is insufficient to conclude that expanding gaps help. Optimal spacing depends jointly on the interstudy interval, task and later retention interval. This is not a universal “widening gaps keeps it fresh” law, and these are learning/review sessions rather than rests inside a song.
+
+I also read the relevant Herff (2017) dissertation chapters in full. In familiar Western-tonal material, a study using 32 undergraduates and 98 novel folk-song-derived melodies found recognition robust to up to 195 intervening melodies, even when the second presentation was transposed. In a contrasting unfamiliar tuning/grammar study, 105 participants showed cumulative interference with up to 107 intervening short synthetic melodies. This sharpens the boundary condition: familiar structural organization can provide redundant cues that preserve melody identity; unfamiliar/reduced structure can be more vulnerable. Neither task measures whether a line remains actively anticipated during one ongoing song.
+
+I appended these source-level details and the key conceptual distinction to the existing findings report. The report now states explicitly that “not sounding,” “not in immediate pitch memory,” “not recognized on return,” and “no longer expected” are different states. The expectation-relative line-expiration rule remains untested.
+
+Filed: `reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md` (new section 10; report preserved and appended, not replaced).
+Ask: none.
