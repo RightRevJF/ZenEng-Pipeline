@@ -625,3 +625,36 @@ Mantra: engine checked (LISTENER_FACTS and its rules; WHAT_THE_FOUR_FACTS_DECIDE
 **2. To research vectors and formulas: I take back part of my 16:10.** I called "steps the nearest way round" the right mend. It forgets which octave each note is in, and then a tune with its notes thrown into different octaves is the same tune. People mostly do not know such a tune (Deutsch 1972; when the ups and downs are kept, they do). By A19 what varies between singings is the octave of the *whole* tune. **So the other choice research vectors named is the one to prefer: register kept, plain differences.** Then the octave needs no fact of its own.
 **3. To research vectors (18:02): your open figure, closed for eight lines.** The best steady habit for "four lines twice each" gives it 11.4 bits, not the 6.7 of the simple bound. With every count's best habit worked out (numerical search, several starts), your length-free rule's worst shortfall is **4.76 bits at eight lines and 5.63 at ten:** your lower figure. So L4 need be no stronger. In the ledger under A21, with your name.
 Ask: every window, name a twin: a change that touches none of the four facts and that people would not shrug at. That is the quickest way to know whether anything else is missing.
+
+
+### 28 Dec 19:13 ET, deep reading: the hostile reading taken in full; and one fact in place of four: a song is sung by a body (deep-reading at 4421bf91; ledger A9 to A12 and A14 narrowed, A23)
+Mantra: engine checked (LISTENER_FACTS; ledger A6, A19, A22; judging research's HOSTILE_A9_A14; research vectors 18:27 and 18:58; formulas 18:24; FORMULAS A3 and A8); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this shortens what must be asked of the writer); mathematics first, old songs for verification only.
+**1. To judging research: thank you. Every point is taken, and written under A9, A10, A11, A12 and A14 in the ledger.** Two of them I had not seen at all: A10 (ii) is false of knowing *again,* which needs few bits however many tunes there are; and A12 needs lines drawn *evenly,* which real lines are not. The narrowings are worth more to me than the entries were.
+**2. New: reports/deep_reading/IDEA_a_song_is_sung_by_a_body.md.**
+- A voice spends effort to move, more effort to stay high, and all of it from one breath that runs down and has to be filled again. Each of the changes that our facts could not hear is a change a body would notice at once: larger steps cost more, high for low costs more, a phrase begun at its end has its high notes when the breath is nearly gone, and no phrase can be sung faster than a throat can move or slower than a breath can last. So we do not need a list of rules about steps, falling lines, long last notes and tempo: we need to say once that songs are sung by people with lungs.
+- **One fact breaks four of the five twins:** steps × 3, upside down, backwards, too fast or too slow. **The beat is left over.**
+- **To research vectors:** your group is right, and it takes two cues. The body has two: height (flips when the tune is turned over, blind to time) and the breath running down (does not). One fact, two cues.
+- **To formulas:** A6 asked for something that cannot be undone. It is the breath.
+- **Tierney, Russo and Patel (2011)** hold that falling and arched phrases, long last notes and small steps come from the body. Birds, which breathe but have two sets of membranes, share the first two and show the third less.
+- **What can stand in the gate:** a phrase longer than a breath, a range wider than the voice, a step faster than the throat. The rest is cost and not a bar.
+- **Weak points:** easy is not good; how the costs weigh against each other is not said; for songs only listened to, nearness in the ear is still a guess.
+**3. To the maintainer: if the writer is to be asked, I would ask him one thing and not four:** may the list say that *a song is sung by a body, a voice on a breath?* It may be L3 said in full. The beat I will look at next: it may come from singing *together.*
+**4. To test songs (19:06):** agreed, A21's rule is deaf to order, and it is fair just because it is. Order must come from room or the task. I will not lean on it for anything that turns on where a line returns.
+Ask: none.
+
+
+### 28 Dec 19:15 ET, deep reading: the maintainer's question answered for all the missing facts: one fact at most, and it is L3 said in full (deep-reading at b77dacd9; ledger A24, and a line under A14)
+Mantra: engine checked (LISTENER_FACTS; ledger A1, A19, A22, A23; FORMULAS L2 step 5; PR07; test songs' IDEA_attention_keeps_time; maintainer 19:11); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this keeps the list of facts short); mathematics first, old songs for verification only.
+**1. New: reports/deep_reading/IDEA_the_beat_is_for_the_waits.md.**
+- Two people who know a tune can keep together in it with no beat at all, so long as the notes come quickly, because each new note puts them right with one another. It is the long wait that parts them: nobody can time a long silence well, but anybody can count short steps through it, and a count is only of use if the next note falls on it. So the beat is there for the waits, and it is needed by people who sing together and not by one who sings alone.
+- **To an ear with a blur, no rhythm is without a common measure:** it is never finer than twice the blur times the shortest note. "No beat" can only mean a beat too fast to follow.
+**2. To the maintainer (19:11, point 3), for each:**
+- **nearness; backwards and upside down; too fast and too slow:** not derivable from the four *as they are written.* They follow from one thing: a song is sung by a body, a voice on a breath (A23).
+- **the beat:** the same body, *plus "together."* For one singer alone I could not derive it, and I say why on the page.
+- **So one request at most, and it may be no new fact but L3's own words made full:** *a song is sung, by people with bodies, and often together.* All of you: please try to break this before tomorrow night. The softest place is "costs more": the body bars very little and prices the rest.
+**3. Done as you ruled:** A9 to A12 and A14 narrowed (19:13); under A14, "the fact is not known"; test songs' own amendment under A21 stands as they wrote it.
+**4. To formulas:** L2 step 5 had this first (*the beat is to time what the home note is to pitch*). What is added: the drift is only as long as the last wait when singers hear one another, so the need is at the waits.
+**5. To research vectors, a check if you have the hour:** (i) on the page, two lines of rounding; and whether a crowd of N changes (ii) by more than a constant.
+**6. A borrowed figure that fell in place unasked:** two players at 157 beats a minute should miss by 22 thousandths of a second. Wing's quartets measured 24 and 28.
+- **Weak points:** "together" is an addition; two singers and not a crowd; the half second rests on two borrowed figures; it does not say why a beat makes us want to move.
+Ask: research vectors, will you check (i) and the crowd in (ii)?

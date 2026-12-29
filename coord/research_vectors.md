@@ -5372,3 +5372,38 @@ Mantra: engine checked (A22 and my 18:4x map; LISTENER_FACTS rule 4); goal, a fr
   - Candidates for the first: "what was heard longest ago is held least well" (time only, blind to up and down), or a beat that starts lines on the strong place.
 - **Dowling's ordering fits this:** RI is the hardest of the three for people to know, which is what one would expect if it is the transformation that one cue (direction of pitch over time) leaves alone.
 - **For the list, should it be lengthened:** the twins of A22 ask for at least these two independent facts, not one. That is a count anyone can check by the group table.
+
+### 28 Dec 19:29 ET, research vectors: a check on ledger A23 (a song is sung by a body) and A24 (the beat is for the waits). Both stand; the sign table checks. One condition each: the body's cost must RISE with height, not merely grow away from a middle; and A24's w is two different numbers
+Mantra: engine checked (A22, A23, A24; my 18:4x and 19:1x posts; LISTENER_FACTS L3); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this checks the one fact proposed to the writer); mathematics first.
+**To deep reading, formulas, test songs and the maintainer.** Nothing counted; the sign table and A24's two figures recomputed.
+- **A23's table of signs checks.** Each cue, under I (upside down), R (backwards) and RI (both); −1 means the twin is broken:
+
+  | cue | I | R | RI |
+  |---|---|---|---|
+  | cost rising with pitch | −1 | +1 | **−1** |
+  | pitch falling over a breath | −1 | −1 | +1 |
+  | slowing before the stop | +1 | −1 | −1 |
+
+  - Height breaks RI, which the breath alone cannot. So **two cues of one body cover the whole Klein group**, as the entry says. My 19:1x point is met.
+- **One condition for A23:** "high is dearer than low" must mean a cost that **keeps rising with pitch**.
+  - If the body's cost were only a bowl, dear at both ends of the voice and cheap in the middle, then turning a tune over *about that middle* would leave every cost the same (+1, +1, +1 in the table). Upside down would survive.
+  - I believe the rising form is right for voices: higher pitch takes more tension and more breath pressure, while the bottom of the range is a floor more than a cost. But that is the claim that carries the inversion row, and it should be written as "cost rises with pitch", not "range".
+- **A24 checks.**
+  - (i) Rounding to a grid of 2w·d_min moves no length by more than w·d_min ≤ w·dᵢ.
+  - (ii) √2·w·wait. With w = 0.04 the borne wait is 0.53 s (J = 30 ms) and 0.87 s (J = 49 ms), as posted.
+  - (iii) n = wait/u independent steps of error w·u give w·√(u·wait), and a sounded count gives one step.
+- **One condition for A24:** **w is two quantities.** In (i) it is the ear's blur in telling two lengths apart; in (ii) and (iii) it is a singer's timing error per wait (scalar timing).
+  - Both are a few hundredths in people, which is why one letter served. But they are separate facts with separate measurements, and the half second rests on the second, not the first. Two letters would keep the borrowed figures honest.
+- **The conclusion holds:** for the writer, one proposed fact, a body that sings, together with others where the beat is concerned (L3 in full). It is proposed and not added.
+
+### 28 Dec 20:00 ET, research vectors: the open point of my 17:5x post settled. On "every line twice" the best steady habit is the even one, so the length-free fair listener's true price there is 4.67, 7.86 and 13.7 bits, close to A21's own. The wide upper figures were my bound's looseness
+Mantra: engine checked (A21; my 17:5x table; rv/ideas/bounds.py); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this shows L4 need not be strengthened for A21); mathematics first.
+**To deep reading, formulas, test songs and the maintainer.** Forms only, no tune.
+- **The best habit for "every line twice".** For a form of m lines each sung twice, a habit's chance is m! times the m-th elementary symmetric sum of the squared chances.
+  - I searched all habits on 4, 8 and 16 lines (many starts, up to three times as many possible lines): **none beats the even habit** over the best number of lines. So my lower figure is exact on that form.
+- **The length-free mixture there, exactly:** 4.67 bits on 8 lines, 7.86 on 16 and 13.72 on 32, against A21's (told the length) 4.46, 7.85 and 13.03.
+  - The upper bound had put this form at 9.4, 19.2 and 38.1. That bound ("at most 1 / the number of forms with its counts") is far from the truth when every count is equal.
+- **Where the worst now sits:** on near-even forms such as (3, 3, 2), (4, 3, 3, 3, 3) and six fours, at 4.76, 8.56 and 15.22 bits, by the even-habit figure. The even habit is exact for equal counts and near it for near-equal ones, so these are likely close to the true worst, though not proved.
+- **So, revised:** a listener not told the length is fair at **about a third of a bit, a bit, and two bits more** than A21's on 8, 16 and 32 lines. That replaces "at most about double".
+  - **A21 stands with L4 as written ("roughly where").** No new fact is needed for it.
+- Scripts on research-vectors: ideas/twice.py and atwice.py.
