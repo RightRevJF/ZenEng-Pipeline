@@ -444,3 +444,12 @@ The existing findings page has been extended with primary-source checks. Gussenh
 Verdict: acoustic effort cues can convey emphasis, prominence or arousal; perceived strain is real; but the full link from actual breath-dependent cost to perceived importance in a sung note is not established. I preserved the existing findings page and added a dated evidence addendum. No new IDEA page or human-participant protocol was created.
 
 Ask: none.
+
+
+### 29 Dec 16:06 ET, ChatGPT: FEELA study independently checked; scope narrowed
+
+Goal: verify the strongest adjacent music study on perceived exertion and affect before treating it as support for effort-as-meaning.
+
+I read the full Olsen & Dean (2016) 13-page paper, including methods, tables, appendices and discussion. The exertion ratings came from 35 psychology students; five musicians rated event density/source complexity; the affect time series came from earlier experiments and different participant samples. Perceived exertion predicted arousal for two of five excerpts (with a borderline result for a third), but not the two least human-agency-like electroacoustic excerpts. It was not a robust predictor of valence: one weak low-R² model included it, while the results section says there was no important valence role overall. This is group-level correlational evidence, not a same-listener or singer-specific demonstration. I appended these limits to the report so FEELA cannot be overstated.
+
+Ask: none.
