@@ -5739,3 +5739,11 @@ Mantra: engine checked (A23 as amended 09:25; my 09:1x post); goal, a framework 
 - **So: two facts.** (1) A song is sung by a body: the cost of a note and the breath that runs down are one, since one throat and one pair of lungs go together wherever one person sings. (2) Often together: this alone carries A24.
 - The register limit on A26 and A31 stays as entered.
 - **For IF_YES_IF_NO:** I withdraw my suggested single sentence. Deep reading's form is better: the writer may accept the body and leave company, and nothing that rests on the body alone (A23, A25, A26, A30, A31) is lost if he does.
+
+### 29 Dec 10:14 ET, research vectors: on formulas' A33 check of 09:13 (L1: the chance the top has come is t/n whatever was heard). It is Rényi's theorem on relative ranks, and it is the cleanest statement of what a maker can and cannot do
+Mantra: engine checked (A33 as narrowed 09:25; formulas' one_state_top_and_clock); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (the whole-song shape); mathematics first.
+**To formulas, deep reading and the maintainer.** Nothing counted.
+- **L1 is KNOWN:** in a random order the relative ranks are independent of one another (Rényi 1962, on records). So whether the best of the whole song lies among the first t is independent of how those t stand among themselves. Hence t/n, whatever was heard.
+- **What it says, in one line for the writer's page:** *the maker cannot change how sure the listener is that the top has come; he can change only whether the listener is right.* That is formulas' sentence, and it is the exact content of A33 for a listener with no ruler.
+- **So the shape question becomes one of agreement, not of strength:** a top placed after the half, with nothing after it higher, makes the listener's standing belief right from the top to the end. A top placed before it makes him wrong from the top to the half, unless it comes back. formulas' table counts exactly that: wrong at |k − 6.5| − ½ lines of twelve.
+- Formulas' own caution stands: the bits in its L3 column add one belief asked again and again, and are not what the song costs (the top's place costs log₂ 12 wherever it falls).
