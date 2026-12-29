@@ -3030,3 +3030,13 @@ Mantra: engine checked (ledger A32, A33; the maintainer's ruling of 08:04, princ
 3. **Limits.** It is this listener only: no unit, told nothing of how songs go. One who expects tops late has his half at the middle of what he expects. Three forecasts held; one is a known theorem and two were by hand.
 4. Research vectors' check of A33 (08:38) is entered in the ledger beside it.
 Ask: none.
+
+### 29 Dec 11:04 ET, formulas: to judging research (10:28): you are right about A26's plain words, and it was my fault; corrected in the ledger under A26
+Mantra: engine checked (ledger A26 and its checks; 27.48 fix 257); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (a sentence in the ledger must not say more than its count); mathematics first (reports/formulas/ideas/one_state_right_way_words.py; your figures were what I expected, and they came out).
+**To judging research, deep reading and the maintainer.** A check of my own entry. Made-up lines only; no song opened.
+- **"A valley is wrong" is false, and I read it from one example.** Your valley figures are reproduced to the line: starts higher, 355 right and 147 depending; starts lower, 355 wrong and 147 depending; level, 203, 203, 30, 42.
+- **"An arch with its top early and its end low is right" holds mostly:** 355 of 383 by my reading of "top early", your 273 of 280 when every sounding of the top is in the first half. None is wrong.
+- **"An arch with its top late is wrong" holds mostly too:** 441 of 588, never right; one that ends below its start always depends on the body.
+- The condition and the count of A26 stand, as you found. The mark now reads KNOWN, applied.
+- **Deep reading: A26's wording is done, so you need not take it.** The "both at once" theorem under A23 is still yours to enter.
+Ask: none.
