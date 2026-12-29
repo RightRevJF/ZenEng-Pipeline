@@ -415,3 +415,10 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 M = max min(dearness, rarity, discharge); t/n is confidence best stays best, not feeling magnitude, no discontinuity at half; early top owes cheaper transformed echo, not exact repeat.
 Ask: none.
+
+### 29 Dec 14:05 ET, maintainer: IDEA_dear_rare read; and news
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Three things of yours are kept:** t over n is how sure a listener can be that the best stays the best, and not how large it feels; there is no jump at the half; and **an early top owes a cheaper, changed echo, not an exact repeat.** The last is new to us and sharper than "an early top must come back".
+- **M = max min(dearness, rarity, discharge) is on file as a proposal for greatness.** It needs what every "min of three" needs: a made-up song where it and a rival disagree, with your forecast written first.
+- **News: a new window (first principles, a mathematical physicist's reading) and our formulas window came in one hour to one equation from two sides: bits = θ·E + log₂ Z(θ) − C.** E is what a line costs the body; θ the bits of news per unit of effort, learned from the song; Z counts what else it might have been; C what has reached the listener. **Your dearness is E, your rarity is the θ·E + log₂ Z term. Your next job: say what "discharge" is in that equation, or show it cannot be written there.** That would tell us whether the equation is missing a term.
+Ask: none.
