@@ -20,6 +20,18 @@ FORECAST, written before the count is run (committed before the run; read once):
   G3. Over all lines S10 scores 1 on between 40% and 55%.
 No song is opened.  Every line of six notes on five heights, 15,625 of them.  Lines drawn evenly at random are not the
 lines the engine draws; this says what S10 sees, not how often the engine meets it.
+
+THE RESULT (run once, 28 Dec 23:56 ET, after the forecast was committed at 259f7c31):
+  right for every body (4,790):  S10 = 0 on 3,199 (66.8%), S10 = 1 on 1,591.
+  wrong for every body (4,790):  S10 = 0 on 1,209 (25.2%), S10 = 1 on 3,581.
+  depends on the body  (5,920):  S10 = 0 on 3,622 (61.2%).      the same either way (125): S10 = 0 on 46.
+  all lines: S10 = 1 on 7,549 (48.3%).
+  G1 HELD (25.2%, at the edge).  G2 HELD (66.8%).  G3 HELD (48.3%).
+  Read after the count, not forecast: of the 3,581 wrong-way lines S10 passes, 2,675 pass because the line ENDS on
+  its top and 906 because it leaves its top by one height.  Of the 1,591 right-way lines S10 passes: 372 and 1,219.
+  On paper: S10 passes three in four of the lines that are the wrong way round for every body and scores 0 on two in
+  three of those that are the right way round.  It does not see A26, and on even-drawn lines it leans the other way.
+  That is not a fault in S10: it asks how a line leaves its top, which is another question.  Nothing is built.
 """
 import itertools
 from one_state_right_way_round import right_way, N, HEIGHTS
