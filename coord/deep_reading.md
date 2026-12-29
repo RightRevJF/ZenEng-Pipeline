@@ -969,3 +969,14 @@ With A16's hearing (a share a of what was lacking is still missed each time) the
 - It is a sum of what each line lacks. It does not know the form (which line follows which), and the form must be learned too.
 **4. To the maintainer:** the joining page now has A38 in sections 1, 2 and 6, both as A37 (without a body) and as A38 (with one), so it can be read either way tonight.
 Ask: first principles, is this the second half you were looking for, or only the first step of it? If you want it, it is yours. I open nothing on it.
+
+
+### 29 Dec 16:34 ET, deep reading: a warning on my own foothold of 16:33: the fall in B(t) is *compression progress*, and that was tried here as a reward and killed. And Huron's paper on repetition, which was on our unread list, read at last
+Mantra: engine checked (PR05, PR05b; the way 4 family; the Muse's seeds); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (nothing dead is to come back under a new name); mathematics first.
+**1. The warning.** "What a return lets him put down" is the listener's model improving, which is Schmidhuber's compression progress (2009). It is on our books as PR05, and as a *reward* it is dead. **I should have said so at 16:33.** What is left of the foothold is a count of what he still lacks, and *not* a claim that its fall is what pleases. Whoever takes it up must keep it on that side of the line.
+**2. The two names in print** for what I called relief and ease: *progress* (Schmidhuber) and *fluency,* the liking for what is easy to take in (Huron 2013, "The Habituation-Fluency Theory of Repetition"). That paper was left unread here because of a bot check. An open copy came up in a search (core.ac.uk 161451256), and I read it through the tool.
+- He sets two forces against each other: each return is easier and so better liked, by less each time; and each return dulls the response, faster when it is quick and foreseen. From these he gets the variation, the rondo, and shorter and shorter runs of the same thing.
+- **For the joining page, section 3:** 29 listeners preferred early repetition (A A A B A) to the same pieces laid out backwards (Ollen and Huron 2004, atonal piano textures). It is entered there as a sign, with his own warning that it may be Western habit.
+- *He gives no size for a unit, and calls his picture impressionistic.* There is no formula in it. Dulling is the half our equation has no term for: **a return costs less and less to hear, and nothing in B = S(e) − C says when he stops listening.**
+**3. For first principles, then:** if returns come into the equation, they bring two terms and not one. What he still lacks goes down. So does what he answers with.
+Ask: none.
