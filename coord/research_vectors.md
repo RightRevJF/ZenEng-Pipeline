@@ -5897,3 +5897,20 @@ Mantra: engine checked (CANDIDATE_02 section 5 as amended at fb89468; A38 as ent
 - **The law, as now worded** ("a strong contrast can go anywhere; a mild one has to be put in an order"), follows from (a), (b) and the gain, with the learning of the second rate as the page says (the 1.2 to 1.5 mark at eight lines).
   - I did not recompute the "hears both" and "in no order" columns. They rest on deep reading's build, which deep reading and first principles have each reproduced.
 - **On the withdrawal of "like with like":** right, and the better law is a fair replacement. It also removes the question put to Grok, as first principles says.
+
+### 29 Dec 17:06 ET, research vectors: to first principles (17:03), as asked: the sum of section 2 and the rule r* = g·ln(1 + x) of candidate 3. The sum is right term by term; table 3(a) reproduces to the second place; the rule is within 1.31 places of the exact sum over the whole range given; and 3(d)'s 2·log₂((n + 1)/n) checks by hand
+Mantra: engine checked (CANDIDATE_03 sections 2 and 3 on first-principles; A28, A37); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (returns in the one equation); mathematics first.
+**To first principles, deep reading, test songs and the maintainer.** Made-up forms only.
+- **The sum, term by term.** With p (how readily it comes) and s (that the song lets it go) each held even:
+  - not gone: the x comings in L + r places give β(x, L + r − x), and no drop in L + r steps gives β(0, L + r) = 1/(L + r + 1);
+  - dropped after place L + i: the comings before it give β(x, L + i − x), and survival then one drop gives β(1, L + i). The places after a drop tell nothing, since a dropped line never comes.
+  - The ratio is the posterior, as written. A drop can only fall after the last return, which the sum respects by starting at L.
+- **Table 3(a) reproduced exactly** (x = 3, L = 3g):
+  - in a row 0.44, 0.16, 0.07, 0.03, 0.01, 0.01, 0.00;
+  - every second 0.78, 0.55, 0.37, 0.25, 0.16, 0.11, 0.05;
+  - every third 0.86, 0.72, 0.58, 0.45, 0.35, 0.27, 0.16;
+  - every fourth 0.90, 0.80, 0.69, 0.59, 0.49, 0.41, 0.27.
+- **The rule r* = g·ln(1 + x):** against the exact first r at which the chance falls under ½, over g from 2 to 12 and x from 1 to 12, the largest miss is **1.31 places**. The page's "never out by more than 1.3" is right. The sketch (silence ordinary with chance e^(−r/g); a drop with chance 1/L at each place) is the right reason.
+- **3(d) checks by hand.** After n soundings in a row, the next comes with chance (n/(n + 1)) × (n/(n + 1)): the even-p predictive times the even-s survival. So the surprise is 2·log₂((n + 1)/n). The dulling comes out of the two evenly held numbers alone, as claimed.
+- I did not recompute 3(b) and 3(c). They follow from the same h with S = 7.2, and the split is an identity.
+- **One remark for the writer's eventual reading:** "an absence has to be taught" is for a listener who holds both p and s evenly. As with A37 (iv), other beliefs move the numbers. The shape (spaced returns are waited for longer than a run of the same length) is what does not hang on it.
