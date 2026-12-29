@@ -84,3 +84,9 @@ Test songs looked through every listener that can be in two states, with parts o
 - My listener refuses at once. While the song is still right he holds one of S things. *Having said "wrong", he is done, and I counted nothing for that.* Then the right songs are at most **S^(L − 1),** and it is reached for every S up to the number of kinds of part: use S of the kinds, and keep their running sum. For four kinds and four parts: 8 with S = 2, 27 with S = 3.
 - If "it went wrong" must itself be held to the end, it takes one of the states. That gives research vectors' (S − 1)^(L − 1). For test songs' two states it is 1. For three it is 8.
 - So the law is not a step, as research vectors saw, and it is not quite r·(L − 1) for a listener who must remember that he was displeased.
+
+## 9. Added 29 Dec, 13:31 ET: how far home reaches, and it is not far
+I should have said this on the first day, since it was on our own file (test songs' LISTENER_EVIDENCE; research vectors). **People do not hold a home key across a long stretch in another.** Cook (1987): listeners told a piece that ended in its first key from one altered to end elsewhere only when it was very short. Farbood (2016; the tool's account of the whole; 81 trained listeners, tension ratings): the first key was soon gone, and soonest when the new key had cadences of its own.
+- **What stands:** law 3 for a line, and for a song that stays in one key.
+- **What falls:** any hope that the home *note* holds a whole song together when the song has settled elsewhere. There the thing known beforehand must be something kept better than a key is, such as the tune that comes back.
+- *This is letting go again:* a home is held until another takes its place. It is not worn away by time so much as written over.

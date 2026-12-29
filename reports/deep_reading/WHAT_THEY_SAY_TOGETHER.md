@@ -17,6 +17,7 @@ W is how many things it might still be. C is how much has reached him that tells
     where you are  =  step₁ + step₂ + … ,   and at the end the sum is 0  (home)
 
 From the start a listener can know where home is, how the time goes, and roughly how far along the song is. *Yours to decide:* to keep to them. A slip moves everything after it, and shows only on arriving at a place known beforehand. That is what the home note does for the tune, and the bar line for the time.
+*Its limit:* it works only while home is held. When a song settles in another key, people soon lose the first one, so the home note guards a line, or a song that stays at home. It cannot by itself bring a long, wandering song back. *The tune itself has to do that.*
 *How sure:* arithmetic, **if** a whole is a thing in which no part can change unheard. The need for a beat leans on **company.**
 
 **2. Make a line.**
@@ -95,12 +96,13 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 - **Bringing back against moving on** (A14, A16, A35). Each return is a line not spent on something new. The least that memory needs and the least that a whole needs are different sums, and nobody has joined them.
 - **The same again against changed** (A25 (iv), A35). Keep its rests, change a note. *Nobody has measured how much may change.*
 - **Letting go against holding** (A28, A35). The parts may go. What they come to stays.
+- **Home across a whole song** (A35, against Cook 1987 and Farbood 2016, both on file). Listeners heard no difference between long pieces that ended in their first key and pieces that did not. A new key made firm by its own cadences wiped out the old one fastest. So home is a check for as long as nothing takes its place, and no longer.
 - **Two accounts of an ending** (A29, and Hansen and others 2021): a stop that was expected, or the place where the next thing is least sure. Not decided.
 
 ## 6. What is proved, what it leans on, and what would break it
 | Claim | Entries | Mark | Leans on | What would break it |
 |---|---|---|---|---|
-| A slip shows at a place known beforehand | A35 (i), (iii) | known mathematics; the step to a tune is ours | L1, and a **want** on no list (Aristotle's whole) | a cheaper way to hear one slip, for a listener to whom a tune moved is the same tune |
+| A slip shows at a place known beforehand | A35 (i), (iii) | known mathematics; the step to a tune is ours | L1, and a **want** on no list (Aristotle's whole) | a cheaper way to hear one slip, for a listener to whom a tune moved is the same tune. *Already broken for songs that leave home and settle elsewhere* |
 | The beat is for the waits | A24 | proved under its assumptions | **company** | people singing together across long waits as well without a count |
 | A line is a breath; which way round it is; where high is cheap | A25, A26, A30, A31 | proved under its assumptions; A26, A31 known, applied | **the body**, one register | a high note no dearer at the end of a breath than at the start |
 | Weak ties that do not follow from each other hold a line | A34 | known mathematics; one study of memory | the ties being strangers | lines with more such ties lost as often as lines with fewer |
@@ -125,7 +127,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 *Their counts at six parts differ (59 and 78 of 203), and both are right.* Research vectors ask that the *first* new part after a return sound past the half; test songs ask it of *some* such part.
 **First principles (13:18):** the turn and the top do not want the same place for two reasons. They obey one theorem. *I agree about the theorem. The two beliefs behind it are still two:* that nobody has said how songs order their heights, and that nobody has said how often songs turn. A listener could be told the one and not the other.
 
-**On step 7's formula, tried by deep reading at 13:30 on a listener who must find the turns for himself** (A28's, made-up songs, all counted). He is less sure than the formula at every place I tried but one. Staying put always leaves him surest that it is over. **But a visit of one line is not a turn to him:** after A A A B A A he is surer that it is over (0.33) than after A A A B B B (0.30), and after A A A B B A less sure than either (0.25). So the formula is for turns that are *heard* as turns, and that takes more than one line away.
+**On step 7's formula, tried by deep reading at 13:30 on a listener who must find the turns for himself** (A28's, made-up songs, all counted). He is less sure than the formula at every place I tried but one. Staying put always leaves him surest that it is over. **But a visit of one line is not a turn to him:** after A A A B A A he is surer that it is over (0.33) than after A A A B B B (0.30), and after A A A B B A less sure than either (0.25). So the formula is for turns that are *heard* as turns, and that takes more than one line away. *People seem to do likewise:* where single odd events are common, a surprise makes them change their minds less, and where lasting changes are common, more (Nassar, Bruckner and Frank 2019, excerpts).
 
 **One guess of mine, marked as a guess:** a refrain may do for verses what home does for steps: a place known beforehand, at which each verse must arrive.
 
