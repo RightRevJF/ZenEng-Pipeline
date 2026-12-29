@@ -14,6 +14,18 @@ MINE, BY HAND, before the count: at line 9 of S the line is one more B after fou
 under 0.3 bits; at line 9 of H the opening comes back and E is between 1 and 6 bits.  At the last line E is under 1
 bit in all four (each is a repeat of the line before it).
 No song is opened.  Run once.
+
+THE COUNT, added after it (29 Dec 16:36 ET; forecast committed at 191447bdc).  E, bits:
+    H10: line 9  0.15, line 10 -0.20.     S10: line 9  0.02, line 10 -0.23.
+    H12: line 9  0.15, line 12 -0.14.     S12: line 9  0.02, line 12 -0.16.
+  The phase-told fall is 0.00 everywhere; the untold listener's best cutting takes every line as a unit of its own.
+  THE RULE'S FORECAST FOR C12 HOLDS IN SIGN, in both pairs: E(H) > E(S) at line 9 (0.15 against 0.02).
+  MINE BY HAND: "S under 0.3" HELD.  "H between 1 and 6 bits" FAILED (0.15).  "Last line under 1 bit" HELD (all
+  four are below nothing).
+  SAID PLAINLY: 0.13 bits is next to nothing.  On forms made of runs of one line, this instrument cuts every line
+  apart, so the opening's return is one more line met before and closes nothing.  C12's "the end is heard where the
+  opening returns" was counted on forms whose lines are strangers (A B C A: 4.67).  Here it is nearly silent, and at
+  the last line it hears no end in H or in S.
 """
 import one_state_closure_load as CL
 from one_state_endness import told

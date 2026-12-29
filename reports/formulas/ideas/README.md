@@ -183,3 +183,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `IDEA_one_rate_of_exchange.md` and `one_state_one_rate.py` (29 Dec): one equation, bits(x) = theta * E(x) + log2 Z(theta): the listener who knows only that songs are sung by bodies pays for a line in proportion to what it costs the singer, at a rate learned from the song. Gives back A26/A31 as expectation, A32 (ii), A33's listener as theta = 0. Forecast first; five of six forecasts held.
 
 `one_state_join_caution.py` (29 Dec): what in ledger A36 should not be carried into the join with A37 as it stands: the bound on a chance loses the theta*E term (it is 2^C times the greatest chance), and for one line C must be read as the surprise of what reached the listener, not a count of bits.
+
+`one_state_rival_end.py` (29 Dec): the endness E on test songs' four rival-end forms (RULE_rival_end.md): 0.15 bits where home returns against 0.02 where it does not; the sign forecast for C12 holds, the size is next to nothing.
