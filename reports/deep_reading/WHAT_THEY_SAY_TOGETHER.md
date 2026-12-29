@@ -31,7 +31,7 @@ From the start a listener can know where home is, how the time goes, and roughly
     cost of a line  =  the sum of (height × how late it comes)          for the simplest body
 
 While every line has been new, nothing in their order tells a listener where one ends. Only the singer's breath can. *Yours:* a line one breath can carry. High notes early is the easy way, late is the costly way.
-*How sure:* proved, **if** songs are sung by **a body.**
+*How sure:* the line and its breath are proved, **if** songs are sung by **a body.** *That a high note costs more late in a breath is plausible, and nobody has measured it* (ChatGPT, having read the studies in full, 29 Dec 17:04). Easy and costly, here and in steps 5 and 6, lean on it.
 
 **3. Tie it.**
 
@@ -114,7 +114,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 |---|---|---|---|---|
 | A slip shows at a place known beforehand | A35 (i), (iii) | known mathematics; the step to a tune is ours | L1, and a **want** on no list (Aristotle's whole) | a cheaper way to hear one slip, for a listener to whom a tune moved is the same tune. *Already broken for songs that leave home and settle elsewhere* |
 | The beat is for the waits | A24 | proved under its assumptions | **company** | people singing together across long waits as well without a count |
-| A line is a breath; which way round it is; where high is cheap | A25, A26, A30, A31 | proved under its assumptions; A26, A31 known, applied | **the body**, one register | a high note no dearer at the end of a breath than at the start |
+| A line is a breath; which way round it is; where high is cheap | A25, A26, A30, A31 | proved under its assumptions; A26, A31 known, applied | **the body**, one register | a high note no dearer at the end of a breath than at the start. *Not measured either way:* trained singers hold their pressure steady as the lungs empty, and what that costs them in muscle was not taken |
 | Weak ties that do not follow from each other hold a line | A34 | known mathematics; one study of memory | the ties being strangers | lines with more such ties lost as often as lines with fewer |
 | A first ending needs something besides the order of lines | A29 (i), (ii) | proved; (ii) leans on **the body** | L1, L4 | a first ending heard as surely in a tune that cannot be sung |
 | Returns teach where endings fall | A29 (iii), C13 | worked on made-up forms | a listener who counts fairly | a round that ends no more completely the third time than the first |
@@ -144,6 +144,12 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 *And people have more to go by than turns:* they can tell a beginning, a middle and an end from a few bars out of their place (Vallières and others 2009, abstract). The formula is for one who has only the order.
 
 **On A38, how step 5's second formula came to be (16:32).** First principles found the threshold, with "like must be kept with like". I found that this is untrue of a listener who can hear *what follows what,* and that only the right side of the formula knows the order. First principles then found its two ends: over one bit a line, contrast is heard wherever it is put. Research vectors checked both ends. Grok proved "like with like" for a listener who can only count. *People are like this in one test at least* (Planton and others 2021, five experiments with rows of two sounds or two pictures; read through the tool, the first part): the harder a row was to say as "stay", "change" and "do that again", the worse they were at hearing a wrong item in it. In that language "by turns" is one of the plain words.
+
+**On first principles' candidate 3, what a return is (17:03; its sum checked by research vectors; not yet in the ledger, so not used above).** It splits what a line first told into the surprise that it comes *now* and what is spared. It takes the line as learned at one hearing. *With learning let in (deep reading, 17:33) there are three parts:*
+
+    S(e)  =  log₂(1/h)  +  S(e)·aʲ  +  what the return spares him
+
+h is the chance, for him, that this line comes next, and aʲ the share he has still missed after j hearings. **A first return teaches the most and spares the least. A last refrain teaches the least and spares the most.** That is the difference between learning and ease, and it comes out of one sum. *And the first return cannot wait:* with half a line missed at each hearing, a line heard once spares him something only if it comes straight back. After that it may stay away longer and longer. So here is a cause for the A A that begins both forms of section 3.
 
 **One guess of mine, marked as a guess:** a refrain may do for verses what home does for steps: a place known beforehand, at which each verse must arrive.
 

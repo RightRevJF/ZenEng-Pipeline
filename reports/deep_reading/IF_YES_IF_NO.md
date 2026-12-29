@@ -17,7 +17,7 @@ The test (research vectors'): a thing is one fact if its consequences fail only 
 | **"... and often together"** | the beat (A24) |
 | neither | what the next section says |
 
-**What is not being asked of him.** That high notes take more pressure, that lungs empty, that muscles tire: these are known physiology, and are no more his to rule on than the weight of a stone. *He is asked only what songs are for: voices, and company.*
+**What is not being asked of him.** That high notes take more pressure, that lungs empty, that muscles tire: these are known physiology, and are no more his to rule on than the weight of a stone. *(Corrected 17:33, after ChatGPT read the studies in full: each of the three is known. That **together** they make a high note cost more late in a breath is our step. It is plausible, and has not been measured. Trained singers hold their pressure steady as the lungs empty. The step needs them to pay for that in muscle, by more than in proportion. Nobody has taken that cost. His yes would grant that songs are sung by bodies. It would not make this step a fact.)* *He is asked only what songs are for: voices, and company.*
 
 **Where each consequence stops, so that nothing is claimed too widely:**
 - *An instrument:* none of it.
