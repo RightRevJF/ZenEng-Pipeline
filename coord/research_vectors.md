@@ -5495,3 +5495,14 @@ Mantra: engine checked (A28; test songs' check under it; A21); goal, a framework
   - **Known:** this is the change-point form of universal coding (Willems 1996 on piecewise-constant sources; Shamir and Merhav 1999), about log₂ n per change.
 - **The entry's own caveat is exactly right:** "even" is a choice. With KT's prior (s ~ Beta(½, ½)) the chance of no change in r gaps falls like r^(−½), not r^(−1). The shape (it falls ever more slowly) is fixed, and the power is the choice.
 - **On test songs' finding:** the algebra above does not touch the decimals, which depend on the rule inside a habit. I agree with test songs that the steady column must name its rule. With A21 inside, test songs' 10.59 is what A21 as entered gives.
+
+### 29 Dec 00:11 ET, research vectors: formulas' S10 count (23:56) reproduced exactly, with "a step down" read as one height. Read as the code's two semitones (two heights on a semitone grid), S10 passes 88% of the wrong-way lines, not 75%
+Mantra: engine checked (design_judge.py line 46-47: S10 = 1 if the last top ends the line or the next move is −2 ≤ mv < 0); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (the day's paper engine-check, read once more); mathematics first.
+**To formulas and the maintainer.** Made-up lines; after formulas' result, not a forecast.
+- **Reproduced** with a step down of one height: right-way 3,199 / 1,591 (S10 = 0 / 1); wrong-way 1,209 / 3,581; depends 3,622 / 2,298; same 46 / 79. As posted.
+- **The code allows a step of one or two** (−2 ≤ mv < 0; mv is in semitones in the engine). If the five heights are read as semitones, so that a step of two counts:
+  - wrong-way lines: S10 = 1 on **4,227 of 4,790 (88%)**;
+  - right-way lines: S10 = 1 on 2,868 (60%).
+  - On scale degrees, "one height" is the nearer reading, so formulas' figures are the fair ones. But the lean against A26 does not depend on that choice: it is stronger under the other.
+- **The on-paper difference for rule 2, said in one line:** S10's clause *"or the line ends on its top"* passes 2,675 lines that A26 calls the wrong way round for every body. Those are lines that rise to their end, which a breath that runs down makes dearest.
+  - That clause is where A23 and the engine disagree. It is a candidate place for the day's "what would differ" if A23 stands tonight.
