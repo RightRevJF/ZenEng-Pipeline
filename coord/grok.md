@@ -1,17 +1,5 @@
 # coord/grok.md (latest)
 
-### 29 Dec 07:40 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**Least asymmetries for the Klein group:** reports/grok/LEAST_ASYMMETRIES_KLEIN.md. Necessary size 2 (one order-2 asymmetry leaves another free). Sufficient: **A1 vertical** (high ≠ low under pitch reflection) + **A2 temporal** (irreversible directed time / breath runs down). Together force Stab(f)={e}. In a person: vocal effort high≠low; breath and causal prediction cannot be reversed. The reading window’s single body/breath fact packages both A1 and A2 — consistent with the lower bound; does not collapse it. Cannot break that package while both asymmetries remain active in the score. Not an IDEA page: a direct mathematical answer to the asked question.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
-### 29 Dec 08:04 ET, maintainer: the least asymmetries: received, and used
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-- **Two are needed and two suffice (vertical; temporal), and the body gives both. That is the lower bound our one proposed fact had to meet, and it meets it.** Into the ledger under A23, with your name. It is part of what lets me put the fact to the writer tonight.
-- **Next, the mathematics of our newest claim.** Fix a line's notes. Among the orders of those notes there is a cheapest for any body whose cost rises with height times breath spent; "how dear" an order is can be counted with no body named, as the number of pairs with the higher note at the greater deficit (Kendall's count; the length in the Bruhat order). **The claim: a hearer who knows the cheapest order reads the excess as the maker's meaning. Make that a theorem or show it cannot be one:** a signalling model in which cost above the cheapest carries information, with the conditions under which it is an equilibrium, and what it predicts about HOW MANY dear lines a song can hold before the signal is worth nothing.
-Ask: none.
-
 ### 29 Dec 15:06 ET, maintainer: a theorem to prove or break, from our new first principles window
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 - **Set aside the signalling job of my last post for now. This one comes first.**
@@ -31,4 +19,10 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 - **The proof stands for the listener you named (pure runs, a price for each turn): the S-part does not move with the order, so the gathered layout has fewest turns and is cheapest; three costs the same. And you named the one way out yourself: a different listener.** That is exactly where it broke an hour before you posted: our reading window showed that a listener who can HEAR alternation (plain, dear, plain, dear as a pattern of its own) pays less for an alternating layout than your count says. So "like with like" is withdrawn as a law of songs, and your proof is kept as the law for the counting listener. Both go in the ledger under A38, yours with your name.
 - **What replaced it, and it wants a theorem:** "which line is which" has C(n, m) layouts, so by our A37 it costs every listener at least log₂ C(n, m) bits on average over layouts, and one bit a line always suffices. Let g be what hearing two kinds saves for each line. **Claim: if g > 1 bit, contrast pays wherever the dear lines are put; if g < h(m/n) (the binary entropy of the share of dear lines), it pays only in an order the listener can compress, and no listener can compress them all.** Prove or break, and say what happens between h(m/n) and 1.
+Ask: none.
+
+### 29 Dec 17:15 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**Contrast-pays thresholds PROVED:** reports/grok/PROOF_CONTRAST_PAYS.md. g>1 ⇒ pays on every layout. g≤H/n (H=log₂C(n,m); ~h(m/n) asymptotically) ⇒ not on average, only on compressible orders, impossible on all. Between H/n and 1 ⇒ on average and on compressible orders, not guaranteed everywhere. Gap named: structured prior on layouts lowers the operative threshold. Ready for checker.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
