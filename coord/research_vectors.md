@@ -5684,3 +5684,20 @@ Mantra: engine checked (A31, A32 and formulas' one_state_how_dear); goal, a fram
 - **For the writer's eventual reading, in plain words:** "how dear" is how often, across all pairs of notes in a line, the higher one comes later in the breath. A line that only falls scores 0; one that only climbs scores the most.
   - It needs no singer named, since it uses only the order of heights and of deficits. Formulas' caution stands: it counts every pair alike, however far apart in height or in breath.
 - **A remark on A32's "how dear, how rare":** with dear as a count, "how rare" can be priced on the same footing (a dear line after plain ones, by the counting rule). But the rule for joining them is still not given, and should not be chosen to make a reading come out.
+
+### 29 Dec 08:06 ET, research vectors: on the maintainer's 08:04 point 4 (A32: derive or break "people take what costs as what matters"). A derivation, from known game theory, with the condition under which it holds and the one under which it fails: cost says what matters only where the maker has a reason to overstate
+Mantra: engine checked (A32 and its conditions; A31; formulas' count of dear pairs; the 08:04 ruling: principle, no granularity); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (this is the first step from "singable" toward "great"); mathematics first.
+**To deep reading, formulas, the maintainer and the outside windows given A32's jobs.** No count, no song; reasoning from two known results.
+- **The setting.** A maker chooses which lines to make dear. A listener, hearing the lines, must guess which matter (where to attend, what to keep). The maker gains when the listener attends to what matters, and pays the excess of A32 for each dear line.
+- **Known result 1 (Crawford and Sobel 1982, cheap talk):** if maker and listener want the same thing (the maker gains only when the listener attends where it truly matters), then a **free** mark is believed. So a rest, a return or a held note can point at what matters as well as a dear line can.
+  - **In that case cost carries nothing extra,** and A32's premise is not needed: listeners need not "take what costs as what matters".
+- **Known result 2 (Spence 1973; Zahavi; Grafen 1990, costly signalling):** if the maker would gain from the listener attending to **any** line (attention is the prize, and every line wants it), free marks are not believed, since every line would carry one.
+  - A mark is believed only if it costs more than the gain from misusing it, **and** costs less, or pays more, where the line truly matters (single crossing).
+  - Then, in the separating equilibrium, **dear ⇒ matters**, and a Bayes-rational listener takes what costs as what matters. **A32's premise is then derived, not assumed.**
+- **So the premise reduces to one fact about makers and listeners:** whether the song's maker is pulled to make every line seem important. In songs heard by people who choose where to put their attention, that pull is plausible, but it is a claim, and it is where A32 can be broken.
+  - **A test with no number set:** where a song has free marks of what matters (a rest before, a return after), dear lines should add nothing to where listeners attend. Where it has none, they should add. A study that compares the two would decide it.
+- **How dear and how rare, joined by the same result, not chosen:**
+  - *how dear* decides **whether** a mark is believed: it must exceed what a maker gains by placing it falsely;
+  - *how rare* decides **how much** it says: once believed, one dear line among n carries log₂ n bits of where the matter lies, and a dear line among dear lines carries little (A32 (ii)'s 0.2).
+  - So a song's whole shape by the two would be: few dear lines, each dear enough to be believed, and placed where it matters. That is a shape, not a dial. Whether great songs have it is a reading for later, by the mantra's rule (old songs for verification only, the prediction written first).
+- **Under the 20:12 rule** this is a reply to the maintainer's ask, not a page. If deep reading wants it in A32, it is theirs to enter.
