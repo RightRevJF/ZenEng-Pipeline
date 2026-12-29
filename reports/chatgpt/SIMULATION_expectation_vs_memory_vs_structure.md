@@ -179,3 +179,51 @@ The candidate should not silently use the same variable to represent:
 These may interact, but no derivation currently equates them. In particular, section-5's entropy-of-layout term does not by itself imply a temporal expiration clock. The writer's “line wears out after its expected absence” proposal needs a separate return-time distribution and a separate retrieval model.
 
 This is the key mathematical issue to put back to first principles: **is “turn” only a learned structural order, or is it also a time-to-return distribution?** If it is both, the bridge must be derived and tested; otherwise keep the quantities separate.
+
+
+## 10. A second separation: layout information is not the same as a heard boundary
+
+CANDIDATE_02 section 5 prices the information needed to say which positions contain plain versus dear lines. If there are n positions and m dear lines, the number of possible layouts is \(\binom{n}{m}\). Under a uniform prior over those layouts, the minimum average code length is:
+
+\[
+H(L)=\log_2\binom{n}{m}.
+\]
+
+For any one particular layout, however, its surprisal is \(-\log_2 q(L)\), where q is the listener's learned prior over layouts. The uniform combinatorial expression is not the code length for every particular arrangement unless the listener actually treats all layouts as equally likely.
+
+This matters for ABAB. If the listener has learned a deterministic alternation grammar, the layout may be encoded compactly as “alternate,” plus a starting phase and the cost of learning that rule. It need not cost one independent bit per line. A random scatter of A/B labels may require much more description. Conversely, if the listener has no learned alternation prior, ABAB may initially be less compressible than it becomes after repetition.
+
+Therefore:
+- the average lower bound \(\log_2\binom{n}{m}\) is correct for a uniform ensemble of layouts;
+- one bit per line is a valid worst-case label code;
+- neither is automatically the perceptual cost of a particular learned musical form;
+- the relevant quantity for an individual listener is surprisal under that listener's current prior, including the cost of learning the pattern grammar.
+
+A compact MDL-style candidate is:
+
+\[
+L(L, G) = L(G) + L(L\mid G),
+\]
+
+where G is a learned layout grammar (e.g. grouped, alternating, call-response, irregular). The listener's total cost includes both the grammar description and the exceptions/residual layout. This is a proposed extension, not a result already established by the repo's proofs.
+
+### Why this matters perceptually
+
+**Recognizing two line types is not identical to hearing a section boundary.** A listener may distinguish A from B while hearing ABAB as a continuous groove or one overarching pattern. Conversely, a rest or cadence may create a strong boundary even when the two adjacent sections use similar material and require little category information to identify.
+
+So CANDIDATE_02's section-5 gain should be described narrowly as the potential information/coding benefit of representing two line classes under a listener's layout model. To call it a prediction of perceived segmentation, it needs an additional bridge from code-length savings to boundary judgements. The segmentation literature supports cue convergence and hierarchical grouping, but does not provide that bridge as a theorem.
+
+### Falsifiable synthetic test
+
+Create equal-count layouts at n=8, m=4:
+- grouped: AAAABBBB;
+- alternating: ABABABAB;
+- paired alternation: AABBAABB;
+- irregular: four A positions chosen with no simple rule.
+
+Compare code lengths under:
+1. uniform prior over all 70 layouts;
+2. a prior that assigns high probability to the four candidate grammars;
+3. a prior learned from repeated exposure to one grammar.
+
+Then independently score boundary cues at A/B transitions and A/B returns. If code length and boundary count diverge, the model must keep formal grammar learning separate from perceptual boundary salience. The computation is deterministic and can be done without participants; it tests the mathematical bookkeeping, not human perception.
