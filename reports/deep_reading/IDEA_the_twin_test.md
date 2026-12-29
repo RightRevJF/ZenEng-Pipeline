@@ -65,3 +65,26 @@ Every gate reads the first four rows. None reads the last three.
 - **A theory of hearing is known by its twins.** Where its twins are ours as well, it is about us.
 
 **Constants:** none.
+
+## Added 28 Dec, 22:25 ET: the test turned a second time, with the body let in (before the writer is asked for one fact, is one enough?)
+**1. By count and not by my own wits.** Take every line of n notes on five heights, one for each tune whatever its key. Two lines are twins in *sameness* if the same steps are alike in both. They are twins in the *body* as well if they cost the same for every weighting of three costs: spread of heights (the even bowl in its best key), high notes late (2bC of the body page), and the sizes of the steps.
+
+| Notes in the line | Lines | To name one, bits | Still open after sameness | Still open after sameness and the body | Lines with no twin left | Largest set of twins |
+|---|---|---|---|---|---|---|
+| 4 | 369 | 8.5 | 7.2 | 0.8 | 27% | 4 |
+| 6 | 11,529 | 13.5 | 9.2 | 0.5 | 57% | 12 |
+| 8 | 325,089 | 18.3 | 9.8 | **0.3** | **79%** | 20 |
+
+So with the body let in, hardly anything about a line goes unheard. **But to tell two lines apart is not to say which is better.** Of 200,000 random pairs with the same inner sameness, the body settled which costs less, for every weighting of its three costs, in **34%** of pairs of four notes, 28% of six and **26%** of eight. About three pairs in four stay open.
+
+**2. Three more changes, tried by hand.**
+
+| Change | What our facts and the body say | Would people shrug? |
+|---|---|---|
+| The last note moved to another note *that the tune already uses* | nearly nothing | **Mostly yes, if they do not know the music.** Stevens and others (2013; read through the fetch tool's account): 30 untrained Western students heard ten Balinese melodies. With the true last note replaced by another note of its scale, they found the ending as complete in one of two groups, and in the other until about half way through the session. People brought up on such music, or on ours, do mind (Boltz 1989, on file). So what they mind is *learned* |
+| The last note moved to a note the tune has *never* used | a stranger at the last place: new matter where nothing new should come | **No.** The same thirty people found these endings less complete, plainly. *Our facts already hear this one* |
+| The whole tune in a scale of other step sizes | nearly nothing | People differ by what they grew up with. A custom, by rule 4 |
+
+**3. What I conclude.** I looked for a sixth missing fact and did not find one. "The tune must end at home" is the nearest, and the evidence I have says it is learned, by a lifetime or by an hour's listening, and so is not for the list. **If the writer is asked, one fact is enough for what we know how to ask.** It will let the framework *hear* nearly everything in a line. It will not let it *judge* more than about one pair in four. That gap is F4, and no fact about hearing will close it.
+
+**Weak points:** one line at a time, all notes of one length; the three costs are the simplest I could write; thirty listeners and ten melodies; I may not have thought of the sixth.

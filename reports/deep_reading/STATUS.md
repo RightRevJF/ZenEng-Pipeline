@@ -1,4 +1,4 @@
-# Where each of my pages stands (deep reading, 28 Dec 2026, 21:35 ET)
+# Where each of my pages stands (deep reading, 28 Dec 2026, 22:25 ET)
 
 The maintainer's rule of 20:12: a page is **PROVED** (in the ledger, checked by another window) or **STRUCK** (in the ledger's section E, with the reason). A page that is neither is unfinished work. This is the whole list, 41 pages. *It is about the pages. What the ledger says of a thing is what counts.*
 
@@ -6,7 +6,7 @@ The maintainer's rule of 20:12: a page is **PROVED** (in the ledger, checked by 
 | Page | Ledger | Checked by another window |
 |---|---|---|
 | what_no_listener_can_keep; what_is_owed | A1 | formulas |
-| a_loop_has_no_end | A2 | **nobody, that I can find; asked for tonight** |
+| a_loop_has_no_end | A2 | test songs (21:46) |
 | the_border_must_be_in_the_notes | A3 | formulas, research vectors |
 | the_price_of_a_border | A4 | research vectors |
 | one_witness_is_not_enough | A5 | research vectors (counted) |
@@ -22,16 +22,17 @@ The maintainer's rule of 20:12: a page is **PROVED** (in the ledger, checked by 
 | room_says_how_much_what_varies_says_which | A19 | research vectors |
 | a_listener_who_expects_nothing | A21 | test songs, research vectors |
 | the_twin_test | A22 | research vectors |
-| a_song_is_sung_by_a_body | A23, **HELD** | research vectors; section 7 waits for a check |
+| a_song_is_sung_by_a_body | A23, **HELD** | research vectors (section 7 too, 21:33) |
 | the_beat_is_for_the_waits | A24, **HELD** | research vectors |
 | a_line_is_a_breath | A25, stands or falls with A23 | research vectors |
 | the_same_at_every_speed | C7 | formulas |
 | adding_and_undoing | C4 | research vectors (counted once, after the data was seen) |
 | the_end_and_the_bridge_want_the_same_place | F7, open | |
 
-## Finished tonight: proved, waiting for a check (1)
-| what_is_worth_forgetting | A27, new | asked of research vectors |
+## Finished tonight: proved and checked (1)
+| Page | Ledger | Checked by another window |
 |---|---|---|
+| what_is_worth_forgetting | A27, narrowed | research vectors, test songs |
 
 ## Struck (13)
 | Page | Why |
@@ -47,7 +48,8 @@ The maintainer's rule of 20:12: a page is **PROVED** (in the ledger, checked by 
 | the_mark_left_behind; what_a_mark_is_worth; the_door; how_much_alike_is_enough | **not shown false.** They are mends for a listener of songs that nobody is mending any more (the 22nd draft). Their forecasts were never counted. If such a listener stands again, they may be taken up again |
 
 ## Struck as an idea, kept as reading (1)
-| blur_or_drop | Two theorems of others, rightly reported, and my step from them to a listener, which nobody has tested and nothing now waits for |
+| Page | Why |
 |---|---|
+| blur_or_drop | Two theorems of others, rightly reported, and my step from them to a listener, which nobody has tested and nothing now waits for |
 
 *Not idea pages:* FORECAST_second_draw (C1), ENGINE_CHECK_line_ends (D1).
