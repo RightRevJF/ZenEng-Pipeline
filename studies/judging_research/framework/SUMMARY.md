@@ -330,3 +330,14 @@ Running table: `studies/bench/TABLE.md`.
 - **The least breath between sung phrases (`LITERATURE_least_breath.md`):** not published as a number, as far as found. Singing: a mean of 0.7 s (Salomoni and others 2016, seven singers), shortened to fit the music. Speech in-breaths are "mostly 200 to 600 ms" (Trouvain, Werner and Möbius 2020). As with the sing-back figure: not known, and not to be supplied by us.
 - **A correction of my own posts of 28 Dec:** "J4, J5 wait on T1, S2" was wrong again, as the 24 Dec pass had already said. T1 and S2 landed on 9 Dec and J4 was run on them. J5 waits for the maintainer's word under the reading order.
 - **Standing of measures:** unchanged.
+
+**The pass of 29 Dec 10:17: no test; the maintainer's ask of 03:08, point 3 (`framework/hostile_read/`).**
+- **The hostile reading of ledger A23 to A29 (`HOSTILE_A23_A29.md`; arithmetic in `checks_A23_A29.py`, output beside it):** no step is wrong in a way that breaks a main claim, and every figure that could be rerun came out (A23's 2,125, 560, 560, 5, 1,000 and 3%; A26's 31, 31, 1, 38%; A25's table and forced marks; A24's formulas; A27's mark; A28's (i) to (iii)). Findings:
+  - **Proved here:** "both at once" cannot be settled by the breath for any body, not only for the even bowl. On a balanced line the double turn keeps Σ height × place, which is the sum of the tail counts.
+  - **The convex-effort derivation (research vectors, 07:03) narrows the bodies, and A26's and A31's "if and only if" survive:** each single charge is itself such a body.
+  - **Too wide in A26's plain words:** "a valley is wrong" is false in general (a valley that starts high is right for every body in 355 of 502). "An early-top arch ending low is right" holds for 273 of 280.
+  - **Conditions:** A24 (i) is 2w for lengths one at a time and w for onsets on one grid. A24 with a share corrected depends on "the last few waits". A27 needs q = h. A25's "a length for a line" is a range in which the breath marks lines. A28 (i) holds "before anything is heard". A29 (i) also allows a count told from outside.
+  - **Marks:** A26 → KNOWN, applied. A28 → KNOWN, applied, checked.
+  - Seconds and singer figures were not touched (maintainer 08:04).
+- **Drive inbox:** nothing new since 28 Dec.
+- **Standing of measures:** unchanged.

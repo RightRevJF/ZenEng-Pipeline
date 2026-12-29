@@ -1,0 +1,67 @@
+== A26: every line of six notes on five heights against its reverse
+   {'le': '4790 (30.7%)', 'ge': '4790 (30.7%)', 'eq': '125 (0.8%)', 'dep': '5920 (37.9%)'} of 15625
+   the ledger's pair wording agrees with the orthant test on 15625 of 15625 lines
+   convex-effort bodies: lines meeting the condition dearer than their reverse: 0 of 30000
+   E(p+g) with E(u)=max(0,u-1), p,g in {0,1}: [0, 0, 0, 1] = the indicator product, so 'only if' survives
+   ('arch, top early, end below start', 'dep') 7
+   ('arch, top early, end below start', 'le') 273
+   ('arch, top late', 'dep') 147
+   ('arch, top late', 'ge') 441
+   ('valley, ends level', 'dep') 42
+   ('valley, ends level', 'eq') 30
+   ('valley, ends level', 'ge') 203
+   ('valley, ends level', 'le') 203
+   ('valley, start above end', 'dep') 147
+   ('valley, start above end', 'le') 355
+   ('valley, start below end', 'dep') 147
+   ('valley, start below end', 'ge') 355
+   an early-top arch that depends: 1 1 4 3 3 0 -> dep
+== A23 (a): balanced lines against their upside-down
+   balanced about their own middle (any key): 2125; about the middle of the five heights only: 1001
+   any-key balanced, line against its upside-down: {'le': 560, 'ge': 560, 'eq': 5, 'dep': 1000}
+   fixed-middle balanced: {'le': 280, 'ge': 280, 'eq': 1, 'dep': 440}
+== A23 'both at once' (turned over and backwards): balanced lines, by the breath alone
+   line against itself turned both ways: {'le': 0, 'ge': 0, 'eq': 325, 'dep': 1800}  e.g. None
+   balanced lines whose sum of height x (place+1) differs from their double turn's: 0
+== A23 (b): even bowl a*h^2, breath b*h*place, best key
+   largest miss from 2bC with the key free: 7.1e-14
+   key on whole steps: sign of 2bC wrong on 0 of 3000; largest relative miss 0.00
+   lines with C = 0 (neither rise nor fall): 505 of 15625 = 3.2%
+== A24: the beat for the waits
+   (ii) J/(sqrt2 w) = 0.530 s; with J 49: 0.866
+   table (thousandths): [(0.25, 14, 20, 28), (0.5, 28, 28, 28), (1, 57, 40, 28), (2, 113, 57, 28), (4, 226, 80, 28)]
+   at 157 a minute: 21.6
+   share 1/4 corrected: the miss grows by 1.155; borne wait 0.459 s
+   simulated: 1.150
+   units in the shortest, blur 1 in 20: [2, 2, 3, 3]
+   1,500 random sets of 2 to 7 lengths (1 to 3): most units needed 7 (promise: at most 1/(2w) = 10)
+   onsets rounded to one grid over 12 notes: unit 2w*shortest fails 790 of 2000; unit w*shortest fails 0
+== A25: a line is a breath
+   (i) one pass against every placing: 0 disagreements in 300
+   (ii) least cost = greatest laid on stretches = one pass's answer: failures 0 of 400; fractional optima 0
+   four of 6: least cost 0
+   three of 8: least cost 0
+   three of 10 in halves: least cost 3
+   three of 10, no half: least cost 9
+   six of 4: least cost 0
+   eight of 3: least cost 0
+   ways to breathe at the ends of six lines, by length 3..8: {3: 13, 4: 13, 5: 1, 6: 1, 7: 1, 8: 1}
+== A27: worth holding
+   mark near 0: 2.7183 (e = 2.7183); at 1/2: 2.0000; near 1: 1.0000; falls throughout: True
+   named route, best q = h: the rule 'h/g > mark' disagrees with a search over q in 0 of 2000
+   with q not h (h .5, g .2, mark 2, h/g 2.5): q=.5 gain 0.112; q=.9 gain -0.399  (the mark assumes the listener sets q = h)
+== A28: may have moved on (s held even)
+   (i) P(no change in 1 gaps) = 0.5000 = 1/2
+   (i) P(no change in 3 gaps) = 0.2500 = 1/4
+   (i) P(no change in 7 gaps) = 0.1250 = 1/8
+   after 3 gaps, P(2 more) = 0.6667 = 0.6667
+   after 7 gaps, P(7 more) = 0.5333 = 0.5333
+   (iii) change after 1 quiet gaps: 1.585 bits = log2(3)
+   (iii) change after 3 quiet gaps: 2.322 bits = log2(5)
+   (iii) change after 7 quiet gaps: 3.170 bits = log2(9)
+   (ii) one placing of 0 changes in 8 lines: 3.000 bits = log2 n + log2 C(n-1,k) = 3.000
+   (ii) one placing of 2 changes in 8 lines: 7.392 bits = log2 n + log2 C(n-1,k) = 7.392
+   (ii) one placing of 3 changes in 12 lines: 10.951 bits = log2 n + log2 C(n-1,k) = 10.951
+== A29 (ii): the chance of a stop at the next beat after u with none
+   stops spread evenly over 1..T: ['0.125', '0.143', '0.167', '0.200', '0.250', '0.333', '0.500', '1.000']
+   one unknown chance per beat, held even: ['0.500=1/2', '0.333=1/3', '0.250=1/4', '0.200=1/5']
