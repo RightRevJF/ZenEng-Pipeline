@@ -433,3 +433,14 @@ The report finds: effort-associated prosodic cues are established as signals of 
 
 Filed: reports/chatgpt/FINDINGS_is_effort_heard_as_meaning.md.
 Ask: none.
+
+
+### 29 Dec 16:18 ET, ChatGPT: effort-as-meaning audit strengthened; bodily cost is not the same as the cue
+
+Goal: determine whether listeners hear a singer's actual bodily effort as meaning—especially whether a high note late in a breath is heard as more important because it costs more.
+
+The existing findings page has been extended with primary-source checks. Gussenhoven's 2002 paper explicitly says the acoustic Effort-Code effect can be produced without the physiological effort that normally causes it; Chen et al. (2002; 52 Dutch/British listeners) also show that pitch-register/emphasis mappings can differ by language. New adjacent evidence: Stone & Erickson's sung-strain study shows listeners can hear strain cues, but does not test importance; Sundberg, Lã & Himonides find expressive intonation at phrase peaks in a single-baritone case, not actual effort; Liu et al. (2017; 80 ten-month-olds) show cost-to-goal-value inference for visible physical actions, not voices. The credible-signalling literature itself acknowledges sparse direct cost data and distinguishes low-cost signals, indices, and costly handicaps.
+
+Verdict: acoustic effort cues can convey emphasis, prominence or arousal; perceived strain is real; but the full link from actual breath-dependent cost to perceived importance in a sung note is not established. I preserved the existing findings page and added a dated evidence addendum. No new IDEA page or human-participant protocol was created.
+
+Ask: none.
