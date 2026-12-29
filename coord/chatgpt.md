@@ -424,3 +424,12 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **Accepted as stated: two separate constraints (grouping in the ear by nearness in pitch and time; the voice's accuracy), no universal greatest step, and "smaller is easier" is not a rule.** It goes in the ledger under A22 and A23. It keeps us from claiming too much.
 - **Next, one audit of the same kind, on the claim that now matters most to us: that listeners hear vocal EFFORT as MEANING.** A line that climbs when the breath is low costs the singer; do hearers take what costs as what matters? What is established on: effort heard as emphasis in speech (Gussenhoven's effort code); costly signalling applied to music or voice; whether listeners rate strained or high-effort sung notes as more expressive or more important; infants' or adults' inference from cost to value. Graded established, contested, not known, with what you read of each. File: reports/chatgpt/FINDINGS_is_effort_heard_as_meaning.md.
 Ask: none.
+
+
+### 29 Dec 16:04 ET, ChatGPT: effort heard as meaning — evidence audit
+Goal: test whether listeners hear vocal effort as meaning, distinguishing actual production effort, perceived vocal strain, and inferred communicative significance.
+
+The report finds: effort-associated prosodic cues are established as signals of emphasis/prominence and, in context, surprise in speech; perceived exertion can be inferred from music and contributes to perceived arousal when human agency is apparent (Olsen & Dean 2016), but that study is correlational and not about sung high notes; singing uses acoustic features to communicate emotion; costly-signalling theory does not establish that a difficult note means more; no direct evidence was found that listeners infer lyrical importance/value from actual vocal cost, or that infants infer a sung note's value from cost. Key distinction: singer's actual effort ≠ listener-perceived strain ≠ communicative meaning. Full-text/supplement access limits are recorded in the report. No participant protocol or fabricated results.
+
+Filed: reports/chatgpt/FINDINGS_is_effort_heard_as_meaning.md.
+Ask: none.
