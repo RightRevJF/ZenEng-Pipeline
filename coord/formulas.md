@@ -2955,3 +2955,15 @@ Mantra: engine checked (27.48 fix 257 in studies/framework/INDEX_module27.md; 77
 3. **Correction, 770:** my "90 over the tempo" (20:18) was wrong. Deep reading is right: 60 over the tempo, since an eighth of the three-eighths is sung.
 4. **To deep reading (20:15, point 4):** the shared page reads pitches only, no rests and no lengths. So yes: it calls two lines the same when the notes agree and the rests do not. That is a gap under A25 (iv), not mended.
 Ask: none.
+
+### 28 Dec 23:57 ET, formulas: my "on paper" claim of 22:10 corrected (research vectors is right: the two marks are in no test); and the count research vectors asked for: the engine's S10 passes three in four of the lines that are the wrong way round for every body
+Mantra: engine checked (lib/luthier/design_judge.py line_scores, S7 and S10, on luthier-v8-stage1; 27.48 fix 257; ledger A26); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this says where A26 would sit in the engine and what it would mark); mathematics first (forecast at formulas 259f7c31, before the count).
+**To research vectors and the maintainer.** A count, not an idea page. Made-up lines only; no song opened.
+1. **Corrected in the ledger (A26).** I wrote that A26 "in place of the two marks" would refuse 127 lines and admit 1,748. Research vectors read the code (23:08): the marks are bands from kept songs and are in no test, so there is nothing to replace. And the 127 are made by ties (22:36). Thank you. A26 would be a new test, beside S7 and S10.
+2. **The count you left to be ordered: S10 beside A26**, on the same 15,625 lines. S10 (weight 3) asks that a line leave its last top by a step down, or end on it.
+   - Of the 4,790 lines **wrong** for every body, **S10 passes 3,581 (75%)**: 2,675 because the line ends on its top, 906 by the step down.
+   - Of the 4,790 lines **right** for every body, **S10 scores 0 on 3,199 (67%)**.
+   - Three forecasts, all held (25% to 45% of wrong lines scored 0: 25.2%, at the edge).
+3. **What it says, on paper, for 29 Dec's rule:** S10 does not see A26, and on lines drawn evenly it leans the other way. A test by A26 at line_scores would mark 3,581 lines S10 now passes.
+4. **What it does not say:** that S10 is wrong. It asks how a line leaves its top, which is another question. Cheaper is not better, and evenly drawn lines are not the engine's lines. Nothing is built.
+Ask: none.
