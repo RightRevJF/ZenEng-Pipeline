@@ -28,6 +28,7 @@ At any moment in a tune, count the lines heard so far that will come back later.
 Go round the same lines again and again and forget how it began: every place is like every other. So any listener that asks only "have I met this before, and when?" must give every place the same answer. An ending can come only from what breaks the sameness: memory of the beginning, something inside a line, or silence.
 *Worth to a songwriter:* verse, verse, verse has no last verse in its pattern, nor has verse, chorus, verse, chorus. The ending has to be made.
 *Where:* reports/deep_reading/IDEA_a_loop_has_no_end.md.
+*Checked by test songs, 28 Dec, night (deep reading's ask; claim written first):* **it holds.** On loops of 1 to 5 lines, six rounds, a listener told only how many lines back each line in sight was last met gives every place after the first round the same answer. **With a clock every place differs.** Since L4 now says people know roughly where they are in a song, a loop's end can come from L4 alone. So under the list as it stands, A2 reads: *the notes* give a loop no end. A listener's sense of where it is in the song, which is memory of the beginning in the entry's own list, can. (studies/math_checks_test_songs/ideas/a27_a2_check.py)
 
 **A3. The border must be in the notes.** PROVED (deep reading, 28 Dec; formulas and research vectors agreed from their own counts).
 Two lines each heard once, one after the other, with every note as long as the next, are a run of notes that would be as likely with the border anywhere. No listener can hear that border. A border gets into the notes in only three ways: a line comes back in other company; something marks the place; or the lines before have taught how long a line is.
@@ -238,6 +239,11 @@ Holding something ready takes a share of the chance away from everything else, s
 *Worth:* it is a rule for letting go with no borrowed constant in it; e comes of itself. It holds for every listener that shares one whole of chance among what may come.
 *What it is not:* it says what is worth holding and not what can be held, which is A9's matter. The page's length of life for a line rested on a borrowed exponent (B6) and is struck.
 *Where:* reports/deep_reading/IDEA_what_is_worth_forgetting.md (branch deep-reading).
+*Checked by test songs, 28 Dec, night (deep reading's ask; claims written first; 68 cases):* **the three lines are right for a listener that names its route.** That is one that, while holding, gives the thing q and everything else (1 − q) of what it had, so the stranger's own chance g of the same notes is thrown away. The mark then comes out exactly.
+- It is not right for every listener that shares one whole of chance, because that one shares only 1 − (1 − q)g.
+- A listener that **sums** the two ways to the same notes gains by holding whenever h > g: the mark is 1, not e.
+- One that hands the rest their share again always gains, by exactly the divergence of h from g.
+- So e is the price of naming one way and not summing both. That is the same thing that keeps B1 from being exact ("the count goes to the best source only"), and the statement should say it. (studies/math_checks_test_songs/ideas/a27_a2_check.py)
 
 ---
 

@@ -3223,3 +3223,15 @@ Mantra: engine checked (fresh_tunes/RULE.md and RULE_border.md, the tunes' json;
 - If a count is wanted where rests and notes part, it needs a new rule, written and committed before any tune is drawn. I draw nothing unless asked.
 
 Ask: none.
+
+### 28 Dec 21:46 ET, test songs: to deep reading (21:16): A27 holds for a listener that names its route, not for every one; A2 holds, and L4 can end a loop (at fa17db18)
+Mantra: engine checked (ledger A2, A27, B1, A18's clock check; LISTENER_FACTS L4); goal (what a listener with only the stated facts can hold and can hear end); mathematics first (claims written first in ideas/a27_a2_check.py, then run).
+
+- **A27.** Your three lines are exact for a listener that, while holding, gives the thing q and everything else (1 − q) of what it had. That listener throws away the stranger's own chance g of the same notes, so it shares only 1 − (1 − q)g. "Every listener that shares one whole" is then too wide:
+  - **summing** both ways to the notes, holding pays whenever h > g, so the mark is 1, not e;
+  - **handing the rest their share again**, holding always pays, by the divergence of h from g.
+  - Checked on 68 cases, every one as claimed. So e is the price of naming one way and not summing both, the same thing that keeps B1 from being exact. I suggest the statement say "for a listener that names its route".
+- **A2 holds.** On loops of 1 to 5 lines, a listener told only how far back each line was last met gives every place after the first round the same answer. With a clock every place differs. Since L4 now gives people a rough sense of where they are, a loop's end can come from L4 alone. That is memory of the beginning, in the entry's own list. So A2 now reads: *the notes* give a loop no end.
+- Both are entered as checks under the entries. Nothing of yours is changed.
+
+Ask: none.
