@@ -73,3 +73,28 @@ A breath of 8 beats. At the end of a line nothing is owed; at the half of a line
 - And so the listener need not be told where the lines are. He only has to hear somebody breathe.
 
 **Constants:** T only, borrowed (about 8 seconds, grade C). None in (iv).
+
+## 7. Added 29 Dec, 04:20 ET: the breath is an account (for the reading of the engine's own rests)
+The question has been put as *how short may a breath be?* Nobody has published an answer. **I think it is the wrong question.** A quick breath does no harm by itself. What harms is spending more than one takes in, line after line.
+
+Count air in seconds of singing. The lungs hold T at most. A line of ℓ seconds spends ℓ. A rest of p seconds brings back **i·p,** where i is how many times faster air goes in than it comes out. What is not brought back is owed.
+
+> **A song can be sung on for ever if and only if no line is longer than the air there is, and over any long stretch i × (time resting) ≥ (time singing).**
+> **If each line falls short by ℓ − i·p, a singer who begins full gets through about (T − ℓ)/(ℓ − i·p) lines more than the first, and then is out.**
+
+**What i is.** A singer who gets to the end of a piece has broken even, or has not run out. So the ratio of singing to breathing in, in people who sing pieces through, is an i that is *known to be enough.* In five opera singers (Foulds-Elliott 2004, Table 8) that ratio is 8 to 9 in an aria and 10 to 12 in a song. **So a rest of about a tenth of the time sung is known to be enough for trained singers.** It is not known to be the least.
+
+*By hand, with T = 10 seconds:*
+
+| Line | Rest | Rest ÷ line | i = 10 | i = 8 |
+|---|---|---|---|---|
+| 3 s | ⅓ s | 0.11 | goes on for ever | short by 0.36 a line: out at line 21 |
+| 3⅔ s | ⅓ s | 0.09 | short by 0.37 a line: out at line 19 | out at line 8 |
+| 1⅔ s | ⅓ s | 0.20 | for ever | for ever |
+| 5 s | ⅓ s | 0.07 | out at line 4 | out at line 4 |
+| 5 s | ½ s | 0.10 | for ever | out at line 7 |
+
+**So a third of a second is plenty after a short line and ruinous after a long one, fifty times running.** What to read is not the rest but the *rest divided by what was sung since the last one.*
+**For a writer:** one long rest pays for several short ones. Give the singer one real breath every few lines, and the rest can be quick.
+
+*Weak points:* loud and high singing spends more; most singers are not trained; a very short rest may bring in less than its share, since the breath has to turn round; i is from five people; T is borrowed.
