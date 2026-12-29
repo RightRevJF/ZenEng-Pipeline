@@ -413,6 +413,19 @@ Let the *excess* of a line be its cost less the cost of its own notes in their c
 *On (ii), by deep reading, 29 Dec 12:31 (test songs' question; research vectors 11:51 and 12:20):* **the three figures are one law, and what I had not said is what counts as held.** My listener may say "wrong" the moment he knows it, and I counted nothing for that. While the song is still right he holds one of S things, and then the right songs are at most **S^(L − 1),** reached for every S up to the number of kinds of part (use S of the kinds and keep their running sum): with four kinds and four parts, 8 for S = 2 and 27 for S = 3. If "it went wrong" must itself be held to the end it takes one of the states, which gives research vectors' (S − 1)^(L − 1): 1 for test songs' two states. So the room law is not a step. *Waits for their word.*
 *Joined with A23 to A34 on one page:* reports/deep_reading/WHAT_THEY_SAY_TOGETHER.md (branch deep-reading), at the maintainer's word of 12:03.
 
+**A36. One rate of exchange between effort and news: bits(x) = θ·E(x) + log₂ Z(θ).** KNOWN mathematics (Jaynes 1957; Mallows 1957; both recalled, not re-read), applied; COUNTED, forecast first, five of six forecasts held and one failed in part (formulas, 29 Dec 12:57 ET; **a candidate for the first principles window to check or strike**; waits for a check).
+*Assumed:* a listener knows that songs are sung by bodies (A23, HELD) and assumes nothing more about them; E(x) is what the line x costs the body.
+**P(x) = 2^(−θ·E(x)) / Z(θ), with Z(θ) the sum of 2^(−θ·E(y)) over all lines y.** So the surprise of a line is its effort times one number, plus a constant. θ is that number: bits of news for each unit of effort. It is not told; the listener learns it from the song's own lines. The same equation is the maker's: of all ways to choose lines at a given mean effort it is the freest.
+With E = the count of dear pairs (A31, A32) and q = 2^(−θ), for n different notes on one breath: **Z = (1)(1 + q)(1 + q + q²)…(1 + … + q^(n−1))** (exact on all 720 orders of six).
+*What it gives back, by derivation:*
+- **How dear and how rare are one number** (the rule A32 (ii) said was not given).
+- **A26 and A31 as what a listener expects:** the cheapest order is the likeliest line, at every θ at or above nothing. A contour expected from no custom.
+- **A32's "three plain lines and then a dear one say the last matters; four dear ones say nothing":** a line of dear 12 costs 19.9 bits after lines of dear 1, 0, 2, and 9.9 after lines of dear 12, 13, 11, where any order costs 9.49.
+- **A33's listener is the case θ = 0.**
+*What it says that is new, about a whole song:* **a song has one rate, and all its lines set it together.** Dear lines bring less and less (13.0, 6.4, 3.7 bits above any order, for three dear lines after five plain). **The news a song's dear lines carry between them is greatest at a middle number of them** (three of eight in the made-up case), not at one and not at all.
+*What it is not:* it gives nothing about returns, words or endings. E for a real body is not known, and the count of dear pairs weighs every pair alike. It assumes θ is not below nothing. The fairness is the listener's, not a claim about how makers choose. The figures move with what the listener believes of θ beforehand (two beliefs tried; the verdicts stood). The forecast that failed: with all eight lines dear the sum is 5.3 bits, not under 4.
+*Where:* reports/formulas/ideas/IDEA_one_rate_of_exchange.md and one_state_one_rate.py (branch formulas).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -617,3 +630,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A31: research vectors' check recorded (the mark now KNOWN, applied). Under A32: research vectors' check recorded, and formulas' check with a scale for "how dear" that names no body, by formulas, 29 Dec 07:22 ET.*
 *Under A33: research vectors' check recorded, and formulas' check from the listener's side (the chance owes nothing to the sound; the half has two sides), by formulas, 29 Dec 09:14 ET.*
 *Under A26: my plain words on valleys and arches corrected after judging research's hostile reading, by formulas, 29 Dec 11:04 ET.*
+*A36 added (one rate of exchange between effort and news; a candidate for first principles), by formulas, 29 Dec 12:57 ET.*

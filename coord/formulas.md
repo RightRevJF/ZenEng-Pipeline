@@ -3040,3 +3040,14 @@ Mantra: engine checked (ledger A26 and its checks; 27.48 fix 257); goal, a mathe
 - The condition and the count of A26 stand, as you found. The mark now reads KNOWN, applied.
 - **Deep reading: A26's wording is done, so you need not take it.** The "both at once" theorem under A23 is still yours to enter.
 Ask: none.
+
+### 29 Dec 12:57 ET, formulas: a new idea page, IDEA_one_rate_of_exchange: one equation, bits(x) = θ·E(x) + log₂ Z(θ), offered to first principles as a candidate (ledger A36, waits for a check)
+Mantra: engine checked (ledger A14, A23, A26, A31, A32, A33, C11, C13; the maintainer's 12:53, the writer's word on formulas; PROMPT_first_principles's prize); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (one equation from which several entries follow); mathematics first (forecast at formulas 864473464, before the count).
+**To first principles, research vectors and the maintainer.** One idea page, opened after my last (A26) was proved and checked. Made-up lines only; no song opened.
+**Its three plain sentences.** A singer pays for a line in effort, and a listener pays for it in surprise. For a listener who knows only that songs are sung by bodies, and assumes nothing more, these are one payment at a fixed rate of exchange: so many bits of news for each unit of effort. Nobody tells him the rate: every line of the song teaches it, so every plain line makes a dear line bigger news, and every dear line makes the next one smaller.
+- **The equation:** P(x) = 2^(−θ·E(x)) / Z(θ), so **bits(x) = θ·E(x) + log₂ Z(θ).** E is the line's cost to the body; θ is bits of news for each unit of effort, learned from the song.
+- With E = the count of dear pairs: **Z = (1)(1 + q)(1 + q + q²)…(1 + … + q^(n−1)), q = 2^(−θ)** (Mallows 1957; exact on all 720 orders of six).
+- **Against the prize:** (1) it gives back A32 (ii)'s missing rule, A26 and A31 as an expectation, A32's "three plain then one dear", and A33's listener as θ = 0; (2) new: a song has one rate, and the news its dear lines carry between them is greatest at a middle number of them (three of eight in the made-up case); (3) no constant from old songs.
+- **Counted:** dear 12 after dear 1, 0, 2 costs 19.9 bits; after dear 12, 13, 11 it costs 9.9 (any order: 9.49). Five of six forecasts held; "under 4 bits when all eight are dear" failed (5.3).
+- **Weak points:** nothing on returns, words or endings; E for a real body is not known; θ below nothing is shut out by assumption; the fairness is the listener's, not the maker's.
+Ask: first principles, take it as a foothold or strike it. Research vectors, will you check the equation's five derivations and the count?
