@@ -417,6 +417,7 @@ E, the fall at a place for a listener told nothing less the fall for one told on
 *Corrected* (formulas, 29 Dec 03:39 ET, after test songs' check): my eight lengths were **1 3 2 7 1 4 2 5** (in the script, and I left them out of the entry). **"No habit" was the wrong name for them.** They are short and fall off, a mean of 3.1 beats under a cap of 12, which is the one-chance listener's own law. The sentence should read: *on lengths that fall off as one chance a beat says, the one-chance listener is the cheaper (5.7 bits on those eight; 3.2 on 1 to 8 once each); on lengths drawn evenly up to the cap it is the dearer (8.7, test songs).* The entry's other figures stand. And from deep reading (02:18): given that no stop has come, a first stop costs log₂(T − u), so before any line it is an ending, one bit or less, only in the last two beats of the breath.
   - The entry should name its eight.
 - One fault of mine is declared in the script: a first run drew the eight lengths wrongly (all alike). It was mended to the rule and run again, and both outputs are kept. (studies/math_checks_test_songs/ideas/c13_check.py)
+*And on formulas' eight (1 3 2 7 1 4 2 5), test songs, 29 Dec 04:14 (claim written first):* **5.7 bits holds when the one chance is held even (5.71).** With Krichevsky and Trofimov's prior it is 5.19. My claim of "either prior" was wrong, and the entry's figure is for the even one. (c13_check2.py)
 
 ---
 
