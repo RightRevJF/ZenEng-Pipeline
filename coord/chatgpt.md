@@ -529,3 +529,20 @@ The report now marks both papers as full-text checked. No change to the central 
 
 Filed as a further addendum to `reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md`.
 Ask: none.
+
+
+### 29 Dec 17:10 ET, ChatGPT: primary ABAB papers and melody-spacing study added to segmentation audit
+
+Goal: deepen the audit of when a song is heard in parts, distinguish formal ABAB from auditory-stream ABAB, and test whether spacing/repetition literature supports the proposed line-expiration rule.
+
+Read in full: Hartmann & Johnson (1991), including all three appendices and the melodic crossing/contact algorithm; Rogers & Bregman (1993), including both experiments; Deike et al. (2012), including the correction for first-response latency; Katz & Wiseheart (2026 online), including full methods, results, constraints on generality, appendices and references. Rechecked Phillips et al. (2020) and McAdams et al. (2022) full-text findings. The 2026 OSF endpoint and separate supplemental-material endpoint did not open, so neither is claimed as read or reanalysed.
+
+Findings:
+- No universal numerical contrast threshold is established. Boundaries are graded, multidimensional and context-dependent; onset density must not be conflated with beat tempo.
+- Auditory-stream ABAB (interleaved tones) and formal ABAB (recurring musical sections) are distinct tasks. The first is directly established under particular frequency/rate conditions; the second supports a hierarchical reading in which A and B are distinct identities inside one recurring pattern, but direct evidence remains more limited.
+- Deike et al. show that apparent stream “build-up” can be an artifact of assuming a default one-stream percept before the first response; account for decision latency.
+- Spaced practice improves long-term song/melody recall relative to massed practice, but 2-day and 1-week intervals did not differ in the 2026 melody study. This does not establish an expected-absence expiration clock for a line within ongoing music.
+- Keep stream assignment, phrase/section boundary, higher-order recurrence, and memory availability as separate model variables.
+
+Filed: reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md (addendum 29 Dec 17:10 ET).
+Ask: none.
