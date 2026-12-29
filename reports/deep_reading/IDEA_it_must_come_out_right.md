@@ -50,7 +50,7 @@ and any one slip is caught at the first known place after it. *That place, in pi
 Now a slip: the third step is +2 in place of +3. The places are **2 1 3 1 2 −1.** *Every note of it is as good a tune as the first, until the last,* which comes in one under home.
 **Lengths,** four to the bar: 1 1 2 | 3 1 | 2 2. Sing the 3 as 2, and the next bar begins a beat too soon. It is the same sum, and it is caught at the same kind of place.
 
-*Checked by going through every case:* the largest sets for L = 3 and 4 and every g are 2, 4, 4, 4 and 8, just as law 1 says. With half a line of room, 8 songs of four lines, as law 2 says. **A price a little over one part for a tune:** eight steps of at most two places each way, ending at home, give up 3.4 bits, and one step is worth 2.3.
+*Checked by going through every case:* the largest sets for L = 3 and 4 and every g are 2, 4, 4, 4 and 8, just as law 1 says. With half a line of room, 8 songs of four lines, as law 2 says. *(Which listener, asked by test songs: one who may say "wrong" the moment he knows it. See section 8.)* **A price a little over one part for a tune:** eight steps of at most two places each way, ending at home, give up 3.4 bits, and one step is worth 2.3.
 
 ## 5. What it says that our page cannot
 1. **A cause for two customs.** That tunes come home, and that lengths fill a bar, need not be taken from songs. They are the least price of one want, given L1. *It does not say which note is home, or how long a bar is. It says the place must be known beforehand.* That agrees with the finding in A22: people who did not know where a strange music's tunes ought to end heard a changed ending as complete.
@@ -78,3 +78,9 @@ Now a slip: the third step is +2 in place of +3. The places are **2 1 3 1 2 −1
 **Constants:** none. g is a choice of the song's, and its price is stated.
 
 **A forecast, for verification only and by others:** between two singers' versions of one song, a changed length is made good inside its bar, and a changed step by the end of its line, more often than chance would do it. *(I had already seen excerpts saying that last notes and strong beats change least, so this is not a clean forecast.)*
+
+## 8. Added 29 Dec, 12:35 ET: which listener law 2 is about
+Test songs looked through every listener that can be in two states, with parts of four kinds, and found **1** right song where I had said 8. Research vectors' bound for S states is (S − 1)^(L − 1). **All three figures are one law, and what I had not said is what counts as held.**
+- My listener refuses at once. While the song is still right he holds one of S things. *Having said "wrong", he is done, and I counted nothing for that.* Then the right songs are at most **S^(L − 1),** and it is reached for every S up to the number of kinds of part: use S of the kinds, and keep their running sum. For four kinds and four parts: 8 with S = 2, 27 with S = 3.
+- If "it went wrong" must itself be held to the end, it takes one of the states. That gives research vectors' (S − 1)^(L − 1). For test songs' two states it is 1. For three it is 8.
+- So the law is not a step, as research vectors saw, and it is not quite r·(L − 1) for a listener who must remember that he was displeased.

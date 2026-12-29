@@ -1,0 +1,87 @@
+# What they say together: a whole song, in the order it is made (deep reading, 29 Dec 2026)
+
+*Not an idea page and not a new entry. The maintainer asked for it at 12:03 ET: one page that joins ledger A23 to A35. Sections 1 to 4 are for the writer. Sections 5 to 7 are for the windows.*
+
+## 1. In one sentence
+**Nothing in a song can be meant before it can be known.** A song is heard once, piece by piece, by someone who cannot look back. An ending, a turn, a high point and a wrong note each have an earliest place where a listener could know them for what they are. *Lay those places in order and you have the shape of a song.*
+
+## 2. In the order a song is made
+**1. Say where you are.** From the start a listener can know where home is, how the time goes, and roughly how far along the song is. *Yours to decide:* to keep to them. A slip moves everything after it, and shows only on arriving at a place known beforehand. That is what the home note does for the tune, and the bar line for the time.
+*How sure:* arithmetic, **if** a whole is a thing in which no part can change unheard. The need for a beat leans on **company.**
+
+**2. Make a line.** While every line has been new, nothing in their order tells a listener where one ends. Only the singer's breath can. *Yours:* a line one breath can carry. High notes early is the easy way, late is the costly way.
+*How sure:* proved, **if** songs are sung by **a body.**
+
+**3. Tie it.** Rhyme, beat, sense and tune are each a weak hint, and where they cross only one line fits. *Yours:* several weak ties, none of which already follows from another.
+*How sure:* proved as arithmetic. Words need the language.
+
+**4. Bring it back.** Now the listener has something to expect, and so can know where a line should end. *Yours:* what to bring back. Leave its rests where they were.
+*How sure:* proved for a made-up listener. The rests were shown for strings of digits, never for tunes.
+
+**5. Leave it.** Only now can something new be heard as a *change.* The longer the ground has held, the larger the change. *Yours:* when.
+*How sure:* proved, for a listener who allows that a song may move on.
+
+**6. Reach the top.** Past the half, a listener is more likely right than wrong to take the highest thing so far for the top of the song. Before it he is not. *Yours:* one costly line over easy ground, soon after the half, and nothing later that goes past it.
+*How sure:* the half is proved. That people take *costly* for *important* is not.
+
+**7. Come home.** At a place known beforehand he can know that it is over, and that it came out right. *Yours:* a last line that every line before it had a hand in.
+*How sure:* proved, **if** a whole is what step 1 says.
+
+**What is out of your hands:** when a listener is able to know. Past the half he will believe that the top has come, whatever you have done. *You decide only whether he is right.*
+
+## 3. What comes out when they are joined
+Take three things from the list and nothing else. Something must come back before the turn (4, 5). The turn, if it is to be the top, must sound past the half (6). The last thing must be known already (7).
+
+**No song of one, two or three parts can do all three. Of the fifteen ways to lay out four parts, two can: A A B A and A A B B.**
+
+These are among the commonest forms there are. *I knew that before I did the sum, so it proves nothing about songs.* What it shows is that they need no custom to explain them.
+
+And step 7 adds one thing. In A A B A, the B stands alone: change it, and nothing else in the song notices. **So the last time A comes back, it should come back changed by what happened, or be heard differently because of it.**
+
+**A made-up tune, by hand** (places of the scale above home):
+
+| Line | Notes | Which way | Pairs of notes in which the later is the higher |
+|---|---|---|---|
+| A | 2 4 3 1 1 0 | easy | 2 |
+| A | 2 4 3 1 1 0 | easy | 2 |
+| B | 3 4 4 5 5 6 | costly | 13 |
+| A, changed | **5** 4 3 1 1 0 | easy | 0 |
+
+Two easy lines make the ground. The third leaves it, climbs, and is the costliest line, three quarters of the way through, where a listener who takes it for the top is more likely right than wrong. The last line sets out from high up, where the climb had got to, and comes home by the known way. Had B not climbed, that 5 would have no reason. *It is an exercise, and not a good tune.*
+
+## 4. What it does not say
+- **It does not say which song is good.** It says what can be known, and when, and what a thing costs. A dull song can do all of this.
+- Nothing here is about feeling, or harmony, or what the words mean.
+- Nothing about the breath is claimed for music that nobody sings.
+
+## 5. Where the pieces pull against each other
+- **Easy against costly** (A26, A32). Not a quarrel: a costly line shows only over easy ground.
+- **Bringing back against moving on** (A14, A16, A35). Each return is a line not spent on something new. The least that memory needs and the least that a whole needs are different sums, and nobody has joined them.
+- **The same again against changed** (A25 (iv), A35). Keep its rests, change a note. *Nobody has measured how much may change.*
+- **Letting go against holding** (A28, A35). The parts may go. What they come to stays.
+- **Two accounts of an ending** (A29, and Hansen and others 2021): a stop that was expected, or the place where the next thing is least sure. Not decided.
+
+## 6. What is proved, what it leans on, and what would break it
+| Claim | Entries | Mark | Leans on | What would break it |
+|---|---|---|---|---|
+| A slip shows at a place known beforehand | A35 (i), (iii) | known mathematics; the step to a tune is ours | L1, and a **want** on no list (Aristotle's whole) | a cheaper way to hear one slip, for a listener to whom a tune moved is the same tune |
+| The beat is for the waits | A24 | proved under its assumptions | **company** | people singing together across long waits as well without a count |
+| A line is a breath; which way round it is; where high is cheap | A25, A26, A30, A31 | proved under its assumptions; A26, A31 known, applied | **the body**, one register | a high note no dearer at the end of a breath than at the start |
+| Weak ties that do not follow from each other hold a line | A34 | known mathematics; one study of memory | the ties being strangers | lines with more such ties lost as often as lines with fewer |
+| A first ending needs something besides the order of lines | A29 (i), (ii) | proved; (ii) leans on **the body** | L1, L4 | a first ending heard as surely in a tune that cannot be sung |
+| Returns teach where endings fall | A29 (iii), C13 | worked on made-up forms | a listener who counts fairly | a round that ends no more completely the third time than the first |
+| A change is larger the longer the ground has held | A28 | known, applied | a listener who allows for change and is told no rate | a turn after one line felt as large as a turn after four |
+| A top can be known only past the half | A33 | proved | L4, and no ruler for how high | tops felt *as tops,* while they sound, as surely before the half as after |
+| What costs is taken as what matters | A32 | known in economics | a **premise** on no list; and that makers have a reason to make every line seem important | effort heard and not taken for emphasis (said of Akan speech) |
+| When a thing is worth holding | A27 | proved for one kind of listener | that listener | — |
+
+**On tonight's two parts:** *a body* carries step 2, and so the first ending. *Company* carries the beat, in step 1. Steps 3, 4, 5, the half in step 6, and the whole of section 3 stand on neither.
+**Two wants or premises are on no list and are not being asked for:** Aristotle's whole (steps 1 and 7), and *costly means important* (part of step 6).
+**A35 (ii), the law of room, is left out** until the other windows agree on it.
+
+## 7. Where another window disagrees
+*Kept open, at the maintainer's word. Each will be entered here in its own words.*
+
+**Two guesses of mine, marked as guesses:** (a) a refrain may do for verses what home does for steps: a place known beforehand, at which each verse must arrive. (b) The turn and the top want the same place for two different reasons, one from forgetting and one from ranking. If that is right, it is why a bridge is so often the high point.
+
+*Section 3 counted by hand and by listing the fifteen forms. No song was opened.*
