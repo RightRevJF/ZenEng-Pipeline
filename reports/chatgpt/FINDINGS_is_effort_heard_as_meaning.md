@@ -513,3 +513,101 @@ The strongest revised statement is:
 > Listeners can infer actual physical effort from some involuntary vocal indices in strenuous speech; they can also infer effort from controllable acoustic cues in singing. They use singability to constrain expectations for sung melodies. But no study found here shows that listeners convert a note's actual breath-dependent cost into a judgment that the note or lyric matters more.
 
 This corrects the earlier report's overly broad implication that actual effort is never inferable from voice, while preserving the conclusion that the high-note/low-breath-to-importance link is unknown.
+
+
+---
+
+## Addendum 3: the bodily premise “high note costs more when the breath is low” needs a narrower statement (29 December 2026)
+
+The maintainer's first clause is a physiological premise, not yet a measured listener fact. I checked the main singing-respiration sources to distinguish pressure, muscle activity, and actual metabolic/subjective cost.
+
+### K. Sundberg (1992): two pressures vary in different ways
+
+Sundberg, J. (1992). “Breathing Behavior During Singing.” *STL-QPSR*, 33(1), 49–64.
+
+**Access:** full open-access 16-page review/article inspected.
+
+- Higher pitches generally require higher subglottal pressure than lower pitches; Sundberg illustrates this with alternating octave pitches and ascending chromatic scales from a professional male singer.
+- The pressure required for each note depends on both pitch and loudness.
+- The passive recoil forces of lungs and rib cage vary with lung volume. At high lung volume, passive expiratory recoil can produce more pressure than a soft note requires, so inspiratory muscles may have to brake it. As volume decreases, this braking requirement falls. Below the resting/FRC region, rib-cage recoil becomes inspiratory; expiratory muscles must increasingly generate pressure to maintain the target phonation.
+- Therefore, maintaining the same subglottal pressure across a phrase requires changing muscular activity as the breath runs down.
+
+This is a strong physiological rationale for why the same target pressure may demand different muscular strategies at different lung volumes. It is not a direct measurement of subjective or metabolic cost, nor a measured cost surface for every pitch × breath-state combination.
+
+Full text: https://www.speech.kth.se/qpsr/1992/1992_33_1_049-064.pdf
+
+### L. Thomasson (2003): trained singers can hold pressure steady as lung volume falls
+
+Thomasson, M. (2003). “Effects of Lung Volume on the Glottal Voice Source and the Vertical Laryngeal Position in Male Professional Opera Singers.” *TMH-QPSR*, 45(1), 1–9.
+
+**Access:** full open-access nine-page report inspected.
+
+- Nine male professional opera singers (three tenors, three baritones, three basses; ages 29–45) sang repeated /pae:/ syllables at three pitches and three loudness levels, starting at maximum lung volume and continuing until out of air.
+- The analysis compared high lung volume (about 87% of each singer's usable volume range) with low lung volume (about 20% of that range).
+- **Subglottal pressure did not significantly change with lung volume** (mean 16.4 vs 15.8 cm H₂O; p=.169). The authors interpret this as trained singers efficiently compensating for changes in passive recoil.
+- Higher pitch did require higher subglottal pressure (F(2,16)=53.105, p<.001); higher loudness also raised pressure.
+- Lung volume did change other voice-production measures: vertical larynx position rose at low volume; peak-to-peak flow was higher at high volume; some glottal parameters changed with pitch and loudness.
+
+This is a critical qualification: **the high note at low breath does not necessarily show up as a fall in subglottal pressure or as a simple acoustic failure.** Professional singers compensate. The compensation may require more active muscle work, but this study did not measure the energetic cost of that compensation.
+
+Full text: https://www.speech.kth.se/qpsr/2003/2003_45_1_001-009.pdf
+
+### M. Iwarsson, Thomasson & Sundberg (1998): untrained voices behave differently
+
+Iwarsson, J., Thomasson, M., & Sundberg, J. (1998). “Effects of Lung Volume on the Glottal Voice Source.” *Journal of Voice*, 12(4), 424–433. DOI: 10.1016/S0892-1997(98)80051-9.
+
+**Access:** PubMed abstract and publisher summary only.
+
+Twenty-four untrained subjects phonated at different pitches and loudness levels at different lung volumes. With decreasing lung volume, subglottal pressure, peak-to-peak flow amplitude, and glottal leakage tended to decrease, while closed quotient increased. This contrasts with Thomasson's trained professional singers, who maintained subglottal pressure across lung volume.
+
+The contrast is important: singer training and technique change the relationship between breath volume and the acoustic/pressure output. One fixed listener/body cost law is unlikely to fit trained and untrained voices equally.
+
+### N. Pettersen et al. (2005): high pitch and demanding singing recruit additional muscles
+
+Pettersen, V., Bjørkøy, K., Torp, H., & Westgaard, R. H. (2005). “Neck and Shoulder Muscle Activity and Thorax Movement in Singing and Speaking Tasks with Variation in Vocal Loudness and Pitch.” *Journal of Voice*, 19(4), 623–634. DOI: 10.1016/j.jvoice.2004.08.007.
+
+**Access:** abstract and indexed full-text sections only.
+
+- Eight advanced conservatory singers (four women, four men; ages 22–28) performed glissandi and short singing/speaking tasks while surface EMG measured sternocleidomastoid, scalenus and upper trapezius activity.
+- At high pitches in glissando, inspiratory-phased sternocleidomastoid and scalenus activity produced a counterforce to upper-thorax compression.
+- Upper trapezius contributed to expiration during demanding singing with long breathing cycles; its activity was lower in simplified singing with short breathing cycles and was essentially absent in simplified speech.
+
+This shows that singing pitch and breathing demand recruit different muscle strategies. It does not quantify metabolic cost or isolate a high note at the end of a depleted breath.
+
+### O. Salomoni, van den Hoorn & Hodges (2016): professional singers use individualized respiratory coordination
+
+Salomoni, S., van den Hoorn, W., & Hodges, P. (2016). “Breathing and Singing: Objective Characterization of Breathing Patterns in Classical Singers.” *PLOS ONE*, 11(5), e0155084. DOI: 10.1371/journal.pone.0155084.
+
+**Access:** full open-access article inspected.
+
+Seven professional classical singers and four untrained participants were assessed during quiet breathing, a standard song, and a self-chosen piece. Classical singers used a greater abdominal contribution and more asynchronous rib-cage/abdominal coordination during singing than untrained participants. The study documents skilled respiratory coordination and substantial individual variation; it does not measure a pitch-by-breath cost function.
+
+Full text: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0155084
+
+### Physiological verdict for A23
+
+The literature supports:
+- higher pitches generally require higher subglottal pressure;
+- the pressure required also depends on loudness, vowel/phonation strategy, register and singer;
+- passive respiratory recoil changes substantially as the breath is used;
+- singers recruit different muscle strategies to maintain target pressure;
+- trained singers can keep pressure relatively stable at low lung volumes, whereas untrained subjects may show declining pressure.
+
+The literature does **not** yet establish:
+- a universal scalar “cost” equal to subglottal pressure;
+- a measured convex energy cost of producing pressure across all singers;
+- a direct joint cost curve for pitch × lung volume × loudness × register;
+- that every high note becomes more costly as the breath runs down;
+- that a listener can infer this cost from the score or the sound alone.
+
+So the bodily intuition is plausible and partly grounded, but the exact A23 cost law is still a model assumption. In particular, **pressure is a controlled output, not a direct measure of muscular work**. The professional-singer result shows that pressure can stay nearly constant while lung volume falls; the extra compensation is likely real, but the study did not quantify the associated effort or metabolic cost.
+
+### Updated bridge to the listener question
+
+The complete proposed chain now has three separate unsupported/partly supported links:
+
+1. **Pitch and lung state → actual bodily cost:** supported mechanistically, but the joint cost function and convexity are not directly measured.
+2. **Actual bodily cost → audible vocal cue:** sometimes supported for strenuous speech via involuntary tremor; not directly established for a singer's high note late in a breath. Acoustic cues can also be simulated in singing.
+3. **Audible cue / inferred cost → perceived importance:** speech evidence supports emphasis from acoustic effort cues; the direct inference from *actual breath cost* to a note's musical or lyrical importance remains unknown.
+
+This is the most precise current boundary: the body/breath mechanism may constrain what can be sung and may shape what is heard, but the proposed numerical cost function and its semantic interpretation should not be treated as established facts.
