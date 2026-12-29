@@ -169,3 +169,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_contour_marks.py` (28 Dec): the engine's two contour marks (27.48, fix 257) beside ledger A26 on all 15,625 lines of six notes on five heights; forecast first; two of three forecasts held.
 
 `one_state_s10_beside_a26.py` (28 Dec): the engine's line score S10 (design_judge.py, how a line leaves its top) beside ledger A26 on the same 15,625 lines; forecast first; all three forecasts held; S10 passes three in four wrong-way lines.
+
+`one_state_stop_learned.py` (29 Dec): a check on ledger A29 (ii): a listener told only a breath's longest length, and fair among all line lengths, expects a stop as 1/(T - u) before any line and learns the hump from the song; against one chance of a stop per beat. Forecast first; all five held.

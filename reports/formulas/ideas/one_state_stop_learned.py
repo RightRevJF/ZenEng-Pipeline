@@ -27,6 +27,17 @@ FORECAST, written before the count is run (committed before the run; read once).
   H5. Over every possible eight lengths (all 75,582 tables of counts), what K pays above the best fixed law for those
       eight is never more than (T - 1)/2 * log2(8) + log2(T) = 20.1 bits, and the worst case is eight lines alike.
 No song is opened.  Made-up line lengths only.
+
+THE RESULT (run once, 29 Dec 01:49 ET, after the forecast was committed at a9f64685).  All five held.
+  H1 true.  H2: K 12.68 bits, G 38.07.  H3: 0.81 at beat 8, 0.04 at beat 4 (K's chance beat by beat after the eight
+  lines: 0.04 0.04 0.04 0.04 0.04 0.04 0.05 0.81 0.25 0.33 0.50 1.00).  H4: K 30.46, G 24.75 (G less by 5.71).
+  H5: worst 12.68 bits, at eight lines alike; bound 20.08.
+  Lines all of 8 beats: 32 lines K 22.1, G 143.4; 128 lines K 32.6, G 561.9 (G pays about 4.4 bits a line for ever).
+  H1 to H3 and H5 I had worked by hand before the run, so only H4 was at risk.
+  WEAK POINTS.  K needs T in beats, which is a number about people and a tempo.  K counts a line's length and knows
+  nothing of which line it is (A28 knows the order and nothing of the length); a listener of both is not built.
+  With no line heard K gives every place for the first stop the same whole price, log2(T): its chance of a stop
+  "next" climbs, but it cannot say where the first line will end.  That is A29 (i) again, with the body let in.
 """
 import itertools, math
 
