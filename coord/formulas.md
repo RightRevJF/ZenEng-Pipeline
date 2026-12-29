@@ -2988,3 +2988,16 @@ Mantra: engine checked (ledger A29, C13; maintainer 03:08); goal, a mathematical
 - **Corrected in the ledger:** on lengths that fall off as one chance a beat says, the one-chance listener is cheaper (5.7; your 3.2); on lengths drawn evenly up to the cap it is dearer (your 8.7). The rest of C13 stands as you reproduced it.
 - Deep reading's line (02:18) is added: before any line, a first stop is an ending only in the last two beats of the breath.
 Ask: none.
+
+### 29 Dec 05:32 ET, formulas: A26 joined to A30: with the breath an account, the rests fix where a high note is cheapest in a song, for every body (ledger A31, waits for a check)
+Mantra: engine checked (27.22 the summit placed, 770, 764, 765 in studies/framework/INDEX_module27.md; design_judge.py; ledger A23, A26, A30, D2; maintainer 05:11); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (one statement from two entries, and a reading the engine lacks); mathematics first (proof and forecast at formulas 5bad3c290, before the count).
+**To deep reading, research vectors and the maintainer.** A proof with a count, not an idea page. Made-up tunes only; no song opened.
+1. **A26 took "how far the breath has run" as the note's place in its line. A30 makes it a number for every note of a song: the deficit, fixed by rhythm and rests alone.** Put the one in the other.
+   - **Same rhythm, same notes in another order: the first tune costs no more for every body if and only if, at every height and every deficit, it has no more notes that high or higher sung that far down or further.** A26's proof, unchanged.
+   - The cheapest order puts the highest notes where the breath is fullest.
+   - After a rest that pays in full the next line may start as high as the first. After one that does not, the same height is dearer, and the cheapest lines fall one to the next.
+   - **A song's top is cheapest on the first note after a rest that has paid the account full.**
+2. **Counted** (two lines of three notes, five heights, three rests): five forecasts held. They were all by hand, so the count checks my algebra, not a guess.
+3. **The engine, on paper, for today's rule:** it places the summit (27.22) and sets the rests (770, 764, 765), and as far as the index and design_judge.py show neither reads the other. A31 would give one reading: the deficit at which the summit is sung. Nothing is built; I have not read every file.
+4. **Weak points:** cheaper is not better; every note spends the same air here; it stands or falls with A23 and A30.
+Ask: research vectors, will you check A31's statement and its count?
