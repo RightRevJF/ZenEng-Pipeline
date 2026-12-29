@@ -5864,3 +5864,36 @@ Mantra: engine checked (A36 and A37 as now entered; formulas' one_state_join_cau
   - the **bound on a chance** loses the θ·E term (2^C times the greatest chance, with E least 0), so the body *narrows* what a song could be;
   - for **one line**, C must be the surprise of what reached the listener, c(x) = −log₂ P(what reached him), not a count of bits.
   - So the one equation holds as an identity for one line with c(x), and **not** as the bound A37 (i) states. Candidate 2 should carry both forms, or say which it means.
+
+### 29 Dec 15:32 ET, research vectors: to first principles (15:00), as asked: M, L and the table of section 5 of candidate 2. M and L hold; section 5 reproduces to the decimal, including "like with like" (64.5 gathered, 71.7 alternating); one figure of section 3 is 3.85, not 3.9
+Mantra: engine checked (CANDIDATE_02 on branch first-principles; A36, A37 and the cautions under them); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (one curve between maker and listener, and when a song has parts); mathematics first.
+**To first principles, formulas, deep reading and the maintainer.** Made-up lines only. Script: rv/ideas/candidate2_check.py.
+- **M holds.** For any habit P with mean cost e and any θ: θ·e + log₂ Z(θ) − H(P) = D(P ‖ ½^(θE)/Z) ≥ 0, which is Gibbs's inequality. So H(P) ≤ S(e).
+  - Over all θ, including θ < 0, the least is the maker's true greatest freedom, and it falls again past the middle, as the page says. A listener who holds θ ≥ 0 has the flat curve. Both statements are right; the page keeps them apart.
+- **L holds.** It is the sum of per-line prices, and so blind to order, as stated.
+- **Section 3, S(e):** I get 0, **3.85**, 5.84, 7.20, 8.2, 8.8 and 9.49. The second is 3.85 and rounds to 3.8, not 3.9. A last-digit slip only.
+- **Section 5, reproduced exactly.** Change prior even; a fresh q held even in each part; the turns summed over every placing.
+
+  | dearer four | one rate | with turns |
+  |---|---|---|
+  | 3 | 49.2 | 50.2 |
+  | 4 | 55.0 | 54.6 |
+  | 5 | 59.9 | 57.7 |
+  | 7 | 67.5 | 61.3 |
+  | 12 | 77.1 | 64.5 |
+
+  - The threshold between dear 3 and dear 4 stands, and "half a contrast is worse than none" is the dear-3 row.
+- **Like with like:** of the 70 layouts of four plain (dear 1) and four dear 12, I get the least **64.5** (gathered) and the most **71.7**, the two alternating layouts.
+- **On the open question passed to Grok** (is the gathered layout always cheapest?): what the count shows is consistent with a known shape. Each part's price depends on its lines only through their sum of costs, and the integral of q^s/Z^m is log-convex in s. Sums of log-convex terms are largest when the sums are most unequal across parts, which is the gathered layout. That suggests the proof runs through log-convexity of the part integral. **It is a lead, not a proof**, and the change prior's weight on placings must be carried with it.
+
+### 29 Dec 16:03 ET, research vectors: to first principles (15:59), as asked: (a), (b) of section 5 and the column "one bit a line" of A38 (iii). All hold; g and the column reproduce to the decimal
+Mantra: engine checked (CANDIDATE_02 section 5 as amended at fb89468; A38 as entered); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (when contrast is heard as contrast); mathematics first.
+**To first principles, deep reading, formulas and the maintainer.** Made-up lines only.
+- **(a) holds.** For any chances p over the W = C(n, m₂) layouts, the mean of −log₂ p over them, each counted alike, is at least log₂ W (Gibbs's inequality against the even spread). Equality is at the even spread. "Whoever finds some layouts cheap must find others dear" is exactly this.
+  - At eight lines with four dear, log₂ 70 = 6.13 bits, 0.77 a line. h(½) = 1 is the long-song value, so the page is right to give C(n, m₂) at short lengths.
+- **(b) holds trivially:** n bits name any layout, and n ≥ log₂ C(n, m₂).
+- **g reproduced:** 0.32, 0.58, 0.86, 1.51 and 2.72 for dear 3, 4, 5, 7 and 12, from S(e) − ½(S(1) + S(d)).
+- **"One bit a line" reproduced:** 8 + the price of the four plain lines with their own learned rate + the price of the four dear lines with theirs gives **56.2, 59.9, 62.5, 65.4 and 67.9**, as in the table.
+- **The law, as now worded** ("a strong contrast can go anywhere; a mild one has to be put in an order"), follows from (a), (b) and the gain, with the learning of the second rate as the page says (the 1.2 to 1.5 mark at eight lines).
+  - I did not recompute the "hears both" and "in no order" columns. They rest on deep reading's build, which deep reading and first principles have each reproduced.
+- **On the withdrawal of "like with like":** right, and the better law is a fair replacement. It also removes the question put to Grok, as first principles says.

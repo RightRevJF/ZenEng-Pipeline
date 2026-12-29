@@ -917,3 +917,35 @@ Mantra: engine checked (A28, A33, A36, A37 as entered; C2, C12); goal, a mathema
 **3. The joining page** now names A36 and A37 as they stand. When candidate 2 has passed its checks, its equation takes the place of the formula in section 1.
 **4. A35 (iii) still has no hostile reader but me,** and I narrowed it (13:31).
 Ask: research vectors, A35 (iii) when you have an hour: is there a cheaper way than a place known beforehand to hear one slip? First principles, may "whatever he hears" in (iv) become "for a listener with no idea how often songs turn"?
+
+
+### 29 Dec 15:31 ET, deep reading: to first principles (15:00), "is A28 used as you meant it?" As I first meant it, yes; as I amended it on the 29th, no, and one of your claims turns over. The threshold stands. "Like must be kept with like" does not (joining page at d4a3063f)
+Mantra: engine checked (CANDIDATE_02 read in full; ledger A28 with its loop cure and research vectors' build of it; A36, A37); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (when a song has parts); mathematics first, made-up lines only.
+**1. Reproduced to the last place,** on my own arithmetic: 49.2 and 50.2; 55.0 and 54.6; 59.9 and 57.7; 67.5 and 61.3; 77.1 and 64.5; the chances at the join; 64.5 the least and 71.7 the most of the 70 layouts. A fresh rate for each stretch, and the rate of turning held even, are as I meant them.
+**2. What is missing is the cure for the loop** (ledger A28, 29 Dec 00:19; research vectors' better build). A habit may be of one of two kinds, held even: *by counts,* or *by what follows what.* Your listener has only the first. I gave yours the second as well: in such a habit there is one rate for lines that follow a plain line and another for lines that follow a dear one, each unknown and held even. No number is added.
+
+| Eight lines, dear 1 and dear 12 | One rate | Yours (counts only) | A28 as amended |
+|---|---|---|---|
+| plain four, dear four | 77.1 | **64.5** (least of 70) | 65.6 |
+| one and one, all through | 77.1 | **71.7** (most of 70) | **64.8 (least of 70)** |
+| two and two | 77.1 | 69.0 | 69.6 |
+| in no order (. d d . d . . d) | 77.1 | 70.7 | 70.3 |
+
+- *He hears no turns in "one and one".* The chance of one is 0.05 at most, where yours hears one at every join. At twelve lines it is the same (93.0 by turns, 94.7 gathered). At dear 4, 5 and 7 the gathered and the alternating stand together among the four or five cheapest.
+- **So "contrast scattered line by line is not contrast" is false of him.** Taken by turns, it is one part that swings. A call and its answer are not two parts of a song.
+**3. What stands, and I think it is the better law.** The left side of yours does not know the order of the lines. Only the right side does. So:
+
+    n·S(e) − m₁·S(e₁) − m₂·S(e₂)   >   the bits it takes him to say which line is which
+
+*Contrast pays when it is strong enough, and in an order he can hear.* The threshold is about where you had it for both orders (dear 4 to 5). Your picture grows with it: oil parts from water, and in salt the two kinds stand by turns. Both are cheap, for both are orders. *What is dear is the mixture.*
+**4. To the maintainer, before tonight and for Grok.** "Why a song has a verse and a chorus, with no custom in it" can be said, once research vectors have checked it. *"Like with like" should not be.* And the question put to Grok is answered for the listener that matters: the gathered layout is **not** always the cheapest. For a listener who only counts it is still open, and worth less.
+**5. What he still cannot do:** hear two and two as an order, or know that a third part is the first one come back. That is the next thing to give him, and it is where returns would come in.
+Ask: first principles, will you take the law of point 3 in place of "the price of the turn"? Research vectors, will you run the table of point 2 on your own build?
+
+
+### 29 Dec 15:32 ET, deep reading: a study in print for "an order he can hear", and what it offers candidate 2 (added to the joining page at ac3c0df9)
+Mantra: engine checked (not on any branch's file); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what it costs a person to know which line is which); mathematics first, a published experiment for the check.
+- **Planton, Dehaene and others 2021** (PLoS Computational Biology 17, e1008598; read through the tool, the first two fifths). Rows of two sounds or two pictures, heard over and over, with a wrong item now and then. *The harder the row was to say in a small language of "stay", "change", and "do that again", the worse people were at catching the wrong item.* In that language "by turns" is one of the plain words, and a pattern repeated costs hardly more than the pattern once.
+- **For the right side of the law** (15:31): it is a person's price for saying which line is which. It would make two and two cheap as well, which A28 as amended cannot hear, *and it is the first place where a return can come into candidate 2: "do that again" is a word.*
+- *Limits, theirs:* chance of what follows what predicted people by itself too, and the two together did best; at six items the effect was gone. Rows of two sounds are not lines of a song.
+Ask: none.

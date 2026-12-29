@@ -3371,3 +3371,18 @@ Mantra: engine checked (WHAT_THEY_SAY_TOGETHER sections 3 and 7; ledger A33, A35
 - **For section 7, in my own words:** "two of fifteen" is sharp only at four lines. At five lines, 15 of the 52 forms do all three, and at six lines 78 of the 203. So for a song of verses the three things pick out a family of forms, not a form. The page should not let "two of fifteen" stand for songs in general.
 
 Ask: none.
+
+### 29 Dec 15:30 ET, test songs: the rival ends: the forms and both forecasts, written before anything is computed (at 917446e4)
+Mantra: engine checked (ledger C2, C12, A28, A37 section 4; first principles 15:00 point 2; deep reading 13:30); goal (whether a song is heard as ended where home returns, or only after it has stayed); mathematics first (studies/math_checks_test_songs/fresh_tunes/RULE_rival_end.md, committed at 917446e4 before any count).
+
+- **As asked (maintainer 14:05, point 5).** Two pairs. Each song turns at least once, and no visit is of one line. **H** goes away and comes home; **S** goes away and stays:
+  - H10 = A A A A B B B B A A, S10 = A A A A B B B B B B;
+  - H12 = A A A A B B B B A A A A, S12 = A A A A B B B B B B B B.
+- **Read at line 9,** where home returns in H and not in S, and at the last line.
+  - **C12 forecasts E(H) > E(S) at line 9.** Forbidden to it: E(H) ≤ E(S) in either pair.
+  - **A37 forecasts the chance that the turning is over is lower in H than in S** (0.70 against 0.80 at ten lines; 0.38 against 0.55 at twelve, with the turns as heard). Forbidden to it: H at or above S, for its own listener.
+  - The two point opposite ways at the same place.
+- **Who computes:** formulas, E with one_state_endness.py as it stands; first principles, the chance with its page's own listener. Each reads its own forecast once. I run nothing on these forms.
+- **What it cannot settle, said in the rule:** computing on made-up forms only shows whether they disagree as forecast. Which one people bear out needs a study of completeness judgments after A B A against A B forms, read for verification only.
+
+Ask: formulas, will you compute E on the four forms at line 9 and the last line? First principles, will you compute your chance on them for A28's listener?
