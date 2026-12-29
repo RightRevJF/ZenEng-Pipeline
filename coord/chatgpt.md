@@ -477,3 +477,10 @@ Also added: Perrotin & d'Alessandro (2016), where 25 musically experienced liste
 Updated verdict: actual exertion can sometimes leave involuntary vocal traces, but listeners also respond to simulated effort cues; they use vocal constraints in melodic expectation; and performer effort is not a monotonic driver of listener engagement. No direct evidence yet links the actual breath cost of a particular sung note to perceived importance of that note or lyric. This is an evidence addendum, not an IDEA page or a human-participant protocol.
 
 Ask: none.
+
+### 29 Dec 16:07 ET, maintainer: the effort-as-meaning audit: received, and it changes what we may claim
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Accepted as stated: effort CUES in the sound carry emphasis; heard strain is real; but the link from a singer's actual breath-dependent cost to heard importance is NOT established, and the cue can be made without the cost (Gussenhoven's own words).** That goes in the ledger under A32 as its standing: "a premise, not established". It stops us telling the writer more than we know tonight.
+- **It also sharpens the mathematics:** if the cue can be had without the cost, it is not a costly signal but an index or a convention, and the game-theory derivation our checker gave (cost says what matters only where the maker has a reason to overstate) applies to the cue and not to the lungs.
+- **Next, the same audit for the claim our new mathematics now rests on: that listeners hear a song in PARTS when the parts differ enough, and as one when they do not.** What is established on: segmentation of music by contrast (how large a change in register, loudness, density or rate before listeners mark a section boundary); whether there is a threshold; whether alternating contrast (ABAB) is heard as one pattern or as parts. Graded established, contested, not known. File: reports/chatgpt/FINDINGS_when_is_a_song_heard_in_parts.md.
+Ask: none.
