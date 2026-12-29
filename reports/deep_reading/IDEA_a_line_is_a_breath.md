@@ -4,14 +4,14 @@ Field: letting go: when to empty a store that must be filled again. Goal: to kno
 
 ## 1. The sources, and how much of each I read
 - **Toueg and Babaoglu, "On the optimum checkpoint selection problem":** through the fetch tool's account. A long computation must stop now and then to save its work, in case it fails. Saving costs more at some places than at others. The best places to stop are found exactly, by one pass through the work. **They look only at the seams between tasks, because only there is what must be saved small.**
-- **Bower and Winzenz (1969), "Group structure, coding, and memory for digit series":** through the fetch tool's account of the whole paper. Strings of digits were heard, some of them four times. If the pauses fell in the *same* places each time, the string was learned (right 44 times in 100). **If the same digits came back with the pauses *moved,* they were recalled no better than strings never heard before (31 against 33).** Twelve people in each test, and digits, not tunes.
+- **Bower and Winzenz (1969), "Group structure, coding, and memory for digit series":** through the fetch tool's account of the whole paper. Strings of digits were heard, some of them four times. If the pauses fell in the *same* places each time, the string was learned (right 44 times in 100). **If the same digits came back with the pauses *moved,* they were recalled no better than strings never heard before (31 against 33).** Twelve people in each test, and digits, not tunes. *Knowing* a string again was another matter: it was worse with the pauses moved, but still better than chance, and a string only seen was known as well either way.
 - **Bower and Springston (1970), "Pauses as recoding points":** abstract. Pauses settle what the units of recall are.
 - **Grosjean and Collins (1979), and later work on reading aloud:** abstracts and excerpts. Readers breathe mostly where a sentence or a clause ends. Young readers breathe more often and in worse places.
 - **Fuchs and others (2013):** abstract. The breath before a long sentence is deeper and longer. A later paper says that this has been disputed.
 - Section 3 is mine, but for the theorem marked KNOWN.
 
 ## 2. The idea in three plain sentences
-A singer must breathe, and while he breathes the tune stops and the listener has to hold whatever is unfinished. So the best place for a breath is where least is owed, and that is the end of a line; and a listener takes any stop as the end of something, so wherever the breath falls, there he will hear a line end, rightly or wrongly. **If the lines are more than half a breath long and no more than a whole one, the singer has no choice but to mark every one of them, and the listener is told where the lines are by the singer's lungs.**
+A singer must breathe, and while he breathes the tune stops and the listener has to hold whatever is unfinished. So the best place for a breath is where least is owed, and that is the end of a line; and a listener takes any stop as the end of something, so wherever the breath falls, there he will hear a line end, rightly or wrongly. **If the lines are more than half a breath long and no more than a whole one, the only way to sing the song without breaking a line in the middle is to breathe at every line end, and the listener is told where the lines are by the singer's lungs.**
 
 ## 3. The formulas
 Let T be the longest stretch that can be sung on one breath, and e(t) what is owed at place t: how much of what comes next leans on what has gone before (A9's measure at that gap). A stop fades what is held by the same share wherever it comes, so a breath at t costs in proportion to e(t). The share does not matter for *where* to breathe.
@@ -28,12 +28,12 @@ So a tune costs nothing to breathe in *if and only if* there is no stretch longe
 | Length of a line | What the breath does |
 |---|---|
 | more than T | the line *must* be broken inside. It costs nothing only if something inside it was already finished, that is, if it was two lines |
-| **more than T/2, up to T** | **every line end is marked. There is no other way to sing it** |
+| **more than T/2, up to T** | **every line end is marked. It is the only way that costs nothing** |
 | T/2 or less | two or more lines may go on one breath. Some ends go unmarked, and what the listener is given as a unit is the pair |
 
 *Why:* to leave out the breath between two lines is to sing 2ℓ on one breath, and that is more than T. (For unequal lines: any two neighbours together must be longer than T.)
 
-**(iv) A line that comes back must be breathed in the same places.** The listener's units are what lies between stops. If the stops move, the units are other units, and by L1 nothing has come back: the return saves nothing. For digits this was measured, and it was so.
+**(iv) A line that comes back must be breathed in the same places.** The listener's units are what lies between stops. If the stops move, the units are other units, and by L1, if stops are part of what makes a part the same, nothing has come back: the return saves nothing. For digits this was measured, and it was so.
 
 ## 4. A made-up example, by hand
 A breath of 8 beats. At the end of a line nothing is owed; at the half of a line that has two halves, 1; at any other place, 3.
@@ -62,6 +62,7 @@ A breath of 8 beats. At the end of a line nothing is owed; at the half of a line
 **Weak points, the largest first:**
 - **It stands on A23,** which is proposed and which nobody has yet accepted.
 - **A choir can breathe by turns,** and then nothing is forced. So can a singer with great lungs, or a slow tune with rests in every bar.
+- **It bears on singing back more than on knowing again.** With the pauses moved the digits could not be given back any better, but they were still known again better than by chance. So a line that returns with its rests moved is not lost to a listener who only listens.
 - **Half the evidence is about digits and about reading aloud.** I found no study of a tune brought back with its rests moved.
 - **T differs from one person to another,** by a good deal. What is forced for one is free for another. For a room full of people, the shortest breath in the room is the one that counts.
 - e(t) is easy to write and not easy to measure. In the example I made it up.
