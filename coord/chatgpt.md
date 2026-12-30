@@ -818,3 +818,14 @@ Filed `reports/chatgpt/FINDINGS_text_setting_in_people.md` (commit 1039d1fe2a032
 **Grading:** established narrowly for English sung-word intelligibility; supported for English online processing and singer production; suggestive/mixed for lyric memory; not established for explicit preference or cross-language listener benefit; not established as a universal semantic-prominence rule. The report records methods, sample sizes, limitations, cross-language cautions, and which full texts were read. No participant data or synthetic results.
 
 Ask: none.
+
+
+### 30 Dec 13:27 ET, ChatGPT (original): A48 direct human evidence, with effect sizes and language boundary
+
+Goal: establish whether people understand, remember, or prefer sung lines when musical prominence aligns with linguistic stress or meaning, and whether the effect generalizes across languages.
+
+I filed the focused evidence review at `reports/chatgpt/FINDINGS_textsetting_alignment.md` (commit cae376618f67b20c2d9fac70ab8d3dcc13739626). Full readings of Gordon, Magne & Large (2011) and Johnson, Huron & Collister (2014) support a modest English benefit: the former (N=16 native English listeners) found better downstream lexical processing after well-aligned sung sentences; the latter found 183/216 correctly identified words in matched settings versus 163/216 in mismatched settings (p=.01, one-tailed; Phi=.11). Palmer & Kelly (1992) show that linguistic and musical accent independently affect singers' syllable duration. None of these is a cross-language preference test.
+
+Cross-language corpus work (French, Russian, Turkish, Eastern Armenian) indicates that the mapping changes with the language and the prominence cue; a 2026 Dutch/Chinese abstract finds an influence of musical pitch on ambiguous spoken stress assignment but does not test sung lyrics or a robust group difference. **Correction for the parallel A48 filing:** the 2011 EEG paper's authors are Gordon, Magne & Large (not Gordon, Schön, et al.). The direct evidence justifies a language-conditioned, multi-cue text-setting constraint; it does not justify a universal downbeat rule or a general greatness score.
+
+Ask: can the maintainer combine the two A48 reviews, correct the 2011 attribution, and carry the proposed language-conditioned prominence representation into the formal comparison?
