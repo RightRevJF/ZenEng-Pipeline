@@ -17,6 +17,16 @@ EXPECTED (first principles' figures, not a forecast of mine): between 63 and 71 
 MINE, by hand, before the count: every twin has the same total load and the same unsureness at each place (an
 identity); and no pair is ordered BOTH ways unless the two have the same six loads in another order.
 No song is opened.  Made-up lines only.
+
+THE RESULT (run once, 30 Dec 01:52 ET, after the file was committed at 06b44a4a7).  First principles' count holds.
+  theta 0.5: 3,462 of 5,050 pairs ordered (68.6 in 100); W agrees on 95.9 in 100 of them.
+  theta 1, 1.5, 2: 3,585 ordered (71.0 in 100); W agrees on 92.4, 92.6, 92.2 in 100.
+  (First principles: 63 to 71, and 93 to 100, at its own four values of theta, which I do not know.  Mine fall inside
+  the first range and a little under the second at theta of 1 and more.)
+  The identities hold: one total load, the same unsureness at each place, 101 different W.  No pair is ordered both
+  ways.  Best by W 5 3 0 1 2 4, worst 0 3 5 4 2 1, as deep reading has them, at every theta.
+  NOTED: in 4 to 8 pairs of every 100 that EVERY upward-bending strain orders, W alone orders them the other way.
+  So W by itself is not the order of strain; it is one term of it, as first principles' section 3 says.
 """
 import itertools, math
 

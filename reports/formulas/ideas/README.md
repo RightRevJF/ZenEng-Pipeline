@@ -191,3 +191,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_search_and_sameness.py` (29 Dec): ledger A41 (iv) and my best-of-n law (IDENTITY.md) are one law on two scales: a search of T drafts spends log2 T bits of the maker's freedom and buys about r^2 of them in worth (more than r^2 in the mean at middling r); the rest is the judge's taste, paid for in sameness. Forecast first; two of my bands failed.
 
 `one_state_kept_not_summed.py` (29 Dec): first principles' figures in A43 (vii) reproduced; the identity that a line's last note carries, as its own share of the effort, exactly its height; and my candidate fact for the wall: what is kept of a line is not its sum (peak and end), so effort kept parts twins where effort summed cannot.
+
+`one_state_spread_of_load.py` (30 Dec): first principles' count on the spread of load among the 101 twins checked on my build: 69 to 71 in 100 of pairs are ordered for every strain that bends upward; deep reading's W agrees on 92 to 96 in 100 of those.
