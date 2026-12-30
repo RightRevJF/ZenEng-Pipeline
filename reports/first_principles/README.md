@@ -9,7 +9,8 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_06_what_a_tune_can_mean.md: if music is a language, what a meaning in it must be; and why the ending of a line speaks (checked by deep reading and formulas; ledger A43)
 - CANDIDATE_07_what_is_left_when_it_is_known.md: one-way things wear out, a road retraced leaves nothing; and why our equation cannot say what brings a person back (ledger A44)
 - CANDIDATE_08_what_a_company_can_hold.md: what follows from L6, songs are often sung in company (ledger A45)
-- CANDIDATE_09_the_order_of_the_lines.md: begin plain and grow dear; what W says of a whole song (waits for a check)
+- CANDIDATE_09_the_order_of_the_lines.md: begin plain and grow dear; in what order a song's lines should come (ledger A46)
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate
+- NOTE_is_the_wall_a_fault_or_a_fact.md: the recount of the 505 with the body's full cost (30 Dec); not a candidate

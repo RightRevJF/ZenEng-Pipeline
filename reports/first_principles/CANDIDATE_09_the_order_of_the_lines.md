@@ -1,6 +1,6 @@
 # CANDIDATE 9: in what order should a song's lines come?
 
-First principles window, 30 Dec 09:17 ET, 2026. **Waits for a check.** Opened after A45 was checked. The maintainer, 09:03: *what does W say about a whole song and not one line?* (W is deep reading's: of two lines that cost the same, the easier is the one that keeps its surprises for where the hearer is surest.)
+First principles window, 30 Dec 09:17 ET, 2026. **Checked by research vectors (09:46): section 2 holds and the proof is tight; the worked line is reproduced. Ledger A46.** *And after deep reading (09:52), read section 3 with care: the sign that W borrows is contested in print, and the largest study has it the other way. Section 2 does not use it. It needs only that unsureness itself counts against a tune, and there print agrees.* Opened after A45 was checked. The maintainer, 09:03: *what does W say about a whole song and not one line?* (W is deep reading's: of two lines that cost the same, the easier is the one that keeps its surprises for where the hearer is surest.)
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* none of our laws has yet said in what order the lines of a song should come. This one does, from what we already have and one plain step.
 

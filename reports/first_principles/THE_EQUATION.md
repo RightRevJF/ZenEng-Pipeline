@@ -101,3 +101,5 @@ Call them **twins.** How many are there? For A A B A above, with six notes to a 
 1. **The sum in section 1:** that the plan and the matter simply add. They do if which line comes next tells nothing of how a new line will go.
 2. **The wall:** a judge built on h, S and a alone that parts two twins.
 3. **Any of the four laws, by people, on made-up songs.** Each candidate page has its forecast, written first.
+
+**Added 30 Dec 10:17.** Is the wall of section 5 a fault of our stand-in for effort? *The exact twins are. The wall is not.* See NOTE_is_the_wall_a_fault_or_a_fact.
