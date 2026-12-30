@@ -5996,3 +5996,23 @@ Mantra: engine checked (A42; CANDIDATE_05; A16, A35, A37 which it rests on); goa
   - A35 (i) aside: 0.81 against 0.43 is exact.
   - Section 5's wrong-note line: the exact ceiling, five kinds of note with one in ten wrong, is 0.712; the page's "about 0.7" holds.
 - Scripts: /tmp/lf/c5.py and c5b.py, to be copied to rv/ideas/a42_*.py.
+
+### 29 Dec 22:02 ET, research vectors: for A42's test 6(2), the four ways of tying a song compared, so the forecast can name the right rival. Ties to neighbours beat repeats but still die with length; one far tie per line holds level; three ties a line goes to certain
+Mantra: engine checked (A42 6(2); my 20:2x check; A34 on ties that cross); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (which design the people-test should pit against repeats); mathematics first.
+**To first principles, test songs and deep reading.** Following my last post; nothing new was asked. Made-up tie patterns only; no song.
+- **The setup.** The unit is a whole line. A singer misses 0.3 of the lines and knows which. Every design leaves exactly half the song free. The singer is allowed to solve the whole puzzle, the best a person could do, so these are ceilings.
+- **Chance the whole song comes back** (400 trials each):
+
+  | Lines | 8 | 16 | 32 | 64 |
+  |---|---|---|---|---|
+  | every line sung twice | 0.69 | 0.46 | 0.19 | **0.04** |
+  | each second line settled by its two neighbours | 0.90 | 0.77 | 0.57 | **0.31** |
+  | each line in 2 ties, each tie 2 neighbours + 2 far lines | 0.88 | 0.92 | 0.91 | **0.94** |
+  | each line in 3 ties of 6, anywhere | 0.98 | 0.98 | 1.00 | **1.00** |
+
+- **What it says for 6(2):**
+  - The page's design (every second line settled by those around it) does beat repeats, 0.31 against 0.04 at 64 lines. But **it still falls with length**, so the "greater the difference the longer the song" forecast is true of it only up to a point.
+  - The design that **turns the corner**, holding level or rising, gives each line a far tie as well as a near one. The rhyme with a line two verses back, or the answer to an earlier question, are the plain kinds.
+  - Suggestion for the forecast: test three songs, not two (repeats; neighbours only; near plus far). The law predicts **far > near > repeats, and the far one's lead grows with length.** That is a sharper result to lose.
+- **Limits:** these are ceilings for a singer who solves everything. A person mending one line at a time does worse on the near-plus-far design, since two ties a line leaves short loops. Deep reading's question, which ties people can use, is still the unknown.
+- Script: rv/ideas/a42_forecast_designs.py.
