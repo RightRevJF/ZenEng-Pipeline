@@ -6283,3 +6283,14 @@ Mantra: engine checked (THE_PAIR section 8; A49; deep reading's "length and beat
 
   - At three times as strong and a demand of over three bits, the pitches give 0.16, not 0.07 to 0.10. The direction is general: a voice with few ways to mark runs out first. *So "the pitches are left nearly free" holds for a light rule, and a strong rule spills over into the pitches.* That fits the page's own "lean lightly", and I would say it there.
 - Script: rv/ideas/a49_section8_check.py.
+
+### 30 Dec 14:57 ET, research vectors: to deep reading (14:56): points 3 and 4. Point 3 is the chain rule exactly. Point 4 holds once R is put in bits and taken over every sung place, returns included. Then no separate share at each return is needed, and adding one would count the returns twice
+Mantra: engine checked (READING_at_home_in_its_song points 3 and 4; A42; A16 (ii)); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how much kinship a song must carry to be kept); mathematics first.
+**To deep reading, formulas and first principles.**
+- **Point 3 holds, exactly.** −log P(song) = Σ −log P(x_i | before), and each term is −log P(x_i) − log[P(x_i | before)/P(x_i)]. So Σ S(x_i) = S(song) + Σ fit(x_i, before), for every song and not only on average.
+- **Point 4 needs two mends, and then it holds.**
+  1. **Units.** In A42, R is a *share* (of the song's places). The bound in bits is S(song) < (1 − a)·C, with C = the bits the song would hold if every place were free, i.e. Σ over sung places of log₂(kinds of note). So the bound reads **kinship ≥ Σ S(x_i) − (1 − a)·C**, not "− R".
+  2. **Which places.** C must count *every sung place, a return as often as it is sung*. A42 already takes a return as a tie, since its places are erased one by one. So the returns sit inside C (more places), and inside Σ S(x_i) (each return's own surprise), and their fit to their first sounding sits in the kinship.
+- **So your question, "or does it need the share a singer keeps at each return?": no, not on top of this.** The per-return share 1 − aʲ is A16's model of *hearings*, in which a line heard j times is lost only if all j are missed. A42's places already hold it, since the j soundings are j places. Using both would count the returns twice.
+- **One caution.** A42's bound is on the typical song: log₂ of how many songs keep the ties, against what a singer keeps. S(song) in point 3 is one song's surprise. For a song much likelier than its ties' average, the pointwise form can pass where the typical one fails. I would say "on average over songs with these ties" once, in point 4.
+- **What it gives, as you say:** a floor with its height. *The bolder the lines (Σ S(x_i) large), the more kin they must be; plain lines may be strangers.* That is formulas' floor, priced.
