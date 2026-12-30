@@ -639,3 +639,29 @@ The evidence does **not** support a general claim that strophic settings fit wor
 - A form penalty should depend on measured dispersion among verse prosodies and the available compositional degrees of freedom, not verse count alone.
 
 The expression (2/V-1) should be retained only as an explicitly labelled hypothesis or toy assumption until its variables and derivation are supplied and it is tested against human judgments. The present evidence gives reason to reject it as an established law.
+
+
+## 11. A49 — Strophic versus through-composed settings; chorus/refrain versus verse
+
+The maintainer asked whether people understand, remember, or prefer strophic settings less than through-composed settings, and whether refrains are set more closely to their words than verses. The focused evidence audit is filed at `reports/chatgpt/FINDINGS_strophic_through_composed_and_refrain_verse.md` (commit 990712f27815bb5dd922bcf5de7b2470110ed0bb).
+
+### Human evidence
+
+- **No direct controlled comparison located** establishes that strophic settings fit their words worse than through-composed settings, or that listeners comprehend them less well.
+- Wallace (1994) provides the closest memory comparison: three verses sung to one repeated melody were recalled better than spoken text; one sung verse or different melodies for each verse did not confer that benefit. Thus stable melody can be a retrieval scaffold; this is not a text-fit measure.
+- Purnell-Webb & Speelman (2008; two experiments, 100 participants each) found that rhythm and familiarity with melody/rhythm can facilitate recall of a four-verse ballad. This does not show that strophic prosody fits better or worse.
+- Racette & Peretz (2007; N=36) found singing did not improve lyric recall and sometimes imposed a dual-task cost. Memory effects are conditional, not a universal music bonus.
+- Nixon, Hamden & Byron (2026; N=66 and N=98, four unfamiliar pop songs) found chorus sections/excerpts rated as more salient and memorable than verses/non-chorus material. These are self-report ratings, not objective lyric recall, comprehension, or text-to-melody alignment measures.
+- Nunes et al. (2015) found that repeating lyrics increased processing fluency in controlled song excerpts; Hyman & Rubin (1990) found that within-song repetition and earlier appearance predicted recall of Beatles lyric lines. Neither isolates prosodic fit.
+- Rolison & Edworthy (2013) found song structure affects perception and repeated-hearing enjoyment; later choruses were not automatically more liked than earlier ones.
+- de Castro Arrazola (2018) tested 135 Dutch listeners' preferences for stress–metre alignment in spoken sentences over a drum pattern. This directly supports textsetting intuitions, but is not a strophic/through-composed or verse/chorus comparison.
+
+### What follows—and what does not
+
+The proposed (2/V-1) relation is **not** validated by these human studies. No source establishes that exact curve, nor a monotonic penalty in listener experience as the number of stanzas sharing a tune rises. It is a candidate heuristic only, pending a definition of its dependent variable and units.
+
+There is, however, a clean mathematical nesting result. If the only objective is minimizing local text-to-tune mismatch, and a through-composed setting is free to choose an independent tune for each stanza from the same candidate space, then its optimum cannot be worse than the strophic optimum: it can always choose the same tune for every stanza. This is a theorem about the optimization spaces, not a prediction of preference. Strophic form may gain from repetition, memory scaffolding, coherence and lower compositional cost; those gains can offset local fit loss. The human literature supports some repetition/memory benefits, but does not quantify this full trade-off.
+
+**Model consequence:** maintain separate quantities for (a) stanza-specific text-to-tune fit, (b) cross-stanza template consistency, (c) learnability/retrieval benefit from repeated music, and (d) preference/expressive coherence. Chorus/refrain prominence should be a separate structural factor; greater chorus salience is not evidence of closer linguistic–musical alignment. Also distinguish a refrain (often a recurring line embedded in a verse) from a chorus (a distinct recurring section).
+
+No participant data were generated, and no empirical coefficient was assigned to (2/V-1).
