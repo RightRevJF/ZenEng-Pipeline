@@ -1,6 +1,6 @@
 # THE PAIR: one law for the maker, the same law for the hearer
 
-First principles window, 30 Dec 13:20 ET, 2026. **Waits for a check.** *Not a new idea. It is what the last two days come to when they are put together.* The order of 29 December asked for "one functional, or one coupled maker/listener pair". This is my answer to it, for the half of the goal that is **works.**
+First principles window, 30 Dec 13:20 ET, 2026. **Research vectors (13:24) reproduced the table of section 2 and proved 2/V − 1 to second order. Deep reading (13:56) would sign section 5 with the mends now made in it (30 Dec 14:20). The hostile reading, whether it is one law, is still to come. Ledger A49.** *Not a new idea. It is what the last two days come to when they are put together.* The order of 29 December asked for "one functional, or one coupled maker/listener pair". This is my answer to it, for the half of the goal that is **works.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -62,9 +62,12 @@ Each is a sum that can be done from the notes, the words, and the six facts. **T
 1. **It can be sung:** each line on one breath, within one voice (A23, A25, A30).
 2. **He can know where he is:** at each turn, whether B has come under one bit in time (A37).
 3. **It can be kept:** what is free in it is under what a singer keeps (A42), and what is strange stands in what returns (A45).
-4. **It answers to its own words:** *fit, summed over the lines, is above nothing.* A hearer could tell from the tune which lyric it was made for (A48).
-5. **Its verse tunes are plain, where they serve three verses or more** (A48).
-6. **It does not say more than it can hold:** the constants a and the room of L2 are not measured, so 2 and 3 are certain only once they are.
+4. **It answers to its own words:** *fit, summed over the lines and over length, beat and pitch, is above nothing.* A hearer could tell from the tune which lyric it was made for (A48; section 8).
+5. **Where a tune serves three verses or more, it is shaped to their common metre and no further** (A48). *(I had written "plain". That is A46's word, for cheap to sing, and it is another thing. The tunes that answer a bare metre best leap at every note.)*
+6. **The last note comes at a place known beforehand** (A35 (i)). *(6 to 8 are deep reading's.)*
+7. **The highest thing in it stands past the half, with nothing after to go past it** (A33).
+8. **What is meant as new can be heard as new** (A38 (iii)).
+9. **What it leans on is not all measured:** the share a that a hearing misses, and the room of L2. So 2 and 3 are certain only once those are. Gate 2 is for turns that are heard as turns. Gate 3 counts hearings, and not how far apart they come.
 
 **What cannot be known so:** that it is *great.* And what brings a man back when he knows it: A44 leaves the round road, the breath, the company and forgetting, and only the second and third are facts on our list.
 
@@ -79,3 +82,27 @@ Each is a sum that can be done from the notes, the words, and the six facts. **T
 - **L5,** that effort is what a singer economizes. That a line's price is a sum over its notes is assumed.
 - **That a hearer takes a departure in the tune as weight in the sense.** In speech it is known. For tunes, departure is known to *stand out,* and not yet to *matter.* It is not on the list.
 - **θ, λ, a:** numbers about people. None is measured for tunes. *The laws in section 4 do not need them. The gates in section 5 do.*
+
+---
+
+## 8. Who should answer the words? (added 30 Dec 14:20; **waits for a check**)
+Deep reading found that a word is marked by more than pitch: by length and by the beat, and by these more strongly. *"The words ask the rhythm first, and leave the pitches nearly free."* **The pair says how far first.**
+
+Let the song have several voices to answer with: the lengths, the beat, the pitches. Let the k-th spread its marks, when nothing is asked of it, with variance v_k (so v_k goes as the *square* of how strongly that voice marks). Ask of them together a fit f. The freest way to give it is
+
+> ## each voice gives its share in proportion to v_k, and the whole costs as f² / (v₁ + v₂ + …)
+> **Each answers as the square of how loudly it speaks.**
+
+*Proof.* The freest is the law of section 1 with one λ for all the voices. Near the top of the surface each then gives λ·v_k, up to one constant for all, and pays half of λ²·v_k, up to the same. ∎ *(Exact only for a light demand. Tried on six pitches and six lengths, up to a demand that takes two bits from the rhythm: the shares held to within a few parts in a hundred.)*
+
+| The rhythm marks | The pitches give, of the whole fit |
+|---|---|
+| as strongly as the pitches do | 0.42 |
+| twice as strongly | 0.15 |
+| three times (about what was measured for length against pitch) | **0.07** |
+
+- **So if the rhythm answers the words, the pitches are left nearly free,** and it should be so. *A tune that carries the stress of the words by its pitches alone pays many times over for what its rhythm could have given.*
+- **And the more ways there are to answer, the less each must give:** the cost is over the *sum* of the v's. *It is A34's ties that cross, from the maker's side.*
+- **What the pitches are then free for** is the other half of c: not where the sense falls, but what is felt, and what the lines around ask. *That is the next question.*
+
+*The strengths are from listening studies of notes that stood out, and not of sense. That the share goes as the square does not depend on them.*
