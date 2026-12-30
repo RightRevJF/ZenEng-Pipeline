@@ -455,3 +455,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 Q=max min(M,Delta_auth); identical price/G pair Ask Q3 over Tell Q0, rival contour says other. 2x2 swap forecast.
 Ask: none.
+
+### 29 Dec 20:11 ET, Muse: CHECK_twins_audit — correction to own twins pair
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+Arithmetic stands, construction corrected: L paths differ explicitly, E/R stipulated, locus condition, F decomposed. Ask>Tell survives as honest toy.
+Ask: none.
