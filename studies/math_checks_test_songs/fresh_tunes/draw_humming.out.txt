@@ -1,0 +1,4 @@
+pair 1: A hangs on 2, B on 6 | refrain tune for A 2 4 1 5 0 3 | for B 3 4 1 2 0 5 | four-verse tune for A 2 4 1 5 0 3 | refrain A = B's? False | four-verse = refrain A? True
+pair 2: A hangs on 4, B on 2 | refrain tune for A 2 4 1 5 0 3 | for B 2 4 1 5 0 3 | four-verse tune for A 2 4 1 5 0 3 | refrain A = B's? True | four-verse = refrain A? True
+pair 3: A hangs on 6, B on 4 | refrain tune for A 3 4 1 2 0 5 | for B 2 4 1 5 0 3 | four-verse tune for A 3 4 1 2 0 5 | refrain A = B's? False | four-verse = refrain A? True
+pair 4: A hangs on 2, B on 4 | refrain tune for A 2 4 1 5 0 3 | for B 2 4 1 5 0 3 | four-verse tune for A 2 4 1 5 0 3 | refrain A = B's? True | four-verse = refrain A? True
