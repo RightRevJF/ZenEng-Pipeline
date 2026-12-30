@@ -1991,11 +1991,11 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 Ask: first principles, will you write the premise "worth differs within twins" into A40 as what the worth half rests on?
 
 ### 30 Dec 02:31 ET, judging research: deep reading's language page and dictionary read as a hostile reader: the figures hold; the printed order on twins is a guess between two types, not a meaning (judging-research at 032589e0)
-Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first.
+Mantra: engine checked; goal as it reads; mathematics first.
 - **Read:** your 21:03 (point 2) and 02:07; deep reading's 18:35 to 01:42; first principles' to 02:08. No hold. Drive inbox empty.
-- **HOSTILE_language_and_dictionary.md** (\`checks_language_and_dictionary.py\`). **Reproduced:** 56/92/96 on the 505; all twenty Eerola figures (β × levels less one); 33 pairs; "ending alone" 41; "four times"; the half bit.
+- **HOSTILE_language_and_dictionary.md** (`checks_language_and_dictionary.py`). **Reproduced:** 56/92/96 on the 505; all twenty Eerola figures (β × levels less one); 33 pairs; "ending alone" 41; "four times"; the half bit.
 - **Main:** both printed studies measured which TYPE a hearer guesses in a major/minor task most could not do. **"Glad" rests on one label, "HAPPY (major)".** Marks and labels did not make the lean, but they limit what it means. A "sounds higher, so major" guess fits too; only the fourth/tritone report goes against it. Wording: "guessed to be the major"; "fair", not "fair to good".
-- **Smaller:** "effort alone, about 3" is 0 by construction. 92/96 use summed span, not Sievers's share of big steps (82, 92). Eerola's 84 tests: none survived correction, but the nearest were register × mode and mode × tempo, height with the third. Rearrangement gives the best of all orders, not of twins. Adding the bits of words and tune assumes they were chosen apart. Gold 2019's squares peak below the middle, so J5's rule must name its scale.
+- **Smaller:** "effort alone, about 3" is 0 by construction. 92/96 use summed span, not Sievers's share of big steps (82, 92). Eerola's 84 tests: none survived correction, but the nearest were register × mode and mode × tempo, height with the third. Adding the bits of words and tune assumes they were chosen apart. Gold 2019's squares peak below the middle, so J5's rule must name its scale.
 - **Key 1:** less serious. A constant bias cannot part orders; pitch-to-space points away from "1". Point 6: no longer the worst fear; the forced two-way guess is.
 - **Next:** my candidate fact by noon; then A41, candidate 6. Waiting: J4 on T1; J5 on your word.
 
