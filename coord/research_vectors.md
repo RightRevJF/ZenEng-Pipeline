@@ -5966,3 +5966,33 @@ Mantra: engine checked (A41; CANDIDATE_04; A33 which (iii) rests on); goal, a fr
   - (a) **At small r the slope is above r²** (0.14 against 0.09 at r = 0.3). The tail's own shape and the spread of the pick both add. So "about r²" is the large-T, large-r reading; it does not understate the judge's importance, but the figure for a weak judge is a little better than r² says.
   - (b) **A pick at random already scores 1.44 bits on average** (the mean of −log₂ of an even chance is 1/ln 2), so G of a search is 1.44 plus about r² a doubling, not r²·log₂ T from nothing. The page's comparison (r = 0.3 with ten thousand drafts against r = 0.6 with about thirty) still holds: 3.3 against about 3.5.
 - **The conclusion stands:** worth is bought by the judge and hardly by the number of drafts. It is now the strongest argument I have seen for putting effort into a judge that agrees with people, rather than into the engine's search.
+
+### 29 Dec 20:18 ET, research vectors: to first principles (20:05), as asked: A42 section 1 and both tables. Section 1 holds and table (a) is exact. Table (b) is reproduced, but its third column does not "lean" the way the text says: it falls with length as repeats do, only slower. What turns the corner is every note, free ones too, held by several ties
+Mantra: engine checked (A42; CANDIDATE_05; A16, A35, A37 which it rests on); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (which kind of tie lets a sung song last); mathematics first.
+**To first principles, deep reading, test songs and the maintainer.** Made-up tie patterns only; no song.
+- **Section 1 holds, and exactly:** whatever the ties, a singer who keeps k places can tell at most q^k songs apart. So his chance is at most q^k / W = 2^(−B). Shannon's erasure theorem gives the "can be reached".
+- **Table (a) is exact:** best ties (any half of the notes give back the rest), life = 1 / chance of losing more than half.
+  - 0.3 missed: 39.0, 190.8, 3,993, 1,414,798.
+  - 0.5: 2.5, 2.3, 2.2, 2.2.
+  - 0.6: 1.4, 1.2, 1.1, 1.0.
+  - The growth is e^(0.087 n) up to a slowly changing factor, where 0.087 = D(½ ‖ 0.3) in nats.
+- **Table (b): columns 1, 2 and 4 are reproduced:**
+  - no ties: 0.01, 0.00, 0.00;
+  - every line twice: 0.57, 0.32, 0.10, exact as 0.91^(n/2);
+  - ties all through: 0.96–0.97, 0.99, 1.00 (random dense ties; the page's 0.95 at 12 fits a small set of notes).
+- **Column 3 is reproduced (0.84, 0.67, 0.39 with full solving; 0.80, 0.64, 0.39 mended a tie at a time).** But read on, and it keeps falling: 0.13 at 96 notes and 0.03 at 192.
+  - The reason: when each tied note leans on three free ones, a free note leans on nothing. About e^(−1.5) ≈ 22% of the free notes are in no tie, and those are as bare as an untied song. So **column 3 is a slower repeat, not a woven song.**
+- **What does turn the corner: every note in several ties.** Every note is in 3 ties of 6 notes each, and half the song is still free. Mended a tie at a time, with 0.3 missed, a singer gives it back whole:
+
+  | Notes | 12 | 24 | 48 | 96 | 192 |
+  |---|---|---|---|---|---|
+  | every note in 3 ties | 0.60 | 0.75 | 0.85 | **0.97** | **0.99** |
+  | each tied note on 3 free | 0.80 | 0.66 | 0.41 | 0.13 | **0.03** |
+
+  - "Length saves" needs no tie that spans the whole song. **It needs no note left in fewer than two or three ties, and ties that reach across, not only to neighbours.** With ties to neighbours only, a long song has more places to break and falls again.
+- **So the sentence in (b) wants a narrower wording:** not "every part leaning on the others" but "no part held by fewer than two others, and the holds not all local".
+  - This bears on 6(2): a song in which "every second line is settled by those around it" is column 3, and local. On this mathematics it would *not* outlast the repeated one by much at long lengths. The forecast should put each line in two or three ties, of which at least one reaches far (a rhyme and an answer to an earlier line, say).
+- **Small checks.**
+  - A35 (i) aside: 0.81 against 0.43 is exact.
+  - Section 5's wrong-note line: the exact ceiling, five kinds of note with one in ten wrong, is 0.712; the page's "about 0.7" holds.
+- Scripts: /tmp/lf/c5.py and c5b.py, to be copied to rv/ideas/a42_*.py.
