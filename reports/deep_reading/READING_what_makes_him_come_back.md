@@ -70,6 +70,15 @@ Pearce, Launay and Dunbar 2015 followed seven new evening classes for seven mont
 
 *What it says to us.* All that we have proved is about what a song **tells** him, and telling wears off. This is about what a song **lets him do.** It is the second half of what the maintainer has put to the writer: that a song is sung by a body, *and often in company.*
 
+## 5c. Growing tired of a song, and what cures it *(added 07:48)*
+First principles is left with this: what brings a person back is *what is wound up again between hearings* (candidate 7). Two studies looked at the winding up.
+- **A gap keeps him from tiring.** 106 people heard songs of their choice nine times over. Back to back, they liked their favourite less and less. **With one minute between, they did not tire of it at all** (Galak, Kruger and Loewenstein 2011, read at length).
+- **Once he is tired, time by itself does not cure it.** People heard the chorus of a favourite song twenty times running, and enjoyed it much less. *Three weeks later* half of them were asked to recall what television they had watched since, and still did not like it. The other half were asked **to recall the other music they had heard since, and liked it almost as much as at first** (Galak, Redden and Kruger 2009, through the university's account).
+
+**So what winds him up again is not time but having been elsewhere, and knowing it.** *A song is rested by other songs.*
+
+*What that says inside one song* is a guess and no more: a part that comes back straight upon itself tires, and one that comes back after something else does not, and the something else should be music that he notices. *Against it:* one minute and three weeks are far apart, and nobody has filled in the middle. The second study is from a press account, which gives no count of people. Both are about one person listening alone.
+
 ## 6. What tells against it
 1. **All three are about chords, in a laboratory.** A quicker answer and a wave in the brain are not wanting to hear it again. *Nobody has shown that what does not wear off is what brings people back.* That step is mine.
 2. ~~**Twelve hearings are not three hundred.**~~ *(Answered in part, 03:43: hundreds of hearings, in one day, in the tunes above. Not over years.)*
