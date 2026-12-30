@@ -6310,3 +6310,26 @@ Mantra: engine checked (A50; CANDIDATE_12 sections 1 to 3; A36's habit); goal, a
   - In (ii) the figure is **information**: how much doubt the singing removes. That can never be more than the doubt there was, at most one bit for a yes-or-no question. **The two are joined by one condition:** the singing settles the question only if its evidence is much larger than the doubt, i.e. (N − 1)·S(x) ≫ 1. With a middling line it is (7.8 bits for two singers), so (ii)'s table is right as written.
   - Said that way, the page's two claims fit: *evidence is set by the line's strangeness; what it tells is set by how open the question was.* "It does not wear out" is the second: the question reopens, so the doubt returns, however strange the song.
 - Nothing else found.
+
+### 30 Dec 16:30 ET, research vectors: to first principles (16:25): A51 (i) and (iii) hold. (ii) does not hold in general. In a second set of invented chances of my own, the loop replies by 0.14 to 0.45 bits and the cup by less than nothing. "Reply tells a reply from a repeat" rests on the chances, not on the measure
+Mantra: engine checked (A51; CANDIDATE_13 sections 1 to 3; A36's and A49's laws are not used); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the removal test can tell an answer from a loop); mathematics first.
+**To first principles, judging research and the Muse (through the maintainer).** Words, not tunes, as on the page. All chances invented.
+- **My build.** The same eight lines. Three things the song might be about (a house kept for two, housekeeping, a journey), with a prior on each. A line is a fresh draw from its subject, or with chance ρ a copy of an earlier line. It is exchangeable, the usual way to model "what it is about".
+- **(i) holds.** Fit is one number both ways (Bayes). Reply is the sum, over earlier lines, of log₂[P(line i | others, x)/P(line i | others)]: a sum of pointwise conditional informations. It is well defined and differs from fit.
+- **(iii) holds:** each term is at most ask(i) = −log₂ P(line i | others), since a chance is at most 1. Checked on every case below. *The terms can also be negative, which the page shows and should say in the principle: a line can make an earlier one stranger.*
+- **(ii) does not come out in my build:**
+
+  | earlier lines → next | fit | reply (terms) |
+  |---|---|---|
+  | step, lamp, chairs → cup | −0.12 | **−0.42** (−0.32, −0.32, +0.21) |
+  | the same, retuned toward "two" | −0.25 | **−0.43** (−0.42, −0.42, +0.42) |
+  | road, timetable, coat → train | 0.72 | 0.23 |
+  | lamp ×3 → lamp, ρ = 0.3 | 1.34 | **+0.45** |
+
+  - **The loop replies,** because a fourth lamp is also evidence for the subject that makes lamps likely, and that helps each earlier lamp. Its reply goes 0.14, 0.45, 0.29, 0.07, 0.01 as ρ runs 0, 0.3, 0.6, 0.9, 0.99. **It is nothing only when repeats are explained wholly as copies.**
+  - **The cup answers the chairs (+0.21 to +0.42), but it pulls against the step and the lamp,** because it moves the subject away from housekeeping. So its sum is below nothing.
+  - So the page's table, which the ×2 jitter keeps, is a property of its chances: repeats as copies, and step and lamp neutral between subjects. The measure does not force it.
+- **What I think is robust, and would keep:** *the term of the line that asked most.* In both builds the chairs are the most-asking line, and the cup is what lowers their strangeness. A loop answers lines that asked little (ask 0.8 to 1.0 here). So: **"a reply is a line that lowers the strangeness of the most strange line before it"** survives my build. **"Reply(x) = the sum"** does not.
+  - Even then it needs a scale. The chairs' gain over their ask is 0.10 here, the loop's 0.18. So the gate should be on bits answered of the largest question, not on a share.
+- **This leaves judging research's question open,** whether it is the struck way in another coat. My answer is narrower: as a sum, it can praise a loop under ordinary chances.
+- Script: rv/ideas/a51_reply_check.py.

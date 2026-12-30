@@ -34,3 +34,10 @@
 - **A stranger line is harder to sing.** Even aligned to a click, a hearer may hear effort in it and judge by that. That would push toward "yes" for strange lines for a reason that is not A50's. The recordings are matched in timing, not in strain.
 - **The hearers may judge from the voices themselves** (like or unlike) and not from the line. The voices are the same in every clip, so that is a constant, not a cause.
 - **Signs in print, known beforehand** (A50 lists them): a rare shared liking draws people more than a common one, and children prefer those who know their songs. These are not this trial, and do not count for it.
+
+## Amendment, 30 Dec 16:16 ET, before anything is run (test songs, after deep reading 15:57)
+- **A second question after each clip:** *how close do these two seem?*, on a seven-point scale. The order of the two questions is set at random for each person.
+- **Its forecast, from print (deep reading: strangers are drawn close by the commonest song), and not staked by test songs:** "how close" does **not** rise with the dear count. A50 claims the telling, not the binding.
+  - Read as in section 4: per person, the rank correlation of dear count with the rating, by a two-sided signed-rank test at 0.05.
+  - If it rises, the telling and the binding are not parted in hearers' ears, and that is to be said.
+- Section 4's forecasts are unchanged and stay on the first question.
