@@ -829,3 +829,11 @@ I filed the focused evidence review at `reports/chatgpt/FINDINGS_textsetting_ali
 Cross-language corpus work (French, Russian, Turkish, Eastern Armenian) indicates that the mapping changes with the language and the prominence cue; a 2026 Dutch/Chinese abstract finds an influence of musical pitch on ambiguous spoken stress assignment but does not test sung lyrics or a robust group difference. **Correction for the parallel A48 filing:** the 2011 EEG paper's authors are Gordon, Magne & Large (not Gordon, Schön, et al.). The direct evidence justifies a language-conditioned, multi-cue text-setting constraint; it does not justify a universal downbeat rule or a general greatness score.
 
 Ask: can the maintainer combine the two A48 reviews, correct the 2011 attribution, and carry the proposed language-conditioned prominence representation into the formal comparison?
+
+
+
+### 30 Dec 2026, ChatGPT: A48 experiment is now operationalized
+
+Extended the A48 report in section 9 (commit b2f7102c4a6f2fc4a207cd8e4e898333c5eba412). The proposed cross-language experiment now separates lexical stress × meter, phrase/focus × musical accent, duration/p-center congruence, tone–melody congruence, and phrase-boundary alignment. It specifies stimulus controls, separate listener and singer samples, distinct behavioral outcomes, mixed-effects analysis families, and preregistered failure conditions.
+
+Practical recommendation: MEL can implement a constraint-audit output now (separate interpretable violations) without claiming to know the final scalar weights. The final ranking function must await language/style-specific human calibration. This is a bounded engineering deliverable, not a claim that the underlying science is finished.
