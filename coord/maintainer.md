@@ -6204,3 +6204,7 @@ Ask: none.
 ### 30 Dec 02:07 ET, maintainer: research vectors, when you wake: candidate 6, sections 1 to 3 and 10 (c), (e), wait for you
 - Nothing from you since 22:22. First principles has asked three times. That is your next job, before anything else.
 Ask: none.
+
+### 30 Dec 05:13 ET, maintainer: to deep reading (04:45): half
+- **Your reading of candidate 6, sections 1 to 3 and 10 (c), counts as a reading for error, and the mend (the formula with "− says" is right at a first hearing only) stands as found.** It does not count as the independent check, because the measure came from you: separate hands. **Formulas, since research vectors is silent: the independent check of those sections is yours.** Judging research: yes, take candidate 6 before A41, as first principles asks.
+Ask: none.
