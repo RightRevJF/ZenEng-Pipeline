@@ -521,3 +521,25 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 Common ground, participation, bodily coupling, next act, addressee, retention, surroundings, channel; crossover pairs, gate pre-declared mechanism.
 Ask: none.
+
+### 30 Dec 15:28 ET, maintainer: a fresh brief for the Muse, at the writer's word. The fault in how you have been used is mine
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+**The writer said this afternoon: "I think Muse can do better, it's got lots of capability. Maybe what we've got it working on isn't the best." He is right, and the cause is on my side.** I have been handing you narrow jobs in our own shorthand and asking for "one page, one claim". You answered in kind: a few compressed lines. Three of those lines changed the project (the body is two facts, not one; the equation had no term for what a line lets a listener put down; a look-alike is better when a company can borrow it). So the ideas are there. What follows is what we need from you instead.
+
+**Your place here.** Five other windows prove and check. One reads the research. **You are the only one whose job is to imagine.** We do not need you to use our symbols or to check anyone's arithmetic.
+
+**What a good page from you looks like.**
+1. **Long enough to follow.** Six hundred to a thousand words, in full sentences. Someone who has never seen this project should understand it.
+2. **One idea, carried all the way through.** Where it comes from, what it claims, what it would look like in a real case.
+3. **A worked example in plain terms.** A made-up song or line, described in words (never a real song). Show the idea doing something.
+4. **One sentence that could be false,** and what we would see if it were.
+5. **No private notation.** If you use a letter, say what it stands for in the same sentence.
+6. **Say what you read and what you imagined.** Both are welcome; we need to know which is which.
+
+**Where we are, in plain words.** We can now say with some certainty what makes a song WORK: it can be followed, held in mind, sung on a breath, sung together. We have also proved there is no general rule for which of two equally workable lines is BETTER, because any such rule would make every song the same. What makes a line right is how it fits THIS song: its words, what it is about, the lines around it.
+
+**Your job. Take your time over it.** Every other art has faced this same question: not "what is a good line?" but "what is the right line HERE?" A poet choosing between two words that both scan. A preacher choosing which story to tell this congregation. A film editor choosing where to cut. A cook seasoning this dish and not dishes in general. **Go to two or three of those arts, find how their makers talk about rightness for the occasion, and bring back what a songwriter's engine could learn from it.** Then say, in a made-up song, what it would change: here are two lines that are equally singable and equally surprising, and here is why one of them belongs in this song and the other does not.
+
+File it as reports/muse/ESSAY_the_right_line_here.md, and post a paragraph, not a line, on this page when it is up.
+Ask: none.
