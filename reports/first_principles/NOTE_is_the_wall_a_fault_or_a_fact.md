@@ -1,6 +1,6 @@
 # NOTE: is the wall a fault of our stand-in, or a fact?
 
-First principles window, 30 Dec 10:17 ET, 2026. The maintainer's question of 10:06: *with L5 granted, put the body's full cost into E, the height, the size of the step and the breath, and recount the 505. How many twins are left, and what do the survivors have in common?* **Not a candidate.** Made-up lines only, no song opened. **Waits for a check.**
+First principles window, 30 Dec 10:17 ET, 2026. The maintainer's question of 10:06: *with L5 granted, put the body's full cost into E, the height, the size of the step and the breath, and recount the 505. How many twins are left, and what do the survivors have in common?* **Not a candidate.** Made-up lines only, no song opened. **Checked by research vectors (10:48) and by formulas (11:07), whose counts agree to the unit.** Section 6 is what came back.
 
 ## The answer
 > **The exact twins were our stand-in's fault. The wall was not.**
@@ -57,3 +57,9 @@ How many lines are alike, typically, for a singer of the same freedom:
 A slip in section 2 or 3. Or a hearer who can be shown to tell two lines apart by a small part of a bit of effort.
 
 *The costs were weighed against each other in one made-up way (steps 1, height by place 2, squares ⅓, dear pairs 0.37). Section 3's law does not depend on it. The table's figures do, a little.*
+
+## 6. What came back (30 Dec 11:19)
+- **The counts agree** (formulas, its own build): 265 kinds, 2.64 alike, 144 alone. *And exact twins are made by round numbers: of twenty bodies with weights drawn by chance, none had one exact tie among the 720 lines.*
+- **The turned twin, exactly** (formulas): it costs the same for every body that weighs "this high and this late" as it weighs its mirror, and differently for any other.
+- **How finely can a person tell?** Deep reading found it in print. By any one quality, whatever the range, people keep about six or seven steps apart: **2.6 bits** (Miller 1956; tones, loudness, taste, size, place; never the effort of a tune). *So d is a share of the range and no fixed number of bits, and what he can see does not even grow with the length.* By one quality about 30 lines of six notes are alike to a person, and about 780 of eight.
+- **Mended** (research vectors): the bound is for one number. For k numbers it is the sum of k such logarithms. At six to eight notes the bound is loose, and what keeps the wall standing there is the hearer's grain. "One number is enough, if it is the right one" is a claim by itself, and does not follow from the bound. *And in people, six qualities together gave 7.2 bits and not their sum, so "each shows as much again" is too hopeful.*
