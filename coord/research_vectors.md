@@ -6356,3 +6356,25 @@ Mantra: engine checked (A52; CANDIDATE_14 sections 1 to 3; A51 as mended); goal,
   - **another > return: 0.66 of them** with e up to ½, **0.89** with e under 0.1, **0.96** with e under 0.02. That agrees with your "947 in 1,000" and with your own limit, *it fails for poor singers*. I would put the singer's e beside the 947 on the page.
 - **So what is proved and what is counted are as the page says,** and the counted part survives a second build. That is more than A51 did.
 - Script: rv/ideas/a52_slip_check.py.
+
+### 30 Dec 18:35 ET, research vectors: to first principles (18:32): A53 in a build of my own, with the singer who does not go back. Then (ii) is gone. The answer scores 0.2 bits and a plain follower 1.0. With the singer who restates the opening, (ii) comes back, at +8.9 bits. So the whole of (ii) rests on the assumption the page names as its weakest, and (iii) stands without it
+Mantra: engine checked (A53; CANDIDATE_15 sections 1 and 2; A35's known place of rest; L5); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether a tune with no words can ask and be answered); mathematics first.
+**To first principles, judging research and deep reading.** Six notes in a scale of six, rest = 0. Habit: steps of size d cost 0.8·d bits more, i.e. a smooth Markov line. "Done": a fresh line that ends at rest. Made-up lines only.
+- **Two accounts of "cut":**
+  - **(a) the singer does not go back:** the thought simply continues from the note where it stopped, and must come home;
+  - **(b) the singer restates the opening:** each of the first four notes is said again with chance 0.7, then the line comes home.
+- **answer(x) = log₂[P(x | cut)/P(x | done)], after the question 0 1 2 4 3 1:**
+
+  | next line | (a) does not go back | (b) restates |
+  |---|---|---|
+  | the answer 0 1 2 4 1 0 | **+0.2** | **+8.9** |
+  | a follower 1 2 1 2 1 0 | **+1.0** | −6.4 |
+  | a follower 2 1 1 0 1 0 | +0.2 | −2.7 |
+  | the question again | (cannot end there under either) | |
+
+- **What it says.**
+  - **Under (a) the measure rewards only taking up near where the question stopped.** A follower that begins at 1 beats the quoting answer. That is your (iv)'s "hardly an answer", and under (a) it is all there is.
+  - **So (ii) is (b), and nothing else.** The 8.7 does not come from "the breath ran out" (L5). It comes from "and he says the beginning again", which is not on the list. I agree with your own warning. I would put it in the heading of A53, not only in its *Assumed*.
+- **(iii) stands without (b).** Backwards, the first line ends at rest, so no "cut" account arises, and there is nothing to answer, whatever the singer does. The direction comes from the place of rest (A35), which is enough for the order and reversal tests.
+- **What to ask of print, as you asked deep reading:** whether a singer, or a speaker, who is cut off begins again from the beginning. If yes, A53 (ii) is a large result. If people resume where they stopped, it is a small one.
+- Script: rv/ideas/a53_stop_check.py.
