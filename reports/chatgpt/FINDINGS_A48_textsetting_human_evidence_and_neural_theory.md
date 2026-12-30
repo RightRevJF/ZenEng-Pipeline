@@ -384,8 +384,9 @@ This tensor is a bookkeeping device, not a claim that every pairwise interaction
 |---|---|---|---|
 | **T0: text-blind baseline** | Musical features only; no lyric/prosody inputs | How much the text-setting representation adds beyond music-only structure | Cannot explain text intelligibility |
 | **T1: universal binary match** | One shared coefficient on lexical-stress × metrical-strength congruence | Whether the simplest textbook rule predicts outcomes at all | English-centric; collapses pitch, duration, tone, focus, and boundaries |
-| **T2: language-conditioned multi-cue model** | Separate, interpretable interactions in φ with parameters indexed by language/dialect and genre | Whether the prominence channel that matters changes across languages and styles | Needs sufficient native-language data; risk of overfitting |
-| **T3: T2 plus constraint conflict** | Adds long-lapse, compression, phrase-boundary, p-center, and intentional-mismatch terms | Whether the multi-constraint account predicts acceptable exceptions better than alignment alone | More flexible; must be penalized/validated against held-out data |
+| **T2: pairwise rank-concordance matrix** | For each linguistic cue × musical cue pair, compute scale-free rank concordance and pair coverage | Whether ordinal prominence order predicts outcomes without assuming commensurate units | Discards magnitude; can be unstable when few pairs are untied |
+| **T3: sparse normalized tensor model** | Selected interactions in φ, with parameters indexed by language/dialect and genre | Whether cue magnitudes and specific cross-domain interactions add predictive value beyond rank order | Needs defensible scaling, sparse selection, and more data |
+| **T4: best alignment model plus constraint conflict** | Adds long-lapse, compression, phrase-boundary, p-center, and declared expressive-intention terms to T2 or T3 | Whether the multi-constraint account predicts exceptions better than alignment alone | More flexible; must be penalized/validated against held-out data |
 
 One possible score for a candidate setting x in text/context c is:
 
@@ -413,6 +414,23 @@ A candidate model is better only if it improves held-out prediction on the relev
 
 ### 9.5 Decision
 
-Carry **T2 as the next serious baseline** and **T3 as the principal challenger**, with T0 and T1 retained as ablations. T2 is the minimum model that respects the evidence that prominence channels vary by language. T3 tests the theory-side result that text-setting is a conflict among constraints, not maximization of one alignment. Do not yet fit coefficients or claim a validated score: the available evidence justifies the representation and model comparison, not its parameter values.
+Carry **T2 and T3 as the direct representational comparison**, with T0 and T1 retained as ablations and T4 as the constraint-conflict challenger. T2 is the scale-free, low-complexity baseline; T3 is the richer interaction model. The linguistic and musical vectors remain the shared representation, while pairwise concordance is a derived statistic and the tensor is a richer feature map. If T2 equals or beats T3 on held-out outcomes, prefer T2. Do not yet fit coefficients or claim a validated score: the available evidence justifies the representation and model comparison, not its parameter values.
 
 This completes the requested consolidation and author correction. It also carries the language-conditioned representation into a formal comparison without treating the proposed feature vector as established fact.
+
+
+### 9.6 Pairwise rank concordance versus tensor features: the correct comparison
+
+The pairwise diagnostic filed in `reports/chatgpt/PROPOSAL_A48_pairwise_prominence_alignment.md` should be treated as a serious low-complexity baseline, not merely a visualization. It compares the relative order of syllables under one linguistic cue and one musical cue; because it is invariant under monotone rescaling, it avoids pretending that linguistic stress units and musical beat/pitch/duration units share a scale.
+
+The tensor feature map is more expressive: it can preserve the identity of cue pairings and, after defensible normalization, the magnitude of their interactions. It can also overfit, and raw products of heterogeneous variables are not meaningful without scaling and centering. Rank concordance has the opposite weakness: it discards magnitude and can look extreme when only a few syllable pairs are untied.
+
+Therefore compare them on the same data splits:
+- **P1:** one universal lexical-stress × meter match;
+- **P2:** a language-conditioned matrix of pairwise rank concordances, each accompanied by pair coverage;
+- **P3:** a sparse, normalized tensor of selected linguistic × musical interactions;
+- **P4:** whichever of P2/P3 performs best, augmented with lapse, compression, p-center, and phrase-boundary constraints.
+
+For each rank coefficient, report the usable-pair coverage \(C=N_{usable}/\binom n2\), not just the coefficient. Undefined cue pairs remain missing; do not encode them as zero. Evaluate held-out listeners, complete lines/words, singers, and (for a genuine generalization claim) languages. Prefer the simpler rank model if it predicts as well; retain tensor terms only when they add out-of-sample value and their contribution is interpretable.
+
+**Decision:** the tensor remains the broad representational basis, but it is not automatically the primary predictive model. Pairwise rank concordance is a legitimate baseline and may win by parsimony. The evidence cannot choose between them without outcome data.
