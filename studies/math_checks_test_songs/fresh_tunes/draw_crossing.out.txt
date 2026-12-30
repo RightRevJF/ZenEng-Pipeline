@@ -1,0 +1,1 @@
+line: 0 3 5 4 2 1 | strange note at place 2 | with it: 0 3.5 5 4 2 1 | dear 7 7
