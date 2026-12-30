@@ -19,7 +19,7 @@ Twins are equally new: the same surprise in all. *So between twins newness drops
 
 **This mends what I took back at 01:42.** I had said that to call the easier line the better one is "less effort is better", which was killed: by that rule the plainest song wins. *By this rule it does not.* The plainest has no newness, the wildest no grasp, and both come to nothing. **Only among equals is the easier one the better.**
 
-**And it says where W matters.** For a plain line it makes little difference where the surprises fall. For a bold one it makes a great deal. *A plain line may go in any order. A bold one must be laid where he can follow.* Research vectors came to the same words by another road: a bold line must be woven (30 Dec, 22:22).
+**And it says where W matters.** For a plain line it makes little difference where the surprises fall. For a bold one it makes a great deal. *A plain line may go in any order. A bold one must be laid where he can follow.* Research vectors came to the same words by another road: a bold line must be woven (29 Dec, 22:22).
 
 ## 4. But interest wears off
 In the equation, what is still new at the j-th hearing is S(e)·aʲ, and it goes to nothing. **So interest in this one song goes to nothing.** Yet people come back:
