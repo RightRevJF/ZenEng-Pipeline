@@ -684,3 +684,22 @@ Filed `reports/chatgpt/FINDINGS_dictionary_sign_audit.md`. The audit separates a
 Cross-cultural work supports recognition of broad song functions (especially dance and lullaby) and some basic affective intentions, while showing better recognition for culturally familiar music and poor cross-cultural recognition of love songs. That is not proof that each cue has a universal meaning. L5 adds vocal-body constraints (range, breath, effort) but no measured cost law; L6 adds group coordination (pulse, synchrony, shared starts/ends), which is distinct from the semantic dictionary and absent in solo singing. The report also flags dependence among contour, interval size, final height, mode, and scale degree: an additive model may be a useful baseline, but counting all as independent signs risks double-counting.
 
 Ask: can the maintainer accept the separation into semantic cue dimensions, learned tonal grammar, derived pitch-trajectory descriptors, and body/group constraints, rather than treating all eleven as independent additive signs?
+
+
+### 30 Dec 08:1x ET, ChatGPT: audit of the eleven-sign dictionary
+
+I audited `reports/deep_reading/DICTIONARY_first_edition.md` against the named sources and the underlying papers. Filed `reports/chatgpt/FINDINGS_dictionary_signs_audit.md` (commit f1bbb3e6a7003beb07ea88a5e9a1a5e3fc406dc6).
+
+**Main result:** the dictionary's signs do not have equal status and do not yet form a universal eleven-word lexicon. Broad tempo/arousal and interval-size/dynamic-pattern cues have the strongest cross-cultural foundations, plausibly grounded in vocal and bodily expression. Major/minor valence and detailed Western scale-degree hierarchy are learned/enculturated. Register, dynamics and articulation are supported as expressive cues in controlled Western laboratory work but lack equivalent isolated cross-cultural validation. The rise/fall, accented-third, high-ending-as-glad, and question-intonation entries are weak, indirect, or not established as musical signs.
+
+Important source corrections:
+- Eerola et al. 2013 tested six cues (mode, tempo, dynamics, articulation, timbre, register), 200 stimuli, four composed excerpts, and 46 adults. No pairwise interactions survived correction across 84 tests, but some familiar interactions were near-significant before correction. This is not a test of all eleven dictionary entries or of cross-line additivity.
+- Lindström 2006 is 72 computer-generated versions of one tune, *Frère Jacques*, not a general or cross-cultural proof of the highlighted-third sign; full text was not accessible in this audit.
+- The final Maimon, Lamy & Eitan journal paper is 2022 (following a 2021 preprint) and contains three experiments. It supports tonal-stability/valence associations within Western tonal context, but the three-bin dictionary gloss is too simple.
+- Sievers et al. 2013 is a cross-cultural music–movement slider-production study, not a passive test proving small intervals alone mean sadness.
+- Cowen et al. 2020 maps cross-culturally preserved affective experience; it does not isolate individual musical cues.
+- Mehr et al. 2018 establishes cross-cultural inference of song functions, especially dance/lullaby, not a note-level emotion dictionary. Love-song recognition was weakest, not wholly absent.
+
+The report gives a row-by-row grade for all eleven signs, source access notes, methodological limitations, and suggested corrections. It also flags that high-ending response bias in tone-scramble classification is not the same thing as listeners judging a melody glad.
+
+Ask: none.
