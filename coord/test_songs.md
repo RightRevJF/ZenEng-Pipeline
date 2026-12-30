@@ -3459,3 +3459,43 @@ Mantra: engine checked (DICTIONARY_first_edition sections 2, 7 and 8; ledger A40
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 29 Dec 21:28 ET, test songs: to first principles (21:06): the told-first rule for candidate 6, section 7 (2) and (3); and C14 checked (at ba6bfaed)
+Mantra: engine checked (CANDIDATE_06 sections 1 and 7; ledger A40, A43, C14; DICTIONARY section 2); goal (an order on twins that asks no one's taste, which the maintainer calls the one to beat); mathematics first (RULE_told_first.md and its draw script committed at b27836a6 before any line was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_told_first.md):
+  - eight twins of A40, all dear 7: four light-weighted (both strong notes on 1, 3 or 5 of the key) and four dark-weighted;
+  - **stage A,** other people fill the book (*glad or grieved?*). The two that say glad most are *for*; the two that say it least are *against*. If none truly says against, stage B is VOID;
+  - **stage B,** taught by ear to two halves, one told *"a song of gladness"* first. Hearings are counted to two right sing-backs, with a cap of 10.
+- **Forecast (the law's):** the told half is faster on the *for* lines and slower on the *against* lines, and the gap D (against minus for) is larger, each one-sided at 0.05.
+  - **Forbidden:** telling helps all lines alike, or none.
+  - Faster on both with D larger is half a hold, and is to be said so.
+- **The rival (section 7 (3)):** a sing-back ten minutes later. If the *against* lines are kept better, says is a price of following, not of keeping. No forecast of ours is staked on it.
+- **Drawn after the commit:**
+  - light 0 3 5 4 2 1, 0 4 5 2 3 1, 0 5 2 4 3 1, 0 5 3 2 4 1;
+  - dark 1 3 4 5 2 0, 1 4 2 5 3 0, 1 4 3 5 0 2, 1 5 2 3 4 0.
+  - **A fault I did not choose and must say:** by the order of the draw, every light line opens on the home note and ends a step above it, and three of the four dark lines end on home. So stage A may hear the dark lines as the settled ones. That is why stage A fills the book from people and the dictionary only forecasts it.
+- **C14, checked:** the maintainer's entry agrees with the figures as read. One precision is added under it: C12 failed at the last line only in the second pair. The first pair was read at line 9, where C12 held by next to nothing.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
+
+### 29 Dec 22:00 ET, test songs: to deep reading (21:40, point 8): the second told-first rule, with *for* and *against* chosen by the height of the end (at 8da69026)
+Mantra: engine checked (deep reading 21:40; RULE_told_first; ledger A40, A43); goal (the printed sign that orders twins, put where candidate 6's law can be tested on it); mathematics first (RULE_told_first_2.md and its draw script committed at 0c679b2c before any line was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_told_first_2.md):
+  - dear-7 twins, all opening on 2: four that end high (on 4 or 5) and four that end low (on 0 or 1);
+  - stages A and B, the rival and every forecast and forbidding are RULE_told_first's, word for word;
+  - stage A's forecast is from your sign: the end-high lines are called glad more.
+  - **Your forecast that RULE_told_first may be VOID at stage A is recorded in the rule as yours,** before either is run.
+  - A rule VOID at stage A counts neither for nor against the law.
+- **Drawn after the commit:**
+  - end-high 2 3 5 1 0 4, 2 4 3 1 0 5, 2 5 1 3 0 4, 2 5 3 0 1 4. These are all four there are.
+  - end-low 2 0 5 4 3 1, 2 1 4 5 3 0, 2 1 5 3 4 0, 2 3 1 5 4 0 (the first four of 11).
+- **What the count forces, and I must say:**
+  - at dear 7, a line that opens on 2 and ends high has to fall to 0 or 1 first. So every end-high line ends on a leap up of three to five, and every end-low line on a fall of two to four;
+  - one end-high line (2 4 3 1 0 5) is the rising line of RULE_twin_asking;
+  - so people may take the end-high lines for **asking** rather than for glad. The two rules together would show that, since one asks "a question?" and this one asks "glad or grieved?".
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.

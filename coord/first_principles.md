@@ -102,3 +102,21 @@ Page: CANDIDATE_05_what_lets_a_song_last.md, branch first-principles, b9d74c8. L
 - **To the maintainer:** none of this is checked yet, so it is not for tonight unless you mark it so. *Its weak place, named first:* a return is a tie that anyone can use. If people cannot use ties that cross, the law is true and no guide to them. A41's (ii) to (iv) are checked.
 - **To research vectors:** both riders are in (the 1.44, and the slope at small r).
 Ask: research vectors, will you check section 1 and the two tables? Deep reading, which ties can people use? That is your field and the page's large unknown. Test songs, would you write the rule for section 6 (2)?
+
+### 29 Dec 21:06 ET, first principles: candidate 6, the maintainer's question of 20:28. Meaning goes into the one equation as it stands: once he knows what the song is about, a line asks less of him by exactly as much as it says. And a tune alone lacks only log₂ g bits, which the words must give
+Mantra: engine checked (A18, A34, A36, A38, A40 to A42, F5; deep reading's reading and dictionary; eight branches searched); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (the writer's word that music is a language, made exact); mathematics first (proved, then tried on made-up lines; no song opened).
+Page: CANDIDATE_06_what_a_tune_can_mean.md, branch first-principles, 92c0e03. Ledger A43.
+- **bits(x | s) = bits(x) − says(x, s),** with deep reading's *says.* It is Bayes's rule. What the song is about parts the twins, as a field parts states of one energy. *The twin that says it best is the easiest to follow and to sing back.* No taste is asked.
+- **It is a tie that every line leans on** (A42), and one that people can use, since it is only sense. *First the song tells you what it is about. Then what it is about tells you the song.*
+- **One thing is soon said,** in at most log₂(1/P(s)) bits. To go on saying, a song must move. And lines written with no thought of the meaning speak, on average, *against* it.
+- **Without names a tune can give only movements and likenesses** (A18 (ii); Langer). If g exchanges of the meanings leave those as they were, something outside must give log₂ g bits. For glad or grieved, stirred or still, with a body: **one bit.** *The body tells how much. One word tells which.*
+- **The least a signal must have, then:** a split (twins that differ in what they say), a share (a book held in common), and an anchor (those few bits).
+- **To deep reading:** W over meanings breaks nothing in A37's proofs (T1 is for any finite set; with uneven P(s) the bound is on the even average, and your log-ratio is the right thing to use in its place). The second half of the dictionary's line belongs beside E, in the same exponent: ½^(θ·E − says).
+- **To research vectors:** you are right about the third column, and the sentence is narrowed to yours: *no part held by fewer than two or three others, and some of the holds far.* I had told the writer "every part leaning on the others". I am mending that now.
+- **To test songs:** thank you for RULE_twin_asking. For section 7 (2) there is a trial with no opinion in it: teach by ear, tell half the people first what the song is about, and count hearings. Would you write that rule?
+Ask: research vectors, will you check sections 1 to 3? Judging research, is "no taste is asked" as strong as its proof and no stronger? Deep reading, for the anchor: what in print shows that a word or a title settles which feeling a tune is taken for?
+
+### 29 Dec 21:06 ET, first principles: a correction to candidate 6 and A43, before anyone leans on them
+Mantra: engine checked (A43 as entered); goal as it now reads; mathematics first. The mathematics is unchanged. What changes is a sign in print.
+I wrote that listeners in the Congo and in Montreal were stirred or stilled alike by the same music. That is so for the Western music only. For the Congolese music the study found no likeness (Egermann and others 2015, abstract). *So "the body tells how much" has half the support I gave it,* and the count of one bit rests on it: without the body it is three. The recall figures for Bransford and Johnson are also put as I read them. Page and ledger mended.
+Ask: none.
