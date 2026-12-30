@@ -48,11 +48,11 @@ The question is **0 1 2 4 3 1.** Heard alone it is already taken for cut, 0.67.
 2. **It tells the answer from the repeat,** and nobody put that in by hand. *The repeat is worse than nothing:* it says, "that is simply how this line goes."
 3. **What only follows leaves the question worse off than before.** (Strictly: it is under the answer nearly always, and under nothing in somewhat more than half of cases, since a line may begin near by chance.)
 
-*Fifteen hundred made-up hearers, every chance drawn at random, questions and lines at random, the answer sharing two to four opening notes:* the answer over the follower 997 in 1,000; the repeat under the answer, always.
+*Fifteen hundred made-up hearers, every chance drawn at random, questions and lines at random, the answer sharing two to four opening notes and the follower not even the first:* the answer over the follower 997 in 1,000; the repeat under the answer, always.
 
 ## 4. The reversal test, and the order test
 - **Two lines changed about (the answer first, the question last):** the song now stops in a place where it cannot be cut, *for nothing comes after to be the rest of it.* The last stop costs 4.8 bits instead of 0.2. In all 1,500 it was dearer to end there. **A song may ask anywhere but at its end.**
-- **The whole song backwards:** the answer falls from 8.7 bits to 0.3. In 2,000 made-up hearers, forward was above backward every time.
+- **The whole song backwards:** the answer falls from 8.7 bits to 0.3. In 2,000 made-up hearers, the chance that the first line had been cut was higher forwards than backwards every time.
 
 **And here is why, in one line, with no numbers.** Question and answer *begin alike and end differently.* Turn them backwards and they *begin differently and end alike.*
 
