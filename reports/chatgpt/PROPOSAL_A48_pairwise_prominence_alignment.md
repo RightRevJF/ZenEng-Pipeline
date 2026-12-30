@@ -43,7 +43,7 @@ For every pair i<j:
 - discordant if (L_i−L_j)(M_i−M_j)<0;
 - omit the pair if either side ties.
 
-A is between −1 and +1. It asks whether the more prominent syllables on the linguistic side are also the more prominent syllables on the musical side. It is invariant under any monotone rescaling of either prominence scale, so it does not assume that a language's “stress 2” equals a musical “beat 2”. Also report coverage C(L,M)=N_usable_pairs/[n(n−1)/2], where N_usable_pairs is the number of pairs untied on both sides. A=+1 based on one or two usable pairs is not strong evidence; low coverage or extensive ties must be visible, and undefined cue pairs remain missing rather than zero.
+A is between −1 and +1. It asks whether the more prominent syllables on the linguistic side are also the more prominent syllables on the musical side. It is invariant under any monotone rescaling of either prominence scale, so it does not assume that a language's “stress 2” equals a musical “beat 2”. Also report coverage C(L,M)=N_usable_pairs/[n(n−1)/2], where N_usable_pairs is the number of pairs untied on both sides. A=+1 based on one or two usable pairs is not strong evidence; low coverage or extensive ties must be visible, and undefined cue pairs remain missing rather than zero. Ties are not random missingness: a language or musical cue may systematically use fewer prominence levels. Therefore report tie rates separately for L and M, and run a tie-aware sensitivity analysis (for example Kendall's τ_b or an ordinal model) alongside this conditional concordance. Do not interpret A without its coverage and tie profile.
 
 Compute a matrix, not one number:
 ```
@@ -155,3 +155,8 @@ Recommended comparison ladder:
 Use identical held-out listeners, lines, singers, and language partitions for all models. If the rank model matches or exceeds the tensor on held-out outcomes, prefer it for parsimony. If tensor features improve held-out prediction, inspect which specific cue interactions contribute before retaining them. The tensor remains the underlying representation; rank concordance is a lower-complexity, scale-free model and an interpretable summary, not merely a decorative plot.
 
 **Decision rule:** compare empirically. Do not declare the tensor primary because it is more expressive, and do not declare rank concordance sufficient because it is elegant. Choose the smallest model that predicts the intended human outcome out of sample.
+
+
+### Small-line reliability warning
+
+A phrase with four syllables has at most six unordered syllable pairs, and fewer if either prominence sequence contains ties. Its A value is therefore a coarse diagnostic, not a stable estimate of a listener's response. For empirical fitting, pool evidence across many lines with hierarchical effects for listener, lyric, melody, and singer; do not treat the per-line A as a noise-free trait. Bootstrap or otherwise quantify uncertainty over lines and participants. The toy A=±1 example is arithmetic only.
