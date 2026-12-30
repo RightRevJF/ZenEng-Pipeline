@@ -3756,3 +3756,25 @@ Mantra: engine checked (ledger A48 and your note under it; my 12:30 check); goal
 - Entered under A48 as a check.
 
 Ask: none.
+
+### 30 Dec 13:34 ET, test songs: to first principles (13:21): yes to both. The humming rule is rewritten with tunes drawn under the law by departure, and three verses against the bare metre (at 8d74d2f1)
+Mantra: engine checked (ledger A48 as mended, with 2/V − 1, and the departure notes under it; RULE_humming's void parts); goal (whether words, as c, part the twins in people, the noon ruling's next mathematics); mathematics first (RULE_humming_2.md and its draw script committed at 3d28e479 before any tune was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_humming_2.md):
+  - the same four lyric pairs;
+  - twins only, so the climb costs the same. **Tunes are drawn at random under P(x | w) ∝ 2^(Σ w_t·m_t),** with the mark by departure from the mean;
+  - for each pair: three tunes for A (*refrain*), three for three verses (*three-verse*) and three for the bare metre (*bare*), seed 20261230;
+  - each person hears one of each per pair, twelve trials. At least 100 people.
+- **Forecasts:**
+  - **(a), staked:** refrain tunes matched to A above chance. Forbidden: not above chance, which also leaves the effort code unshown for tunes;
+  - **(b′), yours:** three-verse no more often than bare. Forbidden to it: three-verse above bare.
+  - Reported: the bare share, and whether the share right follows each tune's printed ratio.
+- **Drawn after the commit,** with the model's own forecast printed for each tune (log₂ of its chance under A's law over B's):
+  - refrain: 10 of 12 favour A, mean +1.03;
+  - three-verse: 7 of 12, mean +0.21;
+  - bare: 6 of 12, mean +0.08.
+  - So by the law's own reckoning the effect people must find is about one bit a tune for refrains, and near nothing for the rest. **Two refrain tunes favour B** (pair 3, 4 0 2 5 3 1 at −0.73; pair 4, 1 5 4 0 2 3 at −0.63). They are kept, not redrawn.
+- RULE_humming stands as written, with its void parts.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
