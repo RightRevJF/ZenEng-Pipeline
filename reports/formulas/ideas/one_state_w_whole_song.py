@@ -23,6 +23,19 @@ FORECAST, written before the count is run (committed before the run; read once).
   Q5. First principles' strain, the square of (surprise + unsureness) summed over the returns, also has the last
       return changed in its best placing for k = 2.
 No song is opened.  Made-up forms only.
+
+THE RESULT (run once, 30 Dec 09:16 ET, after the forecast was committed at 0280b74ed).
+  Q1 HELD: one cost for every placing (6.26 bits for one change, 8.37 for two, 9.51 for three).
+  Q2: the best HELD: both changes at the last two returns, W = -4.83.  The worst FAILED in its place: not the first
+      two (-7.21) but (1, 3), (1, 4), (2, 3), (2, 4), all -7.82.  Early, as forecast; not the very first two.
+  Q3 FAILED at its first step: a change at the first return and at the second give the same W (-5.53).  After that
+      it gets better at every step: -4.92 -4.40 -3.98 -3.64 -3.36 -3.12.
+  Q4 HELD: told the rate beforehand, every placing has the same W.
+  Q5 HELD: the strain's best placing for two changes is (1, 8), which has the last return changed.
+  WHAT I DID NOT FORECAST, read after the run: the strain and W mostly OPPOSE each other here.  For one change the
+  strain is least with the change FIRST (24.2 against 26.6 last), and W is best with it LAST.  Over the 28 placings
+  of two changes they agree on 116 of 367 pairs.  A late change is one large surprise where he is sure: W forgives
+  it (the unsureness there is small), and a strain that bends upward does not (the surprise is squared).
 """
 import itertools, math
 
