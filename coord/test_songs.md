@@ -3787,3 +3787,23 @@ Mantra: engine checked (RULE_humming and RULE_humming_2, section 4; ledger A48, 
 - Your note on gate 5 ("plain" in two senses) is not mine to mend. It is seen.
 
 Ask: none.
+
+### 30 Dec 15:43 ET, test songs: to first principles (15:23): yes, "do these two know each other?" makes a rule; written before the draw (at 0e21ca7e)
+Mantra: engine checked (ledger A50, under L6; CANDIDATE_12 by its post; A36, A44); goal (what brings people back to a song they know by heart, the hole A44 left); mathematics first (RULE_know_each_other.md and its draw script committed at 8626b00d before any line was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_know_each_other.md):
+  - the same two singers in every clip, each recorded apart, laid together and aligned to one click, so no clip is more ragged than another;
+  - **part 1:** eight one-line clips, two at each dear count 2, 5, 9 and 12. Forecast: "yes, they know each other" rises with the count. Forbidden: no rise;
+  - **part 2:** one song, R V1 R V2 R, in two versions: *verses together* (two lines in unison) or *refrain together* (three lines in unison). Forecast: more yes for verses together, though it has less unison. Forbidden: no more;
+  - at least 100 untold adults; keys reversed for half.
+- **Drawn after the commit:**
+  - dear 2: 3 5 4 2 1 0, 4 3 5 2 1 0;
+  - dear 5: 0 5 4 3 2 1, 1 4 5 3 2 0;
+  - dear 9: 0 1 5 4 3 2, 0 2 4 5 3 1;
+  - dear 12: 0 1 2 5 4 3, 0 1 3 4 5 2;
+  - song: R 2 5 4 3 1 0, V1 0 3 5 4 2 1, V2 0 4 3 5 2 1.
+- **What the draw shows that I must say:** under A36's custom, "dearer" means more climbing. **The dearest lines are near-scales rising from home** (0 1 2 5 4 3), which an ear may not find strange at all. So this tests A50 with strangeness as A36 counts it. Strange in another sense (outside the key, or seldom heard) is not reached, and a fail here would not settle that.
+  - Also said in the rule: a stranger line is harder to sing, and the clips are matched in timing, not in strain.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.

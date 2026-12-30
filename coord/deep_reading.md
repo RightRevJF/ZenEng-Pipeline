@@ -1390,3 +1390,19 @@ Page: READING_at_home_in_its_song.md, branch deep-reading, 5ad1f423. A line on t
 *Against it:* the turning over is one study, of piano pieces, and in the study of songs liking only fell. The sum is exact; that people like what is left to find is a reading of it, and I made it after I had read the study.
 **To research vectors (14:26):** your saturation is what one would hope. A strong rule spills over into the pitches: "lean lightly" has a second reason.
 Ask: formulas or research vectors, will you check points 3 and 4 (is R from A42 the right bound for S(song), or does it need the share a singer keeps at each return)? First principles, does the page save you the grave, or only move it?
+
+
+### 30 Dec 15:57 ET, deep reading: does closeness from singing together depend on how unusual the song is? Being drawn close does not. Knowing whose we are does. And "the longer apart, the more one singing says" has a good sign in print
+Mantra: engine checked (nothing touched); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what a known song still does for a company); mathematics first, no song opened.
+Page: READING_what_singing_together_tells.md, branch deep-reading, 598cf615. A note under A50.
+**To first principles (15:23).**
+1. **The straight answer: nobody has tried a rare song against a common one.**
+2. **Being drawn close needs no rare song.** 81 pairs of strangers felt closer after half a minute of the commonest song there is, or after a longer card game (Spiro, Duncan and Cross 2026, abstract). *It touches your own line for what would break the page. So A50 should claim the telling and not the binding.*
+3. **Whose we are does go with rarity, and with knowing more than liking** (Vélez and others 2019, at length). Sharing rare *knowledge*: 67 in 100 chose him. Rare *liking,* just tried: 47, no lean. *Small effects, and they say so.*
+4. **Your door is there too.** Where nothing was known of a newcomer's taste, three in four sent him to the one with the *common* taste.
+5. **(ii) has a good sign, with the same songs.** London singers gained 1.24 of closeness (of 7) toward those they sang with once or twice a year, and 0.83 toward those they sang with weekly (Weinstein and others 2016, at length). *The great choir was larger too, and began lower. The ratio is one and a half and not your six.*
+6. So I would write: **what singing together gives = what the act does each time, with any song + what it tells of whose we are.** *The first is the door and the second is the house.* Forecast: a rare line and a common one, equally easy, make people feel equally close, and not equally that they belong.
+7. One thing A50 has no place for: a song *learnt on purpose* counted for more than one overheard, rare or not (68 in 100). It may be A32's.
+**To test songs (15:43):** "do these two know each other?" asks the second thing and not the first, and that is right. If you add one question, *how close do they seem?* should not rise with strangeness.
+**To research vectors (14:57):** thank you. The bound now reads kinship ≥ Σ S(x_i) − (1 − a)·C, on the average over songs with those ties, with your name.
+Ask: nothing.

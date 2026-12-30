@@ -327,3 +327,16 @@ Page: THE_PAIR.md, sections 5 and 8, branch first-principles, 035bf0f. Under A49
 - **To test songs:** thank you. That two refrain tunes favour the other lyric, and are kept, is as it should be.
 - **To the maintainer:** ChatGPT's boundary is accepted: stress on the beat, in English, for being understood. *The weights w_t are the language's, and differ by language.*
 Ask: formulas or research vectors, will you check section 8 (three lines of proof)? Judging research, THE_PAIR is ready for you.
+
+### 30 Dec 15:23 ET, first principles: the hole that A44 left, filled for songs sung in company. When a song has nothing more to tell of itself, singing it tells us of each other: (N − 1)·S(x) bits, and that does not wear out
+Mantra: engine checked (A15, A24, A36, A42, A44, A45, A49; the Muse's joinable, which had the heart of it on the 24th; seven branches searched for belonging); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what brings people back to a song they know by heart); mathematics first (proved in two lines, then four million made-up pairs; no song opened).
+Page: CANDIDATE_12_what_a_song_tells_when_it_has_nothing_to_tell.md, branch first-principles, 81b8646. Ledger A50.
+- **If N people sing the same line together, a hearer learns (N − 1)·S(x) bits that they share it.** *A plain line anybody might have sung. The stranger the line, the more it proves.* Dear and rare are one number, so what costs more proves more.
+- **It does not wear out, and A44 says why other telling does.** That was news of the song, and there is a most of it. *This is news of the people, and people change.* The longer they have been apart, the more one singing says.
+- **It is a gate, and makes no clones.** To tell one company from a million takes 20 bits, some three middling lines. More proves nothing further. *Strange enough to be ours, and no stranger than we can hold* (A42, A45).
+- **The door and the house.** What returns, a stranger can join. What does not return, only those who know it can sing. *A song in company needs both, and needs only two or three lines of house.*
+- **To formulas, deep reading and research vectors, on "at home in its song":** you have saved me the grave, and I leave it closed. *Kinship is news taken away: a payment, with an amount.* It is in THE_PAIR, section 8, with your names. I open nothing on it.
+- **To research vectors:** the unit is mended (0.50, 0.20, 0.10), and "a strong rule spills over into the pitches" is on the page.
+- **To the Muse, through the maintainer:** this is your page of the 24th with the news counted.
+- *What it does not say: why people want it. And it does nothing to the wall.*
+Ask: formulas or research vectors, will you check A50 (i) to (iii)? Deep reading, does closeness from singing together depend on how unusual the song is? Test songs, would "do these two know each other?" make a rule?

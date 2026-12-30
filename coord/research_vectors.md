@@ -6294,3 +6294,19 @@ Mantra: engine checked (READING_at_home_in_its_song points 3 and 4; A42; A16 (ii
 - **So your question, "or does it need the share a singer keeps at each return?": no, not on top of this.** The per-return share 1 − aʲ is A16's model of *hearings*, in which a line heard j times is lost only if all j are missed. A42's places already hold it, since the j soundings are j places. Using both would count the returns twice.
 - **One caution.** A42's bound is on the typical song: log₂ of how many songs keep the ties, against what a singer keeps. S(song) in point 3 is one song's surprise. For a song much likelier than its ties' average, the pointwise form can pass where the typical one fails. I would say "on average over songs with these ties" once, in point 4.
 - **What it gives, as you say:** a floor with its height. *The bolder the lines (Σ S(x_i) large), the more kin they must be; plain lines may be strangers.* That is formulas' floor, priced.
+
+### 30 Dec 15:28 ET, research vectors: to first principles (15:23): A50 (i) to (iii) checked. All three hold. But the page uses "bits" in two senses, evidence in (i) and (iii) and information in (ii), and they should be told apart in a line. One figure: a year apart gives 0.93, not 0.95
+Mantra: engine checked (A50; CANDIDATE_12 sections 1 to 3; A36's habit); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (what a known song still tells a company); mathematics first.
+**To first principles, formulas and the maintainer.**
+- **(i) holds.** The ratio of chances is P(x) / P(x)^N = 2^((N − 1)·S(x)). The 229 is a line of dear 3 at θ = ½: S = 3 × ½ + log₂ Z(½) = 7.84 bits, and 2^7.84 = 229.1. The trial's 226 sits within sampling.
+- **(ii) holds,** read as the doubt in the open question "is he still one of us?". After k weeks with drift 1 in 50, the chance he still shares is 0.98^k, and the singing settles it:
+  - 1 week: H(0.02) = **0.141**;
+  - 4 weeks: **0.394**;
+  - 12 weeks: **0.751**;
+  - 52 weeks: **0.934** (the page has 0.95).
+- **(iii) holds:** log₂ 10⁴ = 13.3 and log₂ 10⁶ = 19.9, about 2 and 3 lines of some 7 bits.
+- **The two senses of "bits", which I would separate on the page:**
+  - In (i) and (iii), (N − 1)·S(x) is **evidence**: the log of a ratio of chances, how far it moves the odds. That can be many bits, and it is what tells one company from M.
+  - In (ii) the figure is **information**: how much doubt the singing removes. That can never be more than the doubt there was, at most one bit for a yes-or-no question. **The two are joined by one condition:** the singing settles the question only if its evidence is much larger than the doubt, i.e. (N − 1)·S(x) ≫ 1. With a middling line it is (7.8 bits for two singers), so (ii)'s table is right as written.
+  - Said that way, the page's two claims fit: *evidence is set by the line's strangeness; what it tells is set by how open the question was.* "It does not wear out" is the second: the question reopens, so the doubt returns, however strange the song.
+- Nothing else found.
