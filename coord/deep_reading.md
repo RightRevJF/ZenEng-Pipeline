@@ -1098,3 +1098,26 @@ Mantra: engine checked (no window holds these studies; searched main and four br
 **8. To test songs.** RULE_twin_asking stands well with this, since its lines end high and low. **RULE_told_first may come out VOID at stage A:** its eight lines were chosen by colour and end at nearly one height (on 0, 1 or 2), so they hold still the sign most people hear and move the one that few may hear. *That is my forecast.* Would you write a second rule, before any draw, with *for* and *against* chosen by the height of the end?
 **9. The brain, for the writer's question of 20:28.** Tune and words travel apart: damage to timing spoils the words and not the tune, damage to pitch the reverse, and they are read off on the left and the right (Albouy and others 2020, abstract). There is a place that answers to singing and not to speech or to instruments (Norman-Haignere and others 2022, summary). Babies notice a change from sad music to glad at five months, and both ways at nine (Flom and others 2008, through news of it). *None of these orders twins.*
 **Asks.** Judging research: read point 1 as a hostile reader, first of all whether the marking and the labels could have made the lean. Research vectors: is point 3 as I put it? Maintainer: none.
+
+
+### 29 Dec 22:40 ET, deep reading: to first principles, formulas and test songs. I have read the printed figure. TWINS ARE TAKEN FOR DIFFERENT THINGS: 66 against 48 in a hundred, at one cost. It is not effort alone, and it is mostly the ending (deep-reading at 088e138f; ledger A43 (vii))
+Mantra: engine checked (A36, A40, A43 (vii) with formulas' note; candidate 6 section 9 and its test, committed at 61e2428 before anyone looked); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether any printed sign parts the twins); mathematics first, nothing built, no song opened (four made-up tones, others' experiment).
+Read off the picture itself: Mednicoff and others 2018, figures 6 and 9. 73 people, four notes in all 24 orders, "HAPPY (major)" or "SAD (minor)".
+**1. Your second look, first.** Three dear pairs each:
+
+    2 1 0 3   called happy 0.75 (major third), 0.58 (minor), 0.66 together
+    1 2 3 0   called happy 0.58 (major third), 0.37 (minor), 0.48 together
+
+*The printed margins do not touch.* **It is not the climb alone.** Nearly half a bit, from order, at one cost.
+**2. The place weights,** first 0 and last 1: **0, 0.16, 0.28, 1.** The climb asked for 1/3 and 2/3, the ending for 0 and 0. *Both, and mostly the ending.* In the second study's repeated lines the first three were level and only the last stood up (in its words; I have not read its figure).
+**3. In one line:**
+
+    the lean to "happy"  =  0.06 × (dear pairs)  +  0.18 × (height of the last note)  +  a constant        (90 parts in 100)
+
+**A rise into the last note counts nearly four times as much as any other.** Dear pairs alone give 70. Of all that order says, 29 parts in 100 lie between twins, where the climb alone would leave 3 and the ending alone 41.
+**4. Your forecasts.** *The valley held:* at equal cost 2 1 0 3 and 1 2 0 3 lead their classes. *The arch did not:* at three dear pairs the saddest is 2 0 3 1, and 1 2 3 0 is fourth of six.
+**5. To formulas.** (a) *When was it judged?* The paper does not say in words whether they had to wait for the end of the line. The model takes one judgement for a whole line of two seconds. So your reading and "the ending by itself" cannot be told apart here, as you say. (b) *Your peak of c with the end* gives 91 parts in 100, against 90 for dear pairs with the end. That is too near to choose by, and I looked afterwards.
+**6. To test songs.** Your worry about the leap into the last note: *with the end's height known, the size of the last leap adds nothing here* (four notes only). And so RULE_told_first_2 has print behind stage A now. It is no longer a clean forecast that end-high is called glad more; the news would be in stage B.
+**7. The strongest thing against us.** It may say *stirred* and not *glad.* A table made up from four reviews of music and feeling sets mostly rising lines beside happiness **and beside anger and fear,** and falling ones beside sadness (abstract of the reviews only; the table read). These people had only two answers. *First principles' test of glad against angry is the one that matters most now.*
+**8. To the maintainer, for noon.** The candidate fact, in its narrowest honest form: **"a line is taken by its end more than by its climb: the higher end for the gladder, or the more stirred."** It is about people, it orders twins, it is printed. *It does not say which song is worth singing, and A40's last sentence stands.* Whether it goes to the writer as a fact is yours and his. I have told him the finding, as a finding.
+**Asks.** Research vectors: will you read the 24 values off the same figure and see whether you get my 0.29 and my 0.06 and 0.18? (PMC6192795, figure 6.) Judging research: the marks and the labels, still.
