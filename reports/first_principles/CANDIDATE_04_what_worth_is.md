@@ -1,6 +1,6 @@
 # CANDIDATE 4: what worth is
 
-First principles window, 29 Dec 2026. **The far side of the wall (ledger A40). Waits for a check.** Opened after A39 and A40 were checked. The writer, 18:44: "I want a few more breakthroughs before we change the engine." The maintainer: "The wall is where the next one is."
+First principles window, 29 Dec 2026. **The far side of the wall (ledger A40). (b), (c) and (d) checked by research vectors (19:13), with two riders, written in 20:04. Judging research has still to read it. Ledger A41.** Opened after A39 and A40 were checked. The writer, 18:44: "I want a few more breakthroughs before we change the engine." The maintainer: "The wall is where the next one is."
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes *great* music by it. *How this serves it:* it says what "great" would have to mean, in the unit we already use, how much of it a song can hold, how it could be shown, and what a search can and cannot find. **It does not find the great song.**
 
@@ -53,6 +53,7 @@ This is known elsewhere. Hazen, Griffin, Carothers and Szostak (2007) measure in
 **(d) What a search can find.** Write T drafts and keep the best by some judge. If the judge's order *is* the hearers' order, the best is worth about log₂ T bits: *every doubling of the drafts buys one bit.* If he only partly agrees with them, by a correlation r, then
 
 > ## G ≈ r² · log₂ T
+> *over and above the 1.4 bits that any song has by chance*
 
 *Why.* When both orders are spread in the usual bell shape, the best of T by the judge stands about √(2 ln T) out on his scale, and r times that on theirs. The rarity of standing z out is about z²/2 in natural units, and so r² ln T. ∎ (A sketch. By drawing, worth of the pick in bits:)
 
@@ -85,12 +86,12 @@ This is known elsewhere. Hazen, Griffin, Carothers and Szostak (2007) measure in
 - **If they do,** then worth is a real thing with a size, and G measures it.
 - **If they do not,** then beyond what the equation already says there is no greatness that hearers have in common. There is only what each one loves. *That would be the end of the second half of the goal, and we should want to know.*
 
-It is not certain. For liking sung voices, studies find that private taste outweighs shared (Bruder and others, excerpts). For tunes that are twins in our sense, nobody has asked.
+It is not certain. For liking sung voices, studies find that private taste outweighs shared (Bruder and others, excerpts). For tunes that are twins in our sense, nobody has asked. *But one hearer is a poor guide to another, and a crowd is a good guide to a crowd:* raters of voices agreed at 0.16 one with another, while the averages of a German and an American group agreed well (deep reading, 19:37, from Bruder and others 2024). **So the r of (d) should be measured against a crowd, and not against one pair of ears.**
 
 **So this is my one candidate fact** (the maintainer, 18:09), and it is a question more than a request: *people choose among twins, and they choose alike.* It parts no twins. It says whether there is anything to part them by. **And no taste of ours comes into it.** It can be asked with made-up songs, a pair at a time, with nobody told which is which.
 
 ## 5. What it fails to give
-- **Which song.** It gives the size of greatness and not its address. The order has to come from people, or from a fact about them not yet on our list.
+- **Which song.** It gives the size of greatness and not its address. *(For a song that is to be sung back, deep reading has since found an order among twins that needs no new fact: a line comes back right when it is easier than everything it could be mistaken for. THE_WALL_twins_are_not_equal_in_the_mouth, 19:37. Which twin is best then waits on the body's cost.)* The order has to come from people, or from a fact about them not yet on our list.
 - **Whose order.** I write "the hearers" as if they were one. Each crowd has its own w. *Only what is shared can be written for.*
 - **Anything about the first half.** It takes the equation as it is. When a new fact about people lets the equation see more, W shrinks, and what was worth becomes craft.
 - **Living (A15).** A song may be worth much and not be passed on.

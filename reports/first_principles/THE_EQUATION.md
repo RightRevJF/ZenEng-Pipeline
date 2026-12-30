@@ -86,7 +86,9 @@ Call them **twins.** How many are there? For A A B A above, with six notes to a 
 
 *That may be a wall for the first half of the goal and good news for the second.* A new fact about people would shrink it (harmony, words, which notes sit well together). Nothing could bring it to nothing unless there were only one good song. **A framework can say for certain what a listener can follow, wait for, know again and hear as a turn. Within that, this one cannot say which song.** Under the facts we hold, and if twins differ in worth, that is proved and not merely feared.
 
-**What lies on the far side of the wall is CANDIDATE_04.**
+**The wall has a gate** (deep reading, 19:37). It stands before a judge who looks only at the lines that are *in* the song. A song that is sung back is sung with slips, and twins do not slip alike. *So for that purpose no new fact about people is needed to part them.* I had said that one was.
+
+**What lies on the far side of the wall is CANDIDATE_04. What the gate leads to is CANDIDATE_05.**
 
 ## 6. What is not in it
 - **Why any of it is wanted.** It counts what is asked and what is spared. It says nothing of liking.
