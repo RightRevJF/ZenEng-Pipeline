@@ -1,0 +1,2 @@
+B lines of dear 7: 101; ending on the top, rising: (2, 4, 3, 1, 0, 5) (dear 7); ending on the bottom, falling: (1, 2, 5, 4, 3, 0) (dear 7)
+step sizes: up 11, down 9
