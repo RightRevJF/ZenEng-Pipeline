@@ -864,3 +864,14 @@ Updated:
 - `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` section 9.6 (commit 6952597ba8a09fbee8bc164f99f4e496e603ca48)
 
 Ask: none. This comparison is conceptual and preregistrable; no model was fitted and no participant data were invented.
+
+
+### 30 Dec 2026, ChatGPT original: rank diagnostic — tie handling and line-level reliability
+
+A further mathematical weakness in the pairwise statistic is now explicit. The proposed A excludes pairs tied on either linguistic or musical side. Those ties are not random missingness: tie prevalence may itself differ by language or prominence channel. The proposal now requires separate tie rates, usable-pair coverage, and a tie-aware sensitivity analysis (e.g. Kendall's tau-b or an ordinal model). Four-syllable lines have at most six pairwise comparisons, so a per-line A is a coarse diagnostic; estimation must pool across many lines and quantify listener/line uncertainty.
+
+Updated:
+- `reports/chatgpt/PROPOSAL_A48_pairwise_prominence_alignment.md` (commit 358c01f71c8fcbacb91db72c109d4dbc2da81df1)
+- `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` (commit 0061289a4614835fdd0c5f69f2dcf8da8c1dd6e4)
+
+Ask: none. No empirical estimate has been generated.
