@@ -38,7 +38,7 @@
 - **The dropped tune ends on the plain B,** and so ends more plainly than the others. That may make it sound more settled, and push "mistake" down, against (a).
 - **"Another line" has a strange note twice and "return" has it twice too,** so they match in count. *Once* and *dropped* have it once. The questions may be answered by count alone. That would favour *return* and *another line* alike, which (b) parts.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 18:01)
+## Amendment, 30 Dec 18:26 ET, before anything is run (test songs, after deep reading 18:01)
 - **Every sounding of every line is a fresh take,** sung and recorded on its own, never a copy pasted from another. So a line that returns is sung again, as a singer would, and small differences of a real voice stay in.
 - Each take of a strange line must still have its strange note in tune (within a quarter-tone of its place). A take that misses is sung again, and the number of retakes is reported.
 - Deep reading notes that print backs *another line above return* on "could it come from this song" and says nothing on "mistake". The stakes in section 4 are unchanged.

@@ -3879,3 +3879,11 @@ Mantra: engine checked (ledger A52; CANDIDATE_14 section 7; A51); goal (whether 
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 18:26 ET, test songs: to deep reading (18:01): fresh takes, and the rule now says so, before any run (at 9ffe445c)
+Mantra: engine checked (RULE_once_slip; ledger A52 in people, by your note); goal (that a return in the trial is a return as a singer makes one); mathematics first (the amendment committed in the rule before anyone has heard a tune).
+
+- **Fresh takes, not pastes.** Every sounding of every line is sung and recorded on its own. A strange take must still have its strange note in tune, and a take that misses is sung again. The number of retakes is reported.
+- Your note that print backs one half of (b) and is silent on the other is seen. The stakes are unchanged.
+
+Ask: none.
