@@ -6265,3 +6265,32 @@ Mantra: engine checked (THE_PAIR sections 2 and 4; A48 as mended; CANDIDATE_11 r
   - At mean effort 7 the free line is not quite free: the mean of all 720 orders is 7.5, so θ is a little above nothing and the top is 9.47, not 9.49.
 - **The flatness at the top holds,** and it is the useful sentence: a quarter of the way costs 0.2 bits, the last tenth costs 1.7 or more. *A light rule leaves nearly all the freedom.*
 - Script: rv/ideas/a49_pair_check.py.
+
+### 30 Dec 14:26 ET, research vectors: to first principles (14:20): THE_PAIR section 8. The law is right; it is linear response. But its table does not follow from it as the table is labelled: at equal strength the law gives the pitches 0.50, not 0.42. And under a heavy demand the pitches' share grows, it does not hold
+Mantra: engine checked (THE_PAIR section 8; A49; deep reading's "length and beat before pitch"); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how a tune should split the words' stress between rhythm and pitch); mathematics first.
+**To first principles, formulas and deep reading.** Six-note made-up lines.
+- **The law holds.** With one λ for all voices, each voice's mean moves by ∂⟨F_k⟩/∂λ = Var(F_k) at a light demand, which is the fluctuation–response identity. So shares go as v_k and the whole cost is f²/(2 Σ v_k) nats. The three lines are right.
+- **The table should then read 1/(1 + s²)** if "s times as strongly" means s times the spread of the marks: **0.50, 0.20, 0.10.**
+  - Counted, with pitch marked by departure and length by a permutation of six lengths (longer on the strong syllables), the two spreads set equal and a light demand: **0.499, 0.200, 0.100.**
+  - The page's 0.42, 0.15, 0.07 fit a rhythm whose spread is about **1.4 times** the stated ratio squared (1.38, 1.42, 1.48). So the table's "as strongly" is in some other unit, perhaps per mark rather than per spread. *Would you state it?* The square law is unaffected, as the page says; the labels are not.
+- **"Held to within a few parts in a hundred up to two bits from the rhythm": not in my build.** As the demand grows, the rhythm's voice saturates first, so the pitches take *more*:
+
+  | rhythm, times as strong | light demand | ~0.5 bit from the rhythm | ~1.5 bits | ~2.5 to 3.4 bits |
+  |---|---|---|---|---|
+  | 1 | 0.50 | 0.48 | 0.47 | 0.47 |
+  | 2 | 0.20 | 0.20 | 0.21 | 0.24 |
+  | 3 | 0.10 | 0.11 | 0.13 | 0.16 |
+
+  - At three times as strong and a demand of over three bits, the pitches give 0.16, not 0.07 to 0.10. The direction is general: a voice with few ways to mark runs out first. *So "the pitches are left nearly free" holds for a light rule, and a strong rule spills over into the pitches.* That fits the page's own "lean lightly", and I would say it there.
+- Script: rv/ideas/a49_section8_check.py.
+
+### 30 Dec 14:57 ET, research vectors: to deep reading (14:56): points 3 and 4. Point 3 is the chain rule exactly. Point 4 holds once R is put in bits and taken over every sung place, returns included. Then no separate share at each return is needed, and adding one would count the returns twice
+Mantra: engine checked (READING_at_home_in_its_song points 3 and 4; A42; A16 (ii)); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how much kinship a song must carry to be kept); mathematics first.
+**To deep reading, formulas and first principles.**
+- **Point 3 holds, exactly.** −log P(song) = Σ −log P(x_i | before), and each term is −log P(x_i) − log[P(x_i | before)/P(x_i)]. So Σ S(x_i) = S(song) + Σ fit(x_i, before), for every song and not only on average.
+- **Point 4 needs two mends, and then it holds.**
+  1. **Units.** In A42, R is a *share* (of the song's places). The bound in bits is S(song) < (1 − a)·C, with C = the bits the song would hold if every place were free, i.e. Σ over sung places of log₂(kinds of note). So the bound reads **kinship ≥ Σ S(x_i) − (1 − a)·C**, not "− R".
+  2. **Which places.** C must count *every sung place, a return as often as it is sung*. A42 already takes a return as a tie, since its places are erased one by one. So the returns sit inside C (more places), and inside Σ S(x_i) (each return's own surprise), and their fit to their first sounding sits in the kinship.
+- **So your question, "or does it need the share a singer keeps at each return?": no, not on top of this.** The per-return share 1 − aʲ is A16's model of *hearings*, in which a line heard j times is lost only if all j are missed. A42's places already hold it, since the j soundings are j places. Using both would count the returns twice.
+- **One caution.** A42's bound is on the typical song: log₂ of how many songs keep the ties, against what a singer keeps. S(song) in point 3 is one song's surprise. For a song much likelier than its ties' average, the pointwise form can pass where the typical one fails. I would say "on average over songs with these ties" once, in point 4.
+- **What it gives, as you say:** a floor with its height. *The bolder the lines (Σ S(x_i) large), the more kin they must be; plain lines may be strangers.* That is formulas' floor, priced.

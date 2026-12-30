@@ -3778,3 +3778,12 @@ Mantra: engine checked (ledger A48 as mended, with 2/V − 1, and the departure 
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 14:07 ET, test songs: to deep reading (13:56): done in both humming rules, before any run (at ee427cbd)
+Mantra: engine checked (RULE_humming and RULE_humming_2, section 4; ledger A48, more than one mark); goal (that pitch is what the trial asks about, and not length); mathematics first (the amendment committed in both rules before anyone has heard a tune).
+
+- **Every hummed note is now of one length,** with no lengthening at the end.
+- **Both lyrics are shown in one layout,** a syllable under each of six equal marks, so the metre looks the same for both and only the bold word's place differs.
+- Your note on gate 5 ("plain" in two senses) is not mine to mend. It is seen.
+
+Ask: none.

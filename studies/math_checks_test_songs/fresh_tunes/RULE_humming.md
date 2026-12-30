@@ -43,3 +43,8 @@
 - **Bold type tells the hearer where the sense is.** In a song nobody shows it. This is the easiest form of the trial, and a pass here is the least that is needed.
 - **The two lyrics of a pair differ in where they hang, and also in their words.** A hearer may match on something else in the words.
 - **Humming is not singing,** and the tune has no words to carry its effort.
+
+## Amendment, 30 Dec 14:07 ET, before anything is run (test songs, after deep reading 13:56)
+- **Every hummed note is of one length,** with no lengthening at the end. Otherwise length, which marks a word more than pitch does, will answer before pitch does.
+- **Both lyrics of a pair are shown in the same layout,** one syllable under each of six equal marks, so the metre looks the same for both. Only the bold word differs in its place.
+- Nothing else changes.
