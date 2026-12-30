@@ -262,3 +262,71 @@ Use both unfamiliar lines and repeated exposure. Counterbalance words, melodies,
 - “The steady-state response of the cerebral cortex to the beat of music reflects both the comprehension of music and attention.” *Frontiers in Human Neuroscience* (2015). Full abstract consulted.
 - “Speech rhythms and their neural foundations.” Poeppel & Assaneo (2020). *Nature Reviews Neuroscience* 21, 322–334. DOI: 10.1038/s41583-020-0304-4. Abstract consulted.
 - “Critical Review on the Development and Evolution of Beat Perception.” Háden (2026). *Annals of the New York Academy of Sciences*. DOI: 10.1111/nyas.70386. Full text/search result consulted for methodological cautions about interpreting EEG frequency-tagging.
+
+
+
+## 9. Experiment-design refinement: prevent the alignment effect from being a confound
+
+The broad proposal in §7 needs a stricter implementation. A common mistake would be to make the aligned version longer, louder, higher, or more clearly articulated than the misaligned version. That would not isolate alignment.
+
+### 9.1 Define the manipulations independently
+
+For each language, create a within-item set of versions and independently code:
+
+- **Lexical prominence × musical meter:** whether the syllable carrying the language-specific lexical prominence falls on a stronger or weaker metrical position.
+- **Phrasal/information prominence × musical accent:** whether the word carrying nuclear/focus prominence receives musical accent.
+- **Duration congruence:** whether natural speech duration / p-center structure is respected by note duration and onset timing.
+- **Pitch/tonal congruence:** for Mandarin and other tone languages, whether the melody preserves the relevant lexical-tone cues; do not assume this is the same as metrical stress.
+- **Phrase boundary congruence:** whether musical phrase boundaries coincide with phonological/syntactic phrase boundaries.
+
+These factors should not all be changed in one “good” versus “bad” contrast. Use a fractional factorial or carefully selected orthogonal contrasts so the individual effects and key interactions are identifiable.
+
+### 9.2 Stimulus controls
+
+Within each item, preserve the lyric, note sequence, tempo, accompaniment, singer, recording chain, and overall loudness. Change only the syllable-to-note assignment or the designated musical accent parameter needed for the contrast. Where a duration manipulation is essential, make it an explicit separate factor. Match the number and location of notes, and counterbalance each lyric across melodies and each melody across lyrics. Have native phoneticians and experienced singers rate whether each version is pronounceable and whether the intended prominence manipulation was actually realized.
+
+Use multiple singers per language and record the same singer across conditions. Do not compare an English professional recording with a Mandarin amateur recording and attribute differences to language.
+
+### 9.3 Participants and outcomes
+
+Recruit native listeners and a separate singer/performer sample in each language. Measure language background, dialect, musical training, genre familiarity, and familiarity with the particular song. Do not exclude non-musicians; the claim concerns ordinary listeners as well as trained musicians.
+
+Keep outcomes distinct:
+- forced-choice or open transcription accuracy;
+- lexical decision / word recognition response time;
+- immediate and delayed free recall of lyrics;
+- recognition of correct lyric–melody pairings versus recombined lures;
+- naturalness / prosodic well-formedness;
+- liking / preference;
+- singer production accuracy, effort, and perceived expressivity.
+
+The same participant may complete several outcomes, but task order should be counterbalanced and the liking question should not be asked before the comprehension test if it could change attention to lyrics.
+
+### 9.4 Analysis plan
+
+For binary word recognition, use a mixed-effects logistic model; for ordinal naturalness and liking, use ordinal mixed-effects models; for response time, use a preregistered transformed-time or distributional model. Include random intercepts for participant, lyric, melody, and singer, plus justified random slopes for within-subject manipulations. Test language × alignment interactions rather than pooling languages and merely adding language as a nuisance covariate.
+
+A minimal inferential comparison:
+
+\[
+Y_{p,l,m}=\beta_0+\beta_1 A_{lex}+\beta_2 A_{focus}
++\beta_3 A_{duration}+\beta_4 A_{tone}
++\beta_5 A_{boundary}
++\beta_6(\text{language}\times A)+u_p+u_l+u_m+\epsilon.
+\]
+
+Here Y is one outcome at a time; A variables are independently manipulated alignment conditions; u terms represent participant, lyric, and melody variation. This is a schematic model, not a fixed final formula. The actual model family must match each outcome's distribution.
+
+### 9.5 Preregistered failure conditions
+
+- If native raters cannot reliably perceive the intended manipulation, that item does not test the hypothesis.
+- If an alignment condition changes articulation, note duration, or acoustic prominence unintentionally, the contrast is confounded and must be repaired.
+- If lexical alignment predicts only naturalness but not comprehension or recall, report exactly that; do not generalize to “better text setting.”
+- If language × alignment interactions are substantial, a universal coefficient is rejected.
+- If the model only predicts held-in participants or held-in melodies, it has not demonstrated a generalizable text-setting rule.
+- If semantic-focus alignment and lexical-stress alignment have opposite effects, the engine must preserve both dimensions rather than averaging them into one “prominence” number.
+
+### 9.6 What can be built now without pretending the evidence is complete
+
+MEL can implement a **constraint audit**, not yet a definitive text-setting judge. For each lyric–melody candidate, output a vector of interpretable diagnostics: stress/beat mismatch, focus/accent mismatch, phrase-boundary mismatch, p-center/duration mismatch, compression, and lapse. It can rank candidates only after language/style-specific weights are calibrated against human outcomes. This is already useful: it exposes why a candidate is awkward and makes trade-offs inspectable, while refusing to pretend that one universal scalar is established.
+
