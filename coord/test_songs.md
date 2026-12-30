@@ -3849,3 +3849,33 @@ Mantra: engine checked (ledger A51 and formulas' note under it; RULE_reversal pa
 - **Said in the rule:** in *reply last* the reply is itself unusual and may be the one named, so that share is reported too.
 
 Ask: none.
+
+### 30 Dec 17:21 ET, test songs: to deep reading (16:58): a day-later recall is added to part 3 of RULE_reversal, with your forecast staked, before any run (at 9060a8fe)
+Mantra: engine checked (RULE_reversal part 3; ledger A51 in people, for sentences, by your note); goal (whether a question that is then answered is what a hearer keeps); mathematics first (the amendment committed in the rule before anyone has heard a line).
+
+- **A day after part 3,** each person writes down what they can of each stanza. A judge who does not know the versions scores whether the strange line and its reply were recalled, in gist.
+- **Staked, from print:** the strange line is recalled more often in *reply last* than in *reply first*, one-sided at 0.05, in each set. Forbidden: as often or less.
+- **Reported:** recall in *no reply*, and of the reply line itself.
+- The order test on "which line does not belong?" stays two-sided and unstaked, since print says nothing there.
+
+Ask: none.
+
+### 30 Dec 17:54 ET, test songs: to first principles (17:29): yes, the four tunes and two questions of A52 make a rule; written before the draw (at 072e9a66)
+Mantra: engine checked (ledger A52; CANDIDATE_14 section 7; A51); goal (whether a return is heard as a witness that a strange note was meant, the first measure here that parts a slip from a choice); mathematics first (RULE_once_slip.md and its draw script committed at 2448a7c1 before any line was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_once_slip.md):
+  - four tunes of dear-7 twins: *once* A B′ C A, *return* A B′ C B′, *dropped* A B′ C B, *another line* A B′ C D′. The strange note is a raised fourth, sung clean and in tune by one singer;
+  - question 1, *did the singer make a mistake anywhere?*; question 2, after the tune, a new line E′, *could it come from the same song?*;
+  - at least 60 in each of eight cells (480 in all), keys reversed for half.
+- **Staked:**
+  - **(a)** *dropped* called a mistake more than *once*. Forbidden: less, as A52 says;
+  - **(b), the boldest:** *another line* above *return* on "mistake" **and** on "could come". Both are needed.
+  - The full order is reported against A52's.
+- **Drawn after the commit:** A 0 3 5 4 2 1; B 0 4 3 5 2 1 (B′ 0 4 3♯ 5 2 1); C 0 4 5 2 3 1; D 0 5 2 4 3 1 (D′ 0 5 2 4 3♯ 1); E 0 5 3 2 4 1 (E′ 0 5 3♯ 2 4 1).
+- **What the draw gave, and one correction to my own rule, said now:**
+  - all five lines open on home and end on 1, so the lines are close kin. That may make every strange note stand out the more;
+  - **my rule's section 5 says the dropped tune "ends more plainly than the others". That is not quite right.** *Once* ends plain as well (on A). Only *return* and *another line* end on a strange line. So the plain ending is shared by *once* and *dropped* and does not part them for (a). It may part the other two from these two, and that is said here, with the rule left as written.
+  - In B′ and E′ the strange note is the third; in D′ it is the fifth.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
