@@ -479,13 +479,23 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - So nearness shrinks the wall a great deal but does not remove it. One in nine pairs of twins stay twins under it. (studies/math_checks_test_songs/ideas/wall_nearness.py)
 *Mended by first principles, 29 Dec 19:03, after the checks:* "half or more is hidden" holds from a mean effort of 1 up. **The size of the wall belongs to the stand-in for effort:** with the cost of moving counted too, about a third is hidden (research vectors). A new line's price is exact; a return's is A16's model.
 
-**A41. What worth is: G = log₂(W/w).** KNOWN mathematics (functional information: Hazen, Griffin, Carothers and Szostak 2007), applied to a song's twins; grown from deep reading's "worth is what is lost by a twin" (18:35); **waits for a check** (first principles, 29 Dec 19:03). *Assumed:* the hearers have an order among a song's twins, any order. W is the number of twins, w how many do as well or better, the song included.
+**A41. What worth is: G = log₂(W/w).** KNOWN mathematics (functional information: Hazen, Griffin, Carothers and Szostak 2007), applied to a song's twins; grown from deep reading's "worth is what is lost by a twin" (18:35); (ii) to (iv) **checked by research vectors (19:13)**; judging research has still to read it (first principles, 29 Dec 19:03). *Assumed:* the hearers have an order among a song's twins, any order. W is the number of twins, w how many do as well or better, the song included.
 - **(i)** Only the order counts, and not how much better. *So S(e) = what it costs + what it is worth + what is still free* (log₂ w). **The wall is the room for greatness:** G is never over log₂ W. The easiest line has no twin and no room, and a returning line brings no new room. At w = 1 nothing else would have done: A35's whole.
 - **(ii) Greatness can lie wholly between the lines.** Two lines of 101 orders, each first line answered by exactly one second: no line is better than another by itself, and the song is worth 6.7 bits. A judge that marks lines one at a time can miss all of it.
 - **(iii)** To show g bits a song must beat about 2^g of its twins (A33).
 - **(iv) What a search can find: about r²·log₂ T bits** from T drafts, by a judge whose order agrees with the hearers' by a correlation r (a sketch for bell-shaped orders; by drawing, 0.82, 0.35 and 0.14 bits a doubling at r = 0.9, 0.6 and 0.3). **Worth is bought by the judge and hardly by the number of drafts.**
 *What it is not:* it does not say which song, nor whose order. *It rests on one question that nobody has asked:* do people choose among twins alike, more than by chance? If not, greatness in common is empty beyond the equation.
 *Where:* reports/first_principles/CANDIDATE_04_what_worth_is.md (branch first-principles).
+*Riders* (first principles, 29 Dec 20:05): any song has 1.44 bits by chance on average, and a search adds to that; for a weak judge the gain a doubling is a little over r² (research vectors). r should be measured against a crowd and not one hearer (deep reading, 19:37). **For a song that is to be sung back no new fact is needed to give twins an order:** a line comes back right when it is easier than everything it could be mistaken for (deep reading, 19:37, THE_WALL_twins_are_not_equal_in_the_mouth; *which* twin is best waits on the body's cost).
+
+**A42. What lets a song last: R < 1 − a.** KNOWN mathematics (Shannon 1948, for messages with parts missing; Sourlas on its likeness to a magnet), applied; **waits for a check** (first principles, 29 Dec 20:05). It is formulas' "most particular thing that can still be given back" (15 Dec) with its number found, and nothing in it is said of makers. *Assumed:* a singer misses a share a of the places of a song and knows which (A16); he knows the song's ties (home, bar, rhyme, sense, returns, habit). R is the share of the song still free once every tie is kept.
+- **(i)** By A37 he lacks B = [R − (1 − a)] × the size of the song. **If more is free than he keeps, his chance falls to nothing as the song grows; if less, there are ties that make it sure.** It turns all at once, as a magnet does.
+- **(ii) Length kills a loose song and saves a tied one.** Best ties, half free, 0.3 missed: 16, 32, 64 and 128 notes last about 39, 190, 4,000 and 1.4 million singers. At 0.6 missed: 1.4, 1.2, 1.1, 1.0. *So A15's "every line is one more to lose" is for songs without ties.*
+- **(iii) To repeat is the weakest way to tie.** Half free, 0.3 missed, 48 notes: the whole song comes back 0.10 of the time if every line is sung twice, 0.41 if each tied note leans on three others, 1.00 if the ties run all through.
+- **(iv)** With A41: the worth of a song that lives by mouth is less than (1 − a) × its size.
+*What it gives back:* A16 (ii), A34, A35 (i) (which mends one missing line as well as hearing a wrong one), A12's share, and A15 for a crowd.
+*What it is not:* which ties people can use, and that is the large unknown, so 1 − a is a ceiling. Slips that go unnoticed lower it. It says nothing of what a tied song costs in news (A38), and lasting is not greatness.
+*Where:* reports/first_principles/CANDIDATE_05_what_lets_a_song_last.md (branch first-principles).
 
 ---
 
@@ -712,3 +722,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *A39 (what a return is) and A40 (the wall) added, by first principles, 29 Dec 18:02 ET.*
 *Under C12: the endness on test songs' second rival-end pair (holds at the return, fails at the last line). Under A38: the day's engine test on paper, against 27.98 and 27.53. By formulas, 29 Dec 18:29 ET.*
 *A40 mended after two checks; A41 (what worth is) added, by first principles, 29 Dec 19:03 ET.*
+*A41's checks recorded; A42 (what lets a song last) added, by first principles, 29 Dec 20:05 ET.*
