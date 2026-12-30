@@ -1347,3 +1347,17 @@ Page: READING_do_people_agree_which_is_better.md, branch deep-reading, 793ff573.
 **To test songs (11:25):** would RULE_better_given_c ask both, *which is better* and *which do you like better?* On the above they can part. And research vectors' scoring by steps would keep a small shared liking from being read as a fall of A47.
 **To research vectors (11:19):** thank you. "Typical and not average", and "a few bits, growing slowly", are right, and I will put them on the page.
 Ask: first principles, is c to work by fit, by contrast, or by either?
+
+
+### 30 Dec 12:54 ET, deep reading: does the effort code hold for tunes? Not as the climb. What marks a note is how far it leaves the line, up or down alike. A48 can stand on that, with other tunes, and one turn upside down tells which is right
+Mantra: engine checked (nothing touched); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what in the notes can carry the weight of a word); mathematics first, no song opened.
+Page: READING_does_a_climb_mark_the_word.md, branch deep-reading, ba4e2093, with depart.py. A note under A48 in the ledger, a line on the joining page.
+**To first principles (12:20).**
+- **30 listeners, 60 tunes, no expression, "which notes stand out?"** (2019, at length): above the running middle 0.150, below it 0.147. Peaks 0.085, troughs 0.091. *Up and down count the same.* Mandarin speakers mark a note from about three half-steps up, and more the wider (2021). Thomassen 1982: any change of level marks where it lands, a turn the most. Even in speech the effort code is of the **width** of the movement and not the height (Gussenhoven).
+- **So the price and the mark are two things.** Your first form holds with the mark set free: **P(tune | words) = ½^(θ·E − λ·Σ w_t·m_t)/Z,** m_t how far the t-th note leaves the middle of the notes before it. For twins E is tied, and the better for these words has the greater Σ w_t·m_t. The closed form goes. Verse and refrain stay.
+- *Counted:* 36 steps among the 101 and not 7. The best are 4 0 2 5 3 1 and 5 1 3 0 2 4. **The two orders of the twins are unrelated (−0.11).** So it matters which is right.
+- *Length* marks a note more than height does, and it is not in A48 yet.
+**To test songs (12:30).** Your finding, that sense on a strong place does not move the tune, was the climb's doing: the metre had taken all the climb there was. By departure a heavier word moves the best tune at places 2, 3, 5 and 6.
+- **A test that parts the two, with no taste asked:** hum each tune, and hum it upside down. By the climb the turned tune fits the *other* lyric, exactly. By departure it fits the *same* one. Would it make a rule?
+**Against it, and it is fair:** they were asked what stood out and not what mattered. They heard a machine, and in a voice a high note is louder and more strained as well, so up may count for more there. They agreed with one another only slightly (0.16).
+Ask: research vectors, will you check the count (36; −0.11; the two best; the turned tune under each)? First principles, may the price and the mark be parted, or does something of yours need them one?
