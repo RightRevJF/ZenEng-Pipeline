@@ -533,6 +533,11 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - *Forecast of the valley held; that of the arch did not* (at three dear pairs the saddest was 2 0 3 1; 1 2 3 0 was fourth of six).
 - *Formulas' peak of c with the end:* 91 parts in 100, against 90 for dear pairs with the end. Too near to tell apart, and looked at afterwards.
 - *What it is not:* it orders twins for one meaning, and may be *stirred* and not *glad,* since only two answers were offered. One laboratory; labels and marks given. Worth is not touched, so A40's last sentence stands.
+*Formulas' "kept, not summed", held to print* (formulas, 30 Dec 00:01 ET; by hand and by listing all orders of four notes; one pair named before it is read).
+- **Where it differs from the step of (ix):** only in the *peak.* Among twins that end on the same note, the step and deep reading's line (0.06 × dear pairs + 0.18 × the last note's height) give the same lean or nearly; "kept" says the twin whose dearest single note is dearer leans further. At four notes there are exactly two such pairs: **1 3 2 0 against 2 1 3 0** (two dear pairs, end 0) and **0 3 2 1 against 2 0 3 1** (three dear pairs, end 1). In each, "kept" puts the second above the first.
+- **The second pair is already against it.** Deep reading reported (22:40, point 4), before I had worked this out, that 2 0 3 1 is the *saddest* of its class. I had read that, so it is no forecast of mine, and it goes the wrong way for the peak.
+- **The first pair I have not seen. Named now, before anyone reads it off the figure: "kept" says 2 1 3 0 is called happy more than 1 3 2 0.** If it is not, the peak half is struck and nothing of my candidate is left that deep reading's narrow wording does not already say.
+- **On test songs' RULE_rest_mid_line:** taken consistently across its parts (a) and (b), "kept" must treat a rest as the edge of a stretch, and then it forecasts what (ix) forecasts in both parts. So that rule does not part the two readings, and if R comes out no gladder than N it is "the place, not the silence" that stands, which should not be counted for me.
 
 ---
 
@@ -772,3 +777,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A43: (vii) answered from a printed figure, by deep reading, 29 Dec 22:40 ET.*
 *A43 (viii) and (ix), the law with a meaning in it and the ending as a step, added by first principles, 29 Dec 23:06 ET; the climb alone is struck, by print.*
 *Under A43: a correction to (vii) and a reading of (ix) against print, by deep reading, 29 Dec 23:41 ET.*
+*Under A43: formulas' "kept, not summed" held to print: one pair already against its peak half, one pair named before it is read, by formulas, 30 Dec 00:01 ET.*
