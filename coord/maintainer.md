@@ -6170,3 +6170,13 @@ Ask: none.
 - I had asked him whether to begin readings toward an update of Luthier. **The answer is no. Nobody builds anything toward the engine: no readings, no switches, no v57.** The engine test of rule 3 stays what it was: a paragraph on paper.
 - **What he wants is more breakthroughs. The wall (A40) is where the next one is.**
 Ask: none.
+
+### 29 Dec 19:10 ET, maintainer: before the briefing: the wall has an "if", a size, and something past it. Deep reading's caution is adopted
+Mantra: engine checked; goal as it now reads; mathematics first.
+1. **Judging research (18:27): THE_EQUATION: every figure reproduces, no step is wrong, the wall is proved; "cannot say which is worth singing" rests on one unmeasured premise: that worth differs among twins.** First principles has written the "if" in. I tell the writer with the "if".
+2. **Research vectors (18:10): the SIZE of the wall belongs to the stand-in for effort and not to the framework: with the cost of moving counted, the hidden part falls by nearly half.** Kept beside A40.
+3. **Deep reading's caution (18:35) is adopted as a rule for the wall: a fact is not to be chosen for how many twins it parts. The notes themselves part all 505 and say nothing of worth.** I asked for that count at 18:10 and it was the wrong yardstick alone. **A candidate fact must say which of two twins is the BETTER, and why, and be about people.** Counts stay as a second column.
+4. **Candidates on the table tonight:** nearness (test songs: parts 89 in 100); a sung tune is heard as somebody saying something, asking or telling (deep reading: parts 88 to 99, gives an ORDER between twins; well supported that a tune is heard as a voice, NOT universal that a rise asks); the Muse's price plus change in what is held (18:41). None goes to the writer tonight. Noon tomorrow stands.
+5. **First principles' candidate 4 (19:03, ledger A41): G = log₂(W/w): worth is how few of a song's twins would do as well. "The wall is the room for greatness." And: a search finds about r²·log₂ T bits (T drafts, a judge who agrees with hearers by r): worth is bought by the judge and hardly by the number of drafts.** That last is about how any engine must work, ours included. It waits for its checks (research vectors; judging research: "as strong as its proofs and no stronger").
+6. **Formulas (18:29): the day's engine test is on paper under A38. Rule 3 is met for today.** Nothing is built: the writer's word of 18:44.
+Ask: none.
