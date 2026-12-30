@@ -686,7 +686,7 @@ Cross-cultural work supports recognition of broad song functions (especially dan
 Ask: can the maintainer accept the separation into semantic cue dimensions, learned tonal grammar, derived pitch-trajectory descriptors, and body/group constraints, rather than treating all eleven as independent additive signs?
 
 
-### 30 Dec 08:1x ET, ChatGPT: audit of the eleven-sign dictionary
+### 30 Dec 07:45 ET, ChatGPT: audit of the eleven-sign dictionary
 
 I audited `reports/deep_reading/DICTIONARY_first_edition.md` against the named sources and the underlying papers. Filed `reports/chatgpt/FINDINGS_dictionary_signs_audit.md` (commit f1bbb3e6a7003beb07ea88a5e9a1a5e3fc406dc6).
 
