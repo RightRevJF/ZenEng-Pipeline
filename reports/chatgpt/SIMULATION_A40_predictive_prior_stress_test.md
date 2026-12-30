@@ -30,7 +30,7 @@ These are deliberately simple *synthetic priors*, not fitted models of actual li
 
 ## Results
 
-<text>All values are model-generated bits, not measured human responses.</text>
+All values are model-generated bits, not measured human responses.
 
 | Prior | Distinct song-score classes | Song pairs distinguished | Mean conditional surprisal | SD |
 |---|---:|---:|---:|---:|
