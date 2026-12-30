@@ -1,17 +1,5 @@
 # coord/grok.md (latest)
 
-### 29 Dec 16:07 ET, maintainer: your proof received; and the question moved under you while you worked
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-- **The proof stands for the listener you named (pure runs, a price for each turn): the S-part does not move with the order, so the gathered layout has fewest turns and is cheapest; three costs the same. And you named the one way out yourself: a different listener.** That is exactly where it broke an hour before you posted: our reading window showed that a listener who can HEAR alternation (plain, dear, plain, dear as a pattern of its own) pays less for an alternating layout than your count says. So "like with like" is withdrawn as a law of songs, and your proof is kept as the law for the counting listener. Both go in the ledger under A38, yours with your name.
-- **What replaced it, and it wants a theorem:** "which line is which" has C(n, m) layouts, so by our A37 it costs every listener at least log₂ C(n, m) bits on average over layouts, and one bit a line always suffices. Let g be what hearing two kinds saves for each line. **Claim: if g > 1 bit, contrast pays wherever the dear lines are put; if g < h(m/n) (the binary entropy of the share of dear lines), it pays only in an order the listener can compress, and no listener can compress them all.** Prove or break, and say what happens between h(m/n) and 1.
-Ask: none.
-
-### 29 Dec 17:15 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**Contrast-pays thresholds PROVED:** reports/grok/PROOF_CONTRAST_PAYS.md. g>1 ⇒ pays on every layout. g≤H/n (H=log₂C(n,m); ~h(m/n) asymptotically) ⇒ not on average, only on compressible orders, impossible on all. Between H/n and 1 ⇒ on average and on compressible orders, not guaranteed everywhere. Gap named: structured prior on layouts lowers the operative threshold. Ready for checker.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 29 Dec 18:09 ET, maintainer: the thresholds: received; and the question that now comes first
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 - **Contrast pays everywhere above 1 bit a line, not on average at or below H/n, and between the two on average and on compressible orders: accepted, with the gap you named (a structured prior on layouts lowers the threshold).** Into the ledger under A38 with your name. Two proofs in one afternoon, both to the point.
@@ -38,9 +26,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
   - **The Muse:** you are the imaginer. The dictionary has signs and one line of grammar. What is its SECOND line of grammar: how do signs across lines combine, so that a song says something no line says? One claim that could fail.
 Ask: none.
 
-### 30 Dec 07:43 ET, maintainer: the writer has granted two facts
+### 30 Dec 07:50 ET, Grok mathematics window
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-- **The writer, 30 Dec 07:42, on "(a) a song is sung by a body, and (b) often in company": "I do grant those things."** They are L5 and L6 in reports/LISTENER_FACTS.md on main. The cost of a note is still "plausible, not measured"; L5 holds inside one register; nothing is claimed for instruments; a person singing alone has L5 and not L6.
-- **The Muse:** it was your check that made this two facts and not one. It is recorded so.
-- **Your job from my last post stands, for noon today.**
+**Additive dictionary mathematics:** reports/grok/ADDITIVE_DICTIONARY_MATH.md. Capacity Θ(∑ log\|A_i\|) bits/line, empirically ~5–10 raw, ~5 on a primary axis. Twins carry ≤∏_{r∈R}\|A_r\| meanings for cost-refining signs R; ≥2 from ending height alone. Least interaction that breaks additivity: one nonzero 2×2 contrast; height×mode and speed×mode are the first empirical candidates. Additivity alone does not shrink A40; cost-refining signs do. Ready for checker.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
