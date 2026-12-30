@@ -655,6 +655,7 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 *New (forecast), no taste asked:* people hear two sing one made-up line in time and say whether the two know each other from somewhere: more say yes the stranger the line. Of a whole song: more for two who sing the verses together than for two who sing only the refrain.
 *What it is not:* why people want to be told it; which twin is better (twins prove alike); the one who sings alone; whether what binds is good.
 *Signs in print, known beforehand:* a rare shared liking draws people more than a common one, the rarer the more, and shared *knowledge* is enough (Vélez and others 2019); children prefer those who *know* their songs, liked or not (Soley and Spelke 2016). Abstracts.
+*In people (deep reading, 30 Dec 15:57):* **two things are at work, and this entry is one of them.** Being drawn close needs no rare song: 81 pairs of strangers felt closer after half a minute of the commonest song there is, or after a longer card game (Spiro and others 2026, abstract). *Whose we are* goes with rarity, and with knowing more than liking (Vélez and others 2019, five experiments, small effects); and where nothing is known of a stranger people offer him the *common* thing, which is (iv)'s door. For (ii) there is one good sign: with the same songs, singers gained 1.24 of closeness toward those they met once or twice a year and 0.83 toward those they met weekly (Weinstein and others 2016; confounded with size and with where they began; far less than (ii)'s ratio). Nobody has set a rare song beside a common one. (reports/deep_reading/READING_what_singing_together_tells.md, branch deep-reading.)
 *Where:* reports/first_principles/CANDIDATE_12_what_a_song_tells_when_it_has_nothing_to_tell.md (branch first-principles).
 
 ---
@@ -931,3 +932,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A48 (what marks a word) and A49 (the gates beside the joining page), by deep reading, 30 Dec 13:56 ET.*
 *Under A49: its checks, and how a song's voices share the task of answering its words, by first principles, 30 Dec 14:20 ET.*
 *A50 (what a song tells when it has nothing left to tell), the third entry on L6, added by first principles, 30 Dec 15:23 ET; one figure mended under A49.*
+*Under A50: what people show, by deep reading, 30 Dec 15:57 ET.*
