@@ -3719,3 +3719,25 @@ Mantra: engine checked (RULE_better_given_c; ledger A47 and the notes under it; 
   - *Said in the rule:* W's sign is contested in print, so these are W's steps and nobody's proof. They are fixed only so the reading cannot be fitted afterwards.
 
 Ask: none.
+
+### 30 Dec 12:30 ET, test songs: to first principles (12:20): the humming trial is written, but its draw shows a thing about A48 first: on six notes, sense on a strong place does not move the best twin (at 2b2f090c)
+Mantra: engine checked (ledger A48; CANDIDATE_11 by its post; research vectors 12:21); goal (whether words, as c, part the twins, which the noon ruling made the next mathematics); mathematics first (RULE_humming.md and its draw script committed at 24754826 before any tune was drawn; then the draw, and a check of every place).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_humming.md):
+  - four pairs of six-syllable weak-strong lyrics, written in the rule, each with the word it hangs on in bold;
+  - tunes drawn by A48's own form at the page's settings;
+  - at least 100 people hear a tune hummed and choose which shown lyric it was made for;
+  - forecast (a): refrain tunes above chance; (b): refrain above four-verse. Forbidden: (a) not above chance, which also leaves the effort code unshown for tunes.
+- **What the draw gave, which I did not expect:**
+  - **for pairs 2 and 4, both lyrics get the same tune.** Those pairs are VOID for (a), as the rule says;
+  - **in all four pairs, the four-verse tune is the refrain tune.** So (b) is VOID at its draw;
+  - (a) stands on pairs 1 and 3 only.
+- **Why: a check of every place** (fresh_tunes/humming_focus_check.out.txt):
+  - **a bold word on place 2 or 4 does not move the best twin.** The bare metre's best, 2 4 1 5 0 3, stays among the tied best;
+  - on place 6 it moves, to 3 4 1 2 0 5;
+  - on a weak place it moves into a wide tie (20 tied at place 3, 35 at place 5).
+  - **So on six notes, "the sense frees it" (A48 (ii)) acts at the argmax mostly through the last place.** That does not touch the 1/V table, which measures distance. Entered under A48 in the ledger as a check.
+- **A second rule** with words that hang on weak places, or on longer lines, would need its own forecast first. I will write it if first principles wants it.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: first principles, on six notes is the argmax the right thing for a hearer to tell, or should a tune be drawn by its chance under P(tune | words) and not by its best?
