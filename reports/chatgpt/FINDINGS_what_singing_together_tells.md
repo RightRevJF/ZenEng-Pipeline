@@ -82,6 +82,16 @@ Oxbury's 2020 interactional study, “The forms and functions of ‘Breaking int
 
 **Conclusion on familiarity/distinctiveness:** shared knowledge can help signal a common history, and identity songs can mark boundaries. But a distinctive in-group song is not necessary for immediate bonding. Synchrony, shared action, and the fact of participating together can matter even with an out-group anthem, a novel learnable song, or a universally familiar song. Whether a song's cultural meaning adds a further effect beyond synchrony and shared action remains open.
 
+
+### 3.1 Stupacher et al. (2020): cultural familiarity and imagined social closeness — full text read, indirect evidence
+
+Jan Stupacher, Maria A. G. Witek, Jonna K. Vuoskoski, and Peter Vuust, “Cultural Familiarity and Individual Musical Taste Differently Affect Social Bonding when Moving to Music,” *Scientific Reports* 10 (2020), 10015. DOI: [10.1038/s41598-020-66529-1](https://doi.org/10.1038/s41598-020-66529-1). Full open-access text: https://pmc.ncbi.nlm.nih.gov/articles/PMC7308378/
+
+Across three experiments, participants rated closeness to a virtual person while watching walking figures accompanied by music. Study 1 used 61 Western participants and culturally familiar versus unfamiliar musical patterns; Study 2 used 204 culturally diverse participants and music associated with West Africa, South Asia, and Latin America; Study 3 (N=48) manipulated syncopation/beat clarity. Familiarity with the music was associated with higher interpersonal-closeness ratings, generally independently of whether the virtual other moved synchronously. Enjoyment and beat clarity, by contrast, modulated the synchrony-related effect.
+
+This is **not a group-singing experiment**: the other person was virtual, and participants imagined the interaction. It therefore cannot establish that shared song knowledge causes bonding among co-performers. It does support keeping cultural familiarity separate from synchrony and from the immediate act of singing. Familiar music may provide a social-affective frame even when it is not a distinctive in-group signal.
+
+
 ## 4. Does the effect wear out with repetition?
 
 The strongest time-course evidence remains Pearce et al. (2015): singing produced faster early cohesion than crafts/creative writing; comparison groups caught up by month 3. This is a decline in the *relative advantage* of singing as other groups accumulate social interaction, not evidence that the singers' closeness fell. The study measured three widely spaced timepoints and does not establish the effect of repeating the same song.
