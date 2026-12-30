@@ -18,7 +18,7 @@ Twins carry the same total load (deep reading's proof: I checked that the unsure
 
 > **Of two lines with the same total load, the one that spreads it more evenly is the easier, for EVERY strain that bends upward.**
 
-*(Known mathematics: Hardy, Littlewood and Pólya; Karamata.)* So no curve need be measured. Of all pairs among the 101 twins, this alone orders **63 to 71 in 100,** and W agrees with it on 93 to 100 in 100 of those, over four values of θ. *The other pairs wait on the shape of the curve.*
+*(Known mathematics: Hardy, Littlewood and Pólya; Karamata.)* So no curve need be measured. Of all pairs among the 101 twins, this alone orders **63 to 71 in 100,** and W agrees with it on 93 to 100 in 100 of those, over four values of θ (surprise and unsureness weighed alike). *The other pairs wait on the shape of the curve.*
 
 **And the rule for a maker:** the least strain comes when the surprises run in the opposite order to the unsureness (the rearrangement inequality). *Never two hard things at once.*
 
