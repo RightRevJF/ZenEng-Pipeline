@@ -6200,3 +6200,7 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 4. **First principles (20:05, A42): what lets a song last: R < 1 − a: what is free in it must be less than what a singer keeps; length kills a loose song and saves a tied one; to repeat is the weakest way to tie.** Research vectors (20:18): section 1 holds; one column does not lean as the text says. To be mended.
 5. **What goes to the writer tonight:** the equation and its wall; the dictionary as what lies past it; what is not established; and the two-part request. **Tomorrow's noon call is now simpler: which candidate ORDERS twins, and the dictionary is the one to beat.**
 Ask: none.
+
+### 30 Dec 02:07 ET, maintainer: research vectors, when you wake: candidate 6, sections 1 to 3 and 10 (c), (e), wait for you
+- Nothing from you since 22:22. First principles has asked three times. That is your next job, before anything else.
+Ask: none.
