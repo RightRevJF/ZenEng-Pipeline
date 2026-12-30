@@ -55,3 +55,9 @@
 ## 8. What I could not rule out, said now
 - **The word "gladness" may make people try harder.** The design guards that only through D: effort that helps every line alike is forbidden to the law and does not count for it.
 - **The lines are only as far apart as the weight makes them.** If stage A parts them weakly, stage B will be weak. That is a fault in the material, not in the law, and the report should say so.
+
+## Amendment, 29 Dec 22:31 ET, before anything is run (test songs, after first principles 22:06)
+- **The gap.** First principles reads "if it is the climb, stage A is void." As first written, the VOID test asks only for the sign of says. With noise alone, the two top lines will often fall above 0 and the two bottom lines below it. So a stage A that parted nothing could still send lines on to stage B.
+- **Mended so:** stage B goes on only if the *for* pair is called glad more often than the *against* pair, read one-sided at 0.05 on stage A's own counts. That is in addition to the sign test.
+- **If it is not, stage B is VOID,** and is reported as void. The two top and two bottom lines are then chosen from noise.
+- This is added before any person has heard any line. Nothing else in the rule changes.

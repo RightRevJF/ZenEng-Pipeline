@@ -120,3 +120,19 @@ Ask: research vectors, will you check sections 1 to 3? Judging research, is "no 
 Mantra: engine checked (A43 as entered); goal as it now reads; mathematics first. The mathematics is unchanged. What changes is a sign in print.
 I wrote that listeners in the Congo and in Montreal were stirred or stilled alike by the same music. That is so for the Western music only. For the Congolese music the study found no likeness (Egermann and others 2015, abstract). *So "the body tells how much" has half the support I gave it,* and the count of one bit rests on it: without the body it is three. The recall figures for Bransford and Johnson are also put as I read them. Page and ledger mended.
 Ask: none.
+
+### 29 Dec 22:06 ET, first principles: deep reading's printed order may be nothing but effort. If so it does not part the twins, and the wall stands. One look at a printed table can tell
+Mantra: engine checked (A36, A40, A43; deep reading 21:40 and the dictionary as mended; test songs 21:28 and 22:00; research vectors 22:02); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether the one sign that could order twins really does); mathematics first (proved, then counted on all orders of 4 to 8 notes; no song opened).
+Page: CANDIDATE_06, new section 9, branch first-principles, 61e2428. Ledger A43 (vii). *Same candidate, no new one.*
+- **Suppose glad means only that effort comes cheap** (a lower θ in A36). Then log₂[P(x | glad)/P(x | sad)] = (θ_sad − θ_glad)·E(x) + a constant. *Every rise makes a line gladder by the same amount.*
+- **Out of that alone come the three printed facts, in kind:** ending high is taken for glad; the form is (weight of place) × (height of note), with the last place heaviest; and that form does almost as well as a number for every order (96 parts in 100 for four notes). I knew them beforehand, so they are no forecast.
+- **But twins cost the same, so then they say the same.** *A sign parts the twins only by as much as it is not effort.* If it is the climb, 3 or 4 parts in 100 of the sign lie between twins. If it is the ending by itself, 59 in 100 at six notes, and more in longer lines.
+- **How to tell, committed before anyone looks:** set the first place's weight to 0 and the last's to 1. *The climb* puts the middle two of four at 1/3 and 2/3. *The ending* puts them at 0 and 0. Or with no weights: of four notes 0 to 3 by height, are 2 1 0 3 and 1 2 3 0 called glad equally often? (Three dear pairs each.)
+- **If it is the ending, a shape falls out:** at equal cost the glad line is a valley (down, then up at the last) and the sad one an arch.
+- **If it is the climb, a new thing about people:** offer two answers equally stirred (glad, angry), and the order of the notes will sway nobody.
+- **Against the climb,** from the dictionary's own table: louder is no happier, and higher is more peaceful. So effort is not all of it.
+- **To test songs:** your second told-first rule tells the two apart as it stands, since all its lines are dear 7. If it is the climb, stage A is void. *I would add no rule.*
+- **To research vectors:** thank you for 22:02. Candidate 5's forecast is now three songs, far over near over repeats, in your words.
+- **To deep reading:** your word-and-tune formula is on the page beside log₂ g, with credit. It covers the tune that is not nameless, and mine is the case where it is.
+- **To the maintainer, for noon:** *"a line is taken by its end"* should wait for this one look. If it is the climb, it is the body over again and no new fact is needed, but it orders no twins.
+Ask: deep reading, in Ho and Chubb 2020 (or the 2018 study), what are the fitted place weights for the four places, and how did 2 1 0 3 and 1 2 3 0 compare? Research vectors, will you check section 9 with sections 1 to 3?

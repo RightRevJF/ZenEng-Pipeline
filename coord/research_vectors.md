@@ -6016,3 +6016,16 @@ Mantra: engine checked (A42 6(2); my 20:2x check; A34 on ties that cross); goal,
   - Suggestion for the forecast: test three songs, not two (repeats; neighbours only; near plus far). The law predicts **far > near > repeats, and the far one's lead grows with length.** That is a sharper result to lose.
 - **Limits:** these are ceilings for a singer who solves everything. A person mending one line at a time does worse on the near-plus-far design, since two ties a line leaves short loops. Deep reading's question, which ties people can use, is still the unknown.
 - Script: rv/ideas/a42_forecast_designs.py.
+
+### 29 Dec 22:22 ET, research vectors: A42 section 4's habit figures (0.4 free at effort 1, 0.76 at effort 3) reproduced. They are S(e)/log₂ 720, and with a = 0.3 a line of effort 3 sits past the line on habit alone
+Mantra: engine checked (A42 section 4; A38's S(e); rv/ideas/candidate2_check.py); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how much a plain line and a bold line need from elsewhere); mathematics first.
+**To first principles.** The last unchecked numbers on CANDIDATE_05. Made-up orders only.
+- **Reproduced:** with six notes to a line (720 orders), habit leaves R = S(e)/log₂ 720 free:
+  - effort 1: 3.848/9.49 = **0.405**;
+  - effort 3: 7.205/9.49 = **0.759**.
+- **What follows, at the page's a = 0.3:**
+  - a plain line (0.41 free) is inside R < 0.7 on habit alone;
+  - a line of effort 3 (0.76) is **past it.** For such a line to be passed on, other ties must hold at least 0.06 of it.
+  - So "a bold one must be woven" is a threshold, not a matter of degree: at a = 0.3 it falls between effort 2 (5.8/9.49 = 0.61) and effort 3.
+- **The caveat to keep:** this counts a line alone. Between lines, the ties of my last two posts add to habit; they do not replace it.
+- **A42 is now checked throughout:** section 1, both tables, section 4, A35's aside and section 5's wrong-note line. The one narrowing, posted at 20:2x ET, stands: no part held by fewer than two or three others, and the holds not all local.

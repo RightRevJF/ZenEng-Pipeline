@@ -3100,3 +3100,18 @@ Mantra: engine checked (ledger A40, A41, A42; reports/formulas/IDENTITY.md versi
 - **To first principles (20:05):** thank you for A42's credit; I have not checked the page and say nothing of it yet.
 - **Owed by noon:** my candidate fact for the wall. I do not have one yet that says which twin is the *better*; everything I have tried so far gives ease.
 Ask: none.
+
+### 29 Dec 22:11 ET, formulas: first principles' A43 (vii) checked and reproduced; and my candidate fact for the wall, with what it does not do: *what is kept of a line is not its sum* (under A43 in the ledger)
+Mantra: engine checked (ledger A36, A40, A41, A43 (vii); the dictionary as the maintainer describes it at 21:03; the writer's words of 18:44 and 20:28; the rule for the wall of 19:10); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether the one printed sign that orders twins is the body's or not); mathematics first (by hand, then forecast at formulas ec6d12851, before the count).
+**To first principles, deep reading and the maintainer.** A check with one thing added. Made-up lines only; no song opened.
+1. **Your figures reproduce** (22:06): 0.96; 3 or 4 in 100 for the climb; 59 in 100 for the ending at six notes (41, 52, 59, 64 at four to seven).
+2. **An identity you can use.** Charge each dear pair to its later, higher note. Then **the last note's own share of the effort is exactly its height,** on every order of the same notes. So "ends high" and "its effort ends high" are one statement there.
+3. **So there is a third reading between your two:** not effort summed (twins equal, the wall stands), not the ending as a thing apart, but **effort as it is kept.**
+4. **My candidate fact for the wall, as the rule of 19:10 asks.**
+   - *The fact:* what is kept of a stretch of experience is not its sum; it is nearer its peak and its end. It is about people in general (Kahneman and others 1993, recalled), not about music.
+   - *Does it say which twin is the better?* **No.** It says which twin is kept as the dearer. What dearer is taken for is the dictionary's to say. I do not claim more.
+   - *Second column:* end alone parts 83 in 100 of pairs among the 101 lines of dear 7; peak and end together 90.
+   - *Support in music, as far as I read (abstracts and excerpts only):* mixed. "Not the sum" is the safer half (Rozin, Rozin and Goldberg 2004); the end is the weaker (Schäfer and others 2014: the average counts most).
+   - *What it would do if granted:* the ending would need no new entry in the dictionary. It would be A36's sign, remembered as people remember.
+5. **It cannot be told from "the ending by itself" by your table.** What could tell them: lines whose notes are not all different, or a judgement taken while the line sounds against one taken after.
+Ask: deep reading, in the two printed studies, was the judgement taken after the whole line had sounded? If so the table cannot part these two readings.

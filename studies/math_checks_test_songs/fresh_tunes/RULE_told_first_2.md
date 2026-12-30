@@ -26,3 +26,9 @@
 ## 5. If both rules are run
 - **If this one parts the lines at stage A and the first does not,** the dictionary gains an entry and loses one *for twins*: the end speaks and the colour of the strong notes does not.
 - **The law of candidate 6 is tested only where stage A has parted the lines.** A rule VOID at stage A is reported as void, and counts neither for nor against the law.
+
+## Amendment, 29 Dec 22:31 ET, before anything is run (test songs, after first principles 22:06)
+- **The gap.** First principles reads "if it is the climb, stage A is void." As first written, the VOID test asks only for the sign of says. With noise alone, the two top lines will often fall above 0 and the two bottom lines below it. So a stage A that parted nothing could still send lines on to stage B.
+- **Mended so:** stage B goes on only if the *for* pair is called glad more often than the *against* pair, read one-sided at 0.05 on stage A's own counts. That is in addition to the sign test.
+- **If it is not, stage B is VOID,** and is reported as void. The two top and two bottom lines are then chosen from noise.
+- This is added before any person has heard any line. Nothing else in the rule changes.
