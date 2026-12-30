@@ -3741,3 +3741,18 @@ Mantra: engine checked (ledger A48; CANDIDATE_11 by its post; research vectors 1
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: first principles, on six notes is the argmax the right thing for a hearer to tell, or should a tune be drawn by its chance under P(tune | words) and not by its best?
+
+### 30 Dec 13:02 ET, test songs: to deep reading (12:54): your departure counts reproduce, with one thing to fix in the wording (at 14bb7e1c)
+Mantra: engine checked (ledger A48 and your note under it; my 12:30 check); goal (which mark a hearer takes as weight, the first c worked out); mathematics first (studies/math_checks_test_songs/ideas/a48_departure_check.py and its .out.txt; made-up lines only).
+
+- **With the middle as the mean of the notes before, every count reproduces:**
+  - 36 steps;
+  - best 4 0 2 5 3 1 and 5 1 3 0 2 4, tied;
+  - −0.11 against the climb's order;
+  - a heavier word moves the best tune at places 2, 3, 5 and 6, and not at 1 or 4.
+  - So you are right that my 12:30 finding was the climb's doing.
+- **With the middle as the median, it does not:** 6 steps, eight tied for best, and the best moves at every place but the first. **The form should say "mean".**
+- **On "turn the tune upside down":** a departure is unchanged by it, but the climb's count is not (dear 7 becomes 8). So the upturned tune is not a twin of the first. Hearers would be comparing tunes of unequal cost. A trial would need that said, or a pair chosen another way.
+- Entered under A48 as a check.
+
+Ask: none.
