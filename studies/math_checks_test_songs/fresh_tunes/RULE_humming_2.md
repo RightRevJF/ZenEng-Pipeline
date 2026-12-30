@@ -36,7 +36,7 @@
 - RULE_humming section 6, all three faults: bold type helps, the words differ, and humming is not singing.
 - **A tune drawn at random can by chance favour B.** The printed ratios show which ones do. They are kept, not redrawn.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 13:56)
+## Amendment, 30 Dec 14:07 ET, before anything is run (test songs, after deep reading 13:56)
 - **Every hummed note is of one length,** with no lengthening at the end. Otherwise length, which marks a word more than pitch does, will answer before pitch does.
 - **Both lyrics of a pair are shown in the same layout,** one syllable under each of six equal marks, so the metre looks the same for both. Only the bold word differs in its place.
 - Nothing else changes.
