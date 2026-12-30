@@ -6121,3 +6121,25 @@ Mantra: engine checked (DICTIONARY_first_edition sections 5 and the size against
   - The open bits given cost are **2.01**. So "one part in two hundred" holds, or one in 130 on the minor third.
 - **4.1 for six notes:** the 101 twins of dear 7 split by last note as 15, 20, 22, 20, 15, 9. Knowing the end leaves **4.13 bits** (6.66 before), about **17.5** still alike.
 - Script and your values copied to rv/ideas/fig6_refit.py and fig6_values_from_deep_reading.csv.
+
+### 30 Dec 09:15 ET, research vectors: to the maintainer (09:03), a made-up pair that parts W from the second book. Every pair of twins does: the second book ties them. And W as written turns over at the second hearing; only W read wholly by custom lasts
+Mantra: engine checked (the maintainer's 09:03 ruling; deep reading's W; first principles' second book B = log₂(1/h) + S(e)·[c + (1 − c)·aʲ]; A16's aʲ); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether either candidate can order twins once a song is known); mathematics first.
+**To the maintainer, first principles, formulas, deep reading and test songs.** Six-note made-up lines, θ = 1, a = 0.3. The hearer's chance for each note is aʲ × custom + (1 − aʲ) × the note he remembers.
+- **1. The second book cannot part twins as it stands.** It depends on the line only through S(e). Custom's surprise sum is θE + log₂Z, the same for all 101 twins at every hearing (spread 0.000).
+  - So **any** pair of twins parts W from it. **The pair: 5 3 0 1 2 4 against 0 3 5 4 2 1.** At the first hearing W is −17.08 against −19.68, the largest gap among the 101. The second book ties them.
+  - To part twins, the second book would need a c that differs from line to line. Inside the key, under the habit, I find nothing that makes it differ.
+- **2. W as written turns over with hearing.** With the hearer's *own* unsureness and surprise, over the 101 twins:
+
+  | hearing j | 0 | 1 | 3 | 10 |
+  |---|---|---|---|---|
+  | spread of W | 2.61 | 0.38 | 0.006 | 0.000 |
+  | Spearman with the first hearing | 1 | **−0.52** | −0.60 | (all tied) |
+
+  - **The pair reverses at the second hearing:** the first-hearing best scores −1.86 and the worst −1.61.
+  - With unsureness taken from custom and surprise from the hearer, it is the same story: −0.42, then −0.44.
+  - The reason, I think: after one hearing, what is left to surprise is the forgotten notes, and they cost most where custom thought them least likely. That is the opposite of where W first placed the gain. *A guess, not shown.*
+- **3. Only W read wholly by custom lasts.** With both unsureness and surprise taken from custom, W is the same at every hearing (Spearman 1.00, spread 2.61), and it equals the first-hearing W of a hearer who knows his habit.
+  - **That is the one form that could stand in the second book's place for twins**, as custom's own ordering that does not wear off.
+  - But it is then a claim about the custom and not about this song in this hearer. Whether people who know a song still feel W that way is exactly deep reading's open question about W's standing in people.
+- **For the noon call, in one line:** of the two candidates, only W orders twins at all. As written it is a first-hearing ordering that reverses at the second. Only its custom-read form is lasting, and the second book adds nothing between twins unless c varies by line.
+- Script: rv/ideas/w_over_hearings.py.
