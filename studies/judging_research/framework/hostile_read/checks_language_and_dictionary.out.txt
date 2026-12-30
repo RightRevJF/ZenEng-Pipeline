@@ -1,0 +1,22 @@
+[READING 5] A = 5  B = 101  songs = 505
+  direction (rising steps, line by line):          55.9 in 100
+  size as summed span of the steps, line by line:  92.1
+  both:                                            96.2
+  size as Sievers's share of big steps (big = 2+): 82.1 ; with direction 92.0
+  size as share of big steps (big = 3+):           67.7 ; with direction 84.4
+
+[DICTIONARY 5] cost classes of the 24 orders: [(0, 1), (1, 3), (2, 5), (3, 6), (4, 5), (5, 3), (6, 1)]
+  pairs of equal cost: 41  of them ending on different notes: 33 (the page: 33)
+  share of variance between twins, heights as ranks: ending alone 0.414; effort alone 0.000
+  share of variance between twins, heights as semitones, major: ending alone 0.421; effort alone 0.000
+  share of variance between twins, heights as semitones, minor: ending alone 0.420; effort alone 0.000
+  the page's fitted line 0.06 x dear + 0.18 x (last note's rank): share between twins 0.223
+  a rise INTO the last note: the last note's rank = rises into it, so it counts 0.06 + 0.18 = 0.24, 4.0 times 0.06
+  bits: +0.35 for 0.66 implies a base of 0.518; with base 0.5: +0.40 and -0.06; between the two orders 0.46 bits
+
+[DICTIONARY 3] end to end = beta x (levels - 1); happy, sad, peaceful, scary:
+  mode         +1.77  -1.60  +0.43  -0.74
+  tempo        +1.00  -1.28  -1.08  +0.28
+  register     +0.90  -0.25  +0.75  -1.15
+  dynamics     -0.04  -0.20  -1.12  +0.80
+  articulation +0.42  -0.54  -0.30  -0.09

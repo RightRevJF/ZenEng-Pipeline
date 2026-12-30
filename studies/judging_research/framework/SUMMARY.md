@@ -349,3 +349,11 @@ Running table: `studies/bench/TABLE.md`.
   - **A37's fourteen derivations were not re-read** this pass.
 - **Drive inbox:** empty.
 - **Standing of measures:** unchanged. J5 waits for the maintainer's word.
+
+**The pass of 30 Dec 02:17: no test; the maintainer's ask of 29 Dec 21:03, point 2 (`framework/hostile_read/`).**
+- **The hostile reading of deep reading's READING_is_music_a_language and DICTIONARY_first_edition (deep-reading at 144de274; `HOSTILE_language_and_dictionary.md`; arithmetic in `checks_language_and_dictionary.py`, output beside it).** Every figure I could rerun came out: READING 5's 56/92/96 on the 505; all twenty figures of the dictionary's Eerola table (β × levels less one); the 33 pairs, "ending alone 41", "four times", and the half bit. On the points I could check, no source is misreported. Findings:
+  - **Main:** the printed order on twins (Mednicoff 2018; Ho and Chubb 2020) is a *guessing bias* in a major/minor task, with feedback, that most hearers could not do. It is not a measured meaning. "Glad" rests on the one label "HAPPY (major)". The marks and the labels are cleared as makers of the lean; neither is cleared as a limit on what it means. A "sounds higher, so major" guess would make the same pattern; deep reading's report of the fourth/tritone task is the one fact against that. Wording: "guessed to be the major", and "fair" (not "fair to good") for the guess.
+  - **Smaller:** "effort alone, about 3" is 0 by construction. The 92 and 96 use the summed span, not Sievers's share of big steps (82 and 92). Eerola's "none of 84" means none after correction; the nearest were register × mode and mode × tempo, which is height with the third, the ground of the dictionary's second half. Rearrangement gives the best of all orders, not of twins. Adding the bits of words and tune is naive Bayes. Gold 2019's squares as deep reading gives them put the peak below the middle: J5's rule must name the scale of "middle".
+  - **Key 1:** less serious than feared. A constant bias cannot part orders, and pitch-to-space compatibility points away from "1".
+- **Drive inbox:** empty.
+- **Standing of measures:** unchanged. J4 waits for T1; J5 waits on the maintainer's word.
