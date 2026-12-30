@@ -28,7 +28,27 @@ FORECASTS (written 30 Dec 16:4x ET, before any run):
       fit = reply = 2.00 in both; the prices the hearer pays are (4, 1) for Q then A and (3, 2)
       for A then Q.
 
-RESULT: (to be written after the one run)
+RESULT (one run, 30 Dec 16:41 ET, at 2b3cc7723; all six forecasts held):
+  F1 held: worst |sum fwd - fit| = 1.6e-15 over 6,000 outcomes.
+  F2 held: worst difference between the two sides = 8.9e-16.
+  F3 held: copies: fit 1.58, reply 0.00.
+  F4 held: fit 1.00, reply 2.00 (terms 1, 1, 0).
+  F5 held: mean reply above mean fit in 300 of 300 joints; reply > fit at 4,155 of 6,000
+      outcomes (69.2 in 100).
+  F6 held: fit = reply = 2.00 in both orders; prices (4, 1) and (3, 2).
+What it says:
+  - Fit and reply are one removal test asked of two hearers: one who takes each earlier line as
+    he met it, and one who has the whole song in hand.  They differ by the lines that came AFTER
+    line i, and by nothing else.
+  - The difference has either sign.  Reply is below fit where later lines had explained line i
+    already (the loop), and above it where x explains line i only together with them (F4).  So
+    "fit counts what has been said already, reply leaves it out" is half of it.
+  - Reply does not add up to news: in F4 it is 2 bits and x has 1 bit to tell.  Its only bound
+    is the sum of what the lines ask (A51 (iii)).
+  - Each term belongs to a pair of lines and is the same whichever of the two is called x.
+    Which asked and which answered is told by the order alone (F6), and so by a hearer in time.
+  - In the mean, reply is the fall in the earlier lines' erasure entropy, sum_i H(l_i | the
+    others), when x is added (Verdu and Weissman 2008; abstract read, not the paper).
 """
 import itertools, math, random
 
