@@ -204,5 +204,5 @@ with [k] = 1 + q + … + q^(k−1) and q = ½^θ, as in A36. *Proof:* E = p + E(
 2. **A quick run says what its last note says,** and hardly anything else.
 3. *For a maker:* the tune's meaning lies in its long notes and its ends. The quick ones carry him there, and cost effort, but tell little.
 
-**(d) What is not settled, and matters most:** whether the sign is *glad* or *stirred.* If stirred, section 3 stands as it is, and one word must still say which.
+**(d) What is not settled, and matters most:** *(added 30 Dec 03:09, after judging research's hostile reading, 02:31)* **whether it is a meaning at all.** Both printed studies asked which of two *types* a line was, in a task that most could not do, and "glad" rests on one label, "HAPPY (major)". What is shown is that the end sways a guess. Read "glad" above as "guessed to be the major". And then, whether the sign is *glad* or *stirred.* If stirred, section 3 stands as it is, and one word must still say which.
 

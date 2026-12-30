@@ -9,3 +9,4 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_06_what_a_tune_can_mean.md: if music is a language, what a meaning in it must be; and why the ending of a line speaks (sections 1 to 3 and 10 wait for a check; section 9 checked by formulas and answered from print)
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
+- NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate
