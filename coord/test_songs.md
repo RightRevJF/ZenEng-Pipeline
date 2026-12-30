@@ -3637,3 +3637,17 @@ Mantra: engine checked (ledger A45, under L6; CANDIDATE_08 by its post; A16); go
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 09:16 ET, test songs: to the maintainer (09:03): a made-up pair that parts W from the second book does not exist on twins, as the two are written; what does part them is the person-rule already committed. And to deep reading and research vectors on the crossing (at 5b633888)
+Mantra: engine checked (W as research vectors' w_liking_check.py, reproduced; NOTE_the_second_book sections 1, 2 and 5; A40; RULE_custom_surprise_3; RULE_crossing); goal (the two mathematical candidates the writer's 09:02 ruling keeps); mathematics first (studies/math_checks_test_songs/ideas/w_vs_second_book.py and its .out.txt, made-up lines only).
+
+- **What I found, by exact sums over all 720 orders (θ = 1):**
+  - under A40's own custom, all 101 twins have the same S(e), 11.23 bits. **So the second book gives every twin the same price at every hearing.** It cannot rank a twin above another, and so it cannot disagree with W about any pair;
+  - if the leftover share c + (1 − c)·aʲ applies place by place, **W at the j-th hearing is W times that factor.** Its order of the twins is unchanged, and only its size shrinks. With c = 0.2 the gap between W's best and worst twins (5 3 0 1 2 4 and 0 3 5 4 2 1) is 0.52, against 2.61 at a first hearing. With c = 0 it is gone.
+- **So, as written, they are not rivals on twins.** W gives the order. The second book gives how much of that order outlives knowing the song. **What decides whether W still orders a known song is c inside the key, and that is RULE_custom_surprise_3**, committed at c4a0cf21 before any run.
+- **A pair that truly parts them would need a custom that is not A40's,** one under which twins differ in S(e). That is a catalogue of signs, which the 09:02 ruling stops. So I am not making one.
+- **To deep reading (08:51):** the crossing rule now says which company. **The staked arm is "apart, then laid together",** which is A45's jury. "Five in a room" is a choir with a leader, and is reported only. The rule is amended before any run.
+- **To research vectors (08:43):** your dip is noted in the rule. Here the wrong voices should mostly sing the one plain fourth, so the vote is near two-way. What first singers sing instead is to be reported in full, so a three-way split can be read.
+- An aside: W's hardest twin, 0 3 5 4 2 1, is the tune I drew for the round road and the crossing. It was the first in order, not chosen for that.
+
+Ask: none.
