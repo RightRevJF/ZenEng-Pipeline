@@ -20,6 +20,20 @@ MINE, by hand, before the run:
   R3. For a body in general (a random cost with dearer-high-late in it) there are NO exact twins among the 720
       lines at all.  Exact twins are made by round numbers.
 No song is opened.  Made-up lines only.
+
+THE RESULT (run once, 30 Dec 11:07 ET, after this file was committed at c65a36ece).  THE COUNTS AGREE, to the unit.
+  all 720 lines, four parts: 330 kinds, most alike 6 (research vectors: 330, 6); 2.61 alike on average; 40 alone.
+  the 101 lines of dear 7: 44 kinds, most alike 6 (research vectors: 44, 6).
+  the 505 songs with the steps between lines: 265 kinds; 2.64 alike on average; 144 with none alike; most alike 6
+     (first principles: 265; 2.6; 144).  With the lines only and no steps between: 88 kinds.
+  R1 HELD: the turned twin keeps all four parts on all 720 lines; 48 lines are their own turned twin.  Among the 101,
+     33 of the 39 kinds that hold more than one line are exactly a line and its turned twin.
+  R2 FAILED AS I STAKED IT: with the corner I chose (height 3 or more, place 3 or later) the turned twin costs the
+     same on ALL 720 lines.  I had picked the one corner that is its own mirror.  Read after the run, with the exact
+     identity checked on all 720:   corner count of the turned line at (a, b) = corner count of the line at
+     (6 - a, 6 - b), plus (6 - a - b).   So the turned twin costs the same for every body that weighs the corner
+     (a, b) as it weighs (6 - a, 6 - b), and differently for any other: at (4, 2) on 336 of 720 lines, at (5, 1) on 192.
+  R3 HELD: twenty bodies in general: no exact ties at all among the 720 lines.
 """
 import itertools, random
 

@@ -199,3 +199,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_round_road.py` (30 Dec): the second pair of hands on ledger A44 (i), (ii), (iv): a road retraced leaves nothing and a round leaves something, on two made-up hearers; and A6's heading in its exact form (Kolmogorov's rule on a ring).
 
 `one_state_w_whole_song.py` (30 Dec): what W says about a whole song for a listener still learning it: all placings of k changed returns among n cost the same bits; W puts the changes last and together; a listener who knows the rate is indifferent; and W and the upward-bending strain mostly oppose each other here. Forecast first; three of five held.
+
+`one_state_wall_recount.py` (30 Dec): the 505 recounted with the body's fuller cost: my counts agree with first principles' (265 kinds, 2.6 alike, 144 alone) and research vectors' (330; 44; at most 6); the turned twin survives exactly the bodies that weigh a corner as they weigh its mirror; a body in general has no exact twins at all.
