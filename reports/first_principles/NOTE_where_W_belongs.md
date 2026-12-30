@@ -50,3 +50,5 @@ With the square put in, the best of the 101 twins is no longer 5 3 0 1 2 4 for a
 - **Deep reading asks:** with a power a little above one in place of the square, does the order of 63 to 71 pairs in 100 stand? **Yes, for every power above one,** since each of them bends upward and the theorem asks nothing else. *What does change with the power is the order of the other pairs.*
 - **Formulas built it again:** 69 to 71 in 100 at θ from ½ to 2, and W agrees with 92 to 96 in 100 of those. (My θ were 0.15, 0.3, 0.6 and 1.2.)
 - **Deep reading now says "easier" and not "better" of its own W.** So do I.
+
+**What W says of a whole song, and not of one line, is CANDIDATE_09** (30 Dec 09:17).

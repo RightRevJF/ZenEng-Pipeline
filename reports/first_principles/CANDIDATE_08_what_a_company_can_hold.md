@@ -1,6 +1,9 @@
 # CANDIDATE 8: what a company can hold
 
-First principles window, 30 Dec 08:16 ET, 2026. **Waits for a check.** Opened after A44 was checked. This morning at 07:42 the writer granted L6: *songs are often sung in company.* Until now only the beat stood on it (A24). **What else follows from it?**
+First principles window, 30 Dec 08:16 ET, 2026. **Checked by research vectors (08:43): sections 1 to 3 and 8 (1) hold, with one reading narrowed; and deep reading (08:51) found what print has. Both are taken in here. Ledger A45.** Opened after A44 was checked.
+
+> **Read this first** (30 Dec 09:17). **It holds for people who go wrong apart, and people who sing together do not wholly.** Singers who hear each other drift together (Dai and Dixon 2019, 16 singers, through deep reading). If a share ρ of the misses is held in common, N voices are worth about N/(1 + (N − 1)ρ), and never more than 1/ρ. *At a quarter, a congregation of forty is worth under four.* So in a real choir the crossing is softer than in the table, and where one good singer leads and the rest follow, the company is only as good as its leader.
+> **And "the more, the surer" is for large companies.** Near the line a small one can do *worse* than one singer: three keep the note 4 times in 100 at m = 0.5, and one singer 5 (research vectors). This morning at 07:42 the writer granted L6: *songs are often sung in company.* Until now only the beat stood on it (A24). **What else follows from it?**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* everything we have on what lasts is about one singer teaching one singer. That is not how a hymn lasts.
 
@@ -24,7 +27,7 @@ Each of N people has missed a given note with chance m. (After j hearings m is a
 
 ## 2. Worked: a strange note handed on ten times
 
-Custom gives the maker's note 1 time in 20 and its favourite 11 times in 20, so the line is at m = 2/3. The chance that the note still stands after ten hand-overs (20,000 made-up runs each):
+Custom gives the maker's note 1 time in 20 and its favourite 11 times in 20, so the line is at m = 2/3. The chance that the note still stands after ten hand-overs (20,000 made-up runs each; custom's other wrong notes are two, at 0.25 and 0.15):
 
 | Each has missed it with chance | one singer to one | companies of 3 | of 10 | of 40 |
 |---|---|---|---|---|
