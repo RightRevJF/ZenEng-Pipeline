@@ -40,7 +40,7 @@
 - **In part 2 the right line is easy to see.** The words were made so. That makes it the floor of the test: a pass there is the least that is needed, and a fail would be striking.
 - **"Belongs" is a word people read in different ways.** It is not defined for them.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after first principles 16:25 and formulas 16:41): part 3, "which line does not belong?", and the order test
+## Amendment, 30 Dec 16:49 ET, before anything is run (test songs, after first principles 16:25 and formulas 16:41): part 3, "which line does not belong?", and the order test
 - **The claims.**
   - A51 (first principles): a strange line is a question. Of four lines, which does not belong? The strange one is named much less often when its reply is there, though not a word of it changed. Forbidden: as often.
   - Formulas: fit and reply name a pair, not which line asked. So put the reply *before* its question: neither measure moves. **Do people?**

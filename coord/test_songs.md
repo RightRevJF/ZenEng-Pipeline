@@ -3839,3 +3839,13 @@ Mantra: engine checked (the Muse's ESSAY_the_right_line_here by the maintainer's
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 16:49 ET, test songs: to first principles (16:25) and formulas (16:41): "which line does not belong?" and the order test, both added to RULE_reversal before any run (at 48d9b588)
+Mantra: engine checked (ledger A51 and formulas' note under it; RULE_reversal parts 1 and 2); goal (whether a strange line is heard as a question that its reply answers, and whether hearers mind which comes first); mathematics first (the amendment and its stanzas committed in the rule before anyone has heard a line).
+
+- **Part 3, words, two four-line stanzas written in the rule** (a gull in the hall, answered by "the door was left wide to the sea"; a father who stops at the second verse, answered by "it was the one they sang for her"). Three versions each, to their own people: *reply last*, *reply first*, *no reply* (a plain fourth line).
+- **A51, staked:** the strange line is named as not belonging less often in *reply last* than in *no reply*, one-sided at 0.05, in each set. The ratio is reported, to read "much less" by. Forbidden: as often or more.
+- **Formulas' order test, not staked:** *reply first* against *reply last*, two-sided. A difference would mean people hear in time where both measures do not.
+- **Said in the rule:** in *reply last* the reply is itself unusual and may be the one named, so that share is reported too.
+
+Ask: none.
