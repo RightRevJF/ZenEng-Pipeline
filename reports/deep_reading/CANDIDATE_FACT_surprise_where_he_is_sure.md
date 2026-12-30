@@ -2,7 +2,7 @@
 
 *Asked for by the maintainer's ruling of 29 Dec, 19:10: a fact about people that says which of two twins is the better, and why. **Not a fact on our list, and not to be added on my word.** No new page of ideas: the fact was on our own file since the first week. What is new is what it does to twins. Nothing built, no song opened. The lines are made up.*
 
-> **AND THE SIGN ITSELF IS NOW IN DOUBT, 30 Dec 09:52 ET. The largest and best-balanced study in print finds the OPPOSITE** (section 12). *W should carry nothing until that is settled. A46 does not need it.*
+> **AND ITS SIGN HAS ONE WITNESS, 30 Dec. I first wrote that the largest study finds the opposite (section 12). It does, for whole tunes, and judging research has shown that whole tunes cannot speak to twins either way (section 13).** *W should carry nothing until that is settled. A46 does not need it.*
 
 > **NARROWED BY MY OWN READING, 30 Dec 01:42 ET.** This page says which of two twins is the **easier to take in.** It does not say which is the **better,** and I had written that it did. Section 10 has the reasons. *Where the page below says "better", read "easier".*
 
@@ -115,3 +115,13 @@ Five of six clear, and the sixth leans the same way. *The sizes cannot be set be
 *But W cannot be mended with the plain term.* Inside a line, for a hearer who knows his habit, unsureness is tied between twins (section 2). **So the plain term orders the lines of a song, and says nothing of the notes in a line. The wall between twins stands where it stood.**
 
 *And it is still one hearing, in a laboratory, and of average people. In the 2025 study the liked amount of surprise differed greatly from one person to another.*
+
+## 13. Corrected again: the tune studies cannot speak to W at all, for it or against it (added 10:52, after judging research's hostile reading of 10:26)
+Judging research proved what I had only half seen. W is about how surprise and unsureness go together **inside** a line. A study that compares whole tunes by their averages measures something that is *the same* for all twins. **So Gold and others are no support, and the 2025 study is no refutation.** The note at the head of this page, "the sign itself is in doubt", should be read so: *W has one witness, and not three against one.*
+
+**The one witness is the chords. They asked me two things of it.**
+- *Were squares in the model?* **No.** In the 2023 paper the model has surprise, unsureness and their product, and nothing squared (39 people; read again today at length). For 2019, the first paper, I could not open the page, so I do not know.
+- *How far did the two go together across the chords?* **It is not printed.** The paper says only that all was put in standard units "to reduce collinearity".
+- **So their warning stands and cannot be answered from print:** if the true law had squares and the two went together, a product of W's sign would come out of nothing. The chord ratings are open (osf.io/5fk2q, on our own file, never opened). *A refit with the squares in would settle it. They are ratings of chords from songs that exist, so whether that may be opened is for the maintainer to say, and not for me.*
+
+**And what W is, among twins, is "put the climbs late"** (judging research: 0.93 with the mean place of the climbs). *It is A46 inside one line.*
