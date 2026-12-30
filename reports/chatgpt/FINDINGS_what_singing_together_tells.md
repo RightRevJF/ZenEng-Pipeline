@@ -141,10 +141,7 @@ Add a separate **social-action layer** to the song model, not a note-level goodn
 
 Do not combine (Y_c,Y_p,Y_i,Y_a) into one “bonding” target. Evidence shows they can dissociate. Nor should (D_o) be treated as a universal positive: distinctiveness may strengthen identity boundaries, while singing across boundaries may enlarge a common identity.
 
-A conceptual decomposition is:
-[
-Y_c(t)=f(S_y,J,C_0,F,K_i,K_g,D_o,R,V,	ext{context}),
-]
+A conceptual decomposition is: Y_c(t) = f(S_y, J, C_0, F, K_i, K_g, D_o, R, V, context).
 with separate outcome functions for cooperation and identity. This is a variable map, not a fitted equation. No weights are currently justified.
 
 ### A discriminating experiment
