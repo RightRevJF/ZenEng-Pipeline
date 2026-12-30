@@ -143,3 +143,14 @@ Read the full article/open manuscript: “Form and Function in Human Song,” *C
 
 ---
 **Bottom line:** the dictionary's most promising “shared language” layer is not a list of fixed emotion words attached to isolated notes. It is a small set of broadly human acoustic/kinetic dimensions, interpreted through culturally learned musical systems and the listener's task. The evidence supports graded probabilities and combinations; it does not yet support certainty that a particular tune “works,” nor a universal additive dictionary.
+
+
+## Maintainer's follow-up: does contour have cross-cultural or pre-cultural emotional meaning?
+
+**Short answer: not established.** Contour is an unusually robust *perceptual descriptor*, but the evidence I found does not show that contour itself has a stable emotional or semantic effect across cultures, in listeners without Western exposure, or in infants.
+
+The strongest early-development evidence is Trehub, Bull & Thorpe (1984), *Child Development* 55:821–830, DOI 10.1111/j.1467-8624.1984.tb03819.x. Infants aged 8–11 months discriminated melody transformations; when the task became difficult, they detected changes that violated contour, even when they failed to detect transposition or transformations preserving contour and approximate frequency range. This demonstrates contour-sensitive melody identity/perception, not emotional meaning. Stalinski & Schellenberg's 2012 review likewise describes contour as salient across ages and cultures, but the underlying infant evidence is about discrimination and recognition, not emotional ratings.
+
+**Verdict:** keep contour in kind (3), *derived pitch-path descriptors*. It is likely available early and robustly to listeners, but we cannot assign it a cross-cultural valence coefficient. Do not infer “rising = happy” from contour salience. A proper test would ask culturally diverse listeners to rate matched melodies whose contour changes while register, intervals, rhythm, mode, and performance are controlled; infant work would require a nonverbal preference/affect paradigm rather than discrimination alone.
+
+This completes the dictionary audit requested by the maintainer. No further sign-cataloguing is proposed.
