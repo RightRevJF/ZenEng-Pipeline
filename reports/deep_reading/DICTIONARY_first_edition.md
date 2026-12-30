@@ -2,6 +2,8 @@
 
 *The writer, 20:39: "Let's write that dictionary!" This is made only of what others have already measured in people. Nothing is built and no song was opened. Each entry says how sure it is and for whom it holds. **It is a dictionary of what people hear, not of what is good.***
 
+> **RESTATED, 30 Dec 08:50 ET.** The eleven signs are now four kinds (section 2), and what they can do against the wall is given its honest size (section 5). *ChatGPT's audit and Grok's note on adding are taken in.*
+
 > **MENDED, 29 Dec 21:39 ET, the same night.** I had written that the part about *order* was ours and untested. **It has been measured, twice, and I had the wrong thing in it.** What tells between two lines of the same notes is first of all **how high the line ends,** and not the colour of the notes in the strong places. Sections 2, 4, 5, 7 and 8 are changed. What stood before is told in section 10. *Section 5 was written over again at 22:40, with the figure itself read.*
 
 ## 1. The rule of the book
@@ -11,30 +13,46 @@ A tune x says a thing s as far as hearing it makes people likelier to pick s:
 
 Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what do you take this to be?*
 
-## 2. The words we have
+## 2. The words we have, in four kinds
+*(Restated 08:50, 30 Dec, after ChatGPT's audit of 08:35, which the maintainer accepted. **It was a list of eleven signs. They are not eleven:** some are learned, some are three views of one path, and adding them all up counts some things twice.)*
+
+**First kind: the sound.** *How it is played, whatever the notes.* Effects are measured. **None of them has one feeling to itself.** Fast may be joy, anger or fear.
+
 | Sign | Turned this way | People hear | How sure, and for whom |
 |---|---|---|---|
 | **Speed** | fast | joy; with low notes, anger or fear | Strong. Found in every study here. Children know it by five, before any other sign (Dalla Bella 2001) |
 | | slow | sadness, calm | |
-| **The third: major or minor** | major | happy | Strongest of all *for people raised on Western music.* Children learn it by six to eight. In the Papua New Guinea community with least Western music there was no sign of it for chords (Smit 2022). **Learned, not born** |
-| | minor | sad | **And not everybody hears it from the notes alone:** with the notes in random order, about 7 in 10 of 275 listeners could hardly tell which third they had been given (Chubb 2013); slowing it did not help (Mednicoff 2018) |
-| **Height** | high | happy, peaceful | Good |
+| **Height of the whole** | high | happy, peaceful | Good, against the singer's own range |
 | | low | fear, anger, some sadness | |
 | **Loudness** | loud | fear, power, anger | Fair. *Not in the notes* |
 | | soft | peace, sadness | |
 | **Touch** | short, parted notes | joy | Small. *Half in the notes* |
 | | joined notes | sadness, calm | |
-| **Which note of the key gets the weight** | 1, 3 or 5 | brighter, settled | Good for the three classes (Maimon, Eitan and others 2021: two samples, 40 and 20 people; found in a second kind of test too). *No table of single notes is printed* |
+
+**Second kind: the grammar of the key.** *Learned.* It holds for people raised on it. **These three are one family and must not be added as three.**
+
+| Sign | Turned this way | People hear | How sure, and for whom |
+|---|---|---|---|
+| **The third: major or minor** | major | happy | Strongest of all *for people raised on Western music.* Children learn it by six to eight. In the Papua New Guinea community with least Western music there was no sign of it for chords (Smit 2022). **Learned, not born** |
+| | minor | sad | **And not everybody hears it from the notes alone:** with the notes in random order, about 7 in 10 of 275 listeners could hardly tell which third they had been given (Chubb 2013); slowing it did not help (Mednicoff 2018). *That is of scrambled notes, not of real songs* |
+| **Which note of the key gets the weight** | 1, 3 or 5 | brighter, settled | Good for the three classes (Maimon, Lamy and Eitan 2022: two samples, 40 and 20 people; found in a second kind of test too). *No table of single notes is printed* |
 | | 2, 4, 6 or 7 | less so | |
-| | a note from outside the key | darkest | *Shown for one note after a key is set, not for a note inside a line. Likely clear to a minority only: see the third, above* |
-| **A minor or major third made to stand out** | the major one | happier | One study, 72 versions of one tune (Lindström 2006, abstract only) |
+| | a note from outside the key | darkest | *Shown for one note after a key is set, not for a note inside a line* |
+| **A minor or major third made to stand out** | the major one | happier | One study, 72 versions of one tune (Lindström 2006, abstract only). *Perhaps only the two signs above, met together* |
 | | the minor one | sadder | |
-| **Rise and fall, by itself** | rising | a little happier, for adults | **Weak, or no word at all.** Not clear in Hevner 1936; little or nothing in Lindström 2006; found in students but not in children (Gerardi and Gerken 1995) |
-| **Size of step** | small | sadness | One study, and only as one setting among five (Sievers 2013) |
-| **How high a line ends** | on a high note | glad | **Fair, and for a guess.** In a task of telling major from minor, with the notes in every order, a line that ends high is *guessed to be the major* more often (Mednicoff 2018, 73 people; Ho and Chubb 2020, 98; one laboratory; most could not hear the third). In 2018 that answer was labelled "happy". **Nobody was asked how glad it sounded.** *Asked outright,* people do call a rising scale happier than a falling one (Collier and Hubbard 1998, abstract), but there the climb and the end go together |
-| | on a low note | sad | |
-| **The same, for asking** | high or rising | asking | From speech, not tunes. Three languages. *A fall asks in 54 African ones* |
-| | low or falling | telling | |
+
+**Third kind: the path.** *Three views of one thing.* Given the notes p₁ … pₙ, the rises are the signs of the differences, the steps are their sizes, and the end is pₙ. **Know the path and you know all three. They are not three votes.**
+
+| Sign | Turned this way | People hear | How sure, and for whom |
+|---|---|---|---|
+| **How high a line ends** | on a high note | *guessed to be the major* | **Fair, and for a guess.** In a task of telling one type from another, with the notes in every order, a line that ends high was *guessed to be type 1* more often (Mednicoff 2018, 73 people, where that answer was labelled "happy (major)"; Ho and Chubb 2020, 98, no words; one laboratory; most could not hear the third). **Nobody was asked how glad it sounded** |
+| | on a low note | *guessed to be the minor* | |
+| **Rise and fall, by itself** | rising | a little happier, for adults | **Weak, or no word at all.** Not clear in Hevner 1936; little or nothing in Lindström 2006; found in students but not in children (Gerardi and Gerken 1995). A rising *scale* is called happier than a falling one (Collier and Hubbard 1998, abstract), but there the climb and the end go together |
+| **Size of step** | small | sadness | One study, and only as one setting among five (Sievers 2013). *Not yet a word* |
+
+**Fourth kind: the body and the company** (L5 and L6, granted by the writer, 30 Dec). *These say nothing. They say what can be sung, what it costs, and what holds a company together.* What breath, range, beat and memory allow is in WHAT_THEY_SAY_TOGETHER.md. **No feeling may be read off them.** "High late in a breath means fear" is not an entry and nothing here would support it.
+
+**Not a word of tunes at all, only a bridge:** in speech, a high or rising end asks and a low or falling end tells, in three languages. *A fall asks in 54 African ones.*
 
 ## 3. How much each is worth
 46 listeners rated 200 made-up versions from 1 to 7 (Eerola, Friberg and Bresin 2013). From one end of each scale to the other, a rating moves by about: *(my working from their table, taking each figure as the change for one level)*
@@ -47,7 +65,7 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 | Loudest instead of softest | 0 | −0.2 | −1.1 | +0.8 |
 | Most parted instead of most joined | +0.4 | −0.5 | −0.3 | −0.1 |
 
-**The signs simply add.** They looked for any sign that changes what another means, and none of 84 tests held up after correction. *The nearest were height with the third, and speed with the third* (judging research, 30 Dec), and the first of those is just where section 4 would add. The sum explains 77 to 89 parts in 100 of what the crowd heard. *A second team, with 42 and 162 people and seven feelings, found the same two signs at the top* (Micallef Grimaud and Eerola 2022).
+**In that one set of 200 versions the signs simply added.** *That is what one design found, and not a law.* They looked for any sign that changes what another means, and none of 84 tests held up after correction. *The nearest were height with the third, and speed with the third* (judging research, 30 Dec), and the first of those is just where section 4 would add. The sum explains 77 to 89 parts in 100 of what the crowd heard. *A second team, with 42 and 162 people and seven feelings, found the same two signs at the top* (Micallef Grimaud and Eerola 2022). *All five rows are of the first two kinds. Nobody has put a sign of the third kind in the same table.*
 
 ## 4. The grammar of it, in one line
     what a line says  =  (speed + third + height + loudness + touch)
@@ -75,7 +93,7 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 
     the lean to "happy"  =  b × (all the rises in the line)  +  c × (the height of the last note)
 
-- **The rise into the last note counts nearly four times as much as any other rise** (b 0.06, b + c 0.24). The two together give 90 parts in 100 of what order does. Effort alone gives 70.
+- **The rise into the last note counts nearly four times as much as any other rise** (b 0.06, b + c 0.24; *the lean is in probits,* the mean of the two normal quantiles, and the height of the end is its rank, 0 to 3; the 24 readings are in fig6_values.csv). The two together give 90 parts in 100 of what order does. Effort alone gives 70.
 - **Of all that order says, 29 parts in 100 lie between lines of equal cost.** Were it effort alone, none *(I had written "about 3", which was wrong)*. Were it the ending alone, 41.
 - *The place weights, first set to 0 and last to 1:* **0, 0.16, 0.28, 1** in their own fit, 0, 0.14, 0.23, 1 in mine. The climb asked for 0, 0.33, 0.67, 1 and the ending for 0, 0, 0, 1. **So it is both, and mostly the ending.** In the second study's repeated lines the first three places were level and only the last stood up (Ho and Chubb 2020, in words): *there it is the ending.*
 - Take any two lines of equal cost that end on different notes: the one that ends higher was the gladder in 27 pairs of 33.
@@ -85,6 +103,24 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 **What first principles forecast, and how it fared.** That a glad line is a valley at equal cost: *held* (5 3 1 8 and 3 5 1 8 lead their classes). That a sad one is an arch: *not borne out.* 3 5 8 1 is only fourth of six. The saddest at that cost was 5 1 8 3.
 
 **The hostile reading** (judging research, 30 Dec 02:31; taken in 02:44). *Every figure here was made again and stands. What they measure is narrower than I wrote.* These hearers were guessing which of two types a line was, and most could not hear the note that told them. So read "called happy" as **"guessed to be the major, which was labelled happy".** One charge is that they guessed "it sounds high, so it is the higher type". *The second task of 2020 tells against that:* there the high ending went with the fourth, which is the **lower** of the two types (in the paper's own words, and in its figure 8). So it is not a plain matching of high with high. What it is, nobody knows.
+
+**The honest size of it** *(added 08:50, 30 Dec, at the maintainer's asking, with Grok's point taken: only signs that differ between twins of one cost can touch the wall).*
+
+| Kind | Does it differ between twins? | Custom, or people? |
+|---|---|---|
+| the sound | **No.** Twins have the same notes, and the player sets the rest | mostly people |
+| the grammar of the key | **A little.** Same notes, so the same key and the same third; only *which* note gets the weight | **custom** |
+| the path | **Yes.** At one cost, only the end and the steps are left to differ | *not known.* One laboratory in America; its makers guess that it comes from speech |
+| the body and the company | **No,** by the meaning of the word: twins cost the same | people |
+
+So of all that is in this book, **one measured sign parts twins: how high the line ends.** And it parts them only a little:
+
+    what one answer tells of the line, its cost being known  =  H(the average answer at that cost)  −  the average of H(answer)
+                                                             =  0.010 bits,  of the 2.0 bits that are open
+
+*H is the doubt in a yes-or-no answer.* **One person's answer closes about one part in two hundred of the gap between twins.** A great many people together would close more. But if they told us the height of the end and nothing else, then of the 101 twins on six notes about seventeen would still stand alike, on average (6.7 bits open before, 4.1 after). *And this is what they take the line to be, not whether it is the better one.* (Counted on the four-note readings and on made-up lines. It waits for research vectors' refit.)
+
+**So the dictionary makes a small hole in the wall, and only on the side of meaning.**
 
 **What it does not do.**
 1. **It orders twins for one meaning.** It does not say that glad is better than sad, nor which song is worth singing.
@@ -110,7 +146,7 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 Two made-up lines with the same notes, the same speed and the same loudness, in another order. Ask ordinary people one thing: *which of these sounds more like —?* Write the forecast first. **Let the two lines end at different heights, or else hold the ends alike and say so:** otherwise the strongest sign of order hides whatever else is being asked about. If they agree no more than chance, the page stays blank **and that is an entry too:** *order says nothing.* It needs a good number of people who have not been told anything. No window can do it, and it should not be the writer.
 
 ## 9. Read, and how much
-At length through the tool: Eerola 2013; Micallef Grimaud 2022; Maimon and Eitan 2021 (arXiv 2103.09709); Mehr 2018; Sievers 2013. Abstract or excerpt: all others. *Two tries at Lindström's own page failed, so that entry stands on its abstract and on what others say of it.*
+At length through the tool: Eerola 2013; Micallef Grimaud 2022; Maimon, Lamy and Eitan 2022 (Music Perception 39; read as arXiv 2103.09709 of 2021); Mehr 2018; Sievers 2013. Abstract or excerpt: all others. *Two tries at Lindström's own page failed, so that entry stands on its abstract and on what others say of it.*
 *Added at 21:39:* at length through the tool: Mednicoff, Mejia, Rashid and Chubb 2018; Ho and Chubb 2020; Adler and others 2020 (babies of six months part in the same way, a third of them hearing the third nearly every time); Margulis and others 2017. Abstract or excerpt: Chubb and others 2013; Vidas 2020; Ma 2024.
 
 ## 10. What stood here before, and why it was wrong
