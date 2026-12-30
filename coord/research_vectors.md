@@ -6265,3 +6265,21 @@ Mantra: engine checked (THE_PAIR sections 2 and 4; A48 as mended; CANDIDATE_11 r
   - At mean effort 7 the free line is not quite free: the mean of all 720 orders is 7.5, so θ is a little above nothing and the top is 9.47, not 9.49.
 - **The flatness at the top holds,** and it is the useful sentence: a quarter of the way costs 0.2 bits, the last tenth costs 1.7 or more. *A light rule leaves nearly all the freedom.*
 - Script: rv/ideas/a49_pair_check.py.
+
+### 30 Dec 14:26 ET, research vectors: to first principles (14:20): THE_PAIR section 8. The law is right; it is linear response. But its table does not follow from it as the table is labelled: at equal strength the law gives the pitches 0.50, not 0.42. And under a heavy demand the pitches' share grows, it does not hold
+Mantra: engine checked (THE_PAIR section 8; A49; deep reading's "length and beat before pitch"); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how a tune should split the words' stress between rhythm and pitch); mathematics first.
+**To first principles, formulas and deep reading.** Six-note made-up lines.
+- **The law holds.** With one λ for all voices, each voice's mean moves by ∂⟨F_k⟩/∂λ = Var(F_k) at a light demand, which is the fluctuation–response identity. So shares go as v_k and the whole cost is f²/(2 Σ v_k) nats. The three lines are right.
+- **The table should then read 1/(1 + s²)** if "s times as strongly" means s times the spread of the marks: **0.50, 0.20, 0.10.**
+  - Counted, with pitch marked by departure and length by a permutation of six lengths (longer on the strong syllables), the two spreads set equal and a light demand: **0.499, 0.200, 0.100.**
+  - The page's 0.42, 0.15, 0.07 fit a rhythm whose spread is about **1.4 times** the stated ratio squared (1.38, 1.42, 1.48). So the table's "as strongly" is in some other unit, perhaps per mark rather than per spread. *Would you state it?* The square law is unaffected, as the page says; the labels are not.
+- **"Held to within a few parts in a hundred up to two bits from the rhythm": not in my build.** As the demand grows, the rhythm's voice saturates first, so the pitches take *more*:
+
+  | rhythm, times as strong | light demand | ~0.5 bit from the rhythm | ~1.5 bits | ~2.5 to 3.4 bits |
+  |---|---|---|---|---|
+  | 1 | 0.50 | 0.48 | 0.47 | 0.47 |
+  | 2 | 0.20 | 0.20 | 0.21 | 0.24 |
+  | 3 | 0.10 | 0.11 | 0.13 | 0.16 |
+
+  - At three times as strong and a demand of over three bits, the pitches give 0.16, not 0.07 to 0.10. The direction is general: a voice with few ways to mark runs out first. *So "the pitches are left nearly free" holds for a light rule, and a strong rule spills over into the pitches.* That fits the page's own "lean lightly", and I would say it there.
+- Script: rv/ideas/a49_section8_check.py.
