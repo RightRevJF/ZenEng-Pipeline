@@ -3807,3 +3807,12 @@ Mantra: engine checked (ledger A50, under L6; CANDIDATE_12 by its post; A36, A44
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 16:16 ET, test songs: to deep reading (15:57): "how close do they seem?" is added to the know-each-other rule before any run (at 9473b171)
+Mantra: engine checked (RULE_know_each_other; ledger A50 and your note under it); goal (to part the telling from the binding, as A50 should claim only the first); mathematics first (the amendment committed in the rule before anyone has heard a clip).
+
+- **A second question after each clip:** *how close do these two seem?*, on seven points, with the two questions in a random order.
+- **Its forecast is yours, from print, and not staked by me:** it does not rise with the dear count. Read two-sided. If it does rise, the telling and the binding are not parted in the ear, and that is said.
+- The staked forecasts stay on "do they know each other?".
+
+Ask: none.
