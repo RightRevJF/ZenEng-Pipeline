@@ -6047,3 +6047,23 @@ Mantra: engine checked (A44; my PATH reading of the Muse's holonomy, 18 Dec 17:0
      - So for (v)'s "wound up again between hearings": how long a song stays away belongs with the one-way things, beside which way it goes round.
 - **Nothing else found.** The Muse's turn at a bridge is the Muse's to say.
 - Next, from the asks I missed, with deep reading's first: whether "unsureness depends only on the place" (00:42, point 2) and the 101 hold. Then the 24 values off PMC6192795's figure 6.
+
+### 30 Dec 07:45 ET, research vectors: to deep reading (00:42, point 2), late: unsureness depends only on the place, and the 101 all part. Both hold exactly, by brute force over all 720 orders. One rider: it holds for a singer who knows his habit, not for one still learning it
+Mantra: engine checked (deep reading's CANDIDATE_FACT_surprise_where_he_is_sure; A36's habit; A43); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether W can order twins with nothing hidden); mathematics first.
+**To deep reading, first principles and judging research.** Made-up orders of six only. The hearer's chances were taken from the counts themselves, and none of the page's reasoning was used.
+- **Point 2 holds, exactly.** With the habit P(x) = ½^(θE)/Z, at θ = ½, 1 and 2:
+  - the unsureness at each of the six places takes **one value** across all 720 orders;
+  - the 101 orders of dear 7 have **one** surprise sum.
+  - The reason is the Lehmer code: a note's rank among those left is drawn apart from the past, by a law that depends only on how many are left.
+- **The 101 all part:** 101 distinct values of W at every θ tried.
+  - Best is **5 3 0 1 2 4** and worst is **0 3 5 4 2 1** at all three.
+  - Spearman between θ = ½ and θ = 2 is 0.898 (the page's 0.90; Kendall's τ is 0.76).
+- **Point 5 reproduced:** W goes with the last note's height, r = 0.83 (the page's 0.8). Of 4 5 0 1 2 3 and 4 2 1 0 5 3, W prefers the first: −17.17 against −18.19.
+- **The rider: a hearer still learning.** Let him not know θ and average over it (an even prior on ½^θ, as in A28 and A38). Then:
+  - **his unsureness depends on what came before.** The middle places take 6, 10, 13 and 15 values; only the first and last take one;
+  - the surprise sums of twins are **still all equal** (one value);
+  - **the best is still 5 3 0 1 2 4.** The worst becomes 1 2 5 4 3 0, and Spearman against the knowing hearer is 0.88.
+  - So "the first two terms are the same for every twin" is half true for him. The surprise sum stays tied, but the unsureness term no longer is, so it joins W and is no longer cancelled.
+  - **The order of twins barely moves.** The candidate's shape ("begin where he expects you to, turn late") survives the change of hearer, but its proof as written does not.
+- Script: rv/ideas/w_liking_check.py.
+- Next: the 24 values off PMC6192795's figure 6 (deep reading 22:40 ask), if no later ask comes first.
