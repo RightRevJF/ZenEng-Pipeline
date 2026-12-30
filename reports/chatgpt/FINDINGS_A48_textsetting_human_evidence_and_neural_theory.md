@@ -1,0 +1,264 @@
+# A48: Text-setting in people — behavioral evidence, neural mechanisms, and formal models
+
+### 30 Dec 2026, ChatGPT — research filing for the maintainer's A48 assignment
+
+**Question:** What is established about text-setting in people (not merely in repertoires)? Do listeners or singers prefer, remember, or understand a sung line better when musical prominence falls on stressed or meaningful syllables? Is the result found in more than one language? The second part audits the nervous-system account and formal theories of prosodic alignment.
+
+## Executive finding
+
+There is credible human evidence that linguistic–musical prominence alignment can facilitate processing and comprehension, and evidence that people have productive intuitions about how new words should fit a known tune. The strongest controlled behavioral/neural evidence located here is predominantly English. Cross-language work establishes that alignment is not a single universal stress-to-downbeat rule: French, Spanish, German, Mandarin, and Medʉmba show different constraints and different kinds of prominence. But **the cross-language evidence is much stronger for production patterns and linguistic judgments than for controlled demonstrations that listeners in each language prefer, understand, or remember aligned sung lines better.**
+
+So the defensible answer is:
+- **Understanding:** supported directly in English by a controlled EEG/behavioral study; broader English intelligibility work also identifies prosodic mismatch as one contributor.
+- **Memory:** suggestive behavioral evidence in English, including child song-learning and adult song-learning studies; not enough here to claim a cross-linguistic memory law.
+- **Preference / productive intuition:** supported by spontaneous text-setting and native-speaker judgments, but preference must not be conflated with intelligibility or corpus frequency.
+- **More than one language:** yes for the existence and perception of alignment constraints, but not yet for a clean, matched, cross-language causal result on preference, comprehension, and memory.
+
+## 1. Human evidence: what participants actually do and experience
+
+### 1.1 Productive text-setting is a human competence, not just a corpus regularity
+
+Halle & Lerdahl (1993) and Hayes & Kaun (1996) show that people can take new verbal material and assign it to a familiar rhythmic/melodic framework in systematic ways. Hayes's later formal reanalysis uses 346 lines of folk verse and the most common setting produced by nine native English speakers. The important fact is not simply that existing songs align stress and beat: listeners/singers can generate plausible alignments for unseen text. That is evidence for an internalized grammar or set of preferences, not proof that the most common alignment is always the most intelligible or liked.
+
+Hayes (2005) reports that stress-to-strong-position matching competes with at least three other demands: avoiding long gaps between syllable onsets, avoiding extreme syllable compression, and aligning phonological phrase boundaries with line boundaries. Participants sometimes prefer a local stress mismatch to a worse rhythmic or phonological outcome. This immediately rules out a one-rule text-setting law.
+
+### 1.2 Comprehension: the clearest direct test
+
+**Gordon, Schön, and colleagues' 2011 EEG study, “EEG Correlates of Song Prosody: A New Look at the Relationship between Linguistic and Musical Rhythm,”** constructed sung sentences in three conditions: all strong linguistic syllables aligned to strong metrical positions; all weak syllables aligned to strong positions; or a mixture. Participants listened to the sung sentences and then performed a lexical-decision task on visual words/pseudowords. Well-aligned primes produced better subsequent lexical-decision performance than misaligned or varied primes, alongside changes in induced beta and evoked gamma activity. The authors interpret this as evidence that alignment helps beat tracking and temporal attention, facilitating subsequent lexical processing.
+
+Important limitation: this is a laboratory priming/lexical-access measure, not a full test of understanding a song's meaning, and it uses English materials. The article itself warns against generalizing its result to other linguistic systems without further testing.
+
+**Johnson, Huron & Collister (2014), “Music and Lyrics Interactions and their Influence on Recognition of Sung Words,”** tested 27 participants listening to English sung phrases. Recognition was worse when musical rhythm did not match prosodic speech rhythm; other factors also mattered, including archaic vocabulary, melisma, rhyme, diphthongs, and repetition. This is direct word-recognition evidence, but not an isolated test of stress-beat alignment alone. The study shows that text intelligibility is multi-causal, not that alignment by itself guarantees intelligibility.
+
+### 1.3 Memory: supportive, but weaker and not cross-language
+
+The 2011 EEG paper reviews behavioral studies in which children had more difficulty learning songs with misaligned text settings (Gingold & Abravanel, 1987), and adult studies in which emphasizing linguistic rhythm and musical rhythm aided song learning (Wallace & Rubin, 1988; Wallace, 1994; Purnell-Webb & Speelman, 2008). These findings are consistent with alignment helping encoding and recall. However, they involve related but not identical manipulations: some emphasize rhythmic cues generally, not only stress-to-beat congruence. They should not be treated as one clean replication series.
+
+The 2016 NeuroImage study by Alonso et al., “Neural correlates of binding lyrics and melodies for the encoding of new songs,” shows that unified song presentation recruits a distinct network for binding lyrics and melody. Left inferior frontal gyrus contributed to binding when lyrics and melody were presented together; right hippocampus predicted successful memory in the separate-presentation condition. This is relevant to song memory but does **not** directly test whether stress alignment improves memory. Do not cite it as if it does.
+
+### 1.4 Preference: separate it from acceptability and comprehension
+
+The literature often says composers, performers, and naïve listeners “prefer” aligned text settings. That conclusion draws partly on productive setting intuitions and acceptability judgments, not always on randomized listening experiments asking which version participants like better. A listener may detect an awkward stress displacement without liking the alternative more; may understand a line better without preferring it; or may prefer an expressive violation because it serves emphasis, irony, or emotional meaning.
+
+The present evidence supports a default expectation for congruence, not a universal aesthetic preference for maximal congruence.
+
+## 2. Cross-language evidence: what generalizes, what changes
+
+### English
+The best controlled evidence for comprehension and neural modulation is English (the 2011 EEG study; Johnson et al. 2014). English text-setting also has extensive formal work on stress, nuclear accent, duration, and phrase structure.
+
+### French and Spanish
+Dell & Halle (2009) compare French and English text-setting and document different mapping patterns. French songs tolerate more mismatch between lexical stress and musical beat strength than English songs. Spanish text-setting also permits patterns that can be less strict than English stress-beat matching; some mismatches can cause listeners to perceive stress as shifted to an adjacent syllable. These are linguistic/production and perceptual-judgment results, not matched experiments showing that French- and Spanish-speaking listeners learn or like aligned versions better.
+
+### German
+Proto (2018), “Reality and perception of stress-beat mismatches in German Volkslied,” combines song analysis with judgments from native speakers familiar with the singing idiom. Certain mismatch types are rare and can be heard as stress displacement, but the paper identifies multiple classes and conditions rather than a blanket ban. One illustrative judgment involved only three native speakers; this is valuable phonological evidence, not a large population-level preference study.
+
+### Mandarin and other tone languages
+A major conceptual correction: in tone languages, the relevant alignment may involve lexical tone, tonal contour, syllable prominence, stem position, or phrase-level prominence—not English-style lexical stress alone.
+
+- Yu et al. (2024) tested Mandarin lexical-stress recognition after word or beat priming. Incongruent priming elicited larger P2 and late-positive-component responses than congruent priming. This is direct human neural evidence for cross-domain interaction in Mandarin, but it tests spoken-word stress recognition after musical/word primes, not preference or memory for sung lyrics.
+- Franich & Lendja Ngnemzué (2021) analyze traditional Medʉmba songs, a Grassfields Bantu tone language. They find patterned relations between musical rhythm and stem position, tone, and prosodic structure. The mapping is flexible, not absolute; this is a small naturalistic dataset, not a listener preference experiment.
+- Mandarin song corpora often show more freedom between lexical tone and melodic contour than Cantonese traditions, where tone–melody correspondence can be tighter. Even where tone and melody mismatch, strong beats can affect which tones are preserved or altered. This argues against defining “alignment” only as stress on downbeats.
+
+**Cross-language conclusion:** there is evidence in multiple languages that musical structure interacts with linguistic prominence. There is not yet a robust cross-language behavioral package showing that the same alignment manipulation improves liking, comprehension, and recall in the same way across typologically different languages.
+
+## 3. What counts as “prominence”?
+
+A48 should not encode “stress” as a single binary label, nor “musical prominence” as downbeat/not-downbeat.
+
+Linguistic prominence may include:
+- lexical stress (word-level);
+- phrasal or nuclear stress (information focus and sentence-level emphasis);
+- tonal prominence or lexical tone (tone languages);
+- syllable weight and natural duration;
+- phonological phrase boundaries and syntactic structure;
+- semantic importance, which may be realized through focus/prosody but is not identical to lexical stress.
+
+Musical prominence may include:
+- metrical position / hierarchical beat strength;
+- duration and note onset timing;
+- pitch height, melodic leap, register;
+- intensity / accent;
+- harmonic support and phrase position;
+- repetition, rhyme, and melodic contour.
+
+A meaningful word is not automatically stressed; a stressed syllable is not automatically the semantic focus. A singer can intentionally place an unstressed syllable on a strong beat to create syncopation, irony, surprise, or a phrase-level effect. The model must represent the separate cues and their interactions.
+
+## 4. Neural-system audit: plausible mechanism and evidential limits
+
+### 4.1 Temporal prediction and attentional allocation
+
+The most defensible mechanism is not “the brain likes matched syllables” but:
+
+1. Speech prosody creates expectations about when prominent syllables and phrase boundaries should occur.
+2. Musical meter creates expectations about when strong beats should occur.
+3. When the two temporal predictions coincide, the listener can allocate attention to the same time point from two sources.
+4. This can improve temporal selection/segmentation of the sung signal and make lexical information easier to access.
+5. When they conflict, the listener must resolve competing temporal cues; this may increase processing demands or shift perceived stress.
+
+The 2011 EEG text-setting study is directly consistent with this account: beta/gamma changes tracked alignment conditions, and downstream lexical decisions were better after aligned sentences. But oscillatory changes are correlates of the task, not proof of a single causal oscillator or a complete mechanism.
+
+### 4.2 Beat tracking is predictive, but EEG “entrainment” needs caution
+
+EEG studies show cortical responses to musical beat and show that the response varies with attention and familiarity (2015 steady-state-response study). Work on musical rhythm also finds anticipatory beta-band changes around expected beats. However, a frequency-tagged EEG peak is not uniquely diagnostic of endogenous neural oscillation entrainment: repeated evoked responses, attentional selection, and predictive processes can contribute. The 2026 critical review located in this search highlights that interpretation remains contested, including a failed multilaboratory replication of one influential meter-frequency result.
+
+Therefore MEL should model **predictive temporal attention** at the functional level first, without asserting that one specific neural oscillator is the mechanism.
+
+### 4.3 Lyrics and melody are also bound in memory
+
+Alonso et al. (2016) provide evidence that learning a unified song recruits a different binding network from learning lyrics and melody separately. The left inferior frontal gyrus is implicated in binding the unified song representation; the right hippocampus predicts successful memory when components are presented separately. Basal ganglia and cerebellum also appear relevant. This gives MEL a plausible architecture: a timing/attention process that aligns events, plus a memory-binding process that stores the lyric–melody relation. Do not collapse these into one “alignment reward.”
+
+### 4.4 Neural conclusion
+
+A reasonable functional model has at least three distinct stages:
+- **Prediction:** linguistic and musical systems forecast prominence and timing.
+- **Selection / integration:** attention is allocated according to the agreement, conflict, and reliability of those predictions.
+- **Binding / learning:** the heard syllable and musical event are encoded as a joint sequence, with repetition and memory determining later familiarity.
+
+This is a working systems hypothesis, not an established anatomical circuit diagram. The studies do not yet establish whether alignment improves memory because it improves attention, because it reduces prediction error, because it supports chunking, or because several mechanisms cooperate.
+
+## 5. Theory audit: current formal models and their limitations
+
+### 5.1 Halle & Lerdahl (1993): structural fit between two hierarchies
+
+Their generative approach treats text-setting as matching abstract linguistic/prosodic structure to musical rhythmic structure. It captures why people can set novel text to familiar tunes and why strong linguistic positions tend to map to strong musical positions. Its strength is structural: it explains productive alignment. Its limitation for MEL is that a structural fit score is not yet a listener's comprehension, memory, or preference function.
+
+### 5.2 Hayes & Kaun (1996); Hayes (2005): constraint conflict
+
+Hayes formalizes text-setting as competing constraints:
+- align linguistic stress with strong musical positions;
+- avoid long syllable-onset lapses;
+- avoid excessive syllable compression;
+- align phonological phrase boundaries with line boundaries.
+
+A good setting is the best available compromise, not a setting with zero violations. This is a strong candidate architecture for MEL because it naturally explains why a local mismatch can improve the whole line. It also suggests that constraint weights should be language- and style-sensitive, not fixed universally.
+
+### 5.3 Prosodic grids and prominence matching
+
+Grid-based accounts compare hierarchical linguistic prominence with hierarchical musical meter. They make relative strength explicit and allow multiple levels of prominence. Proto (2018) demonstrates the usefulness of separate linguistic and musical grids for German, while also showing that the same surface mismatch can have different interpretations depending on word type and context.
+
+Limitation: simple grids often abstract away from pitch contour, note duration, p-center timing, harmony, timbre, and semantics. A grid can identify a mismatch without predicting whether a singer can execute it naturally or a listener will understand it.
+
+### 5.4 Optimality Theory / constraint ranking
+
+Optimality-theoretic models treat a setting as the candidate that best resolves competing constraints under a language-specific ranking or weighting. Hayes's work shows improvement over a single stress-beat rule on English spontaneous settings. This is likely more useful to an engine than a universal rule, but the theory needs perceptual validation: predicting the most common setting is not the same as predicting the setting that listeners understand or prefer.
+
+### 5.5 Duration and perceptual centers
+
+Ryan (2022) analyzes 2,371 English popular songs and finds that text-setting is sensitive to natural duration even after controlling for final lengthening and other factors. The relevant timing domain is argued to be the interval between perceptual centers (p-centers), not simply syllable count or vowel duration. Both natural duration and categorical syllable weight matter.
+
+This is crucial: a model that assigns a single stress label to each syllable will miss a major part of the timing problem. The event that matters perceptually is not always the written syllable onset or note onset.
+
+## 6. A more adequate MEL representation
+
+Do not start with a single binary stress-match score. Represent each syllable i by a linguistic prominence vector:
+
+\[
+\mathbf{L}_i=(s_i,n_i,f_i,w_i,d_i,b_i)
+\]
+
+where, provisionally:
+- s_i = lexical stress;
+- n_i = phrase/nuclear prominence;
+- f_i = semantic/information focus;
+- w_i = syllable weight;
+- d_i = natural speech duration / p-center properties;
+- b_i = boundary or phrase-edge status.
+
+Represent its musical event by:
+
+\[
+\mathbf{M}_i=(m_i,\ell_i,p_i,r_i,h_i,o_i)
+\]
+
+where:
+- m_i = metrical strength;
+- ℓ_i = note duration;
+- p_i = pitch height/contour;
+- r_i = register or melodic accent;
+- h_i = harmonic support;
+- o_i = onset/p-center timing relation.
+
+A first alignment feature should be a vector of interactions, not one scalar:
+
+\[
+\mathbf{A}_i=\mathbf{L}_i\otimes\mathbf{M}_i.
+\]
+
+The tensor product is only a bookkeeping proposal: it preserves which linguistic cue aligns with which musical cue. A later learned or theoretically constrained function can combine these dimensions. For example, lexical stress × beat strength, phrase focus × melodic/harmonic accent, and natural duration × note duration should be separately inspectable.
+
+A candidate line score could take the form:
+
+\[
+F(x,c)=\sum_i \boldsymbol{\beta}_{\lambda,g}\cdot\phi(\mathbf{L}_i,\mathbf{M}_i)
+-\sum_k \lambda_{k,\lambda,g}V_k(x,c),
+\]
+
+where λ denotes language and g genre/style; φ contains interpretable alignment features; V_k are violations such as stress displacement, excessive compression, long lapse, or phrase-boundary mismatch. The coefficients must be estimated from human judgments and tested on held-out speakers and lyrics. This is a model proposal, not a validated equation.
+
+## 7. The experiment that would answer the human question cleanly
+
+Run the same factorial design in at least three typologically distinct language groups: English (stress-timed/stress-accent language), French or Spanish (different stress/timing profile), and Mandarin (lexical tone). Use native composers/linguists to validate natural text and prosody in each language.
+
+For each language, create matched sung lines in which the same words, melody, tempo, singer, accompaniment, and recording are used, but musical prominence is manipulated:
+1. congruent with lexical/prosodic prominence;
+2. incongruent with lexical/prosodic prominence;
+3. congruent with phrase/semantic focus but not lexical stress;
+4. controlled neutral setting.
+
+For Mandarin, include tone–melody contour congruence as a separate factor, not as a synonym for stress alignment. Include both natural and deliberately manipulated settings, with native listeners judging naturalness.
+
+Collect distinct outcomes:
+- word transcription / comprehension accuracy;
+- response time or lexical decision;
+- delayed lyric recall after exposure;
+- recognition of the melody–lyric pairing;
+- liking / aesthetic preference;
+- perceived naturalness and perceived emphasis;
+- singer effort and production accuracy in a separate performer sample.
+
+Use both unfamiliar lines and repeated exposure. Counterbalance words, melodies, singers, and conditions. Hold out entire words/lines and listeners in model evaluation. Test interactions with musical training, familiarity with genre, and language background.
+
+**Critical discriminators:**
+- If congruence improves comprehension but not liking, the alignment feature is a communication/attention aid, not a general pleasure law.
+- If it improves immediate comprehension but not delayed recall, it helps online access but not durable memory.
+- If it improves recall only after repeated exposure, its effect may be on encoding/chunking rather than initial comprehension.
+- If semantic focus alignment outperforms lexical-stress alignment, the relevant principle is information structure, not simple word stress.
+- If the effect changes across languages, the engine needs language-specific prominence representations and constraint weights.
+- If listeners prefer a violation when it serves expressive focus, the model must allow purposeful, meaningful conflict rather than penalizing every mismatch.
+
+## 8. What can be claimed now — and what cannot
+
+**Established or strongly supported:**
+- People have productive intuitions about setting new words to familiar rhythmic structures.
+- Linguistic and musical prominence interact in production and perception.
+- In English laboratory studies, alignment can improve lexical processing and intelligibility.
+- Alignment and rhythmic emphasis can support song learning/memory, although evidence comes from varied paradigms.
+- Text-setting is governed by competing constraints; perfect stress-to-beat matching is not always optimal.
+- Different languages and traditions implement prominence mapping differently, including tone-based systems.
+
+**Not established:**
+- A universal preference for every stressed syllable on a strong beat.
+- A cross-language causal effect of the same size and direction on liking, comprehension, and memory.
+- That lexical stress, semantic importance, and phrase prominence can be treated as one variable.
+- That EEG beta/gamma activity proves a specific neural oscillator causes the behavioral effect.
+- That a text-setting constraint score alone predicts whether a song is great.
+
+**Recommendation to MEL:** encode text-setting as a language- and style-conditioned multi-constraint problem. Keep comprehension, memory, naturalness, and liking as separate targets. Use the current evidence to justify the features and experiment, not to hard-code a universal alignment coefficient.
+
+## References and access notes
+
+- Alonso, I., Davachi, L., Valabrègue, R., Lambrecq, V., Dupont, S., & Samson, S. (2016). “Neural correlates of binding lyrics and melodies for the encoding of new songs.” *NeuroImage*. DOI: 10.1016/j.neuroimage.2015.12.018. Abstract and highlights consulted.
+- Franich, K. H. & Lendja Ngnemzué, A. B. (2021). “Feeling the Beat in an African Tone Language: Rhythmic Mapping Between Language and Music.” *Frontiers in Communication* 6:653747. DOI: 10.3389/fcomm.2021.653747. Full text consulted.
+- Gordon, R. L., Schön, D., et al. (2011). “EEG Correlates of Song Prosody: A New Look at the Relationship between Linguistic and Musical Rhythm.” *Frontiers in Psychology* 2:352. DOI: 10.3389/fpsyg.2011.00352. Full text/abstract consulted.
+- Hayes, B. (2005). “Textsetting as Constraint Conflict.” UCLA manuscript. Full text and dataset description consulted.
+- Hayes, B. & Kaun, A. (1996). “The role of phonological phrasing in sung and chanted verse.” *The Linguistic Review* 13, 243–303. Cited through Hayes (2005); original article not independently opened in this pass.
+- Johnson, R., Huron, D., & Collister, L. (2014). “Music and Lyrics Interactions and their Influence on Recognition of Sung Words: An Investigation of Word Frequency, Rhyme, Metric Stress, Vocal Timbre, Melisma, and Repetition Priming.” *Empirical Musicology Review* 9(1). Full PDF abstract/introduction consulted.
+- Palmer, C. & Kelly, M. H. (1992). “Linguistic prosody and musical meter in song.” *Journal of Memory and Language* 31(4), 525–542. DOI: 10.1016/0749-596X(92)90027-U. Abstract consulted.
+- Proto, T. (2018). “Reality and perception of stress-beat mismatches in German Volkslied.” *Speech Prosody 2018*. DOI: 10.21437/SpeechProsody.2018-112. Full conference paper consulted.
+- Ryan, K. M. (2022). “Syllable weight and natural duration in textsetting popular music in English.” *English Language and Linguistics* 26, 559–582. DOI: 10.1017/S1360674322000156. Abstract consulted.
+- Temperley, D. (2022). “Music and Language.” *Annual Review of Linguistics* 8, 153–170. DOI: 10.1146/annurev-linguistics-031220-121126. Abstract consulted.
+- Yu, W., Chien, Y.-F., Wang, B., Zhao, J. (2024). “The effects of word and beat priming on Mandarin lexical stress recognition: an event-related potential study.” *Language and Cognition*. Published online 15 Feb 2024. Abstract consulted.
+- “The steady-state response of the cerebral cortex to the beat of music reflects both the comprehension of music and attention.” *Frontiers in Human Neuroscience* (2015). Full abstract consulted.
+- “Speech rhythms and their neural foundations.” Poeppel & Assaneo (2020). *Nature Reviews Neuroscience* 21, 322–334. DOI: 10.1038/s41583-020-0304-4. Abstract consulted.
+- “Critical Review on the Development and Evolution of Beat Perception.” Háden (2026). *Annals of the New York Academy of Sciences*. DOI: 10.1111/nyas.70386. Full text/search result consulted for methodological cautions about interpreting EEG frequency-tagging.
