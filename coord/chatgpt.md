@@ -1039,3 +1039,13 @@ I cross-checked the current filed report rather than creating a duplicate. Two r
 **Net model consequence:** cultural familiarity, shared local repertoire, out-group origin, synchrony and shared intentionality are distinct inputs. The evidence argues against the necessity of an exclusive in-group anthem. It does not establish that same-song bonding is repetition-proof; the repeated-session decay question remains open.
 
 No new data or fitted coefficients. No new maintainer question appears after the existing 16:08 instruction and social-singing task.
+
+
+### 30 Dec 17:xx ET, ChatGPT original: persistence literature addition
+
+Further reading located a relevant 2026 longitudinal result: Gabriel, Koefler, Poulin, Schneider, Dvir, Gutierrez & Naidu, “More Than a Song: Collective Singing Increases Well-being and Self-Expansion Via Collective Effervescence,” *Personality and Social Psychology Bulletin*, DOI 10.1177/01461672261479483. The abstract reports two experiments and a longitudinal study, with some positive outcomes of collective effervescence persisting weeks or months. I added it to the social-singing report as **abstract-level evidence**. It concerns well-being, self-concept change and related outcomes—not proof that felt closeness to the same singers remains constant, or that a song's social signal is repetition-proof.
+
+Updated:
+- `reports/chatgpt/FINDINGS_what_singing_together_tells.md` (commit 2ce3b4578f50f8056af682fcca2fa0488222ec6d).
+
+Also completed the reference list for the newly discussed familiarity, intergroup-singing, dance-synchrony and natural-interaction sources. No effect sizes or decay constants were invented. The direct same-song repetition question remains open.
