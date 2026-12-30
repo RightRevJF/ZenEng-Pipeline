@@ -1,0 +1,65 @@
+twins of dear 7: 101
+
+== 1. Section 2: unsureness tied per place, surprise sum tied (own brute force)
+theta 0.5: distinct u per place [1, 1, 1, 1, 1, 1]; u = [2.357444, 2.161173, 1.896956, 1.528886, 0.97866, -0.0] (closed form matches: True); distinct surprise sums 1 (9.8400 = theta*7+log2 Z); distinct W 101; best (5, 3, 0, 1, 2, 4) worst (0, 3, 5, 4, 2, 1); spread 2.111; least gap 0.00134; median gap 0.0122
+theta 1: distinct u per place [1, 1, 1, 1, 1, 1]; u = [1.882042, 1.792906, 1.640224, 1.378783, 0.918296, -0.0] (closed form matches: True); distinct surprise sums 1 (11.2307 = theta*7+log2 Z); distinct W 101; best (5, 3, 0, 1, 2, 4) worst (0, 3, 5, 4, 2, 1); spread 2.607; least gap 0.00244; median gap 0.0196
+theta 2: distinct u per place [1, 1, 1, 1, 1, 1]; u = [1.078421, 1.070519, 1.044685, 0.963746, 0.721928, -0.0] (closed form matches: True); distinct surprise sums 1 (15.9519 = theta*7+log2 Z); distinct W 101; best (5, 3, 0, 1, 2, 4) worst (0, 3, 5, 4, 2, 1); spread 1.358; least gap 0.00426; median gap 0.0158
+
+== 2. Best and worst for EVERY theta > 0 (proof by the Lehmer code, then a grid)
+W = -sum_k u_k (theta c_k + log2 Z_k); the second part is tied, so twins order by sum_k u_k c_k,
+with c the climbs committed at each place and u_k falling with k. Least sum = climbs as late as they fit.
+u strictly falling at all 110 grid thetas: True | (best, worst) pairs found: {((5, 3, 0, 1, 2, 4), (0, 3, 5, 4, 2, 1))}
+theta = -1 (a singer who likes to climb): best (0, 3, 5, 4, 2, 1) worst (5, 3, 0, 1, 2, 4)
+
+== 3. How finely W parts the 101 (theta = 1), and the limit theta -> 0
+  tell W apart only to 0.01 bit^2: 79 classes (chained, least count)
+  tell W apart only to 0.05 bit^2: 35 classes (chained, least count)
+  tell W apart only to 0.1 bit^2: 22 classes (chained, least count)
+  tell W apart only to 0.25 bit^2: 10 classes (chained, least count)
+  tell W apart only to 0.5 bit^2: 6 classes (chained, least count)
+  tell W apart only to 1.0 bit^2: 3 classes (chained, least count)
+  at theta -> 0, sum u_k c_k with u_k = log2(6-k): distinct values 76 of 101; largest tie 2
+  theta 0.05: least gap between twins' W 5.40e-05, spread 0.253
+  theta 0.1: least gap between twins' W 4.30e-04, spread 0.504
+  theta 0.2: least gap between twins' W 1.96e-04, spread 0.985
+
+== 4. W among twins is 'where the climbs fall': rivals that need no unsureness
+  Spearman W vs mean place of the climbs: 0.9312
+  Spearman W vs climbs weighted 6,5,4,3,2,1: 0.9312
+  Spearman W vs height of the last note: 0.8593 | Pearson: 0.827
+  pairs of twins: 5050; W and 'climbs late' agree on 4301, lateness tied on 374, disagree on 375
+
+== 5. Terms the page leaves out that are NOT tied among twins
+  spread of sum s^2 among twins: 19.7 | spread of W: 2.607
+  Spearman W vs -sum s^2 (surprise squared, note by note): 0.7582
+  Spearman W vs -sum (s+u)^2 (an upward-bending strain): 0.819
+  best twin by -sum s^2: (4, 3, 1, 0, 2, 5) | W's best: (5, 3, 0, 1, 2, 4)
+  sum s (tied): 11.2307 ; mean s x mean u, per line: [np.float64(2.374744118)] <- one value for all 101
+  identity: sum u s = n*mean(u)*mean(s) + n*cov_within(u,s); e.g. (0, 3, 5, 4, 2, 1) 19.6839 = 14.2485 + 5.4355
+
+== 6. The page's small figures
+   (8, 1, 3, 5) rising pairs 3 climbs per place [0, 2, 1, 0]
+   (1, 8, 5, 3) rising pairs 3 climbs per place [3, 0, 0, 0]
+   (4, 5, 0, 1, 2, 3) dear 7 W(theta=1) -17.166
+   (4, 2, 1, 0, 5, 3) dear 7 W(theta=1) -18.194
+  section 10.4: liking stops falling with surprise at u = -0.32/0.12 = -2.667 widths; share of times surer than that = 0.0038
+
+== 7. Can a curvature the model leaves out make a crossing? (made-up hearers, made-up design)
+True liking = -a*s^2 - b*u^2 + g*s*u, s and u standard normal with correlation rho;
+fitted with s, u and s*u only (no squares). Fitted crossing = g + bias:
+  a=0.09 b=0.06 true crossing +0.00, rho=0.0: fitted crossing +0.000 (theory -2*(a+b)*rho/(1+rho^2) + g = +0.000)
+  a=0.09 b=0.06 true crossing +0.00, rho=0.02: fitted crossing -0.006 (theory -2*(a+b)*rho/(1+rho^2) + g = -0.006)
+  a=0.09 b=0.06 true crossing +0.00, rho=0.44: fitted crossing -0.111 (theory -2*(a+b)*rho/(1+rho^2) + g = -0.111)
+  a=0.09 b=0.06 true crossing +0.00, rho=0.7: fitted crossing -0.141 (theory -2*(a+b)*rho/(1+rho^2) + g = -0.141)
+  a=0.18 b=0.25 true crossing +0.00, rho=0.0: fitted crossing -0.000 (theory -2*(a+b)*rho/(1+rho^2) + g = +0.000)
+  a=0.18 b=0.25 true crossing +0.00, rho=0.02: fitted crossing -0.018 (theory -2*(a+b)*rho/(1+rho^2) + g = -0.017)
+  a=0.18 b=0.25 true crossing +0.00, rho=0.44: fitted crossing -0.318 (theory -2*(a+b)*rho/(1+rho^2) + g = -0.317)
+  a=0.18 b=0.25 true crossing +0.00, rho=0.7: fitted crossing -0.404 (theory -2*(a+b)*rho/(1+rho^2) + g = -0.404)
+  a=0.09 b=0.06 true crossing +0.10, rho=0.0: fitted crossing +0.100 (theory -2*(a+b)*rho/(1+rho^2) + g = +0.100)
+  a=0.09 b=0.06 true crossing +0.10, rho=0.02: fitted crossing +0.094 (theory -2*(a+b)*rho/(1+rho^2) + g = +0.094)
+  a=0.09 b=0.06 true crossing +0.10, rho=0.44: fitted crossing -0.011 (theory -2*(a+b)*rho/(1+rho^2) + g = -0.011)
+  a=0.09 b=0.06 true crossing +0.10, rho=0.7: fitted crossing -0.041 (theory -2*(a+b)*rho/(1+rho^2) + g = -0.041)
+
+== 8. A pair of twins on which W and 'climbs late' disagree most (same first and last note if any)
+  W prefers (2, 3, 4, 5, 0, 1) (W -18.478, climbs per place [3, 2, 1, 0, 1, 0])
+  lateness prefers (2, 5, 0, 3, 4, 1) (W -18.633, climbs per place [3, 0, 3, 1, 0, 0]); same first and last note: True

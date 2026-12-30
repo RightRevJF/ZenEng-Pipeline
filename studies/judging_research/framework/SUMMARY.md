@@ -357,3 +357,14 @@ Running table: `studies/bench/TABLE.md`.
   - **Key 1:** less serious than feared. A constant bias cannot part orders, and pitch-to-space compatibility points away from "1".
 - **Drive inbox:** empty.
 - **Standing of measures:** unchanged. J4 waits for T1; J5 waits on the maintainer's word.
+
+**The pass of 30 Dec 10:17: no test; the maintainer's ask of 30 Dec 09:03 ("hostile reading of W"), with deep reading's 09:52 ask (`framework/hostile_read/`).**
+- **The hostile reading of W (deep reading's CANDIDATE_FACT_surprise_where_he_is_sure, deep-reading at 6116a00a; `HOSTILE_W.md`; arithmetic in `checks_W.py`, output beside it).** Every figure I could rerun came out: unsureness tied by place and the surprise sum tied among the 101 (θ = ½, 1, 2); 101 distinct W; best 5 3 0 1 2 4, worst 0 3 5 4 2 1; spread 2.61; section 4's table; 6.5's pair (−17.17, −18.19; r = 0.83); 10.4's 2.67 widths. Findings:
+  - **Proved:** twins order by Σ u_k·c_k (c, the climbs committed at each place). So the best and worst are the same for every θ > 0, and they swap for θ < 0.
+  - **Main:** among twins W is "put the climbs late" (Spearman 0.93 with the mean place of the climbs; the same extremes for any falling weights). It is not one of the killed ways. It is end weight / A46 at the size of one line. Pair that parts W from lateness: 2 3 4 5 0 1 against 2 5 0 3 4 1.
+  - **The tune-level studies in section 12 cannot bear on twins, whatever their sign.** W is minus the within-line covariance of u and s, and the between-tune term ū·s̄ is tied. Only Cheung's chords bear on W (about 40 people).
+  - **Deep reading's "balance or machine?":** a left-out square makes a crossing of W's sign from nothing, −2(a + b)ρ/(1 + ρ²). With Gold's squares at ρ = 0.44 that is −0.11; at 2025's ρ = 0.02 it is about 0. This does not touch Gold's regression, which had squares. It touches a chord model without squares, if s and u correlate there (not known).
+  - **Smaller:** at 0.1 bit² resolution the 101 are 22 classes. A note-by-note squared surprise is untied among twins (spread 19.7 against 2.6; best 4 3 1 0 2 5), so "the small term decides" holds only for the exact model.
+  - **Candidate fact for the wall (owed by noon):** none meets the bar.
+- **Drive inbox:** empty.
+- **Standing of measures:** unchanged. J4 waits for T1; J5 waits on the maintainer's word.
