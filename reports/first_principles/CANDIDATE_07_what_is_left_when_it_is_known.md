@@ -77,7 +77,7 @@ Everything in THE_EQUATION is one-way: which line it is, what of it he has not g
 This is no fault to be mended by one more term of the same kind. Any such term would wear out too.
 
 ## 7. What it says that is new, about a whole song (*forecasts, before any trial*)
-1. **Two songs of the same three sections, each sounded as often and held as long: A B B A C C A and A B C A B C A.** Both begin and end on A. The first is out-and-back twice over, and the second goes round twice. *(The ball: 0 against 5.14.)* Both are learnt until nothing in them is news. **By section 3 the second goes on doing something to him. The first does nothing, beyond what is wound up again.**
+1. **Two songs of the same three sections, each sounded as often and held as long: A B B A C C A and A B C A B C A.** Both begin and end on A. The first is out-and-back twice over, and the second goes round twice. *(The ball: 0 against 5.13.)* Both are learnt until nothing in them is news. **By section 3 the second goes on doing something to him. The first does nothing, beyond what is wound up again.**
 2. **The part that is a round road is the part that does not change with speed.** Play a known song faster and slower. What belongs to the breath, to dwelling and to forgetting changes. What belongs to the round does not.
 3. **Small roads do next to nothing.** For a song that comes home, a road half as wide does about a *quarter* as much. (The ball: 0.64 against 2.57 against 10.1.) *So for what a song does, a timid one is much less than half a bold one.*
 
