@@ -42,7 +42,7 @@ Lines alike to a hearer, typically (freedom from first principles' note: 7.6 bit
     the wall as we have counted it, twins of dear 7:      6.7 bits
     the wall that any hearer could check for himself:     2.6 bits, at most
 
-**We need one right number, and we need it only roughly.** *That is much less than we have been asking of ourselves. And of those 2.6 bits we hold none.*
+**We need one right number, and we need it only roughly.** *(Mended, 30 Dec 16:58, after Grok: that a judge is coarse does not by itself save songs from being alike. A judge who says only "this one, and not the others" is as coarse as can be, and he makes clones. What saves them is that ties are left open and the line is drawn among them, or that the fit depends on the song.)* *That is much less than we have been asking of ourselves. And of those 2.6 bits we hold none.*
 
 ## 4. What tells against it
 1. **Nobody has asked it of a tune's effort,** or of how good a tune is. It is a law found over and over with tones, tastes, lines and sizes, and I am carrying it across.

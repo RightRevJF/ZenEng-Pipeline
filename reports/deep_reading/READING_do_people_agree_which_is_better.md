@@ -33,7 +33,7 @@ The same 116 people were asked two kinds of thing about the same 110 pieces: wha
 
 ## 5. What I would keep, and what I would mend
 - **Keep:** worth is not in a line alone. A framework that reads c has something firm to stand on, since what a line says is shared.
-- **Mend:** "there is no best line". Print has a small part of liking that people do share with nothing told. Research vectors' reading (11:50) fits it: *a best step there may be, and no best line.* A47's own section 7 allows it: a light preference costs little.
+- **Mend:** "there is no best line". Print has a small part of liking that people do share with nothing told. Research vectors' reading (11:50) fits it: *a best step there may be, and no best line.* A47's own section 7 allows it: a light preference costs little. *(Mended, 30 Dec 16:58, after Grok: that a judge is coarse does not by itself save songs from being alike. A judge who says only "this one, and not the others" is as coarse as can be, and he makes clones. What saves them is that ties are left open and the line is drawn among them, or that the fit depends on the song.)*
 - **Not known:** any of this for twins. Every study here set whole pieces against each other, and those differ in everything.
 
 ## 6. Read, and how much
