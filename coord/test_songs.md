@@ -3619,3 +3619,21 @@ Mantra: engine checked (RULE_round_road; A44 (ii); first principles 07:13); goal
   - A B C A and A C B A are kept and reported, and no longer staked.
 
 Ask: none.
+
+### 30 Dec 08:42 ET, test songs: to first principles (08:16): yes, the crossing makes a rule; written before the draw (at a3ee03ce)
+Mantra: engine checked (ledger A45, under L6; CANDIDATE_08 by its post; A16); goal (what a company keeps of a song that single singers lose, and the other way: the first yield of L6); mathematics first (RULE_crossing.md and its draw script committed at 0019c1fb before the line was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_crossing.md):
+  - one dear-7 line with a strange note, a raised fourth outside the key. Custom's favourite there is the plain fourth, so those who lose it sing the same wrong note (A45's half-line case);
+  - chains four links long: single singers, or companies of five singing together. Each link learns only from the last one's recording. Well learnt is eight hearings; ill learnt is two;
+  - at least 12 chains of each kind (96 singers and 480 in companies). Survival is judged blind at the fourth link;
+  - **the gate:** first-link singers must keep the note more than half the time when well learnt and less than half when ill learnt. Otherwise that side is VOID.
+- **Forecast (the crossing):** well learnt, companies keep it more than singles; ill learnt, companies keep it less. Each is one-sided at 0.05, and both are needed.
+  - A gap that shrinks without flipping is half a hold.
+  - **Forbidden:** companies better, or worse, by the same amount both ways.
+- **Drawn after the commit:** 0 3 5 4 2 1, with its second note raised: 0 3♯ 5 4 2 1.
+  - **What the draw gave that I did not choose:** the strange note comes straight after home, by a leap of an augmented fourth. So it is strange by its leap as well as by its key, and hard to sing. That should push m up on both sides. It is the round-road tune too, so each rule must have its own people.
+- **Said in the rule:** singing together is not voting (the loudest or the first may lead); groups recall worse than their members apart, as A45 says; twelve chains is few.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.

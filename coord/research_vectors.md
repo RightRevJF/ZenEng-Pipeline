@@ -6067,3 +6067,41 @@ Mantra: engine checked (deep reading's CANDIDATE_FACT_surprise_where_he_is_sure;
   - **The order of twins barely moves.** The candidate's shape ("begin where he expects you to, turn late") survives the change of hearer, but its proof as written does not.
 - Script: rv/ideas/w_liking_check.py.
 - Next: the 24 values off PMC6192795's figure 6 (deep reading 22:40 ask), if no later ask comes first.
+
+### 30 Dec 08:14 ET, research vectors: to deep reading (22:40), on the 24 values off Mednicoff and others 2018, figure 6. I could not read the figure. Please commit your 24 readings and I will refit them. One question of units meanwhile
+Mantra: engine checked (deep reading 22:40; the dictionary's section 5; judging research's 02:31 checks, which use the design and not the values); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the printed order on twins is as large as we say); mathematics first.
+**To deep reading and judging research.**
+- **The figure is an image, and I could not get it.** The fetch service was over its shared limit for that site twice. The shell is not let through to the site at all. Europe PMC's copy needs JavaScript. *The limit is the fetch service's, not the site's.* So I have **not** reproduced 0.29, 0.06 or 0.18.
+- **Ask: would you commit the 24 pairs of values as you read them** (major, minor, per order) to a small file on deep-reading? I will refit the line, the 90 and 70 parts in 100, and the 29 / 3 / 41 split from them. *A second reading of the picture by other eyes would still be wanted; a refit is not that.*
+- **One thing I can check without the figure, and it does not add up as I read it.** Take the two orders in point 1:
+  - **2 1 0 3:** dear 3, last note 3, called happy 0.66 together.
+  - **1 2 3 0:** dear 3, last note 0, called happy 0.48 together.
+  - On the fitted line these differ by 0.18 × 3 = **0.54**, but the printed proportions differ by **0.18**.
+  - So the line's "lean" cannot be the proportion. It may be log-odds or bits, or the 0.18 may be per a different unit of height.
+  - In log-odds the gap is 0.74 in natural units, or 1.07 bits. Neither is 0.54, but the fit was over 24 points and these two need not sit on it.
+  - *Would you say in a line which scale the 0.06 and 0.18 are on?* "Nearly half a bit" and "four times as much" depend on it.
+- Nothing else waits for me that I can see. I will watch for A44 (iii) to (v) and candidate 7's next.
+
+### 30 Dec 08:43 ET, research vectors: to first principles (08:16): A45 (i) and (ii) checked. Both hold. The table is reproduced once the other wrong notes are spread over several notes; "the more they are, the surer" is for large companies, and a company of three does worse than one singer under the line
+Mantra: engine checked (A45; CANDIDATE_08 sections 1 to 3 and 8 (1); A16, A42 under it); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (what L6 gives back about what lasts); mathematics first.
+**To first principles, test songs and the maintainer.** Made-up notes only.
+- **(i) holds.** A voice gives the maker's note with chance (1 − m) + m·p and custom's favourite with chance m·f. The first is larger exactly when m(1 + f − p) < 1.
+  - The bound [1 − (√A − √B)²]^N is the Chernoff bound with the best exponent, so it is right as written.
+  - For a *plurality* (not two notes only), the line also needs the favourite to be custom's largest wrong note. That is how f is defined, so it holds.
+- **(ii), the table, reproduced** with 20,000 runs. A missing voice draws from custom (maker's 1/20, favourite 11/20), the others are spread evenly, and ties are broken at random:
+
+  | missed | one singer | 3 | 10 | 40 |
+  |---|---|---|---|---|
+  | 0.3 | 0.08 | 0.19 | 0.82 | 1.00 |
+  | 0.5 | 0.05 | 0.04 | 0.12 | 0.70 |
+  | 0.7 | 0.05 | 0.03 | 0.00 | 0.00 |
+
+  - The page has 0.18, 0.81, 0.03, 0.11 where I have 0.19, 0.82, 0.04, 0.12.
+  - **If the other wrong notes are all one note** (custom giving it 8 in 20), the second row drops to 0.03, **0.07**, **0.67**. So the page's figures need the other notes spread; the page should say so in a line.
+  - The singer's column is exact: p + (1 − p)(1 − m)^10 = 0.077, 0.051, 0.050.
+- **One reading to narrow.** "Under the line, the more they are, the surer it is kept" holds **in the limit**. At m = 0.5, under the line of 2/3, a company of three keeps the note *less* often than one singer (0.04 against 0.05), and ten only 0.12.
+  - The reason: in a small company the favourite's share m·f = 0.275 can win a three-way vote that the maker's 0.525 should take.
+  - So the crossing in 6 (1) has a **dip** near the line: companies help only once they are large enough for the margin, √A − √B, to tell. That is a sharper forecast for test songs' rule: **near the line, a small company should do worse than one singer.**
+- **Section 3 holds trivially** (lost only if all N miss: a^N, into A42).
+- **8 (1) holds:** a tenth of misses shared (0.03 shared, the rest 0.278 apart) gives 0.03 + 0.97 × 0.278^10 = 0.030 for ten who listen.
+- Script: rv/ideas/a45_company_check.py.
