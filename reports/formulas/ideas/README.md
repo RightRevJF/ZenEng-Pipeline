@@ -189,3 +189,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_rival_end_2.py` (29 Dec): E on test songs' second rival-end pair (phrases): at the return 7.39 against 3.86 (forecast held); at the last line 0.40 against 4.00 (forecast failed: E is not an end on lines that are all new).
 
 `one_state_search_and_sameness.py` (29 Dec): ledger A41 (iv) and my best-of-n law (IDENTITY.md) are one law on two scales: a search of T drafts spends log2 T bits of the maker's freedom and buys about r^2 of them in worth (more than r^2 in the mean at middling r); the rest is the judge's taste, paid for in sameness. Forecast first; two of my bands failed.
+
+`one_state_kept_not_summed.py` (29 Dec): first principles' figures in A43 (vii) reproduced; the identity that a line's last note carries, as its own share of the effort, exactly its height; and my candidate fact for the wall: what is kept of a line is not its sum (peak and end), so effort kept parts twins where effort summed cannot.

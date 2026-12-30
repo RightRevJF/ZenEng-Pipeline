@@ -24,6 +24,13 @@ FORECAST OF MINE, written before the count: (K1) the identity holds on every ord
 lines of six notes with 7 dear pairs, the end alone parts between 80 and 86 in 100 of the pairs, and the peak of c
 with the end together between 88 and 95.
 No song is opened.  Made-up lines only.
+
+THE RESULT (run once, 29 Dec 22:10 ET, after the forecast was committed at ec6d12851).
+  First principles' figures are reproduced: (place x height) against E: 0.962, 0.960, 0.961, 0.962 for 4 to 7 notes;
+  between twins, the climb: 2.8, 3.4, 3.5, 3.5 in 100; the ending: 41.4, 51.5, 58.5, 63.7 in 100.
+  K1 HELD: the identity on every order of 4 to 7 notes.
+  K2 HELD: of the 101 lines of dear 7, the end parts 83.0 in 100 of the pairs (6 classes); the peak of c alone 66.5
+  (4 classes); peak and end together 89.9 (13 classes).
 """
 import itertools
 
