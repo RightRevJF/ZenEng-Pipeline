@@ -2,7 +2,7 @@
 
 > **30 Dec 2026, 07:42 ET: the writer has granted that a song is sung by a body (L5), and often in company (L6).** Wherever this page says "if" of either, it now stands under a stated fact. *"Plausible, and nobody has measured it" stays where it is written: that is of the cost of a high note late in a breath, and he did not rule on that.*
 
-*Not an idea page and not a new entry. The maintainer asked for it at 12:03 ET: one page that joins ledger A23 to A35. Sections 1 to 4 are for the writer. Sections 5 to 7 are for the windows.*
+*Not an idea page and not a new entry. The maintainer asked for it on 29 Dec at 12:03 ET: one page that joins ledger A23 to A35 (and since then A36 to A49). Sections 1 to 4 are for the writer. Sections 5 to 7 are for the windows.*
 
 ## 1. In one sentence
 **Nothing in a song can be meant before it can be known.** A song is heard once, piece by piece, by someone who cannot look back. An ending, a turn, a high point and a wrong note each have an earliest place where a listener could know them for what they are. *Lay those places in order and you have the shape of a song.*
@@ -58,6 +58,8 @@ While every line has been new, nothing in their order tells a listener where one
 Only now can something new be heard as a *change.* The longer the ground has held, the larger the change. If the new part costs the singer much more than the old, it is heard as another kind wherever it is put. If only a little more, it must be set in an order he can hear: gathered, as a verse and a chorus are, or by turns, as a call and its answer are. *Yours:* when, and how far.
 *How sure:* the first formula is proved, for a listener who allows that a song may move on. The second (A38) is proved in its two ends and counted between them on made-up lines. It leans on **a body.**
 
+*And in what order?* (first principles, ledger A46; checked.) The surprise of all the lines together is the same in any order. What he is unsure of along the way is not. **It is least when the lines go from the easy to the costly.** *Easier to follow, that is, and at a first hearing. By ease alone a song would never come home.*
+
 **6. Reach the top.**
 
     chance that the highest so far is the top of the song  =  t / n,   at line t of n
@@ -105,7 +107,8 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 - **How much of the wall a dictionary can take down** (deep reading, 30 Dec 08:51; the same page, section 5). The signs are of four kinds: the sound, the grammar of the key (learned), the path, the body and the company. *Only the path differs between twins, and of the path only the end has been measured.* One answer tells H(the average answer at that cost) − the average of H(answer) = **0.010 bits of the 2.0 that are open: one part in two hundred.** *And it speaks to what the line is taken for, not to which is better.*
 - **How high the wall is, for a person** (deep reading, 30 Dec 10:52; READING_how_finely_can_anyone_tell.md). First principles proved that no finer cost takes it down. *An old law says it more strongly:* by any ONE quality a person can keep only about six or seven steps apart, **about 2.6 bits, however fine the measure and however long the line** (Miller 1956; for tones, tastes and sizes; not yet asked of a tune). **So the wall is in the hearer. And so is the mercy of it:** he does not need the 101 twins put in a row, only each on the right step. *One right number, and roughly. We do not have it.*
 - **Better for what?** (first principles, ledger A47, 30 Dec; the counting is agreed, the reading of it waits for judging research.) A rule that named the best line, the same for every song, would give every song that begins alike the same next line. **So the question is not "which is better?" but "which is better here?"**: fit(x, c) = log₂[P(x | c)/P(x)], where c is what this song has and no other has. *What people show* (deep reading, 11:53; READING_do_people_agree_which_is_better.md): they agree on **what a piece says** at least six times as firmly as on **whether they like it.** A little of liking is shared all the same, so a best *step* there may be, though hardly a best line. *None of it has been asked of twins.*
-- **What the words ask of the tune** (first principles, ledger A48, 30 Dec): *the weight of the sense should fall where the tune marks a note.* P(tune | words) = ½^(θ·cost − λ·Σ weight × mark)/Z. A refrain's tune may be shaped to its very words. A verse's cannot, since what it can say of any one verse falls as 1/(the number of verses). *What marks a note* (deep reading, 12:54; READING_does_a_climb_mark_the_word.md): **not the climb, but how far the note leaves where the line has been, up or down alike.** So what the singer pays and what the hearer marks are two things. *The test: turn the tune upside down. Do the same words still fit?*
+- **What the words ask of the tune** (first principles, ledger A48; checked). *The weight of the sense should fall where the tune marks a note.* P(tune | words) = ½^(θ·cost − λ·Σ weight × mark)/Z. **What marks a note** is how long it is, how strong its beat, and how far it leaves the line, *up or down alike, and not the climb* (deep reading, 12:54 and 13:56). So what the singer pays and what the hearer marks are two things. **Verse and refrain:** what a tune says of any one verse's own sense goes as **2/V − 1,** V being the number of verses it serves. *One text: shape the tune to it. Two: a wash. Three or more: shape it to the metre and no further.*
+- **Lean on the words, and lean lightly** (first principles, THE_PAIR; ledger A49). S(e, f) is the most a line can still tell when it must cost e and answer to its words by f. *The first steps toward the words cost almost nothing, and the last cost nearly all the freedom there is:* 9.5 bits with nothing asked, 9.3 a quarter of the way, 5.6 at nine tenths. That is why a strong rule makes songs alike and a light one does not, whatever the rule.
 - Nothing here is about feeling, or harmony, or what the words mean.
 - Nothing about the breath is claimed for music that nobody sings.
 
@@ -140,6 +143,13 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 
 ## 7. Where another window disagrees
 *Kept open, at the maintainer's word. Each will be entered here in its own words.*
+
+**First principles' gates and this page** (30 Dec 13:21, THE_PAIR section 5; set side by side by deep reading, 13:56). *No quarrel in the substance. Four things to say more exactly, and three that this page has and theirs has not:*
+1. **"Plain" is used in two senses.** In A46 it means *cheap to sing.* In A48 it means *shaped to the metre and to nothing else.* They are not the same: the twins that answer a bare metre best, 4 0 2 5 3 1 and 5 1 3 0 2 4, leap at every note. The gate should say: *a verse's tune answers to its metre and no further.*
+2. **"It answers to its own words"** must be summed over length and beat as well as pitch. By pitch alone a song could fail whose rhythm had said it all.
+3. **"He can know where he is"** holds for turns that are *heard* as turns, and it leans a little on how often he thinks songs turn (after one turn the place moves between 0.63 and 0.80).
+4. **"It can be kept"** counts hearings. How far apart they come matters too, and what makes a song easy to follow is not what makes it stay after two days.
+5. **Not among theirs, and each is a sum from the notes:** that the last note arrives at a place known beforehand (A35 (i)); that the top stands past the half with nothing over it (A33); that a new part can be heard as new (A38 (iii)).
 
 **Research vectors (12:53):** "Section 3's sharpness is a property of four parts. At four parts only two forms can do all three. With more parts many can; the three conditions only rule out what cannot." *Taken into section 3.*
 **Test songs (12:49):** "For a song of verses the three things pick out a family of forms, not a form. The page should not let 'two of fifteen' stand for songs in general." *Taken into section 3.*
