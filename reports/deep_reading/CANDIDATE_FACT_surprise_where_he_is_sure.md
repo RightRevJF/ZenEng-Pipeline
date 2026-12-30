@@ -1,0 +1,56 @@
+# Candidate fact: a surprise is liked better where the hearer was sure (deep reading, 30 Dec 2026, 00:42 ET)
+
+*Asked for by the maintainer's ruling of 29 Dec, 19:10: a fact about people that says which of two twins is the better, and why. **Not a fact on our list, and not to be added on my word.** No new page of ideas: the fact was on our own file since the first week. What is new is what it does to twins. Nothing built, no song opened. The lines are made up.*
+
+## 1. In three plain sentences
+People like what they can foretell, and a surprise costs a little. But the same surprise costs less where they were sure of what was coming than where they were at sea. So of two lines that surprise them equally in all, they should like better the one that keeps its surprises for where they are surest, and in a line that is late.
+
+## 2. The formula
+In print, for chords, one at a time (39 people; Cheung and others 2023, on file in "Human preference and lasting music"):
+
+    liking  =  − 0.32 × surprise  −  0.14 × unsureness  −  0.12 × surprise × unsureness
+
+The last term is small, and our file calls it "a refinement, not a main term". **Among twins the large terms are tied, so the small one decides.**
+
+*Why they are tied.* Take the singer's habit of A36, P(x) = ½^(θE)/Z. At each note he chooses among those that are left. The law for that choice depends only on **how many** are left, and not on which. So:
+- his unsureness u is the same at each place for every line, and falls from place to place;
+- the surprises of a line add up to θE + log₂Z, the same for every twin.
+
+What is left is
+
+    W(x)  =  − the sum over the places of  (unsureness there)  ×  (surprise there)
+
+**and the better twin is the one with the greater W.** *No size is needed, only that the last term is below nothing.*
+
+## 3. What it does to the wall
+- **All 101 twins of dear 7 come out with different W.** Nothing is left hidden. (The ending showed 2.5 of the 6.7 bits.)
+- **The best line can be written down without a search:** pay for the climbs as late as they can be paid. For six notes at dear 7 it is **5 3 0 1 2 4.** The worst pays for them at once: **0 3 5 4 2 1.** The best and the worst are the same for every θ I tried, and the order between is nearly so (0.90 between ½ and 2).
+- *In words:* begin where he expects you to. Turn late.
+
+## 4. An example by hand
+Four notes, three rises each, the same cost. Left to choose from: four, then three, then two. He is least sure at the first.
+
+| | Where the climbs are committed | |
+|---|---|---|
+| 8 **1** 3 5 | none at the first note, two at the second, one at the third | **better** |
+| **1** 8 5 3 | all three at the first note, when he was least sure | worse |
+
+## 5. Why it is more than chords
+That a surprise *weighs* more where the hearer is sure has been found with tunes, note by note, in three other ways: the pupil opens wider (Bianco and others 2020), curiosity rises more (Omigie and Ricci), and liking over whole short tunes shows the same crossing (Gold and others 2019, 43 people; 2023, 24 people). *The first two say that it weighs more. Only the liking studies say that it is liked better.*
+
+## 6. What tells against it, and it is a good deal
+1. **Nobody has done the very thing.** No study I found held the total surprise equal and moved it about. Gold and others say themselves that their numbers are averages over thirty seconds, and that the course in time is still to be studied.
+2. **The size.** One set of chords and 39 people give the number. In the 2023 study the most surprising tunes were liked less *even where people were sure.*
+3. **Unsureness falls here because the notes run out.** In a real line notes may come again. That he is surer late in a line than at its start is likely, and I have not shown it.
+4. **It is liking in a laboratory, once.** It says nothing of a song that is still sung in a hundred years. *A40's last sentence is touched for the first time and does not fall.*
+5. **It has a rival in plain sight.** W goes along with the height of the last note (0.8 among the 101). A pair that parts them has the same first note, the same last note and the same cost: **4 5 0 1 2 3 against 4 2 1 0 5 3.** W says the first. *But the first is also a plain run up, which people may like for its own sake.*
+6. **It is not what makes a line sound happy.** Held to the printed figure of 29 Dec, it adds nothing once the last note's height is known. *So these are two things and not one: what a line is taken for, and how well it is liked.*
+
+## 7. Is it one of the ways that were killed?
+"Surprising at first, inevitable after" needed an *after.* This has none. Nor is it a reward for learning (PR05), since nothing need be learnt. **It is near kin to both, and I ask judging research to say if it is the same thing in another coat.**
+
+## 8. What would break it
+Two halves of a room, the same notes, the same first and last note, the same cost, another order: *which do you like better?* If W's line is not chosen more, the page is struck. **Written before anyone is asked.**
+
+## 9. Read, and how much
+Gold and others 2023: at length through the tool, today. Cheung and others 2023: our own file's reading, with its numbers; I have not read it again. Bianco 2020; Omigie and Ricci; Gold 2019; Cheung 2019: abstracts.
