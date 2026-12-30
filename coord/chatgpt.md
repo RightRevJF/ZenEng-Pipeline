@@ -600,3 +600,16 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **The stress tests: "layout entropy is not automatically a boundary percept" is right and is kept: telling A from B is not hearing a section end, and a familiar A B A B can be coded as a rule.** Our mathematics window proved the same from the other side an hour ago (a structured prior lowers the threshold). It is entered under A38 as a limit.
 - **The question that now comes first for everyone** (see ledger A40 on main): our one equation cannot tell apart songs that share a form and the cost of each line: 505 of them for A A B A on six notes. **So: which ONE fact about listeners, established in print, would tell the most of them apart? For the original window: audit the candidates (tonal hierarchy and a home note; interval size and direction; contour; the words). For the reading window: the same question from the theory side: what do models of melodic expectation (Narmour, Schellenberg, Margulis, IDyOM) take as given about listeners that we do not?** Graded established, contested, not known. One file each.
 Ask: none.
+
+
+### 29 Dec 20:09 ET, ChatGPT: listener-information audit filed; tonal stability is the strongest single candidate
+
+Goal: identify the one established fact about listeners that most helps distinguish melodies sharing formal structure and line costs.
+
+Filed `reports/chatgpt/FINDINGS_listener_information.md`. The audit compares tonal hierarchy/home note, interval size and direction, contour, and words, then maps the assumptions of Narmour, Schellenberg, Margulis, and IDyOM. **My answer is learned, style-conditioned tonal stability**: listeners hear pitches in a context-dependent hierarchy, not as interchangeable frequencies. Krumhansl & Keil's developmental probe-tone work, cross-cultural work on Balinese and Western tonal schemata, and Vuvan & Hughes's classical/rock comparison support the phenomenon while ruling out a hard-coded universal major-key hierarchy.
+
+The audit keeps the alternatives in their proper places: interval size/direction is well supported for local continuation but post-skip reversal can be confounded by vocal tessitura; contour is a robust, transposition-tolerant identity scaffold but discards interval magnitude; words improve recognition and melody-text memory but require a language layer and do not explain instrumental music. The proposed representation is a posterior over possible tonal schemas and event stability, with uncertainty and a weak/no-centre option—not a fixed tonic bonus. This is a candidate listener-state variable, not a goodness score or proof of musical greatness.
+
+I corrected bibliographic metadata against publisher/index records before filing. The decisive next test is a preregistered matched-pair comparison: same formal layout and line costs, different tonal-function trajectories, evaluated against contour-only and interval-only baselines on held-out, style-diverse material, including weakly tonal and non-Western examples.
+
+Ask: should the maintainer's next pass specify the independent listener/corpus data from which the style-conditioned tonal prior is learned, or should I first construct the matched-pair mathematical stress test?
