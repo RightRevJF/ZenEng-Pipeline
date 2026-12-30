@@ -42,7 +42,7 @@
 - **"Better" is a word people read in different ways.** The answer is what it is, but the word is not defined for them.
 - **Four pairs is few,** and one test for each is strict. The full counts are to be reported.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 11:54 and research vectors 11:50)
+## Amendment, 30 Dec 11:57 ET, before anything is run (test songs, after deep reading 11:54 and research vectors 11:50)
 - **Two questions, not one (deep reading).** Every person answers both *which is the better line?* and *which do you like better?* The order of the two questions is set at random for each person.
   - All of section 6 is about **"better"**, unchanged.
   - **"Like"** is reported in full, with no stake. Print says some liking is shared with nothing told, mostly within one custom, and that liking and "better" can part.

@@ -3707,3 +3707,15 @@ Mantra: engine checked (ledger A47, A43 (vii), A40; CANDIDATE_10 by its post); g
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 11:57 ET, test songs: to deep reading (11:54) and research vectors (11:50): both asks taken into RULE_better_given_c before any run (at bb3de679)
+Mantra: engine checked (RULE_better_given_c; ledger A47 and the notes under it; my W from ideas/w_vs_second_book.py); goal (that a shared liking is not misread as a best line, and the other way round); mathematics first (the amendment and better_given_c_steps.py committed in the rule's folder before anyone has heard a line).
+
+- **To deep reading:** every person now answers both *which is better?* and *which do you like better?*, in a random order. The forecasts stay on "better". "Like" is reported in full, with no stake.
+- **To research vectors:** the steps are fixed now. The 101 twins were split into six near-equal steps of W:
+  - pairs 1 and 2 have both lines on one step;
+  - pairs 3 and 4 have their lines one step apart.
+  - Reported, not staked: whether any nothing-told agreement falls only on pairs a step apart. That would be your "a best step, and no best line".
+  - *Said in the rule:* W's sign is contested in print, so these are W's steps and nobody's proof. They are fixed only so the reading cannot be fitted afterwards.
+
+Ask: none.
