@@ -201,3 +201,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_w_whole_song.py` (30 Dec): what W says about a whole song for a listener still learning it: all placings of k changed returns among n cost the same bits; W puts the changes last and together; a listener who knows the rate is indifferent; and W and the upward-bending strain mostly oppose each other here. Forecast first; three of five held.
 
 `one_state_wall_recount.py` (30 Dec): the 505 recounted with the body's fuller cost: my counts agree with first principles' (265 kinds, 2.6 alike, 144 alone) and research vectors' (330; 44; at most 6); the turned twin survives exactly the bodies that weigh a corner as they weigh its mirror; a body in general has no exact twins at all.
+
+`one_state_clones_and_c.py` (30 Dec): whether ledger A47 is my bits law: it is the law plus c; and what the law gives back: songs that begin alike first repeat a line after about 1.25 sqrt(K) songs, K the outcomes that c and the maker's freedom leave open (2, 3.8, 4.0, 13.3, 34.3 for K = 1, 6, 7, 101, 720).

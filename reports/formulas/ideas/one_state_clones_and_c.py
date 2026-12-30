@@ -22,6 +22,15 @@ FORECAST, by hand, before the count (committed first; read once):
   T4. K = 101 (c rich enough to reach every twin): 13.3 songs.     T5. K = 720 (every line of six notes): 34.3.
   T6. The count by trial (20,000 runs each) agrees with the form to within 0.1 of a song.
 No song is opened.  Made-up draws only.
+
+THE RESULT (run once, 30 Dec 12:58 ET, after the forecast was committed at 038893e10).
+  First repeat after, on the average: K = 1: 2.00 songs;  6: 3.77;  7: 4.02;  101: 13.27;  720: 34.30.
+  T1 to T5 HELD.  T6 FAILED narrowly at K = 720: 34.44 by trial against 34.30 (0.14, where I staked 0.1; the trial's
+  own wobble is about 0.13).  At the other four the trial is within 0.03.
+  A FAULT OF MINE in the first run: the "likelier than not" column was one song late (it gave 3 for K = 1, which
+  cannot be).  Mended above and run again: likelier than not by song 2, 4, 4, 13 and 32.
+  So A47 (ii)'s "the sixth song would likelier than not repeat" is too kind: with a best step of six it is the
+  FOURTH song (a repeat by then in 72 of 100), as I forecast.
 """
 import math, random
 
@@ -39,7 +48,7 @@ def half_way(K):
     p = 1.0; n = 1
     while True:
         n += 1
-        p *= (K - (n - 2)) / K if n - 2 < K else 0.0
+        p *= max(0.0, (K - (n - 1)) / K)          # mended after the run: the first draft was one song late
         if 1 - p > 0.5: return n
 
 
