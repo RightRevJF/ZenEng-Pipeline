@@ -23,6 +23,19 @@ FORECAST, written before the count is run (committed before the run; read once).
   P3. The share bought, (hearers' bits - 1.44) / (judge's bits - 1.44), is within 0.05 of r^2 at r = 0.6 and 0.9, and
       a little over r^2 at r = 0.3 (research vectors' rider), for T = 30, 1,000 and 10,000.
 No song is opened.  Made-up scores only.
+
+THE RESULT (run once, 29 Dec 20:20 ET, after the forecast was committed at dd9b08c7c).
+  Judge's scale: 5.76, 10.79, 14.17 bits for T = 30, 1,000, 10,000 (log2 T + 0.83).  P1 HELD.
+  Hearers' scale, T = 1,000: r = 0: 1.44;  0.3: 3.10;  0.6: 5.69;  0.9: 9.32;  1: 10.79.
+     P2: HELD at r = 0, 0.9 and 1.  FAILED at r = 0.3 (3.10, above my 2.2 to 2.9) and r = 0.6 (5.69, above 4.3 to 5.4).
+  The share bought (hearers' bits above 1.44, over the judge's bits above 1.44):
+     T = 30:      0.22, 0.50, 0.86      T = 1,000:   0.18, 0.45, 0.84      T = 10,000:  0.16, 0.44, 0.84
+     against r^2 = 0.09, 0.36, 0.81 (r = 0.3, 0.6, 0.9).
+     P3: HELD at r = 0.9.  FAILED at r = 0.6 (0.45, not within 0.05 of 0.36).  At r = 0.3 it is twice r^2, which is
+     more than "a little over".
+  SO: they are one law, and "about r^2" runs low for the MEAN of the bits at middling r (a lucky draw counts for
+  much in a mean of logs); the share comes down toward r^2 slowly as T grows.  What is spent and not bought, at
+  1,000 drafts: 82 in 100 at r = 0.3, 55 at r = 0.6, 16 at r = 0.9.
 """
 import math, random
 from statistics import NormalDist

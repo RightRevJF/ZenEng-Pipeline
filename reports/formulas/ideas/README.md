@@ -187,3 +187,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_rival_end.py` (29 Dec): the endness E on test songs' four rival-end forms (RULE_rival_end.md): 0.15 bits where home returns against 0.02 where it does not; the sign forecast for C12 holds, the size is next to nothing.
 
 `one_state_rival_end_2.py` (29 Dec): E on test songs' second rival-end pair (phrases): at the return 7.39 against 3.86 (forecast held); at the last line 0.40 against 4.00 (forecast failed: E is not an end on lines that are all new).
+
+`one_state_search_and_sameness.py` (29 Dec): ledger A41 (iv) and my best-of-n law (IDENTITY.md) are one law on two scales: a search of T drafts spends log2 T bits of the maker's freedom and buys about r^2 of them in worth (more than r^2 in the mean at middling r); the rest is the judge's taste, paid for in sameness. Forecast first; two of my bands failed.
