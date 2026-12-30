@@ -527,7 +527,7 @@ These are model structures to test, not fitted equations. The important predicti
 **Bottom line:** the human evidence does not support "strophic songs fit their words worse" as a general listener claim. It does show that melodic reuse can be a memory aid, while word repetition can increase processing fluency. There is not yet good direct evidence that refrains receive superior prosodic alignment or that either form wins on preference or comprehension after confounds are controlled.
 
 
-## 11. Strophic versus through-composed settings; refrain versus verse
+## 12. Strophic versus through-composed settings; refrain versus verse
 
 ### The direct answer
 
@@ -540,7 +540,7 @@ There is, however, relevant evidence on three adjacent questions:
 
 These findings do not support the proposed monotonic penalty (2/V-1). They suggest that verse count alone is not the relevant variable; the distribution of prosodic patterns across verses and the amount of text adaptation matter.
 
-### 11.1 Direct human preference for text/rhythm fit: Dutch
+### 12.1 Direct human preference for text/rhythm fit: Dutch
 
 Varuṇa deCastro-Arrazola (2018), *Typological Tendencies in Verse and Their Cognitive Grounding*, doctoral dissertation, Leiden University, Chapter 7, “Experimental Testing of Sensitivity to Textsetting Rules,” pp. 139–153. Full dissertation: https://vdca.netlify.app/pdf/decastro-arrazola2018_diss_digital.pdf
 
@@ -550,7 +550,7 @@ Varuṇa deCastro-Arrazola (2018), *Typological Tendencies in Verse and Their Co
 - **What it establishes:** native Dutch listeners have measurable preferences about how linguistic stress fits a rhythmic template. This supports the broader human sensitivity to textsetting beyond English, and it is a direct preference task.
 - **What it does not establish:** the stimuli were short spoken sentences with drums, not sung lyrics; the experiment did not compare strophic with through-composed composition or refrain with verse. It tests local fit, not whole-song quality.
 
-### 11.2 Strophic texts are not necessarily random competing demands
+### 12.2 Strophic texts are not necessarily random competing demands
 
 Two corpus findings matter directly to the proposed verse-count law.
 
@@ -560,7 +560,7 @@ Two corpus findings matter directly to the proposed verse-count law.
 
 Together, these studies suggest a crucial selection effect: a strophic song is not normally formed by taking arbitrary unrelated verses and forcing them onto an arbitrary tune. The verse texts, poetic template, and tune can co-adapt. More verses create more opportunities for a mismatch only if their prosodic patterns are sufficiently independent and are not edited or selected for compatibility.
 
-### 11.3 Repeated melody and repeated lines: memory is helped, not harmed
+### 12.3 Repeated melody and repeated lines: memory is helped, not harmed
 
 **Wallace (1994), “Memory for Music: Effect of Melody on Recall of Text,” *Journal of Experimental Psychology: Learning, Memory, and Cognition* 20(6), 1471–1485, DOI 10.1037/0278-7393.20.6.1471.** Across experiments, three verses sung to the same learnable melody could be recalled better than spoken text. That advantage did not appear for a single sung verse or when different melodies were used for each verse; in those conditions, spoken text was recalled better. This is evidence that a repeated melody can provide a stable retrieval/chunking scaffold across verses. It is not evidence that the words fit the tune better, and it does not compare a strophic song with a through-composed song while holding all else constant.
 
@@ -568,7 +568,7 @@ Together, these studies suggest a crucial selection effect: a strophic song is n
 
 **Hyman & Rubin (1990), “Memorabeatlia: A Naturalistic Study of Long-Term Memory,” *Memory & Cognition* 18(2), 205–214, DOI 10.3758/BF03197096.** In a naturalistic recall study of Beatles songs, 76 undergraduates were cued with titles and first lines, and 704 different undergraduates were cued with one line from each of 25 songs. A line's probability of recall was best predicted by how often it was repeated and how early it first appeared. The study did not code or compare refrain-versus-verse text-setting fit. It does show why a refrain may be remembered more often: recurrence and early placement are powerful predictors. That is a repetition/position effect, not evidence that its syllables are more naturally or closely set to the music.
 
-### 11.4 Is a refrain set more closely than a verse?
+### 12.4 Is a refrain set more closely than a verse?
 
 The word *refrain* covers at least two different formal cases:
 - a short line repeated at the end of each strophic verse, often with the same words and same tune;
@@ -580,7 +580,7 @@ Drew Nobile's analysis of Beatles verse–chorus songs (2023) describes the comm
 
 **Verdict:** repeated refrains are often more memorable because they are repeated, occur in salient formal positions, and may share words with the title. I found no evidence that they are generally more closely text-set in the prosodic sense once those factors are separated.
 
-### 11.5 Why (2/V-1) is not supported by the evidence
+### 12.5 Why (2/V-1) is not supported by the evidence
 
 The proposed expression gives:
 - V=1: 1;
@@ -603,7 +603,7 @@ where (F) is a separately validated text-setting measure (e.g. the A48 language-
 
 For through-composed settings, each verse or line can have a distinct (M_v), allowing more local adaptation but also using more compositional degrees of freedom. A fair comparison must control or account for melody length, melodic novelty, phrase count, accompaniment, singer, and listener familiarity. Through-composed settings may better fit a particular text because they can be tailored to it; strophic settings may gain repetition, coherence, and memory support. Those are competing benefits, not a simple one-dimensional ranking.
 
-### 11.6 What experiment would answer the form question?
+### 12.6 What experiment would answer the form question?
 
 Use the same set of texts in three composition conditions:
 1. one tune repeated across all verses (strophic);
@@ -628,7 +628,7 @@ Predictions:
 - If refrain recall advantage is repetition-driven, it should shrink when repetition count and title overlap are controlled.
 - If refrains are genuinely better aligned, their alignment scores should predict naturalness/comprehension beyond repetition, section salience, and title placement.
 
-### 11.7 Verdict
+### 12.7 Verdict
 
 The evidence does **not** support a general claim that strophic settings fit words worse than through-composed settings, nor that refrains are intrinsically set more closely than verses. It supports a more conditional account:
 
@@ -641,7 +641,7 @@ The evidence does **not** support a general claim that strophic settings fit wor
 The expression (2/V-1) should be retained only as an explicitly labelled hypothesis or toy assumption until its variables and derivation are supplied and it is tested against human judgments. The present evidence gives reason to reject it as an established law.
 
 
-## 11. A49 — Strophic versus through-composed settings; chorus/refrain versus verse
+## 13. A49 — Strophic versus through-composed settings; chorus/refrain versus verse
 
 The maintainer asked whether people understand, remember, or prefer strophic settings less than through-composed settings, and whether refrains are set more closely to their words than verses. The focused evidence audit is filed at `reports/chatgpt/FINDINGS_strophic_through_composed_and_refrain_verse.md` (commit 990712f27815bb5dd922bcf5de7b2470110ed0bb).
 
@@ -667,7 +667,7 @@ There is, however, a clean mathematical nesting result. If the only objective is
 No participant data were generated, and no empirical coefficient was assigned to (2/V-1).
 
 
-### 11.8 New direct evidence on chorus repetition and processing fluency
+### 13.1 New direct evidence on chorus repetition and processing fluency
 
 Nunes, Ordanini & Valsesia (2015), “The Power of Repetition: Repetitive Lyrics in a Song Increase Processing Fluency and Drive Market Success,” *Journal of Consumer Psychology* 25(2), 187–199, DOI 10.1016/j.jcps.2014.12.004, adds an important qualification to the refrain question.
 
