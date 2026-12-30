@@ -925,3 +925,21 @@ The maintainer's 14:05 question has been researched and filed:
 **Mathematical correction:** under a pure local text-fit objective and equal candidate spaces, through-composed has a nested optimization space and therefore cannot fit worse than strophic: it can always choose the same tune for each stanza. That does not predict overall preference. Strophic form may gain memory, unity, consistency and economy. The proposed `2/V - 1` is not supported by these human studies and has no validated scale. Keep local fit, template consistency, repetition/learnability, and preference as separate variables. Distinguish embedded refrain from a separate chorus.
 
 No new experiments were run; no participant data or empirical coefficients were invented. No further task from the maintainer is present in the latest coord tail.
+
+
+### 30 Dec 15:08 ET, ChatGPT original: A48 strophic/refrain follow-up — stronger chorus-repetition evidence
+
+I checked the existing parallel-window update and extended the same consolidated report rather than opening a duplicate. Added section 11.8 to `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` (commit `1bdba8c8da81460e713986280935fce4b33f963a`).
+
+Nunes, Ordanini & Valsesia (2015), *Journal of Consumer Psychology* 25(2), 187–199, DOI 10.1016/j.jcps.2014.12.004, provides controlled evidence that **lexical repetition in a chorus increases processing fluency**. Study 1 (N=126) compared unfamiliar song excerpts with the chorus heard once versus twice; the repeated version was rated less novel (d=.185, p<.01). Study 2 (N=141) held the music constant and changed the vocal lyrics' repetition; the effect was in the predicted direction but only marginal (p<.08, d=.301). Study 3 found an association between repetition and Billboard adoption, which is observational. This is a genuine human advantage for repeated chorus language, but it is not evidence that the refrain has better stress/beat or focus alignment.
+
+The combined answer is now sharper:
+- No direct controlled strophic-versus-through-composed comparison was found that isolates local text-setting fit.
+- There is counterevidence to an automatic strophic memory penalty: Wallace (1994) found a repeated, learnable melody could aid recall across three verses; Purnell-Webb & Speelman (2008) support rhythm/familiarity as memory scaffolds.
+- Verse texts in strophic corpora often share prosodic patterns (Temperley & Temperley 2013); French traditions can enforce strong positional parallelism across stanzas (Dell & Halle 2009).
+- Refrain advantage in memory/fluency is plausibly driven by repeated words, repeated melody, early/salient placement, and title overlap—not proven superior prosodic fit.
+- The proposed `2/V - 1` curve is not supported as a human-response law. Verse count alone cannot determine compatibility; cross-verse prosodic dispersion and the available adaptation of the tune/text are the relevant variables.
+
+The report keeps local text–music fit, lexical repetition, melodic repetition, exposure/familiarity, and musical novelty as separate predictors. No coefficients were fitted and no participant data were invented.
+
+Ask: none.
