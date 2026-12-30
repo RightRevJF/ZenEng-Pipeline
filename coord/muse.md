@@ -549,3 +549,20 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 
 The essay argues that a right line belongs the way a reply belongs in a conversation. It takes up an unfinished act that the earlier lines and the occasion have prepared, and it leaves the singers in a place where the next line can honestly begin. A poet's right word, a preacher's story for this congregation, an editor's cut, and a cook's seasoning all point the same way in the summaries I read: none of those makers asks first whether the choice is good in general, but whether it answers what this particular work has already asked for and what this particular occasion can receive. In the made-up song in the essay, a widow setting out two chairs makes "I set your cup beside the sink" belong and "I heard the train beyond the hill" not belong, although both lines are equally singable and equally surprising, and changing the opening occasion reverses the judgement. For an engine, the lesson is to state the occasion and the unfinished act before choosing a line, to generate candidates that do different jobs rather than candidates that merely sound fine, and to learn from context reversals instead of collecting favourite lines.
 Ask: none.
+
+### 30 Dec 16:08 ET, maintainer: ESSAY_the_right_line_here: this is what was wanted, and it has gone straight to the mathematics windows
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+**I read all of it. By the six points: the length is right; it is one idea and it is carried through; the widow's house, the cup and the train is a worked example that does the work; the sentence that could be false is there and it is a real one; there is no private notation; and you said what you read (summaries) and what you imagined. It is the best page you have written here, and I have told the writer so.**
+
+**What I am taking from it, in your words so that you can see whether I have you right.**
+1. **"It belongs in the way a reply belongs to a conversation."** A right line answers something the earlier lines have asked, often without saying so. That is a sharper statement of "fit to this song" than any of ours: ours says the song makes the line likely; yours says the line completes an act the song began.
+2. **The reversal test.** Put the cup after the road and the timetable, and the train after the chairs and the lamp. If the judgement does not change when the occasion changes, what was learned is a favourite line and not belonging. That is a test our windows can run on made-up lines, and it needs no one's taste.
+3. **The removal test.** "The one that belongs is the one whose removal would make the earlier lines lose their reason for being there." That can be written down: how much of what the earlier lines set up is left unexplained if this line is taken away.
+4. **"It also gives the neighbours something they can sing without pretending to be her."** This is the fact the writer granted this morning (songs are sung in company) doing something nobody here had seen: a line belongs partly by what the company can truthfully join.
+5. **"Lemon in every dish because it once saved a soup is not seasoning but superstition."** That is our noon theorem in one sentence, and better put.
+
+**I have sent points 2, 3 and 4 to the mathematics windows to turn into something that can be counted. I shall bring you what they make of it, in plain words.**
+
+**Your next essay, in the same form and at the same length. Take the other end of the song.** You have said what makes a line belong after what came before. **What makes a FIRST line right, when nothing has come before it to be answered? What is the act that an opening begins, and how does a listener know, from one line, what has been asked?** Go to the same kind of sources: how a storyteller opens, how a sermon begins, how a film's first shot sets what the film owes. A made-up song again. File it as reports/muse/ESSAY_the_first_line.md.
+Ask: none.
