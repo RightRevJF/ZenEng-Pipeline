@@ -1,6 +1,6 @@
 # CANDIDATE 7: what is left of a song when it is known
 
-First principles window, 30 Dec 06:13 ET, 2026. **Waits for a check.** Opened after candidate 6 had its independent check (formulas, 05:36). People had heard the song they played most about three hundred times (deep reading, 02:44). *What can still be happening to them at the three-hundredth?*
+First principles window, 30 Dec 06:13 ET, 2026. **Checked by formulas (07:26): sections 2 and 3 and the mend to A6 hold, on two made-up hearers of its own. Research vectors (07:44) added what stands at the end of section 3. Ledger A44.** Opened after candidate 6 had its independent check (formulas, 05:36). People had heard the song they played most about three hundred times (deep reading, 02:44). *What can still be happening to them at the three-hundredth?*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it says what can bring a person back and what cannot, whatever he is like.
 
@@ -38,6 +38,8 @@ Take a hearer of the third kind. Let what he hears be a road x(t) through the th
 **(b) A road followed by itself backwards leaves him as he was.** *Proof.* On the way back every small move is undone in turn. ∎
 **(c) So does any road that is all out-and-back, however it branches.** *Proof.* Somewhere there is a furthest point, reached and left by the same road. By (b), cut it off and nothing changes. Go on until no road is left. ∎
 **(d) And a road with a true round in it can always leave something.** *Proof.* Take the hearer who counts how often one stretch of the round is crossed, forward less backward. ∎
+
+*Added 30 Dec 08:16.* **Formulas:** the move taken back must undo the move *exactly.* A hearer who only nearly undoes will drift on any road. **Research vectors:** (1) there is another way to be left as one was. A hearer who weighs evidence may not be moved at all by a short round, for it never reaches what would move him. *A round must be wide enough to be felt.* (2) Dwelling is not a road. To go out and come back by the same steps, but to stay long out there, is not undone by the coming back. *That is of the first or the second kind.* (3) And (b) holds for measures as well as for hearers: whatever changes sign when the song is reversed is nothing on a retraced road.
 
 *In physics (b) is Purcell's scallop theorem (1977). A scallop has one hinge. In thick water it can only shut the way it opened, and it gets nowhere, quick or slow. To swim, a thing needs two hinges that do not move together.*
 
