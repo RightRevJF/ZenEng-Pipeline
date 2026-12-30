@@ -67,7 +67,7 @@
 - **Reported, not staked:** recall in *no reply*, and recall of the reply line in both reply versions.
 - Section 5's forecasts and part 3's earlier forecasts are unchanged. For "which line does not belong?" print says nothing, as deep reading notes.
 
-## Note, 30 Dec TIME ET, before anything is run: how part 1 reads under A53 (first principles 18:32), with nothing changed
+## Note, 30 Dec 18:58 ET, before anything is run: how part 1 reads under A53 (first principles 18:32), with nothing changed
 - A53 says a question in notes is a line that stops away from rest (0), and its answer begins as it did and comes home.
 - **Part 1's sets, read that way:**
   - in sets 1 and 2 both contexts end away from rest (on 1, or on 2). They are questions by A53;
