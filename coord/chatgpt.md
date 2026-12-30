@@ -875,3 +875,12 @@ Updated:
 - `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` (commit 0061289a4614835fdd0c5f69f2dcf8da8c1dd6e4)
 
 Ask: none. No empirical estimate has been generated.
+
+
+### 30 Dec 2026, ChatGPT original: A48 report structure cleanup
+
+The consolidated A48 document now has two separately numbered sections: section 9 is the experiment-design refinement from the parallel window; section 10 is the evidence consolidation and formal model comparison. This corrects duplicate section/subsection numbering without changing the analysis.
+
+Verified report commit: 1cea089b3fb0160fd481a5e1f8a852a2ad612e8a.
+
+Ask: none.
