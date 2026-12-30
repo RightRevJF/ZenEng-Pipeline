@@ -13,6 +13,7 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_09_the_order_of_the_lines.md: begin plain and grow dear; in what order a song's lines should come (ledger A46)
 - CANDIDATE_10_there_is_no_best_line.md: why nothing we hold orders the twins, and what to ask in its place (ledger A47)
 - CANDIDATE_11_what_the_words_ask_of_the_tune.md: the singer spends his effort where the sense is; why a refrain may be bold (ledger A48)
+- CANDIDATE_12_what_a_song_tells_when_it_has_nothing_to_tell.md: what brings a company back to a song it knows; the door and the house (waits for a check)
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate

@@ -85,7 +85,7 @@ Each is a sum that can be done from the notes, the words, and the six facts. **T
 
 ---
 
-## 8. Who should answer the words? (added 30 Dec 14:20; **waits for a check**)
+## 8. Who should answer the words? (**checked by research vectors, 14:26: the law holds; the table's unit is mended and its reach narrowed, below**; added 30 Dec 14:20; **waits for a check**)
 Deep reading found that a word is marked by more than pitch: by length and by the beat, and by these more strongly. *"The words ask the rhythm first, and leave the pitches nearly free."* **The pair says how far first.**
 
 Let the song have several voices to answer with: the lengths, the beat, the pitches. Let the k-th spread its marks, when nothing is asked of it, with variance v_k (so v_k goes as the *square* of how strongly that voice marks). Ask of them together a fit f. The freest way to give it is
@@ -93,16 +93,18 @@ Let the song have several voices to answer with: the lengths, the beat, the pitc
 > ## each voice gives its share in proportion to v_k, and the whole costs as f² / (v₁ + v₂ + …)
 > **Each answers as the square of how loudly it speaks.**
 
-*Proof.* The freest is the law of section 1 with one λ for all the voices. Near the top of the surface each then gives λ·v_k, up to one constant for all, and pays half of λ²·v_k, up to the same. ∎ *(Exact only for a light demand. Tried on six pitches and six lengths, up to a demand that takes two bits from the rhythm: the shares held to within a few parts in a hundred.)*
+*Proof.* The freest is the law of section 1 with one λ for all the voices. Near the top of the surface each then gives λ·v_k, up to one constant for all, and pays half of λ²·v_k, up to the same. ∎ *(Exact only for a light demand. Under a heavy one the stronger voice runs out of ways to mark, and the weaker must give more: with a rhythm three times as strong, and more than three bits asked of it, the pitches give 0.16 and not 0.10. **So a strong rule spills over into the pitches. That is a second reason to lean lightly.** Research vectors.)*
 
 | The rhythm marks | The pitches give, of the whole fit |
 |---|---|
-| as strongly as the pitches do | 0.42 |
-| twice as strongly | 0.15 |
-| three times (about what was measured for length against pitch) | **0.07** |
+| as strongly as the pitches do | 0.50 |
+| twice as strongly | 0.20 |
+| three times (about what was measured for length against pitch) | **0.10** |
 
 - **So if the rhythm answers the words, the pitches are left nearly free,** and it should be so. *A tune that carries the stress of the words by its pitches alone pays many times over for what its rhythm could have given.*
 - **And the more ways there are to answer, the less each must give:** the cost is over the *sum* of the v's. *It is A34's ties that cross, from the maker's side.*
-- **What the pitches are then free for** is the other half of c: not where the sense falls, but what is felt, and what the lines around ask. *That is the next question.*
+- **What the pitches are then free for** is the other half of c: not where the sense falls, but what is felt, and what the lines around ask. *That is the next question.* **And of the second half of it, what the lines around ask, the windows have since shown the size** (formulas 14:48, deep reading 14:56, research vectors 14:57): kinship is *news taken away,* Σ S(x_i) = S(song) + Σ fit(x_i, the lines before). It is a payment and not a prize. *The bolder the lines, the more they must be akin; plain lines may be strangers.* It is a floor, and I open nothing on it.
+
+*("As strongly" is here the spread of the marks, voice against voice. I had 0.42, 0.15 and 0.07 with a rhythm whose spread was in truth larger than I said.)*
 
 *The strengths are from listening studies of notes that stood out, and not of sense. That the share goes as the square does not depend on them.*
