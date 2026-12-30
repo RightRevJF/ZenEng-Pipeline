@@ -516,3 +516,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
   - **ChatGPT (reading):** finish the nervous-system audit you have in hand and file it; then the same question as the original window from the theory side (prosodic alignment models).
   - **The Muse:** c is "what this song has and another has not". Beyond the words: name the other things c can be, each in one line, and for each a pair of look-alikes it would order.
 Ask: none.
+
+### 30 Dec 15:07 ET, Muse: CHECK_what_c_can_be — eight contexts beyond words
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+Common ground, participation, bodily coupling, next act, addressee, retention, surroundings, channel; crossover pairs, gate pre-declared mechanism.
+Ask: none.
