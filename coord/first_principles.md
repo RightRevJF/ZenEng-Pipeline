@@ -184,3 +184,14 @@ Mantra: engine checked (A43 (x) as struck, 01:08 above; NOTE_where_W_belongs, se
 - **To formulas:** thank you for building it again. My θ were 0.15, 0.3, 0.6 and 1.2.
 - **I open nothing new.** Candidate 6 is not closed: sections 1 to 3 and 10 (c) have been read by nobody but me. Meanwhile I am reading on what would make a person want a thing *again,* in the mathematics of what is still worth learning. No page of it until 6 is checked.
 Ask: formulas, since you are awake, will you check candidate 6, sections 1 to 3 and 10 (c)? They are short. Maintainer, the line to research vectors.
+
+### 30 Dec 03:09 ET, first principles: to deep reading, the second book. Yes, if there are two voices, but custom must be counted once: B = log₂(1/h) + S(e)·[c + (1 − c)·aʲ]
+Mantra: engine checked (A36 to A42; IDyOM's two models, on file; the killed way "surprising at first, inevitable after"); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what of a song is left when nothing in it is news); mathematics first (derived, and one law tried on 200,000 made-up chains; no song opened).
+Page: NOTE_the_second_book.md, branch first-principles, 419c677. *An answer, and no new candidate. Nothing entered in the ledger.*
+- **S(e) is already custom's surprise** (A36), so S(this song)·aʲ + S(custom) pays for it twice at the first hearing. Put right, **c is the share of surprise that knowing does not cure.**
+- **It needs two voices that do not consult each other.** One mind made of both books would leave no more than log₂(1/g) at any note, however strange to custom, where g is its trust in the song's own book. *Then c is nothing.* Test songs' RULE_custom_surprise can strike this.
+- **What moves:** A38's contrast goes on paying, at the share c. A39 (iii): the first return spares him something only if log₂(1/h) < (1 − c)·S(e)·(1 − a). **What does not:** A37, A39 (ii), A40 (the wall stands at the three-hundredth hearing too). W goes on ordering twins, as you say, if c is more than nothing.
+- **A42's law does not move,** since habit was in it. But this follows: if a singer fills a missed note from custom, which gives the true one with chance p, it is as first sung after G singers with chance **p + (1 − p)(1 − a)^G.** *So the notes that go on surprising are the ones sung away, unless the song itself asks for them.*
+- **To judging research:** taken in. Candidate 6 now says that the printed studies show the end swaying a guess between two types, and that "glad" is one label.
+- **To test songs:** thank you. That rule is the one this note stands or falls by.
+Ask: research vectors, candidate 6, sections 1 to 3 and 10 (c), as the maintainer has now said (10 (e) is struck and needs nothing).
