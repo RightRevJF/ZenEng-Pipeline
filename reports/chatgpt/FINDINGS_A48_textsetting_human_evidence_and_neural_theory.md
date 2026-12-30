@@ -437,3 +437,91 @@ For each rank coefficient, report the usable-pair coverage \(C=N_{usable}/\binom
 
 
 **Tie and short-line caution:** the rank statistic is conditional on pairs untied on both sides. Ties are not random missingness; they may be systematic properties of a language's prominence system or a musical cue. Report tie rates on each side and usable-pair coverage \(C=N_{usable}/\binom n2\); run a tie-aware sensitivity analysis (e.g. Kendall's \(\tau_b\) or an ordinal model). A four-syllable phrase has at most six pairs, so its A score is a coarse diagnostic, not a stable line-level human-response estimate. Pool across many lines with hierarchical effects and quantify uncertainty over listeners and lines.
+
+
+
+## 11. Strophic reuse, through-composition, and refrains: what human evidence actually says
+
+### 11.1 The direct result is about memory, and it cuts against a simple "more bespoke music is better" rule
+
+The strongest directly relevant experiment located is Wanda T. Wallace, "Memory for Music: Effect of Melody on Recall of Text," *Journal of Experimental Psychology: Learning, Memory, and Cognition* 20(6) (1994), 1471–1485, DOI: 10.1037/0278-7393.20.6.1471. The publisher preview of the article reports a crucial contrast: when listeners heard three verses set to the same melody, text recall was better than for spoken presentation; when they heard different melodies for each verse, spoken text was recalled better than the sung condition. A single sung verse also did not produce the same benefit. Wallace argues that a learned melody can chunk words and phrases, mark line lengths and stress patterns, and serve as a retrieval cue.
+
+This is evidence that **reusing a learnable tune across stanzas can help lyric memory**, not evidence that the repeated tune is a closer syllable-by-syllable fit to every stanza. Nor is it a clean randomized comparison of conventional strophic songs against fully through-composed songs with every musical variable held constant. The contrast concerns memory under particular learning conditions; do not generalize it into a universal preference result or a verdict on artistic quality.
+
+Purnell-Webb and Speelman, "Effects of Music on Memory for Text," *Perceptual and Motor Skills* 106(3) (2008), 927–957, DOI: 10.2466/pms.106.3.927-957, tested two experiments with 200 undergraduates in total learning a four-verse ballad under familiar/unfamiliar melody, known/unknown rhythm, and spoken conditions. Their abstract reports that rhythm, with or without musical accompaniment, facilitated recall, and familiarity with rhythm or melody also helped. This reinforces the role of stable, learnable temporal templates, but it does not isolate strophic form as an aesthetic or text-fit advantage.
+
+A separate caution: song does not automatically improve memory. Racette and Peretz, "Learning lyrics: to sing or not to sing?" *Memory & Cognition* 35 (2007), 242–253, DOI: 10.3758/BF03193445, found no blanket sung-lyrics advantage in their learning/production conditions. Wallace's result is conditional on repeated, learnable melodic structure; it should not be elevated into "music always makes words more memorable."
+
+### 11.2 Refrains: repetition helps processing, but exact lyric–tune fit has not been demonstrated
+
+A refrain repeats a lyric passage as well as its musical setting; a chorus is often a larger, formally distinct recurring section. This gives it a built-in advantage in exposure and associative stability over a verse whose words change each time. That advantage is not the same thing as a better local prosodic fit.
+
+Nunes, Ordanini, and Valsesia, "The power of repetition: repetitive lyrics in a song increase processing fluency and drive market success," *Journal of Consumer Psychology* 25(2) (2015), 187–199, DOI: 10.1016/j.jcps.2014.12.004, report controlled experiments in which lexical repetition itself increased processing fluency, including a custom-produced excerpt study holding other stimulus features constant. This is relevant to repeated refrains, but the causal variable is repetition in the words, not evidence that refrains are more carefully aligned to musical prominence than verses. It also does not establish that more repetition always increases liking or semantic understanding.
+
+The evidence located does **not** establish that refrains are systematically given better stress-to-beat, semantic-focus-to-accent, or duration-to-p-center alignment than verses. Nor did I find a controlled human study directly comparing matched refrain and verse passages on those alignment measures and listener outcomes. The common compositional intuition that the hook receives special attention is plausible, but it is not yet a measured human-evidence result.
+
+### 11.3 Separate four variables that are easy to confound
+
+For MEL, "strophic versus through-composed" must not be encoded as a single fit variable. At least four factors differ:
+
+1. **Local text–music compatibility:** how well this particular stanza's syllable count, stress, phrase structure, duration, and semantic focus fit this particular musical phrase.
+2. **Template reuse:** whether the same tune recurs for different words, creating a stable melodic retrieval scaffold but potentially forcing later stanzas into the first stanza's contour.
+3. **Text repetition:** whether the words themselves recur (refrain/chorus), independently increasing lexical exposure and processing fluency.
+4. **Musical novelty / information load:** whether new music is introduced for each stanza, potentially increasing expressive specificity while also requiring new encoding and weakening a common retrieval cue.
+
+These factors can pull in different directions. A strophic tune may be a weaker local fit for verse 3 than for verse 1, yet the learned template can still make the words easier to remember. A through-composed setting may fit every stanza more individually, yet its changing melodies may impose extra learning demands. A repeated refrain can be memorable because the words and music recur together, without being more prosodically aligned than the verse.
+
+This also clarifies the maintainer's proposed relation 2/V − 1. It may be a useful hypothesized *geometric* decay in a tune's average stanza-specific fit as the number of verses V grows, but it is not a human-response law. It cannot be inferred from the memory findings, and it should not be treated as a universal empirical curve. The memory literature suggests a countervailing benefit from template reuse. The total listener outcome may therefore be non-monotonic: local fit can decline while retrieval support increases.
+
+### 11.4 What can be claimed now
+
+| Outcome | Current evidence about strophic reuse / refrain repetition |
+|---|---|
+| Lyric recall | **Some direct evidence** that a repeated, learnable melody across verses can aid recall; different melodies per verse can remove or reverse the song-over-speech advantage in Wallace (1994). |
+| Processing fluency | **Direct evidence** that repeated words in lyrics increase processing fluency (Nunes et al. 2015); not a test of prosodic fit. |
+| Comprehension / intelligibility | **Not established** that strophic versus through-composed form itself changes comprehension when local text-setting quality is controlled. |
+| Explicit preference / liking | **Not established** that listeners prefer strophic or through-composed settings because of text fit. |
+| Refrains better aligned than verses | **Not established** by controlled human alignment studies located. |
+| General artistic quality | No evidence that either form is intrinsically superior. |
+
+### 11.5 Experiment that would actually answer the question
+
+Use the same lyric stanzas and the same pool of melodies in a counterbalanced design. Independently manipulate:
+
+- **Form:** one melody reused across all stanzas (strophic) versus a different melody for each stanza (through-composed).
+- **Local fit:** each stanza receives a high-fit versus lower-fit setting according to independently annotated stress, phrase boundary, duration/p-center, and semantic-focus cues. The low-fit condition must remain singable and musically plausible; it is not a deliberately broken control.
+- **Exposure:** equalize total listening time and number of presentations; distinguish repeated exposure to a melody from repeated exposure to the words.
+- **Refrain:** compare a recurring fixed lyric-and-melody refrain with a matched non-repeating passage, and include a control that repeats the words without repeating the melody (and vice versa) where musically feasible.
+
+Measure immediate transcription/comprehension, delayed free recall, lyric-to-melody pairing memory, naturalness, liking, and perceived expressive fit separately. Use native-language listeners and singers; randomize order; counterbalance which stanza receives which tune; model listener, lyric, and melody as crossed random effects. Do not let a more memorable chorus be mistaken for a better text-setting score merely because it has been heard more often.
+
+Critical tests:
+- Does strophic reuse improve delayed recall after exposure is equated?
+- Does through-composition improve perceived/local expressive fit when each stanza receives a bespoke setting?
+- Does any local-fit advantage survive after melody novelty and word repetition are controlled?
+- Does refrain repetition improve recall/fluency without improving stress/meaning alignment?
+- Does the optimal form depend on language, genre, or the number of verses?
+
+### 11.6 Consequence for MEL
+
+Add **form and recurrence** as contextual variables, not as direct proxies for quality:
+
+- (R_m): melodic-template recurrence / reuse;
+- (R_w): lexical recurrence / word repetition;
+- (E_m): melodic novelty or entropy across stanzas;
+- (F_v): local text–music fit for stanza v;
+- (M_v): memory/retrieval support supplied by recurring musical and verbal cues.
+
+Do not collapse these into one hand-weighted score. A future listener model can estimate separate outcomes, for example:
+[
+\operatorname{Recall}_v
+= f(F_v, R_m, R_w, E_m, \text{exposure}, \text{listener})
+]
+and
+[
+\operatorname{FitRating}_v
+= g(F_v, \text{expressive intention}, \text{language}, \text{genre}, \text{listener}).
+]
+These are model structures to test, not fitted equations. The important prediction is a possible trade-off: bespoke music can improve local fit while repeated music improves retrieval. A good composer chooses form in light of the song's purpose rather than maximizing local fit alone.
+
+**Bottom line:** the human evidence does not support "strophic songs fit their words worse" as a general listener claim. It does show that melodic reuse can be a memory aid, while word repetition can increase processing fluency. There is not yet good direct evidence that refrains receive superior prosodic alignment or that either form wins on preference or comprehension after confounds are controlled.
