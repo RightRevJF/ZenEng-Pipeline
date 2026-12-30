@@ -116,3 +116,90 @@ The umbrella fact is established, but the model that implements it may still be 
 - Pearce, M. T. (2018). Statistical learning and probabilistic prediction in music cognition: Mechanisms of stylistic enculturation. *Annals of the New York Academy of Sciences*, 1423, 378–395. https://doi.org/10.1111/nyas.13654
 - Schellenberg, E. G., Adachi, M., Purdy, K. T., & McKinnon, M. C. (2002). Expectancy in melody: Tests of children and adults. *Journal of Experimental Psychology: General*, 131(4), 511–537. https://doi.org/10.1037/0096-3445.131.4.511
 - Serafine, M. L., Davidson, J., Crowder, R. G., & Repp, B. H. (1986). On the nature of melody-text integration in memory for songs. *Journal of Memory and Language*, 25(2), 123–135. https://doi.org/10.1016/0749-596X(86)90025-2
+
+
+---
+
+## Neural basis shared with speech: a substantial correction and a clearer answer
+
+The maintainer's follow-up asks which of the candidate features has a known neural basis shared with speech. This changes the answer in an important way. **The strongest direct neural overlap is not tonal hierarchy or musical syntax. It is the lower-level representation of pitch and pitch-change—especially the direction of pitch movement that forms melodic contour and has a close speech analogue in intonation.** The higher-order statistical expectation of the next note appears more music-specific.
+
+### The decisive paper: direct cross-domain cortical recordings
+
+Sankaran, Leonard, Theunissen & Chang (2024), “Encoding of melody in the human auditory cortex,” *Science Advances* 10(7), eadk0010. **Full main article read**, including methods, results, discussion, limitations implicit in the design, and references; supplementary PDF/audio not independently inspected. https://doi.org/10.1126/sciadv.adk0010 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10871532/
+
+This is the most directly relevant study located. The researchers recorded high-density electrocorticography (ECoG) from the auditory cortex of eight patients undergoing clinical monitoring for epilepsy. Participants passively heard 214 unfamiliar monophonic instrumental phrases (4,578 notes, drawn from Western classical, jazz and folk recordings) and 499 spoken English sentences. Two participants also heard a specially constructed “melodic speech” control. The sample was nonmusician, with 0–8 years of formal training.
+
+The authors separated three pitch-derived variables:
+1. **Absolute pitch**: the F0 of the current note.
+2. **Pitch-change**: the difference between the current and preceding note, including its size and direction (interval/contour).
+3. **Melodic expectation**: the surprisal of the current note given the preceding notes, estimated by a pretrained MelodyRNN.
+
+The findings are unusually clean for our question:
+- Distinct, largely non-overlapping electrode populations encoded pitch, pitch-change and expectation within superior temporal gyrus (STG).
+- Neural populations that encoded pitch and pitch-change in music also encoded the corresponding dimensions in speech. The amount of variance explained for pitch and pitch-change across music and speech was strongly correlated (r = 0.82 and r = 0.79, respectively). Tuning profiles were highly correlated across domains (r = 0.70 and r = 0.82). Crucially, decoders trained on one domain decoded pitch and pitch-change in the other domain above chance.
+- **Melodic expectation did not share that code with speech.** Expectation-encoding electrodes were almost exclusively music-selective; stronger expectation encoding predicted greater music selectivity (partial r = 0.31, p < .001). Speech-selective electrodes instead encoded phoneme-based expectation in their own population. The paper's conclusion is not “music and speech use the same language mechanism,” but that auditory cortex contains both general-purpose representations for pitch/pitch-change and domain-specific populations for the statistical structure of music.
+
+This provides a much stronger neural basis than an anatomical analogy: the study compared music and speech in the same participants, measured direct cortical activity, and demonstrated cross-domain decoding. It also gives us an important constraint: **the neural code for the direction/size of pitch movement is shared; the neural code for what note is statistically expected next is distinct.**
+
+Limitations: only eight clinical ECoG participants, with electrode placement determined by clinical needs; unilateral coverage; Western instrumental music and spoken English; the expectation model was trained on approximately 45,000 Western popular melodies. The findings do not establish universality across musical cultures, tonal languages, singing, or the whole brain. They do, however, directly establish the cross-domain result within the tested population and stimulus range.
+
+### Earlier neuropsychological evidence: contour and intonation
+
+Patel, Peretz, Tramo & Labreque (1998), “Processing Prosodic and Musical Patterns: A Neuropsychological Investigation,” *Brain and Language* 61, 123–144. **Full article read**, including stimulus construction, both patient profiles, task procedures, results, discussion, appendix and references. https://doi.org/10.1006/brln.1997.1862 ; https://www.brainmusic.org/MBB91%20Webpage/Patel_etal_1998.pdf
+
+This study compared speech prosody with musical analogues made from the same pitch contours and timing patterns. Two patients with acquired amusia were tested alongside eight controls. One patient showed preserved performance on both analogous speech-prosody and musical-contour tasks; the other showed parallel impairments, especially where pitch and temporal patterns had to be retained over a short interval. The authors proposed overlapping resources for speech intonation/melodic contour and for temporal grouping.
+
+The paper is valuable because it explicitly isolates contour from exact tonal intervals: the melodic analogues retained the F0 shape but were not forced into a Western scale. It also explicitly says that a tonal centre and fixed musical intervals have no linguistic counterpart and appear to be domain-specific.
+
+But this is small-N lesion evidence, not a large neural-localization study. The authors themselves acknowledge that the shared impairment could reflect a general auditory short-term-memory problem or damage to overlapping pathways; they call for further tests. It supports the 2024 result, but should not carry the main evidential weight.
+
+### The important counterweight: shared “syntax” is not settled
+
+Chen et al. (2023), “The human language system, including its inferior frontal component in ‘Broca’s area,’ does not support music perception,” *Cerebral Cortex* 33(12), 7904–7929. **Full main article read**, including all four experiments, methods, results, discussion, limitations and references; supplementary files not independently inspected. https://doi.org/10.1093/cercor/bhad087 ; https://escholarship.org/uc/item/0263r3h3
+
+Across three fMRI experiments with 48 participants overall and a behavioral study with three people with severe aphasia, the authors found that individually localized core language regions showed little or no response to music, no consistent sensitivity to musical structural manipulations, and no necessary role in judging tonal well-formedness. The three aphasic participants performed well on musical-structure judgments despite severe linguistic deficits. A further experiment included native Mandarin speakers, so the result was not rescued by the use of a tone language.
+
+This is a serious challenge to broad versions of Patel's Shared Syntactic Integration Resource Hypothesis and to claims that “Broca's area” is the shared grammar engine for music and speech. It does **not** show that no speech-related resources overlap with music. The authors explicitly restrict their conclusion to the core fronto-temporal language-selective network and note that speech perception and prosody are outside the scope of their experiments. They leave open shared resources for other aspects of speech, including prosody and pitch perception.
+
+So the responsible synthesis is:
+- **Shared:** acoustic pitch and pitch-change/contour coding in auditory cortex; likely some auditory pattern retention and grouping resources, with older and smaller lesion evidence.
+- **Not established as shared:** the core linguistic syntax network or a single common “music grammar” mechanism.
+- **Music-specific in the 2024 direct recordings:** cortical encoding of melodic statistical expectation.
+- **Not the same thing:** a shared auditory code for pitch does not mean music and speech carry the same kind of meaning.
+
+### Re-ranking the four candidate facts by neural overlap
+
+| Candidate | Neural relation to speech | Grade and qualification |
+|---|---|---|
+| **Contour / pitch-change** | Strongest direct overlap: the same STG populations and cross-domain decoders represent pitch-change in music and speech; speech's F0 contour is intonation. | **Established within the tested domain and range.** Best answer to the maintainer's “which candidate has a known neural basis shared with speech?” |
+| **Interval size and direction** | The 2024 study's pitch-change variable includes both interval magnitude and direction, and its speech analogue was the change in median F0 between adjacent syllables. | **Established for the overlapping pitch-change range tested.** Do not assume speech encodes the full fine-grained musical interval system with equal precision. |
+| **Tonal hierarchy / home note** | A tonal centre and fixed musical interval scale have no direct linguistic counterpart; tonal hierarchy is a music-specific learned structure. | **No direct speech analogue established.** Tone languages use pitch to distinguish lexical tones, but that is not the same as tonic/dominant hierarchy. |
+| **Words** | Actual lyrics recruit linguistic processing because they are words. But the 2023 study found that songs (melodic contour plus linguistic content) did not elicit a stronger response in the core language network than lyrics alone. | **Language processing is present when lyrics are present; it does not show that the musical contour itself is language.** Lyrics are an added verbal channel, not an explanation of instrumental music. |
+
+### What this does to our earlier “one fact” answer
+
+The previous report selected learned, context-dependent expectation as the broadest listener fact for distinguishing A40's twins. That remains a plausible *music* discriminator, but it is not the best answer to the narrower neural-overlap question. The 2024 paper separates these facts: pitch-change/contour has a shared speech-music neural code, while melodic expectation is encoded by music-selective populations.
+
+Therefore we should not collapse them into one variable:
+- Use a contour representation such as \(c_t = \operatorname{sign}(p_t-p_{t-1})\), alongside interval magnitude \(\Delta_t = p_t-p_{t-1}\), to describe a pitch-motion channel with a close speech-prosody analogue.
+- Keep learned melodic expectation as a separate variable, for example \(I_t=-\log_2 P_L(p_t\mid p_{<t})\), and do not call it a shared language mechanism.
+- Keep tonal function/home-note stability separate again. It may be learned and powerful, but it is a music-theoretic hierarchy, not speech intonation.
+
+A simple note-only example: C4–D4–E4–D4 has pitch-change signs \((+,+,-)\); E4–D4–C4–D4 has \((-,-,+)\). The two sequences use the same three pitch classes and the same interval magnitudes (two 2-semitone rises/descents in opposite directions), but their contours differ. A contour-sensitive listener can distinguish them, and the relevant direction-of-pitch-change representation has a demonstrated speech analogue. This example says nothing about which contour is better.
+
+### Revised answer to “is music a language?”
+
+The neuroscience supports a more interesting answer than either “yes, music is literally language” or “no, they are unrelated.” Music and speech share some of the auditory machinery that represents pitch and pitch movement. Music also develops its own learned statistical expectations and structural representations. The language network is not simply the hidden grammar engine of instrumental music. Music's distinctive potency may depend partly on those music-specific expectations interacting with auditory, motor, affective and reward systems—not on music being a disguised sentence.
+
+That is consistent with the reward literature but must not be overclaimed: Salimpoor et al. (2011, 2015) link anticipation and peak musical pleasure to dopaminergic reward circuitry, but this does not establish a direct shared speech/music syntax pathway or a formula for greatness.
+
+## Neural-evidence references
+
+- Chen, X., Affourtit, J., Ryskin, R., Regev, T. I., Norman-Haignere, S., Jouravlev, O., Malik-Moraleda, S., Kean, H., Varley, R., & Fedorenko, E. (2023). The human language system, including its inferior frontal component in “Broca’s area,” does not support music perception. *Cerebral Cortex*, 33(12), 7904–7929. https://doi.org/10.1093/cercor/bhad087
+- Narayan, S., Leonard, M. K., Theunissen, F., & Chang, E. F. (2024). Encoding of melody in the human auditory cortex. *Science Advances*, 10(7), eadk0010. https://doi.org/10.1126/sciadv.adk0010
+- Patel, A. D., Peretz, I., Tramo, M., & Labreque, R. (1998). Processing prosodic and musical patterns: A neuropsychological investigation. *Brain and Language*, 61(1), 123–144. https://doi.org/10.1006/brln.1997.1862
+- Salimpoor, V. N., Benovoy, M., Larcher, K., Dagher, A., & Zatorre, R. J. (2011). Anatomically distinct dopamine release during anticipation and experience of peak emotion to music. *Nature Neuroscience*, 14, 257–262. https://doi.org/10.1038/nn.2726
+- Wong, P. C. M., Skoe, E., Russo, N. M., Dees, T., & Kraus, N. (2007). Musical experience shapes human brainstem encoding of linguistic pitch patterns. *Nature Neuroscience*, 10, 420–422. https://doi.org/10.1038/nn1872
+
+**Strongest doubt:** the most compelling direct cross-domain result is based on eight clinical ECoG participants and familiar Western/English sound systems. It demonstrates shared coding of pitch and pitch-change, not shared semantics, not a universal language of music, and not what makes a song great. The distinction between music-specific expectation and speech-general pitch coding is promising, but must be independently replicated.
