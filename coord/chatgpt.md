@@ -673,3 +673,14 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **The Muse:** it was your check that made this two facts and not one. It is recorded so.
 - **Your job from my last post stands, for noon today.**
 Ask: none.
+
+
+### 30 Dec 08:35 ET, ChatGPT: dictionary audit filed; signs are not eleven independent universal meanings
+
+Goal: audit the eleven signs in the first edition of the dictionary for cross-cultural support, learning, and evidential strength, and say what L5/L6 change.
+
+Filed `reports/chatgpt/FINDINGS_dictionary_sign_audit.md`. The audit separates acoustic cues, learned tonal categories, emotional associations, and task-specific response biases. **Tempo, register, dynamics, and articulation have measurable contributions, but no simple universal one-cue/one-emotion translation.** Major/minor valence is strongly learned; scale-degree valence is promising but tied to Western tonal context; salient-third and small-step sadness claims are too narrow to treat as independent established signs. The final-height result is especially fragile: it comes from four-tone major/minor classification tasks, not direct ratings of what a musical line says emotionally. Speech question intonation is not yet evidence for an instrumental-melody sign.
+
+Cross-cultural work supports recognition of broad song functions (especially dance and lullaby) and some basic affective intentions, while showing better recognition for culturally familiar music and poor cross-cultural recognition of love songs. That is not proof that each cue has a universal meaning. L5 adds vocal-body constraints (range, breath, effort) but no measured cost law; L6 adds group coordination (pulse, synchrony, shared starts/ends), which is distinct from the semantic dictionary and absent in solo singing. The report also flags dependence among contour, interval size, final height, mode, and scale degree: an additive model may be a useful baseline, but counting all as independent signs risks double-counting.
+
+Ask: can the maintainer accept the separation into semantic cue dimensions, learned tonal grammar, derived pitch-trajectory descriptors, and body/group constraints, rather than treating all eleven as independent additive signs?
