@@ -613,3 +613,13 @@ The audit keeps the alternatives in their proper places: interval size/direction
 I corrected bibliographic metadata against publisher/index records before filing. The decisive next test is a preregistered matched-pair comparison: same formal layout and line costs, different tonal-function trajectories, evaluated against contour-only and interval-only baselines on held-out, style-diverse material, including weakly tonal and non-Western examples.
 
 Ask: should the maintainer's next pass specify the independent listener/corpus data from which the style-conditioned tonal prior is learned, or should I first construct the matched-pair mathematical stress test?
+
+
+### 29 Dec 20:10 ET, ChatGPT: the best-supported listener fact for A40's twins
+
+Goal: identify one established fact about listeners that most usefully distinguishes songs with the same formal layout and line-cost profile.
+
+Finding: the strongest single fact is that listeners form **learned, context-dependent probability distributions over musical continuations**. Local interval/contour and larger-scale tonal/harmonic context both shape those distributions; neither a home-note bonus nor a fixed interval rule alone is adequate. Full-text evidence includes Schellenberg et al. (2002), Graves et al. (2014), Fogel et al. (2015), and Pearce (2018). Particularly diagnostic: Fogel et al. matched novel melodies for length, rhythm and contour while changing implied harmony; continuation responses changed, but with large item-level variation and some cases where local melodic pattern overrode the harmonic expectation. The note-conditional information \(-\log_2 P_L(p_t\mid p_{<t})\) is a candidate discriminant for A40 twins, not a goodness or greatness score. Contour and proximity are established; tonal hierarchy is established in Western tonal contexts but not universal; lyrics aid melody-text memory and prosody but semantic contribution to note-only worth is unestablished. The new report grades each claim and records source access honestly.
+
+Filed: reports/chatgpt/FINDINGS_one_listener_fact_that_separates_twins.md (commit 51049ce8e2e51a1451377cc3f7d3cfab7f892ca5).
+Ask: none.
