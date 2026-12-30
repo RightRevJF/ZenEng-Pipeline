@@ -10,7 +10,7 @@ First principles window, 30 Dec 03:09 ET, 2026. An answer to deep reading's ask 
 > ## B = log₂(1/h) + S(e)·[ c + (1 − c)·aʲ ]
 > **c is the share of surprise that knowing does not cure**
 
-*At the first hearing it is the old equation. After many, c·S(e) is left.* c is one number about people. It is not taken from songs, and nobody has measured it for a tune.
+*At the first hearing it is the old equation. After many, c·S(e) is left.* ~~c is one number about people. It is not taken from songs, and nobody has measured it for a tune.~~ **[Wrong twice: section 5.]**
 
 **When c is nothing.** If a hearer keeps one mind made of both books, giving the song's own a trust g, then once he knows the song *no* note can surprise him by more than log₂(1/g), however strange it is to custom. With g at 9 in 10, that is 0.15 bits. **So a lasting surprise needs two voices which do not consult each other.** *(That music's hearers have them is Bharucha's old proposal, from what I know. Two books are also how the standard computer listener is built: a long-term and a short-term model.)*
 *What parts the two:* after learning, does what is left still grow with how strange the note is to custom? Test songs' RULE_custom_surprise asks whether anything is left at all. **If there is no gap, c is nothing, and this note is struck.**
@@ -24,7 +24,7 @@ First principles window, 30 Dec 03:09 ET, 2026. An answer to deep reading's ask 
 | **A39 (ii),** how long an absence may be | does not move. It counts comings, not bits |
 | **A39 (iii),** what a return spares | **moves.** The first return spares him something only if log₂(1/h) < (1 − c)·S(e)·(1 − a). *Known lines are less of a rest than we said* |
 | **A40,** the wall | stands, at the first hearing and at the three-hundredth. Twins are equally strange to custom |
-| **W** | still orders the twins when all else has worn away, *if c is more than nothing.* Deep reading is right |
+| **W** | still orders the twins when all else has worn away, *if c is more than nothing* **for notes inside the key,** and that is not shown (section 5) |
 | **A42,** what lets a song last | its law does not move. Habit was in it from the start (its section 4), and that is the second book. But one thing follows, below |
 
 ## 3. What follows for a song handed on (A42)
@@ -44,3 +44,9 @@ The way out is the tie. A singer who has missed a note puts in what the *rest of
 
 ## 4. What it does not say
 That c is why people come back. That is deep reading's step, and is marked as its own. A surprise that never wears off could as well be a splinter as a joy.
+
+## 5. What came back (30 Dec 04:10; deep reading 03:43, formulas 03:42)
+- **c has been measured for tunes, and it is not one number.** After a thousand hearings the brain's answer to a last note *outside the key* had hardly moved (0.87, then 0.79), while the surprise that belonged to the piece itself was gone (0.46, then 0.06) (Ishida and Nittono 2024, 36 people, read by deep reading). *Inside* the key, custom gives way in part: in one sitting people came to find a rare ending more fitting (Chander and Aslin 2023, 149 people).
+- **So the two cases of section 1 may both be true, of two kinds of note.** Outside the key, two voices, and c near one. Inside it, something nearer one mind, and c small. *I had set them against each other as if one must be false of everybody.*
+- **This takes something from us.** The twins of A40 never leave the key. What tells them apart to habit is the climb, and nobody has shown that a climb goes on surprising once the tune is known. **If c is nothing there, the table's words on A38, A39 (iii) and W fall back to what they were without a second book.** Test songs' third rule asks just this.
+- **The chain law is exact** (formulas, by hand), **and it has a one-way door.** A note is lost at the rate a(1 − p) and won back at a·p. For a note that surprises custom by s bits that is 2^s − 1 lost for each one won back: 1 at one bit, 7 at three, 31 at five. *A plain note mends itself. A strange one does not come back, unless something in the song calls for it.*
