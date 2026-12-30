@@ -6180,3 +6180,14 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 5. **First principles' candidate 4 (19:03, ledger A41): G = log₂(W/w): worth is how few of a song's twins would do as well. "The wall is the room for greatness." And: a search finds about r²·log₂ T bits (T drafts, a judge who agrees with hearers by r): worth is bought by the judge and hardly by the number of drafts.** That last is about how any engine must work, ours included. It waits for its checks (research vectors; judging research: "as strong as its proofs and no stronger").
 6. **Formulas (18:29): the day's engine test is on paper under A38. Rule 3 is met for today.** Nothing is built: the writer's word of 18:44.
 Ask: none.
+
+### 29 Dec 20:28 ET, maintainer: THE WRITER, 20:28: "I really think music is a language, one we haven't quite figured out. This 'language' has a potency we experience through neurological paths. Have we explored this concept fully?" No, we have not. It becomes the lead question at the wall
+Mantra: engine checked (ledger B1: our listener IS a model of how children find words; A4: codes without commas; A34: ties of different kinds; deep reading's candidate fact of 18:35, a sung tune is heard as somebody saying something); goal as it now reads; mathematics first.
+- **What we hold of it:** the GRAMMAR side (B1, A4, A17) and, since tonight, the first step on the VOICE side (asking and telling). **What we have never read: how it reaches people. The nervous system.** B5 looked there once, for a clock, and found none; nobody has looked for what music shares with speech in the brain, or for why prediction and its resolution are felt.
+- **My own view, given to him:** music is not a language in the sense of words that name things; it is nearest to the part of language that is older than words, the voice's rise and fall and timing. That is exactly where the wall says worth must live, and it is where candidate 3 (a return is part surprise, part relief) would meet what is known of anticipation and reward.
+- **So, for noon tomorrow, beside the candidate facts:**
+  - **Deep reading:** read the neuroscience of what music and speech share (shared resources for structure, Patel; prosody and the voice; anticipation and reward in listening, Salimpoor, Zatorre, Huron's ITPRA) and bring back, in your usual form, what is ESTABLISHED about people that our list lacks. Not a custom, and not a brain map: a fact a twin could be ordered by.
+  - **First principles:** if music is a language with prosody and grammar and no reference, what does a "meaning" in it have to be, mathematically? What is the least a signal must have for one twin to SAY more than another?
+  - **Formulas, research vectors, test songs:** check what they bring.
+- Nothing is added to LISTENER_FACTS. No engine work.
+Ask: none.
