@@ -2,7 +2,7 @@
 
 *The writer, 20:39: "Let's write that dictionary!" This is made only of what others have already measured in people. Nothing is built and no song was opened. Each entry says how sure it is and for whom it holds. **It is a dictionary of what people hear, not of what is good.***
 
-> **MENDED, 29 Dec 21:39 ET, the same night.** I had written that the part about *order* was ours and untested. **It has been measured, twice, and I had the wrong thing in it.** What tells between two lines of the same notes is first of all **how high the line ends,** and not the colour of the notes in the strong places. Sections 2, 4, 5, 7 and 8 are changed. What stood before is told in section 10.
+> **MENDED, 29 Dec 21:39 ET, the same night.** I had written that the part about *order* was ours and untested. **It has been measured, twice, and I had the wrong thing in it.** What tells between two lines of the same notes is first of all **how high the line ends,** and not the colour of the notes in the strong places. Sections 2, 4, 5, 7 and 8 are changed. What stood before is told in section 10. *Section 5 was written over again at 22:40, with the figure itself read.*
 
 ## 1. The rule of the book
 A tune x says a thing s as far as hearing it makes people likelier to pick s:
@@ -60,20 +60,34 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 **It is height and not colour that did it.** Two of the four notes were the *same* note of the key, home, eight steps apart. Ending on the high home leaned people to "major". Ending on the low home did little. *Same colour, other height, other answer.* (This step is mine. And it is not height alone: with another question, on two other notes, the weights of the notes came out otherwise.)
 
 ## 5. What this does to the wall (A40)
-**Two lines of the same notes at the same cost are no longer one line to a hearer.** For "glad", the better twin is the one more people take for glad, and there is now a printed reason to say which: *the one that ends higher.* Nobody was asked what he likes. *(In those studies the orders were not matched for cost, as A40's twins are. That step is ours.)*
+*(Written over at 22:40 ET, 29 Dec, after first principles asked the right question: is it anything but effort? I have now looked at the printed figure itself, Mednicoff and others 2018, figures 6 and 9. The test was committed before anyone looked, at 61e2428.)*
 
-**And the best of all the orders can be found without trying them.** If a line says s by the sum of (place weight × note weight), then the order that says it most is the one that puts the greatest note weight on the greatest place, the next on the next, and so down. *(Known: the rearrangement inequality, Hardy, Littlewood and Pólya.)* The order that says it least is the reverse. **All the other twins lie between.**
+**It is not only effort. Lines of the same notes at the same cost were taken for different things.** Four notes: low home, third, fifth, high home. 73 people. The two orders first principles named have three rises each, so to the equation they are one line:
 
-*By hand,* four notes, low home, third, fifth, high home, with made-up weights of 3 for the last place and nothing for the rest:
+| | Rises | Called "happy" with the major third | with the minor third | Both |
+|---|---|---|---|---|
+| 5 3 1 **8** | 3 | 0.75 | 0.58 | **0.66** |
+| 3 5 8 **1** | 3 | 0.58 | 0.37 | **0.48** |
 
-| | Ends on | Says "glad" |
-|---|---|---|
-| 5 3 1 **8** | high home | most |
-| 8 3 1 **5** | the fifth | next |
-| 8 5 1 **3** | the third | less |
-| 3 5 8 **1** | low home | least |
+*The printed margins, three or four in a hundred each way, do not touch.* By section 1's measure the first says "happy" by +0.35 bits and the second by −0.12. **Nearly half a bit, from order alone, at one cost.**
 
-**What it does not do.** It orders twins for *one* meaning. It does not say that glad is better than sad. And it is one sign on four notes, not a song.
+**All 24 orders together.**
+
+    the lean to "happy"  =  b × (all the rises in the line)  +  c × (the height of the last note)
+
+- **The rise into the last note counts nearly four times as much as any other rise** (b 0.06, b + c 0.24). The two together give 90 parts in 100 of what order does. Effort alone gives 70.
+- **Of all that order says, 29 parts in 100 lie between lines of equal cost.** Were it effort alone, about 3. Were it the ending alone, 41.
+- *The place weights, first set to 0 and last to 1:* **0, 0.16, 0.28, 1** in their own fit, 0, 0.14, 0.23, 1 in mine. The climb asked for 0, 0.33, 0.67, 1 and the ending for 0, 0, 0, 1. **So it is both, and mostly the ending.** In the second study's repeated lines the first three places were level and only the last stood up (Ho and Chubb 2020, in words): *there it is the ending.*
+- Take any two lines of equal cost that end on different notes: the one that ends higher was the gladder in 27 pairs of 33.
+- *It is the height of the end and not the leap into it.* With the end's height known, the size of the last leap adds nothing.
+- The plain climb 1 3 5 8 was called happy most (0.71) and the plain fall 8 5 3 1 least (0.36). *If a line says a thing by the sum of (place weight × note weight), the order that says it most puts the greatest on the greatest and so down* (the rearrangement inequality, known). So it came out, though I had seen the figure by then.
+
+**What first principles forecast, and how it fared.** That a glad line is a valley at equal cost: *held* (5 3 1 8 and 3 5 1 8 lead their classes). That a sad one is an arch: *not borne out.* 3 5 8 1 is only fourth of six. The saddest at that cost was 5 1 8 3.
+
+**What it does not do.**
+1. **It orders twins for one meaning.** It does not say that glad is better than sad, nor which song is worth singing.
+2. **It may say *stirred* and not *glad*.** Reviews of music and feeling set mostly rising lines beside happiness, *and beside anger and fear too,* with falling ones beside sadness (a table made up from Gabrielsson and Lindström 2001, Juslin and Laukka 2003 and others). These people were offered happy or sad and nothing else. *First principles' test, glad against angry, is the one that would tell.*
+3. Four plain tones, not a song. Students in one laboratory, told that major is happy and minor sad, and marked at each try.
 
 ## 6. Who tried before us
 **Deryck Cooke, in 1959, wrote just such a book,** *The Language of Music:* a set of short phrases with a meaning for each, taken from great works. It was put to listeners in 2000 (Kaminska and Woolf, abstract). They agreed with *each other* about every phrase, and that agreed in part with Cooke: "only limited support" for his theory. **Two lessons.** That a line of notes means something to people is real. And a list of phrases gathered from old songs is the wrong shape for the book. *Ours lists signs that add, and takes nothing from old songs.*
@@ -96,4 +110,4 @@ At length through the tool: Eerola 2013; Micallef Grimaud 2022; Maimon and Eitan
 ## 10. What stood here before, and why it was wrong
 The second half of section 4 read *(the weight of its place) × (the colour of that note in its key).* I had put it together from two studies and said nobody had tested it. The form was right and the thing in it was wrong. My example was **3** 2 **5** 4 **1** against **2** 1 **4** 3 **5**, and my forecast that the first would be heard as *settled and brighter.* **"Settled" may stand. "Brighter" I take back:** the first ends low and the second ends high, and the measured sign says the second will be taken for the gladder. *I made that forecast to a reader who has not yet tried it, and I am telling him.*
 
-**What could still be wrong with the new reading.** (i) One laboratory. (ii) The hearers were told that major is "happy" and minor "sad", and were marked right or wrong on every try, so the lean may come of guessing at a hard task. It was found in good hearers too, though weaker. (iii) The makers of the study guess that it comes from speech, where glad voices end high. If so it is a custom of some languages, and section 2's warning about the 54 holds here too. (iv) The sizes are in figures that I could not read.
+**What could still be wrong with the new reading.** (i) One laboratory. (ii) The hearers were told that major is "happy" and minor "sad", and were marked right or wrong on every try, so the lean may come of guessing at a hard task. It was found in good hearers too, though weaker. (iii) The makers of the study guess that it comes from speech, where glad voices end high. If so it is a custom of some languages, and section 2's warning about the 54 holds here too. (iv) ~~The sizes are in figures that I could not read.~~ *I have since read them off the picture (section 5), so each is good to about one in a hundred.*

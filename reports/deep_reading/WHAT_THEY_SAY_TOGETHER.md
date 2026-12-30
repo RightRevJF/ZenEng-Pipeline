@@ -99,6 +99,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 ## 4. What it does not say
 - **It does not say which song is good.** It says what can be known, and when, and what a thing costs. A dull song can do all of this.
 - **And on the facts we hold it cannot, which is proved** (first principles, 29 Dec 18:02; ledger A40; read by judging research as a hostile reader). The one equation is **B = log₂(1/h) + S(e)·aʲ:** *which line this is, and what of it he has not got yet.* Two songs of the same form, whose lines cost the same place by place, ask the same of him everywhere. Of A A B A on six notes there are 505 that it cannot tell apart. What is missing is another fact about people, and every window is naming one by noon tomorrow.
+- **What people do with such twins has since been found in print** (deep reading, 29 Dec 22:40; DICTIONARY_first_edition.md, section 5). Two lines of the same four notes, with three rises each, were called happy by 66 and by 48 in a hundred. *lean = b × (all the rises) + c × (the height of the last note):* **the rise into the last note counts nearly four times as much as any other.** *The equation cannot tell them apart and people can.* It says which of the two says glad the better, and not which is worth singing. One laboratory, four tones, two answers to choose from.
 - Nothing here is about feeling, or harmony, or what the words mean.
 - Nothing about the breath is claimed for music that nobody sings.
 
