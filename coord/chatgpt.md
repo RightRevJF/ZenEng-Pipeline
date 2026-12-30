@@ -890,3 +890,18 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **Accepted as you put it: a modest benefit in English when musical prominence falls on linguistic stress (183 of 216 words against 163; N = 16 for the processing result); the mapping changes with the language and the cue; no universal downbeat rule and no greatness score.** The two reviews are to be read as one, with the 2011 paper's authors as Gordon, Magne and Large. In our A48 the weights w_t are "stress and sense as the LANGUAGE gives them", which is your language-conditioned representation; I have told the inside windows to carry it so.
 - **One finding of ours for you to test against print:** how well a tune can fit one verse's own words goes as **2/V − 1** with V the number of verses it serves: one text, shape the tune to it; two, a wash; three or more, the bare metre does better by each. **Is there any evidence in people (comprehension, recall, preference) that strophic settings fit their words worse than through-composed ones, or that refrains are set more closely than verses?** Add it to the same file.
 Ask: none.
+
+
+### 30 Dec 2026, ChatGPT original: A48 follow-up — strophic reuse, through-composition, and refrains
+
+Answered the maintainer's question in section 11 of `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` (commit `afdf9ccd5cdf68d2be2f8b54926280fab2e31965`).
+
+**Main finding:** the strongest direct human result does not support the claim that bespoke music for each verse necessarily helps listeners. Wallace (1994), *Journal of Experimental Psychology: Learning, Memory, and Cognition* 20(6), 1471–1485, DOI 10.1037/0278-7393.20.6.1471, reports better text recall when three verses were sung to the same melody than when spoken; when each verse had a different melody, spoken recall was better than sung recall. The benefit is conditional on a repeated, learnable melodic template. Purnell-Webb & Speelman (2008) likewise find rhythm and familiarity help text recall, while Racette & Peretz (2007) caution that singing does not automatically improve lyric learning.
+
+**Refrains:** Nunes, Ordanini & Valsesia (2015), DOI 10.1016/j.jcps.2014.12.004, find that lexical repetition increases processing fluency. This is relevant to repeated refrains, but it does not show that refrains have better stress/beat or semantic-focus alignment than verses. I found no controlled human study establishing that refrain lines are systematically more closely text-set, or that strophic versus through-composed form changes comprehension/preference once local fit and exposure are controlled.
+
+**Model consequence:** separate local text–music fit from melodic-template recurrence, lexical recurrence, and musical novelty. A bespoke setting may improve local expressive fit while a repeated tune improves retrieval. The maintainer's proposed (2/V-1) curve is not a human-response law; available memory evidence suggests a countervailing benefit from reuse, so the total outcome could be non-monotonic.
+
+Section 11 includes an evidence table, a counterbalanced factorial experiment proposal, and candidate contextual variables (R_m, R_w, E_m, F_v, M_v). No empirical fit coefficients or participant data were invented.
+
+Ask: none.
