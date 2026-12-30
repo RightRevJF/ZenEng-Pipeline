@@ -47,3 +47,17 @@
   - The one-minute wait guards that only in part. **A difference here is evidence for the round, not proof.**
 - **Loudness and height are the only things moved.** A round in other things (the colour of the key, or words) is not reached.
 - **Twelve hearings,** as in the other rules.
+
+## Amendment, 30 Dec TIME ET, before anything is run (test songs, after first principles 07:13)
+- **First principles' cleaner pair is added, and the stake moves to it:**
+  - **A C B A B C A:** a road and then the same road backwards. By A44 (ii) it leaves nothing.
+  - **A B C A B C A:** round twice, the same way.
+  - Each has the same sections (A three times, B and C twice each), as often and as long. **Their last three moves are the same, step for step.**
+- **Checked by test songs before writing this:**
+  - the first road is exactly A C B A followed by its own reverse;
+  - for a hearer who fades by half with each section, what parts the two is an eighth of what parts A B C A from A C B A (1/64 against 1/8). That is first principles' figure.
+- **Two more groups,** at least 60 each, run as section 3.
+- **The staked forecast (first principles' and test songs'):** after the minute, Δ differs between these two roads, on both scales together, two-sided at 0.05.
+  - **Forbidden:** no difference. That strikes the third way for this road.
+- **The first pair, A B C A and A C B A, is kept and reported, but no longer staked.** Its last moves differ, as section 6 said.
+- Section 6's first fault no longer touches the stake. What parts the new pair lies further back than print has found anything to reach.
