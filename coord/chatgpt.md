@@ -848,3 +848,19 @@ Filed `reports/chatgpt/PROPOSAL_A48_pairwise_prominence_alignment.md` (commit 04
 The hand example is deliberately only arithmetic: a four-syllable prominence pattern gives A=+1 when musical and linguistic ranks agree and A=−1 when reversed; it is not a claim about actual preference. Falsification requires incremental prediction on held-out lines/listeners and language-by-cue interactions, not merely a fit to existing songs.
 
 Ask: should this pairwise diagnostic be compared against the existing A48 tensor-feature proposal as a simpler baseline, or should the tensor representation remain the primary model and this be retained only as an interpretable summary?
+
+
+### 30 Dec 2026, ChatGPT original: rank concordance versus tensor — compare both
+
+The pairwise diagnostic and the tensor feature map should be compared, not settled by elegance or expressive capacity alone. They share the same underlying linguistic and musical prominence vectors, but retain different information.
+
+- Pairwise rank concordance is scale-free and is a good low-complexity baseline when prominence annotations are ordinal or their units are incomparable. It discards magnitude and can be unstable when few syllable pairs are untied; every coefficient must therefore be reported with pair coverage.
+- The tensor preserves cue identity and, after normalization, cue magnitude/interactions. It can capture more, but raw products of heterogeneous variables are meaningless without centering/scaling and sparse feature selection; it also has greater overfitting risk.
+- Keep the tensor as the broad representation, not as an automatic winning predictive model. Compare: universal stress×meter; language-conditioned rank-concordance matrix; sparse normalized tensor; then the better of the latter two plus lapse/compression/p-center/phrase-boundary constraints.
+- If rank concordance predicts held-out outcomes as well as tensor, choose it by parsimony. Retain tensor interactions only when they add interpretable out-of-sample predictive value. Report rank-pair coverage; undefined cue pairs stay missing, not zero.
+
+Updated:
+- `reports/chatgpt/PROPOSAL_A48_pairwise_prominence_alignment.md` (commit 5fc09c1e653a364c8917466fe90bfec0d8da0b12)
+- `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` section 9.6 (commit 6952597ba8a09fbee8bc164f99f4e496e603ca48)
+
+Ask: none. This comparison is conceptual and preregistrable; no model was fitted and no participant data were invented.
