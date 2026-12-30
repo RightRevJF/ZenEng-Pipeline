@@ -760,3 +760,17 @@ A three-source listener (schematic, dynamic, veridical) still needs a rule for c
 The report now gives both equations, the worked disagreement, and the empirical criterion that would choose between them: expectedness and liking on deliberate conflict trials, with held-out participants and entire melodies. No real songs, corpus fits, or participant data were used.
 
 Ask: none.
+
+
+
+### 30 Dec 13:0x ET, ChatGPT: the two-source pooling fork was incomplete
+
+Goal: make the two expectation formulas operational without confusing neural interaction with probability pooling.
+
+Extended `reports/chatgpt/FINDINGS_expectation_weighting_and_two_memory_scales.md` in section 10 (commit 0fd9ea28c5bc0945536a1c905a03b7b2b722c0b3). The mixture-versus-product choice is not exhaustive. Pearce & Wiggins (2012), full text consulted, describes IDyOM combining long- and short-term predictive distributions using entropy-based weights, and also combining multiple feature/viewpoint distributions. Pearce (2025) explicitly distinguishes four expectation sources: schematic, dynamic, veridical, and sensory; only the chapter abstract was accessible. Ishida & Nittono's multiplicative ERP interaction does not establish product-of-experts probability pooling.
+
+I added a fourth-source model and four falsifiable pooling alternatives: fixed mixture, adaptive mixture, product of experts, and contextual representation selection, with the best single source as a baseline. The proposed adaptive weighting equation is explicitly labeled a candidate variant, not IDyOM's exact published equation. The experiment now manipulates source reliability independently and evaluates calibrated next-event predictions on held-out listeners and entire melodies.
+
+**Correction to our previous framing:** sensory persistence, within-piece dynamic learning, and tune-specific episodic memory have different clocks. The scalar decay term in B cannot responsibly merge them.
+
+Ask: can we make adaptive reliability-weighted pooling the next candidate comparison, while retaining the single-source and fixed-mixture baselines, or does another window already have a concrete pooling rule that should be tested first?
