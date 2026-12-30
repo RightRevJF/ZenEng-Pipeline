@@ -145,7 +145,7 @@ Deep reading has found a printed order on lines of the same notes (21:40). A lin
 
 **What follows, if it is the ending.** At one cost, a high end must be paid for by a fall before it, and a low end must be bought by a rise. Of the 101 twins of dear 7, the nine that end on the top note have on average 2 dear pairs of 10 in the rest, and the fifteen that end on the bottom have 7. **So at equal effort the glad line is a valley and the sad one an arch:** down and then up at the last, against up and then down. *That is a shape for whole lines which nobody put in.*
 
-**A new thing it says of people, if it is the climb.** What the body tells is *stirred* or *still* (section 3). The hearers were offered only "happy" and "sad", which differ in both. **Offer two answers that are equally stirred, such as glad and angry, and the order of the notes will sway nobody.**
+**A new thing it says of people, if it is the climb.** What the body tells is *stirred* or *still* (section 3). The hearers were offered only "happy" and "sad", which differ in both. *(Mended: that is the first study only. In the second they had "type 1" and "type 2", and the lean came back without the words. So one study alone shows that it is toward happy: deep reading, 23:41.)* **Offer two answers that are equally stirred, such as glad and angry, and the order of the notes will sway nobody.**
 
 **Against the climb, from deep reading's own table:** louder is no happier, though it costs more. A higher tune is taken for more *peaceful,* and not for more stirred. *Effort is not all of it. How much of it is, is the question.*
 
@@ -169,7 +169,7 @@ Deep reading read the printed figure (Mednicoff and others 2018, 73 people). **2
 
 **(a) Not a fade: a step.** I first tried to get the weights from the fading that our equation has already: a rise counts less the longer ago it came, by a factor a for each note. For four notes that puts the middle weights at 2a²/(4 + a + a²) and (3a + a²)/(4 + a + a²). *The second place can then never have more than half the weight of the third, whatever a is.* Print gives it 0.57 of it. (How wide the margin is I do not know.)
 
-**Now suppose instead that every rise counts alike, at a share r, except the rise into a note that nothing follows, which counts in full.** Then the middle weights are 2r/(4 + 2r) and 4r/(4 + 2r). *With r = 1/3: 0.14 and 0.29. Print: 0.16 and 0.28.* One number gives both. **But I saw the weights before I wrote this, so it is a fit and not a forecast.** r is a fact about hearers. It is not taken from songs.
+**Now suppose instead that every rise counts alike, at a share r, except the rise into a note that nothing follows, which counts in full.** Then the middle weights are 2r/(4 + 2r) and 4r/(4 + 2r). *With r = 1/3: 0.14 and 0.29. Print: 0.16 and 0.28.* One number gives both. **But I saw the weights before I wrote this, so it is a fit and not a forecast.** r is a fact about hearers. It is not taken from songs. *(Mended, after deep reading read all six printed sets, 23:41: the step misses them by 19 and an even fade by 27, so it is the better guess and not proved. **And r is not one number:** 0.33, 0.56 and 0.66 for slow notes, 0.07, 0.35 and 0.04 for quick or repeated ones. See (e).)*
 
 > **In one sentence: a note speaks up when nothing comes after it to take its place.**
 
@@ -188,6 +188,19 @@ with [k] = 1 + q + … + q^(k−1) and q = ½^θ, as in A36. *Proof:* E = p + E(
 
 - **One turning.** The end falls by habit, for a low end is cheap. A meaning that wants it high must outbid the effort: **line ends rise only when λ > θ.** At λ = θ every last note is as likely as every other, whatever the rest of the line costs. *Below that, a glad song still mostly falls at its ends. It only falls less often than it would have.* So a hearer must judge a high end **against how dear this song's lines are,** and not by itself.
 - **How much of the wall comes down.** The 101 twins of dear 7 part into six kinds by their last note: 15, 20, 22, 20, 15 and 9. **Of 6.7 hidden bits, 2.5 are now seen and 4.1 are still hidden.** Over the freest maker, about a third or a little more of the hidden part is seen. *Six in ten bits of the wall still stand.*
+
+**(e) Why r moves with speed** (added 30 Dec 00:06; *the slow and quick values were known to me, the note lengths were not*). Suppose a note is taken up while it lasts, and goes on being taken up until another takes its place. And suppose the chance of its being taken up in the next moment does not depend on how long it has already been waiting. Then what is missed after a long hold is what is missed after its first half times what is missed after its second:
+
+> **1 − r(k times as long) = (1 − r)^k**
+
+*Proof.* The only smooth law with that property is ½^(length ÷ a constant). ∎ The constant is the hearer's, and it drops out of this line. **The last note has all the time there is, so it counts in full.** *The step is then not a second assumption. It is what this law does at an end.*
+
+*Forecast, for the printed sets:* between two speeds, log(1 − r) stands in the same ratio as the note lengths. **If r does not grow with the length of the note, or grows far out of that ratio, (e) is struck.** (The margins are wide, so print may not decide.)
+
+*What it says of a whole line:*
+1. **A held note speaks where it stands,** and a rest after a short note does the same as holding it. *So the silence is not what matters. What matters is that nothing takes the note's place.*
+2. **A quick run says what its last note says,** and hardly anything else.
+3. *For a maker:* the tune's meaning lies in its long notes and its ends. The quick ones carry him there, and cost effort, but tell little.
 
 **(d) What is not settled, and matters most:** whether the sign is *glad* or *stirred.* If stirred, section 3 stands as it is, and one word must still say which.
 
