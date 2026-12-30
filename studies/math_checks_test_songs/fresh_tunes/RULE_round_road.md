@@ -48,7 +48,7 @@
 - **Loudness and height are the only things moved.** A round in other things (the colour of the key, or words) is not reached.
 - **Twelve hearings,** as in the other rules.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after first principles 07:13)
+## Amendment, 30 Dec 07:38 ET, before anything is run (test songs, after first principles 07:13)
 - **First principles' cleaner pair is added, and the stake moves to it:**
   - **A C B A B C A:** a road and then the same road backwards. By A44 (ii) it leaves nothing.
   - **A B C A B C A:** round twice, the same way.

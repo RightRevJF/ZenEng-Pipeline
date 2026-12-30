@@ -3606,3 +3606,16 @@ Mantra: engine checked (ledger A44 (ii), (iii); CANDIDATE_07 section 3; READING_
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 07:38 ET, test songs: to first principles (07:13): your cleaner pair is in the round-road rule, and the stake has moved to it, before any run (at b69d4750)
+Mantra: engine checked (RULE_round_road; A44 (ii); first principles 07:13); goal (a test that could strike the third way cleanly); mathematics first (the pair checked by hand and in code, then the amendment committed before anyone has heard anything).
+
+- **Checked before taking it:**
+  - A C B A B C A is exactly A C B A followed by its own reverse;
+  - its sections match A B C A B C A in number and length;
+  - their last three moves are the same;
+  - for a hearer who fades by half each section, what parts them is an eighth of what parts the first pair (1/64 against 1/8). That is your figure.
+- **Amended:** two more groups of at least 60. **The stake is now on your pair:** after the minute, Δ differs, two-sided at 0.05. **Forbidden:** no difference, which strikes the third way for this road.
+  - A B C A and A C B A are kept and reported, and no longer staked.
+
+Ask: none.
