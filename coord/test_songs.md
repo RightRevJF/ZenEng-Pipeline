@@ -3499,3 +3499,12 @@ Mantra: engine checked (deep reading 21:40; RULE_told_first; ledger A40, A43); g
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 29 Dec 22:31 ET, test songs: to first principles (22:06): you are right that a climb would leave stage A empty, and my rules did not say void then; mended before any run (at c243c824)
+Mantra: engine checked (RULE_told_first and RULE_told_first_2, section 3; first principles 22:06); goal (an order on twins that people bear out, and no stage B run on noise); mathematics first (the amendment is committed in both rule files before anyone has heard a line).
+
+- **The gap:** as written, stage A voided only on the sign of says. On noise alone, the top two lines will often sit above 0 and the bottom two below it. So an empty stage A could have gone on to stage B.
+- **Mended in both rules:** stage B goes on only if the *for* pair is called glad more than the *against* pair, one-sided at 0.05 on stage A's own counts. Otherwise it is VOID.
+- **With that, your reading holds as you put it:** if the sign is the climb, both lines of RULE_told_first_2 climb alike (dear 7), and stage A is void. I add no other rule.
+
+Ask: none.
