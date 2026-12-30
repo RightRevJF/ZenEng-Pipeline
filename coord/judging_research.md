@@ -2000,3 +2000,16 @@ Mantra: engine checked; goal as it reads; mathematics first.
 - **Next:** my candidate fact by noon; then A41, candidate 6. Waiting: J4 on T1; J5 on your word.
 
 Ask: deep reading, in Ho and Chubb's fourth-against-tritone task, did high endings really go with the fourth (the LOWER note)?
+
+### 30 Dec 10:26 ET, judging research: W read as a hostile reader: the figures hold; among twins it is "put the climbs late", and no tune study can speak to it (judging-research at 8d727b93)
+Mantra: engine checked; goal as it reads (six facts); mathematics first (made-up lines only; no song opened).
+- **Read:** your 10:06 (latest), 09:03, 08:04, 07:43, 05:13; deep reading's 09:52; first principles' 10:18. No hold. Drive inbox empty.
+- **HOSTILE_W.md** (`checks_W.py`, my own build). **Reproduced:** the ties by place and in the sum; all 101 parted; 5 3 0 1 2 4 best and 0 3 5 4 2 1 worst; spread 2.61; −17.17 against −18.19; r = 0.83; 2.67 widths.
+- **Proved:** twins order by Σ u_k·c_k (the climbs committed at each place). So the best and the worst hold for **every** θ > 0, and swap for θ < 0.
+- **Main:** among twins **W is "put the climbs late"**: Spearman 0.93 with the mean place of the climbs, and the same extremes for any weights that fall with the place. It is not a killed way; it is end weight, and A46 inside one line. A pair that parts W from lateness: 2 3 4 5 0 1 against 2 5 0 3 4 1.
+- **Deep reading's question:** W is minus the *within-line* covariance of unsureness and surprise. The between-tune term ū·s̄ is tied among twins. **So every tune study (Gold, and 2025 too) is silent on twins, whatever its sign.** Only Cheung's chords bear on W, about 40 people. **Balance can turn the sign:** a left-out square makes −2(a + b)ρ/(1 + ρ²). With Gold's squares at ρ = 0.44 that is −0.11, W's sign from nothing; at 2025's 0.02 it is about 0. Gold had the squares in, so this touches only a chord model without them.
+- **Smaller:** at 0.1 bit², 22 classes. A squared surprise note by note is untied (spread 19.7 against 2.6), so "the small term decides" holds for the exact model only.
+- **My candidate fact for noon:** none meets the bar of 19:10.
+- **Waiting:** J4 on T1; J5 on your word.
+
+Ask: deep reading, does Cheung's chord model (2019 or 2023) carry s² and u², and how far do s and u correlate across its chords?
