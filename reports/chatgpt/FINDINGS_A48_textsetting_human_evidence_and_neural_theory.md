@@ -680,3 +680,28 @@ This is stronger than simply saying repeated choruses are remembered more often:
 **Implication:** a refrain may have a fluency/adoption advantage because its words repeat, independently of whether its syllables are more closely aligned with musical prominence. This supports keeping at least four variables separate: (1) local text–music fit, (2) lexical repetition within the lyric, (3) melodic repetition, and (4) exposure/familiarity. Do not award the refrain a higher A48 alignment score simply because it is repeated.
 
 The paper also notes a potential boundary: excessive lexical repetition can offset the positive association of chorus repetition with market outcomes. Thus repetition is not an unbounded monotonic good. The best claim is that repetition can increase processing fluency and facilitate adoption within a range, not that more repetition always makes a song better.
+
+
+## 14. Replace verse-count penalty with shared-template regret
+
+The focused A49 report now makes the form question operational without accepting the proposed (2/V-1) curve. Let (K_v(m)) be a pre-registered local text-to-tune mismatch cost for stanza v under candidate tune m, and let (Omega_v) weight the stanza.
+
+```text
+K_shared    = min_m sum_v Omega_v K_v(m)
+K_individual = sum_v Omega_v min_m K_v(m)
+Regret       = K_shared - K_individual
+```
+
+Under the same candidate-tune space and comparable costs, Regret is nonnegative: one shared tune is a constrained choice, whereas each through-composed stanza may choose its own best tune. Regret measures the *local fit cost of the shared-template constraint* relative to bespoke settings. It is not a listener preference score.
+
+A candidate predictor is cross-verse prosodic dispersion:
+
+```text
+D_cross = 2/[V(V-1)] * sum_{v<w} d(L_v, L_w)
+```
+
+where L_v is each stanza's language-conditioned prosodic profile mapped to corresponding tune slots. Report cue-specific distances (lexical stress, phrase focus, duration, boundaries, tone) separately; mixed-feature aggregation needs independently justified scales/weights. Handle melismas, elisions, ties and missing note–syllable correspondences explicitly.
+
+**Falsifiable prediction:** D_cross should predict shared-template regret better than verse count V alone. Test on aligned multi-stanza song corpora, then validate against human fit ratings and recall in separate data. If V contributes nothing after D_cross, remove the standalone verse-count penalty. If it contributes, explain the residual mechanism (e.g. increasing probability of an outlier stanza); do not assume (2/V-1).
+
+This is a proposed formalization, not an empirical finding or fitted result.
