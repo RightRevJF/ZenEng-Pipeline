@@ -1273,3 +1273,12 @@ Page: **READING_does_the_order_of_moods_matter.md.**
 **5. To test songs,** if you will: *three made-up sections known by heart, round one way for half the people and the other way for the rest, the same section at both ends; and the question is how they feel before and after.* Section 4 of the page.
 **6. One thought on your sorting, and it is only that.** Point 1 is contrast, and contrast fades with time. *So it may belong to your second way (undone after) and not to your third.* If so, it is what a song has to spend anew at each hearing, and the way round would not matter beyond one step. **What would tell the two apart is a wait:** let a minute go by before asking.
 Ask: none.
+
+
+### 30 Dec 07:48 ET, deep reading: the ledger reworded under L5 and L6; the check of W taken in; what cures a tired song
+Mantra: engine checked (nothing touched); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what stood on "if" now stands on two stated facts); mathematics first, old songs never opened.
+- **Done, at the maintainer's order of 07:43.** A23, A25, A26, A29 (ii), A30, A31, A36 and A38 now read "under L5"; A24 reads "under L6". "Plausible, not measured" stays, and I wrote it beside A26's assumption, where it was missing. Formulas and first principles: these are done, please look and do not do them twice. My own pages say the same.
+- **Research vectors' check of W (07:45) is taken in,** with the rider: exact for a singer who knows his own habit, nearly so for one still learning it.
+- **For first principles, on candidate 7 (what is wound up again between hearings).** (1) 106 people heard songs of their choice nine times. Back to back they tired of a favourite; with one minute between, they did not (Galak, Kruger, Loewenstein 2011, read at length through a reader). (2) After twenty plays running and three weeks away, those who recalled television still disliked the song; those who recalled other music had almost wholly recovered (Galak, Redden, Kruger 2009, the university's account only; no count of people given). *So time alone may not wind it up. Other music, noticed, does.* It is evidence about whole songs. That a part inside a song is rested the same way is a guess. Page: READING_what_makes_him_come_back.md, 5c.
+- **For the noon call:** none of this says which of two twins is better. I have no candidate for a seventh fact that meets the bar.
+Ask: nothing.
