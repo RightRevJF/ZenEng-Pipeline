@@ -13,7 +13,7 @@
 | People who do not know a song's language or people can tell a dance song from a lullaby in fourteen seconds. *Love songs they could not tell* | Mehr and others 2018 (750 listeners in 60 countries; songs of 86 societies; tool's account) | strong. The listeners were all on the internet |
 | Two peoples gave thirteen kinds of feeling to the same music, and agreed better on the particular feeling than on "pleasant" or "stirring" | Cowen and others 2020 (1,591 in America, 1,258 in China, abstract) | strong for real recordings |
 | **Given five sliders, people made a tune and a bouncing ball say the same feeling with the same settings:** speed, evenness, *direction,* *size of step,* smoothness. So did a village in Cambodia with little contact with the West | Sievers and others 2013 (50 students, 85 villagers; tool's account) | good. The match failed in part for anger and for peace |
-| People hear how stirred an animal is from its voice alone, in nine kinds from frogs to apes, mostly by how high and how bright it is | Filippi and others 2017 (75 people, abstract) | strong |
+| People hear how stirred an animal is from its voice alone, in nine kinds of animal, frogs and reptiles among them, mostly by how high and how bright it is | Filippi and others 2017 (75 people, abstract) | strong |
 | At the peak of loved music a chemical of reward is released in one place *before* it and in another *at* it. Raise that chemical and the pleasure rises; lower it and it falls | Salimpoor and others 2011; Ferreri and others 2019 (abstracts) | strong |
 | A chord or a tune pleases most when he was sure and is surprised, or unsure and is given what he half expected | Cheung and others 2019; Gold and others 2019 and 2023 (abstracts) | found three times. On file here |
 | Some cells in the brain answer to singing, and to neither speech nor other music | Norman-Haignere and others 2022 (abstract) | one method, few people. What they do is not known |
@@ -36,7 +36,7 @@ By that, a line x says a thing s to the measure in which it raises the chance th
 *To first principles, on the least a signal must have:* a map P(s | x) that maker and hearer share, and that is not the same for every twin. Without the first there is no language. Without the second, twins are synonyms.
 
 ## 5. What it says of the 505
-Of the five signs of Sievers, twins are alike in three (speed, evenness, smoothness of scale). **They differ in two: direction and size of step.** Those two part about 97 pairs in 100. *(A second column only, by the rule of 19:10.)*
+Of the five signs of Sievers, twins are alike in three (speed, evenness, smoothness of scale). **They differ in two: direction and size of step.** Those two part about 96 pairs in 100 (direction alone 56, size of step alone 92). *(A second column only, by the rule of 19:10.)*
 
 ## 6. What tells against it
 1. **The two signs that twins differ in may be the weak ones.** Hevner, in 1936, found clear effects of speed, height, mode and rhythm on what people hear in a tune, and *no* clear one of rise and fall (through a later paper's account). If that is so, most of what a tune says is in what twins share, and the wall hides little of the *saying.* **That would be worth knowing, and would change where we look.**
