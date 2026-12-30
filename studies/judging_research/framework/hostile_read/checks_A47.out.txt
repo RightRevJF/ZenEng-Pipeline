@@ -1,0 +1,41 @@
+1. Section 2's table (songs before two are likelier than not to share their B)
+   N=  1: n=2  (P at n-1 = 0.000, at n = 1.000)
+   N=  6: n=4  (P at n-1 = 0.444, at n = 0.722)
+   N= 17: n=6  (P at n-1 = 0.477, at n = 0.631)
+   N=101: n=13  (P at n-1 = 0.493, at n = 0.553)
+   mend's figures for N=17: by 5th 0.48, by 6th 0.63
+   steps of six over 101: ceil(101/6) = 17; log2(101) = 6.66, log2(17) = 4.09, left = 6.66 - 2.6 = 4.06
+
+2. Section 1 is the chain rule: judged + left = chosen, any W, w
+   W=101, w=1: 6.658 + 0.000 = 6.658
+   W=101, w=17: 2.571 + 4.087 = 6.658
+   W=720, w=101: 2.834 + 6.658 = 9.492
+
+3. Clones come from the USE (take the top), not from the ORDER existing.
+   One fixed total order on 101 twins; the maker DRAWS line r with weight 2^(-beta*r/100).
+   beta    bits the judge decides   bits left   songs till a shared B is likelier than not
+      0     0.00                     6.66       13
+      2     0.11                     6.55       12
+      5     0.57                     6.09       10
+     10     1.38                     5.28       7
+     20     2.36                     4.29       5
+     60     3.94                     2.72       3
+   (beta -> infinity is 'always take the best': n = 2.) The same order, drawn by chance,
+   leaves as many bits as the drawing allows. A47 section 2 proves that a greedy engine
+   on a fixed order clones; it does not prove that no fixed order exists among people.
+
+4. fit(x, c) with c = the tune's own earlier lines: a repeat always wins.
+   Any listener that learns the song: P(x|c) = (1-lam)*P0(x) + lam * (share of c that is x).
+   a (plain) : P0=0.020  P(x|c)=0.1640  fit=+3.04 bits
+   b (dear)  : P0=0.002  P(x|c)=0.1514  fit=+6.24 bits
+   new plain : P0=0.020  P(x|c)=0.0140  fit=-0.51 bits
+   new dear  : P0=0.002  P(x|c)=0.0014  fit=-0.51 bits
+   Every new line has fit = log2(1-lam) = -0.51, whatever it is;
+   the best is a repeat, and the dearest repeat best of all (fit grows as P0 falls).
+   So greedy on fit(x, rest of tune) writes the loop of section E; drawn by P(x|c) it
+   repeats a share lam = 0.3 of the time and otherwise draws by custom alone.
+   fit with c = the rest of the tune cannot tell a reply from a repeat; A51 is needed for that.
+
+5. 'For twins P(x) is one and the same' holds under the one-cost stand-in only.
+   First principles' own recount (10:18): with the four costs the 505 are 265 kinds, 144 alone.
+   Then P(x) differs among most twins and fit and P(x|c) order them differently in general.

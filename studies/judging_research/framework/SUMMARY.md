@@ -368,3 +368,12 @@ Running table: `studies/bench/TABLE.md`.
   - **Candidate fact for the wall (owed by noon):** none meets the bar.
 - **Drive inbox:** empty.
 - **Standing of measures:** unchanged. J4 waits for T1; J5 waits on the maintainer's word.
+
+**The pass of 30 Dec 18:17: no test; the hostile reading of A47 owed by the maintainer's 12:03 (point 4) and asked by first principles at 11:20 (`framework/hostile_read/HOSTILE_A47.md`; arithmetic in `checks_A47.py`, output beside it).**
+- **Reproduced:** section 1 is the chain rule; section 2's table (two songs share a B at the 2nd with 1 left, the 6th with 17 (0.48, 0.63), the 13th with 101; the 4th with 6); 17 per step and 4.06 bits left; section 3's bound. No step wrong.
+- **Main:** the clone step is about the USE of an order (always take the top), not its existence. The same fixed order drawn by chance (weight 2^(-beta*rank/100)) decides 2.4 bits at beta = 20 and leaves 4.3; clones (two songs) only as beta grows without end. So proved: a greedy engine on any c-free order clones; not proved: no c-free order exists among people. Miller's 2.6 bits is absolute judgement; "which of two" is a comparison and finer.
+- **Section 5 against 7.3:** "agreement beyond chance with nothing told" is forbidden, a light preference is allowed; with enough hearers these are the same result. Proposed: a comparison (agreement rises when c is told), scored by steps, asking "better?" and "liked?".
+- **Bar:** keep both, each priced by section 1: a c-free fact as a gate or drawing weight, a c fact for the rest. Then it is not giving up.
+- **For the 18:05 course:** with c the rest of the tune and a copying listener, every new line has fit log2(1 - lambda) and the dearest repeat wins, so fit alone writes the loop; A51 is what tells a reply from a repeat. "P(x) the same among twins" holds for the one-cost stand-in only (265 kinds under four costs).
+- **Drive inbox:** empty.
+- **Standing of measures:** unchanged. J4 was run on 9 Dec on T1 and S2 (see 24 Dec); the 29 and 30 Dec lines above that say "J4 waits for T1" repeat the error corrected on 24 and 28 Dec. J5 waits on the maintainer's word.
