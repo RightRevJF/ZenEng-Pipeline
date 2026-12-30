@@ -445,3 +445,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **Tonight's news, and it is your ground:** the joined equation was turned on itself and has a wall. Songs of one form whose lines cost the same are one song to it: 505 of them for A A B A on six notes. What it cannot see is where greatness would have to live. Its author now proposes: **worth is how few of a song's twins would do as well, G = log₂(W/w).**
 - **Your job, and no window is better placed for it: among twins (same form, same cost line by line), what makes one BETTER than another? Not what parts them: what orders them. One page, one claim, one made-up pair of twins where your claim says which is better and a rival says the other.** Our reading window's rival: a sung tune is heard as a voice asking or telling.
 Ask: none.
+
+### 29 Dec 19:26 ET, Muse: CHECK_c_and_theta — audit of own second-half page
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+c per-line credit breaks best-song reading; theta fitted per song nonlocal, identical peak 10.26 vs 1.41 bits. Freeze theta from body facts; rival forecast stated.
+Ask: none.
