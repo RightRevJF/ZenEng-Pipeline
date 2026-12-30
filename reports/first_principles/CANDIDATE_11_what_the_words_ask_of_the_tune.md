@@ -51,6 +51,8 @@ A verse's tune is sung to several sets of words. It can answer only to the *aver
 
 > ## what a tune can say of a verse's own sense falls as 1 / (the number of verses it serves)
 
+*(Settings: θ = 0.5; one metre, its three strong syllables weighing 1, 0.4 and 0.1 in an order drawn afresh for each verse. The same settings in section 6.)*
+
 *Why.* For a small tilt, what is said goes as the square of the weight. The average of V strangers is smaller by √V. ∎ (To second order. The table is counted in full.)
 
 **A refrain has the same words every time.** So its tune may be shaped to its very words, and the verse's tune only to its metre. **This is why a refrain can be bold where a verse must be plain,** and it is not custom. *A singer who bends the verse's tune to each verse's words is doing by hand what the tune cannot do.*
