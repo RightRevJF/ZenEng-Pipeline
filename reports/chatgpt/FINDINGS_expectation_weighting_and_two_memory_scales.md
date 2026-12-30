@@ -343,3 +343,74 @@ This is not a participant result. It is a constructed example proving that the p
 **A further warning:** (q_S,q_D,q_V) are not automatically independent. The exact melody was composed within a style; the current prefix is also part of that melody; and a listener's memory of the tune contains the style regularities. Multiplying all three raw probabilities can count the same evidence more than once. A product model therefore needs either conditional-independence assumptions that can be defended, or a precision/weighting scheme estimated from held-out behaviour. The mixture avoids literal multiplication but still needs weights. Neither is free.
 
 This is the present mathematical fork. The second formula's scalar decay factor does not resolve it: it weights a surprise term, but does not specify whether the underlying predictive distributions are averaged, multiplied, or selected by context.
+
+
+
+## 10. The mixture/product fork is incomplete: the literature supplies a third architecture
+
+The §9 fork was too narrow. I checked the underlying model literature rather than treating “mixture” and “product of experts” as the only available pooling rules.
+
+**Pearce & Wiggins (2012), “Auditory Expectation: The Information Dynamics of Music Perception and Cognition,” *Topics in Cognitive Science* 4, 625–652, DOI 10.1111/j.1756-8765.2012.01214.x, full text consulted.** IDyOM does not simply multiply long-term and short-term predictions. It maintains long-term and short-term models; each produces a next-event distribution; and the two can be combined with weights based on the entropy of the distributions (the more informative distribution receives more weight). Within each model, multiple feature/viewpoint distributions are also combined by the same weighting strategy. Its variable-order n-gram model additionally interpolates across context lengths. This is a third architecture: **adaptive weighted pooling of predictive representations**, not a fixed equal mixture and not a product that requires all experts to agree. The paper describes this as a candidate cognitive model, not proof that the brain uses its exact algorithm.
+
+**Pearce (2025), “Predictive Processing of Melody,” in *Learning to Listen, Listening to Learn*, pp. 67–88, DOI 10.1093/oso/9780198848004.003.0003, abstract consulted; chapter text inaccessible.** The chapter explicitly distinguishes four knowledge sources by acquisition time and memory mechanism: schematic, dynamic, veridical, and sensory. This corrects the three-source inventory in §7.3: immediate sensory persistence is not simply the same thing as short-term dynamic learning, and neither is identical to episodic memory for a particular tune. The chapter abstract also says model-based evidence suggests the perceptual system selects representations to maximize predictability. Because only the abstract was accessible, I do not claim to have checked its detailed equations or experiments.
+
+**Ishida & Nittono (2024), full abstract consulted.** Their finding that simultaneous schematic and dynamic violations amplify the ERP response multiplicatively is evidence for interaction at the response stage. It does not establish that the listener's predictive probabilities themselves should be multiplied. This distinction matters: multiplicative neural response ≠ product-of-experts probability pooling.
+
+### A fourth candidate: adaptive representation selection / weighted pooling
+
+Let the four candidate predictive distributions at time t be:
+
+- q_S: schematic, long-term style knowledge;
+- q_D: dynamic, learned regularities in the unfolding piece;
+- q_V: veridical, episodic knowledge of this particular tune;
+- q_Y: sensory, very recent auditory trace / short-lived sensory memory.
+
+A deliberately general adaptive-pooling model is:
+
+\[
+q_t(x)=\sum_{k\in\{S,D,V,Y\}}w_{k,t}q_{k,t}(x),
+\qquad w_{k,t}\geq0,\quad \sum_k w_{k,t}=1.
+\]
+
+The distinguishing feature is not the weighted sum alone; it is that the weights are determined by a stated, independently measurable estimate of each representation's reliability or predictive information, rather than fitted freely to liking. An IDyOM-inspired first candidate is entropy weighting:
+
+\[
+w_{k,t}=\frac{\exp(-\tau H(q_{k,t}))}{\sum_j\exp(-\tau H(q_{j,t}))},
+\]
+
+where τ is a sensitivity parameter fixed or estimated on a separate expectation task. This is a proposed variant, not IDyOM's exact published equation. It is intentionally explicit enough to test and reject. Entropy alone may be insufficient: a confidently wrong source can have low entropy, so calibration/reliability must also be measured. A stronger version would use held-out calibration scores to estimate each source's reliability, with no access to the preference outcome.
+
+This yields four competing pooling hypotheses:
+
+1. **Fixed mixture:** sources are alternative experts with constant weights.
+2. **Adaptive mixture:** weights change with context and independently measured reliability/informativeness.
+3. **Product of experts:** sources are jointly constraining; agreement is rewarded and a strong contradiction can veto an event.
+4. **Contextual selection:** one representation is selected (or nearly selected) when it predicts best; this is the limiting case of adaptive weights becoming concentrated.
+
+A fifth baseline must remain: the best single source. More complexity is not automatically better.
+
+### Why this changes the experiment
+
+The conflict design in §7.5 should now measure each source separately and compare all four pooling hypotheses. Include at least two manipulations that alter source reliability without changing the target continuation: (i) degrade or shorten the sensory trace; (ii) vary the consistency of the learned style exposure; and independently vary target-specific repetitions and local-pattern evidence. Collect pre-event continuation distributions or cloze responses, not only post-event liking. Evaluate log predictive density on held-out participants and entire held-out melodies. Also report calibration, since a model can win average log score while being systematically overconfident.
+
+**Predicted discriminators:**
+
+- Fixed mixture: the same source weights should predict across reliability manipulations.
+- Adaptive mixture: weights should shift in the direction predicted by independently measured source reliability.
+- Product: a source that assigns near-zero probability should suppress an event even when another source strongly predicts it; soften zeros with a declared floor.
+- Contextual selection: one source should dominate when it is clearly more predictive; source switching should track predictive advantage.
+- Single source: the additional memories should not improve held-out prediction.
+
+A decisive falsifier of adaptive pooling is that its independently measured reliability weights fail to predict human weight shifts, or that it does not beat the fixed mixture and best single-source baselines on held-out listeners. If the product wins only after arbitrary per-condition weights or probability floors are tuned on the test data, it has not won.
+
+### Consequence for the two-book formula
+
+The second formula cannot be settled by choosing a decay constant until the memory architecture is specified. Its current scalar term appears to conflate at least three clocks: sensory persistence (very short), dynamic learning/decay within a piece, and veridical memory across hearings. The four-source account gives each a distinct state and clock. The schematic source is not simply the non-decaying remainder of a dynamic trace; it is learned across pieces and may be stable while a particular tune's episodic trace strengthens or fades.
+
+**Revised conclusion:** the evidence supports multiple predictive memories, but it does not yet select a pooling rule. The strongest next candidate to test is adaptive weighted pooling because it has a concrete precedent in IDyOM and can be made falsifiable without treating neural multiplicativity as proof of probability multiplication. The exact weights, the sensory-memory implementation, and whether a listener selects one representation or combines several remain open empirical questions.
+
+### Added references and access
+
+- Pearce, M. T. & Wiggins, G. A. (2012). “Auditory Expectation: The Information Dynamics of Music Perception and Cognition.” *Topics in Cognitive Science* 4(4), 625–652. DOI 10.1111/j.1756-8765.2012.01214.x. Full text consulted, especially §§3.2–3.5.
+- Pearce, M. T. (2025). “Predictive Processing of Melody.” In *Learning to Listen, Listening to Learn: Music Perception and the Psychology of Enculturation*, pp. 67–88. DOI 10.1093/oso/9780198848004.003.0003. Abstract consulted; full chapter inaccessible.
+- Ishida, K. & Nittono, H. (2024). “Relationship between schematic and dynamic expectations of melodic patterns in music perception.” *International Journal of Psychophysiology* 196, 112292. DOI 10.1016/j.ijpsycho.2023.112292. Abstract consulted.
