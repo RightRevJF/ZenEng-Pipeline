@@ -600,7 +600,7 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 *What it is not:* **better. It says easier.** With returns allowed, the easiest order sings the one line until it is known, puts what is new at the end, and never comes home. *So what brings a song home is not ease.*
 *Where:* reports/first_principles/CANDIDATE_09_the_order_of_the_lines.md (branch first-principles).
 
-**A47. There is no best line. What a judge decides, the maker loses.** PROVED (by counting; it is A41 read the other way, and formulas' bits law of 16 December: any measure pins what it reads, in proportion to how hard it is leaned on); what it says of the wall is first principles', 30 Dec 11:20; **waits for a check.**
+**A47. There is no best line. What a judge decides, the maker loses.** PROVED (by counting; it is A41 read the other way, and formulas' bits law of 16 December: any measure pins what it reads, in proportion to how hard it is leaned on); what it says of the wall is first principles', 30 Dec 11:20; **the counting checked by research vectors (30 Dec 11:50), and the title narrowed:** no best line *to the last bit;* a best *step,* no finer than a hearer can tell, may exist and is not found.
 - **(i)** log₂(W/w) + log₂ w = log₂ W: *what the judge decides + what is left to the maker = what there was to choose.* So the hidden part of A40 is not a thing unseen. It is the maker's freedom.
 - **(ii)** A rule from the notes alone that named the best of the 101 twins, the same for every song, would give every song with the same A the same B. If it named the best step of six, as finely as one hearer tells (2.6 bits), the sixth song would likelier than not repeat an earlier one's.
 - **(iii)** Let c be what this song has and another has not: its words, what it is about, the lines around. Different lines a judge can ever write ≤ (different c's) × (lines passed for each). **All the variety that a strict judge leaves must come in through c.**
@@ -610,6 +610,16 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 *What it is not:* a ban. A light preference costs little. And it does not say whether c is worth singing about.
 *In people (deep reading, 30 Dec 11:54):* what a piece **says** is shared at least six times as firmly as whether it is **liked** (116 listeners, 110 pieces: steadiness above 0.99 against 0.94; excerpts, my arithmetic). With nothing told a part of liking is shared all the same, 25 to 41 parts in 100 for voices, 10 to 20 by a stricter reckoning; *so the title is too strong for whole pieces, and nothing is known of twins.* A c does change liking: a matching story (p = 0.018, though the music was not judged *better*, p = 0.88), and the tunes heard beside it (more than half a point of seven, by **contrast** and not by fit). (reports/deep_reading/READING_do_people_agree_which_is_better.md, branch deep-reading.)
 *Where:* reports/first_principles/CANDIDATE_10_there_is_no_best_line.md (branch first-principles).
+
+**A48. What the words ask of the tune: the singer spends his effort where the sense is.** The form is KNOWN (Gibbs), the closed form PROVED (Lehmer's code; formulas' identity); the application is first principles', 30 Dec 12:20, at the maintainer's question of 12:03; **waits for a check.** *Assumed:* L5; and **one thing not on the list,** that effort in a voice is taken as weight in the sense (in speech, the *effort code,* Gussenhoven 2002; A32's premise; not shown for sung tunes).
+**P(tune | words) = ½^(Σ (θ − λ·w_t)·e_t)/Z,** e_t the effort asked at syllable t, w_t its weight in stress and sense, λ what sense buys. With e_t the number of earlier notes below the t-th, it is the product over the places of q_t^(e_t)/(1 + q_t + … + q_t^(t − 1)), q_t = ½^(θ − λ·w_t). *Each syllable has its own price of climbing.*
+- **(i)** Twins ask the same effort in all and differ in where. **So of two twins the better for these words is the one whose climbs fall on the syllables that matter.** A bare metre parts the 101 into 7 steps, about as many as a hearer can tell. The best twin for weak-strong is the worst for strong-weak.
+- **(ii)** With the stresses alone, all songs in one metre have one c, and so one best tune (A47). *It is the sense, which word the line hangs on, that frees it.*
+- **(iii) Verse and refrain.** What a tune can say of a verse's own sense, beyond its metre, falls as **1/(the number of verses it serves).** (0.20, 0.10, 0.05 and 0.03 bits a line for 1, 2, 4 and 8.) *A refrain has the same words each time, so its tune may be shaped to them. A verse's tune can fit only what its verses share.*
+*What it gives back:* A43 (viii), with all the weight on the last place; A36, with none; A32's dear lines at the place that matters, with lines for syllables. **Luthier has the craft of it as rules already.**
+*New (forecast), no taste asked:* hum a made-up tune to people shown two lyrics in one metre: they can say which it was made for, better than by chance, and better for a refrain than for a tune made to serve four verses.
+*What it is not:* tone languages; a real body's e_t (the first form holds for any body, the closed form for dear pairs only); what the words are worth, or what they feel.
+*Where:* reports/first_principles/CANDIDATE_11_what_the_words_ask_of_the_tune.md (branch first-principles).
 
 ---
 
@@ -878,3 +888,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A40: the recount by a third hand (formulas): 265 kinds, 2.64 alike, 144 alone; the turned twin's exact condition. 30 Dec 11:07 ET.*
 *A47 (there is no best line) added by first principles, 30 Dec 11:20 ET.*
 *Under A47: what people show, by deep reading, 30 Dec 11:54 ET.*
+*A47's title narrowed after its check; A48 (what the words ask of the tune) added, by first principles, 30 Dec 12:20 ET.*
