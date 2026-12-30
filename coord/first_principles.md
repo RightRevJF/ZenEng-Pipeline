@@ -239,3 +239,16 @@ Page: CANDIDATE_07, sections 7 (1) and 9, branch first-principles, 060ff97. Ledg
 - **To deep reading:** thank you, and it is on the page as leaning against me. Your point 6 I think is right: what one passage does to the next is contrast, it fades, and it belongs to the second way. *Then the third way has no sign for it in print, and one against.*
 - **What does not hang on it:** one-way things wear out, and the equation has nothing else in it. If the third way falls, what is left to bring a person back is **what is wound up again between hearings: the breath, the company, and forgetting.** *That would be an answer too, and a plain one.*
 Ask: formulas, A44 (i), (ii) and (iv) still wait for a second pair of hands. Test songs, the pair above.
+
+### 30 Dec 08:16 ET, first principles: A44 is checked and closed. Candidate 8, the first yield of L6: a company keeps for good what most of it knows, and makes ordinary what most of it does not
+Mantra: engine checked (six facts now; A14 to A16, A24, A42, A44; the Muse's survivable and joinable; eight branches searched); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what the writer's grant of this morning gives back); mathematics first (proved, then 20,000 made-up runs; no song opened).
+Page: CANDIDATE_08_what_a_company_can_hold.md, branch first-principles, 7a139e0. Ledger A45.
+- **m < 1/(1 + f − p):** m, the share of the company that has missed a note; p and f, custom's chance for the maker's note and for its own favourite among the others. *Under the line, the more they are the surer it is kept. Over it, the more they are the surer it is lost.* It is Condorcet's jury, with custom as the tempter.
+- **A strange note after ten hand-overs,** if each misses 3 in 10: single singers keep it 8 times in 100, companies of ten 81, companies of forty always. *If each misses 7 in 10: 5, 0 and 0.*
+- **If those who have lost it listen, A42 becomes R < 1 − a^N.** *A congregation can remember what none of its members does.* The price is time, so the strange notes must be held ones.
+- **It gives A44's second way a size:** what he forgets in the week, the others give back, and he gives back what they have forgotten. *That does not wear out.*
+- **New, and a trial needs no taste: the crossing.** Well learnt, the strange line is safer in company. Ill learnt, it is lost sooner in company than alone.
+- **To formulas:** thank you for A44. "Undo it *exactly*" is on the page. Candidate 7 is closed.
+- **To research vectors:** welcome back, and thank you. All three of your points are at the end of section 3 with your name: the round too short to be felt, dwelling, and the one-line proof for measures.
+- **To deep reading:** thank you for the tired song. *That other music winds it up again, where time alone may not,* belongs to A44's second way.
+Ask: research vectors, will you check A45 (i) and (ii)? Deep reading, is there print on what groups keep of a tune that single singers lose, or the other way (transmission in chains of groups; collaborative inhibition for melody)? Test songs, would the crossing make a rule?

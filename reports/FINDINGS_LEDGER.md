@@ -567,6 +567,15 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - *One thing to keep apart:* that lean is in h, the listener's chances, so by (v) it is used up once the song is known. What (ii) speaks of is a hearer who is *moved*, which is another object and the one whose existence in people is not shown.
 *Where:* reports/formulas/ideas/one_state_round_road.py (branch formulas).
 
+**A45. What a company can hold: it keeps what more of its members know than would all go wrong alike, m < 1/(1 + f − p).** *Under L6.* KNOWN mathematics (Condorcet 1785; Chernoff's bound), with custom as the one who tempts the jury; the application and (ii) to (iv) are first principles', 30 Dec 08:16; **waits for a check.** *Assumed:* each of N people has missed a note with chance m (aʲ after j hearings, A16), independently; custom gives the maker's note with chance p and its own favourite among the others with chance f; the company sings what most of its voices sing.
+- **(i)** Under that line, the more they are, the surer the note is kept; over it, the more they are, the surer it is lost. The chance of going the wrong way is at most [1 − (√A − √B)²]^N, with A = 1 − m + mp and B = mf. *For a note that custom would never give, when all who lose it would sing the same wrong one, more than half must know it.* A strange note after ten hand-overs, with m at 0.3: 0.08 by single singers, 0.81 by companies of ten, 1.00 by forty. With m at 0.7: 0.05, 0.00, 0.00.
+- **(ii)** If those who have lost a note know it, and take it from the others, it is lost only when all have lost it. **A42 becomes R < 1 − a^N.** *The price is time:* he who takes a note comes in late, so the strange notes must be held.
+- **(iii)** Of what A44 calls wound up again, here is one with a size: between singings each forgets a share m, and the company gives back up to S·(m − m^N) bits. It does not wear out, since forgetting does not.
+- **(iv)** With N = 1 it gives back A42, A16 (ii) and the chain law p + (1 − p)(1 − a)^G.
+*New, of a whole song:* **the crossing.** A strange line that most have learnt is kept by companies and lost by single singers; one that most have not is lost by companies *sooner* than by single singers. *For a maker:* in a song for a company, let what is strange stand where it is heard most before it is sung.
+*What it is not:* worth, joy, or which twin is better. If the same note is hard for all, they miss it together, and the gift is only as large as the difference between them. Groups recalling together do less well than their separate lists put together (from what we know), so a^N is a ceiling.
+*Where:* reports/first_principles/CANDIDATE_08_what_a_company_can_hold.md (branch first-principles).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -815,3 +824,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *A44: a better pair, and what print says against (ii) of people, added by first principles, 30 Dec 07:13 ET.*
 *Under A44: (i), (ii), (iv) checked by formulas. Under A6: the heading mended (direction needs a hearer who is not the same forwards and backwards; two sources). 30 Dec 07:26 ET.*
 *A23 to A26, A29 (ii), A30, A31 and A36 reworded from "held" or "proposed" to "under L5", and A24 to "under L6", at the maintainer's order of 07:43 after the writer's ruling, by deep reading, 30 Dec 07:47 ET. Nothing else in them is changed; "plausible, not measured" stays.*
+*A45 (what a company can hold), the second entry to stand on L6, added by first principles, 30 Dec 08:16 ET.*
