@@ -24,11 +24,11 @@ Hayes (2005) reports that stress-to-strong-position matching competes with at le
 
 ### 1.2 Comprehension: the clearest direct test
 
-**Gordon, Schön, and colleagues' 2011 EEG study, “EEG Correlates of Song Prosody: A New Look at the Relationship between Linguistic and Musical Rhythm,”** constructed sung sentences in three conditions: all strong linguistic syllables aligned to strong metrical positions; all weak syllables aligned to strong positions; or a mixture. Participants listened to the sung sentences and then performed a lexical-decision task on visual words/pseudowords. Well-aligned primes produced better subsequent lexical-decision performance than misaligned or varied primes, alongside changes in induced beta and evoked gamma activity. The authors interpret this as evidence that alignment helps beat tracking and temporal attention, facilitating subsequent lexical processing.
+**Gordon, Magne & Large's 2011 EEG study, “EEG Correlates of Song Prosody: A New Look at the Relationship between Linguistic and Musical Rhythm,”** constructed sung sentences in three conditions: all strong linguistic syllables aligned to strong metrical positions; all weak syllables aligned to strong positions; or a mixture. Participants listened to the sung sentences and then performed a lexical-decision task on visual words/pseudowords. Well-aligned primes produced better subsequent lexical-decision performance than misaligned or varied primes, alongside changes in induced beta and evoked gamma activity. The authors interpret this as evidence that alignment helps beat tracking and temporal attention, facilitating subsequent lexical processing.
 
 Important limitation: this is a laboratory priming/lexical-access measure, not a full test of understanding a song's meaning, and it uses English materials. The article itself warns against generalizing its result to other linguistic systems without further testing.
 
-**Johnson, Huron & Collister (2014), “Music and Lyrics Interactions and their Influence on Recognition of Sung Words,”** tested 27 participants listening to English sung phrases. Recognition was worse when musical rhythm did not match prosodic speech rhythm; other factors also mattered, including archaic vocabulary, melisma, rhyme, diphthongs, and repetition. This is direct word-recognition evidence, but not an isolated test of stress-beat alignment alone. The study shows that text intelligibility is multi-causal, not that alignment by itself guarantees intelligibility.
+**Johnson, Huron & Collister (2014), “Music and Lyrics Interactions and their Influence on Recognition of Sung Words,”** tested 27 participants listening to English sung phrases. Their specific stress-matching test used 16 passages with bisyllabic target words (eight iambic, eight trochaic). Correct identification was 183/216 trials when linguistic and musical stress matched versus 163/216 when they conflicted (χ²=5.24, p=.01, one-tailed; φ=.11). This is direct word-recognition evidence, with a modest effect, a limited set of target passages, and a convenience sample of music students. Other factors also mattered, including archaic vocabulary, melisma, rhyme, diphthongs, and repetition. The study shows that text intelligibility is multi-causal, not that alignment by itself guarantees intelligibility.
 
 ### 1.3 Memory: supportive, but weaker and not cross-language
 
@@ -250,7 +250,7 @@ Use both unfamiliar lines and repeated exposure. Counterbalance words, melodies,
 
 - Alonso, I., Davachi, L., Valabrègue, R., Lambrecq, V., Dupont, S., & Samson, S. (2016). “Neural correlates of binding lyrics and melodies for the encoding of new songs.” *NeuroImage*. DOI: 10.1016/j.neuroimage.2015.12.018. Abstract and highlights consulted.
 - Franich, K. H. & Lendja Ngnemzué, A. B. (2021). “Feeling the Beat in an African Tone Language: Rhythmic Mapping Between Language and Music.” *Frontiers in Communication* 6:653747. DOI: 10.3389/fcomm.2021.653747. Full text consulted.
-- Gordon, R. L., Schön, D., et al. (2011). “EEG Correlates of Song Prosody: A New Look at the Relationship between Linguistic and Musical Rhythm.” *Frontiers in Psychology* 2:352. DOI: 10.3389/fpsyg.2011.00352. Full text/abstract consulted.
+- Gordon, R. L., Magne, C. L., & Large, E. W. (2011). “EEG Correlates of Song Prosody: A New Look at the Relationship between Linguistic and Musical Rhythm.” *Frontiers in Psychology* 2:352. DOI: 10.3389/fpsyg.2011.00352. Full text/abstract consulted.
 - Hayes, B. (2005). “Textsetting as Constraint Conflict.” UCLA manuscript. Full text and dataset description consulted.
 - Hayes, B. & Kaun, A. (1996). “The role of phonological phrasing in sung and chanted verse.” *The Linguistic Review* 13, 243–303. Cited through Hayes (2005); original article not independently opened in this pass.
 - Johnson, R., Huron, D., & Collister, L. (2014). “Music and Lyrics Interactions and their Influence on Recognition of Sung Words: An Investigation of Word Frequency, Rhyme, Metric Stress, Vocal Timbre, Melisma, and Repetition Priming.” *Empirical Musicology Review* 9(1). Full PDF abstract/introduction consulted.
@@ -330,3 +330,89 @@ Here Y is one outcome at a time; A variables are independently manipulated align
 
 MEL can implement a **constraint audit**, not yet a definitive text-setting judge. For each lyric–melody candidate, output a vector of interpretable diagnostics: stress/beat mismatch, focus/accent mismatch, phrase-boundary mismatch, p-center/duration mismatch, compression, and lapse. It can rank candidates only after language/style-specific weights are calibrated against human outcomes. This is already useful: it exposes why a candidate is awkward and makes trade-offs inspectable, while refusing to pretend that one universal scalar is established.
 
+
+
+## 9. Consolidated A48 evidence and formal comparison
+
+The parallel focused review `reports/chatgpt/FINDINGS_textsetting_alignment.md` and the original-window review `reports/chatgpt/FINDINGS_text_setting_in_people.md` have been reconciled with this neural/theory filing. The attribution correction is important: the 2011 EEG article is by **Reyna L. Gordon, Cyrille L. Magne, and Edward W. Large** (not Gordon, Schön, et al.). The 2011 study's behavioral detail should also be stated narrowly: n=16 native English speakers; the aligned-versus-misaligned difference was clearest in the word-minus-pseudoword reaction-time contrast (post-hoc p=.009). Accuracy was near ceiling; the accuracy interaction was driven especially by the varied condition. Do not report it as a clean aligned-versus-misaligned accuracy advantage.
+
+### 9.1 What the cross-language evidence actually adds
+
+There are now several distinct kinds of evidence, which must not be pooled into a single "cross-cultural replication":
+
+- **French:** Temperley & Temperley (2013) report a weaker but systematic mapping in French song corpora: final syllables of polysyllabic words and monosyllabic content words tend to occupy stronger metrical positions. This is corpus evidence.
+- **French/Spanish/German:** comparative linguistic and text-setting work documents different mismatch tolerances and native judgments. These findings support language-specific text-setting grammars, not an experimentally demonstrated listener benefit of alignment.
+- **English/Russian/Turkish/Eastern Armenian:** Domene Moreno, Kabak & Sazhumyan (2022 conference abstract) report that the prominence channel differs by language: English aligns stress with meter and duration but not melodic peak; Russian with meter, duration, and melodic peak; Turkish with meter, melodic peak, and duration; Eastern Armenian with duration but not meter or melodic peak. This is preliminary corpus/abstract evidence, not a controlled human-outcome experiment.
+- **Mandarin:** Yu et al. (2024) report ERP differences in lexical-stress recognition following word/beat priming. This is a spoken lexical-stress task, not sung lyric preference or recall. Franich & Lendja Ngnemzué (2021) document rhythmic mapping of tone and linguistic structure in Medʉmba song, a tone-language production study rather than a listener benefit test.
+- **Dutch and Chinese:** Kargakis et al. (2026; accepted 29 Dec 2026) tested whether rising/falling musical pitch influenced stress assignment to ambiguous bisyllabic pseudowords. Rising musical pitch reduced the overall preference for first-syllable stress; the rising-versus-falling contrast was not significant, and the effect appeared stronger among Dutch than Chinese listeners. There was no response-time facilitation. This is adjacent evidence that musical pitch can bias spoken stress assignment, not a sung-line test or proof of a shared cross-language effect.
+
+**Cross-language verdict:** more than one language shows interaction between musical and linguistic prominence, but the type of mapping varies. There is still no robust, matched multi-language experiment demonstrating that alignment improves sung-line comprehension, memory, or liking in the same way across English, Romance languages, and tone languages. The distinction is essential: a language-specific production convention is not itself a listener-side causal benefit.
+
+### 9.2 Language-conditioned representation
+
+The representation proposed in section 6 is retained, but the language variable must govern feature extraction, not merely apply a different coefficient to an English stress label.
+
+For syllable i, define a language-/dialect-/utterance-conditioned linguistic vector:
+
+\[
+\mathbf L_i^{(\lambda,d,c)} =
+(s_i, n_i, f_i, t_i, w_i, \delta_i, b_i),
+\]
+
+where s is lexical stress where the language has it; n is phrase/nuclear prominence; f is information focus; t is lexical tone or tonal prominence where relevant; w is syllable weight; δ is natural duration/p-center; and b is phrase-boundary status. Some coordinates are inapplicable or must be represented differently in a given language. They are not interchangeable binary flags.
+
+Represent musical prominence separately:
+
+\[
+\mathbf M_i=(m_i, \ell_i, p_i, r_i, a_i, h_i, o_i),
+\]
+
+where m is hierarchical metrical strength; ℓ note duration; p pitch/contour accent; r register; a dynamic/articulatory accent; h harmonic/accompaniment support; and o the relation between musical onset/p-center and the spoken/sung syllable's perceptual center.
+
+Construct an interpretable feature vector of cross-domain interactions:
+
+\[
+\boldsymbol\phi_i =
+\operatorname{vec}\left(\mathbf L_i \otimes \mathbf M_i\right).
+\]
+
+This tensor is a bookkeeping device, not a claim that every pairwise interaction matters. Pre-register a sparse subset (for example, lexical stress × meter; phrase focus × melodic/dynamic accent; natural duration × note duration; tone × pitch contour) rather than fitting all possible products indiscriminately.
+
+### 9.3 Candidate models to compare
+
+| Model | Formal idea | What it tests | Main risk |
+|---|---|---|---|
+| **T0: text-blind baseline** | Musical features only; no lyric/prosody inputs | How much the text-setting representation adds beyond music-only structure | Cannot explain text intelligibility |
+| **T1: universal binary match** | One shared coefficient on lexical-stress × metrical-strength congruence | Whether the simplest textbook rule predicts outcomes at all | English-centric; collapses pitch, duration, tone, focus, and boundaries |
+| **T2: language-conditioned multi-cue model** | Separate, interpretable interactions in φ with parameters indexed by language/dialect and genre | Whether the prominence channel that matters changes across languages and styles | Needs sufficient native-language data; risk of overfitting |
+| **T3: T2 plus constraint conflict** | Adds long-lapse, compression, phrase-boundary, p-center, and intentional-mismatch terms | Whether the multi-constraint account predicts acceptable exceptions better than alignment alone | More flexible; must be penalized/validated against held-out data |
+
+One possible score for a candidate setting x in text/context c is:
+
+\[
+S_{\text{text}}(x,c;\lambda,d,g)
+=\boldsymbol\beta_{\lambda,d,g}^{\top}
+\sum_i \boldsymbol\phi_i
+-\sum_k \eta_{k,\lambda,d,g}V_k(x,c)
++\boldsymbol\gamma^{\top}\mathbf I(x,c),
+\]
+
+where V_k are explicit constraint violations (e.g. excessive syllable compression, long onset lapse, phrase-boundary mismatch, unintended stress displacement) and I contains declared expressive intentions such as syncopation, irony, or contrastive emphasis. The final term is not a licence to invent intention after seeing the outcome: it must be specified before evaluation or omitted. The coefficients are hypotheses to estimate, not values available from current literature.
+
+### 9.4 Keep the target outcomes separate
+
+Do not train one undifferentiated "good text setting" score. Evaluate separate outcome models:
+
+- **Comprehension:** transcription accuracy / word-level log loss and lexical-decision response time.
+- **Memory:** immediate and delayed lyric recall; lyric–melody pairing memory.
+- **Naturalness / acceptability:** native-speaker ratings or forced choices.
+- **Preference:** liking ratings or pairwise preference, not inferred from comprehension.
+- **Singer production:** timing, duration, effort, and deviations from the intended score.
+
+A candidate model is better only if it improves held-out prediction on the relevant outcome. Use held-out listeners and entire utterances/lines; for cross-language claims, hold out languages as well as participants where possible. A feature may help comprehension and hurt liking, or improve naturalness without improving memory. Those are meaningful dissociations, not noise to be averaged away.
+
+### 9.5 Decision
+
+Carry **T2 as the next serious baseline** and **T3 as the principal challenger**, with T0 and T1 retained as ablations. T2 is the minimum model that respects the evidence that prominence channels vary by language. T3 tests the theory-side result that text-setting is a conflict among constraints, not maximization of one alignment. Do not yet fit coefficients or claim a validated score: the available evidence justifies the representation and model comparison, not its parameter values.
+
+This completes the requested consolidation and author correction. It also carries the language-conditioned representation into a formal comparison without treating the proposed feature vector as established fact.
