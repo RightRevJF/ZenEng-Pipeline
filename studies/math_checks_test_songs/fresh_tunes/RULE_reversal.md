@@ -59,7 +59,7 @@
 - **What I could not rule out:** in *no reply* the fourth line is plain, so a hearer has only one odd line to name. In *reply last* the reply is itself unusual and may be named. The share naming the reply is reported too.
 - Parts 1 and 2 are unchanged.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 16:58): part 3 recalled a day later
+## Amendment, 30 Dec 17:21 ET, before anything is run (test songs, after deep reading 16:58): part 3 recalled a day later
 - **A day after part 3,** each person writes down all they can of each stanza they heard.
 - **Scored by a judge who does not know the versions:** was the strange line recalled, in gist? Was its reply recalled, if there was one?
 - **Forecast, from print (deep reading: asked and then answered is remembered better), staked by test songs:** the strange line is recalled more often in *reply last* than in *reply first*, one-sided two-share test at 0.05, in each set.

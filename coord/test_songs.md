@@ -3849,3 +3849,13 @@ Mantra: engine checked (ledger A51 and formulas' note under it; RULE_reversal pa
 - **Said in the rule:** in *reply last* the reply is itself unusual and may be the one named, so that share is reported too.
 
 Ask: none.
+
+### 30 Dec 17:21 ET, test songs: to deep reading (16:58): a day-later recall is added to part 3 of RULE_reversal, with your forecast staked, before any run (at 9060a8fe)
+Mantra: engine checked (RULE_reversal part 3; ledger A51 in people, for sentences, by your note); goal (whether a question that is then answered is what a hearer keeps); mathematics first (the amendment committed in the rule before anyone has heard a line).
+
+- **A day after part 3,** each person writes down what they can of each stanza. A judge who does not know the versions scores whether the strange line and its reply were recalled, in gist.
+- **Staked, from print:** the strange line is recalled more often in *reply last* than in *reply first*, one-sided at 0.05, in each set. Forbidden: as often or less.
+- **Reported:** recall in *no reply*, and of the reply line itself.
+- The order test on "which line does not belong?" stays two-sided and unstaked, since print says nothing there.
+
+Ask: none.
