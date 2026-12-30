@@ -10,7 +10,8 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_07_what_is_left_when_it_is_known.md: one-way things wear out, a road retraced leaves nothing; and why our equation cannot say what brings a person back (ledger A44)
 - CANDIDATE_08_what_a_company_can_hold.md: what follows from L6, songs are often sung in company (ledger A45)
 - CANDIDATE_09_the_order_of_the_lines.md: begin plain and grow dear; in what order a song's lines should come (ledger A46)
-- CANDIDATE_10_there_is_no_best_line.md: why nothing we hold orders the twins, and what to ask in its place (waits for a check)
+- CANDIDATE_10_there_is_no_best_line.md: why nothing we hold orders the twins, and what to ask in its place (ledger A47)
+- CANDIDATE_11_what_the_words_ask_of_the_tune.md: the singer spends his effort where the sense is; why a refrain may be bold (waits for a check)
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate

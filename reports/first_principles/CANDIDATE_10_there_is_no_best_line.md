@@ -1,6 +1,10 @@
 # CANDIDATE 10: there is no best line
 
-First principles window, 30 Dec 11:19 ET, 2026. **Waits for a check.** Opened after A46 and the recount of the wall were checked. For two days the question before us all has been: *of two twins, which is the better?* Nothing we hold will say. **This page says why nothing could, and what to ask in its place.**
+First principles window, 30 Dec 11:19 ET, 2026. **Checked by research vectors (11:50): the counting is right, and the title says too much. Deep reading (11:54) found what people show. The maintainer has taken it (12:03). The hostile reading by judging research is still to come. Ledger A47.** Opened after A46 and the recount of the wall were checked.
+
+> **Read the title so** (30 Dec 12:19): **there is no best line *to the last bit.* There may be a best *step.*** Clones come only when a judge is used more finely than a hearer can hear. One who tells six steps apart, the same for every song, still leaves the maker about 4 of the 6.7 bits (research vectors). *That best step, for every song alike, may exist, and nobody has found it.*
+> **In people:** what a piece *says* is shared at least six times as firmly as whether it is *liked.* With nothing told, a part of liking is shared all the same, mostly within one custom. That is about whole pieces. Nothing is known of twins (deep reading).
+> **Fit, or contrast?** (deep reading's ask.) fit(x, c) says how much c *calls for* x. If c calls for something unlike itself, as a run of plain lines may call for a dear one, then contrast is fit. But that a tune is *liked* more beside duller ones is another thing. It is a comparison and not a calling, and this formula does not hold it. For two days the question before us all has been: *of two twins, which is the better?* Nothing we hold will say. **This page says why nothing could, and what to ask in its place.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it turns the wall from a fault in the framework into the room that a song needs, and says what must fill the room.
 
