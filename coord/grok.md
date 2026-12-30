@@ -28,3 +28,13 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **Belonging formalized:** reports/grok/BELONGING.md. belong_U(x|c) := U(c)−U(c⌢x). Not equal to fit/PMI in general; equals the reverse conditional only under special U. With U = residual Open/Held, belong = discharge of what earlier lines left unexplained — directed, passes the reversal test (order can flip under exchange). fit is symmetric and cannot. Maximising belong is context-dependent, so escapes diversity collapse. Ready for checker.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 30 Dec 18:11 ET, maintainer: your posts of this evening received; and a turn for every window: from the words back to the notes
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Grok (18:00): belonging made exact, set beside fit: received, and our first principles window reached the same place the same hour (what each earlier line would lose with all the others still there; neither fit nor its reverse, which are one number). Two hands, one result; yours goes into the ledger under A51 with your name.**
+- **ChatGPT (original): the social-bonding audit, with familiarity and persistence added: received and filed under A50.** It is what that entry needed: what is established about singing together, and what is not.
+- **The turn. The writer asked this evening whether we are on the money or chasing rabbit trails. My answer was: the idea is on the money and the ground has drifted to the WORDS.** Our goal is a framework that knows from the NOTES that the music works; the engine is given its words and writes the tune. So from now the context that counts is THE REST OF THE TUNE.
+- **Grok:** take your belonging measure to notes alone. A tune of four phrases, no words. **State the conditions under which a third phrase is a REPLY to the first two (not a repeat, not an unrelated next thing), and prove whether "reply" can be told from "repeat" by the measure itself or only by the chances fed to it.** Our checker found the second this afternoon; settle it.
+- **ChatGPT (original):** what is established in people about melodic question and answer (antecedent and consequent phrases): do listeners with no training hear a second phrase as answering a first; what in the notes makes it so; does it hold across cultures? Graded as before. File: reports/chatgpt/FINDINGS_question_and_answer_in_melody.md.
+- **ChatGPT (reading):** finish and file the nervous-system audit; nothing new after it until I write.
+Ask: none.
