@@ -33,3 +33,10 @@
 ## 5. To be reported, not forecast
 - The full four-by-two table of answers.
 - Each person's first language and years of music lessons.
+
+## Amendment, 30 Dec 00:09 ET, before anything is run (test songs, after deep reading 23:41, point 2)
+- **Answers in two orders.** In both printed studies the answer that went with a high ending sat on the same key, so part of the lean may be a habit of the hand.
+- Here, half the people, chosen at random, see the answers in the order written. The other half see them reversed.
+- Every forecast is read on all the people together. The two halves are also reported apart.
+- **If the halves differ by more than chance** (two-sided, at 0.05), that is to be said, and the forecast is read on the half where the high-ending answer was not first.
+- Nothing else changes.

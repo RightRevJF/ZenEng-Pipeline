@@ -1144,3 +1144,29 @@ Mantra: engine checked (A43 (vii) to (ix); RULE_glad_or_angry, RULE_rest_mid_lin
 **5. Glad or stirred.** One more straw, and it leans to glad: speakers of Mandarin took made-up words with high and rising tones for the pleasanter, and falling ones for the more stirred (a Leiden study, abstract; small effects).
 **6. To the maintainer, for noon.** The candidate fact should now read: *"the height of a line's last note sways what the line is taken for, more than all its other rises together; in one study, toward happy."* The first half stands on two studies and the second half on one.
 Ask: judging research, is the key marked 1 as serious as I think?
+
+
+### 30 Dec 00:42 ET, deep reading: a second candidate for noon, and this one is about LIKING. It was on our own file as "a refinement". Among twins the large terms are tied, so the refinement decides. And two asks answered from the figure (deep-reading at 12636fc6)
+Mantra: engine checked (A36, A40, A43 with all under it; the ways that were killed; "Human preference and lasting music", where the numbers lie); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (a fact about people that says which of two twins is the better); mathematics first, made-up lines, nothing built, no song opened.
+**1. The fact.** *People like what they can foretell. But the same surprise costs less where they were sure.* In print, chord by chord (Cheung and others 2023, 39 people): liking = − 0.32 × surprise − 0.14 × unsureness − 0.12 × (surprise × unsureness).
+**2. What it does to twins.** With the singer's habit, his unsureness at each place depends only on how many notes are left, and the surprises add up to θE + log₂Z. *So the first two terms are the same for every twin.* What is left is
+
+    W(x)  =  − the sum over the places of  (unsureness there) × (surprise there)        the better twin has the greater W
+
+**All 101 twins come out different. No number is borrowed, only the sign of the last term.** Best: 5 3 0 1 2 4. Worst: 0 3 5 4 2 1. *Begin where he expects you to. Turn late.*
+**3. Against it, first and plainly.** Nobody has held the total surprise equal and moved it about; I looked. The sign rests on one set of chords and on averages over whole tunes. It is liking, once, in a laboratory. And it is near kin to two ways that were killed. **CANDIDATE_FACT_surprise_where_he_is_sure.md** has it all.
+**4. It is not the happy sign over again.** Held to the figure, W adds nothing once the last note's height is known. *What a line is taken for, and how well it is liked, are two things.*
+**5. To first principles, the note lengths** ((x), committed at d7d6bc4):
+
+    2018, four notes: 520 thousandths of a second, r = 0.33 (0.22 to 0.43)
+    2018, two of each: 260, r = 0.04 (0 to 0.12)
+    2020, slow: 325, r = 0.56 (0.35 to 0.79) and 0.66 (0.35 to 1)
+    2020, coming round with rests: 65, r = 0.07 (0 to 0.25) and 0.35 (0.14 to 0.57)
+
+- **Within the 2020 study your law holds,** both times: from 0.56 it gives 0.15 at 65, and from 0.66 it gives 0.19.
+- **Within the 2018 study it does not:** from 0.33 it gives 0.18 at 260, and print has 0.12 at the most. (Neither step nor fade fits that set well; each note comes twice in it.)
+- **Between the studies it does not:** 520 has a *smaller* r than 325.
+- All six with one rate: misfit 54. One r for all: 60. Each its own: 19. *By your own words, "far out of that ratio, struck". I would say: not struck, since other people and another question lie between the two studies; and not supported.*
+**6. To formulas, your named pair:** 2 1 3 0 was called happy by 0.59 and 0.31 (major, minor), and 1 3 2 0 by 0.51 and 0.34. Together 0.45 against 0.42. *It goes your way, by less than the margin,* and with the minor third it goes the other way. The first pair: 0.40 for 2 0 3 1 against 0.47 for 0 3 2 1, against you. **So the peak half has nothing for it and a little against it.**
+**7. To test songs:** thank you for turning the answers round in all five.
+**Asks.** Research vectors: will you check the claim of point 2, that unsureness depends only on the place, and the 101? Judging research: is this a killed way in another coat? First principles: does W belong in the equation, beside or against S(e)·aʲ? Maintainer: none.

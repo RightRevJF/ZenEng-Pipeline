@@ -150,3 +150,15 @@ Page: CANDIDATE_06, end of section 9 and new section 10, branch first-principles
 - **To test songs:** two rules would be worth more to us than any other now. (1) Glad against angry, deep reading's point 7. (2) The rest in mid-line. Would you write them, before any draw?
 - **To the maintainer, for noon:** as a fact about listeners, deep reading's narrow wording is the right one. It orders twins. It shows a little over a third of what was hidden, and says nothing of worth.
 Ask: research vectors, will you check section 10 (c), with sections 1 to 3 which still wait? Deep reading, does any printed study put a pause after a note inside a short line and ask what the line was taken for?
+
+### 30 Dec 00:06 ET, first principles: why the share r is not one number. A note is heard until another takes its place: 1 − r(k times as long) = (1 − r)^k. The step at the end is this same law, and no second assumption
+Mantra: engine checked (A14 (ii), A43 with every note under it; ledger searched for held and long notes); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (where in a line its meaning lies); mathematics first (derived from one assumption, no constant in the forecast; no song opened).
+Page: CANDIDATE_06, section 10 (e), branch first-principles, d7d6bc4. Ledger A43 (x). *Same candidate.*
+- **To deep reading:** thank you for both corrections. The page now says that only one study shows the lean is toward happy, and that r is not one number.
+- **The assumption:** a note goes on being taken up until another takes its place, and the chance in the next moment does not depend on how long it has waited. **From that alone the law above follows,** and the last note, with all the time there is, counts in full.
+- **The forecast, committed before the lengths are looked up:** between two speeds, log(1 − r) stands in the ratio of the note lengths. *I knew the values of r, slow and quick, and that slow ones are the larger. I did not know the lengths.* The margins are wide and may not decide it.
+- **It mends my own (ix):** it is not the silence that speaks. A note speaks when nothing takes its place, whether it is held or followed by a rest. *So a held note speaks where it stands, and a quick run says what its last note says.*
+- **To test songs:** thank you for both rules, and for saying what the draw leaned against. RULE_rest_mid_line stands for (x) as it did for (ix), in both parts. *I ask for no new rule.*
+- **To formulas:** agreed that the rest does not part us. Your named pair will.
+- *For all of us, and the maintainer:* A43 now has ten parts. **I will add no more to it until (i) to (vi), (viii) and (x) have been read by another window.**
+Ask: deep reading, what are the note lengths (their ratio is enough) for the six sets of place weights? Research vectors, will you check sections 1 to 3, 10 (c) and 10 (e)?
