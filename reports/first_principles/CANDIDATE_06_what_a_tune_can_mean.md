@@ -150,3 +150,44 @@ Deep reading has found a printed order on lines of the same notes (21:40). A lin
 **Against the climb, from deep reading's own table:** louder is no happier, though it costs more. A higher tune is taken for more *peaceful,* and not for more stirred. *Effort is not all of it. How much of it is, is the question.*
 
 **Test songs' second told-first rule (22:00) settles it with people as it stands.** All its lines are dear 7. If it is the climb, stage A comes out void. If it is the ending, the lines that end high are called glad more.
+
+### The answer, from print (deep reading, 22:40; written here 23:06)
+Deep reading read the printed figure (Mednicoff and others 2018, 73 people). **2 1 0 3 was called happy by 66 in 100, and 1 2 3 0 by 48, at three dear pairs each.** The place weights, first 0 and last 1, came to **0, 0.16, 0.28, 1.**
+
+| My forecasts | Came out |
+|---|---|
+| If it is the climb: middle weights 1/3 and 2/3, and the two orders alike | **failed** |
+| If it is the ending alone: 0 and 0 | **failed,** though nearer |
+| The glad line is a valley | held |
+| The sad line is an arch | **failed:** at that cost 2 0 3 1 was the saddest, and 1 2 3 0 only fourth of six |
+
+*So twins are taken for different things.* The wall has a real gate in it, and it is mostly the ending. **"The body alone" is struck.**
+
+---
+
+## 10. What the ending is, and the equation with a meaning in it (added 23:06, on this same candidate)
+
+**(a) Not a fade: a step.** I first tried to get the weights from the fading that our equation has already: a rise counts less the longer ago it came, by a factor a for each note. For four notes that puts the middle weights at 2a²/(4 + a + a²) and (3a + a²)/(4 + a + a²). *The second place can then never have more than half the weight of the third, whatever a is.* Print gives it 0.57 of it. (How wide the margin is I do not know.)
+
+**Now suppose instead that every rise counts alike, at a share r, except the rise into a note that nothing follows, which counts in full.** Then the middle weights are 2r/(4 + 2r) and 4r/(4 + 2r). *With r = 1/3: 0.14 and 0.29. Print: 0.16 and 0.28.* One number gives both. **But I saw the weights before I wrote this, so it is a fit and not a forecast.** r is a fact about hearers. It is not taken from songs.
+
+> **In one sentence: a note speaks up when nothing comes after it to take its place.**
+
+**(b) What that would mean for a whole song** (*forecast; nobody has tried it as far as I know*). It is not the line's last *place* that speaks, but the *silence after it.* So:
+1. **Put a rest after a high note in the middle of a line, and that note is heard as an ending.** The same notes, in the same order, are called glad more.
+2. **Run two lines together with no breath, and the first one's ending loses most of its say.**
+3. *Further out, and only a guess:* what is true of the last note of a line is true of the last line of a verse, and of the last verse. **Then a song is taken by its last line, about three times as much as by any other.**
+
+*If (1) and (2) fail, it is the place and not the silence, and this section is struck.* A singer must breathe (A23). **If it holds, then where he breathes is where the tune speaks.**
+
+**(c) The equation with a meaning in it is still exact.** Let p be the height of the last note, and λ what the meaning s gives to each step of it. Then
+
+> ## P(x | s) = ½^(θ·E − λ·p) / Z,  Z = [1][2]…[n−1] · (1 + z + z² + … + z^(n−1)),  z = 2^(λ − θ)
+
+with [k] = 1 + q + … + q^(k−1) and q = ½^θ, as in A36. *Proof:* E = p + E(the rest), and the rest is free of p. ∎ (Matched by direct sum on all 720 orders, four settings.)
+
+- **One turning.** The end falls by habit, for a low end is cheap. A meaning that wants it high must outbid the effort: **line ends rise only when λ > θ.** At λ = θ every last note is as likely as every other, whatever the rest of the line costs. *Below that, a glad song still mostly falls at its ends. It only falls less often than it would have.* So a hearer must judge a high end **against how dear this song's lines are,** and not by itself.
+- **How much of the wall comes down.** The 101 twins of dear 7 part into six kinds by their last note: 15, 20, 22, 20, 15 and 9. **Of 6.7 hidden bits, 2.5 are now seen and 4.1 are still hidden.** Over the freest maker, about a third or a little more of the hidden part is seen. *Six in ten bits of the wall still stand.*
+
+**(d) What is not settled, and matters most:** whether the sign is *glad* or *stirred.* If stirred, section 3 stands as it is, and one word must still say which.
+
