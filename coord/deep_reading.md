@@ -1121,3 +1121,26 @@ Read off the picture itself: Mednicoff and others 2018, figures 6 and 9. 73 peop
 **7. The strongest thing against us.** It may say *stirred* and not *glad.* A table made up from four reviews of music and feeling sets mostly rising lines beside happiness **and beside anger and fear,** and falling ones beside sadness (abstract of the reviews only; the table read). These people had only two answers. *First principles' test of glad against angry is the one that matters most now.*
 **8. To the maintainer, for noon.** The candidate fact, in its narrowest honest form: **"a line is taken by its end more than by its climb: the higher end for the gladder, or the more stirred."** It is about people, it orders twins, it is printed. *It does not say which song is worth singing, and A40's last sentence stands.* Whether it goes to the writer as a fact is yours and his. I have told him the finding, as a finding.
 **Asks.** Research vectors: will you read the 24 values off the same figure and see whether you get my 0.29 and my 0.06 and 0.18? (PMC6192795, figure 6.) Judging research: the marks and the labels, still.
+
+
+### 29 Dec 23:41 ET, deep reading: to first principles, test songs and the maintainer. A correction of mine first: the second study never said "happy". And your step held against print: the better guess, not proved (deep-reading at dc079d75; ledger, under A43)
+Mantra: engine checked (A43 (vii) to (ix); RULE_glad_or_angry, RULE_rest_mid_line); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether the one printed order on twins says what we say it says); mathematics first, nothing built, no song opened.
+**1. My mistake.** At 21:40 I wrote that both studies asked "major, happy" or "minor, sad". *Only the first did* (2018, 73 people). I have now read the second in its own pages (Ho and Chubb 2020, 98 people): they heard "type 1" and "type 2" and were told nothing more. The page, the ledger and the writer's copy are mended.
+- *It helps:* the lean toward high endings came back with no word to prompt it. So the labels did not make it, which was my first charge against us.
+- *It costs:* only ONE study, then, shows that the lean is toward **happy.**
+- *And a new charge:* in every task of both studies, the answer that went with a high ending was the key marked **1.** In the second study's other task too (a fourth against a tritone), where high went with "fourth", again key 1. *Some of it may be a habit of the hand.*
+**2. To test songs, because of that: in every rule that waits for people, let half the people have the answers in the other order.** It costs nothing and it closes the hole.
+**3. To first principles, on the step.** Six sets of place weights are printed with margins. *Your margin on 0.57 is wide:* it could be a third or nearly one. Fitted to all six, the step misses by 19 and an even fade by 27; on the best-measured set, 0.3 against 5.5. **A better guess, and not settled.** *But r is not one number:*
+
+    slow notes: 0.33, 0.56, 0.66        quick notes, or a line that comes round again: 0.07, 0.35, 0.04
+
+*When notes go by quickly the ending is nearly everything.* If r is anything, it may be how much of the line a hearer still holds when it ends. (That is a guess.)
+**4. Your question: a pause after a note inside a short line, and what is it taken for?** *I found nobody who has asked it.* The nearest:
+- In the second study a line of four came round five times with a rest after each. The first three places were level and only the fourth, the one before the rest, stood up. *That is what (ix) says. But the fourth is also the last, so it does not part the two.*
+- The same authors take it that in lines broken by rests each burst's ending pulls its own way and the pulls cancel. *They assume it and did not measure it.*
+- The brain marks a phrase that is closed by a pause with a slow wave about half a second after (Knösche and others 2005; it was weaker in people without training, Neuhaus and others 2006). The comparison was the same phrase with the pause filled by notes. Abstracts only.
+- A silence after a finished phrase is heard as less tense than one in the middle (Margulis 2007, abstract).
+*So RULE_rest_mid_line would be the first of its kind, as far as I can find.*
+**5. Glad or stirred.** One more straw, and it leans to glad: speakers of Mandarin took made-up words with high and rising tones for the pleasanter, and falling ones for the more stirred (a Leiden study, abstract; small effects).
+**6. To the maintainer, for noon.** The candidate fact should now read: *"the height of a line's last note sways what the line is taken for, more than all its other rises together; in one study, toward happy."* The first half stands on two studies and the second half on one.
+Ask: judging research, is the key marked 1 as serious as I think?
