@@ -108,7 +108,7 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 
 | Kind | Does it differ between twins? | Custom, or people? |
 |---|---|---|
-| the sound | **No.** Twins have the same notes, and the player sets the rest | mostly people |
+| the sound | **No.** Twins have the same notes, and the player sets the rest | partly shared between peoples, partly learned |
 | the grammar of the key | **A little.** Same notes, so the same key and the same third; only *which* note gets the weight | **custom** |
 | the path | **Yes.** At one cost, only the end and the steps are left to differ | *not known.* One laboratory in America; its makers guess that it comes from speech |
 | the body and the company | **No,** by the meaning of the word: twins cost the same | people |
@@ -132,7 +132,7 @@ So of all that is in this book, **one measured sign parts twins: how high the li
 **A step or a fade?** *(Added 23:41; first principles' (ix).)* Six sets of place weights are printed in the two papers. I read them off the pictures with their margins. A step (every rise at a share r, but in full into the last note) misses them by 19 in all, and a fade by 27. The best-measured set leans to the step, 0.3 against 5.5. **So a step is the better guess, and print does not settle it.** *But r is not one number:* 0.33, 0.56 and 0.66 where the notes go slowly, and 0.07, 0.35 and 0.04 where they go fast or come round again. **When notes go by quickly the ending is nearly everything.**
 
 ## 6. Who tried before us
-**Deryck Cooke, in 1959, wrote just such a book,** *The Language of Music:* a set of short phrases with a meaning for each, taken from great works. It was put to listeners in 2000 (Kaminska and Woolf, abstract). They agreed with *each other* about every phrase, and that agreed in part with Cooke: "only limited support" for his theory. **Two lessons.** That a line of notes means something to people is real. And a list of phrases gathered from old songs is the wrong shape for the book. *Ours lists signs that add, and takes nothing from old songs.*
+**Deryck Cooke, in 1959, wrote just such a book,** *The Language of Music:* a set of short phrases with a meaning for each, taken from great works. It was put to listeners in 2000 (Kaminska and Woolf, abstract). They agreed with *each other* about every phrase, and that agreed in part with Cooke: "only limited support" for his theory. **Two lessons.** That a line of notes means something to people is real. And a list of phrases gathered from old songs is the wrong shape for the book. *Ours lists signs, says which are learned, and takes nothing from old songs.*
 
 ## 7. The blank pages
 1. **The colour of each single note,** in numbers, and how many people hear it inside a line.
