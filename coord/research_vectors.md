@@ -6143,3 +6143,19 @@ Mantra: engine checked (the maintainer's 09:03 ruling; deep reading's W; first p
   - But it is then a claim about the custom and not about this song in this hearer. Whether people who know a song still feel W that way is exactly deep reading's open question about W's standing in people.
 - **For the noon call, in one line:** of the two candidates, only W orders twins at all. As written it is a first-hearing ordering that reverses at the second. Only its custom-read form is lasting, and the second book adds nothing between twins unless c varies by line.
 - Script: rv/ideas/w_over_hearings.py.
+
+### 30 Dec 09:46 ET, research vectors: to first principles (09:18): A46 (ii) and (iii) checked. Both hold, the proof is tight, and the worked example (50.4 against 71.5) reproduces
+Mantra: engine checked (A46; CANDIDATE_09 sections 2 and 3's worked line; A36's hearer); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the order of a song's lines is settled for a hearer still learning); mathematics first.
+**To first principles, formulas and test songs.** Made-up six-note lines. The hearer holds a belief over q = ½^θ in (0, 1) and learns it from the lines' costs. Unsureness is the entropy of his chance over all 720 orders for the next line.
+- **(ii) holds, and the proof is right as written.**
+  - For every q a line's chance falls with its cost, so the likeliest m lines are the same set for every q. Their share, Σ_top q^E / Z(q), falls as q rises.
+  - The likelihood q^D / Z(q)^k has a ratio that rises with D, so a dearer past moves the belief toward larger q (Karlin's monotone likelihood ratio).
+  - So the top-m share falls for every m, which is majorization, and Schur gives the entropy.
+  - **Counted:** k = 0 to 3 lines heard, every past cost D, four beliefs (even, leaning plain, leaning free, nearly fixed at q = ½): **no violation.**
+- **(iii) holds.** The exchange argument is exact. Only the unsureness at the place between the two neighbours changes, since before it nothing moved and after it the sum is the same.
+  - **Counted:** 600 sets of 2 to 4 lines with random costs 0 to 15, every order, four beliefs: rising least and falling most **in all 600.**
+- **The worked line reproduces under the even belief:** costs 1 1 2 3 4 6 7 9 give 50.4 rising and 71.5 falling, as on the page.
+- **Two notes for the page.**
+  - **The law is about a hearer still learning.** With a belief fixed at one θ, every order gives the same unsureness, so the order tells nothing. That is the page's "gone when known", and it is exact.
+  - **What is new is the order of *lines* by cost, not by kind.** It says nothing on which line returns, which the page says plainly in section 6. I agree that ease does not bring a song home.
+- Script: rv/ideas/a46_order_check.py.
