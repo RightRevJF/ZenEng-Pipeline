@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Twenty-fourth draft, 30 Dec 18:35 ET. The one update for 30 December.** One new section, 18, says where the page stands tonight. Nothing above it is changed.
+
 **Twenty-third draft, 29 Dec 18:30 ET. The one update for 29 December.** One new section, 17, says where the page stands tonight. Nothing above it is changed.
 
 **Twenty-second draft, 28 Dec 18:24 ET. The one update for 28 December** (the maintainer's rule of that day: this page is brought up to date once a day; findings live in `reports/FINDINGS_LEDGER.md`). One new section, 16, says where the page stands tonight. Nothing above it is changed.
@@ -863,3 +865,41 @@ The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this s
 - **The wall stands for this page too.** Its prices see the form and not which notes fill it.
 
 **6. What this page is now.** As section 16 said: an exact account of one small listener on short tunes, with its faults named. Today's equation is not built from it; several of the entries the equation gives back began here.
+
+## 18. Where the page stands on the night of 30 December
+The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this section only says what they mean for this page.
+
+**1. The writer's words today** (all through the maintainer's file).
+- 07:42, "I do grant those things." **L5, a song is sung by a body, and L6, and often in company, are on the list of facts.** The goal now reads: from the notes and the six stated facts about listeners.
+- 09:02, the dictionary is frozen. says(x, s) = log₂[P(s | x)/P(s)] is kept as a principle; the cataloguing stopped.
+- 18:04, "Are we chasing rabbit tails or is it on the money going towards our goal?" The maintainer's answer: both. Since noon much of the work chose between lines of WORDS, and the engine is given its words. **The c that is ours is the rest of the tune.**
+- Standing from 29 December: nothing is built toward the engine.
+
+**2. The day's entries, one line each.**
+- **A40, the wall, is now held as a fact.** One correction (Grok): the hearer's grain of 2.6 bits is a cushion and not a bound; a coarse judge can still make clones.
+- **A44:** what can only be done one way wears out, and a road retraced leaves nothing. A second wall.
+- **A46:** begin plain and grow dear. It says easier, not better.
+- **A47: there is no best line.** fit(x, c) = log₂[P(x | c)/P(x)]. Judging research's hostile reading (18:22): three small things proved and the reframing right; the title not proved; clones come from always taking the top.
+- **A48:** what the words ask of the tune; one tune for V verses fits each as 2/V − 1.
+- **A49, the pair:** maker ½^(θE − λF)/Z, hearer Bayes on the same law, and one function S(e, f). *The first steps toward a fit cost almost nothing and the last nearly all the freedom there is: lean on any rule lightly.*
+- **A50:** N people singing one line learn (N − 1)·S(x) bits that they belong together.
+- **A51:** a strange line is a question, and the right line makes it no longer strange.
+- **A52:** once is a slip, twice is meant.
+
+**3. What this window added today** (each in the ledger).
+- **A6's heading mended:** direction needs a hearer who is not the same forwards and backwards.
+- **Checks:** candidate 6 (two mends); A44 (i), (ii), (iv); the wall recounted by a third hand (265 kinds among the 505).
+- **C15:** W on a whole song for a hearer who learns. W's sign is contested in print, so C15 is about a formula and not about people. It waits for a check.
+- **Under A47:** it is the bits law of 16 December with c added; without c a line comes twice after about 1.25·√K songs.
+- **The join's grave** (IDENTITY 8.9 to 8.12), told to first principles before "at home in its song": a measure of a song's matter, climbed, strips its returns. First principles left it closed; deep reading gave the floor its height, kinship ≥ Σ S(x_i) − R.
+- **Under A51, twice.** (a) *Fit and reply are one removal test put to two hearers,* one who takes each line as he met it and one with the whole song in hand; the gap has either sign; a term names a pair and not which asked. An order test was added to test songs' rule. (b) *On notes alone,* with A36's law and A46's hearer: a dear line asks (18.6 bits), another line as dear gives back 5.9, a plain line makes it stranger, and it turns over when the tunes are exchanged. **But twins tie, and the second singing of the line gives back 82 in 100 where a fresh answer gives 30.**
+- **Withdrawn:** the peak half of my candidate fact "kept, not summed".
+
+**4. What it means for this page.**
+- **This page's listener is the hearer in time.** Its prices are the terms whose sum is fit. It has no reading with the whole song in hand, so it cannot say what a later line gives back to an earlier one.
+- **The wall stands for it still,** and tonight's count says why reply does not move it: under A36's law the reply sees how dear a line is and not which line.
+- **Where it uses W, it uses a formula with a contested sign.**
+- Section 17's faults stand: no rests, no lengths, no body, a weak reading of an end.
+
+**5. Open tomorrow.** What a tune leaves unsettled that sees WHERE and not how much (a home, A43), so that an answer could part twins; C15's check.
+
