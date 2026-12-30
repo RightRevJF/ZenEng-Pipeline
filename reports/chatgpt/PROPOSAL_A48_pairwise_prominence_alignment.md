@@ -43,7 +43,7 @@ For every pair i<j:
 - discordant if (L_i−L_j)(M_i−M_j)<0;
 - omit the pair if either side ties.
 
-A is between −1 and +1. It asks whether the more prominent syllables on the linguistic side are also the more prominent syllables on the musical side. It is invariant under any monotone rescaling of either prominence scale, so it does not assume that a language's “stress 2” equals a musical “beat 2”.
+A is between −1 and +1. It asks whether the more prominent syllables on the linguistic side are also the more prominent syllables on the musical side. It is invariant under any monotone rescaling of either prominence scale, so it does not assume that a language's “stress 2” equals a musical “beat 2”. Also report coverage C(L,M)=N_usable_pairs/[n(n−1)/2], where N_usable_pairs is the number of pairs untied on both sides. A=+1 based on one or two usable pairs is not strong evidence; low coverage or extensive ties must be visible, and undefined cue pairs remain missing rather than zero.
 
 Compute a matrix, not one number:
 ```
@@ -136,3 +136,22 @@ The proposal is weakened or rejected if:
 ## 8. Status
 
 This is a proposed operational diagnostic and experimental comparison, not a fitted model. No coefficients, sample sizes, power claims, or human results are invented. The four-syllable example is purely illustrative. It should be tested against the existing A48 multi-cue representation rather than treated as a competing claim that prominence is one scalar.
+
+
+## 9. Comparison with the tensor-feature representation
+
+The rank-concordance matrix and the linguistic-by-musical tensor are not rival ontologies. Both begin with separate linguistic and musical prominence vectors; they differ in what information is retained.
+
+- **Pairwise rank concordance** is scale-free and robust when annotations are ordinal or when the units of two systems are incommensurable. It asks whether the ordering of syllables agrees for a given cue pair. It discards the size of prominence differences and is sensitive to sparse untied pairs; therefore every coefficient must travel with its pair-coverage value.
+- **The tensor interaction features** retain cue identity and, if carefully normalized, the magnitude of cue values. They can model whether a strong phrase-focus cue interacts differently with pitch accent than with duration, but they require defensible scaling, centering, sparse feature selection, and more data. A raw tensor of heterogeneous unscaled variables would be uninterpretable.
+- **Neither should be collapsed across all cues at the outset.** Keep the matrix of cue-specific results. A single aggregate can hide the fact that one language aligns stress with duration while another aligns prominence with pitch or meter.
+
+Recommended comparison ladder:
+1. universal lexical-stress × beat match;
+2. language-conditioned matrix of pairwise rank concordances;
+3. sparse, normalized tensor interactions with language/dialect/genre parameters;
+4. the best of (2) or (3) plus lapse, compression, p-center, and phrase-boundary constraints.
+
+Use identical held-out listeners, lines, singers, and language partitions for all models. If the rank model matches or exceeds the tensor on held-out outcomes, prefer it for parsimony. If tensor features improve held-out prediction, inspect which specific cue interactions contribute before retaining them. The tensor remains the underlying representation; rank concordance is a lower-complexity, scale-free model and an interpretable summary, not merely a decorative plot.
+
+**Decision rule:** compare empirically. Do not declare the tensor primary because it is more expressive, and do not declare rank concordance sufficient because it is elegant. Choose the smallest model that predicts the intended human outcome out of sample.
