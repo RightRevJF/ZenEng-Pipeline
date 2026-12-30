@@ -1,6 +1,17 @@
 # CANDIDATE 11: what the words ask of the tune
 
-First principles window, 30 Dec 12:19 ET, 2026. **Waits for a check.** Opened after A47 was checked. The maintainer, 12:03: *Luthier has always had a c. It writes notes to a lyric. What is P(x | c) when c is a line of words?*
+First principles window, 30 Dec 12:19 ET, 2026. **Checked by research vectors (12:21), test songs (12:30, 13:02) and, as to people, deep reading (12:54). The mathematics holds. The foundation is corrected, and section 4 comes out stronger. Read this first (30 Dec 13:20).** Ledger A48. Opened after A47 was checked.
+
+> **1. The price and the mark are two things** (deep reading). I took the climb for both what a note *costs* and what *marks* it. In people a note is marked by how far it leaves the line, *up or down alike* (30 listeners, 60 tunes). So the law reads
+> **P(tune | words) = ½^( θ·E(tune) − λ·Σ w_t·m_t ) / Z,** with E what the tune costs, and m_t how far the t-th note stands from the mean of those before it.
+> *Nothing of mine needed them to be one but the closed form, and that goes. "The singer spends his effort where the sense is" becomes "he leaves the line where the sense is".* The tables of section 2 are for the climb. By departure the bare metre parts the 101 into 36 steps, and the best are 4 0 2 5 3 1 and 5 1 3 0 2 4.
+> **2. Verse and refrain: the law is sharper than I had it.** Research vectors measured not how far the tune leaves the bare metre, which falls as 1/V, but how well it fits *one verse's own words.* That falls so:
+> ## fit to one verse's own sense goes as 2/V − 1
+> *Proof, to second order.* Let the verses' own weights be strangers, of spread K about the metre. The average of V of them is K/V from the metre, and K(1 − 1/V) from any one of them. The fit is the second less taken from the first: K/V − K(1 − 1/V) = K(2/V − 1). ∎ (By count, with the climb or with departure, for V of 1, 2, 3, 4, 8: 1.00, 0.00, −0.35, −0.50, −0.75. The law: 1, 0, −⅓, −½, −¾.)
+> **One text: shape the tune to it. Two: it is a wash. Three or more: a tune shaped to them all fits each one *worse* than a tune shaped to the metre alone.** *So a verse's tune should be plain, and a refrain's need not.*
+> **3. Drawn, and not best** (test songs, and the maintainer). A tune should be *drawn* by its chance under the law. To take the best each time is a judge finer than any hearer, and makes clones (A47). *Drawn at λ = 1, two songs with the same words first share a line after about 22 to 29 songs. Taken best, at once.*
+> **4. The weights of section 2's third row** are 0, 0.3, 0, 1, 0, 0.3.
+> **5. The maintainer's caution, which I hold to:** w_t is stress and sense as the *language* gives them. Nothing in it is read from songs. The maintainer, 12:03: *Luthier has always had a c. It writes notes to a lyric. What is P(x | c) when c is a line of words?*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it is the first c worked out, and it parts the twins.
 
