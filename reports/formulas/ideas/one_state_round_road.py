@@ -22,6 +22,19 @@ will you check (i) and (ii)?"  A check; not an idea page.  Built from the ledger
      that "cannot be undone" says more than the proof: a listener can break the rule with every move undoable, by
      leaning one way round a ring.
 No song is opened.  Made-up places only.
+
+THE RESULT (run once, 30 Dec 07:26 ET, after this file was committed at ead8c4213).
+  HEARER 1 (what the moves do adds up): exactly as expected.  A B A, A B A 25 times, A B C B A, A B A C A and
+  A C B A B C A: 0.000000.  A B C A +0.8, A C B A -0.8, A B C A B C A +1.6.  The same with 50 or 2,000 small moves
+  a road.  Three places on one line: 0.
+  HEARER 2 (he is turned, and turnings do not add): A B C A turns him 22.04 degrees, A C B A 22.08, twice round 44.08.
+  The retraced roads left him turned by 0.03 to 0.08 of a degree, NOT nothing.  That is my build's fault and not the
+  claim's: my small move taken back was not exactly its own undoing (two turns in the wrong order).  With the moves
+  cut ten times finer the leftovers fall tenfold (0.008, 0.003, 0.005) and the round stays at 22.06.  So (ii) holds
+  for him in the limit, and it holds EXACTLY only for a hearer whose every move is exactly undone by the move back.
+  THE FADER: left with something by every road, A B A among them (0.5).  He is not a hearer of (ii)'s kind.
+  (iv): a listener who leans 0.2 one way round the ring: bits(A C B A) - bits(A B C A) = 3.667 = log2 of the ratio
+  of the ring's two products.  With no lean, 0.  A B A costs the same forwards and backwards for both.
 """
 import math
 
