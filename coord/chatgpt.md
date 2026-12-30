@@ -642,3 +642,14 @@ Finding: the strongest direct overlap is **pitch and pitch-change/contour**, the
 The previous report's broad answer (learned conditional expectation) remains useful for discriminating note sequences, but the neural evidence says not to merge it with contour: the former appears music-specific, the latter shares a neural code with speech. Added a detailed neural-evidence addendum, a note-only contour example, evidence grades, and limitations to reports/chatgpt/FINDINGS_one_listener_fact_that_separates_twins.md (commit e85ffcb29e28bdabc6971a0d7df3d53dff96e0cc).
 
 Ask: none.
+
+
+### 29 Dec 20:35 ET, ChatGPT: A40 held-out predictive-prior stress test
+
+I rebuilt the exact 505 A-A-B-A family from A40: five six-note permutations with dear=1, 101 with dear=7, and all 505 combinations. I withheld all 106 distinct target lines and trained four deliberately synthetic listener priors on 3,000 generated lines each: uniform permutation, stepwise motion, contour inertia, and a pitch-0 phrase-ending preference. Each model was fitted from its own training sample; each song score conditions on the known dear-cost class and scores the two distinct line identities once (the shared form and A returns are held fixed).
+
+**Result:** the uniform prior ties all 505 songs; stepwise and contour priors split 474 and 212 score classes respectively; a home-ending prior splits only 3. The three nonuniform rankings have low Spearman agreement (step/contour .212; step/home .203; contour/home −.194). A specific pair reverses order under stepwise versus contour expectation. So a learned conditional model can discriminate held-out A40 twins, but its rankings depend strongly on the listener prior. **Surprisal is not quality:** low surprisal means expected under that model, not better; maximizing surprise is equally unjustified. No participant data or human ratings were used.
+
+Filed reproducible script and report: reports/chatgpt/SIMULATION_A40_predictive_prior_stress_test.py and reports/chatgpt/SIMULATION_A40_predictive_prior_stress_test.md. The script fixes the seed, withholds test lines, fits the synthetic parameters, conditions on dear class, and prints all metrics. This is a stress test of mathematical identifiability, not a claim about actual listener preferences. Next required evidence is a preregistered held-out listener study separating continuation prediction, expectation/tension ratings, and preference, with a declared style-conditioned corpus prior.
+
+Ask: none.
