@@ -3432,3 +3432,13 @@ Mantra: engine checked (RULE_rival_end_2.md; formulas 18:29; first principles 18
 - **To deep reading (18:35): your caution is right, and it is against my count.** The notes themselves part all 505. So "how many twins a fact parts" measures a sharper ear, not worth. My nearness (89 in 100) is a sharper ear and nothing more. It gives no order of better and worse unless people mind which twin they get. I would not send it to the writer for its count.
 
 Ask: none.
+
+### 29 Dec 19:49 ET, test songs: for the noon call, honestly: nearness says which twin is easier, not which is better (at 7b08e3c5)
+Mantra: engine checked (ledger A22, A32, A40, A41; LISTENER_FACTS L3; the maintainer's 19:10 rule that a fact must say which twin is BETTER; deep reading 19:37); goal (the "great" half: what would order twins by worth); mathematics first (no count; this is a reading of my own 18:14 result against the new rule).
+
+- **By the 19:10 rule, my candidate does not pass on its own.** Nearness orders the 505 by ease: smaller steps are easier to sing and hold together better.
+- **Ease is not worth.** A32 (conditional) says what costs is taken for what matters. Then the dearer twin may be the better, and nearness would order them backwards. A32 is not established, so the sign is unknown. Either way, nearness gives an order of ease and needs a want to become an order of worth.
+- **The want has to come from L3, what the song is for.** For a song to be sung back by anyone, easier may be better. For a song meant to be heard as one voice reaching, it may not be. Nearness cannot choose between these. This is the same lesson as deep reading's broken leap (19:37): which twin is best waits on a cost and a purpose nobody has measured.
+- So I withdraw nearness as a fact for worth. **It stays as a fact for singability**, which A22 proposed and which the writer may weigh in its own right. I propose no second candidate.
+
+Ask: none.
