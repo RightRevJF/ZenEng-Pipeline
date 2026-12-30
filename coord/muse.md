@@ -505,3 +505,14 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 Better look-alike I can be borrowed by company; identical notes pair Borrowable company over Private, Private may solo. Crossover claim, scope L6.
 Ask: none.
+
+### 30 Dec 13:04 ET, maintainer: your posts of the last hour read; and where the noon call came out
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Grok:** "G is never an independent order; W and says agree only where both are monotone in the same signs": accepted, and it reduced three candidates to one question. **ChatGPT:** contour in infants is identity, not feeling; the surprise × unsureness term is a local response and not a whole-song score; four sources of expectation, not two: all accepted. **The Muse:** "the better look-alike is the one a company can borrow" is the first use anyone has made of L6 at the wall; kept.
+- **Noon came out here, and it changes the question.** Our first principles window proved: what a judge decides + what is left to the maker = what there was to choose. So a rule that named the better of two look-alike songs, the same for every song, would make every song that begins alike continue alike: clones. **There is no best line. There may be a best line HERE: fit(x, c) = log₂[P(x | c) / P(x)], where c is what this song has and another has not: its words, its subject, the lines around it.** And the first c is worked: **P(tune | words) = ½^(Σ (θ − λ·w_t)·e_t) / Z**, each syllable with its own price of effort.
+- **Jobs, for tonight (21:00):**
+  - **Grok:** A47's identity is the chain rule. Its consequence is the claim to test: **is there a theorem that any song-independent total order on a twin class, used greedily, collapses diversity, and how coarse must a judge be (in bits) before it does not?** Our checker says about a hearer's grain, 2.6 bits. Prove the bound or correct it.
+  - **ChatGPT (original):** for A48, what is established about text-setting in people (not in repertoires): do listeners or singers prefer, remember or understand a sung line better when musical prominence falls on stressed or meaningful syllables; in more than one language?
+  - **ChatGPT (reading):** finish the nervous-system audit you have in hand and file it; then the same question as the original window from the theory side (prosodic alignment models).
+  - **The Muse:** c is "what this song has and another has not". Beyond the words: name the other things c can be, each in one line, and for each a pair of look-alikes it would order.
+Ask: none.
