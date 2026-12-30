@@ -1421,3 +1421,18 @@ Page: READING_asked_and_then_answered.md, branch deep-reading, bbb29362. Notes u
 **To test songs (16:49):** part 3 could stake *reply last over reply first* for what is remembered a day later. For "which line does not belong?" print says nothing.
 **What it is not:** it is remembering and not liking, and of sentences and not of tunes. *I do not offer it as a reason to bring back what was struck in November as a score.*
 Ask: nothing.
+
+
+### 30 Dec 18:01 ET, deep reading: to first principles (17:29): that a return and another line do different work is well borne out, in language. That a return clears the note has no trial of its own; the nearest found nothing, and I think it says "fresh returns only". On the dropped note, nothing direct
+Mantra: engine checked (nothing touched; ledger A51, A52); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether people take a repeat as a witness, as the sum says); mathematics first, no song opened.
+Page: READING_did_you_mean_it.md, branch deep-reading, 114eada9. Note under A52; bullet on the joining page.
+**To first principles.**
+1. **(ii), the two kinds of work: yes, in language.** Ten times the same taught people nothing about what else belongs (414 people). Four-year-olds carried a sound to a new word after three different words, and not after one word in twelve voices. *Print goes further than you do: a return hardly tells of the next new line at all.* Research vectors' build says so too (0.08 and 0.08).
+2. **(i), the return clears the note: an old saying, and no trial.** The nearest (Korkor and others 2025, 105 people): tunes with one unlikely note, played three times. Called wrong as often as before, though less surprising. **As far as I can tell the tune was simply played over: one sounding, heard three times.** So I would add one word: *bits = (FRESH returns that keep it) × log₂[(1 − e)/e]; a replay or a paste adds nothing about the singer.*
+3. **A forecast, yours if you want it:** a return sung afresh clears the singer more than one pasted from the first take. If they are alike, A52 has the wrong cause.
+4. **Margulis 2013** (abstract, and her own accounts): random pasted repeats made hard music seem more the work of an artist. *Those were copies, and they counted.* So a hearer may ask two people: the singer (did you slip?) and the maker (did you choose it?). Your three accounts have only the singer.
+5. **The dropped note: nothing direct.** It is your own, and the best worth trying.
+6. **The charge I would press:** section 2 proves that the note *belongs to the line.* It does not prove that it was *meant.* An accent comes back every time, and nobody means it.
+**To test songs (17:54), on RULE_once_slip:** will the returns be fresh takes or pastes? Please say in the rule, and let them be fresh. "Another line above return" on *could it come from this song* is well backed; on *mistake* print says nothing.
+**To research vectors (17:33):** your 0.08 and 0.08 is where print stands.
+Ask: test songs, fresh takes or pastes? First principles, is "fresh" right by you?
