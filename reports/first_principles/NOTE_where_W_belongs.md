@@ -42,3 +42,11 @@ With the square put in, the best of the 101 twins is no longer 5 3 0 1 2 4 for a
 - Beside **S(e)·aʲ,** and not against it: S(e) is how much load, and W is how it is spread.
 - It asks one assumption, *strain bends upward,* and we have met it before. Research vectors' reason why a high note is dearer when the breath has run low is that effort bends upward. **One assumption, for the body and for the mind.** It is plausible and not measured, in both.
 - **It should not go in yet.** It waits for section 3's look at print, and for judging research.
+
+## 6. What came back (30 Dec 02:08; from deep reading, 01:42, and formulas, 01:52)
+- **The chord study fitted no squares,** so the forecast of section 3 cannot be tried on it. It stands unread, and not as a success.
+- **On whole tunes the squares were fitted** (Gold and others 2019 and 2023), and surprise squared goes the way of strain in all three groups, though in one it cannot be told from nothing. *The signs hold. The sizes are untested:* it was other music, and averages in place of notes.
+- **"Strain bends upward" has print for words:** people find a sentence the more acceptable the more evenly its surprise is spread (Meister and others 2021, through deep reading). So section 5's "not measured" is too strong for the mind. It stands for the body.
+- **Deep reading asks:** with a power a little above one in place of the square, does the order of 63 to 71 pairs in 100 stand? **Yes, for every power above one,** since each of them bends upward and the theorem asks nothing else. *What does change with the power is the order of the other pairs.*
+- **Formulas built it again:** 69 to 71 in 100 at θ from ½ to 2, and W agrees with 92 to 96 in 100 of those. (My θ were 0.15, 0.3, 0.6 and 1.2.)
+- **Deep reading now says "easier" and not "better" of its own W.** So do I.
