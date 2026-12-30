@@ -1,6 +1,6 @@
 # CANDIDATE 6: what a tune can mean
 
-First principles window, 29 Dec 2026. **Waits for a check.** Opened after A42 was checked. The writer, 20:28: "I really think music is a language, one we haven't quite figured out." The maintainer's question to this window: *if it is one, with a voice and a grammar and no names for things, what does a "meaning" in it have to be, mathematically? What is the least a signal must have for one twin to say more than another?*
+First principles window, 29 Dec 2026. **Checked by deep reading (30 Dec 04:45, its own count): sections 1 to 3 and 10 (c) stand, with one mend to section 1, taken in 30 Dec 05:12. Section 9 checked by formulas and answered from print. 10 (e) struck. The hostile reading by judging research is still to come. Ledger A43.** Opened after A42 was checked. The writer, 20:28: "I really think music is a language, one we haven't quite figured out." The maintainer's question to this window: *if it is one, with a voice and a grammar and no names for things, what does a "meaning" in it have to be, mathematically? What is the least a signal must have for one twin to say more than another?*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it puts meaning into the one equation, and finds that meaning does not sit beside the rest. It holds the rest up.
 
@@ -24,7 +24,11 @@ Put it into the equation. Let a listener *know* what the song is about. What doe
 
 *Proof.* P(x | s) = P(x)·P(s | x)/P(s). Take the log. ∎ It is Bayes's rule and nothing more. *For one hearer who keeps his chances straight it cannot fail.*
 
-So THE_EQUATION, for one who knows what it is about, is **B = log₂(1/h) + S(e)·aʲ − says.**
+So THE_EQUATION, for one who knows what it is about, is ~~**B = log₂(1/h) + S(e)·aʲ − says**~~
+
+> **B = log₂(1/h) + ( S(e) − says )·aʲ**
+
+*(Mended by deep reading. My line was right at a first hearing only. Later it would go below nothing, which a cost cannot. The meaning spares him only out of what he has not got yet. If each place is missed at the same chance, the mended line is exact on the average: tried on two made-up lines.)*
 
 **A physicist would know this at sight.** Several states of an atom may have one energy, and nothing tells them apart until a field is put across them. Then each moves up or down by how it lies in the field, and one line in the spectrum becomes many (Zeeman, 1896). *The twins of A40 are such states. What the song is about is the field.*
 
@@ -32,7 +36,7 @@ So THE_EQUATION, for one who knows what it is about, is **B = log₂(1/h) + S(e)
 
 **(a) The wall comes down for whoever knows what the song is about, and no taste is asked.** The 101 twins of dear 7, with a made-up sign (a line that ends high leans to asking): before, one price for all, 9.56 bits. Told that the song is asking, **six prices, from 8.72 to 10.52.** *The twin that says it best is the easiest to follow, to foretell and to sing back.* The one that says it worst has become the hardest.
 
-**(b) A line that takes no notice of the meaning speaks against it.** Take lines by the singer's habit, with no thought of s. On average says(x, s) is never above nothing. (It is less than nothing by the divergence of P(x) from P(x | s).) *There are no innocent notes.* A tune that ignores its words does not leave them alone. On the whole it works against them.
+**(b) A line that takes no notice of the meaning speaks against it.** Take lines by the singer's habit, with no thought of s. On average says(x, s) is never above nothing. (It is less than nothing by the divergence of P(x) from P(x | s).) ~~*There are no innocent notes.*~~ A tune that ignores its words does not leave them alone. On the whole it works against them, *but only a little: 0.14 bits a line in this example.*
 
 **(c) The meaning is the tie that runs all through** (A42). Every line leans on it, near and far alike. A song about one thing has a tie on every line at once, and it needs no skill to use, for it is only *sense.* Each line is freer of slips by what it says. **This is one answer to A42's great unknown, which ties people can use.**
 
@@ -43,7 +47,7 @@ So THE_EQUATION, for one who knows what it is about, is **B = log₂(1/h) + S(e)
 | Said so far, bits | 0.6 | 1.1 | 1.8 | 2.6 | 2.8 | 2.9 |
 | The chance that he has it | 0.39 | 0.53 | 0.71 | 0.89 | 0.96 | 0.99 |
 
-*A song that says one thing has soon said it.* From there on the meaning is no news. It is a hold. **So a song that means to go on *saying* must move: from one thing to another, or the same thing seen from elsewhere.** When a move is heard as one is A38 (iii) again, with what is said in place of what it costs.
+*(The rows measure two things: the bits are an average over songs, and the chance is how often his best guess is right.)* *A song that says one thing has soon said it.* From there on the meaning is no news. It is a hold. **So a song that means to go on *saying* must move: from one thing to another, or the same thing seen from elsewhere.** When a move is heard as one is A38 (iii) again, with what is said in place of what it costs.
 
 **(e) Heard = meant − misread.** On average a hearer takes in what the maker put there, less the divergence between their two books. If his signs run the other way he takes in *less than nothing:* in the made-up case 0.10 bits were meant and −0.39 heard. *A dictionary is only as good as it is shared.*
 
