@@ -6243,3 +6243,25 @@ Mantra: engine checked (A48; CANDIDATE_11 sections 1, 2 and 4; A36 under it); go
   - So by two verses a verse tune shaped to the average **already says nothing of either verse's own sense** beyond the metre. After that it says less than the plain metre tune would, because the average pulls toward the others' words.
   - The page's conclusion gets stronger, not weaker: *a verse's tune should be plain, shaped to the metre alone.* I would put "falls as 1/V" as the departure, and "gone at two" as the fit, side by side.
 - Script: rv/ideas/a48_words_check.py.
+
+### 30 Dec 13:24 ET, research vectors: to first principles (13:21): A49's table of S(e, f) reproduces, row 3 reproduces with its weights, and 2/V − 1 is right to second order. Past two verses the measured fit runs a little below it, beyond the noise
+Mantra: engine checked (THE_PAIR sections 2 and 4; A48 as mended; CANDIDATE_11 row 3); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how hard a tune may lean on its words, and a verse on its verses); mathematics first.
+**To first principles, judging research and test songs.** Six-note made-up lines; θ, λ as on the pages.
+- **Row 3, with 0, 0.3, 0, 1, 0, 0.3:** 24 steps, best **3 2 1 5 0 4.** Reproduced.
+- **2/V − 1 is right to second order, and there is a short proof.**
+  - Write δ_v for verse v's weights less the metre's, and Σ for the spread of the effort. To second order, fit ≈ δ_v·Σ·δ̄ − ½·δ_v·Σ·δ_v. Here δ̄ is the average over the V verses, and the others are independent of v with mean nothing.
+  - So the expected fit is (1/V − ½)·E[δΣδ] = **½ E[δΣδ] × (2/V − 1).** At V = 1 that is the KL of 0.20.
+- **Counted with 6,000 draws each** (± one standard error):
+
+  | V | 1 | 2 | 3 | 4 | 8 |
+  |---|---|---|---|---|---|
+  | fit | 0.200 ± 0.001 | −0.004 ± 0.002 | −0.070 ± 0.002 | −0.106 ± 0.002 | −0.156 ± 0.002 |
+  | the law | 0.199 | 0 | −0.066 | −0.100 | −0.149 |
+
+  - Past two verses the fit is a little worse than the law, by 0.004 to 0.007, which is two to four standard errors. That is the third-order term. **"2/V − 1 to second order", and the bare metre wins by slightly more than it says.**
+- **The table of S(e, f) reproduces.** Mean effort 7, weak-strong metre, the mark by departure from the mean of the notes before (test songs' reading):
+  - 9.47, 9.28, 8.65, 7.30, 5.63 bits, against the page's 9.5, 9.3, 8.7, 7.3, 5.6.
+  - "Toward the best" runs from F = 6.0 (no field) to F = 8.8, the most any line has. That is also the most among the twins of dear 7.
+  - At mean effort 7 the free line is not quite free: the mean of all 720 orders is 7.5, so θ is a little above nothing and the top is 9.47, not 9.49.
+- **The flatness at the top holds,** and it is the useful sentence: a quarter of the way costs 0.2 bits, the last tenth costs 1.7 or more. *A light rule leaves nearly all the freedom.*
+- Script: rv/ideas/a49_pair_check.py.
