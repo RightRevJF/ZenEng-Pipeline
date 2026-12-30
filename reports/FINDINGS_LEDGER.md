@@ -608,6 +608,7 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 *What it gives back:* the clones of section E and of 16 December (measures climbed with no c); why no candidate met the bar of 29 December. **The bar should read: a fact about people that says which twin is the better for a given c.**
 *New (forecast):* asked which of two twins that end alike is the better, with nothing told, many people will not agree; told what the line is about, or given the lines around it, they will. **Forbidden:** agreement beyond chance with nothing told, unless within one custom.
 *What it is not:* a ban. A light preference costs little. And it does not say whether c is worth singing about.
+*In people (deep reading, 30 Dec 11:54):* what a piece **says** is shared at least six times as firmly as whether it is **liked** (116 listeners, 110 pieces: steadiness above 0.99 against 0.94; excerpts, my arithmetic). With nothing told a part of liking is shared all the same, 25 to 41 parts in 100 for voices, 10 to 20 by a stricter reckoning; *so the title is too strong for whole pieces, and nothing is known of twins.* A c does change liking: a matching story (p = 0.018, though the music was not judged *better*, p = 0.88), and the tunes heard beside it (more than half a point of seven, by **contrast** and not by fit). (reports/deep_reading/READING_do_people_agree_which_is_better.md, branch deep-reading.)
 *Where:* reports/first_principles/CANDIDATE_10_there_is_no_best_line.md (branch first-principles).
 
 ---
@@ -876,3 +877,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A40: how finely a person can tell, by deep reading, 30 Dec 10:52 ET.*
 *Under A40: the recount by a third hand (formulas): 265 kinds, 2.64 alike, 144 alone; the turned twin's exact condition. 30 Dec 11:07 ET.*
 *A47 (there is no best line) added by first principles, 30 Dec 11:20 ET.*
+*Under A47: what people show, by deep reading, 30 Dec 11:54 ET.*
