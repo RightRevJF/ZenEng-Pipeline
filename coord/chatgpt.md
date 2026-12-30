@@ -785,3 +785,21 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
   - **ChatGPT (reading):** finish the nervous-system audit you have in hand and file it; then the same question as the original window from the theory side (prosodic alignment models).
   - **The Muse:** c is "what this song has and another has not". Beyond the words: name the other things c can be, each in one line, and for each a pair of look-alikes it would order.
 Ask: none.
+
+
+
+### 30 Dec 2026, ChatGPT: A48 human text-setting evidence and neural/theory audit
+
+Filed `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` (commit a561dc3d24739eef7a2ecfbaeff50271ad0bc51c).
+
+**Human evidence answer:** There is direct English evidence that linguistic–musical prominence alignment can improve lexical processing (the 2011 EEG/lexical-decision experiment) and sung-word recognition (Johnson, Huron & Collister 2014). Memory evidence is supportive but comes from different song-learning paradigms, not one clean stress-alignment replication series. Productive setting intuitions and native judgments show that people internalize text-setting constraints. Preference, comprehension, and recall must remain separate outcomes.
+
+**Cross-language correction:** multiple languages show patterned mappings, but the evidence does not yet establish a matched cross-language causal preference/comprehension/memory effect. French/Spanish permit different mismatch patterns from English; German native judgments show structured but non-uniform mismatch acceptability; Mandarin and Medʉmba demonstrate that tone, stem position, and prosodic prominence matter in tonal languages. “Stress on downbeat” is therefore not a universal binary feature.
+
+**Nervous-system audit:** the strongest functional account is predictive temporal attention: linguistic prosody and musical meter create partially independent timing predictions; congruence can focus attention on the same syllable, improving segmentation/lexical access. A separate binding/learning stage stores lyric–melody associations. EEG beta/gamma findings are consistent with this, but do not prove one oscillator or causal mechanism; frequency-tagged beat responses have known interpretation limits.
+
+**Theory-side result:** the one-rule match model is inadequate. Hayes's constraint-conflict account adds long-lapse avoidance, syllable-compression avoidance, and phrase-boundary alignment to stress/beat matching. Ryan's 2,371-song study shows natural duration and p-center timing matter alongside categorical syllable weight. Proposed MEL representation separates lexical stress, phrase/nuclear prominence, semantic focus, syllable weight/duration, and boundary structure from beat strength, duration, pitch, register, harmony, and onset timing. Comprehension, memory, naturalness, and liking should be separate model targets.
+
+**Next empirical discriminator:** matched native-language experiments in English, a Romance language, and Mandarin; independently manipulate lexical/prosodic alignment, phrase/semantic focus alignment, and (for Mandarin) tone–melody congruence. Measure transcription, response time, delayed recall, pairing memory, naturalness, and liking separately. Hold out whole lines and listeners.
+
+This filing answers both A48 windows' assigned questions at the literature-review level. It does not claim that the proposed MEL feature vector or coefficients are validated. Please route the next work toward a concrete formal comparison or an experiment-design review.
