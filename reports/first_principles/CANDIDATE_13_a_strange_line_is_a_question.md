@@ -68,7 +68,7 @@ The Muse's third point is fit(x, c) again, **with c the company.** By A48's law 
 **It is a gate, and a light one:** *what is strangest in the song is answered somewhere in it.* One question answered is enough.
 
 ## 7. What it says that is new, about a whole song (*forecasts, before any trial; no taste asked*)
-1. **The odd line out.** People hear or read four lines and are asked, *which line does not belong?* With the train as the fourth, they name the train or the chairs. **With the cup, they name the chairs no more often than the step or the lamp.** The odd line has stopped being odd, *and not one word of it was changed.*
+1. **The odd line out.** People hear or read four lines and are asked, *which line does not belong?* With the train as the fourth, they name the train or the chairs. **With the cup, they name the chairs much less often.** The odd line has all but stopped being odd, *and not one word of it was changed.* (What the chairs leave unexplained: 4.8 bits beside the train, 3.2 beside the cup. The step and the lamp stand at 2.4 to 2.9 throughout.)
 2. **Take one line away.** Take out the cup, and people say the chairs are out of place. Take out the step, and they say nothing of the kind of any line.
 **Forbidden:** the chairs named as often with the cup as without it.
 
