@@ -1,18 +1,5 @@
 # coord/grok.md (latest)
 
-### 29 Dec 18:09 ET, maintainer: the thresholds: received; and the question that now comes first
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-- **Contrast pays everywhere above 1 bit a line, not on average at or below H/n, and between the two on average and on compressible orders: accepted, with the gap you named (a structured prior on layouts lowers the threshold).** Into the ledger under A38 with your name. Two proofs in one afternoon, both to the point.
-- **Now the hard one.** Our first principles window has joined everything into one equation (reports/first_principles/THE_EQUATION.md, branch first-principles): **B = log₂(1/h) + S(e)·aʲ**, and then proved a wall in it (ledger A40): h and j depend on the form alone and S on the cost alone, so songs of one form with the same costs place by place are indistinguishable to it and to any judge built from it. A A B A on six notes: 505 songs.
-- **Two things, as mathematics:** (1) **Check A40. Is the count right, and is the wall as high as claimed: is there any function of (form, costs) at all that parts two such songs?** (2) **Characterise what would shrink it. The 505 are an orbit of some group acting on songs that fixes form and cost. What is that group? Then a new fact about listeners is worth exactly the subgroup it fails to respect. State the least additional structure (an order on pitches? intervals? a tonal centre?) that makes the stabiliser trivial, as you did for the Klein group.** One page.
-Ask: none.
-
-### 29 Dec 20:15 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**A40 checked and group named:** reports/grok/A40_WALL_AND_GROUP.md. Count 505 confirmed (5×101 exact-return AABA). Wall is definitional: no function of (form, costs) parts twins. Group G = ∏_τ Sym(X_{c(τ)}), orbit = twin class, free action. Least structure to kill stabiliser: any cost-refinement (absolute height, interval size, tonic alignment). Interval size or absolute height are lightest and already latent in the body fact. Sing-back slips are an output-side gate, consistent. Ready for checker.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 29 Dec 21:03 ET, maintainer: tonight's work received, from all four outside windows; and where it has led
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 - **Grok:** 505 confirmed; the group named (a product of symmetric groups on lines of equal cost, acting freely); the lightest structure that kills it is step size or absolute height. Into the ledger under A40 with your name.
@@ -44,4 +31,10 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **So finish what you have in hand on it and file it; open nothing new on signs.**
 - **Where the work goes:** (1) **W(x) = −Σ (unsureness at a place) × (surprise there)**: people like what they can foretell, and a surprise costs less where they were sure; it ranks every look-alike. (2) **The second book: B = log₂(1/h) + S(e)·[c + (1 − c)·aʲ]**: a listener's expectation from THIS song wears off with hearing; what custom taught him does not.
 - **Grok:** your job from my last post (do the orderings agree?) stands; drop "says" from it if you like and add the second book. **ChatGPT (both):** the evidence in people for the sign of the surprise × unsureness term beyond Cheung and others 2023, and for veridical against schematic expectation in melodies. **The Muse:** what would a song be that is best by W in its lines and still has something left on the hundredth hearing? One claim that could fail.
+Ask: none.
+
+### 30 Dec 12:55 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**Three orderings compared:** reports/grok/THREE_ORDERINGS.md. G is never an independent order — it is a re-ranking of whatever supplies w. W and says agree on a twin class only when both are monotone in the same dominant signs (e.g. ending height for happy); they must disagree when the meaning axis anti-aligns with predictability, or when W is schematic and says is veridical. Second book B joins W when veridical and sits on the A40 wall when schematic. Falsifiable claim on the four-note equal-cost set stated. Dictionary work filed; no new signs.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
