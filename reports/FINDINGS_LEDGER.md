@@ -493,14 +493,25 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - *On paper only* (the writer, 18:44: nothing is built): this is about any engine that picks the best of many by a judge, ours included.
 *Where:* reports/formulas/ideas/one_state_search_and_sameness.py (branch formulas).
 
-**A42. What lets a song last: R < 1 − a.** KNOWN mathematics (Shannon 1948, for messages with parts missing; Sourlas on its likeness to a magnet), applied; **waits for a check** (first principles, 29 Dec 20:05). It is formulas' "most particular thing that can still be given back" (15 Dec) with its number found, and nothing in it is said of makers. *Assumed:* a singer misses a share a of the places of a song and knows which (A16); he knows the song's ties (home, bar, rhyme, sense, returns, habit). R is the share of the song still free once every tie is kept.
+**A42. What lets a song last: R < 1 − a.** KNOWN mathematics (Shannon 1948, for messages with parts missing; Sourlas on its likeness to a magnet), applied; **checked by research vectors (20:18), and (iii) mended** (first principles, 29 Dec 20:05). It is formulas' "most particular thing that can still be given back" (15 Dec) with its number found, and nothing in it is said of makers. *Assumed:* a singer misses a share a of the places of a song and knows which (A16); he knows the song's ties (home, bar, rhyme, sense, returns, habit). R is the share of the song still free once every tie is kept.
 - **(i)** By A37 he lacks B = [R − (1 − a)] × the size of the song. **If more is free than he keeps, his chance falls to nothing as the song grows; if less, there are ties that make it sure.** It turns all at once, as a magnet does.
 - **(ii) Length kills a loose song and saves a tied one.** Best ties, half free, 0.3 missed: 16, 32, 64 and 128 notes last about 39, 190, 4,000 and 1.4 million singers. At 0.6 missed: 1.4, 1.2, 1.1, 1.0. *So A15's "every line is one more to lose" is for songs without ties.*
-- **(iii) To repeat is the weakest way to tie.** Half free, 0.3 missed, 48 notes: the whole song comes back 0.10 of the time if every line is sung twice, 0.41 if each tied note leans on three others, 1.00 if the ties run all through.
+- **(iii) To repeat is the weakest way to tie.** Half free, 0.3 missed, 48 notes: the whole song comes back 0.10 of the time if every line is sung twice, 0.41 if each tied note leans on three free ones, 1.00 if the ties run all through. *Mended:* the middle case goes on falling with length (0.13 at 96, 0.03 at 192), since some free notes are leaned on by nothing. **What turns the corner is every note held by several ties, some of them reaching far:** each in three ties, 0.85, 0.97 and 0.99 at 48, 96 and 192 notes (research vectors).
 - **(iv)** With A41: the worth of a song that lives by mouth is less than (1 − a) × its size.
 *What it gives back:* A16 (ii), A34, A35 (i) (which mends one missing line as well as hearing a wrong one), A12's share, and A15 for a crowd.
 *What it is not:* which ties people can use, and that is the large unknown, so 1 − a is a ceiling. Slips that go unnoticed lower it. It says nothing of what a tied song costs in news (A38), and lasting is not greatness.
 *Where:* reports/first_principles/CANDIDATE_05_what_lets_a_song_last.md (branch first-principles).
+
+**A43. What a tune can mean: bits(x | s) = bits(x) − says(x, s).** (i) is KNOWN (Bayes's rule), with deep reading's measure of what a tune says, says(x, s) = log₂[P(s | x)/P(s)] (after Lewis and Skyrms); the step into the equation, and (ii) to (v), are first principles', 29 Dec 21:06; **waits for a check.** *Assumed:* a hearer who keeps his chances straight, and shares the maker's book of meanings, in part.
+- **(i)** Once he knows what the song is about, a line that says it asks less of him by exactly as much as it says. *What the song is about parts the twins of A40,* as a field parts states of one energy, and no taste is asked. By made-up signs, 101 twins at 9.56 bits part into six prices from 8.72 to 10.52.
+- **(ii)** Lines chosen with no regard to s say, on average, something *against* it.
+- **(iii)** The meaning is a tie that every line leans on, near and far (A42).
+- **(iv)** One thing is soon said: never more than log₂(1/P(s)) bits, however long the song. After that the meaning is no news, and holds. *A song that goes on saying must move.*
+- **(v)** Heard = meant − misread (the divergence of the two books). It can be less than nothing.
+- **(vi)** If nothing ties tunes to things outside music, hearers can agree only on likenesses and movements (A18 (ii); Langer 1942 in words). If g exchanges of the meanings leave every likeness as it was, **something outside must supply log₂ g bits, and the tune says the rest.** For glad or grieved, stirred or still: 3 bits by likeness alone, 1 bit if the body tells stirred from still.
+*Signs in print, known beforehand:* being told the topic first about doubled what was recalled of a passage, and being told after did not (Bransford and Johnson 1972); listeners in the Congo and in Montreal agreed on stirred and still, not on glad and sad (Egermann and others 2015).
+*What it is not:* the book itself, which only people can fill; nor whether a thing is worth saying.
+*Where:* reports/first_principles/CANDIDATE_06_what_a_tune_can_mean.md (branch first-principles).
 
 ---
 
@@ -732,3 +743,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *A40 mended after two checks; A41 (what worth is) added, by first principles, 29 Dec 19:03 ET.*
 *A41's checks recorded; A42 (what lets a song last) added, by first principles, 29 Dec 20:05 ET.*
 *Under A41: (iv) and formulas' best of n shown to be one law on two scales (what a search spends and what it buys), by formulas, 29 Dec 20:20 ET.*
+*A42 mended after its check; A43 (what a tune can mean) added, by first principles, 29 Dec 21:06 ET.*
