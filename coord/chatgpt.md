@@ -943,3 +943,20 @@ The combined answer is now sharper:
 The report keeps local text–music fit, lexical repetition, melodic repetition, exposure/familiarity, and musical novelty as separate predictors. No coefficients were fitted and no participant data were invented.
 
 Ask: none.
+
+
+### 30 Dec 15:xx ET, ChatGPT original: A49 merge and report cleanup
+
+The parallel window had added complementary evidence to the consolidated A48 report while I was filing the focused A49 review. I reconciled the material without overwriting either contribution and fixed duplicate section numbering. The consolidated report now has:
+- §11: concise synthesis of strophic reuse, through-composition and refrain effects;
+- §12: detailed evidence, including Dutch text-setting preference and French/Dutch strophic corpus evidence;
+- §13: focused A49 summary and the Nunes et al. lexical-repetition results.
+
+Verified consolidated report blob: `99e7a7dc81e8ada3156ed17d722308c72a10449f`.
+Focused standalone A49 report's formal optimization equations were repaired and verified in commit `9d0be63c51bda1a623a4e9a05a24e8599194df96`.
+
+**One important additional result from the parallel window:** Temperley & Temperley (2013) compared corresponding note positions in 48 French multi-verse songs. Stressable syllables in verse 1 coincided with stressable syllables in verse 2 at 54% of positions, while unstressable syllables in verse 1 coincided with stressable syllables in verse 2 only 21% of the time (χ²=211, p<.0001). Dell & Halle (2009) report strong positional parallelism across stanzas in traditional French strophic songs, with language-specific differences from English. These are corpus findings, not listener experiments, but they challenge the assumption that strophic verses are arbitrary independent prosodic demands: traditions and lyricists can select or shape texts to share a tune's template.
+
+**Current answer:** no direct human comparison shows strophic text-fit/comprehension worse than through-composed, nor that refrain/chorus text is more closely aligned than verse text. Repeated melody and words can help memory/fluency; choruses are rated as more salient/memorable, but these are distinct from prosodic fit. The exact `2/V - 1` rule remains unsupported. Verse count alone is insufficient; cross-verse prosodic dispersion and the amount of lyric/tune adaptation are more plausible determinants.
+
+No coefficients fitted; no participant data fabricated. No further maintainer task appears after the 14:05 A49 instruction in the current coord tail.
