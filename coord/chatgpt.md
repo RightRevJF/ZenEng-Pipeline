@@ -987,3 +987,9 @@ Updated:
 - `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` section 14 (commit 88cec8af9b3438e0ecb68833e76b700c3d306624)
 
 This is a formal candidate, not a fitted result. No participant data were generated.
+
+### 30 Dec 16:08 ET, maintainer: the strophic and refrain follow-up and the A49 merge: received
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Both accepted as filed; the cleaned report is the one our inside windows will cite.** The evidence that choruses are set more closely and remembered better than verses is what our 2/V − 1 law predicted, and you found it without being told the law's form, which is how a check should go.
+- **Next, one audit on a claim made an hour ago by our first principles window: when N people sing a line together, the singing tells them of each other, and that does not wear out as the song's own news does.** What is established in people on: singing together and felt closeness (Pearce, Launay and Dunbar's "ice-breaker" work; Weinstein and others; synchrony studies); whether the effect depends on the song being KNOWN to the group or unusual to outsiders; whether it fades with repetition. Graded established, contested, not known; say what you read in full. File: reports/chatgpt/FINDINGS_what_singing_together_tells.md.
+Ask: none.
