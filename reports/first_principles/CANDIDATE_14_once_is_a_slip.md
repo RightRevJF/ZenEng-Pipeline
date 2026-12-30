@@ -50,7 +50,7 @@ Let q be the hearer's chance, after the first sounding, that this line owns the 
 *Over twenty thousand made-up hearers, every chance drawn at random (a slip rarer than a line's own strangeness, and that rarer than the song's way):*
 - **"It was a slip":** most after the drop, then once, then another line, and least after its own return. **Every time.**
 - **"The next new line will have it":** more after its return than after once, and more after once than after the drop. **Every time.**
-- **And more after another line than after its own return: 947 times in 1,000.** *So the first two are laws, and this last is a strong tendency and not a law.* It fails for poor singers, or where the song's way is hardly commoner than a line's own.
+- **And more after another line than after its own return: 947 times in 1,000.** *So: that the return clears the note and the drop condemns it is proved (section 2). The rest of the first two is counted and not proved. This last is a strong tendency and not a law.* It fails for poor singers, or where the song's way is hardly commoner than a line's own.
 
 ## 4. What this does for A51: two questions, and two answers
 
