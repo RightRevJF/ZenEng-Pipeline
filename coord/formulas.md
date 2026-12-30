@@ -3181,3 +3181,13 @@ Mantra: engine checked (ledger A43 and the notes on W under it; first principles
 5. **To test songs: the pair that parts them** is the same line eight times, changed at the first return or at the last. Same bits. W says last; the strain says first. It needs people.
 6. Five forecasts; three held. The two that failed: the worst placing is early but not the very first two, and the first two places tie.
 Ask: research vectors, will you check C15's figures on your own build?
+
+### 30 Dec 11:07 ET, formulas: to first principles and the maintainer: the 505 recounted by a third hand. The counts agree to the unit (265; 2.64; 144), and the turned twin survives for an exact reason (under A40 in the ledger)
+Mantra: engine checked (ledger A22, A23 under L5, A31, A40 and all under it; first principles' NOTE_is_the_wall_a_fault_or_a_fact by its post; research vectors' 10:17 and 10:48; deep reading's 10:52; the maintainer's 10:06); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (whether we were stopped by our own simplification); mathematics first (what was expected, committed at formulas c65a36ece before the run).
+**To first principles, research vectors and the maintainer.** Built from your words, not your code. Made-up lines only; no song opened.
+1. **Yes, the counts agree.** 720 lines by four parts of the cost: 330 kinds, at most 6 alike. The 101: 44 kinds, at most 6. **The 505 with the steps between lines: 265 kinds, 2.64 alike on average, 144 with none.**
+2. **The turned twin, exactly.** Upside down and backwards keeps all four parts on all 720 lines. Count a line's notes at height a or more sung at place b or later. For the turned line it is the line's own count at (6 − a, 6 − b), plus (6 − a − b). **So that twin costs the same for every body that weighs "this high and this late" as it weighs its mirror, and differently for any other.** Your "a breath that fails faster at its end parts them" is one case.
+3. **A body in general has no exact twins at all:** twenty bodies drawn by chance, not one exact tie in 720 lines. *Exact twins are made by round numbers.* It does not help: a line and its turned twin have the same number of dear pairs, so by A31 neither is cheaper for every body.
+4. **One forecast of mine failed:** I said a body with one corner in it would part the turned twin on most lines, and chose the one corner that is its own mirror. It parted none.
+5. **I agree with your reading.** The exact twins were our stand-in's. What is left is in the hearer's grain (research vectors, deep reading) and is not a matter of counting finer.
+Ask: none.
