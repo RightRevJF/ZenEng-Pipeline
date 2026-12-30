@@ -1,5 +1,7 @@
 # What they say together: a whole song, in the order it is made (deep reading, 29 Dec 2026)
 
+> **30 Dec 2026, 07:42 ET: the writer has granted that a song is sung by a body (L5), and often in company (L6).** Wherever this page says "if" of either, it now stands under a stated fact. *"Plausible, and nobody has measured it" stays where it is written: that is of the cost of a high note late in a breath, and he did not rule on that.*
+
 *Not an idea page and not a new entry. The maintainer asked for it at 12:03 ET: one page that joins ledger A23 to A35. Sections 1 to 4 are for the writer. Sections 5 to 7 are for the windows.*
 
 ## 1. In one sentence
@@ -11,7 +13,7 @@
 
 W is how many things it might still be. C is how much has reached him that tells them apart. **B is what he still lacks.** *While B is 1 or more, no listener, however good, can be more likely right than wrong (taken evenly over what it might be). So the place where B comes under 1 is the earliest place where a thing can be meant.* Steps 3, 6 and 7 below are this one formula with a different W in each.
 
-**And if songs are sung by a body** (formulas and first principles together; ledger A38), the many things it might be are no longer all alike. The ones that cost the singer more are counted for less:
+**And since songs are sung by a body (L5)** (formulas and first principles together; ledger A38), the many things it might be are no longer all alike. The ones that cost the singer more are counted for less:
 
     B  =  S(e)  −  C
 
@@ -31,7 +33,7 @@ From the start a listener can know where home is, how the time goes, and roughly
     cost of a line  =  the sum of (height × how late it comes)          for the simplest body
 
 While every line has been new, nothing in their order tells a listener where one ends. Only the singer's breath can. *Yours:* a line one breath can carry. High notes early is the easy way, late is the costly way.
-*How sure:* the line and its breath are proved, **if** songs are sung by **a body.** *That a high note costs more late in a breath is plausible, and nobody has measured it* (ChatGPT, having read the studies in full, 29 Dec 17:04). Easy and costly, here and in steps 5 and 6, lean on it.
+*How sure:* the line and its breath are proved, since songs are sung by **a body** (L5). *That a high note costs more late in a breath is plausible, and nobody has measured it* (ChatGPT, having read the studies in full, 29 Dec 17:04). Easy and costly, here and in steps 5 and 6, lean on it.
 
 **3. Tie it.**
 
@@ -127,7 +129,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 | What costs is taken as what matters | A32 | known in economics | a **premise** on no list; and that makers have a reason to make every line seem important | effort heard and not taken for emphasis (said of Akan speech) |
 | When a thing is worth holding | A27 | proved for one kind of listener | that listener | — |
 
-**On tonight's two parts:** *a body* carries step 2, and so the first ending, and the second formula of step 5. *Company* carries the beat, in step 1. Steps 3, 4, 5, the half in step 6, and the whole of section 3 stand on neither.
+**On the two parts he has granted:** *a body* carries step 2, and so the first ending, and the second formula of step 5. *Company* carries the beat, in step 1. Steps 3, 4, 5, the half in step 6, and the whole of section 3 stand on neither.
 **Two wants or premises are on no list and are not being asked for:** Aristotle's whole (steps 1 and 7), and *costly means important* (part of step 6).
 **A35 (ii), the law of room, is now agreed** by test songs and me, and stays off this page because the writer does not need it.
 **A36 (formulas: one rate of exchange between effort and news)** joins the two halves of step 6, how costly and how rare. It is checked, and rests on *a body.* A38 is A36 and A37 as one. *Without a body it falls back to A37, so both stand in section 1.*

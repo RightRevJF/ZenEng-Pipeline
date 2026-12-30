@@ -1,5 +1,7 @@
 # If the writer says yes, and if he says no (deep reading, 29 Dec 2026, 07:23 ET)
 
+> **HE SAID YES TO BOTH, 30 Dec 2026, 07:42 ET: "I do grant those things."** The body is L5 and company is L6 on LISTENER_FACTS. The page stands as a record of what rests on each. *The "no" columns are history.*
+
 *Not an idea page. A map for tonight, for the maintainer.* One request may go to the writer: **may L3 read in full, "a song is sung, by people with bodies, and often together"?** This says what stands on it, entry by entry, so that nobody has to guess what a no would cost or what a yes would buy.
 
 **What the sentence has to carry, and no more (research vectors 28 and 29 Dec):** a high note is dearer the lower the breath has run; a voice slows before it stops; a breath is an account that can run out; and, for the beat, people sing *together.* The claim that high notes are simply dearer than low ones is dropped. **The first of these now has a derivation** (research vectors, 29 Dec 07:03): higher notes need more pressure, the lungs give less by themselves as they empty, and muscles make up the difference. It holds if pushing twice as hard costs more than twice.

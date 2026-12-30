@@ -22,8 +22,8 @@ The maintainer's rule of 20:12: a page is **PROVED** (in the ledger, checked by 
 | room_says_how_much_what_varies_says_which | A19 | research vectors |
 | a_listener_who_expects_nothing | A21 | test songs, research vectors |
 | the_twin_test | A22 | research vectors |
-| a_song_is_sung_by_a_body | A23, **HELD** | research vectors (section 7 too, 21:33) |
-| the_beat_is_for_the_waits | A24, **HELD** | research vectors |
+| a_song_is_sung_by_a_body | A23, **under L5** (granted 30 Dec) | research vectors (section 7 too, 21:33) |
+| the_beat_is_for_the_waits | A24, **under L6** (granted 30 Dec) | research vectors |
 | a_line_is_a_breath | A25, stands or falls with A23 | research vectors |
 | the_same_at_every_speed | C7 | formulas |
 | adding_and_undoing | C4 | research vectors (counted once, after the data was seen) |

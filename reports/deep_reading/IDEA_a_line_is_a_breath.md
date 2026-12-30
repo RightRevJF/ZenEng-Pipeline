@@ -60,7 +60,7 @@ A breath of 8 beats. At the end of a line nothing is owed; at the half of a line
 6. **For a writer:** breathe your song as you write it. If a line cannot be sung on one breath, either it is two lines, and should sound like two, or it is too long. And when a line comes back, let the singer breathe where he breathed before.
 
 **Weak points, the largest first:**
-- **It stands on A23,** which is proposed and which nobody has yet accepted.
+- **It stands on A23,** *which the writer granted on 30 Dec 2026 (L5).*
 - **A choir can breathe by turns,** and then nothing is forced. So can a singer with great lungs, or a slow tune with rests in every bar.
 - **It bears on singing back more than on knowing again.** With the pauses moved the digits could not be given back any better, but they were still known again better than by chance. So a line that returns with its rests moved is not lost to a listener who only listens.
 - **Half the evidence is about digits and about reading aloud.** I found no study of a tune brought back with its rests moved.

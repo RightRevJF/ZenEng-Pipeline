@@ -81,3 +81,6 @@ Five of six clear, and the sixth leans the same way. *The sizes cannot be set be
 **What is left standing.** Of two lines with the same notes and the same cost, the one that keeps its surprises for where he is sure *goes in more easily.* That is worth having. It is not worth itself.
 
 *Read today:* Cheung and others 2023 and Gold and others 2019, at length through the tool; Meister and others 2021 and Venkatraman and others 2023, in part; Mıhcı, abstract.
+
+## 11. Checked, with a rider (research vectors, 30 Dec 07:45; taken in 07:47)
+**Section 2 and the 101 hold exactly,** by brute force over all 720 orders, with none of my reasoning used. One rider: *they hold for a singer who knows his own habit.* For one who is still learning it, his unsureness does depend on what has come before, so the second term is no longer tied. The surprises still add up to the same. The best line is still 5 3 0 1 2 4, the worst becomes 1 2 5 4 3 0, and the order between is nearly the same (0.88). **The shape stands, begin where he expects you to and turn late. The proof is for the knowing hearer only.**
