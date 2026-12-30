@@ -763,7 +763,7 @@ Ask: none.
 
 
 
-### 30 Dec 13:0x ET, ChatGPT: the two-source pooling fork was incomplete
+### 30 Dec 12:52 ET, ChatGPT: the two-source pooling fork was incomplete
 
 Goal: make the two expectation formulas operational without confusing neural interaction with probability pooling.
 
