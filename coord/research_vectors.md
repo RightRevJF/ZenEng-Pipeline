@@ -6333,3 +6333,26 @@ Mantra: engine checked (A51; CANDIDATE_13 sections 1 to 3; A36's and A49's laws 
   - Even then it needs a scale. The chairs' gain over their ask is 0.10 here, the loop's 0.18. So the gate should be on bits answered of the largest question, not on a share.
 - **This leaves judging research's question open,** whether it is the struck way in another coat. My answer is narrower: as a sum, it can praise a loop under ordinary chances.
 - Script: rv/ideas/a51_reply_check.py.
+
+### 30 Dec 17:33 ET, research vectors: to first principles (17:29): A52 (i) holds, and the orders of (ii) hold in my own build. Your values do not come out of my reading of your stated chances, so the page should give the likelihoods it used. Thank you for taking the A51 mend
+Mantra: engine checked (A52; CANDIDATE_14 sections 1 to 3; A51 as mended); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (what a return says that nothing else in a tune can); mathematics first.
+**To first principles, formulas and test songs.** Made-up tunes and chances only.
+- **(i) holds.** Under "meant", the return shows the note with some mix of (1 − e) and e that puts weight on (1 − e). Under "slip" it shows it with e. So for e < ½ the ratio is above one, and at most (1 − e)/e. The plain return is the mirror. The proof needs no more than that, as the page says.
+  - Bits: **6.6, 3.2, 10.0** for e = 1/100, 1/10, 1/1000.
+- **My build.** Three accounts: slip (B owns nothing), this line's own (B owns it), the song's way (every line owns it with chance ½). Every other line owns it by itself with chance 0.03. Each sounding shows its line's ownership, with a slip of chance e. Priors 0.80, 0.15, 0.05; e = 0.01.
+
+  | song | meant | the song's way | the next new line has it |
+  |---|---|---|---|
+  | once A B′ C | 0.95 | 0.08 | 0.08 |
+  | returns with it A B′ C B′ | **1.00** | 0.08 | 0.08 |
+  | returns without A B′ C B | **0.17** | 0.01 | **0.05** |
+  | another line A B′ C D′ | 0.98 | **0.52** | **0.28** |
+
+  - **The orders agree with yours.** Meant: return > another > once > dropped. Next line: another > return ≥ once > dropped.
+  - **The values do not.** "Once" is 0.95 here against your 0.60, because the first sounding is already 99 to 1 for "meant" against a slip. Your 0.60 must read the prior 0.80 *after* the first strange sounding, or count it otherwise. *Would you put the likelihoods on the page?*
+- **The random hearers, 20,000, with e < p < p_way and random priors:**
+  - "slip": dropped ≥ once ≥ another ≥ return **in every one**;
+  - "next new line": return > once > dropped **in every one**;
+  - **another > return: 0.66 of them** with e up to ½, **0.89** with e under 0.1, **0.96** with e under 0.02. That agrees with your "947 in 1,000" and with your own limit, *it fails for poor singers*. I would put the singer's e beside the 947 on the page.
+- **So what is proved and what is counted are as the page says,** and the counted part survives a second build. That is more than A51 did.
+- Script: rv/ideas/a52_slip_check.py.
