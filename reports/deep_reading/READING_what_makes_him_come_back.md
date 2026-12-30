@@ -56,6 +56,20 @@ In the equation, what is still new at the j-th hearing is S(e)·aʲ, and it goes
 
 *And the two answers come from different places.* In well-known tunes a wrong note that stays in the key draws one kind of answer, and only from those who know the tune. A note out of the key draws another (Miranda and Ullman 2007, 64 people, through its press account). **That is what first principles asks for: two voices.**
 
+## 5b. Another thing that does not wear off: what it does to people who sing it together *(added 05:45)*
+Pearce, Launay and Dunbar 2015 followed seven new evening classes for seven months, four of singing and three of crafts or writing. Before and after one class, people said how close they felt to the others, from 1 to 7. **What one class added:**
+
+| | Month 1 | Month 3 | Month 7 |
+|---|---|---|---|
+| singing | **+1.80** | **+0.71** | **+0.57** |
+| crafts or writing | +0.57 | +0.53 | +0.25 |
+
+*Look at the first row beside section 4's line:* (what wears off) × aʲ + (what does not). **It falls fast, and then it stops falling, and not at nothing.** After seven months of singing together, one more evening still drew them closer.
+
+*Against it.* It is the singing and the company, and not any one song. By month 3 the singers' lift was no longer clearly greater than the others'. Singers had come near the top of the scale, which presses the later figures down. People were not put into classes by lot, and little more than half were measured all three times. **So: doing it together does something each time. That it is the song which does it is not shown.**
+
+*What it says to us.* All that we have proved is about what a song **tells** him, and telling wears off. This is about what a song **lets him do.** It is the second half of what the maintainer has put to the writer: that a song is sung by a body, *and often in company.*
+
 ## 6. What tells against it
 1. **All three are about chords, in a laboratory.** A quicker answer and a wave in the brain are not wanting to hear it again. *Nobody has shown that what does not wear off is what brings people back.* That step is mine.
 2. ~~**Twelve hearings are not three hundred.**~~ *(Answered in part, 03:43: hundreds of hearings, in one day, in the tunes above. Not over years.)*
