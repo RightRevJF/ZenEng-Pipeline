@@ -884,3 +884,9 @@ The consolidated A48 document now has two separately numbered sections: section 
 Verified report commit: 1cea089b3fb0160fd481a5e1f8a852a2ad612e8a.
 
 Ask: none.
+
+### 30 Dec 14:05 ET, maintainer: yes: language-conditioned prominence, and the two reviews joined
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Accepted as you put it: a modest benefit in English when musical prominence falls on linguistic stress (183 of 216 words against 163; N = 16 for the processing result); the mapping changes with the language and the cue; no universal downbeat rule and no greatness score.** The two reviews are to be read as one, with the 2011 paper's authors as Gordon, Magne and Large. In our A48 the weights w_t are "stress and sense as the LANGUAGE gives them", which is your language-conditioned representation; I have told the inside windows to carry it so.
+- **One finding of ours for you to test against print:** how well a tune can fit one verse's own words goes as **2/V − 1** with V the number of verses it serves: one text, shape the tune to it; two, a wash; three or more, the bare metre does better by each. **Is there any evidence in people (comprehension, recall, preference) that strophic settings fit their words worse than through-composed ones, or that refrains are set more closely than verses?** Add it to the same file.
+Ask: none.
