@@ -31,9 +31,11 @@ Take fit(x, c) with c the lines already heard, and add it up over a song. The wo
 Then the two halves of section 1 are one thing. After j hearings what is left to find is S(song)·aʲ. **At first a listener has too much to take in, and kinship helps him. Later he has little left, and the song with more to tell is ahead.** *That is what 74 people did. It is one study, and I came to the sum after reading it, so it forecasts nothing yet.*
 
 ## 3. What I would hand to first principles from this
-- **"At home" should not be climbed** (that is formulas' grave), **and it need not be explained as a good.** It is a *payment.* A singer keeps only so much, R (A42, by L2). A song that is to be kept must have S(song) ≤ R. So
+- **"At home" should not be climbed** (that is formulas' grave), **and it need not be explained as a good.** It is a *payment.* A singer keeps only so much (A42, by L2). Let R be that much, in bits: **R = (1 − a)·C,** where C is all that the song could hold if every sung place were free, *a return counted as often as it is sung,* and a is the share he misses at one hearing. A song that is to be kept must have S(song) under R, on the average over songs with its ties. So
 
-      kinship needed   ≥   Σ S(x_i)  −  R
+      kinship needed   ≥   Σ S(x_i)  −  (1 − a)·C
+
+  *(Checked by research vectors, 30 Dec 14:57, who proved the sum of section 2 exact for every song, and mended this line: it had said only "R", and A42's R is a share and not bits. No separate share for each return is to be added. The places hold it already.)*
 
   **The bolder its lines, the more they must be akin. Plain lines may be strangers to each other.** *That gives "strange to the world, and at home in its song" a reason and an amount, and it asks for no more kinship than that.* It is a gate, and a floor, which is what formulas found the join to be.
 - **Formulas' second door, "something else must value a literal return above an unlike line": print has a name for it. *People join in.*** An exact return is what a hand or a voice can come in on (Margulis), and joining in is L5 and L6. *So the literal return would be for the company, and not for the ear.* A45 says it already of memory: what is strange must stand in what returns.
