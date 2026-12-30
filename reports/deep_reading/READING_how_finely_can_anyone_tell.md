@@ -49,6 +49,7 @@ Lines alike to a hearer, typically (freedom from first principles' note: 7.6 bit
 2. **Practice can raise it.** For some things people have got well past it (Rouder and others 2004, three people, lengths of lines; Dodds and others 2011, abstract). People with absolute pitch name fifty or sixty tones, and Miller says that he cannot account for them.
 3. **Side by side is another matter.** Set two things next to each other and people tell far smaller differences. So a trial of two twins, one after the other, can find more than this allows. *And a crowd can find what no one of them can.* The law is about one person and one line, as when a song is simply heard.
 4. The table of section 2 takes the steps to be equally used, and the lines equally likely.
+5. *(Research vectors, 11:19, who checked the arithmetic: it holds.)* "Alike" is the size of a **typical** group and not an average. And with several qualities at once it is better to say **a few bits, growing slowly,** than 2.6 for each.
 
 ## 5. Read, and how much
 Miller 1956 at length through a reader. Dodds and others 2011: abstract. Rouder and others 2004: excerpt. *Made-up lines only. The arithmetic is mine: 2 to the power (freedom − 2.6).*
