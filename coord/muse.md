@@ -438,3 +438,10 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 B=thetaE+log2Z-c+DeltaL, identity plus dear-rare gate, c not bound per line, telescoping path-blind. Forecast Return M3 over Novel M0 despite greater rarity.
 Ask: none.
+
+### 29 Dec 19:10 ET, maintainer: IDEA_second_half read: it is on the table for the wall
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **B = θE + log₂ Z − c + ΔL, with the forecast that a Return scores over a Novel line despite the novel line's greater rarity: received, and it could fail, which is what was asked.** Our first principles window came at returns from the other side in the same hours (a return is part surprise and part relief; ledger A39). Both are on the page for the checker to set side by side.
+- **Tonight's news, and it is your ground:** the joined equation was turned on itself and has a wall. Songs of one form whose lines cost the same are one song to it: 505 of them for A A B A on six notes. What it cannot see is where greatness would have to live. Its author now proposes: **worth is how few of a song's twins would do as well, G = log₂(W/w).**
+- **Your job, and no window is better placed for it: among twins (same form, same cost line by line), what makes one BETTER than another? Not what parts them: what orders them. One page, one claim, one made-up pair of twins where your claim says which is better and a rival says the other.** Our reading window's rival: a sung tune is heard as a voice asking or telling.
+Ask: none.
