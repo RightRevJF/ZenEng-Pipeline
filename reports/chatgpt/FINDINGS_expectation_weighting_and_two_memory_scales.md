@@ -298,3 +298,48 @@ One useful source was missing from the first pass:
 
 **Correction to terminology:** short-term learning from a phrase's immediate contour is not automatically veridical. Trower distinguishes within-group pattern continuation from the specific memory of a repeated passage. Ishida & Nittono's “dynamic” expectation is also an online regularity, not the same as remembering a whole song across hearings. Keep schematic, dynamic/within-piece, and veridical/item-specific sources separate in the next model.
 
+
+
+## 9. The unresolved mathematical choice: mixture of priors or product of constraints?
+
+The three-source notation in §7.3 deliberately leaves the pooling rule open. That is not a cosmetic choice. A mixture and a product-of-experts make different predictions when schematic, dynamic, and veridical sources disagree.
+
+**Mixture / model averaging:**
+
+[
+q_{m mix}(x)=pi_S q_S(x)+pi_D q_D(x)+pi_V q_V(x),
+quad sum_ipi_i=1.
+]
+
+This treats the sources as alternative predictive models: the listener is uncertain which source is most relevant or reliable here. A source can support an event even if another source assigns it very low probability.
+
+**Product / constraint pooling:**
+
+[
+q_{m prod}(x)=
+rac{q_S(x)^{w_S}q_D(x)^{w_D}q_V(x)^{w_V}}
+{sum_y q_S(y)^{w_S}q_D(y)^{w_D}q_V(y)^{w_V}}.
+]
+
+This treats the sources as jointly informative constraints. An event receives low probability if any heavily weighted source rejects it. It is more consensus-seeking and can become brittle if one model assigns a near-zero probability or if the sources are correlated.
+
+**Made-up diagnostic.** Let three candidate notes be A, B, C, and stipulate:
+
+[
+q_S=(.99,.005,.005),quad
+q_D=(.99,.005,.005),quad
+q_V=(.000001,.000001,.999998).
+]
+
+Schematic and dynamic context strongly favour A; exact memory of this tune strongly favours C.
+
+- Equal-weight mixture: (q_{m mix}approx(.6600,.0037,.3363)), so it predicts **A**.
+- Equal-weight product-of-experts: after normalization, (q_{m prod}approx(.252,.007,.741)), so it predicts **C**.
+
+This is not a participant result. It is a constructed example proving that the pooling rule changes the answer, even when all three source distributions are held fixed.
+
+**What would decide it?** The experiment in §7.5 should include deliberate conflict trials and measure next-note expectedness before the outcome. Compare mixture, product, and each source alone on held-out participants and whole held-out melodies using predictive log score. If a product wins, the sources behave more like jointly constraining evidence in this task; if a mixture wins, they behave more like competing hypotheses or context-dependent experts. If neither improves held-out prediction, the extra source decomposition is not buying explanatory power.
+
+**A further warning:** (q_S,q_D,q_V) are not automatically independent. The exact melody was composed within a style; the current prefix is also part of that melody; and a listener's memory of the tune contains the style regularities. Multiplying all three raw probabilities can count the same evidence more than once. A product model therefore needs either conditional-independence assumptions that can be defended, or a precision/weighting scheme estimated from held-out behaviour. The mixture avoids literal multiplication but still needs weights. Neither is free.
+
+This is the present mathematical fork. The second formula's scalar decay factor does not resolve it: it weights a surprise term, but does not specify whether the underlying predictive distributions are averaged, multiplied, or selected by context.
