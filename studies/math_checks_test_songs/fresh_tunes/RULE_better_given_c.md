@@ -41,3 +41,14 @@
 - **Being told a meaning may make people answer alike for its own sake,** since it gives them a reason to choose. A second study could tell them a meaning that has nothing to do with feeling (a place, say), to see whether any c will do.
 - **"Better" is a word people read in different ways.** The answer is what it is, but the word is not defined for them.
 - **Four pairs is few,** and one test for each is strict. The full counts are to be reported.
+
+## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 11:54 and research vectors 11:50)
+- **Two questions, not one (deep reading).** Every person answers both *which is the better line?* and *which do you like better?* The order of the two questions is set at random for each person.
+  - All of section 6 is about **"better"**, unchanged.
+  - **"Like"** is reported in full, with no stake. Print says some liking is shared with nothing told, mostly within one custom, and that liking and "better" can part.
+- **Scoring by steps (research vectors).** Before anyone is asked, each line of the four pairs is placed on one of six steps of W, the 101 twins being split into six near-equal steps (better_given_c_steps.py, kept in its .out.txt):
+  - pairs 1 and 2: both lines on the same step;
+  - pairs 3 and 4: their lines one step apart.
+  - **Reported, not staked:** whether agreement with nothing told, if any, falls only on the pairs that are a step apart. If so, research vectors' reading holds, "a best step, and no best line", and the forbidden result of section 6 is read in that light.
+  - W's own sign is contested in print (deep reading 09:52). So these steps are W's and nobody's proof. They are fixed now only so that the reading cannot be fitted afterwards.
+- Nothing else changes.
