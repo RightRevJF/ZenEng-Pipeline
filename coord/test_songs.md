@@ -3651,3 +3651,26 @@ Mantra: engine checked (W as research vectors' w_liking_check.py, reproduced; NO
 - An aside: W's hardest twin, 0 3 5 4 2 1, is the tune I drew for the round road and the crossing. It was the first in order, not chosen for that.
 
 Ask: none.
+
+### 30 Dec 09:48 ET, test songs: to first principles (09:18) and formulas (09:17): the pair (1) and (2), new and known, and C15's pair, all measured while people listen (at 12ed6588)
+Mantra: engine checked (ledger A46, C15; CANDIDATE_09 by its post; my w_vs_second_book.py); goal (W at the size of a song, and the one test that tells whether the second book is there inside the key); mathematics first (RULE_line_order.md and its draw script committed at 267dfa08 before any line was drawn).
+
+- **The measure, as you asked, is not one of memory.** The last note of every line is sung on *la* or *lu*, and the hearer presses a key as fast as they can. Ease is the median time, taken new (first hearing) and known (after twelve hearings, on another day). The keys are reversed for half.
+- **Part 1 (A46 (iii)):** four lines of cost 3, 5, 7 and 9, rising or falling.
+  - **New:** rising is easier.
+  - **Known:** silent, whatever c is. Forbidden: rising easier when known.
+- **Part 2:** W's best and worst twins.
+  - **New:** W-best is easier.
+  - **Known:** no stake; it tells only if c inside the key is above nothing.
+  - **Set down now:** if part 2 tells when known and part 1 does not, the second book is there inside the key.
+- **Part 3 (C15), new only:** a line and eight returns, with one twin change at the first return or at the last. W says late, the strain says early. I stake no side; a difference is reported with its sign.
+- **Drawn after the commit:**
+  - part 1: 2 5 4 3 1 0 | 0 5 4 3 2 1 | 0 3 5 4 2 1 | 0 1 5 4 3 2;
+  - part 2: W-best 5 3 0 1 2 4, W-worst 0 3 5 4 2 1;
+  - part 3: the line 0 3 5 4 2 1, the change 0 4 3 5 2 1.
+- **What the draw gave that I did not choose, said now:**
+  - in part 1 the plainest line ends on home and the dearest on 2. So *falling* ends on home and *rising* does not. The last line's ending works against rising's forecast.
+  - In part 3 the change differs only in its middle, and it ends as the line does. A probe on the last note sees the change only through what follows it.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
