@@ -555,6 +555,7 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - **(iv) A6 needs a mend.** Its two proofs stand. Its heading ("must come from something that cannot be undone") is wider than they are: a hearer who can be wholly undone by walking back still tells A B C A from A C B A. *Direction has two sources: what cannot be undone, and a round road.*
 - **(v) A second wall.** Everything in the equation (h, S, a, says) is one-way, so by (i) it runs out. **It is an account of a first acquaintance, and cannot say what brings anybody back.** Only c is left (not shown inside the key).
 *New, of a whole song:* of A B B A C C A and A B C A B C A, with the same sections as often and as long, both known by heart, the second goes on doing something to him and the first does not, beyond what is wound up again. And the round's part does not change with speed.
+*Added 30 Dec 07:13:* a better pair is **A C B A B C A against A B C A B C A**: same sections, as often and as long, and the last three moves the same. The first is a road and the same road backwards. *What print says so far leans against (ii) being true of people* (deep reading, 06:46): one step back matters, which may be contrast that fades; piano pieces played backwards by lengths were called as expressive (Tillmann and Bigand 1996). Nobody has tried music known by heart. (i) and (v) are not touched.
 *What it is not:* worth. A road can turn a man the wrong way. Whether people answer music in the undoable way at all is not shown.
 *Where:* reports/first_principles/CANDIDATE_07_what_is_left_when_it_is_known.md (branch first-principles).
 
@@ -803,3 +804,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *A43 (i) to (vi) and (viii) checked, with one mend to (i), by deep reading, 30 Dec 04:45 ET.*
 *Under A43: the independent check of candidate 6, sections 1 to 3 and 10 (c), by formulas: the algebra holds; two mends; the page's settings are not stated. 30 Dec 05:36 ET.*
 *A44 (what is left of a song when it is known) added, with a mend asked for in A6's heading, by first principles, 30 Dec 06:14 ET.*
+*A44: a better pair, and what print says against (ii) of people, added by first principles, 30 Dec 07:13 ET.*
