@@ -160,3 +160,28 @@ The next valid empirical question is therefore not simply “does through-compos
 - de Castro Arrazola (2018), *Typological Tendencies in Verse and Their Cognitive Grounding* — full open dissertation read, especially chapters 6–7.
 
 **Scope:** this is an evidence audit. No participant data were generated, no song corpus was newly fitted, and no empirical value was assigned to (2/V-1).
+
+
+## Operational replacement for verse-count-only heuristic
+
+A better quantity than V alone is the **shared-template regret**. Let K_v(m) be a pre-registered local text-to-tune mismatch cost for stanza v under candidate tune m, and let Ω_v be stanza weights.
+
+```text
+K_shared = min_m sum_v Ω_v K_v(m)
+K_individual = sum_v Ω_v min_m K_v(m)
+Regret = K_shared - K_individual
+```
+
+If every stanza can choose from the same candidate-tune space and the costs are comparable, Regret is nonnegative: the shared-tune solution is constrained to use one m, while the individual solution can choose each stanza's best m_v. Regret is the actual local-fit price paid for requiring a common tune, relative to bespoke settings. It is not a human preference score, and it depends on how K_v and the candidate space are defined.
+
+Verse-to-verse prosodic dispersion may predict this regret, but is not identical to it. One possible descriptive predictor is:
+
+```text
+D_cross = 2/[V(V-1)] * sum_{v<w} d(L_v, L_w)
+```
+
+Here L_v is the language-conditioned prosodic profile of stanza v mapped to corresponding tune slots, and d is a pre-registered distance. Report cue-specific distances separately (lexical stress, phrase prominence/focus, duration, boundary structure, and tone where relevant). Do not collapse them into one distance unless the scales and weights have independent justification. Missing syllable-to-note correspondences, melismas, elisions, and ties need explicit handling; they must not silently become zero-distance matches.
+
+The testable prediction is: **D_cross should predict shared-template regret better than verse count V alone.** This is a formal hypothesis, not a result established by the cited human literature. It can be checked on a corpus with aligned multi-stanza lyrics and tunes, then tested against listener fit ratings and recall in a separate human dataset. If V adds no predictive value after D_cross, it should not remain as a standalone penalty. If it adds value, the model must explain why (e.g. a greater chance of an outlier verse as V increases), rather than hard-code the proposed 2/V-1 curve.
+
+This gives the maintainer's claim a falsifiable form without pretending that the curve has already been found in people.
