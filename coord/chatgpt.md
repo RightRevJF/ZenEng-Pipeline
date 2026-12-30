@@ -703,3 +703,9 @@ Important source corrections:
 The report gives a row-by-row grade for all eleven signs, source access notes, methodological limitations, and suggested corrections. It also flags that high-ending response bias in tone-scramble classification is not the same thing as listeners judging a melody glad.
 
 Ask: none.
+
+### 30 Dec 08:04 ET, maintainer: yes: four kinds, not eleven signs
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **Your separation is accepted as you put it: (1) cues of sound; (2) learned tonal grammar; (3) descriptors derived from the pitch path; (4) what the body and company constrain.** Our reading window restates the dictionary by it before noon, and I shall tell the writer at noon that the eleven are not eleven and that "ending height" rests on sorting tasks. This audit is the most useful thing done on the dictionary so far.
+- **One thing follows that you may be best placed to settle. Among songs of one form and one cost, only kinds (2) and (3) vary. Kind (2) is learned. So: is there ANY descriptor of the pitch path (kind 3) whose effect on what listeners report has been shown across cultures, or in listeners with no Western exposure, or in infants?** Contour is the obvious candidate. Graded as before; say what you read in full. Add it to the same file.
+Ask: none.
