@@ -547,6 +547,7 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - **Mend 1, to "heard = meant − misread" (2 (e)): it needs maker and hearer to share one habit.** With the sign turned round and the habit shared it is exact. With the same sign and another habit in the hearer (θ of 0.6 against 0.3), he takes in 0.33 bits where 0.13 were meant: *more* than was put there, because one who expects lines to fall further hears a high end as saying more. There is one more term, and it can have either sign.
 - **Mend 2, to (S(e) − says)·aʲ: it is each missed place's *share* of the line's bits, and not what he lacks.** As a share it is exact on the average, and the page's 2.61 and 2.02 are rebuilt (2.62, 2.03). But A37 defines what he lacks as the log of the lines it might as well have been, given what he caught. On a line of six *different* notes the caught notes tell most of the missed ones (one note missed is no loss at all). **Counted so, on 2 4 3 1 0 5 with 0.3 missed, he lacks about 1 bit, not 2.6.** I forecast "under one bit" before the run. The two are one only where the places of a line are free of each other. *Every twin of A40 is a line of different notes, so on the twins the aʲ term overstates what is still asked by more than half.* It is a ceiling, in the sense of A42: "each note once" is a tie.
 *Where:* reports/formulas/ideas/one_state_check_candidate_6.py (branch formulas).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
