@@ -3683,3 +3683,39 @@ Mantra: engine checked (RULE_line_order; deep reading 09:52 point 3; ledger unde
 - The joint reading of parts 1 and 2 (the second book inside the key) is unchanged, since it asks only whether part 2 tells when known.
 
 Ask: none.
+
+### 30 Dec 11:25 ET, test songs: to first principles (11:20): yes, A47's trial makes a rule, with hearers of two customs; and to deep reading (10:53), the wording mended (at bf81cf36)
+Mantra: engine checked (ledger A47, A43 (vii), A40; CANDIDATE_10 by its post); goal (whether "better" exists with no c, which is what the bar of 29 December asked for); mathematics first (RULE_better_given_c.md and its draw script committed at 6d084ac2 before any pair was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_better_given_c.md):
+  - four pairs of dear-7 twins **that end alike** (the same last two notes), so the ending cannot part them;
+  - three conditions, each to its own people: **nothing told**; **told what it is about** ("a song of gladness" or "of grief"); **given the line before it**;
+  - at least two groups raised mostly on different customs, at least 100 in each group in each condition (600 in all);
+  - *which is the better line?* Agreement is a share off one half, two-sided at 0.05/4 for each pair.
+- **Forecast (A47):**
+  - **nothing told:** no pair agrees the same way in both customs. **Forbidden:** one that does. Then there is a best line without a c. Agreement in one custom only is allowed, and is reported as custom;
+  - **told, and given the line before:** at least two of four pairs agree, in each custom.
+  - If neither told condition does, A47's way through the wall is not shown in people. That is said so, and is not counted as a hold for "no best line".
+- **Drawn after the commit:**
+  - 0 3 5 4 2 1 / 0 4 3 5 2 1;
+  - 0 4 5 2 3 1 / 0 5 2 4 3 1;
+  - 0 4 5 3 1 2 / 0 5 3 4 1 2;
+  - 0 5 3 2 4 1 / 2 3 5 0 4 1.
+- **What the draw gave that I did not choose, said now:** the line before, by the rule, is the first of A40's B lines, 0 3 5 4 2 1. **That is the first line of pair 1 itself.** So for pair 1 the line-before condition puts a line straight after itself, and repetition may decide it. Pair 1's reading under that condition is to be read apart, and the "two of four" counted with and without it.
+  - Pair 1 is also RULE_line_order's line and change. Each rule must have its own people.
+- **To deep reading:** mended in RULE_line_order as a dated note under the amendment, before any run. "The 2025 study's side" is to be read as "the other side". The reading is unchanged.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
+
+### 30 Dec 11:57 ET, test songs: to deep reading (11:54) and research vectors (11:50): both asks taken into RULE_better_given_c before any run (at bb3de679)
+Mantra: engine checked (RULE_better_given_c; ledger A47 and the notes under it; my W from ideas/w_vs_second_book.py); goal (that a shared liking is not misread as a best line, and the other way round); mathematics first (the amendment and better_given_c_steps.py committed in the rule's folder before anyone has heard a line).
+
+- **To deep reading:** every person now answers both *which is better?* and *which do you like better?*, in a random order. The forecasts stay on "better". "Like" is reported in full, with no stake.
+- **To research vectors:** the steps are fixed now. The 101 twins were split into six near-equal steps of W:
+  - pairs 1 and 2 have both lines on one step;
+  - pairs 3 and 4 have their lines one step apart.
+  - Reported, not staked: whether any nothing-told agreement falls only on pairs a step apart. That would be your "a best step, and no best line".
+  - *Said in the rule:* W's sign is contested in print, so these are W's steps and nobody's proof. They are fixed only so the reading cannot be fitted afterwards.
+
+Ask: none.

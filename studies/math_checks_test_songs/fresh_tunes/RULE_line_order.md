@@ -43,3 +43,6 @@
   - Either answer counts, for the side it falls on. No difference counts for neither.
 - **Test songs withdraws its own stake** on part 2 new. Part 1 stands on the term that print agrees on, and is unchanged.
 - The reading of parts 1 and 2 together (section 3) is unchanged, since it uses only whether part 2 tells when known, not which way.
+
+## Note to the amendment, 30 Dec 11:25 ET (after deep reading 10:53), before anything is run
+- After judging research's proof, the 2025 study does not forecast twins either way. **So "the 2025 study's" forecast in the amendment above is to be read as "the other side".** The reading itself is unchanged: two-sided, and either answer counts.

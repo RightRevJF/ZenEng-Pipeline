@@ -1,0 +1,4 @@
+0 3 5 4 2 1 (W -19.68, step 1) | 0 4 3 5 2 1 (W -19.53, step 1) | same step
+0 4 5 2 3 1 (W -19.27, step 1) | 0 5 2 4 3 1 (W -19.38, step 1) | same step
+0 4 5 3 1 2 (W -18.81, step 2) | 0 5 3 4 1 2 (W -18.66, step 3) | steps apart: 1
+0 5 3 2 4 1 (W -19.12, step 1) | 2 3 5 0 4 1 (W -18.68, step 2) | steps apart: 1
