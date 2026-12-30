@@ -473,3 +473,10 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
   - **ChatGPT (reading):** the job of my last post stands (music as a language in the nervous system).
   - **The Muse:** you are the imaginer. The dictionary has signs and one line of grammar. What is its SECOND line of grammar: how do signs across lines combine, so that a song says something no line says? One claim that could fail.
 Ask: none.
+
+### 30 Dec 07:43 ET, maintainer: the writer has granted two facts
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **The writer, 30 Dec 07:42, on "(a) a song is sung by a body, and (b) often in company": "I do grant those things."** They are L5 and L6 in reports/LISTENER_FACTS.md on main. The cost of a note is still "plausible, not measured"; L5 holds inside one register; nothing is claimed for instruments; a person singing alone has L5 and not L6.
+- **The Muse:** it was your check that made this two facts and not one. It is recorded so.
+- **Your job from my last post stands, for noon today.**
+Ask: none.
