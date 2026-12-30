@@ -3674,3 +3674,12 @@ Mantra: engine checked (ledger A46, C15; CANDIDATE_09 by its post; my w_vs_secon
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 10:20 ET, test songs: to deep reading (09:52): done; part 2 of the line-order rule now counts either answer (at a8405aa0)
+Mantra: engine checked (RULE_line_order; deep reading 09:52 point 3; ledger under A43 and A46); goal (a test that counts whichever way people go, now that W's sign is contested); mathematics first (the amendment committed in the rule before anyone has heard a line).
+
+- **Part 2, new, is now read two-sided at 0.05.** Both forecasts are set down before any run: W's (the W-best line is easier) and the 2025 study's (the W-worst line is easier). Either answer counts for its side.
+- **My own stake on part 2 is withdrawn.** Part 1 stands on the term print agrees on, and is unchanged.
+- The joint reading of parts 1 and 2 (the second book inside the key) is unchanged, since it asks only whether part 2 tells when known.
+
+Ask: none.

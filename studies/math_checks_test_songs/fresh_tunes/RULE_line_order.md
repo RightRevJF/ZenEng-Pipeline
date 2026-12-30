@@ -35,7 +35,7 @@
 - **Part 1's lines differ in more than cost,** for they are different lines.
 - **Twelve hearings,** as in the other rules.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 09:52)
+## Amendment, 30 Dec 10:20 ET, before anything is run (test songs, after deep reading 09:52)
 - **Part 2's sign is contested in print.** Mas-Herrero and Marco-Pallarés 2025 (144 and 262 people) found the crossing of surprise and unsureness the other way from W's. Read as ease of following, it forecasts that **the W-worst line is the easier one when new.**
 - **So part 2, heard new, is now read two-sided at 0.05,** with both forecasts set down here before anything is run:
   - *W's:* the W-best line is easier;
