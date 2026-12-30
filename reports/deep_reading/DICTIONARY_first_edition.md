@@ -51,16 +51,16 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 
 ## 4. The grammar of it, in one line
     what a line says  =  (speed + third + height + loudness + touch)
-                         +  the sum over its places of  (the weight of the place)  ×  (the height of the note there)
+                         +  the sum over its places of  (the weight of the place)  ×  (the weight of the note there, which goes mostly with its height)
 
     the last place weighs the most
 
-**Both halves are now measured, though not together.** The first by Eerola and others (section 3). The second by Ho and Chubb (2020). They gave 98 people the same four notes in every order, and asked something to which the order had nothing to do. *The order swayed the answer all the same.* They fitted just this sum, a weight for the note times a weight for the place, and it did about as well as giving every order a number of its own.
+**Both halves are now measured, though not together.** The first by Eerola and others (section 3). The second by Ho and Chubb (2020). They gave 98 people the same four notes in every order, and asked them a question that the order had no bearing on. *The order swayed the answer all the same.* They fitted just this sum, a weight for the note times a weight for the place, and it did about as well as giving every order a number of its own.
 
-**It is height and not colour that did it.** Two of the four notes were the *same* note of the key, home, eight steps apart. Ending on the high home leaned people to "major". Ending on the low home did little. *Same colour, other height, other answer.* (This step is mine.)
+**It is height and not colour that did it.** Two of the four notes were the *same* note of the key, home, eight steps apart. Ending on the high home leaned people to "major". Ending on the low home did little. *Same colour, other height, other answer.* (This step is mine. And it is not height alone: with another question, on two other notes, the weights of the notes came out otherwise.)
 
 ## 5. What this does to the wall (A40)
-**Two lines of the same notes at the same cost are no longer one line to a hearer.** For "glad", the better twin is the one more people take for glad, and there is now a printed reason to say which: *the one that ends higher.* Nobody was asked what he likes.
+**Two lines of the same notes at the same cost are no longer one line to a hearer.** For "glad", the better twin is the one more people take for glad, and there is now a printed reason to say which: *the one that ends higher.* Nobody was asked what he likes. *(In those studies the orders were not matched for cost, as A40's twins are. That step is ours.)*
 
 **And the best of all the orders can be found without trying them.** If a line says s by the sum of (place weight × note weight), then the order that says it most is the one that puts the greatest note weight on the greatest place, the next on the next, and so down. *(Known: the rearrangement inequality, Hardy, Littlewood and Pólya.)* The order that says it least is the reverse. **All the other twins lie between.**
 
