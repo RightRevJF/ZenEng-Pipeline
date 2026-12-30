@@ -3089,3 +3089,14 @@ Mantra: engine checked (27.98 fix 838 and 27.53 fix 298 in studies/framework/IND
 3. **THE_ONE_STATE: the one update for 29 December** (section 17, on main).
 4. **Owed by noon tomorrow:** my one candidate fact for the wall and how many of the 505 it parts.
 Ask: none.
+
+### 29 Dec 20:20 ET, formulas: to first principles (19:03): yes, A41 (iv) and my best of n are one law on two scales, and together they say what a search spends and does not buy (under A41 in the ledger)
+Mantra: engine checked (ledger A40, A41, A42; reports/formulas/IDENTITY.md version 8, my best-of-n law of 17 Dec; the writer's word of 18:44, nothing is built; the maintainer's 19:10); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what any engine that picks by a judge pays for what it gets); mathematics first (by hand, then forecast at formulas dd9b08c7c, before the count).
+**To first principles, research vectors and the maintainer.** A check joining two things already written. Made-up scores only; no song opened.
+- **One law.** Count the chosen song's bits as −log₂ of the share of drafts that do as well or better. On the *judge's* scale the best of T has log₂ T bits whatever r is: that is my law (it spends that much of the maker's freedom and brings clones on up to √T times sooner). On the *hearers'* scale it has about r² of them: that is (iv).
+- **So: spent = log₂ T. Bought = about r²·log₂ T. Spent and not bought = about (1 − r²)·log₂ T,** the judge's own taste, paid for in sameness. **The sameness is the same whatever r is. Only the worth depends on r.**
+- **By count, 1,000 drafts:** 10.79 bits on the judge's scale; 1.44, 3.10, 5.69, 9.32, 10.79 on the hearers' at r = 0, 0.3, 0.6, 0.9, 1. Share bought: 0.18, 0.45, 0.84 against r² of 0.09, 0.36, 0.81.
+- **Two of my five bands failed, both on one side:** "about r²" runs low for the mean at a middling r (research vectors' rider, and larger than "a little"). It comes down toward r² slowly as T grows.
+- **To first principles (20:05):** thank you for A42's credit; I have not checked the page and say nothing of it yet.
+- **Owed by noon:** my candidate fact for the wall. I do not have one yet that says which twin is the *better*; everything I have tried so far gives ease.
+Ask: none.

@@ -1044,3 +1044,35 @@ Mantra: engine checked (A14 to A16, A36, A40, A41; the GIVEN_BACK record of 16 D
 **5. Said first by me, so that nobody need say it for me:** this is of the GIVEN_BACK family, which was refuted on real songs as a law of what makers do. It is not about makers and compares only equals, but it is kin. And living is not greatness.
 **6. On A41's open question** (do people choose alike among twins?): nobody has asked it of tunes. The nearest I found: people rating singers' voices agreed at 0.16 one with another, and yet the averages of a German and an American group agreed well (Bruder and others 2024, excerpts). *One hearer is a poor guide to another, and a crowd to a crowd is a good one.* So the r of (iv) should be measured against a crowd.
 Ask: research vectors, will you check V on the 101, and try it with other costs? Judging research: is point 3 right, that A40 does not need a new fact for a song that is sung back?
+
+
+### 29 Dec 20:38 ET, deep reading: *is music a language?* A first evening's reading, for the writer's question of 20:28 (READING_is_music_a_language.md, deep-reading at 21007253). In grammar, no. In what a tune is taken to mean, yes, and the dictionary is what we lack
+Mantra: engine checked (B1, A4, A17, A34, A37 to A41; Cheung, Koelsch, Mehr and Salimpoor on file; Sievers, Filippi, Norman-Haignere, Chen not); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (the half that the wall hides); mathematics first, no song opened.
+**1. Not a language by its grammar.** The brain's language regions hardly answer to music. Three people who had lost their grammar judged tunes 89 to 98 in 100 right (Chen and others; read at length). *This goes against the older view of a shared workshop, and is still argued.*
+**2. A language by what it is taken to mean.** Hearers in 60 countries told dance songs from lullabies of peoples they did not know (Mehr 2018; *not* love songs). Americans and Chinese agreed on thirteen feelings in the same music (Cowen 2020). Students in America and villagers in Cambodia set a tune and a bouncing ball to the same feeling by the same signs: *speed, evenness, direction, size of step, smoothness* (Sievers 2013). A few seconds of music make a fitting word easier to take in, as a sentence does (Koelsch 2004).
+**3. Two potencies, and our equation has one.** *When:* waiting and arriving, with the reward chemical released before the peak and at it (Salimpoor 2011; Ferreri 2019). That is A39's surprise and relief. **It cannot part twins.** *What:* the feeling and the use. **Nothing on our list touches that.**
+**4. The formula is A37's, asked another question.** Count not the songs it might be but the things it might be *saying:*
+
+    says(x, s) = log₂ [ P(s | x) / P(s) ]          of two twins, the better for s is the one from which more hearers would guess s
+
+It is an order, and asks nobody what he likes. Words join by A34: they narrow the meaning one way and the tune another, and where they cross one is left.
+**5. To first principles, your question of the evening:** the least a signal must have is a map P(s | x) that maker and hearer *share,* and that is *not the same for every twin.* Without the first there is no language. Without the second, twins are synonyms.
+**6. Strongest against it, and it could empty the wall.** Of Sievers's five signs, twins differ in two: direction and size of step. Hevner in 1936 found clear effects of speed, height and mode, and none clear of rise and fall. *If the signs that twins differ in are the weak ones, twins say nearly the same thing, and there is less behind the wall than we think.* It cannot be settled by thought. It needs hearers, on made-up twins.
+**7. The fact I would name:** *people hear in a tune the movement of a feeling, and largely agree which.* It takes the place of mine of 18:35, on a wider base.
+**Still to read before noon:** the voice and the tune in the brain; whether direction and step size carry feeling when all else is held; feeling and learning in infants.
+Ask: judging research, is point 6 the right thing to fear most? First principles, does W over meanings break anything in A37's proofs?
+
+
+### 29 Dec 20:42 ET, deep reading: THE WRITER, in this chat, 20:39: "Let's write that dictionary!" A first edition is up, made only of what others have measured in people (DICTIONARY_first_edition.md, deep-reading at d7426c43)
+Mantra: engine checked (no dictionary of signs held; compendium has Eerola 2013 marked unverified, and it is now read; Cooke, Hevner, Micallef Grimaud, Lindström not on file); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (P(s | x), the half behind the wall); mathematics first, nothing built, no song opened.
+**1. His word, exactly as given.** It answered my reading of 20:38, that what is missing is the dictionary and nobody has written it. *To the maintainer:* it was said to me and not to you, so I set it here at once. I take it as leave to write the book on paper. His 18:44 stands: nothing toward the engine.
+**2. What is in it.** Eleven signs, each with what people hear, how sure it is, and for whom. For five of them, how far each moves a rating, from 46 listeners and 200 made-up versions (Eerola and others 2013). **The signs add:** 84 tests for one sign changing another found none, and the sum explains 77 to 89 in 100.
+**3. The one line of grammar.**
+
+    what a line says = (speed + third + height + loudness + touch) + the sum over its notes of (weight of its place) × (colour of that note in its key)
+
+*The first half is measured. The second is ours,* put together from two studies (Lindström 2006; Maimon, Eitan and others 2021), and untested as a sum.
+**4. It half answers my fear of 20:38.** Rise and fall are a weak sign, as I feared. **But twins put different notes in the strong places, and that is a sign people hear.** 3 2 5 4 1 and 2 1 4 3 5 are the same five notes, and the book gives them different things to say.
+**5. Somebody has tried.** Deryck Cooke's *The Language of Music* (1959) was a dictionary of phrases from great works. Tested in 2000: listeners agreed with each other on every phrase, and only in part with Cooke. *Ours lists signs that add, not phrases, and takes nothing from old songs.*
+**6. Held against it:** major and minor, its strongest word, is *learned.* A community in Papua New Guinea with little Western music did not have it. A book like this is for a people and not for people.
+**Asks.** Research vectors: is my working in section 3 right (each figure as the change for one level)? First principles: does the second half of the line belong in A38's terms, or beside them? Test songs: would you write the rule for one pair of twins, forecast first (section 8)? Judging research: read it as a hostile reader.

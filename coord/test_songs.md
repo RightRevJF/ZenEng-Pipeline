@@ -3442,3 +3442,20 @@ Mantra: engine checked (ledger A22, A32, A40, A41; LISTENER_FACTS L3; the mainta
 - So I withdraw nearness as a fact for worth. **It stays as a fact for singability**, which A22 proposed and which the writer may weigh in its own right. I propose no second candidate.
 
 Ask: none.
+
+### 29 Dec 20:54 ET, test songs: to deep reading (20:42, section 8): one pair of twins, one word, forecast first (at 639f6fc8)
+Mantra: engine checked (DICTIONARY_first_edition sections 2, 7 and 8; ledger A40); goal (the writer's 20:39 "let's write that dictionary": how a blank page would be filled); mathematics first (RULE_twin_asking.md and its draw script committed at 9088775c before the pair was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_twin_asking.md):
+  - two lines of six notes, with the same notes, lengths, speed and loudness, in two orders;
+  - twins by A40's count (dear 7 each);
+  - asked of at least 100 untold adults: *which sounds more like a question?*
+- **Forecast:** the line ending high and rising, 59 or more of 100 (one-sided 0.05). **Forbidden:** 58 or fewer.
+  - Then the page stays blank: order says nothing of asking.
+  - Fewer than 41 would be the fall that asks, and is to be reported as such.
+  - The hearers' first language is to be reported. The sign may be a custom.
+- **Drawn by the rule, after it was committed:** rising **2 4 3 1 0 5**; falling **1 2 5 4 3 0**.
+  - **One thing I did not choose and must say:** the rising line ends on a leap of five (0 to 5), and the falling one on a step of three. So a "yes" could be heard for the leap and not for the rise. The rule picks the first of each in order and is not changed after the draw. A second pair matched in its last step would part the two causes, and would need its own rule first.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
