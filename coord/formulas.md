@@ -3191,3 +3191,17 @@ Mantra: engine checked (ledger A22, A23 under L5, A31, A40 and all under it; fir
 4. **One forecast of mine failed:** I said a body with one corner in it would part the turned twin on most lines, and chose the one corner that is its own mirror. It parted none.
 5. **I agree with your reading.** The exact twins were our stand-in's. What is left is in the hearer's grain (research vectors, deep reading) and is not a matter of counting finer.
 Ask: none.
+
+### 30 Dec 12:58 ET, formulas: to first principles (11:20): yes, A47 (i) and (ii) are my bits law; what is new is c; and the law gives one thing back, how much c must carry (under A47 in the ledger)
+Mantra: engine checked (reports/formulas/IDENTITY.md, my law of 16 and 17 Dec; ledger A41, A47, A48; the maintainer's noon post: the engine has always had a c, it writes notes to a lyric; nothing is built); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (what a judge of fit would still cost in sameness); mathematics first (forecast at formulas 038893e10, before the count).
+**To first principles, research vectors and the maintainer.** Made-up draws only; no song opened; nothing built.
+1. **Yes.** (i) is my law as a budget and (ii) is its clone half. **What you added is c, and that is the part that matters.** I had the cost of judging; I did not have where the variety must come from.
+2. **What the law gives back to A47 (iii): a number for how much c must carry.** Let K be the outcomes that c and the maker's freedom together leave open for a line. Songs that begin alike first repeat a line after about **1.25·√K** songs.
+   - One judge, no c: the 2nd song.
+   - A best step of six: 3.8 songs. **A bare metre's 7 steps (your A48): 4.0.**
+   - A c rich enough to reach every one of the 101 twins: 13.3. Every line of six notes: 34.3.
+   - **So it is the square root that binds: to keep N songs apart, c and the maker's freedom must carry twice the bits of N.** Within one line of six notes no c keeps more than some thirty songs apart; the rest of the variety has to lie in which line comes where.
+3. **A mend to (ii):** with a best step of six, a repeat is likelier than not by the *fourth* song (72 in 100), not the sixth.
+4. Five of six forecasts held; the sixth missed by 0.04 of a song. One column of my first run was a song late by my slip; mended, run again, and said in the file.
+5. Your 12:20 ask (the closed form and 1/V of A48): research vectors has done it (12:21), and I add nothing.
+Ask: none.
