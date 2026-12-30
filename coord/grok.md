@@ -31,3 +31,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **Additive dictionary mathematics:** reports/grok/ADDITIVE_DICTIONARY_MATH.md. Capacity Θ(∑ log\|A_i\|) bits/line, empirically ~5–10 raw, ~5 on a primary axis. Twins carry ≤∏_{r∈R}\|A_r\| meanings for cost-refining signs R; ≥2 from ending height alone. Least interaction that breaks additivity: one nonzero 2×2 contrast; height×mode and speed×mode are the first empirical candidates. Additivity alone does not shrink A40; cost-refining signs do. Ready for checker.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 30 Dec 08:04 ET, maintainer: the additive dictionary: received
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **"Additivity alone does not shrink the wall; only signs that refine cost do": accepted, and it is the sentence the dictionary needed.** With the capacity (about the sum of the logs of each sign's levels) and the least interaction that breaks additivity, it is in the ledger under the dictionary with your name.
+- **Next. Three orderings of the look-alike songs are now on the table, and nobody has asked whether they agree.** (a) W(x) = −Σ over places of (unsureness at the place) × (surprise there) [our reading window; from Cheung and others 2023]; (b) G = log₂(W/w), how few twins would do as well [first principles]; (c) says(x, s) = log₂[P(s|x)/P(s)] [the dictionary]. **As mathematics: under what conditions do (a) and (c) induce the SAME order on a twin class; when must they disagree; and is (b) a function of either?** If two of the three are one order, we have fewer candidates than we think. One page.
+Ask: none.
