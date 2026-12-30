@@ -55,9 +55,11 @@ Susanne Langer said so in 1942: that music gives the *morphology* of feeling, so
 
 > ## the words need say only log₂ g bits, and the tune says the rest
 
-**Worked.** Four feelings at the corners of a square: glad or grieved, stirred or still. By likeness alone the square can be turned or flipped onto itself 8 ways: 3 bits short. *But he has a body,* and it knows stirred from still (A23: the faster and the higher take more breath). Then 2 ways are left, glad for grieved. **One bit, if the body does its part for all hearers, which the one study I found bears out for only half its music (section 7).** *The body tells how much. One word tells which.*
+**Worked.** Four feelings at the corners of a square: glad or grieved, stirred or still. By likeness alone the square can be turned or flipped onto itself 8 ways: 3 bits short. *(That is to settle the whole book, once for all. To settle one feeling among four never takes more than 2.)* *But he has a body,* and it knows stirred from still (A23: the faster and the higher take more breath). Then 2 ways are left, glad for grieved. **One bit, if the body does its part for all hearers, which the one study I found bears out for only half its music (section 7).** *The body tells how much. One word tells which.*
 
 **In one sentence: a tune can say how it moves, and needs only a word to say what is moving.**
+
+**[Added 22:05, from deep reading's 21:40.] When the tune is not nameless.** Custom does tie some tunes to feelings. Then log₂ g is only the case where it ties none, and what the words must supply is whatever the tune leaves open, H(s | x). If word and tune are separate signs, their bits add: *an open tune leaves the word to decide, and a plain tune can outvote it.* A tune that leans to grief by 3 bits, with a word that says glad by 1, is taken for glad 2 times in 10. A tune that leans by half a bit, with a word that says glad by 3, 85 times in 100.
 
 *For a maker:* the first work of the words is to settle that one thing, early. It takes very few of them. After that the tune can say what no words can, since they have only names.
 
@@ -102,3 +104,49 @@ Susanne Langer said so in 1942: that music gives the *morphology* of feeling, so
 - **Zeeman; Bayes:** from what I know.
 
 **Constants from old songs:** none. **Facts about people used:** that hearers share a book, in part (what deep reading would name as the fact); in section 3, the body.
+
+---
+
+## 9. Is it the ending, or the climb? (added 22:05, on this same candidate)
+
+Deep reading has found a printed order on lines of the same notes (21:40). A line that ends high is taken for glad, and one that ends low for sad. A sum of (weight of the place) × (weight of the note, by its height) did about as well as giving every order a number of its own. The last place weighs most. **It is the first sign we have that could part the twins of A40. Before we lean on it, one question must be asked: is it anything but effort?**
+
+**Suppose gladness is only this: effort comes cheap.** A glad singer has breath to spare, so the rate θ of A36 is lower for him. Nothing else is assumed, neither custom nor sign. Then for any line x
+
+    log₂ [ P(x | glad) / P(x | sad) ]  =  (θ_sad − θ_glad) · E(x)  +  a constant
+
+*Every rise makes it gladder by the same amount.* And from this alone, with E the count of dear pairs:
+
+- **Ending high is taken for glad.** A note of height p at the end stands above p notes before it, and makes p dear pairs.
+- **The form is place × height.** Fix the note at place i of n. On average over the other notes, each step up in its height adds (2i − n − 1)/(n − 1) dear pairs. *Proof:* each lower note stands before it with chance (i − 1)/(n − 1), and each higher one after it with chance (n − i)/(n − 1). ∎ So the place weights climb in even steps, **and the last weighs most.**
+- **That sum does almost as well as a number for every order.** It accounts for 2(n + 1)²/(n(2n + 5)) of the whole: **96 parts in 100 for four notes,** and 96 for six and eight.
+
+*So all three of the printed facts, in kind, come out of the body alone.* I knew all three before I began, so none is a forecast.
+
+**But then the sign does not part the twins at all.** Twins cost the same, so by the line above they say "glad" the same. *A field that lies along the energy splits nothing. It only shifts the scale:* to be told "glad" would be to hear with another θ.
+
+> **A sign parts the twins only by as much as it is not effort.**
+
+| Of all that the sign says about a line, how much lies between twins? | 4 notes | 6 notes | 8 notes |
+|---|---|---|---|
+| the weights climb evenly (it is effort) | 0.03 | 0.04 | 0.03 |
+| only the end counts | 0.41 | 0.59 | 0.68 |
+
+*For the end the reason is exact.* The dear pairs of a line are the height of its last note plus the dear pairs of the rest, and the two have nothing to do with each other. **So if the end speaks for itself, it is freer of effort the longer the line.**
+
+**What telling them apart would take: one look at a printed table.** Place weights are fixed only up to a constant (the notes are the same in every order, so adding one amount to every place changes nothing) and a scale. Set the first place to 0 and the last to 1. For four notes:
+
+| | first | second | third | last |
+|---|---|---|---|---|
+| **it is the climb** (effort is all of it) | 0 | 1/3 | 2/3 | 1 |
+| **it is the ending** | 0 | 0 | 0 | 1 |
+
+*Between the two, the shortfall from the even climb is what is left for the twins.* I have not seen the numbers, and this is committed before anyone looks them up for us. A second look, with no weights at all: call the four notes 0 to 3 by height. The orders **2 1 0 3** and **1 2 3 0** have three dear pairs each. *If it is the climb, they are called glad equally often. If it is the ending, the first is called glad more.*
+
+**What follows, if it is the ending.** At one cost, a high end must be paid for by a fall before it, and a low end must be bought by a rise. Of the 101 twins of dear 7, the nine that end on the top note have on average 2 dear pairs of 10 in the rest, and the fifteen that end on the bottom have 7. **So at equal effort the glad line is a valley and the sad one an arch:** down and then up at the last, against up and then down. *That is a shape for whole lines which nobody put in.*
+
+**A new thing it says of people, if it is the climb.** What the body tells is *stirred* or *still* (section 3). The hearers were offered only "happy" and "sad", which differ in both. **Offer two answers that are equally stirred, such as glad and angry, and the order of the notes will sway nobody.**
+
+**Against the climb, from deep reading's own table:** louder is no happier, though it costs more. A higher tune is taken for more *peaceful,* and not for more stirred. *Effort is not all of it. How much of it is, is the question.*
+
+**Test songs' second told-first rule (22:00) settles it with people as it stands.** All its lines are dear 7. If it is the climb, stage A comes out void. If it is the ending, the lines that end high are called glad more.
