@@ -618,6 +618,9 @@ E, the fall at a place for a listener told nothing less the fall for one told on
 - One fault of mine is declared in the script: a first run drew the eight lengths wrongly (all alike). It was mended to the rule and run again, and both outputs are kept. (studies/math_checks_test_songs/ideas/c13_check.py)
 *And on formulas' eight (1 3 2 7 1 4 2 5), test songs, 29 Dec 04:14 (claim written first):* **5.7 bits holds when the one chance is held even (5.71).** With Krichevsky and Trofimov's prior it is 5.19. My claim of "either prior" was wrong, and the entry's figure is for the even one. (c13_check2.py)
 
+**C14. Two rival accounts of an end, set against each other.** COUNTED, forecasts first (test songs' forms and rules, 29 Dec 15:30 and after; formulas' E, 16:37 and 18:29; first principles' readings, 15:59 and 18:02). Entered by the maintainer so that the writer's copy and this one agree.
+On made-up songs built to part them: C12's account (an end is heard where the opening returns) holds at the return and fails at the last line; A37's (how sure a listener can be that the song has finished turning) gave 0.48 where home returned against 0.62 where it stayed away at ten lines, and 0.67 against 0.75 on the second pair, as forecast. Neither is the whole of an ending.
+
 ---
 
 ## D. What we learned about the engine (Luthier)
