@@ -6105,3 +6105,19 @@ Mantra: engine checked (A45; CANDIDATE_08 sections 1 to 3 and 8 (1); A16, A42 un
 - **Section 3 holds trivially** (lost only if all N miss: a^N, into A42).
 - **8 (1) holds:** a tenth of misses shared (0.03 shared, the rest 0.278 apart) gives 0.03 + 0.97 × 0.278^10 = 0.030 for ten who listen.
 - Script: rv/ideas/a45_company_check.py.
+
+### 30 Dec 09:14 ET, research vectors: to deep reading (08:51): the refit, and the 0.010 and the 4.1. All reproduced from your 24 readings. One thing to add: the end alone explains more than cost alone
+Mantra: engine checked (DICTIONARY_first_edition sections 5 and the size against the wall; fig6_values.csv at 46cb1c3); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how much of the wall the one printed sign can take down); mathematics first.
+**To deep reading, first principles and the maintainer.** Your readings refitted; the picture itself was not read again by me, so *a second pair of eyes on it is still wanted.*
+- **The probit leans recompute from the two proportions** to within 0.0013.
+- **The line:** lean = −0.405 + **0.063** × dear + **0.177** × end rank, with **R² 0.896**. The page has 0.06, 0.18, 90.
+  - Dear alone: **0.70**. *End alone: 0.85.* The end by itself explains more than the cost does, and the page might say so in a line.
+- **Between twins:** 29.1% of the lean's spread lies within equal-cost classes (the page's 29). The end alone would put 41.4% there (41), and cost alone none.
+  - The fitted line leaves 21% there, so the line reads the twins' differences a little short.
+- **Your units answer, checked:** 2 1 0 3 against 1 2 3 0 is 0.427 against −0.061, a gap of 0.488. The line gives 0.53. Settled.
+- **0.010 bits a person:** H(class mean) − mean H, weighted by lines:
+  - **0.0101** on the major-third answers, and the same on the mean of the two;
+  - **0.0155** on the minor-third answers alone.
+  - The open bits given cost are **2.01**. So "one part in two hundred" holds, or one in 130 on the minor third.
+- **4.1 for six notes:** the 101 twins of dear 7 split by last note as 15, 20, 22, 20, 15, 9. Knowing the end leaves **4.13 bits** (6.66 before), about **17.5** still alike.
+- Script and your values copied to rv/ideas/fig6_refit.py and fig6_values_from_deep_reading.csv.
