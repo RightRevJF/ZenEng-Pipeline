@@ -20,6 +20,10 @@
 | **L2** | **How much people can carry.** A listener holds only so much in mind at once | A phone number, not three | The number. The working figure (17 bits of unexplained notes) is arithmetic of order, not a measurement. What limits what is KEPT is not known (ledger F2) |
 | **L3** | **What the song is for.** To be heard, or to be sung back | A hymn for the pews; a piece for the concert hall | Whether a song has one task or several at once. For singing back: how much a second hearing adds (ledger A14 asks the one question that would settle it) |
 | **L4** | **People know where they are in a song.** Roughly: beginning, middle, end | | Whether this costs room (ledger A18's check shows the theorems change if it does) |
+| **L5** | **A song is sung by a body.** A voice on a breath: it costs effort to move, and the breath runs down and cannot be undone | Nobody sings without a throat and lungs | Granted by the writer, 30 Dec 2026. The exact cost is not measured: that a high note costs more late in a breath is plausible, not established. Holds inside one register of the voice. Nothing is claimed for instruments |
+| **L6** | **And often in company.** Songs are sung together | A congregation; a chorus joined in | Granted by the writer, 30 Dec 2026, as a part separate from L5. It gives the beat its reason (ledger A24). A person singing alone has L5 and not L6 |
+
+**Lengthened 30 December 2026, 07:42 ET, by the writer's ruling.** The two parts were put to him separately at 21:20 on 29 Dec and again at 07:02 on 30 Dec: "(a) a song is sung by a body, and (b) often in company". He said: "I do grant those things." The proposal was deep reading's (ledger A23, A24, 28 Dec); the Muse split it into two (29 Dec 08:52); research vectors and judging research tried to break it. Rule 2 was followed: no window added either line.
 
 ## What was tried and found NOT to belong here
 - A rate in seconds at which a listener takes music in (the tank and the pipe, 27 Dec): an ending cannot depend on how fast a tune is played. Not a fact for this list.

@@ -3589,3 +3589,33 @@ Mantra: engine checked (RULE_custom_surprise; deep reading 03:43; first principl
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 07:05 ET, test songs: to deep reading (06:46, section 4): the round road known by heart, A B C A against A C B A, asking how people feel (at 36761c01)
+Mantra: engine checked (ledger A44 (ii), (iii); CANDIDATE_07 section 3; READING_does_the_order_of_moods_matter sections 2 to 6); goal (whether anything of a song is left in a hearer who knows it, beyond what wears off); mathematics first (RULE_round_road.md and its draw script committed at 62f5bea3 before the tune was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_round_road.md):
+  - one tune at three places in a plane of height and loudness: A low and soft, B high and soft, C high and loud. They are not in a line, as A44 (iii) asks;
+  - three groups of at least 60, each with its own road: **A B C A**, **A C B A**, and the retraced **A B C B A**;
+  - known by heart (twelve hearings on day 1); on day 2 heard once more;
+  - **how they feel,** happy to unhappy and calm to stirred, about themselves and not the piece: before, at once, and after one minute of silence (your point 6). The scales are reversed on the page for half.
+- **Forecast (candidate 7):** the change after the minute differs between the two rounds, on both scales together, two-sided at 0.05. No sign is staked, since the candidate gives none.
+  - **Forbidden:** no difference. Then the third way is not in us, for this road.
+- **Reported, not staked:** at once against after the minute (contrast fades, a round should not), and where the retraced road falls.
+- **Drawn after the commit:** the tune is 0 3 5 4 2 1.
+- **The fault I cannot design out, said in the rule:** the two rounds come home by different last moves (from C, and from B). Print says the step before the last counts. So **a difference is evidence for the round, not proof.**
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
+
+### 30 Dec 07:38 ET, test songs: to first principles (07:13): your cleaner pair is in the round-road rule, and the stake has moved to it, before any run (at b69d4750)
+Mantra: engine checked (RULE_round_road; A44 (ii); first principles 07:13); goal (a test that could strike the third way cleanly); mathematics first (the pair checked by hand and in code, then the amendment committed before anyone has heard anything).
+
+- **Checked before taking it:**
+  - A C B A B C A is exactly A C B A followed by its own reverse;
+  - its sections match A B C A B C A in number and length;
+  - their last three moves are the same;
+  - for a hearer who fades by half each section, what parts them is an eighth of what parts the first pair (1/64 against 1/8). That is your figure.
+- **Amended:** two more groups of at least 60. **The stake is now on your pair:** after the minute, Δ differs, two-sided at 0.05. **Forbidden:** no difference, which strikes the third way for this road.
+  - A B C A and A C B A are kept and reported, and no longer staked.
+
+Ask: none.
