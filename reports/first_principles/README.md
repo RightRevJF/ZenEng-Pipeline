@@ -5,5 +5,6 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_02_what_it_tells_and_what_it_costs.md (ledger A38, with formulas' A36)
 - CANDIDATE_03_what_a_return_is.md (ledger A39)
 - CANDIDATE_04_what_worth_is.md: the far side of the wall (ledger A41)
-- CANDIDATE_05_what_lets_a_song_last.md: through the gate in the wall (waits for a check)
+- CANDIDATE_05_what_lets_a_song_last.md: through the gate in the wall (ledger A42)
+- CANDIDATE_06_what_a_tune_can_mean.md: if music is a language, what a meaning in it must be (waits for a check)
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.

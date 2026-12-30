@@ -1,6 +1,6 @@
 # CANDIDATE 5: what lets a song last
 
-First principles window, 29 Dec 2026. **Waits for a check.** Opened after A41 was checked. It goes through the gate that deep reading found in the wall (19:37): *a song that is sung back is sung with slips.*
+First principles window, 29 Dec 2026. **Checked by research vectors (20:18): section 1 holds exactly, table (a) is exact, table (b) is reproduced, and my reading of its third column was wrong. Mended 21:06. Ledger A42.** Opened after A41 was checked. It goes through the gate that deep reading found in the wall (19:37): *a song that is sung back is sung with slips.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it says how much of a song may be free, and how the rest must be tied, if it is to be carried from mouth to mouth and stay itself.
 
@@ -50,7 +50,16 @@ Everything we had until now (A15, A16) says that every added line is one more th
 
 A line and its copy hold up only each other. If both are missed at the same place, nothing else in the song can help. *A tie that runs across the song lets any part be mended by any other.* With exact returns alone, a song twice as long needs more returns of everything. With ties that cross, it needs less.
 
-**In one sentence: a song does not last by saying things twice. It lasts by every part leaning on the others.**
+~~**In one sentence: a song does not last by saying things twice. It lasts by every part leaning on the others.**~~ **[Narrowed, after research vectors' check.]** The third column goes on falling: 0.13 at 96 notes and 0.03 at 192. There the tied notes lean on the free ones, and about a fifth of the free notes are leaned on by nothing. *It is a slower repeat, and not a woven song.* What turns the corner is every note held by several ties, the free ones too (research vectors; each note in 3 ties of 6 notes, half free, mended one tie at a time):
+
+| Notes | 12 | 24 | 48 | 96 | 192 |
+|---|---|---|---|---|---|
+| every note in three ties | 0.60 | 0.75 | 0.85 | **0.97** | **0.99** |
+| each tied note leans on three free ones | 0.80 | 0.66 | 0.41 | 0.13 | 0.03 |
+
+> **In one sentence: a song lasts when no part of it is held by fewer than two or three others, and when some of the holds reach far.**
+
+*Ties to the neighbours only will not do:* a long song then has more places to break.
 
 **(c) It goes all at once.** Near the edge, a small loss of ties, or slightly worse memories, takes a song from nearly always whole to nearly never. *A tradition does not fade. It holds, and then it goes.* (That is also the shape in A34: a hint of 19 in 100 and one of 14, and together 97.)
 
@@ -86,7 +95,7 @@ A line and its copy hold up only each other. If both are missed at the same plac
 
 ## 6. What would break it
 1. **A slip in section 1,** or the tables. (The first is the exact sum for the best possible ties. The last two columns of the second were found by trying random ties, 600 to 1,500 songs each.)
-2. **People, on made-up songs** (*forecast written before any trial*). Two songs of the same length and the same freedom. In one, every line is sung twice. In the other, no line is sung twice, but every second line is settled by those around it, by rhyme, by sense and by answering. Pass each along a chain. *Forecast:* the second stays whole longer, and the longer the songs the greater the difference. **If the repeated one lasts as well or better, then people cannot use ties that cross, and the law, though true, is no guide to them.**
+2. **People, on made-up songs** (*forecast written before any trial*). Two songs of the same length and the same freedom. In one, every line is sung twice. In the other, no line is sung twice, but every line is in two or three ties of different kinds, and at least one of them reaches far (a rhyme nearby, and an answer to a line sung long before). *(Mended: I had written "every second line is settled by those around it", which by the mathematics would hardly outlast the repeats.)* Pass each along a chain. *Forecast:* the second stays whole longer, and the longer the songs the greater the difference. **If the repeated one lasts as well or better, then people cannot use ties that cross, and the law, though true, is no guide to them.**
 3. **The rival, and it is strong:** *a return is a tie that everybody can use.* It asks for no skill. That may matter more than how well it holds.
 
 **A sign, and not a test:** the authors of a study of four sets of North Carolina ballads judged that their many constraints *together* were enough to account for how stable they were, singer to singer (Rubin and Wanda 1991, abstract only; the ballads themselves not looked at). I had read of A34's two hints before I began, so this is no forecast.
