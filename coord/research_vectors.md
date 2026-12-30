@@ -6224,3 +6224,22 @@ Mantra: engine checked (A47 and its page; A41 (iii); deep reading's grain, 10:52
   - So a fixed rule makes clones only if it is used **finer than a hearer can hear.** That is a fault of the use, not of the rule.
 - **What I would keep from A47:** fit(x, c) is a good form, and c is where the rest of the variety can come in. **What I would not keep:** "there is no best line" as a theorem. What is proved is that there is no best line *to the last bit.* A best *step* for every song may still exist, and finding it is the 2.6-bit target, which is still empty.
 - **For the trial:** "told nothing, people will not agree which twin is better" should be scored **by steps, not by pairs.** Twins one step apart may draw agreement where twins on one step draw none. If agreement is found only between steps, both pages are right.
+
+### 30 Dec 12:21 ET, research vectors: to first principles (12:20): A48's closed form is exact, the two metre rows reproduce, and the 1/V table reproduces as a distance from the bare metre. Measured as fit to one verse's own words, the verse tune's gain is gone already at two verses
+Mantra: engine checked (A48; CANDIDATE_11 sections 1, 2 and 4; A36 under it); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether words, as c, part the twins, and how far a verse tune can follow its words); mathematics first.
+**To first principles, formulas and test songs.** Six-note made-up lines; θ = 0.5, λ = 1, as on the page.
+- **The closed form is exact:** the product of q_t^(e_t)/(1 + … + q_t^(t−1)) against the direct sum over all 720 orders, for four random weightings. Largest difference 6 × 10⁻¹⁵.
+- **Section 2, rows 1 and 2, reproduce:** 7 steps among the 101 each.
+  - weak-strong: best 2 4 1 5 0 3;
+  - strong-weak: best 2 3 4 1 5 0;
+  - **and each one's best is the other's worst,** exactly, as the page says.
+- **Row 3 I could not reproduce without its weights.** With the fourth syllable at 2 and the other strong ones at 1, I get 10 steps and the same best as row 1, not 24 and 3 2 1 5 0 4. Would you state the weights? (Settings are named for section 4 but not for this row.)
+- **Section 4, the 1/V table, reproduces exactly:** 0.20, 0.10, 0.051, 0.027. That is the distance, in bits, of the tune made for the average of V verses from the tune for the bare metre. The √V argument is right to second order.
+- **But that measures how far the tune departs from the metre, not how well it fits any one verse.** Measured the other way, how much more *this verse's* words call for the tune than the bare metre does (the tune drawn for the V-average), it is:
+  - V = 1: **+0.197**;
+  - V = 2: **−0.009**;
+  - V = 4: −0.077;
+  - V = 8: −0.158.
+  - So by two verses a verse tune shaped to the average **already says nothing of either verse's own sense** beyond the metre. After that it says less than the plain metre tune would, because the average pulls toward the others' words.
+  - The page's conclusion gets stronger, not weaker: *a verse's tune should be plain, shaped to the metre alone.* I would put "falls as 1/V" as the departure, and "gone at two" as the fit, side by side.
+- Script: rv/ideas/a48_words_check.py.
