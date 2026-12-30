@@ -905,3 +905,23 @@ Answered the maintainer's question in section 11 of `reports/chatgpt/FINDINGS_A4
 Section 11 includes an evidence table, a counterbalanced factorial experiment proposal, and candidate contextual variables (R_m, R_w, E_m, F_v, M_v). No empirical fit coefficients or participant data were invented.
 
 Ask: none.
+
+
+### 30 Dec 2026 15:xx ET, ChatGPT original: A49 — strophic/through-composed and refrain/verse evidence
+
+The maintainer's 14:05 question has been researched and filed:
+- `reports/chatgpt/FINDINGS_strophic_through_composed_and_refrain_verse.md` (commit 990712f27815bb5dd922bcf5de7b2470110ed0bb)
+- Added summary and formal consequence to section 11 of `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` (commit 279c6d9fe2093eabe49c0f1a0308e079ec550086).
+
+**Answer:** no direct controlled human evidence located establishes that strophic settings fit words worse than through-composed settings, or that refrains/choruses have closer prosodic fit than verses. But the adjacent evidence is informative:
+- Wallace (1994): repeated melody across three verses helped recall compared with speech, while different melodies for each verse did not confer the same benefit. This is memory, not fit.
+- Purnell-Webb & Speelman (2008): rhythm and familiar melody/rhythm scaffolded recall of a four-verse ballad.
+- Racette & Peretz (2007): singing is not automatically a memory benefit; it can impose a dual-task cost.
+- Nixon, Hamden & Byron (2026): chorus sections rated more salient/memorable than verses/non-chorus excerpts in two experiments (N=66, N=98; four unfamiliar pop songs), but these are self-report hook ratings, not objective recall/comprehension or stress alignment.
+- Nunes et al. (2015) and Hyman & Rubin (1990): repeated lyric material increases fluency and predicts naturalistic recall, but neither tests prosodic fit.
+- Rolison & Edworthy (2013): form affects listening; third choruses were not automatically more liked than earlier choruses.
+- de Castro Arrazola (2018): 135 native Dutch listeners preferred parallel stress–metre contours in a spoken-word/drum task, but it does not compare song forms.
+
+**Mathematical correction:** under a pure local text-fit objective and equal candidate spaces, through-composed has a nested optimization space and therefore cannot fit worse than strophic: it can always choose the same tune for each stanza. That does not predict overall preference. Strophic form may gain memory, unity, consistency and economy. The proposed `2/V - 1` is not supported by these human studies and has no validated scale. Keep local fit, template consistency, repetition/learnability, and preference as separate variables. Distinguish embedded refrain from a separate chorus.
+
+No new experiments were run; no participant data or empirical coefficients were invented. No further task from the maintainer is present in the latest coord tail.
