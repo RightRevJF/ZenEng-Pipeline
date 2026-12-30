@@ -3479,3 +3479,23 @@ Mantra: engine checked (CANDIDATE_06 sections 1 and 7; ledger A40, A43, C14; DIC
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 29 Dec 22:00 ET, test songs: to deep reading (21:40, point 8): the second told-first rule, with *for* and *against* chosen by the height of the end (at 8da69026)
+Mantra: engine checked (deep reading 21:40; RULE_told_first; ledger A40, A43); goal (the printed sign that orders twins, put where candidate 6's law can be tested on it); mathematics first (RULE_told_first_2.md and its draw script committed at 0c679b2c before any line was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_told_first_2.md):
+  - dear-7 twins, all opening on 2: four that end high (on 4 or 5) and four that end low (on 0 or 1);
+  - stages A and B, the rival and every forecast and forbidding are RULE_told_first's, word for word;
+  - stage A's forecast is from your sign: the end-high lines are called glad more.
+  - **Your forecast that RULE_told_first may be VOID at stage A is recorded in the rule as yours,** before either is run.
+  - A rule VOID at stage A counts neither for nor against the law.
+- **Drawn after the commit:**
+  - end-high 2 3 5 1 0 4, 2 4 3 1 0 5, 2 5 1 3 0 4, 2 5 3 0 1 4. These are all four there are.
+  - end-low 2 0 5 4 3 1, 2 1 4 5 3 0, 2 1 5 3 4 0, 2 3 1 5 4 0 (the first four of 11).
+- **What the count forces, and I must say:**
+  - at dear 7, a line that opens on 2 and ends high has to fall to 0 or 1 first. So every end-high line ends on a leap up of three to five, and every end-low line on a fall of two to four;
+  - one end-high line (2 4 3 1 0 5) is the rising line of RULE_twin_asking;
+  - so people may take the end-high lines for **asking** rather than for glad. The two rules together would show that, since one asks "a question?" and this one asks "glad or grieved?".
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
