@@ -600,6 +600,16 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 *What it is not:* **better. It says easier.** With returns allowed, the easiest order sings the one line until it is known, puts what is new at the end, and never comes home. *So what brings a song home is not ease.*
 *Where:* reports/first_principles/CANDIDATE_09_the_order_of_the_lines.md (branch first-principles).
 
+**A47. There is no best line. What a judge decides, the maker loses.** PROVED (by counting; it is A41 read the other way, and formulas' bits law of 16 December: any measure pins what it reads, in proportion to how hard it is leaned on); what it says of the wall is first principles', 30 Dec 11:20; **waits for a check.**
+- **(i)** log₂(W/w) + log₂ w = log₂ W: *what the judge decides + what is left to the maker = what there was to choose.* So the hidden part of A40 is not a thing unseen. It is the maker's freedom.
+- **(ii)** A rule from the notes alone that named the best of the 101 twins, the same for every song, would give every song with the same A the same B. If it named the best step of six, as finely as one hearer tells (2.6 bits), the sixth song would likelier than not repeat an earlier one's.
+- **(iii)** Let c be what this song has and another has not: its words, what it is about, the lines around. Different lines a judge can ever write ≤ (different c's) × (lines passed for each). **All the variety that a strict judge leaves must come in through c.**
+- **(iv)** One form for every c: **fit(x, c) = log₂[P(x | c)/P(x)].** With c the meaning it is says(x, s) (A43). With c the rest of the song it is how far the song asks for this line. With no c it is nothing for any line. *For twins P(x) is the same, so the better is the one that c makes likelier. The wall comes down when there is a c, and stands when there is none.*
+*What it gives back:* the clones of section E and of 16 December (measures climbed with no c); why no candidate met the bar of 29 December. **The bar should read: a fact about people that says which twin is the better for a given c.**
+*New (forecast):* asked which of two twins that end alike is the better, with nothing told, many people will not agree; told what the line is about, or given the lines around it, they will. **Forbidden:** agreement beyond chance with nothing told, unless within one custom.
+*What it is not:* a ban. A light preference costs little. And it does not say whether c is worth singing about.
+*Where:* reports/first_principles/CANDIDATE_10_there_is_no_best_line.md (branch first-principles).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -865,3 +875,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A40: the recount with the body's full cost, and why the wall stands, by first principles, 30 Dec 10:18 ET.*
 *Under A40: how finely a person can tell, by deep reading, 30 Dec 10:52 ET.*
 *Under A40: the recount by a third hand (formulas): 265 kinds, 2.64 alike, 144 alone; the turned twin's exact condition. 30 Dec 11:07 ET.*
+*A47 (there is no best line) added by first principles, 30 Dec 11:20 ET.*
