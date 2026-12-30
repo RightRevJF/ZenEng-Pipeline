@@ -27,6 +27,24 @@ WHAT IS CHECKED, and what I expect BEFORE the run (by hand; written and committe
      he caught.  On a line of six DIFFERENT notes the caught notes tell much of the missed ones (one note missed is
      no loss at all).  I expect what he lacks, so counted, to be UNDER 1 BIT where the share is 2.61.
 No song is opened.  Made-up lines only.
+
+THE RESULT (run once, 30 Dec 05:35 ET, after this file was committed at 7e973d490).
+  S1 holds (Bayes).   S5 HELD: 8 ways, 2 with an axis held; 0.20 and 0.85.
+  S6 HELD: Z exact to 5.5e-16 on four settings; twins by last note 15, 20, 22, 20, 15, 9; of 6.66 bits the split
+     shows 2.53 and leaves 4.13.
+  S2: "9.56 for all" HELD at theta = 0.3.  My guess at the sign FAILED in level: with lambda = 0.36 bits a step the
+     six prices are 8.57 to 10.37, not 8.72 to 10.52 (the span is right, the place is not).
+  S3: -0.127 where the page has -0.14.   S4: meant 0.130, heard -0.369 where the page has 0.10 and -0.39.  Near, not
+     rebuilt.  With the sign turned round, heard = meant - divergence exactly (-0.369).
+     WITH ANOTHER HABIT IN THE HEARER (theta 0.6, the same sign): heard 0.332 where 0.130 was meant.  He takes in
+     MORE than was put there, and "meant less the divergence" would give -0.081.  The one more term is 0.413.
+  S7: share still to get, mended 2.57 and old 1.88 with my sign.  What he LACKS, counted as A37 counts it: 0.97 bits.
+     MY FORECAST HELD (under 1 bit where the share is 2.6).
+  A SECOND PASS, after the run, said plainly to be after it: with a sign that is even in CHANCE and not in bits,
+  P(s | x) = 0.2 + 0.1 * (the last note's height), the page's 2 (a) comes out: six prices 8.72 to 10.53, and the mend
+  on 2 4 3 1 0 5 gives 2.62 and 2.03 (the page: 2.61, 2.02).  So that, or something very near it, is the page's
+  sign in section 2, and it is not the sign of section 10 (c).  With it: average says -0.131, meant 0.126, heard
+  -0.326, and what he lacks 1.00 bit.
 """
 import itertools, math
 

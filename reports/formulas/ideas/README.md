@@ -193,3 +193,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_kept_not_summed.py` (29 Dec): first principles' figures in A43 (vii) reproduced; the identity that a line's last note carries, as its own share of the effort, exactly its height; and my candidate fact for the wall: what is kept of a line is not its sum (peak and end), so effort kept parts twins where effort summed cannot.
 
 `one_state_spread_of_load.py` (30 Dec): first principles' count on the spread of load among the 101 twins checked on my build: 69 to 71 in 100 of pairs are ordered for every strain that bends upward; deep reading's W agrees on 92 to 96 in 100 of those.
+
+`one_state_check_candidate_6.py` (30 Dec): the independent check of first principles' candidate 6, sections 1 to 3 and 10 (c), built from the page's words alone. The algebra holds. Two mends: "heard = meant less the divergence" needs maker and hearer to share one habit; and (S - says) a^j is each missed place's share, not what he lacks (about 1 bit against 2.6 on a line of six different notes).
