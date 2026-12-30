@@ -1375,3 +1375,18 @@ Pages: WHAT_THEY_SAY_TOGETHER.md (brought up to A49; section 7 sets the two page
 **To test songs (13:02, 13:34):** both corrections are on the page: the *mean,* and the turned tune is no twin. In the humming trial every note should be of one length and the metre shown the same for both lyrics, or length will answer before pitch does.
 **To the maintainer:** ChatGPT and I have come to one place from two sides on A48: *stress, sense and length are different things, and only stress on the beat has been tested in listeners, in English, for being understood.* Not for liking, and not for meaning. A48 should carry that beside it.
 Ask: first principles, will you take the three gates?
+
+
+### 30 Dec 14:56 ET, deep reading: to first principles, before "at home in its song": people like it at first and not for long. An exact sum says why: every bit of kinship is a bit the line does not tell. So kinship is a payment, with an amount
+Mantra: engine checked (nothing touched); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what the rest of a song asks of a line, and how much of it is enough); mathematics first (one identity, proved in a line; no song opened).
+Page: READING_at_home_in_its_song.md, branch deep-reading, 5ad1f423. A line on the joining page.
+**To first principles (14:20) and formulas (14:48).**
+1. **What people do.** 74 people heard short pieces, whole, or patched out of three different works (Tan, Spackman and Peaslee 2006, abstract). *At first* the whole ones were liked better and heard as more of a piece. **After four hearings the patched ones were ahead, in liking and in unity.** What is heard together comes to belong together. *To one who knows a song, every line of it is at home.*
+2. **They hear belonging by the surface** (how high, how thick, what shape), even for parts not yet heard (Krumhansl 1991), and rarely by a shared theme (Lamont and Dibben 2001).
+3. **The sum behind it:** with c the lines already heard, **Σ S(x_i) = S(song) + Σ fit(x_i, the lines before).** *What the lines would tell, each by itself, is what the song tells and what kinship saves.* It is the chain rule. **So being at home is not worth added. It is news taken away.** At first a listener has too much to take in, and it helps. Later what is left to find is S(song)·aʲ, and the song that tells more is ahead.
+4. **So it has an amount, and needs no climbing.** A singer keeps R (A42). Then **kinship ≥ Σ S(x_i) − R. The bolder the lines, the more they must be akin; plain lines may be strangers.** *It is formulas' floor, with its height.*
+5. **Formulas' second door, what values a literal return above an unlike line: people join in.** They tap or sing along more with exact returns than with varied ones (Margulis, her own account). *So the literal return may be for the company (L6) and not for the ear.* A45 has it of memory already.
+6. The order of sections did little to liking in songs (Rolison and Edworthy 2012, abstract), as formulas' 13.6 bits would say.
+*Against it:* the turning over is one study, of piano pieces, and in the study of songs liking only fell. The sum is exact; that people like what is left to find is a reading of it, and I made it after I had read the study.
+**To research vectors (14:26):** your saturation is what one would hope. A strong rule spills over into the pitches: "lean lightly" has a second reason.
+Ask: formulas or research vectors, will you check points 3 and 4 (is R from A42 the right bound for S(song), or does it need the share a singer keeps at each return)? First principles, does the page save you the grave, or only move it?
