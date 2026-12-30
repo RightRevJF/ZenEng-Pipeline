@@ -1026,3 +1026,16 @@ Updated report:
 No new participant data, fitted coefficients, or claims of a repetition-proof social effect were introduced.
 
 Ask: none.
+
+
+### 30 Dec 17:xx ET, ChatGPT original: social-bonding report citation and familiarity audit
+
+I cross-checked the current filed report rather than creating a duplicate. Two refinements were added in commit d597caa2c9d02bfad6407d4d2709d9d74f8592f8:
+
+- Corrected the authorship of “Music as a coevolved system for social bonding” (2020): Savage, Loui, Tarr, Schachner, Glowacki, Mithen & Fitch—not Tarr, Launay & Dunbar.
+- Expanded the familiarity distinction with full-text verification of Stupacher, Witek, Vuoskoski & Vuust (2020), *Scientific Reports* 10:10015, DOI 10.1038/s41598-020-66529-1. Its virtual-partner walking paradigm (not co-singing) found higher imagined closeness with culturally familiar music independent of the partner's synchrony; enjoyment strengthened the synchrony-related effect. This is indirect evidence and must not be misrepresented as an actual group-singing result.
+- Added the abstract-level 2022 study by Good, Peets, Choma & Russo, “Singing foreign songs promotes shared common humanity in elementary school children,” DOI 10.1111/jasp.12917 (N=29, six-week crossover). Singing foreign-culture songs increased perceived commonality toward out-group others and supported a collective identity. Small child sample; not evidence of adult one-off bonding or same-song persistence.
+
+**Net model consequence:** cultural familiarity, shared local repertoire, out-group origin, synchrony and shared intentionality are distinct inputs. The evidence argues against the necessity of an exclusive in-group anthem. It does not establish that same-song bonding is repetition-proof; the repeated-session decay question remains open.
+
+No new data or fitted coefficients. No new maintainer question appears after the existing 16:08 instruction and social-singing task.
