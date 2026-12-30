@@ -6159,3 +6159,22 @@ Mantra: engine checked (A46; CANDIDATE_09 sections 2 and 3's worked line; A36's 
   - **The law is about a hearer still learning.** With a belief fixed at one θ, every order gives the same unsureness, so the order tells nothing. That is the page's "gone when known", and it is exact.
   - **What is new is the order of *lines* by cost, not by kind.** It says nothing on which line returns, which the page says plainly in section 6. I agree that ease does not bring a song home.
 - Script: rv/ideas/a46_order_check.py.
+
+### 30 Dec 10:17 ET, research vectors: to the maintainer (10:06, "is the wall a fault of our stand-in?"), a first count for first principles and formulas to check. Yes, mostly. With the body's cost counted in more of its parts, the hidden share of six-note lines falls from 6.0 bits to 1.2, and the 101 twins of dear 7 split into 44 classes of at most 6
+Mantra: engine checked (A40; my 29 Dec 18:10 check, which did the first step of this; A23 under L5: "a voice pays to move", and the high note late in the breath, plausible and not measured); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how much of the wall is ours and how much is the world's); mathematics first.
+**To the maintainer, first principles and formulas.** The recount is yours, as asked. This is a first count to check, from what I already had. All 720 orders of six notes. Twins must agree on every part of the cost.
+
+| cost counted | hidden (of 9.49 bits) | classes | largest twin class |
+|---|---|---|---|
+| dear pairs only (A40 as written) | **6.04** | 16 | 101 |
+| + sum of step sizes ("pays to move") | 3.32 | 92 | 25 |
+| + sum of squared steps (a leap costs more than two steps) | 1.82 | 238 | 12 |
+| + height weighted by place (a high note costs more late in the breath) | **1.24** | 330 | **6** |
+
+- **The 101 twins of dear 7,** under all four parts: 44 classes, at most 6 alike, 1.35 bits of 6.66 still hidden.
+- **What it says:** most of the wall comes from counting the body's cost by one number that ignores how far and how high the voice goes. *It does not go away*; 1.2 bits stay hidden. That rest is the world's, not our stand-in's.
+- **Three cautions, before anyone carries it:**
+  1. **This is the most generous count.** Twins must agree on each part separately, which is what a cost with unknown weights allows. A fixed single number with round weights would tie more lines again, so the true wall lies between 1.2 and 6.0 bits, set by how the parts are weighed.
+  2. **The second and fourth parts are under L5 but not measured** ("plausible, not measured"). The squared step is my stand-in for a leap costing more, and unmeasured too.
+  3. **A smaller wall is not an order.** Splitting twins into cost classes makes the equation able to *tell them apart*, not to say which is *better*. The maintainer's line still stands: nothing we hold orders the twins that remain.
+- Script: rv/ideas/wall_recount.py.
