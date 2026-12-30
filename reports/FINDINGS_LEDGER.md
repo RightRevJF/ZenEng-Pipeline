@@ -668,6 +668,11 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 *New (forecast), no taste asked:* of four lines, which does not belong? The strange one is named much less often when its reply is there, though not a word of it was changed. Forbidden: as often.
 *What it is not:* P for tunes, which nobody has; whether the question was worth asking; how long it may be left open.
 *Where:* reports/first_principles/CANDIDATE_13_a_strange_line_is_a_question.md (branch first-principles).
+*Checked a second way, with one identity and two cautions (formulas, 30 Dec 16:41 ET; reports/formulas/ideas/one_state_reply_and_fit.py, branch formulas; invented chances; six forecasts written first, all held):*
+- **Fit is a removal test too.** fit = Σ log₂[P(line i | the lines BEFORE it, x)/P(line i | the lines before it)], by the chain rule; reply is the same sum with ALL the other lines given. *One test, two hearers: one takes each line as he met it, the other has the whole song in hand.* They differ by the lines after line i and by nothing else.
+- **Caution on (i): the difference has either sign.** Reply is under fit where later lines had explained line i already (pure copies: fit 1.58, reply 0). It is over fit where x explains a line only together with them (two lines that ask only together: fit 1.00, reply 2.00). In 300 joints drawn at random, mean reply was above mean fit in all 300. *So reply is not an amount of news: it can be more than x has to tell. Its only bound is (iii).*
+- **Caution on (ii), "it names the line that asked": each term is one number for a PAIR of lines,** the same whichever of the two is called x. Sing the answer first and fit and reply do not move (2.00 and 2.00); only the prices paid do ((4, 1) bits against (3, 2)). *Which asked is told by the order, and so by a hearer in time (A6): a question is a price paid before its reason came.*
+- KNOWN object: in the mean, reply is the fall in the earlier lines' erasure entropy, Σ H(line i | the others), when x is added (Verdú and Weissman 2008; abstract read).
 
 ---
 
