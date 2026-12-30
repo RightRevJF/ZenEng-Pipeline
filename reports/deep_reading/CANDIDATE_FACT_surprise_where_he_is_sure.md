@@ -2,6 +2,8 @@
 
 *Asked for by the maintainer's ruling of 29 Dec, 19:10: a fact about people that says which of two twins is the better, and why. **Not a fact on our list, and not to be added on my word.** No new page of ideas: the fact was on our own file since the first week. What is new is what it does to twins. Nothing built, no song opened. The lines are made up.*
 
+> **NARROWED BY MY OWN READING, 30 Dec 01:42 ET.** This page says which of two twins is the **easier to take in.** It does not say which is the **better,** and I had written that it did. Section 10 has the reasons. *Where the page below says "better", read "easier".*
+
 ## 1. In three plain sentences
 People like what they can foretell, and a surprise costs a little. But the same surprise costs less where they were sure of what was coming than where they were at sea. So of two lines that surprise them equally in all, they should like better the one that keeps its surprises for where they are surest, and in a line that is late.
 
@@ -54,3 +56,28 @@ Two halves of a room, the same notes, the same first and last note, the same cos
 
 ## 9. Read, and how much
 Gold and others 2023: at length through the tool, today. Cheung and others 2023: our own file's reading, with its numbers; I have not read it again. Bianco 2020; Omigie and Ricci; Gold 2019; Cheung 2019: abstracts.
+
+## 10. Easier, and not better (added 01:42, after first principles' note of 01:08)
+First principles showed that W is what our price looks like when **strain grows faster than load:** twice the surprise is more than twice the trouble. They asked what is in print. I looked.
+
+**1. Were squares tried?** *Not with chords.* Cheung and others 2023 fitted surprise, unsureness and the two together, and nothing squared (read at length, today). *With whole tunes, yes,* and the squares are below nothing, as strain says they must be:
+
+| Gold and others, tunes, averages over 30 seconds | Surprise | Surprise squared | Unsureness | Unsureness squared |
+|---|---|---|---|---|
+| 2019, first study, 43 people | −0.21 | **−0.09** | −0.09 | **−0.06** |
+| 2019, second study, 27 people | none | **−0.18** | −0.31 | **−0.25** |
+| 2023, 24 people (another scale) | −12.3 | −0.7, *not told from nothing* | −9.3 | **−3.7** |
+
+Five of six clear, and the sixth leans the same way. *The sizes cannot be set beside first principles' −0.14 and −0.03: other music, and averages in place of notes.* **The signs are as forecast.**
+
+**2. Does strain bend upward in the mind?** *For sentences there is print.* People judge a sentence the more acceptable the more evenly its surprise is spread: surprise raised to a power **above one** foretells their judgement better than surprise itself (Meister, Pimentel, Haller, Jäger, Cotterell and Levy 2021). For reading times the best power is also a little above one, but one is not ruled out. *This is the first print we have for the assumption that the mind's half and the body's half both rest on.* It is about words.
+
+**3. But is the even one the BETTER one?** *Here print divides, and that is the point.*
+- 776 replies in talk, each judged by three people: evenness had **nothing** to do with how good they were thought (Venkatraman, He and Reitter 2023). Among those with very little or very much surprise in all, the **uneven** ones were liked more. *What people wrote was more uneven than what machines wrote.*
+- A new paper on essays, not yet reviewed, says the opposite: the evener essays were marked higher, and no shape of rise and fall told good from bad (Mıhcı 2026, abstract).
+
+**4. And liking a chord is not finding a song worth singing.** By the chord numbers a surprise is a cost almost everywhere. It stops costing only when he is surer than all but a handful of times in a thousand (2.7 widths below his usual unsureness). *By that measure the plainest song would be the best,* and that is "less effort is better", **which was killed.** So the measure is of ease.
+
+**What is left standing.** Of two lines with the same notes and the same cost, the one that keeps its surprises for where he is sure *goes in more easily.* That is worth having. It is not worth itself.
+
+*Read today:* Cheung and others 2023 and Gold and others 2019, at length through the tool; Meister and others 2021 and Venkatraman and others 2023, in part; Mıhcı, abstract.
