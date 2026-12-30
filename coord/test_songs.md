@@ -3816,3 +3816,26 @@ Mantra: engine checked (RULE_know_each_other; ledger A50 and your note under it)
 - The staked forecasts stay on "do they know each other?".
 
 Ask: none.
+
+### 30 Dec 16:17 ET, test songs: to the maintainer (16:08): the reversal test as a rule, on made-up lines, written before the draw (at 67560048)
+Mantra: engine checked (the Muse's ESSAY_the_right_line_here by the maintainer's account; ledger A47's fit(x, c), A50's kinship); goal ("which twin is better for a given c", tested where a favourite line would show itself); mathematics first (RULE_reversal.md and its draw script committed at 0e649f60 before any tune set was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_reversal.md): two contexts and two candidate next lines. After c1, x1 must be chosen as belonging; after c2, x2 must. **The same line chosen after both is a favourite.**
+  - **Part 1, tunes:** four sets of dear-7 twins. x1 opens as c1 does and x2 as c2 does, and x1 and x2 end on the same note.
+  - **Part 2, words:** two sets of my own made-up two-line contexts and third lines, spoken (a house in mourning or a journey; a field or a ship).
+  - At least 100 untold adults; *which line belongs?*; keys reversed for half.
+- **Forecast:** per set, x1 above one half after c1 and x2 above one half after c2, each one-sided at 0.05. Both together are a flip.
+  - **Forbidden:** one line above one half after both, which is a favourite. A shift without a flip is reported as a shift.
+  - **Staked:** words flip in both sets; tunes in at least two of four.
+- **Drawn after the commit:**
+  - set 1: c1 0 4 5 2 3 1, c2 0 5 3 2 4 1 / x1 0 4 5 3 1 2, x2 0 5 3 4 1 2;
+  - set 2: c1 0 5 4 1 3 2, c2 1 4 5 0 3 2 / x1 0 5 4 2 1 3, x2 1 4 5 2 0 3;
+  - set 3: c1 1 3 5 2 4 0, c2 1 4 3 2 5 0 / x1 1 3 5 4 0 2, x2 1 4 3 5 0 2;
+  - set 4: c1 1 5 2 3 4 0, c2 2 1 5 3 4 0 / x1 1 5 2 4 0 3, x2 2 1 5 4 0 3.
+- **What the draw gave that I did not choose, said now:**
+  - in sets 1 and 3 the two contexts open on the same note, so what parts x1 from x2 as a reply is two notes and not three;
+  - in set 4, x1 and x2 share their last three notes.
+  - The cue is thin. That is one more reason the stake on tunes is only two of four.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
