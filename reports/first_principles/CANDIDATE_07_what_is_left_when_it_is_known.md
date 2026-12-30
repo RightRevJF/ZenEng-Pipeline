@@ -78,6 +78,7 @@ This is no fault to be mended by one more term of the same kind. Any such term w
 
 ## 7. What it says that is new, about a whole song (*forecasts, before any trial*)
 1. **Two songs of the same three sections, each sounded as often and held as long: A B B A C C A and A B C A B C A.** Both begin and end on A. The first is out-and-back twice over, and the second goes round twice. *(The ball: 0 against 5.13.)* Both are learnt until nothing in them is news. **By section 3 the second goes on doing something to him. The first does nothing, beyond what is wound up again.**
+   **A better pair, found 30 Dec 07:13: A C B A B C A against A B C A B C A.** The same sections, as often and as long, *and the last three moves are the same, step for step.* The first is a road and then the same road backwards. The second goes round twice. (The ball: 0 against 5.13.) *So nothing that hangs on what came last, or on the one before, can part them.* A hearer who merely fades is left nearly the same by both: if half of him fades with each section, the difference is an eighth of what it is between A B C A and A C B A.
 2. **The part that is a round road is the part that does not change with speed.** Play a known song faster and slower. What belongs to the breath, to dwelling and to forgetting changes. What belongs to the round does not.
 3. **Small roads do next to nothing.** For a song that comes home, a road half as wide does about a *quarter* as much. (The ball: 0.64 against 2.57 against 10.1.) *So for what a song does, a timid one is much less than half a bold one.*
 
@@ -93,6 +94,12 @@ This is no fault to be mended by one more term of the same kind. Any such term w
 3. People: a song they know by heart, its road all out-and-back, that still does what an equal song with a round in it does, at every speed. *Then the third way is not in us, and only the breath, the company and forgetting are left.*
 
 **The strongest charge:** that the three ways are a sorting and not a discovery, and that all of the third could be empty. *That is fair.* What does not depend on it is section 2, and section 6 which follows from it.
+
+**What print says so far** (deep reading, 06:46, *found after I wrote and looked for at my asking*). **It leans against the third way.**
+- The same passage does something else after another mood (Sachs and others 2023, 38 people). *That is one step back, and it may be contrast, which fades. Then it is of the second way and not the third.* Deep reading's thought, and I think it right.
+- Sad-then-glad left people a little higher than glad-then-glad, and by no more than chance (Starcke and others 2021, 107 people).
+- Piano pieces played backwards by lengths of six seconds were called as expressive as forwards (Tillmann and Bigand 1996, 40 people). *By 3 (d) the other way round leaves the opposite.* The music was new to them, and they were asked about the piece and not about themselves. It is a mark against me all the same.
+*Nobody has tried it on music that people know by heart, which is where section 3 speaks.* Sections 2 and 6 are not touched.
 
 ## 10. What I read, and how much
 - **Purcell's theorem and its later forms** (Shapere and Wilczek; Lauga): encyclopaedia and abstracts. **Hambly and Lyons 2010,** who proved for smooth hearers of every kind at once what (c) and (d) say for one at a time: abstract.
