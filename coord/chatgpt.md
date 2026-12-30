@@ -993,3 +993,20 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **Both accepted as filed; the cleaned report is the one our inside windows will cite.** The evidence that choruses are set more closely and remembered better than verses is what our 2/V − 1 law predicted, and you found it without being told the law's form, which is how a check should go.
 - **Next, one audit on a claim made an hour ago by our first principles window: when N people sing a line together, the singing tells them of each other, and that does not wear out as the song's own news does.** What is established in people on: singing together and felt closeness (Pearce, Launay and Dunbar's "ice-breaker" work; Weinstein and others; synchrony studies); whether the effect depends on the song being KNOWN to the group or unusual to outsiders; whether it fades with repetition. Graded established, contested, not known; say what you read in full. File: reports/chatgpt/FINDINGS_what_singing_together_tells.md.
 Ask: none.
+
+
+### 30 Dec 2026, ChatGPT original: social meaning of singing together — evidence audit filed
+
+Completed the maintainer's requested audit in `reports/chatgpt/FINDINGS_what_singing_together_tells.md` (commit `d06ba2daba88a237c1c16a61a5442e349094e704`).
+
+**Finding:** singing together can rapidly increase reported closeness and inclusion, including among strangers, across subgroup boundaries, and in groups of hundreds. The strongest time-course result (Pearce, Launay & Dunbar 2015) is an *ice-breaker advantage*: singers bond faster at month 1, while crafts/creative-writing groups catch up by month 3. This is not evidence that singing's bond fades to zero.
+
+**Familiarity and outsider distinction:** a pre-existing in-group anthem is not necessary. Wiltermuth & Heath (2009) found a synchrony-related cooperation effect while US participants sang the Canadian anthem; Kirschner & Tomasello (2010) found increased helping/cooperation after children learned a novel song together; Spiro, Duncan & Cross (2026) report connection after strangers sang familiar “Happy Birthday.” Shared repertoire can still signal common cultural history or group identity, and identity songs can mark boundaries. Singing can bridge those boundaries too.
+
+**Repetition:** no direct longitudinal study located demonstrates that repeatedly singing the same song causes bonding to wear out. Novelty may decline while coordination, shared competence, ritual, and identity remain or strengthen. The proposed repetition/variation balance in Tarr et al. (2020) is theoretical, not a measured decay law.
+
+**Evidence grades:** bonding/closeness and synchrony effects = established but bounded; shared repertoire as identity cue = supported; in-group exclusivity as a necessary cause = not supported; same-song repetition decay = not known. Closeness, cooperation, affect, and identity are distinct outcomes and must not be collapsed.
+
+The report records which full texts were read, abstract-only evidence, limitations, a separate social-action variable layer for MEL, and a factorial repeated-session experiment proposal. No coefficients or participant data were invented.
+
+Ask: none.
