@@ -31,7 +31,7 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 | | the minor one | sadder | |
 | **Rise and fall, by itself** | rising | a little happier, for adults | **Weak, or no word at all.** Not clear in Hevner 1936; little or nothing in Lindström 2006; found in students but not in children (Gerardi and Gerken 1995) |
 | **Size of step** | small | sadness | One study, and only as one setting among five (Sievers 2013) |
-| **How high a line ends** | on a high note | glad | **Fair to good.** Measured with the same notes in every order. In 2018 the 73 hearers answered "happy" or "sad" (Mednicoff). In 2020 another 98 were given *no such words,* only "type 1" and "type 2", and leaned the same way (Ho and Chubb). One laboratory. *Also:* rising runs called happier than falling ones (Collier and Hubbard 2001, through another paper) |
+| **How high a line ends** | on a high note | glad | **Fair, and for a guess.** In a task of telling major from minor, with the notes in every order, a line that ends high is *guessed to be the major* more often (Mednicoff 2018, 73 people; Ho and Chubb 2020, 98; one laboratory; most could not hear the third). In 2018 that answer was labelled "happy". **Nobody was asked how glad it sounded.** *Asked outright,* people do call a rising scale happier than a falling one (Collier and Hubbard 1998, abstract), but there the climb and the end go together |
 | | on a low note | sad | |
 | **The same, for asking** | high or rising | asking | From speech, not tunes. Three languages. *A fall asks in 54 African ones* |
 | | low or falling | telling | |
@@ -47,7 +47,7 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 | Loudest instead of softest | 0 | −0.2 | −1.1 | +0.8 |
 | Most parted instead of most joined | +0.4 | −0.5 | −0.3 | −0.1 |
 
-**The signs simply add.** They looked for any sign that changes what another means, and found none (84 tests). The sum explains 77 to 89 parts in 100 of what the crowd heard. *A second team, with 42 and 162 people and seven feelings, found the same two signs at the top* (Micallef Grimaud and Eerola 2022).
+**The signs simply add.** They looked for any sign that changes what another means, and none of 84 tests held up after correction. *The nearest were height with the third, and speed with the third* (judging research, 30 Dec), and the first of those is just where section 4 would add. The sum explains 77 to 89 parts in 100 of what the crowd heard. *A second team, with 42 and 162 people and seven feelings, found the same two signs at the top* (Micallef Grimaud and Eerola 2022).
 
 ## 4. The grammar of it, in one line
     what a line says  =  (speed + third + height + loudness + touch)
@@ -76,13 +76,15 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
     the lean to "happy"  =  b × (all the rises in the line)  +  c × (the height of the last note)
 
 - **The rise into the last note counts nearly four times as much as any other rise** (b 0.06, b + c 0.24). The two together give 90 parts in 100 of what order does. Effort alone gives 70.
-- **Of all that order says, 29 parts in 100 lie between lines of equal cost.** Were it effort alone, about 3. Were it the ending alone, 41.
+- **Of all that order says, 29 parts in 100 lie between lines of equal cost.** Were it effort alone, none *(I had written "about 3", which was wrong)*. Were it the ending alone, 41.
 - *The place weights, first set to 0 and last to 1:* **0, 0.16, 0.28, 1** in their own fit, 0, 0.14, 0.23, 1 in mine. The climb asked for 0, 0.33, 0.67, 1 and the ending for 0, 0, 0, 1. **So it is both, and mostly the ending.** In the second study's repeated lines the first three places were level and only the last stood up (Ho and Chubb 2020, in words): *there it is the ending.*
 - Take any two lines of equal cost that end on different notes: the one that ends higher was the gladder in 27 pairs of 33.
 - *It is the height of the end and not the leap into it.* With the end's height known, the size of the last leap adds nothing.
 - The plain climb 1 3 5 8 was called happy most (0.71) and the plain fall 8 5 3 1 least (0.36). *If a line says a thing by the sum of (place weight × note weight), the order that says it most puts the greatest on the greatest and so down* (the rearrangement inequality, known). So it came out, though I had seen the figure by then.
 
 **What first principles forecast, and how it fared.** That a glad line is a valley at equal cost: *held* (5 3 1 8 and 3 5 1 8 lead their classes). That a sad one is an arch: *not borne out.* 3 5 8 1 is only fourth of six. The saddest at that cost was 5 1 8 3.
+
+**The hostile reading** (judging research, 30 Dec 02:31; taken in 02:44). *Every figure here was made again and stands. What they measure is narrower than I wrote.* These hearers were guessing which of two types a line was, and most could not hear the note that told them. So read "called happy" as **"guessed to be the major, which was labelled happy".** One charge is that they guessed "it sounds high, so it is the higher type". *The second task of 2020 tells against that:* there the high ending went with the fourth, which is the **lower** of the two types (in the paper's own words, and in its figure 8). So it is not a plain matching of high with high. What it is, nobody knows.
 
 **What it does not do.**
 1. **It orders twins for one meaning.** It does not say that glad is better than sad, nor which song is worth singing.
