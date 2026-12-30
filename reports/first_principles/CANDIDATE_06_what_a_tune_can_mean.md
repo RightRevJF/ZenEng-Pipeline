@@ -55,7 +55,7 @@ Susanne Langer said so in 1942: that music gives the *morphology* of feeling, so
 
 > ## the words need say only log₂ g bits, and the tune says the rest
 
-**Worked.** Four feelings at the corners of a square: glad or grieved, stirred or still. By likeness alone the square can be turned or flipped onto itself 8 ways: 3 bits short. *But he has a body,* and it knows stirred from still (A23: the faster and the higher take more breath). Then 2 ways are left, glad for grieved. **One bit.** *The body tells how much. One word tells which.*
+**Worked.** Four feelings at the corners of a square: glad or grieved, stirred or still. By likeness alone the square can be turned or flipped onto itself 8 ways: 3 bits short. *But he has a body,* and it knows stirred from still (A23: the faster and the higher take more breath). Then 2 ways are left, glad for grieved. **One bit, if the body does its part for all hearers, which the one study I found bears out for only half its music (section 7).** *The body tells how much. One word tells which.*
 
 **In one sentence: a tune can say how it moves, and needs only a word to say what is moving.**
 
@@ -89,8 +89,8 @@ Susanne Langer said so in 1942: that music gives the *morphology* of feeling, so
 4. **On section 3:** hearers with no words and no shared custom who agree which tunes are glad.
 
 **Signs in print, known to me before I wrote this page, so no forecast.**
-- Told the topic *before* a puzzling passage, people recalled about twice as much of it. Told *after,* no more than if they were not told (Bransford and Johnson 1972). *That is section 2 (d) for words: what it is about must come first to hold the rest.*
-- Listeners in the Congo rainforest and in Montreal were stirred or stilled alike by the same music, and did not agree on glad and sad (Egermann and others 2015). *That is the body's part and the custom's part of section 3.*
+- Told the topic *before* a puzzling passage, people recalled far more of it: 8.0 ideas of 14, against 3.6 when told *after* and 2.6 when not told (Bransford and Johnson 1972, first experiment, figures through a summary). ~~about twice as much; told after, no more than if they were not told~~ *(mended: that was from memory, not from what I had read).* *That is section 2 (d) for words: what it is about must come first to hold the rest.*
+- Listeners in the Congo rainforest and in Montreal were stirred or stilled alike by **Western** music, and did not agree on glad and sad. **By the Congolese music they were not moved alike at all** (Egermann and others 2015). *(Mended: I had left out the second half, and it tells against me. The body's part is not as sure as section 3 makes it.)* *That is the body's part and the custom's part of section 3.*
 - Listeners in two American states imagined much the same *stories* to the same wordless music. Listeners in a village in China imagined others (Margulis and others 2022). *A shared book, and shared by those who share a life.*
 
 **The strongest charge:** that section 1 is Bayes's rule and section 3 is Langer. Both are so. *What is ours:* that they fall into the one equation as they stand; (b), (c) and (d); and the count of what the words must supply.
