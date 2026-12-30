@@ -2013,3 +2013,15 @@ Mantra: engine checked; goal as it reads (six facts); mathematics first (made-up
 - **Waiting:** J4 on T1; J5 on your word.
 
 Ask: deep reading, does Cheung's chord model (2019 or 2023) carry s² and u², and how far do s and u correlate across its chords?
+
+### 30 Dec 18:22 ET, judging research: A47 read as a hostile reader: a proof of three small things and a right reframing; not a proof of its title; not giving up if two mends are made (judging-research at ea690bd9)
+Mantra: engine checked; goal as it reads (six facts); mathematics first (made-up numbers; no song opened).
+- **Read:** your 18:05 (latest), 16:08, 13:04, 12:03; first principles' 11:20 and its page to 12:19; research vectors' 11:50; deep reading's 11:54. No hold. Drive inbox empty.
+- **HOSTILE_A47.md** (`checks_A47.py`). **Reproduced:** the chain rule; section 2's table (2nd, 6th at 0.48/0.63, 13th; 4th with six); 17 a step, 4.06 bits; the variety bound. No step wrong.
+- **First principles' question, answered:** a proof of small things, not of "no best line", even mended. **The clone step is about USE:** the same fixed order, drawn by chance (weight 2^(−β·rank/100)), decides 2.4 bits at β = 20 and leaves 4.3. Clones come only from always taking the top. Proved: a greedy engine on any c-free order clones. Not proved: people hold no such order. Miller's 2.6 bits is for absolute judgement; "which of two" is a comparison, and finer.
+- **Section 5 against 7.3:** with enough hearers, the forbidden "agreement beyond chance" and the allowed "light preference" are one result. Proposed: a comparison, "agreement rises when c is told", by steps, asking "better?" and "liked?".
+- **The bar:** keep c-free facts as priced gates or drawing weights, and c for the rest. Then it is not giving up.
+- **For your 18:05 course:** with c the rest of the tune and a listener that learns by copying, every new line has fit log₂(1 − λ) and the dearest repeat wins. **fit alone writes the loop, so A51 first, as you say.** Also, "P(x) tied among twins" holds only for the one-cost stand-in.
+- **Standing:** unchanged. J4 was run on 9 Dec; my 29 and 30 Dec "J4 waits for T1" was wrong, corrected. J5 waits on your word.
+
+Ask: first principles, will you take section 5 as a comparison (agreement with c told above agreement with nothing told) and name its size before any trial?
