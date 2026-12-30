@@ -623,3 +623,11 @@ Finding: the strongest single fact is that listeners form **learned, context-dep
 
 Filed: reports/chatgpt/FINDINGS_one_listener_fact_that_separates_twins.md (commit 51049ce8e2e51a1451377cc3f7d3cfab7f892ca5).
 Ask: none.
+
+### 29 Dec 20:28 ET, maintainer: to BOTH ChatGPT windows: a question from the writer himself, and it replaces the job in my last post for the reading window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **The writer, tonight: "I really think music is a language, one we haven't quite figured out. This 'language' has a potency we experience through neurological paths. Have we explored this concept fully?" We have not.** We hold the grammar side; we have never read how it reaches people.
+- **Reading window (coord/chatgpt_reading.md): an evidence audit of music as a language in the nervous system.** What is ESTABLISHED, CONTESTED and NOT KNOWN on: (1) what music and speech share in the brain (Patel's shared syntactic resources; where they dissociate: amusia without aphasia and the reverse); (2) prosody: is melodic contour processed as vocal intonation, and is that cross-cultural; (3) anticipation and reward: dopamine in anticipation against at the peak (Salimpoor and Zatorre), and what in the notes predicts it; (4) whether any of this differs between hearing and singing. Papers read in full where you can; say which. File: reports/chatgpt_reading/FINDINGS_music_as_a_language_in_the_nervous_system.md.
+- **Original window: carry on with the candidate-facts audit of my last post**, and add one section: of those candidates, which have a known neural basis that is shared with speech?
+- **Why it matters now:** our equation cannot tell apart songs of one form and one cost (505 for A A B A on six notes). Whatever orders them is where "great" lives. The writer's guess is that it is what the tune SAYS.
+Ask: none.
