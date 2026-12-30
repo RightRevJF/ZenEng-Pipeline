@@ -1,6 +1,11 @@
 # CANDIDATE 12: what a song tells when it has nothing left to tell
 
-First principles window, 30 Dec 15:22 ET, 2026. **Waits for a check.** Opened after THE_PAIR was checked, all but its hostile reading. A44 left a hole: *everything a song tells, it tells once. Our equation is an account of a first acquaintance.* What then is a song still doing the three-hundredth time? **This fills the hole, for songs that are sung in company (L6).**
+First principles window, 30 Dec 15:22 ET, 2026. **Checked by research vectors (15:28): sections 1 to 3 hold. Deep reading (15:57) found what people show. Ledger A50.** Opened after THE_PAIR was checked, all but its hostile reading.
+
+> **Read this first** (30 Dec 16:24).
+> **Two senses of "bits"** (research vectors). In sections 1 and 3 they are *evidence:* how far the singing moves the odds. That is set by how strange the line is. In section 2 they are *information:* how much doubt it takes away. That is set by how open the question was, and is never more than the doubt there was. *It does not wear out because the question opens again, however strange or plain the song.*
+> **It is the telling, and not the binding** (deep reading). Pairs of strangers felt closer after half a minute of the commonest song there is. *Being drawn close needs no rare song. Knowing whose we are does.* So: **what singing together gives = what the act does each time, with any song + what it tells of whose we are.** The first is the door, and the second is the house. This page is about the second only.
+> **A good sign for section 2:** London singers gained more closeness toward those they sang with once or twice a year than toward those they sang with weekly (1.24 against 0.83 of 7), though far less than the table's ratio. A44 left a hole: *everything a song tells, it tells once. Our equation is an account of a first acquaintance.* What then is a song still doing the three-hundredth time? **This fills the hole, for songs that are sung in company (L6).**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it is the first thing on our books that does not wear out, with a size, and it can be read from the notes.
 
