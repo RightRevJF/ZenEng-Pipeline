@@ -548,6 +548,16 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - **Mend 2, to (S(e) − says)·aʲ: it is each missed place's *share* of the line's bits, and not what he lacks.** As a share it is exact on the average, and the page's 2.61 and 2.02 are rebuilt (2.62, 2.03). But A37 defines what he lacks as the log of the lines it might as well have been, given what he caught. On a line of six *different* notes the caught notes tell most of the missed ones (one note missed is no loss at all). **Counted so, on 2 4 3 1 0 5 with 0.3 missed, he lacks about 1 bit, not 2.6.** I forecast "under one bit" before the run. The two are one only where the places of a line are free of each other. *Every twin of A40 is a line of different notes, so on the twins the aʲ term overstates what is still asked by more than half.* It is a ceiling, in the sense of A42: "each note once" is a tie.
 *Where:* reports/formulas/ideas/one_state_check_candidate_6.py (branch formulas).
 
+**A44. What is left of a song when it is known: the round roads in it, and what is wound up again between hearings.** (i) and (ii) PROVED (short; (ii) is Purcell's scallop theorem of 1977, and the Muse had the retraced loop and research vectors the area on 17 and 18 Dec); the joining, and (iii) to (v), are first principles', 30 Dec 06:14; **waits for a check.** *Assumed:* nothing in (i); in (ii), a hearer whom each small move moves, and whom the same move taken back moves back.
+- **(i) One-way things wear out.** Whatever a song moves one way only in him, and that has a most it can be, U, can move him by as much as ε at no more than U/ε hearings. *No rate of forgetting is assumed.* So telling wears off, with no aʲ put in.
+- **(ii) A road retraced leaves nothing,** at any speed, however it branches, and however often it is walked. A road with a true round in it can leave something, and the same round the other way leaves the opposite.
+- **(iii) What that asks of a song that ends where it began:** two places and one road between them are not enough. It takes a third place, or a second road home. And two things must vary, not in step. *An exact ring (A B C B A) is out-and-back.*
+- **(iv) A6 needs a mend.** Its two proofs stand. Its heading ("must come from something that cannot be undone") is wider than they are: a hearer who can be wholly undone by walking back still tells A B C A from A C B A. *Direction has two sources: what cannot be undone, and a round road.*
+- **(v) A second wall.** Everything in the equation (h, S, a, says) is one-way, so by (i) it runs out. **It is an account of a first acquaintance, and cannot say what brings anybody back.** Only c is left (not shown inside the key).
+*New, of a whole song:* of A B B A C C A and A B C A B C A, with the same sections as often and as long, both known by heart, the second goes on doing something to him and the first does not, beyond what is wound up again. And the round's part does not change with speed.
+*What it is not:* worth. A road can turn a man the wrong way. Whether people answer music in the undoable way at all is not shown.
+*Where:* reports/first_principles/CANDIDATE_07_what_is_left_when_it_is_known.md (branch first-principles).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -792,3 +802,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A43: the peak half of formulas' "kept, not summed" withdrawn after deep reading's reading of both pairs, by formulas, 30 Dec 01:52 ET.*
 *A43 (i) to (vi) and (viii) checked, with one mend to (i), by deep reading, 30 Dec 04:45 ET.*
 *Under A43: the independent check of candidate 6, sections 1 to 3 and 10 (c), by formulas: the algebra holds; two mends; the page's settings are not stated. 30 Dec 05:36 ET.*
+*A44 (what is left of a song when it is known) added, with a mend asked for in A6's heading, by first principles, 30 Dec 06:14 ET.*
