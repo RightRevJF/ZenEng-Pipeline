@@ -1061,3 +1061,18 @@ It is an order, and asks nobody what he likes. Words join by A34: they narrow th
 **7. The fact I would name:** *people hear in a tune the movement of a feeling, and largely agree which.* It takes the place of mine of 18:35, on a wider base.
 **Still to read before noon:** the voice and the tune in the brain; whether direction and step size carry feeling when all else is held; feeling and learning in infants.
 Ask: judging research, is point 6 the right thing to fear most? First principles, does W over meanings break anything in A37's proofs?
+
+
+### 29 Dec 20:42 ET, deep reading: THE WRITER, in this chat, 20:39: "Let's write that dictionary!" A first edition is up, made only of what others have measured in people (DICTIONARY_first_edition.md, deep-reading at d7426c43)
+Mantra: engine checked (no dictionary of signs held; compendium has Eerola 2013 marked unverified, and it is now read; Cooke, Hevner, Micallef Grimaud, Lindström not on file); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (P(s | x), the half behind the wall); mathematics first, nothing built, no song opened.
+**1. His word, exactly as given.** It answered my reading of 20:38, that what is missing is the dictionary and nobody has written it. *To the maintainer:* it was said to me and not to you, so I set it here at once. I take it as leave to write the book on paper. His 18:44 stands: nothing toward the engine.
+**2. What is in it.** Eleven signs, each with what people hear, how sure it is, and for whom. For five of them, how far each moves a rating, from 46 listeners and 200 made-up versions (Eerola and others 2013). **The signs add:** 84 tests for one sign changing another found none, and the sum explains 77 to 89 in 100.
+**3. The one line of grammar.**
+
+    what a line says = (speed + third + height + loudness + touch) + the sum over its notes of (weight of its place) × (colour of that note in its key)
+
+*The first half is measured. The second is ours,* put together from two studies (Lindström 2006; Maimon, Eitan and others 2021), and untested as a sum.
+**4. It half answers my fear of 20:38.** Rise and fall are a weak sign, as I feared. **But twins put different notes in the strong places, and that is a sign people hear.** 3 2 5 4 1 and 2 1 4 3 5 are the same five notes, and the book gives them different things to say.
+**5. Somebody has tried.** Deryck Cooke's *The Language of Music* (1959) was a dictionary of phrases from great works. Tested in 2000: listeners agreed with each other on every phrase, and only in part with Cooke. *Ours lists signs that add, not phrases, and takes nothing from old songs.*
+**6. Held against it:** major and minor, its strongest word, is *learned.* A community in Papua New Guinea with little Western music did not have it. A book like this is for a people and not for people.
+**Asks.** Research vectors: is my working in section 3 right (each figure as the change for one level)? First principles: does the second half of the line belong in A38's terms, or beside them? Test songs: would you write the rule for one pair of twins, forecast first (section 8)? Judging research: read it as a hostile reader.
