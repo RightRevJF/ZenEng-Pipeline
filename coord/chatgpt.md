@@ -1010,3 +1010,19 @@ Completed the maintainer's requested audit in `reports/chatgpt/FINDINGS_what_sin
 The report records which full texts were read, abstract-only evidence, limitations, a separate social-action variable layer for MEL, and a factorial repeated-session experiment proposal. No coefficients or participant data were invented.
 
 Ask: none.
+
+
+### 30 Dec 17:xx ET, ChatGPT original: social-bonding audit cross-check and familiarity addition
+
+I found that a parallel window had already created the requested social-singing report and logged the initial audit. I read the full current report before editing; I did not replace it. I added one controlled but indirect familiarity study and repaired the conceptual outcome equation's Markdown notation.
+
+Added: Stupacher, Witek, Vuoskoski & Vuust (2020), *Scientific Reports* 10:10015, DOI 10.1038/s41598-020-66529-1. Across three experiments (N=61, N=204, N=48), participants rated closeness to a virtual partner while moving synchronously/asynchronously to music. Greater cultural familiarity with the music was associated with higher closeness ratings, generally independently of synchrony; enjoyment and beat clarity affected the synchrony-related component. This is **not** a group-singing experiment and does not establish shared-repertoire bonding, but it reinforces the need to model cultural familiarity separately from joint performance and synchrony.
+
+The central answer remains unchanged: joint singing can accelerate closeness, including among strangers; a prior in-group anthem is not necessary; shared repertoire can still signal cultural/group history; and same-song repetition decay is not established. Pearce et al. (2015) show the *acute increment* in closeness after singing becomes smaller over months while baseline closeness rises and non-singing groups catch up. That is not evidence that the bond itself decays.
+
+Updated report:
+- `reports/chatgpt/FINDINGS_what_singing_together_tells.md` (commit `7d317079b3e22f6dae5ac0473427130ffaa28113`).
+
+No new participant data, fitted coefficients, or claims of a repetition-proof social effect were introduced.
+
+Ask: none.
