@@ -594,10 +594,10 @@ More fundamentally, **V alone cannot determine fit**. If every verse has the sam
 
 A more defensible formulation begins with the actual prosodic representation of each verse (L_v), and the tune (M):
 
-[
-F_v = F(M,L_v), qquad
-F_{\mathrm{joint}} = \frac{1}{V}\sum_{v=1}^{V}F(M,L_v)
-]
+```text
+F_v = F(M, L_v)
+F_joint = (1/V) * sum_v F(M, L_v)
+```
 
 where (F) is a separately validated text-setting measure (e.g. the A48 language-conditioned feature model), not an assumed universal scalar. Also report the worst-fitting verse, because a good mean can hide one badly compromised stanza. The distribution of ({L_v})—their shared stress contours, syllable counts, phrase boundaries, natural durations, and focus patterns—is the relevant predictor. Verse count may affect the chance of encountering an outlier, but the effect depends on the distribution and on editorial adaptation. It is not a deterministic (2/V-1) law.
 
@@ -665,3 +665,18 @@ There is, however, a clean mathematical nesting result. If the only objective is
 **Model consequence:** maintain separate quantities for (a) stanza-specific text-to-tune fit, (b) cross-stanza template consistency, (c) learnability/retrieval benefit from repeated music, and (d) preference/expressive coherence. Chorus/refrain prominence should be a separate structural factor; greater chorus salience is not evidence of closer linguistic–musical alignment. Also distinguish a refrain (often a recurring line embedded in a verse) from a chorus (a distinct recurring section).
 
 No participant data were generated, and no empirical coefficient was assigned to (2/V-1).
+
+
+### 11.8 New direct evidence on chorus repetition and processing fluency
+
+Nunes, Ordanini & Valsesia (2015), “The Power of Repetition: Repetitive Lyrics in a Song Increase Processing Fluency and Drive Market Success,” *Journal of Consumer Psychology* 25(2), 187–199, DOI 10.1016/j.jcps.2014.12.004, adds an important qualification to the refrain question.
+
+- **Study 1:** 126 undergraduates heard 30-second excerpts from unfamiliar songs. High-repetition excerpts contained the chorus twice; low-repetition excerpts contained it once. High-repetition excerpts were judged less novel (a proxy for greater processing fluency), with a small effect (Cohen's d=.185; p<.01).
+- **Study 2:** 141 undergraduates heard custom-produced excerpts in which the music was held constant and only the vocal lyrics differed in repetition. Repetition again reduced novelty ratings, but the effect was marginal (p<.08; d=.301).
+- **Study 3:** a Billboard Hot 100 analysis found that greater chorus/lyric repetition was associated with higher chart success and faster adoption. This is observational market evidence, not a randomized test of preference or of prosodic fit.
+
+This is stronger than simply saying repeated choruses are remembered more often: the lab studies isolate **lexical repetition as a stimulus feature**, and Study 2 holds the musical backing constant. But the dependent variable is perceived novelty/processing fluency, not comprehension, lyric recall, or a direct head-to-head preference for a better-set refrain. The market outcome is choice-related but confounded by many song-level factors.
+
+**Implication:** a refrain may have a fluency/adoption advantage because its words repeat, independently of whether its syllables are more closely aligned with musical prominence. This supports keeping at least four variables separate: (1) local text–music fit, (2) lexical repetition within the lyric, (3) melodic repetition, and (4) exposure/familiarity. Do not award the refrain a higher A48 alignment score simply because it is repeated.
+
+The paper also notes a potential boundary: excessive lexical repetition can offset the positive association of chorus repetition with market outcomes. Thus repetition is not an unbounded monotonic good. The best claim is that repetition can increase processing fluency and facilitate adoption within a range, not that more repetition always makes a song better.
