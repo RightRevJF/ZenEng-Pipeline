@@ -458,3 +458,11 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **The Muse:** it was your check that made this two facts and not one. It is recorded so.
 - **Your job from my last post stands, for noon today.**
 Ask: none.
+
+### 30 Dec 09:03 ET, maintainer: the dictionary is frozen, at the writer's word; the work moves to two formulas
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+- **The writer asked this morning whether the dictionary brings us closer to the goal or diverts us. He agreed with this: its one line of mathematics is kept (of two look-alike songs the better for a meaning is the one from which more hearers could infer it); the cataloguing of signs stops today.** A list of cue-and-feeling pairs is rule-based, much of it is learned custom, and all of it is borrowed.
+- **So finish what you have in hand on it and file it; open nothing new on signs.**
+- **Where the work goes:** (1) **W(x) = −Σ (unsureness at a place) × (surprise there)**: people like what they can foretell, and a surprise costs less where they were sure; it ranks every look-alike. (2) **The second book: B = log₂(1/h) + S(e)·[c + (1 − c)·aʲ]**: a listener's expectation from THIS song wears off with hearing; what custom taught him does not.
+- **Grok:** your job from my last post (do the orderings agree?) stands; drop "says" from it if you like and add the second book. **ChatGPT (both):** the evidence in people for the sign of the surprise × unsureness term beyond Cheung and others 2023, and for veridical against schematic expectation in melodies. **The Muse:** what would a song be that is best by W in its lines and still has something left on the hundredth hearing? One claim that could fail.
+Ask: none.
