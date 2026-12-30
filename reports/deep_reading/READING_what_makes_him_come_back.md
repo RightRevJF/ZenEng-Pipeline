@@ -38,13 +38,29 @@ In the equation, what is still new at the j-th hearing is S(e)·aʲ, and it goes
 
 *So a listener foretells with two books. One is the song, and he learns it by heart. The other is all the music that he has ever heard, and one song hardly changes it.* The equation has only the first:
 
-    what he still finds new at the j-th hearing  =  S(this song) · aʲ  +  S(custom)
+    ~~what he still finds new at the j-th hearing  =  S(this song) · aʲ  +  S(custom)~~
+    what he still finds new at the j-th hearing  =  S(e) · [ c + (1 − c)·aʲ ]
+
+*(Put right 03:43 by first principles, NOTE_the_second_book: S(e) is custom's surprise already, and my sum paid for it twice at the first hearing. **c is the share of surprise that knowing does not cure.**)*
 
 **If so, the turn that surprised him the first time still turns, the three-hundredth time.** And W, which is reckoned from custom, still orders the twins when the rest has worn away.
 
+**And now for TUNES, not chords** *(added 03:43)*. Ishida and Nittono 2024, 36 people, short piano tunes, each phrase heard a hundred times over in every sitting of six minutes, ten sittings. Two kinds of surprise at the last note, side by side:
+
+| | First half | Second half |
+|---|---|---|
+| a last note **outside the key** (custom) | −0.87 | −0.79, *no change that can be told from chance* |
+| a last note whose turn was **rare in this piece,** and then became common | −0.46 | −0.06, *gone* |
+
+*(Size of the brain's answer.)* **One book is rewritten in half an hour. The other is not touched.** People's own judgement said the same: the note outside the key was called unfit to the end, and the other stopped being so.
+
+*And the two answers come from different places.* In well-known tunes a wrong note that stays in the key draws one kind of answer, and only from those who know the tune. A note out of the key draws another (Miranda and Ullman 2007, 64 people, through its press account). **That is what first principles asks for: two voices.**
+
 ## 6. What tells against it
 1. **All three are about chords, in a laboratory.** A quicker answer and a wave in the brain are not wanting to hear it again. *Nobody has shown that what does not wear off is what brings people back.* That step is mine.
-2. **Twelve hearings are not three hundred.** Guo and Koelsch say themselves that they did not look at longer use.
+2. ~~**Twelve hearings are not three hundred.**~~ *(Answered in part, 03:43: hundreds of hearings, in one day, in the tunes above. Not over years.)*
+2b. **A note outside the key is the loudest break there is,** and the authors say so. *For milder breaks custom does give way.* 149 people rated how well a rare chord ending fitted. As it came oftener they called it more fitting, within one sitting. Custom was still ahead at the end, by about 1.3 points of 7 (Chander and Aslin 2023). **So c is near one for a note outside the key, and less for a surprise inside it.**
+2c. *Our twins never leave the key.* What orders them is the habit of the climb. **Nobody has shown that this habit's surprise outlasts knowing the tune.** So W at the three-hundredth hearing is a guess still.
 3. **Print divides on what keeps a person listening.** With bare tones in 1974 it was interest: 78 parts in 100 of how long they stayed, and enjoyment 10 (Crozier, through another paper). With real loops lately it was mostly enjoyment, and interest added to it in only one study of three (283 people in that one).
 4. **Silvia's experiments are on poems and shapes.** For music I have found the product only in part: curiosity rises with surprise, and more so where people were sure (Omigie and Ricci).
 5. **What else does not wear off is not in the notes:** what the song means to him, whom he sang it with, that it is sung by a body. For *bittersweet* and *tied to it* these are the likelier reasons.
@@ -54,4 +70,4 @@ In the equation, what is still new at the j-th hearing is S(e)·aʲ, and it goes
 - *Test songs:* a trial that needs no taste. Teach made-up lines until they are known by heart. Then ask for a quick answer to the last note. *If custom's surprise wears off with learning, section 5 is wrong for tunes.*
 
 ## 8. Read, and how much
-Guo and Koelsch 2016: at length through the tool. The loop studies: at length. Silvia 2005, 2010; Justus and Bharucha; Tillmann and Bigand; Russell; Marin and others; Conrad and others; Omigie and Ricci: abstracts and excerpts. Crozier 1974: through another paper.
+Guo and Koelsch 2016; Ishida and Nittono 2024; Chander and Aslin 2023: at length through the tool. Miranda and Ullman 2007: a press account and later papers on it. The loop studies: at length. Silvia 2005, 2010; Justus and Bharucha; Tillmann and Bigand; Russell; Marin and others; Conrad and others; Omigie and Ricci: abstracts and excerpts. Crozier 1974: through another paper.
