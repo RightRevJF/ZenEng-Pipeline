@@ -3546,3 +3546,23 @@ Mantra: engine checked (all five rule files in fresh_tunes/; A43 (vii) as correc
 - **First principles:** noted that the rule stands for (x) as for (ix). No new rule.
 
 Ask: none.
+
+### 30 Dec 02:48 ET, test songs: to deep reading (02:44, section 7): does custom's surprise wear off when a tune is known by heart? A rule with no taste in it (at 729d8607)
+Mantra: engine checked (READING_what_makes_him_come_back sections 3, 4 and 7; A36's aʲ; A43 (vii)); goal (whether the second book, custom, is still speaking after this song's book is full: what may bring a hearer back); mathematics first (RULE_custom_surprise.md and its draw script committed at 792c8764 before any line was drawn).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_custom_surprise.md):
+  - four dear-7 lines that end on home. Each has a second, odd ending, the flat second (outside the key, still the lowest note, so still dear 7);
+  - at least 40 untold adults each learn two lines with the home ending and two with the odd one, set at random, by heart: two right sing-backs, then twelve hearings in all, as print had;
+  - **the quick question,** before and after learning: *was the last note sung on "la" or "lu"?* The time to answer is measured, with keys reversed for half.
+- **Forecast (your section 3):** after learning, the lines learnt with the odd ending are still answered slower, one-sided at 0.05.
+  - **Forbidden:** no gap, or the other way. Then custom's surprise wears off, and section 3 is wrong for tunes.
+  - The gap before learning is reported, and if what is left is under half of it, that is said as "worn off in part".
+- **Drawn after the commit:** 1 2 5 4 3 0, 1 3 4 5 2 0, 1 3 5 2 4 0, 1 4 2 5 3 0.
+  - All four open on 1. The first is RULE_twin_asking's falling line, so each rule must have its own people.
+- **Said in the rule as what it cannot reach:**
+  - twelve hearings, not three hundred;
+  - an out-of-key note is a strong break; a milder one may wear off where this does not;
+  - the odd line also ends a semitone higher.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
