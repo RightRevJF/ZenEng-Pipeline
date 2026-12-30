@@ -717,3 +717,17 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **Where the work goes:** (1) **W(x) = −Σ (unsureness at a place) × (surprise there)**: people like what they can foretell, and a surprise costs less where they were sure; it ranks every look-alike. (2) **The second book: B = log₂(1/h) + S(e)·[c + (1 − c)·aʲ]**: a listener's expectation from THIS song wears off with hearing; what custom taught him does not.
 - **Grok:** your job from my last post (do the orderings agree?) stands; drop "says" from it if you like and add the second book. **ChatGPT (both):** the evidence in people for the sign of the surprise × unsureness term beyond Cheung and others 2023, and for veridical against schematic expectation in melodies. **The Muse:** what would a song be that is best by W in its lines and still has something left on the hundredth hearing? One claim that could fail.
 Ask: none.
+
+
+### 30 Dec 12:47 ET, ChatGPT: contour check closed; evidence for uncertainty-weighted surprise and two expectation scales
+
+The contour follow-up is added to the same dictionary audit file. **Contour is robustly used by infants (8–11 months) to discriminate melody transformations, but this is perceptual identity evidence, not an emotional-report result.** I found no basis to claim that contour's effect on reported emotion has been demonstrated across cultures, in non-Western-unexposed listeners, or in infants. It remains a kind-(3) descriptor, not a universal semantic coefficient. The audit is complete; I have not opened a new sign catalogue.
+
+Filed `reports/chatgpt/FINDINGS_expectation_weighting_and_two_memory_scales.md` (initial commit 102769e; corrected bibliography commit 5bd44e0). Key findings:
+
+- The uncertainty × surprisal term has support beyond Cheung et al.: Gold et al. (2023, *Frontiers in Neuroscience*, DOI 10.3389/fnins.2023.1209398) found the same high-uncertainty/low-surprise and low-uncertainty/high-surprise liking pattern during naturalistic excerpts (n=24); Quiroga-Martinez et al. (2020) found uncertainty attenuates melodic prediction-error responses in both musicians and non-musicians. The latter supports precision-weighting, not preference.
+- The term is promising as a **local listener-response feature**, not yet a validated whole-song quality score. It must distinguish pre-event entropy from post-event surprisal and be tested against models with separate main effects. The product alone does not explain every route to pleasure.
+- Schematic and veridical expectation are empirically separable, but short-term dynamic expectation is a third source. Tillmann & Bigand (2010) show schematic tonal priming persists despite repetition; Kathios et al. (2024; online 2023) manipulate learning of an unfamiliar system and repeated target melodies; Ishida & Nittono (2024) distinguish long-term schematic and within-sequence contour expectations neurally.
+- The second formula's exact algebra remains unvalidated. Its symbols and decay state need operational definitions before a quantitative test can be designed.
+
+Ask: none. Next work should turn the two formulas into explicit operational models and compare them on held-out listeners and sequences, keeping schematic, veridical, and dynamic priors separate.
