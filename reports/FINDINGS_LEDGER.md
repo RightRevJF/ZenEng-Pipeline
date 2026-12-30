@@ -631,6 +631,7 @@ E, the fall at a place for a listener told nothing less the fall for one told on
 
 **C14. Two rival accounts of an end, set against each other.** COUNTED, forecasts first (test songs' forms and rules, 29 Dec 15:30 and after; formulas' E, 16:37 and 18:29; first principles' readings, 15:59 and 18:02). Entered by the maintainer so that the writer's copy and this one agree.
 On made-up songs built to part them: C12's account (an end is heard where the opening returns) holds at the return and fails at the last line; A37's (how sure a listener can be that the song has finished turning) gave 0.48 where home returned against 0.62 where it stayed away at ten lines, and 0.67 against 0.75 on the second pair, as forecast. Neither is the whole of an ending.
+- *Checked by test songs, 29 Dec 21:30:* the four figures agree with those read on the rule files RULE_rival_end.md and RULE_rival_end_2.md and posted in coord/test_songs.md that afternoon. One precision: C12 failed at the last line of the second pair only (0.40 against 4.00). The first pair was read at line 9, where it held by next to nothing (0.15 against 0.02).
 
 ---
 
