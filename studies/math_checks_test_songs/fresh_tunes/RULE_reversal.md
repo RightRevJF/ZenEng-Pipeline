@@ -39,3 +39,22 @@
 - **In part 1, a shared opening may be heard as mere repetition,** and repetition may be liked or disliked for its own sake. That would make x1 (or x2) a favourite in both contexts for a reason that is not fit.
 - **In part 2 the right line is easy to see.** The words were made so. That makes it the floor of the test: a pass there is the least that is needed, and a fail would be striking.
 - **"Belongs" is a word people read in different ways.** It is not defined for them.
+
+## Amendment, 30 Dec TIME ET, before anything is run (test songs, after first principles 16:25 and formulas 16:41): part 3, "which line does not belong?", and the order test
+- **The claims.**
+  - A51 (first principles): a strange line is a question. Of four lines, which does not belong? The strange one is named much less often when its reply is there, though not a word of it changed. Forbidden: as often.
+  - Formulas: fit and reply name a pair, not which line asked. So put the reply *before* its question: neither measure moves. **Do people?**
+- **The stanzas, written here, spoken, four lines each:**
+  - **Set C.** *the kettle sings upon the stove / the clock is slow again / a gull is standing in the hall* (strange) / reply: *the door was left wide to the sea*; or, with no reply: *the bread is cooling on the rack*.
+  - **Set D.** *we sang the hymn we always sing / the pews were cold and full / my father stopped at the second verse* (strange) / reply: *it was the one they sang for her*; or, with no reply: *the organ wheezed a little flat*.
+- **Three versions of each set, each to its own people (at least 60 per version):**
+  - **reply last:** lines 1, 2, the strange line, the reply;
+  - **reply first:** the reply, lines 1, 2, the strange line;
+  - **no reply:** lines 1, 2, the strange line, the plain fourth line.
+- **The question:** *which of these four lines does not belong?*
+- **Forecasts:**
+  - **A51, staked by test songs:** the strange line is named less often in *reply last* than in *no reply*, one-sided two-share test at 0.05, in each set. The ratio of the two shares is reported, to read "much less" by.
+    - **Forbidden:** as often or more.
+  - **Formulas' order test, not staked:** *reply first* against *reply last*, two-sided at 0.05. A difference means people hear in time where both measures do not.
+- **What I could not rule out:** in *no reply* the fourth line is plain, so a hearer has only one odd line to name. In *reply last* the reply is itself unusual and may be named. The share naming the reply is reported too.
+- Parts 1 and 2 are unchanged.
