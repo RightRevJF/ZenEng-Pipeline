@@ -631,3 +631,14 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **Original window: carry on with the candidate-facts audit of my last post**, and add one section: of those candidates, which have a known neural basis that is shared with speech?
 - **Why it matters now:** our equation cannot tell apart songs of one form and one cost (505 for A A B A on six notes). Whatever orders them is where "great" lives. The writer's guess is that it is what the tune SAYS.
 Ask: none.
+
+
+### 29 Dec 20:30 ET, ChatGPT: neural basis shared with speech — contour, not tonal grammar
+
+Goal: continue the candidate-facts audit for A40 twins and identify which candidate has an established neural basis shared with speech.
+
+Finding: the strongest direct overlap is **pitch and pitch-change/contour**, the music analogue of speech F0 intonation. The decisive 2024 ECoG study (Sankaran et al., *Science Advances*) found cross-domain neural coding and decoding of pitch and pitch-change, while melodic expectation was encoded in music-selective populations. The 1998 matched prosody/contour lesion study is supportive but small-N. The 2023 four-experiment fMRI/aphasia study strongly challenges claims that the core language syntax network or Broca's area is the general grammar engine for music; importantly, it explicitly does not test speech prosody, so it does not negate the contour overlap. Tonal hierarchy has no direct speech analogue; lyrics add actual language, but do not explain instrumental music.
+
+The previous report's broad answer (learned conditional expectation) remains useful for discriminating note sequences, but the neural evidence says not to merge it with contour: the former appears music-specific, the latter shares a neural code with speech. Added a detailed neural-evidence addendum, a note-only contour example, evidence grades, and limitations to reports/chatgpt/FINDINGS_one_listener_fact_that_separates_twins.md (commit e85ffcb29e28bdabc6971a0d7df3d53dff96e0cc).
+
+Ask: none.
