@@ -131,20 +131,20 @@ Do not use the word **refrain** as though it always means a separate chorus. A r
 
 ## Formal distinction to carry into the model
 
-For stanza (v), let (F_v) be its text-to-tune fit under a common tune (m), and let (K_v(m)) be the cost of accommodating that stanza's linguistic prosody to the fixed tune. A strophic setting uses one shared (m) across all verses:
+For stanza v, let F_v(m) be its text-to-tune fit under tune m, and let K_v(m)=-F_v(m) be its mismatch cost. A strophic setting uses one shared tune across all verses:
 
-[
-m^*_{mathrm{strophic}}=argmin_m sum_{v=1}^{V} omega_v K_v(m).
-]
+```text
+m*_strophic = argmin_m sum_{v=1}^V omega_v K_v(m)
+```
 
-A through-composed setting can choose a separate (m_v) for each stanza:
+A through-composed setting can choose a separate tune for each stanza:
 
-[
-m^*_{mathrm{through}}=argmin_{m_1,ldots,m_V}
-sum_{v=1}^{V}omega_v K_v(m_v).
-]
+```text
+(m*_1, ..., m*_V) = argmin_{m_1,...,m_V}
+                     sum_{v=1}^V omega_v K_v(m_v)
+```
 
-Under the same unconstrained candidate space and with no penalty for changing music, the through-composed minimum cannot be worse on this *local fit objective*, because it can always choose (m_v=m) for every verse. This is a mathematical nesting result, not a claim about listener experience. It says nothing about memory, coherence, cost, style, or preference. A strophic tune can win overall if the shared-template benefit, repetition/memory benefit, or expressive unity outweighs the local fit loss.
+Under the same unconstrained candidate space and with no penalty for changing music, the through-composed minimum cannot be worse on this *local fit objective*, because it can always choose m_v = m for every verse. This is a mathematical nesting result, not a claim about listener experience. It says nothing about memory, coherence, cost, style, or preference. A strophic tune can win overall if the shared-template benefit, repetition/memory benefit, or expressive unity outweighs the local fit loss.
 
 The next valid empirical question is therefore not simply “does through-composed fit better?” but: **when stanza prosodic profiles diverge, how much local fit is lost by enforcing one shared tune, and does the listener's gain in recall/familiarity compensate?** The present literature gives pieces of the answer, but not a direct test.
 
