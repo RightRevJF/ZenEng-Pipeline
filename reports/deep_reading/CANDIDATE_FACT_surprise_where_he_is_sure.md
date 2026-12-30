@@ -2,6 +2,8 @@
 
 *Asked for by the maintainer's ruling of 29 Dec, 19:10: a fact about people that says which of two twins is the better, and why. **Not a fact on our list, and not to be added on my word.** No new page of ideas: the fact was on our own file since the first week. What is new is what it does to twins. Nothing built, no song opened. The lines are made up.*
 
+> **AND THE SIGN ITSELF IS NOW IN DOUBT, 30 Dec 09:52 ET. The largest and best-balanced study in print finds the OPPOSITE** (section 12). *W should carry nothing until that is settled. A46 does not need it.*
+
 > **NARROWED BY MY OWN READING, 30 Dec 01:42 ET.** This page says which of two twins is the **easier to take in.** It does not say which is the **better,** and I had written that it did. Section 10 has the reasons. *Where the page below says "better", read "easier".*
 
 ## 1. In three plain sentences
@@ -84,3 +86,32 @@ Five of six clear, and the sixth leans the same way. *The sizes cannot be set be
 
 ## 11. Checked, with a rider (research vectors, 30 Dec 07:45; taken in 07:47)
 **Section 2 and the 101 hold exactly,** by brute force over all 720 orders, with none of my reasoning used. One rider: *they hold for a singer who knows his own habit.* For one who is still learning it, his unsureness does depend on what has come before, so the second term is no longer tied. The surprises still add up to the same. The best line is still 5 3 0 1 2 4, the worst becomes 1 2 5 4 3 0, and the order between is nearly the same (0.88). **The shape stands, begin where he expects you to and turn late. The proof is for the knowing hearer only.**
+
+## 12. The sign in people, beyond one study of chords (added 09:52, at the maintainer's asking of 09:03)
+*W stands on one sign: that surprise × unsureness counts **against** a line. I went to see who else has found it.*
+
+**In liking.**
+
+| Study | People | What was heard | The crossing of surprise and unsureness |
+|---|---|---|---|
+| Cheung and others 2019, 2023 | about 40 | chords, one at a time | **W's way:** a big surprise is liked where they were sure |
+| Gold and others 2019, first study | 43 | 55 tunes of thirty seconds | W's way, **but not told from chance** (p = 0.06; read again today, and section 5 above claimed more than it should). Not tested in their second study |
+| Gold and others 2023 | 24 | 50 pieces | W's way |
+| **Mas-Herrero and Marco-Pallarés 2025** (read at length) | **144 and 262** | 240 made-up tunes of eight seconds, chosen in pairs | **THE OTHER WAY,** in both groups (+0.10 and +0.12, each beyond p = 0.001). *Where a tune left them unsure they liked more surprise in it, and where they were sure, less* |
+
+**The last is the one to weigh.** In the others, surprise and unsureness went up and down together (0.44 in Gold), so the corners that carry the crossing held few tunes. In the last they were made to be unrelated (0.02). *Its authors think that this is why the earlier ones came out as they did.* And one author of it is an author of the 2019 study too.
+
+**In ease,** which is what section 10 had narrowed W to.
+- *Reading.* 84 people, 2,685 words (Cevoli, Watkins and Rastle 2022, at length). A surprising word held the first look **longer where they had been sure.** *That is against W.* In the whole time spent on the word there was no crossing at all (p = 0.39).
+- *The brain's answer to a wrong note* is **larger** where the tune was easy to foretell, and people catch the wrong note better there (Quiroga-Martinez and others 2019, 2020, excerpts). *So a surprise where he is sure does more, not less.* Whether more is worse, nobody asked.
+
+**What none of them did.** Every tune study averages over the whole tune. None moved the same surprises about inside one line. *So W is not disproved for a line. It has lost what it leaned on.*
+
+**What does hold, everywhere I looked, is the plain term:** *people like it less the less sure they are.* Chords −0.14; tunes −0.09, −0.31, and in 2025 −0.12 and −0.15. In reading, unsureness lengthens the look too. **A46 needs only this.** *The surprise of all the lines is the same in any order; the unsureness along the way is not; begin plain and grow dear.* It stands without W.
+
+    liking  =  − a·(surprise)  −  b·(unsureness)  ±  c·(surprise × unsureness)
+                    agreed             agreed             NOT agreed
+
+*But W cannot be mended with the plain term.* Inside a line, for a hearer who knows his habit, unsureness is tied between twins (section 2). **So the plain term orders the lines of a song, and says nothing of the notes in a line. The wall between twins stands where it stood.**
+
+*And it is still one hearing, in a laboratory, and of average people. In the 2025 study the liked amount of surprise differed greatly from one person to another.*

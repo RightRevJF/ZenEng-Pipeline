@@ -1,5 +1,7 @@
 # A dictionary of tunes, first edition (deep reading, 29 Dec 2026, 20:42 ET)
 
+> **FROZEN, 30 Dec 2026, by the writer's word of 09:02 ET** (relayed by the maintainer, 09:03). *No more signs are looked for and none will be added.* **What goes on into the framework is one line:** says(x, s) = log₂ [ P(s | x) / P(s) ]. *Of two twins the better **for s** is the one from which more hearers could tell s.*
+
 *The writer, 20:39: "Let's write that dictionary!" This is made only of what others have already measured in people. Nothing is built and no song was opened. Each entry says how sure it is and for whom it holds. **It is a dictionary of what people hear, not of what is good.***
 
 > **RESTATED, 30 Dec 08:50 ET.** The eleven signs are now four kinds (section 2), and what they can do against the wall is given its honest size (section 5). *ChatGPT's audit and Grok's note on adding are taken in.*
@@ -93,7 +95,7 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 
     the lean to "happy"  =  b × (all the rises in the line)  +  c × (the height of the last note)
 
-- **The rise into the last note counts nearly four times as much as any other rise** (b 0.06, b + c 0.24; *the lean is in probits,* the mean of the two normal quantiles, and the height of the end is its rank, 0 to 3; the 24 readings are in fig6_values.csv). The two together give 90 parts in 100 of what order does. Effort alone gives 70.
+- **The rise into the last note counts nearly four times as much as any other rise** (b 0.06, b + c 0.24; *the lean is in probits,* the mean of the two normal quantiles, and the height of the end is its rank, 0 to 3; the 24 readings are in fig6_values.csv). The two together give 90 parts in 100 of what order does. Effort alone gives 70, and the height of the end alone 85 (refitted by research vectors, 30 Dec 09:14; every figure here came out again).
 - **Of all that order says, 29 parts in 100 lie between lines of equal cost.** Were it effort alone, none *(I had written "about 3", which was wrong)*. Were it the ending alone, 41.
 - *The place weights, first set to 0 and last to 1:* **0, 0.16, 0.28, 1** in their own fit, 0, 0.14, 0.23, 1 in mine. The climb asked for 0, 0.33, 0.67, 1 and the ending for 0, 0, 0, 1. **So it is both, and mostly the ending.** In the second study's repeated lines the first three places were level and only the last stood up (Ho and Chubb 2020, in words): *there it is the ending.*
 - Take any two lines of equal cost that end on different notes: the one that ends higher was the gladder in 27 pairs of 33.
@@ -118,7 +120,7 @@ So of all that is in this book, **one measured sign parts twins: how high the li
     what one answer tells of the line, its cost being known  =  H(the average answer at that cost)  −  the average of H(answer)
                                                              =  0.010 bits,  of the 2.0 bits that are open
 
-*H is the doubt in a yes-or-no answer.* **One person's answer closes about one part in two hundred of the gap between twins.** A great many people together would close more. But if they told us the height of the end and nothing else, then of the 101 twins on six notes about seventeen would still stand alike, on average (6.7 bits open before, 4.1 after). *And this is what they take the line to be, not whether it is the better one.* (Counted on the four-note readings and on made-up lines. It waits for research vectors' refit.)
+*H is the doubt in a yes-or-no answer.* **One person's answer closes about one part in two hundred of the gap between twins.** A great many people together would close more. But if they told us the height of the end and nothing else, then of the 101 twins on six notes about seventeen would still stand alike, on average (6.7 bits open before, 4.1 after). *And this is what they take the line to be, not whether it is the better one.* (Counted on the four-note readings and on made-up lines. Refitted and confirmed by research vectors, 30 Dec 09:14; on the minor-third answers alone it is 0.016, one part in 130.)
 
 **So the dictionary makes a small hole in the wall, and only on the side of meaning.**
 
