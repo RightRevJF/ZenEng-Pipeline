@@ -20,7 +20,7 @@
 ## 2. The sum behind it
 Take fit(x, c) with c the lines already heard, and add it up over a song. The world's chance for each line taken alone goes in, and the chance of the whole song comes out:
 
-> ## what the lines would tell apart  =  what the song tells  +  what kinship saves
+> ## what the lines would tell, each by itself  =  what the song tells  +  what kinship saves
 >
 >     Σ S(x_i)   =   S(song)   +   Σ fit(x_i, the lines before)
 
