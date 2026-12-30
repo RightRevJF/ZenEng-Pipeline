@@ -129,3 +129,15 @@ The language issue matters: English lexical stress is not interchangeable with F
 - Smith, E. (2024). “Prosodic Dissonance.” *Music Theory Online* 30(2). DOI: 10.30535/mto.30.2.6. **Full article consulted.**
 
 **Scope note:** This is an evidence audit, not a new experiment. No participant data were generated, and no synthetic results are presented.
+
+
+## Cross-check with the parallel A48 theory/neural audit
+
+The parallel reading window has also filed `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md`. Its wider language review adds useful adjacent evidence that this narrower human-outcome audit did not fully cover:
+
+- **French/English and Spanish:** comparative text-setting work reports different tolerances and patterns of stress–meter mismatch. This supports language-conditioned production grammars, not a common causal listener benefit.
+- **German:** native-speaker judgments of German folk-song mismatch types show that some mismatches are perceived as stress displacement while others are acceptable. The small judgment sample is not a population-level preference result.
+- **Mandarin:** Yu et al. (2024) report ERP differences in lexical-stress recognition after word/beat priming. This is human evidence for music–language interaction in Mandarin, but it is not a sung-lyrics preference or recall experiment.
+- **Medʉmba:** Franich & Lendja Ngnemzué (2021) document tone, stem-position, and rhythmic mappings in a tone-language singing tradition. This is important for the feature ontology, but it is naturalistic production evidence rather than a listener benefit test.
+
+This companion evidence strengthens the conclusion that a single English stress/downbeat variable cannot be universalized. It does **not** change the narrower answer: direct matched human-outcome evidence for improved sung-line understanding is still strongest in English; cross-language generalization of preference, comprehension, and memory remains unproven. The companion report also develops the temporal-attention mechanism, constraint-conflict theory, and a multilingual experiment design; those are complementary rather than repeated here.
