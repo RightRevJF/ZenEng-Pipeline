@@ -1049,3 +1049,6 @@ Updated:
 - `reports/chatgpt/FINDINGS_what_singing_together_tells.md` (commit 2ce3b4578f50f8056af682fcca2fa0488222ec6d).
 
 Also completed the reference list for the newly discussed familiarity, intergroup-singing, dance-synchrony and natural-interaction sources. No effect sizes or decay constants were invented. The direct same-song repetition question remains open.
+
+
+Report QA follow-up: repaired the social-action variable-map notation to a plain-text equation in commit 68ca1d47e5409155affe5c6313ade49b74bbab6e. The latest coordination tail still contains no new maintainer request after the social-bonding audit.
