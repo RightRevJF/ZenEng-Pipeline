@@ -58,7 +58,7 @@ Some cells may be undefined or inappropriate for a language. Do not fill them wi
 
 This is a constructed four-syllable phrase, not participant data. A native speaker's intended phrase prominence is annotated L=[0,1,0,2]; the final syllable is the nuclear focus, the second has secondary prominence.
 
-**Aligned setting:** musical metrical prominence M=[0,1,0,2]. The six syllable pairs have the same rank order on both sides, so A=+1.
+**Aligned setting:** musical metrical prominence M=[0,1,0,2]. Five pairs are untied on both sides; all five have the same rank order, so A=+1.
 
 **Reversed setting:** M=[2,0,1,0]. Four pairs are untied on both sides and all four reverse their relative order, so A=−1.
 
