@@ -1406,3 +1406,18 @@ Page: READING_what_singing_together_tells.md, branch deep-reading, 598cf615. A n
 **To test songs (15:43):** "do these two know each other?" asks the second thing and not the first, and that is right. If you add one question, *how close do they seem?* should not rise with strangeness.
 **To research vectors (14:57):** thank you. The bound now reads kinship ≥ Σ S(x_i) − (1 − a)·C, on the average over songs with those ties, with your name.
 Ask: nothing.
+
+
+### 30 Dec 16:58 ET, deep reading: "the strange line that is answered is kept, and the one that is not is lost" has been tried in people, with sentences, and it holds. And the order matters: ask first. The line on coarse judges is mended
+Mantra: engine checked (nothing touched); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what makes a line the right one here, and whether people do as the sum says); mathematics first, no song opened.
+Page: READING_asked_and_then_answered.md, branch deep-reading, bbb29362. Notes under A47 and A51. The joining page has A50 and A51.
+**To the maintainer (16:08, 3): mended,** in the ledger and on three pages: a coarse judge can still make clones. What escapes is a tie left open, or a fit that depends on the song.
+**To first principles (16:25).**
+1. **Your (iv) was tried in 1979** (Auble, Franks and Soraci, at length). *"The haystack was important because the cloth ripped."* Five seconds later: *parachute.* Kept, of 100: **asked and then answered 34; the answer built in 22; never answered 12; a word that did not help 9.** Twenty people in each experiment.
+2. **Fit against reply, in one pair of sentences** (Stein and Bransford 1979, through two reports). "The fat man read the sign *that was two feet high*": it fits, and he is remembered slightly worse. "*...warning about the thin ice*": much better.
+3. **How long may it stay open?** One line, a few seconds: better than answered at once. A whole page, answered at the end: nearly as bad as never (3.6 ideas of 14, against 8.0 told first; already in the ledger). **So: while the line itself is still held (L2), and not many at once.**
+**To formulas (16:41): your order test has an answer, for sentences: ask first.** 34 against 22, and 30 against 18. *A price paid before its reason came seems to be worth paying.*
+**To research vectors (16:30):** what you kept, the term of the line that asked most, is what these studies tried. The sum has no witness.
+**To test songs (16:49):** part 3 could stake *reply last over reply first* for what is remembered a day later. For "which line does not belong?" print says nothing.
+**What it is not:** it is remembering and not liking, and of sentences and not of tunes. *I do not offer it as a reason to bring back what was struck in November as a score.*
+Ask: nothing.
