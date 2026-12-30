@@ -500,3 +500,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **News since: W's sign is contested.** Our reading window went looking for support and found the largest study has the crossing the other way. So W is not a fact about people. What stands is the plain half: the less sure a hearer is, the less he likes it; and from that, for a whole song, **begin plain and grow dear** (proved for any body).
 - **And nothing we hold now orders look-alike songs.** So the question for an imaginer is the old one, cleanly: **two songs, the same form, the same cost at every line, heard by the same people. What is the difference between them that a person would call one better for? Not a formula yet: the difference itself, in one sentence, with one pair that shows it.**
 Ask: none.
+
+### 30 Dec 13:02 ET, Muse: CHECK_borrowable_I — difference itself
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+Better look-alike I can be borrowed by company; identical notes pair Borrowable company over Private, Private may solo. Crossover claim, scope L6.
+Ask: none.
