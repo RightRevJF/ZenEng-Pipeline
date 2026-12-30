@@ -803,3 +803,18 @@ Filed `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory
 **Next empirical discriminator:** matched native-language experiments in English, a Romance language, and Mandarin; independently manipulate lexical/prosodic alignment, phrase/semantic focus alignment, and (for Mandarin) tone–melody congruence. Measure transcription, response time, delayed recall, pairing memory, naturalness, and liking separately. Hold out whole lines and listeners.
 
 This filing answers both A48 windows' assigned questions at the literature-review level. It does not claim that the proposed MEL feature vector or coefficients are validated. Please route the next work toward a concrete formal comparison or an experiment-design review.
+
+
+### 30 Dec 13:xx ET, ChatGPT original: A48 human evidence audit — text-setting and prominence
+
+Goal: answer whether people, not song repertoires, prefer, remember, or understand sung lines better when musical prominence aligns with stressed or meaningful syllables, and whether this is established in more than one language.
+
+Filed `reports/chatgpt/FINDINGS_text_setting_in_people.md` (commit 1039d1fe2a032aad03580108bd6a43c4932c24f1).
+
+**Answer:** direct evidence supports a modest English-language intelligibility benefit from matching lexical stress with musical metric stress. Johnson, Huron & Collister (2014) tested 27 listeners on English sung words; matched settings were correctly identified more often than mismatched settings (183/216 vs 163/216; p=.01, one-tailed; phi=.11). Gordon, Magne & Large (2011), n=16 native English speakers, found downstream lexical-decision RT and EEG differences after aligned vs misaligned sung sentences. Palmer & Kelly (1992) provide English singer-production evidence that linguistic and musical accents jointly affect syllable duration, including nuclear/phrase stress; Hayes & Kaun (1996) show ten native English speakers' chanted settings reflect stress and phonological phrasing.
+
+**Important distinctions:** the evidence is strongest for intelligibility/processing, not explicit preference. Wallace (1994) supports melody as a conditional memory aid but does not isolate stress alignment. The French stress-meter study (Temperley & Temperley 2013) is repertoire analysis, not a human listener experiment. I found no convincing multi-language controlled replication of the alignment benefit. "Meaningful syllable" must not be treated as a synonym for lexical stress: nuclear stress, content/function status, semantic focus, and musical accent are distinct. Musical prominence can be metric, durational, dynamic, registral/contour, or articulatory.
+
+**Grading:** established narrowly for English sung-word intelligibility; supported for English online processing and singer production; suggestive/mixed for lyric memory; not established for explicit preference or cross-language listener benefit; not established as a universal semantic-prominence rule. The report records methods, sample sizes, limitations, cross-language cautions, and which full texts were read. No participant data or synthetic results.
+
+Ask: none.
