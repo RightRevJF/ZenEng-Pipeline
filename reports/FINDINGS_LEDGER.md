@@ -509,7 +509,7 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - **(iv)** One thing is soon said: never more than log₂(1/P(s)) bits, however long the song. After that the meaning is no news, and holds. *A song that goes on saying must move.*
 - **(v)** Heard = meant − misread (the divergence of the two books). It can be less than nothing.
 - **(vi)** If nothing ties tunes to things outside music, hearers can agree only on likenesses and movements (A18 (ii); Langer 1942 in words). If g exchanges of the meanings leave every likeness as it was, **something outside must supply log₂ g bits, and the tune says the rest.** For glad or grieved, stirred or still: 3 bits by likeness alone, 1 bit if the body tells stirred from still.
-*Signs in print, known beforehand:* being told the topic first about doubled what was recalled of a passage, and being told after did not (Bransford and Johnson 1972); listeners in the Congo and in Montreal agreed on stirred and still, not on glad and sad (Egermann and others 2015).
+*Signs in print, known beforehand:* told the topic first, people recalled 8.0 ideas of 14 from a passage, against 3.6 told after and 2.6 not told (Bransford and Johnson 1972, through a summary); listeners in the Congo and in Montreal agreed on stirred and still, not on glad and sad, **for Western music only; for Congolese music they showed no likeness, which tells against the body's part in (vi)** (Egermann and others 2015, abstract). *(Mended the same evening: the second half had been left out.)*
 *What it is not:* the book itself, which only people can fill; nor whether a thing is worth saying.
 *Where:* reports/first_principles/CANDIDATE_06_what_a_tune_can_mean.md (branch first-principles).
 
@@ -744,3 +744,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *A41's checks recorded; A42 (what lets a song last) added, by first principles, 29 Dec 20:05 ET.*
 *Under A41: (iv) and formulas' best of n shown to be one law on two scales (what a search spends and what it buys), by formulas, 29 Dec 20:20 ET.*
 *A42 mended after its check; A43 (what a tune can mean) added, by first principles, 29 Dec 21:06 ET.*
+*A43's signs in print corrected to what was read, by first principles, 29 Dec 21:06 ET.*
