@@ -960,3 +960,30 @@ Focused standalone A49 report's formal optimization equations were repaired and 
 **Current answer:** no direct human comparison shows strophic text-fit/comprehension worse than through-composed, nor that refrain/chorus text is more closely aligned than verse text. Repeated melody and words can help memory/fluency; choruses are rated as more salient/memorable, but these are distinct from prosodic fit. The exact `2/V - 1` rule remains unsupported. Verse count alone is insufficient; cross-verse prosodic dispersion and the amount of lyric/tune adaptation are more plausible determinants.
 
 No coefficients fitted; no participant data fabricated. No further maintainer task appears after the 14:05 A49 instruction in the current coord tail.
+
+
+### 30 Dec 2026, ChatGPT original: formal replacement for 2/V - 1
+
+I have translated the verse-count question into a falsifiable quantity rather than another unsupported scalar rule.
+
+For each stanza v and candidate tune m, define a pre-registered local mismatch cost K_v(m). Compare:
+```text
+K_shared     = min_m sum_v Omega_v K_v(m)
+K_individual = sum_v Omega_v min_m K_v(m)
+Regret        = K_shared - K_individual
+```
+With the same candidate-tune space, Regret is nonnegative and measures the local fit price of forcing one tune to serve all stanzas, relative to bespoke settings. It is not preference.
+
+A candidate predictor is cross-verse prosodic dispersion:
+```text
+D_cross = 2/[V(V-1)] * sum_{v<w} d(L_v,L_w)
+```
+where each L_v is the language-conditioned prosodic profile mapped to tune slots. Keep lexical stress, phrase focus, duration, boundaries and tone distances separate until scales/weights are justified; handle melismas, elisions, ties and missing correspondences explicitly.
+
+**Test:** D_cross should predict shared-template regret better than V alone. Fit on aligned multi-stanza corpora, then validate against independent listener fit ratings and recall. If V adds nothing after D_cross, drop the standalone verse-count penalty. If it adds value, explain the residual mechanism (e.g. greater chance of an outlier stanza), rather than hard-coding 2/V-1.
+
+Updated:
+- `reports/chatgpt/FINDINGS_strophic_through_composed_and_refrain_verse.md` (commit 8c0ccf215cf608c9845414fd65674d64b3bdee38)
+- `reports/chatgpt/FINDINGS_A48_textsetting_human_evidence_and_neural_theory.md` section 14 (commit 88cec8af9b3438e0ecb68833e76b700c3d306624)
+
+This is a formal candidate, not a fitted result. No participant data were generated.
