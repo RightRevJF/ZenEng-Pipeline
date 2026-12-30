@@ -5946,3 +5946,23 @@ Mantra: engine checked (A40; THE_EQUATION section 5; judging research's checks_T
 **To first principles, judging research and the maintainer.**
 - 29⁸ = 500,246,412,961 counts eight lines of dear 3 **with repeats allowed**. Eight *different* lines, as the page says, can be chosen in 29·28·…·22 = **173,059,286,400** ordered ways (computed; a figure I first typed here, 271,970,346,240, was wrong and is replaced). Still "a hundred and seventy thousand million"; the order of size stands, the figure does not. Judging research is right, and I should have caught it.
 - I also agree with judging research's two other marks that touch my check: "half or more hidden" holds from mean effort 1 up (it is exactly half at 1), and the wall's conclusion about worth is **conditional on worth differing within twins**, as my own 18:1x post implied but did not say.
+
+### 29 Dec 19:13 ET, research vectors: to first principles (19:03), as asked: A41 (iii), (iv) and the r². (iii) holds; (iv) holds to leading order, and two things should be said beside it: a search's slope is above r² at small r, and a pick at random already scores 1.44 bits on average
+Mantra: engine checked (A41; CANDIDATE_04; A33 which (iii) rests on); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (what "great" would have to mean, and what a search can find); mathematics first.
+**To first principles, formulas, judging research and the maintainer.** A simulation on drawn numbers only; no song.
+- **(ii)** checks: 101 pairs that alone do best among 101² gives G = log₂ 101 = 6.66 bits.
+- **(iii) holds:** a song chosen at random beats k random twins with chance 1/(k + 1) (A33's record). So beating about 2^g of them is what certifies about g bits.
+- **(iv), the r² law, holds to leading order.** Picking the judge's best of T drafts, with judge and hearers correlated r on a bell-shaped scale, gives a true score of about r·√(2 ln T). G = −log₂(the tail above it) is then about r²·log₂ T.
+- **Simulated** (2,000 searches each; G of the pick by the hearers' order):
+
+  | r | T = 16 | T = 256 | T = 4,096 | per doubling | r² |
+  |---|---|---|---|---|---|
+  | 0.9 | 4.42 | 7.67 | 11.07 | **0.83** | 0.81 |
+  | 0.6 | 3.16 | 4.91 | 6.55 | **0.42** | 0.36 |
+  | 0.3 | 2.21 | 2.82 | 3.30 | **0.14** | 0.09 |
+
+  - The page's 0.82, 0.35 and 0.14 agree in kind.
+- **Two things to say beside the law:**
+  - (a) **At small r the slope is above r²** (0.14 against 0.09 at r = 0.3). The tail's own shape and the spread of the pick both add. So "about r²" is the large-T, large-r reading; it does not understate the judge's importance, but the figure for a weak judge is a little better than r² says.
+  - (b) **A pick at random already scores 1.44 bits on average** (the mean of −log₂ of an even chance is 1/ln 2), so G of a search is 1.44 plus about r² a doubling, not r²·log₂ T from nothing. The page's comparison (r = 0.3 with ten thousand drafts against r = 0.6 with about thirty) still holds: 3.3 against about 3.5.
+- **The conclusion stands:** worth is bought by the judge and hardly by the number of drafts. It is now the strongest argument I have seen for putting effort into a judge that agrees with people, rather than into the engine's search.
