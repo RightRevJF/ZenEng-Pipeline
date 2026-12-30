@@ -525,3 +525,117 @@ and
 These are model structures to test, not fitted equations. The important prediction is a possible trade-off: bespoke music can improve local fit while repeated music improves retrieval. A good composer chooses form in light of the song's purpose rather than maximizing local fit alone.
 
 **Bottom line:** the human evidence does not support "strophic songs fit their words worse" as a general listener claim. It does show that melodic reuse can be a memory aid, while word repetition can increase processing fluency. There is not yet good direct evidence that refrains receive superior prosodic alignment or that either form wins on preference or comprehension after confounds are controlled.
+
+
+## 11. Strophic versus through-composed settings; refrain versus verse
+
+### The direct answer
+
+I found **no controlled human study directly comparing matched strophic and through-composed settings** and showing that strophic verses are understood, remembered, or preferred less well because one tune must serve several different texts. I also found **no direct listener experiment showing that refrains have a higher prosodic/text-setting fit than verses** when repetition, musical prominence, section length, and lyrical content are controlled.
+
+There is, however, relevant evidence on three adjacent questions:
+1. native listeners prefer better stress–meter alignment in a text/rhythm task;
+2. texts in actual strophic songs are often selected or shaped to share the prosodic pattern needed by the same tune;
+3. repeated melody and repeated lines can improve recall.
+
+These findings do not support the proposed monotonic penalty (2/V-1). They suggest that verse count alone is not the relevant variable; the distribution of prosodic patterns across verses and the amount of text adaptation matter.
+
+### 11.1 Direct human preference for text/rhythm fit: Dutch
+
+Varuṇa deCastro-Arrazola (2018), *Typological Tendencies in Verse and Their Cognitive Grounding*, doctoral dissertation, Leiden University, Chapter 7, “Experimental Testing of Sensitivity to Textsetting Rules,” pp. 139–153. Full dissertation: https://vdca.netlify.app/pdf/decastro-arrazola2018_diss_digital.pdf
+
+- **Participants:** 135 participants recruited through the Meertens Panel; all native Dutch speakers; 74 women, 61 men; mean age 60.43.
+- **Stimuli/task:** six short Dutch subject–verb–object sentences, with the two-syllable verb manipulated across four stress-contour × metrical-prominence conditions. The sentences were spoken (not sung) by a native Dutch speaker, syllables were made isochronous, and the recordings were paired with a drum pattern. Participants made pairwise choices about which sentence fitted the background rhythm better.
+- **Results:** parallel stress/prominence contours were strongly preferred over opposing contours. Thurstone–Mosteller relative preference values were 0.79 for the iambic parallel condition and 0.71 for the trochaic parallel condition, versus 0.17 and 0.00 for the opposing conditions. Bradley–Terry comparisons found the differences robust; the two parallel conditions also differed (z=2.43, p=.015).
+- **What it establishes:** native Dutch listeners have measurable preferences about how linguistic stress fits a rhythmic template. This supports the broader human sensitivity to textsetting beyond English, and it is a direct preference task.
+- **What it does not establish:** the stimuli were short spoken sentences with drums, not sung lyrics; the experiment did not compare strophic with through-composed composition or refrain with verse. It tests local fit, not whole-song quality.
+
+### 11.2 Strophic texts are not necessarily random competing demands
+
+Two corpus findings matter directly to the proposed verse-count law.
+
+**Temperley & Temperley (2013), “Stress-Meter Alignment in French Vocal Music,” *JASA* 134(1), 520–527, DOI 10.1121/1.4807566.** In a corpus of 48 songs with multiple verses, they compared the first and second verses at corresponding note positions. Fifty-four percent of stressable syllables in verse 1 coincided with stressable syllables in verse 2, whereas only 21% of unstressable syllables in verse 1 coincided with stressable syllables in verse 2 (χ²=211, p<.0001). This indicates that the different texts in strophic songs often share the stress pattern needed by the common tune. It does not measure listeners, and it cannot tell whether the lyricist wrote to the tune, selected a compatible tune for pre-existing verses, or revised one text to fit another. But it directly contradicts the assumption that the prosodic demands of successive verses are independent random draws.
+
+**Dell & Halle (2009), “Comparing Musical Textsetting in French and in English Songs,” pp. 63–78, DOI 10.1075/lfab.2.03del.** Their corpus analysis reports that in traditional French strophic songs, stanzas sharing a tune generally have the same number of lines, the same syllable count in corresponding lines, and the same distribution of melismas; violations of this positional parallelism are relatively infrequent. Such violations are much more common in English songs. The authors connect this difference to language-specific stress/beat practices: French enforces a more rigid match at line ends, while English matches stress and beat throughout the line. This is evidence that strophic song traditions can impose and meet cross-verse compatibility constraints; it is not a listener experiment and not a universal pattern.
+
+Together, these studies suggest a crucial selection effect: a strophic song is not normally formed by taking arbitrary unrelated verses and forcing them onto an arbitrary tune. The verse texts, poetic template, and tune can co-adapt. More verses create more opportunities for a mismatch only if their prosodic patterns are sufficiently independent and are not edited or selected for compatibility.
+
+### 11.3 Repeated melody and repeated lines: memory is helped, not harmed
+
+**Wallace (1994), “Memory for Music: Effect of Melody on Recall of Text,” *Journal of Experimental Psychology: Learning, Memory, and Cognition* 20(6), 1471–1485, DOI 10.1037/0278-7393.20.6.1471.** Across experiments, three verses sung to the same learnable melody could be recalled better than spoken text. That advantage did not appear for a single sung verse or when different melodies were used for each verse; in those conditions, spoken text was recalled better. This is evidence that a repeated melody can provide a stable retrieval/chunking scaffold across verses. It is not evidence that the words fit the tune better, and it does not compare a strophic song with a through-composed song while holding all else constant.
+
+**Purnell-Webb & Speelman (2008), “Effects of Music on Memory for Text,” *Perceptual and Motor Skills* 106(3), 927–957, DOI 10.2466/pms.106.3.927-957.** Two experiments with 100 participants each examined a four-verse ballad and compared familiar melody, unfamiliar melody, known/unknown rhythm, and spoken conditions. The abstract reports that rhythm, with or without musical accompaniment, facilitated recall, and familiarity with the rhythm or melody also helped. This supports a role for repeated/familiar temporal structure in memory, not a penalty for strophic form. The full article was access-restricted in this pass; conclusions here are limited to the publisher abstract.
+
+**Hyman & Rubin (1990), “Memorabeatlia: A Naturalistic Study of Long-Term Memory,” *Memory & Cognition* 18(2), 205–214, DOI 10.3758/BF03197096.** In a naturalistic recall study of Beatles songs, 76 undergraduates were cued with titles and first lines, and 704 different undergraduates were cued with one line from each of 25 songs. A line's probability of recall was best predicted by how often it was repeated and how early it first appeared. The study did not code or compare refrain-versus-verse text-setting fit. It does show why a refrain may be remembered more often: recurrence and early placement are powerful predictors. That is a repetition/position effect, not evidence that its syllables are more naturally or closely set to the music.
+
+### 11.4 Is a refrain set more closely than a verse?
+
+The word *refrain* covers at least two different formal cases:
+- a short line repeated at the end of each strophic verse, often with the same words and same tune;
+- a chorus, a separate recurring section with its own music and usually invariant or nearly invariant lyrics.
+
+If the exact same refrain text is repeated with the exact same music, its text-to-note mapping is identical across occurrences by definition. That does not mean it has a higher linguistic–musical fit than the changing verse texts. It means it has no new text-to-music alignment problem on each repetition. In verse–chorus songs, the chorus is also commonly more repetitive and may be more salient, but that does not demonstrate that its stress, phrase focus, duration, or pitch accents are better aligned than those of the verses.
+
+Drew Nobile's analysis of Beatles verse–chorus songs (2023) describes the common later-pop hierarchy in which the chorus carries the main message and is a musical/lyrical focal point, while verses provide supporting detail; he also shows cases where that hierarchy is deliberately absent. This is formal/narrative analysis, not an experiment on prosodic fit. Eron Smith's “Prosodic Dissonance” (2024) shows how a repeated melody can make a changed stress pattern in a later line more salient; mismatch can be expressive rather than simply defective. Neither establishes a refrain-over-verse fit advantage.
+
+**Verdict:** repeated refrains are often more memorable because they are repeated, occur in salient formal positions, and may share words with the title. I found no evidence that they are generally more closely text-set in the prosodic sense once those factors are separated.
+
+### 11.5 Why (2/V-1) is not supported by the evidence
+
+The proposed expression gives:
+- V=1: 1;
+- V=2: 0;
+- V=3: −1/3;
+- V=4: −1/2.
+
+No study located estimates this function, and it is not yet an interpretable empirical law. It does not define what “fit” is, what a negative fit means, whether the quantity is per-verse or joint fit, or how verse-to-verse prosodic similarity enters.
+
+More fundamentally, **V alone cannot determine fit**. If every verse has the same stress, syllable-count, phrase-boundary, and duration pattern, one tune can fit all V verses equally well; adding verses need not reduce fit at all. If one verse has a radically different pattern, it may create a conflict even when V=2. The 48-song corpus result above shows that actual strophic texts often share stressability at corresponding note positions, rather than behaving as independent random texts.
+
+A more defensible formulation begins with the actual prosodic representation of each verse (L_v), and the tune (M):
+
+[
+F_v = F(M,L_v), qquad
+F_{\mathrm{joint}} = \frac{1}{V}\sum_{v=1}^{V}F(M,L_v)
+]
+
+where (F) is a separately validated text-setting measure (e.g. the A48 language-conditioned feature model), not an assumed universal scalar. Also report the worst-fitting verse, because a good mean can hide one badly compromised stanza. The distribution of ({L_v})—their shared stress contours, syllable counts, phrase boundaries, natural durations, and focus patterns—is the relevant predictor. Verse count may affect the chance of encountering an outlier, but the effect depends on the distribution and on editorial adaptation. It is not a deterministic (2/V-1) law.
+
+For through-composed settings, each verse or line can have a distinct (M_v), allowing more local adaptation but also using more compositional degrees of freedom. A fair comparison must control or account for melody length, melodic novelty, phrase count, accompaniment, singer, and listener familiarity. Through-composed settings may better fit a particular text because they can be tailored to it; strophic settings may gain repetition, coherence, and memory support. Those are competing benefits, not a simple one-dimensional ranking.
+
+### 11.6 What experiment would answer the form question?
+
+Use the same set of texts in three composition conditions:
+1. one tune repeated across all verses (strophic);
+2. one tune with a fixed refrain but distinct verse melodies;
+3. a through-composed setting with a distinct melody for each verse.
+
+For each condition, commission multiple versions under the same melody-length, range, harmonic, singer, tempo, and production constraints. Include two text sets: (a) naturally co-metered verses deliberately written to a shared template, and (b) verses with independently varied prosodic patterns. Do not compare existing songs alone; form, genre, lyric quality, composer skill, and production are hopelessly confounded in a purely observational comparison.
+
+Measure separately:
+- native-speaker word transcription and phrase comprehension;
+- immediate and delayed lyric recall;
+- text–melody pairing memory;
+- perceived naturalness / fit;
+- liking and whole-song preference;
+- singer effort and performance deviations.
+
+For refrain effects, independently manipulate whether the refrain's words repeat, whether its melody repeats, and whether its musical setting has higher prominence/contrast. This separates recurrence from prosodic alignment. Analyze verse and refrain positions with repetition count, serial position, title-word overlap, and melodic prominence as separate predictors.
+
+Predictions:
+- If strophic form itself impairs fit, it should do so even for co-metered verses and after controlling for repeated exposure and melody constraints.
+- If mismatch arises from incompatible verse prosody, the penalty should grow with measured cross-verse dispersion, not raw V.
+- If refrain recall advantage is repetition-driven, it should shrink when repetition count and title overlap are controlled.
+- If refrains are genuinely better aligned, their alignment scores should predict naturalness/comprehension beyond repetition, section salience, and title placement.
+
+### 11.7 Verdict
+
+The evidence does **not** support a general claim that strophic settings fit words worse than through-composed settings, nor that refrains are intrinsically set more closely than verses. It supports a more conditional account:
+
+- Strophic writing imposes a shared-template constraint across verses.
+- Songwriters and traditions can select/adapt verses to satisfy that constraint; corpus evidence shows substantial prosodic parallelism across stanzas.
+- Repeated melody can aid lyric recall; repeated lines and early placement predict long-term recall.
+- Refrains/choruses may therefore be more memorable without being more prosodically well-set.
+- A form penalty should depend on measured dispersion among verse prosodies and the available compositional degrees of freedom, not verse count alone.
+
+The expression (2/V-1) should be retained only as an explicitly labelled hypothesis or toy assumption until its variables and derivation are supplied and it is tested against human judgments. The present evidence gives reason to reject it as an established law.
