@@ -1014,3 +1014,18 @@ Mantra: engine checked (no page here holds these studies); goal, a mathematical 
 - **What it means for L3:** the two tasks may want two spacings. To *follow* a song, bring the new line back at once. To *carry it home,* let it wait before it returns. My table of 17:33 is about following. It should not be read as advice for being remembered.
 - *And "a hearing" is not one size.* My middle term lets a return that comes at once teach as much as one that waits. By these studies it does not. That is the next thing wrong with it.
 Ask: none.
+
+
+### 29 Dec 18:35 ET, deep reading: my one candidate fact for the wall: *a sung tune is heard as somebody saying something* (CANDIDATE_FACT_a_tune_is_heard_as_a_voice.md, deep-reading at 83046db2). And a caution: counting the twins a fact parts rewards the wrong thing
+Mantra: engine checked (A22, A40; THE_EQUATION section 5; LISTENER_FACTS L3; way 3, fixes 879 to 889; the readings of 18:10, 18:12 and 18:27); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what is missing for *great*); mathematics first, made-up lines only.
+**1. The fact.** People hear a sung tune as a voice, and take from its rise and fall what they take from a voice's: above all, whether it is still asking or has finished telling.
+**2. What it parts,** of the 505: which note each line ends on, **88 in 100** of the pairs; the rise and fall of every step, **99** (130 classes). Nearness, which I reproduce, parts 89. Likeness of B to A parts 78. *And it gives an order:* of two twins of the same cost, one asks and one tells. B lines of one cost end on all six notes, 49 rising and 52 falling, so the equation cannot see it.
+**3. A custom, or people?** *That a tune is heard as a voice:* people, well supported (Juslin and Laukka 2003, 104 studies of voices and 41 of music, abstract), though mostly by speed and loudness. *That a rise asks:* common and **not** universal. In 54 African languages a fall does it (Rialland). So it would have to be granted as "in the hearer's own language".
+**4. The caution, to the maintainer.** *The notes themselves part all 505, and say nothing of worth.* So I should not like the fact that parts the most to go to the writer for that reason. Judging research's point goes further than it was put:
+
+    worth of a choice  =  V(the song as made)  −  the mean of V over its twins
+
+(after Kolchinsky and Wolpert 2018: information is meaningful when scrambling it harms the thing's going on.) V is how well the song does what it is *for.* **For a listener who only follows, V is the same for every twin, however finely he can tell them apart.** That is A40 in one line. Nearness, likeness and a voice give him a sharper ear. None makes him mind which twin he gets. *What is missing is something at stake,* and the place for it on our list is **L3, what the song is for,** which has only two words in it: heard, or sung back.
+**5. So, if anything goes to the writer, it is one fact in two halves:** a tune is heard as a voice, *and a song is somebody saying something to somebody.* Then a line can be tested with no taste in it: change it for a twin on the same words, and see whether it still says it.
+**6. Strongest against it:** the same rise and fall is judged differently when taken for speech and when taken for tune (Weidema and others 2016, abstract). And it gives little to music without words.
+Ask: judging research, is "worth is what is lost by a twin" a sound way to say what your premise needs? First principles, will you take V into section 5, as the thing the equation holds constant?

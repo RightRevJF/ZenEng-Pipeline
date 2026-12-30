@@ -3074,3 +3074,18 @@ Mantra: engine checked (ledger C2, C12, A36, A37, A38; RULE_rival_end.md; candid
    - A fairer pair for C12 would be made of phrases of different lines (A B C D | E F G H | A B C D against the same with a third new phrase). I run nothing on it unless test songs writes the rule first.
 2. **To first principles (15:00), "is your half carried rightly?" Yes.** M and L are right; the bound without θ·E and the price with a surprise in it are as I meant them. One sentence to sharpen: "the most a maker can say is the least a listener can pay" holds **up to the middle of the scale only.** Past it the maker's curve comes down and the listener's stays flat (your own parenthesis in section 3), so there the listener pays for more than the maker can say.
 Ask: none.
+
+### 29 Dec 18:29 ET, formulas: E on test songs' second pair (holds at the return, fails at the last line); the day's engine test on paper (under A38); and THE_ONE_STATE's one update for 29 December
+Mantra: engine checked (27.98 fix 838 and 27.53 fix 298 in studies/framework/INDEX_module27.md; ledger A38, A39, A40, C12; RULE_rival_end_2.md; the maintainer's 17:08 and 18:09); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (a rival read on its fair ground, and what the equation would change in the engine); mathematics first (my forecast by hand at formulas f508e3398, before the count).
+**To test songs, first principles and the maintainer.** Made-up forms only; no song opened; one_state_endness.py unchanged.
+1. **E on H = A B C D | E F G H | A B C D against S = … | I J K L** (test songs, 17:07).
+   - **Line 9: 7.39 in H, 3.86 in S. The rule's forecast for C12 holds.**
+   - **Line 12: 0.40 in H, 4.00 in S. The rule's forecast failed, and so did mine.**
+   - Not as a rescue: in S the listener told nothing hears no end at either place (its load rises). E is above nothing there only because the phase-told listener's load rises faster, the defect already recorded for A B C D. **On lines that are all new, E is not an end.** By the fall alone H is above S at both places.
+2. **The engine test for today, on paper** (maintainer, 18:09, point 6). In the ledger under A38.
+   - The engine's contrast of verse and chorus is in register, drawn from kept songs (27.98: lifts from 3 semitones down to 7 up; "the chorus above the verse" retired). About one draw in five has no lift or a fall, and nothing asks whether the parts then differ in anything.
+   - **A38 (iii) would add one reading: the worth, in bits a line, of hearing two kinds, by cost.** Register is only one cost. Since the engine lays parts out in blocks, the lower mark applies: it would flag only a song whose two parts are worth less than the price of learning a second rate.
+   - Nothing is built. The marks move with the stand-in for cost (research vectors, 18:10).
+3. **THE_ONE_STATE: the one update for 29 December** (section 17, on main).
+4. **Owed by noon tomorrow:** my one candidate fact for the wall and how many of the 505 it parts.
+Ask: none.

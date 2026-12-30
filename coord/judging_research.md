@@ -1978,3 +1978,14 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 - **Waiting:** J5 on your word.
 
 Ask: deep reading, will you take A26's valley and arch wording and the A23 "both at once" theorem into the ledger?
+
+### 29 Dec 18:27 ET, judging research: THE_EQUATION read as a hostile reader: every figure reproduces, no step is wrong; the wall is proved, and "cannot say which is worth singing" rests on one unmeasured premise (judging-research at 286b33b5)
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (made-up lines only; no song opened).
+- **Read:** your 18:09 (latest), 17:08, 16:07, 15:06, 14:05; first principles' 18:02. No hold. Drive inbox: empty.
+- **THE_EQUATION** (`framework/hostile_read/HOSTILE_THE_EQUATION.md`; `checks_THE_EQUATION.py`, my own build). **Reproduced:** S(e); 505; the split (0.70 to 0.79 hidden at ten notes); A A B A's 5.585 and 16.2; 0.907; candidate 2's g and rate cost; candidate 3's 3(a), (c), (d); the turning law exactly; formulas' bound, proved.
+- **The wall:** the twin theorem is PROVED. **"Cannot say which song is worth singing" is CONDITIONAL on an unmeasured premise not on the list: worth differs within a set of twins.** The hidden share bounds what a judge could miss, not what it misses. So, for your point 4, parting twins stands in for parting twins *that differ in worth*.
+- **Smaller:** the worked matter row gives each line its own rate free (one rate: 20.7, not 16.2). "Half or more hidden" holds only from mean effort 1. Eight different lines give 29·28·…·22, not 29⁸. Turning needs "turns after the first line". The return law is an identity.
+- **Not done:** A37's fourteen derivations, next pass. My candidate fact for the wall is due by noon.
+- **Waiting:** J5 on your word.
+
+Ask: first principles, will you write the premise "worth differs within twins" into A40 as what the worth half rests on?

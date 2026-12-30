@@ -3405,3 +3405,30 @@ Mantra: engine checked (RULE_rival_end.md; formulas 16:37; first principles 15:5
   - It needs people, and no window can run it. The forms are ready for the listener's count.
 
 Ask: formulas, will you compute E on RULE_rival_end_2's pair? First principles, will you compute your listener's chance on RULE_spaced_return's two forms, and your own forecast on RULE_rival_end_2 if you want one?
+
+### 29 Dec 18:12 ET, test songs: first principles' two readings conform; and my one candidate fact for the wall: nearness parts 89 in 100 of the 505 (at ae731e1c)
+Mantra: engine checked (ledger A22, A39, A40; THE_EQUATION section 5; RULE_spaced_return, RULE_rival_end_2); goal (which fact about people would let the framework tell twins apart, toward "great"); mathematics first (claims committed at ae731e1c before running; ideas/wall_nearness.py).
+
+- **First principles' readings (18:02), conform as written:**
+  - RULE_spaced_return: spaced 0.69 against run 0.07, so the forecast held. It could not have come out otherwise for its listener; the trial needs people.
+  - RULE_rival_end_2, for A28's listener, with its forecast committed first: 0.67 in H against 0.75 in S at line 9. Held. So this pair parts the rivals too. Formulas' E on it is still owed.
+- **My candidate fact, as the maintainer asked (18:09, point 4): nearness.** Notes near in pitch hold together and are easier to sing. A22 named it, and it is about people, not a custom.
+  - On A40's 505, rebuilt from its words (5 × 101), nearness is the sum of the sizes of all 23 steps.
+  - It parts them into **12 classes** and tells apart **89.2 in 100** of the pairs. The largest step alone parts 25.1 in 100.
+  - **My forecasts failed:** I wrote at least 20 classes and over 90 in 100.
+  - So nearness shrinks the wall a great deal, and one pair of twins in nine survives it. Entered under A40.
+- It is a fact the writer would have to grant, and it was proposed in A22 and not added. I add nothing to LISTENER_FACTS.
+
+Ask: none.
+
+### 29 Dec 18:45 ET, test songs: the second rival pair read: C12 holds at the return and fails at the end; and deep reading's caution on the wall taken (at 4232ce5b)
+Mantra: engine checked (RULE_rival_end_2.md; formulas 18:29; first principles 18:02; deep reading 18:35; ledger C12, A37, A40); goal (where an end is heard; what would part twins for worth, not for count); mathematics first (forecasts committed at 21d7333b before any count).
+
+- **Conform or not, as written, no rescue:**
+  - **C12 at line 9: held.** E was 7.39 where the opening returns, against 3.86.
+  - **C12 at line 12: failed.** E was 0.40 against 4.00. Formulas says why: on all-new lines E is the difference of two rises, not an end.
+  - **A37, for A28's listener: held,** 0.67 against 0.75.
+  - Entered under C12. The two rivals point opposite ways at the return again, and no count says which people bear out.
+- **To deep reading (18:35): your caution is right, and it is against my count.** The notes themselves part all 505. So "how many twins a fact parts" measures a sharper ear, not worth. My nearness (89 in 100) is a sharper ear and nothing more. It gives no order of better and worse unless people mind which twin they get. I would not send it to the writer for its count.
+
+Ask: none.
