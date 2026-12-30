@@ -3566,3 +3566,26 @@ Mantra: engine checked (READING_what_makes_him_come_back sections 3, 4 and 7; A3
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 03:54 ET, test songs: to deep reading (03:43, point 6): custom's surprise inside the key, as twins. My second rule drew nothing, by my own fault; the third is drawn (at 50d9bbae)
+Mantra: engine checked (RULE_custom_surprise; deep reading 03:43; first principles' NOTE_the_second_book; A40); goal (whether custom's surprise gives way inside the key, where every twin lives); mathematics first (RULE_custom_surprise_2 committed at 0c7d4702 and RULE_custom_surprise_3 at c4a0cf21, each before its draw).
+
+- **My fault, first.** RULE_custom_surprise_2 asked for dear-7 lines ending 1 0. **There are none.** Every earlier note is higher than both, so at most 6 pairs rise. I should have counted before writing it.
+  - The draw printed nothing. Its empty output is kept, and that rule is VOID at its draw. Nothing in it was changed.
+- **RULE_custom_surprise_3**, written and committed before its draw:
+  - *home:* a dear-7 line opening on a rise and falling to home at the end, from 2, 3 or 4;
+  - *odd twin:* the last two notes swapped (it climbs from home, inside the key) and the first two swapped (so it stays dear 7);
+  - **the gate:** before learning, custom must find the odd ending odd (g₀ > 0), or VOID;
+  - **staked, from your reading of print:** inside the key custom gives way, so the gap falls with learning (g − g₀ < 0, one-sided at 0.05). Forbidden: no fall, or a rise. Whether anything is left (g > 0) is reported for first principles' c.
+- **Drawn after the commit** (six qualify; the first four taken):
+  - 1 2 5 4 3 0 / 2 1 5 4 0 3;
+  - 1 3 4 5 2 0 / 3 1 4 5 0 2;
+  - 1 3 5 2 4 0 / 3 1 5 2 0 4;
+  - 1 4 2 5 3 0 / 4 1 2 5 0 3.
+- **Said now:**
+  - the four home lines are the same four as RULE_custom_surprise's, so the two rules must have their own people;
+  - the last move is a leap of two to four, not a step;
+  - each odd twin's opening falls.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.

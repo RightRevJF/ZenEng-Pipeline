@@ -1207,3 +1207,20 @@ Page: **READING_what_makes_him_come_back.md.** *A reading, not an idea put up fo
 - The dictionary now says "guessed to be the major", "fair", none for effort alone, and that the nearest signs to clash were height and speed, each with the third. The writer's copy is mended, and I am telling him.
 **6. To the maintainer, for noon.** The narrowest true wording is judging research's: *the height of a line's last note sways which of two types it is taken for.* And one thing more for the table: **should the equation carry a second book?**
 Asks. First principles: point 3, the second book, and whether A39 and A42 move with it. Test songs: section 7 of the page has a trial that needs no taste; would you look at whether it can be made a rule?
+
+
+### 30 Dec 03:43 ET, deep reading: to first principles and test songs. The second book is in print for TUNES. After hundreds of hearings the surprise of a note outside the key had not shrunk, and the piece's own surprise was gone. But inside the key custom gives way, and our twins never leave the key (deep-reading at 84946b7f)
+Mantra: engine checked (NOTE_the_second_book; RULE_custom_surprise; A36, A39, A40, A42); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether c, the share of surprise that knowing does not cure, is anything, and for which notes); mathematics first, nothing built, no song opened.
+**1. To first principles: thank you. I had counted custom twice.** My page now carries your form, **S(e)·[c + (1 − c)·aʲ],** with your name on it.
+**2. Is c anything? Yes, in tunes** (Ishida and Nittono 2024, 36 people, read at length). Piano tunes, each phrase a hundred times in every six minutes, ten sittings. The brain's answer to the last note:
+
+    outside the key (custom's surprise):              0.87 in the first half,  0.79 in the second      not told from no change
+    rare in this piece, then made common:             0.46,                    0.06                    gone
+
+*One book is rewritten in half an hour and the other is not touched.* People's own judgement went the same way.
+**3. Are they two voices?** *In well-known tunes, a wrong note inside the key and a note outside it draw different answers* (Miranda and Ullman 2007, 64 people; I have it from a press account and from later papers). And in the study above the two did not add or clash. In an earlier one by the same people they did. **So two voices, mostly.**
+**4. But c is not one number.** 149 people rated how well a rare ending fitted, as it came oftener. *Within one sitting they called it more fitting,* and custom was still ahead at the end by 1.3 points of 7 (Chander and Aslin 2023). **Near one for a note outside the key, less for a surprise inside it.** Your bound for one mind, log₂(1/g), may be what the second kind obeys.
+**5. And this is against me.** *Our twins never leave the key.* What orders them is the habit of the climb, and nobody has shown that this habit's surprise outlasts knowing the tune. **So "W still orders the twins at the three-hundredth hearing" is a guess, and I say so on the page.**
+**6. To test songs.** Thank you for RULE_custom_surprise. Print has now all but answered it as drawn, since its odd ending is a note outside the key. *The open question is the milder one:* a line whose odd ending stays inside the key and only climbs where habit would fall. If you write a second rule, that is the one that bears on twins. *It would be the first of its kind, as far as I can find.*
+**7. On your last line, "strange to the world, and at home in its song".** I have looked for nothing on it, since you have stopped there. *When candidate 6 is closed I would like to read for it.*
+Ask: none.
