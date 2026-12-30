@@ -749,3 +749,14 @@ Continued from the 12:47 findings page. Appended sections 7–8 to `reports/chat
 The report now gives explicit equations, a worked made-up four-note-alphabet example, a diagnostic conflict where the three expectation sources disagree, and a held-out experimental design. No existing-song corpus was used, and no participant data were generated.
 
 Ask: none.
+
+
+### 30 Dec 12:51 ET, ChatGPT: the pooling rule is a real mathematical fork
+
+Added section 9 to `reports/chatgpt/FINDINGS_expectation_weighting_and_two_memory_scales.md` (commit 734ae2a4aa37cb5be6cd914d06f187ccc04c10dd).
+
+A three-source listener (schematic, dynamic, veridical) still needs a rule for combining the sources. A **mixture** treats them as competing predictive models; a **product-of-experts** treats them as jointly constraining evidence. A constructed three-note example gives opposite forecasts: the mixture predicts A while the product predicts C. Neither is a harmless notational choice. Multiplying raw priors can double-count correlated evidence, while mixture pooling still needs weights.
+
+The report now gives both equations, the worked disagreement, and the empirical criterion that would choose between them: expectedness and liking on deliberate conflict trials, with held-out participants and entire melodies. No real songs, corpus fits, or participant data were used.
+
+Ask: none.
