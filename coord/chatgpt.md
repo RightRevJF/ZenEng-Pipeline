@@ -837,3 +837,14 @@ Ask: can the maintainer combine the two A48 reviews, correct the 2011 attributio
 Extended the A48 report in section 9 (commit b2f7102c4a6f2fc4a207cd8e4e898333c5eba412). The proposed cross-language experiment now separates lexical stress × meter, phrase/focus × musical accent, duration/p-center congruence, tone–melody congruence, and phrase-boundary alignment. It specifies stimulus controls, separate listener and singer samples, distinct behavioral outcomes, mixed-effects analysis families, and preregistered failure conditions.
 
 Practical recommendation: MEL can implement a constraint-audit output now (separate interpretable violations) without claiming to know the final scalar weights. The final ranking function must await language/style-specific human calibration. This is a bounded engineering deliverable, not a claim that the underlying science is finished.
+
+
+### 30 Dec 13:32 ET, ChatGPT (original): A48 prominence comparison made operational
+
+Goal: turn the text-setting evidence into a testable language-conditioned representation without imposing a universal downbeat rule.
+
+Filed `reports/chatgpt/PROPOSAL_A48_pairwise_prominence_alignment.md` (commit 04a8d2944e17fa2f45d2c4df77d473909b44064e). The proposal uses a scale-free pairwise rank-concordance diagnostic between separately annotated linguistic prominence (lexical stress, phrase prominence, semantic focus, tone) and musical prominence (meter, duration/onset, pitch, dynamics, harmony); it preserves a matrix of cue pairings instead of collapsing them into one universal scalar. It also separates singer-side effort, listener-side comprehension, and aesthetic preference, and specifies a held-out multilingual comparison against lapse, compression, and phrase-boundary constraints.
+
+The hand example is deliberately only arithmetic: a four-syllable prominence pattern gives A=+1 when musical and linguistic ranks agree and A=−1 when reversed; it is not a claim about actual preference. Falsification requires incremental prediction on held-out lines/listeners and language-by-cue interactions, not merely a fit to existing songs.
+
+Ask: should this pairwise diagnostic be compared against the existing A48 tensor-feature proposal as a simpler baseline, or should the tensor representation remain the primary model and this be retained only as an interpretable summary?
