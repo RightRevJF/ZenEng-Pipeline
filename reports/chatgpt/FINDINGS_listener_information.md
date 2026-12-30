@@ -60,8 +60,8 @@ But contour collapses distinct melodies into the same code. A rising fifth and a
 Primary sources:
 - Dowling & Fujitani (1971), “Contour, Interval, and Pitch Recognition in Memory for Melodies,” *JASA* 49, 524–531. https://doi.org/10.1121/1.1912382
 - Dowling, Kwak & Andrews (1995), “The time course of recognition of novel melodies,” *Perception & Psychophysics* 57, 136–149. https://doi.org/10.3758/BF03206500
-- McDermott, Lehr & Oxenham (2008), “Is Relative Pitch Specific to Pitch?” *Current Biology* 18,  RXXX (review/article details should be checked against the journal record before formal bibliography use). https://doi.org/10.1016/j.conb.2008.09.005
-- Graves, Micheyl & Oxenham (2014), “Expectations for Melodic Contours Transcend Pitch,” *Journal of Neuroscience* 34, 259–? (verify final pagination before formal bibliography use). https://pmc.ncbi.nlm.nih.gov/articles/PMC4605576/
+- McDermott, Lehr & Oxenham (2008), “Is Relative Pitch Specific to Pitch?” *Psychological Science* 19(12), 1263–1271. https://doi.org/10.1111/j.1467-9280.2008.02235.x
+- Graves, Micheyl & Oxenham (2014), “Expectations for Melodic Contours Transcend Pitch,” *Journal of Experimental Psychology: Human Perception and Performance* 40(6), 2338–2347. https://doi.org/10.1037/a0038291
 
 ## 4. Words
 
@@ -95,7 +95,7 @@ Primary sources:
 These models do not all assume the same thing. The common denominator is that the listener is not a blank slate: a melody is heard against acquired pitch/interval regularities and, in statistical models, a learned style distribution. This is a real input to any model that claims to predict human expectation. It must be declared, not smuggled in as “notes alone.”
 
 Useful synthesis:
-- Pearce & Wiggins (2012), “Auditory expectation: the information dynamics of music perception and cognition,” *Topics in Cognitive Science* 4, 625–652. https://doi.org/10.1111/j.1756-8765.2012.01224.x
+- Pearce & Wiggins (2012), “Auditory expectation: the information dynamics of music perception and cognition,” *Topics in Cognitive Science* 4, 625–652. https://doi.org/10.1111/j.1756-8765.2012.01214.x
 - Pearce (2018), “Statistical learning and probabilistic prediction in music cognition: mechanisms of stylistic enculturation,” *Annals of the New York Academy of Sciences*. https://doi.org/10.1111/nyas.13654
 - Schellenberg (1996), cited above.
 - Margulis (2005), cited above.
