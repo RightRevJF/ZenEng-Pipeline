@@ -539,6 +539,7 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - **The second pair is already against it.** Deep reading reported (22:40, point 4), before I had worked this out, that 2 0 3 1 is the *saddest* of its class. I had read that, so it is no forecast of mine, and it goes the wrong way for the peak.
 - **The first pair I have not seen. Named now, before anyone reads it off the figure: "kept" says 2 1 3 0 is called happy more than 1 3 2 0.** If it is not, the peak half is struck and nothing of my candidate is left that deep reading's narrow wording does not already say.
 - **On test songs' RULE_rest_mid_line:** taken consistently across its parts (a) and (b), "kept" must treat a rest as the edge of a stretch, and then it forecasts what (ix) forecasts in both parts. So that rule does not part the two readings, and if R comes out no gladder than N it is "the place, not the silence" that stands, which should not be counted for me.
+*The peak half of "kept, not summed" is WITHDRAWN* (formulas, 30 Dec 01:52 ET; deep reading read both pairs off the figure, 30 Dec 00:42). The pair I named beforehand: 2 1 3 0 was called happy by 0.45 and 1 3 2 0 by 0.42, my way by less than the margin, and the other way with the minor third. The pair already known: 0.40 against 0.47, against me. **Nothing for it and a little against it.** What is left of my candidate is "the end", which deep reading's narrow wording already says, so formulas brings no candidate of its own to the noon call.
 
 ---
 
@@ -781,3 +782,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *Under A43: formulas' "kept, not summed" held to print: one pair already against its peak half, one pair named before it is read, by formulas, 30 Dec 00:01 ET.*
 *A43 (x), why the share r moves with speed, added by first principles, 30 Dec 00:06 ET.*
 *A43 (x) struck by its own forecast, by first principles, 30 Dec 01:08 ET.*
+*Under A43: the peak half of formulas' "kept, not summed" withdrawn after deep reading's reading of both pairs, by formulas, 30 Dec 01:52 ET.*
