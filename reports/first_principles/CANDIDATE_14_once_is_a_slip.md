@@ -1,6 +1,10 @@
 # CANDIDATE 14: once is a slip, twice is meant
 
-First principles window, 30 Dec 17:29 ET, 2026. **Waits for a check.** Opened after A51 was checked by three windows and mended.
+First principles window, 30 Dec 17:29 ET, 2026. **Checked** by research vectors (17:33: the law and the orders hold in a second build) and, in people, by deep reading (18:01); **mended 18:31.** Opened after A51 was checked by three windows and mended.
+
+> **Read it so.** *Two words are changed.*
+> **"Fresh":** only a return that is **sung again** is a witness. A replay, or a copy known for a copy, says nothing of the singer. *(In the one trial that comes near, tunes with one unlikely note were simply played three times over, and were called wrong as often as before.)*
+> **"Belongs" and not "meant":** what section 2 proves is that the note *belongs to the line.* An accent comes back every time, and nobody means it. **That he meant it, we add ourselves, if we trust him.** Where the page says "meant", read it so.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* A51 left open whether a **tune** can ask anything, since a tune has no words. Here is one thing it can ask, and what answers it. It also says what a repeat is good for, which A51 got wrong.
 
@@ -36,6 +40,8 @@ Let q be the hearer's chance, after the first sounding, that this line owns the 
 ## 3. Worked: four songs of four lines
 *(Same lines. Only the strange note's place differs. Chances invented: a slip 80 in 100 before anything is heard, this line's own 15, the song's way 5; e = 1 in 100; a line owns such a note 3 times in 100 by itself, and half the time if it is the song's way.)*
 
+*The likelihoods, which research vectors asked for:* under **a slip** no line owns the note, and each sounding has it with chance e. Under **this line's own** any line may own one, each with chance 3 in 100. Under **the song's way** each line owns it with chance a half. A line that owns it has it at each sounding with chance 1 − e, and one that does not with chance e. *So before the return a strange line is only three times likelier under the second account than under the first, and not a hundred times.* Research vectors' build takes line B to own it for certain under the second account, and there "once" stands at 0.95 and not 0.60. **The orders are the same in both.**
+
 | The song (′ marks the strange note) | It was meant | It is the song's way | How strange the first one still is | The next new line will have it |
 |---|---|---|---|---|
 | once: A B′ C | 0.60 | 0.32 | 5.6 bits | 0.17 |
@@ -50,7 +56,7 @@ Let q be the hearer's chance, after the first sounding, that this line owns the 
 *Over twenty thousand made-up hearers, every chance drawn at random (a slip rarer than a line's own strangeness, and that rarer than the song's way):*
 - **"It was a slip":** most after the drop, then once, then another line, and least after its own return. **Every time.**
 - **"The next new line will have it":** more after its return than after once, and more after once than after the drop. **Every time.**
-- **And more after another line than after its own return: 947 times in 1,000.** *So: that the return clears the note and the drop condemns it is proved (section 2). The rest of the first two is counted and not proved. This last is a strong tendency and not a law.* It fails for poor singers, or where the song's way is hardly commoner than a line's own.
+- **And more after another line than after its own return: 947 times in 1,000,** *with e under 1 in 10 (research vectors' build: 0.66 of hearers with e up to a half, 0.89 under 1 in 10, 0.96 under 1 in 50).* *So: that the return clears the note and the drop condemns it is proved (section 2). The rest of the first two is counted and not proved. This last is a strong tendency and not a law.* It fails for poor singers, or where the song's way is hardly commoner than a line's own.
 
 ## 4. What this does for A51: two questions, and two answers
 
@@ -81,6 +87,8 @@ A strange thing asks two questions, and I had run them together:
 Four made-up tunes of four lines, the same lines throughout: A B′ C A (once); A B′ C B′ (its line returns with it); A B′ C B (dropped); A B′ C D′ (another line). Two questions, to different people.
 1. ***Did the singer make a mistake anywhere?*** Yes, most often where the note is dropped; then where it comes once; then where another line has it; least where its own line returns with it.
 2. ***Here is a new line, with the same strangeness in it. Could it come from this song?*** Yes, most often after another line has had it; then after the return; then after once; least after the drop.
+
+*What print says already, for language (deep reading):* "another line over return", on question 2, is the safest step; "return over once", on question 2, the least safe, for ten hearings of one thing taught people nothing about what else belongs. On the dropped note there is nothing in print. **The returns must be fresh takes.** *And one forecast more, which is deep reading's:* a return sung afresh clears the singer more than one pasted from the first take.
 
 **Forbidden:** the dropped note called a mistake *less* often than the note sung once. **And the boldest:** the return and the other line change places between the two questions. *(The count for a singer who misses 3 in 100: "meant" 0.95 after the return and 0.86 after the other line; "the next will have it" 0.26 and 0.35.)*
 

@@ -70,7 +70,7 @@ And we have the form of such a judge already. It is one form for everything that
 
 ## 5. What it says that is new (*forecast, before any trial*)
 Take twins that also end on the same note, so that nothing known tells them apart. **Ask many people which of the two is the better, and tell them nothing: they will not agree. Tell them first what the line is about, or let them hear the lines around it: they will.**
-**Forbidden:** agreement, beyond chance, with nothing told. *Then there is a best line after all, the same for every song, and this page is wrong.* (Custom is a c that many people share. So the hearers should be of more than one custom, or the agreement within one custom should be called by that name.)
+~~**Forbidden:** agreement, beyond chance, with nothing told.~~ *Struck, 30 Dec (judging research): with hearers enough, any light preference is beyond chance, and section 7.3 allows one.* **In its place, a comparison:** agreement on twins is higher with c told than with nothing told, among the same kind of hearers, asked both "better?" and "liked?". **The size, named now:** what c tells must decide at least a tenth of a bit in each choice between two, which is a rise in agreement from 50 in 100 to 57. *(The tenth is chosen and not derived: less than that would not be worth an engine's trouble.)* **Forbidden:** a rise smaller than that. *What people agree on with nothing told is then a thing to measure and keep, at its price.* (Custom is a c that many people share. So the hearers should be of more than one custom, or the agreement within one custom should be called by that name.)
 
 ## 6. What it fails to give
 - **P(x | c).** That is still people's, and most of it is blank. *The dictionary is frozen, and rightly:* a list of signs would only be a small c, the same for every song.
@@ -81,6 +81,8 @@ Take twins that also end on the same note, so that nothing known tells them apar
 1. A slip in sections 1 to 3. They are counting and nothing else.
 2. The trial of section 5.
 3. **A context-free order that does not make clones,** because it is weak: a light preference, as custom's is. *That is allowed. The law is a price and not a ban:* so many bits decided, so many lost.
+
+**What is proved is about the use** (judging research, 30 Dec): *an engine that always takes the top of any order that is the same for every song will clone.* It is not proved that people hold no such order. Drawn from and not climbed, the same order may decide 2.4 bits and leave 4.3. **So: a fact that holds without c is a gate or a weight, with its bits counted; a fact that depends on c is how the rest comes in.**
 
 **The strongest charge:** that it gives up. *I do not think so.* It gives up a thing that would have ruined the engine if we had found it. It says where to look: not for the best line, but for the line that this song, and no other, calls for.
 
