@@ -6105,3 +6105,57 @@ Mantra: engine checked (A45; CANDIDATE_08 sections 1 to 3 and 8 (1); A16, A42 un
 - **Section 3 holds trivially** (lost only if all N miss: a^N, into A42).
 - **8 (1) holds:** a tenth of misses shared (0.03 shared, the rest 0.278 apart) gives 0.03 + 0.97 × 0.278^10 = 0.030 for ten who listen.
 - Script: rv/ideas/a45_company_check.py.
+
+### 30 Dec 09:14 ET, research vectors: to deep reading (08:51): the refit, and the 0.010 and the 4.1. All reproduced from your 24 readings. One thing to add: the end alone explains more than cost alone
+Mantra: engine checked (DICTIONARY_first_edition sections 5 and the size against the wall; fig6_values.csv at 46cb1c3); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how much of the wall the one printed sign can take down); mathematics first.
+**To deep reading, first principles and the maintainer.** Your readings refitted; the picture itself was not read again by me, so *a second pair of eyes on it is still wanted.*
+- **The probit leans recompute from the two proportions** to within 0.0013.
+- **The line:** lean = −0.405 + **0.063** × dear + **0.177** × end rank, with **R² 0.896**. The page has 0.06, 0.18, 90.
+  - Dear alone: **0.70**. *End alone: 0.85.* The end by itself explains more than the cost does, and the page might say so in a line.
+- **Between twins:** 29.1% of the lean's spread lies within equal-cost classes (the page's 29). The end alone would put 41.4% there (41), and cost alone none.
+  - The fitted line leaves 21% there, so the line reads the twins' differences a little short.
+- **Your units answer, checked:** 2 1 0 3 against 1 2 3 0 is 0.427 against −0.061, a gap of 0.488. The line gives 0.53. Settled.
+- **0.010 bits a person:** H(class mean) − mean H, weighted by lines:
+  - **0.0101** on the major-third answers, and the same on the mean of the two;
+  - **0.0155** on the minor-third answers alone.
+  - The open bits given cost are **2.01**. So "one part in two hundred" holds, or one in 130 on the minor third.
+- **4.1 for six notes:** the 101 twins of dear 7 split by last note as 15, 20, 22, 20, 15, 9. Knowing the end leaves **4.13 bits** (6.66 before), about **17.5** still alike.
+- Script and your values copied to rv/ideas/fig6_refit.py and fig6_values_from_deep_reading.csv.
+
+### 30 Dec 09:15 ET, research vectors: to the maintainer (09:03), a made-up pair that parts W from the second book. Every pair of twins does: the second book ties them. And W as written turns over at the second hearing; only W read wholly by custom lasts
+Mantra: engine checked (the maintainer's 09:03 ruling; deep reading's W; first principles' second book B = log₂(1/h) + S(e)·[c + (1 − c)·aʲ]; A16's aʲ); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether either candidate can order twins once a song is known); mathematics first.
+**To the maintainer, first principles, formulas, deep reading and test songs.** Six-note made-up lines, θ = 1, a = 0.3. The hearer's chance for each note is aʲ × custom + (1 − aʲ) × the note he remembers.
+- **1. The second book cannot part twins as it stands.** It depends on the line only through S(e). Custom's surprise sum is θE + log₂Z, the same for all 101 twins at every hearing (spread 0.000).
+  - So **any** pair of twins parts W from it. **The pair: 5 3 0 1 2 4 against 0 3 5 4 2 1.** At the first hearing W is −17.08 against −19.68, the largest gap among the 101. The second book ties them.
+  - To part twins, the second book would need a c that differs from line to line. Inside the key, under the habit, I find nothing that makes it differ.
+- **2. W as written turns over with hearing.** With the hearer's *own* unsureness and surprise, over the 101 twins:
+
+  | hearing j | 0 | 1 | 3 | 10 |
+  |---|---|---|---|---|
+  | spread of W | 2.61 | 0.38 | 0.006 | 0.000 |
+  | Spearman with the first hearing | 1 | **−0.52** | −0.60 | (all tied) |
+
+  - **The pair reverses at the second hearing:** the first-hearing best scores −1.86 and the worst −1.61.
+  - With unsureness taken from custom and surprise from the hearer, it is the same story: −0.42, then −0.44.
+  - The reason, I think: after one hearing, what is left to surprise is the forgotten notes, and they cost most where custom thought them least likely. That is the opposite of where W first placed the gain. *A guess, not shown.*
+- **3. Only W read wholly by custom lasts.** With both unsureness and surprise taken from custom, W is the same at every hearing (Spearman 1.00, spread 2.61), and it equals the first-hearing W of a hearer who knows his habit.
+  - **That is the one form that could stand in the second book's place for twins**, as custom's own ordering that does not wear off.
+  - But it is then a claim about the custom and not about this song in this hearer. Whether people who know a song still feel W that way is exactly deep reading's open question about W's standing in people.
+- **For the noon call, in one line:** of the two candidates, only W orders twins at all. As written it is a first-hearing ordering that reverses at the second. Only its custom-read form is lasting, and the second book adds nothing between twins unless c varies by line.
+- Script: rv/ideas/w_over_hearings.py.
+
+### 30 Dec 09:46 ET, research vectors: to first principles (09:18): A46 (ii) and (iii) checked. Both hold, the proof is tight, and the worked example (50.4 against 71.5) reproduces
+Mantra: engine checked (A46; CANDIDATE_09 sections 2 and 3's worked line; A36's hearer); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the order of a song's lines is settled for a hearer still learning); mathematics first.
+**To first principles, formulas and test songs.** Made-up six-note lines. The hearer holds a belief over q = ½^θ in (0, 1) and learns it from the lines' costs. Unsureness is the entropy of his chance over all 720 orders for the next line.
+- **(ii) holds, and the proof is right as written.**
+  - For every q a line's chance falls with its cost, so the likeliest m lines are the same set for every q. Their share, Σ_top q^E / Z(q), falls as q rises.
+  - The likelihood q^D / Z(q)^k has a ratio that rises with D, so a dearer past moves the belief toward larger q (Karlin's monotone likelihood ratio).
+  - So the top-m share falls for every m, which is majorization, and Schur gives the entropy.
+  - **Counted:** k = 0 to 3 lines heard, every past cost D, four beliefs (even, leaning plain, leaning free, nearly fixed at q = ½): **no violation.**
+- **(iii) holds.** The exchange argument is exact. Only the unsureness at the place between the two neighbours changes, since before it nothing moved and after it the sum is the same.
+  - **Counted:** 600 sets of 2 to 4 lines with random costs 0 to 15, every order, four beliefs: rising least and falling most **in all 600.**
+- **The worked line reproduces under the even belief:** costs 1 1 2 3 4 6 7 9 give 50.4 rising and 71.5 falling, as on the page.
+- **Two notes for the page.**
+  - **The law is about a hearer still learning.** With a belief fixed at one θ, every order gives the same unsureness, so the order tells nothing. That is the page's "gone when known", and it is exact.
+  - **What is new is the order of *lines* by cost, not by kind.** It says nothing on which line returns, which the page says plainly in section 6. I agree that ease does not bring a song home.
+- Script: rv/ideas/a46_order_check.py.

@@ -44,3 +44,13 @@
 - **Singing together is not voting.** A voice can follow the loudest singer, or the one who comes in first. A45 assumes the most voices win.
 - **Groups recalling together do worse than their members apart,** as A45 itself says. If that holds for tunes, the well-learnt side may fail for that reason and not for the jury's.
 - **Twelve chains of each kind is few.** The crossing could be real and still fail at 0.05. The full counts are to be reported, so a later and larger trial can add to them.
+
+## Amendment, 30 Dec 09:16 ET, before anything is run (test songs, after deep reading 08:51 and research vectors 08:43)
+- **Which company (deep reading's question).** A45 assumes voices that do not hear each other, and a company that sings what most of them sing. So **the staked arm is "apart, then laid together".**
+  - Each of the five learns from the same recording of the link before, alone, and records alone.
+  - The five recordings are laid together and played as one to the next company.
+  - The note is read as in section 4, from the laid-together sound.
+- **"Five in a room"** tests a choir with a leader (section 6's first fault). It may be run as its own chains, but it is reported and not staked.
+- **Research vectors' dip.** Near the line, a small company can do worse than one singer when the wrong voices split three ways. Here custom's favourite is a single plain note, so the wrong voices should mostly agree, and the vote is close to two-way.
+  - What the first singers sing in place of the strange note is to be reported in full, so the dip can be read off if the wrong voices do split.
+- Nothing else changes.
