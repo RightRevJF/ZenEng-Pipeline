@@ -14,7 +14,8 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_10_there_is_no_best_line.md: why nothing we hold orders the twins, and what to ask in its place (ledger A47)
 - CANDIDATE_11_what_the_words_ask_of_the_tune.md: the singer spends his effort where the sense is; why a refrain may be bold (ledger A48)
 - CANDIDATE_12_what_a_song_tells_when_it_has_nothing_to_tell.md: what brings a company back to a song it knows; the door and the house (ledger A50)
-- CANDIDATE_13_a_strange_line_is_a_question.md: a reply told from a repeat; the Muse's removal test made exact (waits for a check)
+- CANDIDATE_13_a_strange_line_is_a_question.md: a reply is what lowers the strangeness of the strangest line before it; the Muse's removal test made exact (checked and mended; ledger A51)
+- CANDIDATE_14_once_is_a_slip.md: a return is a witness; what a tune can ask without words, and what a dropped note says (waits for a check; ledger A52)
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate

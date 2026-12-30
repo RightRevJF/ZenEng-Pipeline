@@ -1,6 +1,10 @@
 # CANDIDATE 13: a strange line is a question
 
-First principles window, 30 Dec 16:24 ET, 2026. **Waits for a check.** Opened after A50 was checked. The maintainer, 16:08, on the Muse's essay: *"The one that belongs is the one whose removal would make the earlier lines lose their reason for being there." Is that fit(x, c), or the reverse conditional (how much x explains c), or neither?*
+First principles window, 30 Dec 16:24 ET, 2026. **Checked** by research vectors (16:30), formulas (16:41) and, in people, deep reading (16:58); **mended 17:29.** Opened after A50 was checked.
+
+> **Read it so.** What stands is *the one term of the line that asked most*: **a reply is a line that lowers the strangeness of the strangest line before it.** ~~The sum over all the earlier lines~~ does not stand as a measure. In research vectors' own made-up chances, where a repeat is some evidence of what the song is about, a loop has a sum of 0.14 to 0.45 bits and the cup less than nothing. *The table in section 2 is a fact about its chances: it takes a repeat to be a copy and no more.* What a repeat does answer is candidate 14.
+
+*The maintainer's question that opened it:* The maintainer, 16:08, on the Muse's essay: *"The one that belongs is the one whose removal would make the earlier lines lose their reason for being there." Is that fit(x, c), or the reverse conditional (how much x explains c), or neither?*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it is the first of our measures that tells a reply from a repeat. Every one before it praised the loop.
 
@@ -19,7 +23,7 @@ Made-up lines and made-up chances only. No song opened.
 > ## what line i would lose = log₂ [ P(line i | the other lines, and x) / P(line i | the other lines) ]
 > ## reply(x) = the sum of that over the earlier lines
 
-Fit counts also what has been said already. The removal test leaves it out. **That is all the difference, and it is the difference between a repeat and a reply.**
+Fit counts also what has been said already. The removal test leaves it out. ~~That is all the difference, and it is the difference between a repeat and a reply.~~ *Mended (formulas): the gap has either sign.* Fit is a removal test too, put to a hearer who takes each line as he met it. Reply is the same test put to one who has the whole song in hand. Reply can be the greater, where x explains a line only together with the lines after it. **And a term may be less than nothing: a line can make an earlier one stranger.**
 
 ## 2. Worked, on the Muse's own song
 *(The chances are invented. Three things the song might be about: a house kept for two, plain housekeeping, a journey. A line may also be an earlier line sung again.)*
@@ -35,7 +39,7 @@ Fit counts also what has been said already. The removal test leaves it out. **Th
 
 1. **The loop fits as well as the cup does, and replies to nothing.** *Take away the fourth "lamp", and the other three stand as they stood.*
 2. **It turns over when the songs are exchanged,** as the Muse asked.
-3. **It names the line that asked.** It is the *two chairs.* Nobody had told it.
+3. **It names the line that asked.** It is the *two chairs.* Nobody had told it. *(Formulas: the term is one number for a pair of lines, whichever comes first. Which of the two asked is told by the order, and so by a hearer in time.)*
 4. **After lines that anybody might have sung, nothing is a reply.** Nothing was asked.
 
 *With every invented chance made up to twice as large or as small, at random, two thousand times: it turned over in 999 of 1,000, pointed at the chairs every time, and put the loop under the reply in 992 of 1,000.*
@@ -57,7 +61,7 @@ What does a line ask? What it leaves unexplained, the others being there: ask(i)
 - **A42 and A45: what lasts.** A strange line is the first to be sung away (NOTE_the_second_book), unless something in the song calls for it. **The reply is what calls for it.** A singer who has lost the chairs may get them back from the cup. So *the strange line that is answered is kept, and the one that is not is lost.*
 - **A50: whose it is.** To the world the chairs are as strange as ever, for S(x) is against custom. Only within the song are they strange no longer. *Strange to the world, and at home in its song. That is what a company can both prove itself by and hold.* I wrote that sentence last night and stopped. It is derived now.
 - **A47:** a c that is this song's, and asks for one line and not another.
-- **Section E's loops,** and the loop that has always won: *by fit it is as good as a reply. By this it is nothing.* No product was put in by hand to keep it down.
+- ~~**Section E's loops,** and the loop that has always won: by this it is nothing.~~ *Struck, 30 Dec (research vectors): only where a repeat is taken for a copy.*
 
 ## 5. "Something they can sing without pretending to be her"
 The Muse's third point is fit(x, c) again, **with c the company.** By A48's law a line that serves V singers with lives of their own fits any one of them as 2/V − 1: *for three or more, shape it to what they share, and no further.* Everyone knows what it is to keep a place for somebody who will not take it. Not everyone has heard her train. **And A50 is the same thing from outside:** it is log₂[P(x | us)/P(x | anybody)]. *So the line for a company is the one that all of them could mean, and that nobody else would have sung.*
@@ -75,8 +79,8 @@ The Muse's third point is fit(x, c) again, **with c the company.** By A48's law 
 ## 8. What it fails to give
 - **P.** The chances are invented. For words they are what a speaker of the language knows. **For tunes nobody has them,** and I do not know that a tune can ask in this sense at all, beyond its ending (A43) and its way of moving.
 - **Whether the question was worth asking.**
-- **Returns.** To this a return is nothing. It is wanted for other things (A39, A45, A50's door).
-- **Time.** It is reckoned when all has been heard. How long a question may be left open it does not say.
+- **Returns.** ~~To this a return is nothing.~~ *Struck, 30 Dec: a return answers another question, "did you mean it?" (candidate 14).* It is wanted for other things too (A39, A45, A50's door).
+- **Time.** It is reckoned when all has been heard. How long a question may be left open it does not say. *Deep reading has found what people do, with sentences:* **ask first** (asked and then answered, 34 kept in 100; the answer built in, 22; never answered, 12), and **answer while the line is still held:** a few seconds, yes; a whole page, hardly. *That is remembering, and not liking.*
 
 ## 9. What would break it
 A slip in sections 1 to 3. The trials of section 7. A repeat that people call a reply.
