@@ -31,7 +31,7 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 | | the minor one | sadder | |
 | **Rise and fall, by itself** | rising | a little happier, for adults | **Weak, or no word at all.** Not clear in Hevner 1936; little or nothing in Lindström 2006; found in students but not in children (Gerardi and Gerken 1995) |
 | **Size of step** | small | sadness | One study, and only as one setting among five (Sievers 2013) |
-| **How high a line ends** | on a high note | glad | **Good. Measured with the same notes in every order** (Mednicoff 2018, 73 people; Ho and Chubb 2020, 98; one laboratory, students in California). Found in those who hear the third well and in those who do not |
+| **How high a line ends** | on a high note | glad | **Fair to good.** Measured with the same notes in every order. In 2018 the 73 hearers answered "happy" or "sad" (Mednicoff). In 2020 another 98 were given *no such words,* only "type 1" and "type 2", and leaned the same way (Ho and Chubb). One laboratory. *Also:* rising runs called happier than falling ones (Collier and Hubbard 2001, through another paper) |
 | | on a low note | sad | |
 | **The same, for asking** | high or rising | asking | From speech, not tunes. Three languages. *A fall asks in 54 African ones* |
 | | low or falling | telling | |
@@ -55,7 +55,7 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 
     the last place weighs the most
 
-**Both halves are now measured, though not together.** The first by Eerola and others (section 3). The second by Ho and Chubb (2020). They gave 98 people the same four notes in every order, and asked them a question that the order had no bearing on. *The order swayed the answer all the same.* They fitted just this sum, a weight for the note times a weight for the place, and it did about as well as giving every order a number of its own.
+**Both halves are now measured, though not together.** The first by Eerola and others (section 3). The second by Ho and Chubb (2020). They gave 98 people the same four notes in every order, and asked which of two unnamed types each was. The order had no bearing on it. *The order swayed the answer all the same.* They fitted just this sum, a weight for the note times a weight for the place, and it did about as well as giving every order a number of its own.
 
 **It is height and not colour that did it.** Two of the four notes were the *same* note of the key, home, eight steps apart. Ending on the high home leaned people to "major". Ending on the low home did little. *Same colour, other height, other answer.* (This step is mine. And it is not height alone: with another question, on two other notes, the weights of the notes came out otherwise.)
 
@@ -87,7 +87,11 @@ Every entry below is a piece of P(s | x). *Nobody's taste is asked. Only: what d
 **What it does not do.**
 1. **It orders twins for one meaning.** It does not say that glad is better than sad, nor which song is worth singing.
 2. **It may say *stirred* and not *glad*.** Reviews of music and feeling set mostly rising lines beside happiness, *and beside anger and fear too,* with falling ones beside sadness (a table made up from Gabrielsson and Lindström 2001, Juslin and Laukka 2003 and others). These people were offered happy or sad and nothing else. *First principles' test, glad against angry, is the one that would tell.*
-3. Four plain tones, not a song. Students in one laboratory, told that major is happy and minor sad, and marked at each try.
+3. Four plain tones, not a song. Students in one laboratory, marked at each try.
+4. *(Added 23:41.)* **Only the 2018 study used the word happy.** I had written as if both did. In 2020 nobody was told what the two types were. So the words did not make the lean, which is good. *But the second study cannot show that the lean is toward happiness.* And in both studies, in all their tasks, the answer that went with a high ending was the key marked **1.** Some of the lean may be a habit of the hand. Neither paper, as far as I read, speaks of it.
+5. *Glad or only stirred,* two more straws, one each way. Reviews set rising lines beside anger and fear as well (above). But speakers of Mandarin, hearing made-up two-syllable words, took high and rising tones for the *pleasanter* and falling ones for the more *stirred* (a Leiden study, abstract, small effects). *If that holds for tunes, a rise says glad and not stirred.*
+
+**A step or a fade?** *(Added 23:41; first principles' (ix).)* Six sets of place weights are printed in the two papers. I read them off the pictures with their margins. A step (every rise at a share r, but in full into the last note) misses them by 19 in all, and a fade by 27. The best-measured set leans to the step, 0.3 against 5.5. **So a step is the better guess, and print does not settle it.** *But r is not one number:* 0.33, 0.56 and 0.66 where the notes go slowly, and 0.07, 0.35 and 0.04 where they go fast or come round again. **When notes go by quickly the ending is nearly everything.**
 
 ## 6. Who tried before us
 **Deryck Cooke, in 1959, wrote just such a book,** *The Language of Music:* a set of short phrases with a meaning for each, taken from great works. It was put to listeners in 2000 (Kaminska and Woolf, abstract). They agreed with *each other* about every phrase, and that agreed in part with Cooke: "only limited support" for his theory. **Two lessons.** That a line of notes means something to people is real. And a list of phrases gathered from old songs is the wrong shape for the book. *Ours lists signs that add, and takes nothing from old songs.*
