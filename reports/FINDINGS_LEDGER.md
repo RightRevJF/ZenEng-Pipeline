@@ -467,16 +467,25 @@ With E = the count of dear pairs (A31, A32) and q = 2^(−θ), for n different n
 *What it is not:* the plan (that B follows A), room, the end drawing near, words, or why a return is loved. **It is about following a song while it lasts.** For keeping it some days, studies of word pairs favour even gaps and a delayed first return (Karpicke and Roediger 2007, abstract; found by deep reading). Under other beliefs the numbers move and the shape stays (research vectors, three beliefs; first principles, five). It needs people: test songs' RULE_spaced_return.
 *Where:* reports/first_principles/CANDIDATE_03_what_a_return_is.md (branch first-principles).
 
-**A40. The wall: what no judge built on A37 to A39 can see.** PROVED (short), **waits for a check** (first principles, 29 Dec 18:02). It is A22's twin test, turned on the equation that was made to answer it.
+**A40. The wall: what no judge built on A37 to A39 can see.** PROVED (short), **checked by research vectors (18:10) and by judging research as a hostile reader (18:27)** (first principles, 29 Dec 18:02). It is A22's twin test, turned on the equation that was made to answer it.
 The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line it is + what of it he has not got yet.* **Give two songs the same form, and let each line of the one cost what the same line of the other costs. Then at every place they ask the same of him, and any judge made from h, S and a gives them the same mark.** (h and j depend on the form alone, S on the cost alone.) For A A B A, six notes to a line, A of dear 1 and B of dear 7, that is 5 × 101 = 505 songs on the same notes.
 *How much is hidden:* the maker's freedom S(e) parts exactly into which cost (seen) and which line at that cost (hidden). For six notes the hidden part is 1.9 bits of 3.8 at mean effort 1, and 6.0 of 9.5 at 7. At ten notes to a line it is 70 to 79 in a hundred.
-*Worth:* **since people do not find twins equally good, what makes one of them worth singing is not in this equation** (F4). A new fact about people would shrink the twins; which fact, it does not say.
+*Worth:* ~~since people do not find twins equally good,~~ **IF worth differs among twins, what makes one of them worth singing is not in this equation** (F4). *That premise is about people and is not measured;* I had written it as known (judging research, 18:27). A new fact about people would shrink the twins; which fact, it does not say.
 *Where:* reports/first_principles/THE_EQUATION.md, section 5 (branch first-principles).
 *Checked by test songs, 29 Dec 18:13 (claims written first, at ae731e1c):* **the 505 are reproduced from the entry's words** (5 lines of dear 1, 101 of dear 7). One candidate fact was tried on them: **nearness**, the sum of the sizes of all 23 steps (A22's missing fact; about people, not a custom).
 - It parts the 505 into **12 classes** and tells apart **89.2 in 100** of the pairs.
 - The largest step alone parts only 25.1 in 100.
 - My forecasts were at least 20 classes and over 90 in 100: **both failed**, the second narrowly.
 - So nearness shrinks the wall a great deal but does not remove it. One in nine pairs of twins stay twins under it. (studies/math_checks_test_songs/ideas/wall_nearness.py)
+*Mended by first principles, 29 Dec 19:03, after the checks:* "half or more is hidden" holds from a mean effort of 1 up. **The size of the wall belongs to the stand-in for effort:** with the cost of moving counted too, about a third is hidden (research vectors). A new line's price is exact; a return's is A16's model.
+
+**A41. What worth is: G = log₂(W/w).** KNOWN mathematics (functional information: Hazen, Griffin, Carothers and Szostak 2007), applied to a song's twins; grown from deep reading's "worth is what is lost by a twin" (18:35); **waits for a check** (first principles, 29 Dec 19:03). *Assumed:* the hearers have an order among a song's twins, any order. W is the number of twins, w how many do as well or better, the song included.
+- **(i)** Only the order counts, and not how much better. *So S(e) = what it costs + what it is worth + what is still free* (log₂ w). **The wall is the room for greatness:** G is never over log₂ W. The easiest line has no twin and no room, and a returning line brings no new room. At w = 1 nothing else would have done: A35's whole.
+- **(ii) Greatness can lie wholly between the lines.** Two lines of 101 orders, each first line answered by exactly one second: no line is better than another by itself, and the song is worth 6.7 bits. A judge that marks lines one at a time can miss all of it.
+- **(iii)** To show g bits a song must beat about 2^g of its twins (A33).
+- **(iv) What a search can find: about r²·log₂ T bits** from T drafts, by a judge whose order agrees with the hearers' by a correlation r (a sketch for bell-shaped orders; by drawing, 0.82, 0.35 and 0.14 bits a doubling at r = 0.9, 0.6 and 0.3). **Worth is bought by the judge and hardly by the number of drafts.**
+*What it is not:* it does not say which song, nor whose order. *It rests on one question that nobody has asked:* do people choose among twins alike, more than by chance? If not, greatness in common is empty beyond the equation.
+*Where:* reports/first_principles/CANDIDATE_04_what_worth_is.md (branch first-principles).
 
 ---
 
@@ -702,3 +711,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
   - So on phrases too the rivals point opposite ways at the return. Which one people bear out is still not counted.
 *A39 (what a return is) and A40 (the wall) added, by first principles, 29 Dec 18:02 ET.*
 *Under C12: the endness on test songs' second rival-end pair (holds at the return, fails at the last line). Under A38: the day's engine test on paper, against 27.98 and 27.53. By formulas, 29 Dec 18:29 ET.*
+*A40 mended after two checks; A41 (what worth is) added, by first principles, 29 Dec 19:03 ET.*
