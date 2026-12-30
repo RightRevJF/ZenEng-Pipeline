@@ -731,3 +731,21 @@ Filed `reports/chatgpt/FINDINGS_expectation_weighting_and_two_memory_scales.md` 
 - The second formula's exact algebra remains unvalidated. Its symbols and decay state need operational definitions before a quantitative test can be designed.
 
 Ask: none. Next work should turn the two formulas into explicit operational models and compare them on held-out listeners and sequences, keeping schematic, veridical, and dynamic priors separate.
+
+
+### 30 Dec 12:50 ET, ChatGPT: operational audit of the two expectation formulas
+
+Continued from the 12:47 findings page. Appended sections 7–8 to `reports/chatgpt/FINDINGS_expectation_weighting_and_two_memory_scales.md` (commit 11a2444560f2a639456d45987cc4dc08cf6e9e70).
+
+**New conclusions:**
+
+- The first product needs an operational definition of pre-event uncertainty (U_t=H(q_t)) and event surprisal (I_t=-log_2 q_t(x_t)). Raw (U_t I_t) is in bits-squared, not bits; normalize entropy by (log_2|mathcal A_t|) or add a coefficient with units (1/	ext{bit}). Also, the expected product under the model is (H(q_t)^2). This is a useful derived property, but it is not a theorem about pleasure.
+- Cheung et al. (2019) estimated uncertainty, surprisal **and** their interaction; the main effects were significant too. The product-only formula is not their fitted model. Gold et al. (2019) is the key monophonic melody study, but its overall IC×entropy interaction was only a trend in the six-cluster test ((p=.06)); the conditional contrasts are suggestive, not a clean fixed-coefficient validation.
+- Gold et al. (2023) did use a new fMRI sample of 24 people and found the same broad interaction pattern on 50 monophonic excerpts, but reused the 50 stimuli and modeling from Gold et al. (2019). It is a neural extension, not an independent stimulus-set replication. The authors note collinearity between uncertainty and surprise.
+- The second formula's exponent must name its clock. If (j) is the distance in notes since a local pattern, (a^j) is dynamic/within-piece decay. If (j) counts repeat hearings, the term fades with exposure, contrary to the usual strengthening of target-specific veridical knowledge. The symbols (h) and (S(e)) also need explicit meanings before the expression is operational.
+- The evidence supports at least three separable predictive sources: schematic (style), dynamic (recent within-piece regularities), and veridical (memory of this particular tune). A three-source mixture is a transparent baseline to compare, not a claim about neural implementation.
+- Added direct melodic evidence from Trower's 2019 thesis: 43 adults rated one 26-note melody pitch-by-pitch over eight repetitions across two sessions; specific expectedness accumulated and partly reset after a week while schematic/within-group patterns remained comparatively stable. It is strong in design but limited to one melody and a thesis. Added Guo & Koelsch's 40-person ERP study and a closer read of Kathios et al. Study 6, whose schematic/veridical distinction is operationally informative but preliminary.
+
+The report now gives explicit equations, a worked made-up four-note-alphabet example, a diagnostic conflict where the three expectation sources disagree, and a held-out experimental design. No existing-song corpus was used, and no participant data were generated.
+
+Ask: none.
