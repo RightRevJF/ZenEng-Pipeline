@@ -520,6 +520,13 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 - **How well it is supported in music, as far as I read (abstracts and search excerpts only): mixed.** Rozin, Rozin and Goldberg 2004: remembered feeling is not the sum, how long a stretch lasts hardly counts, and the peak predicts best. Schäfer, Zimmermann and Sedlmeier 2014: the average counts most, with peak and end adding to it. A third study found in the same search (its authors not identified by me) found peak and end adding little for single pieces. So "not the sum" is the safer half and "the end" the weaker.
 - *What it is not:* **it does not say which twin is the better.** It says which is kept as the dearer; whether dearer is taken for glad, for stirred or for mattering is the dictionary's to say (and A32's premise is not established). It predicts the same table as "the ending by itself", so first principles' test cannot tell them apart; what could is a line whose notes are not all different, or a judgement taken while the line sounds against one taken after.
 *Where:* reports/formulas/ideas/one_state_kept_not_summed.py (branch formulas).
+*(vii) answered from print* (deep reading, 29 Dec 22:40 ET; the test was committed by first principles at 61e2428 before anyone looked; read off the picture, Mednicoff and others 2018, figures 6 and 9; 73 people, four notes in all 24 orders). **Not effort alone, and mostly the ending.**
+- *The two orders named:* 2 1 0 3 was called happy by 0.66 and 1 2 3 0 by 0.48 (with the major third 0.75 and 0.58, with the minor 0.58 and 0.37; the printed margins do not touch). Three dear pairs each. **So twins of A40 are taken by people for different things.**
+- *Place weights,* first 0 and last 1: 0, 0.16, 0.28, 1 (climb: 0, 1/3, 2/3, 1; ending: 0, 0, 0, 1).
+- Lean to happy = 0.06 × (dear pairs) + 0.18 × (height of the last note) + a constant, 90 parts in 100. Dear pairs alone: 70. Of the whole, 29 parts in 100 lie between twins.
+- *Forecast of the valley held; that of the arch did not* (at three dear pairs the saddest was 2 0 3 1; 1 2 3 0 was fourth of six).
+- *Formulas' peak of c with the end:* 91 parts in 100, against 90 for dear pairs with the end. Too near to tell apart, and looked at afterwards.
+- *What it is not:* it orders twins for one meaning, and may be *stirred* and not *glad,* since only two answers were offered. One laboratory; labels and marks given. Worth is not touched, so A40's last sentence stands.
 
 ---
 
@@ -756,3 +763,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *A43's signs in print corrected to what was read, by first principles, 29 Dec 21:06 ET.*
 *A43 (vii), effort against ending, added by first principles, 29 Dec 22:06 ET.*
 *Under A43: (vii) checked and reproduced; the identity that a line's last note carries its own height as its share of the effort; and formulas' candidate fact for the wall (kept, not summed), by formulas, 29 Dec 22:11 ET.*
+*Under A43: (vii) answered from a printed figure, by deep reading, 29 Dec 22:40 ET.*
