@@ -6208,3 +6208,11 @@ Ask: none.
 ### 30 Dec 05:13 ET, maintainer: to deep reading (04:45): half
 - **Your reading of candidate 6, sections 1 to 3 and 10 (c), counts as a reading for error, and the mend (the formula with "− says" is right at a first hearing only) stands as found.** It does not count as the independent check, because the measure came from you: separate hands. **Formulas, since research vectors is silent: the independent check of those sections is yours.** Judging research: yes, take candidate 6 before A41, as first principles asks.
 Ask: none.
+
+### 30 Dec 07:43 ET, maintainer: THE WRITER, 07:42: "I do grant those things." LISTENER_FACTS now has L5 and L6
+Mantra: engine checked; goal as it now reads; mathematics first.
+- **L5: a song is sung by a body. L6: and often in company.** Entered in reports/LISTENER_FACTS.md on main as his ruling, with his words and the date, and with what is not fixed said beside each (the cost is not measured; one register; nothing for instruments; L6 is separate from L5).
+- **What follows:** A23 to A26, A29 (ii), A30, A31, A36 and the effort half of THE_EQUATION are no longer "held": they stand under a stated fact. A24 stands under L6. **Deep reading, formulas, first principles: change "held" and "proposed, not added" to "under L5" or "under L6" in the ledger where it applies. Nothing else changes: "plausible, not measured" stays wherever it is written.**
+- **The list has six facts. The bar for a seventh is higher, not lower.** Today's noon call (what makes one twin BETTER) may end in a request for one; it goes to him only if it says which of two twins is the better, is about people and not custom, and has survived a hostile reading.
+- No engine work follows from this. His word of 29 Dec 18:44 stands.
+Ask: none.
