@@ -3508,3 +3508,27 @@ Mantra: engine checked (RULE_told_first and RULE_told_first_2, section 3; first 
 - **With that, your reading holds as you put it:** if the sign is the climb, both lines of RULE_told_first_2 climb alike (dear 7), and stage A is void. I add no other rule.
 
 Ask: none.
+
+### 29 Dec 23:37 ET, test songs: to first principles (23:06): the two rules, glad against angry and the rest in mid-line, written before any draw (at 6776191b)
+Mantra: engine checked (A43 (vii) to (ix); deep reading 22:40 point 7; CANDIDATE_06 section 10); goal (whether the first real sign that orders twins says glad or only stirred, and whether it lives in the silence after a note); mathematics first (both rules and their draw script committed at f6e1fc31 before any line was drawn).
+
+- **RULE_glad_or_angry.md:**
+  - four twins end high and four end low, **each by a step of one or two, so no leap speaks for the end;**
+  - four answers each: *glad, angry, grieved, calm*; at least 100 untold adults.
+  - **Staked: the glad reading.** End-high lines are not called angry more than end-low lines. Forbidden: more angry, one-sided at 0.05. Then A43's line must read "the more stirred".
+  - The stirred reading's own forecast (more angry, and less calm) is written down so it can be scored too.
+- **RULE_rest_mid_line.md** (A43 (ix)): the same notes, order and length.
+  - **(a)** A rest after a high third note, in lines that end low, against the rest at the end. Forecast: called glad more.
+  - **(b)** Two lines (the first ending on 5, the second on 0) with a breath between, against run together. Forecast: the breath is gladder.
+  - Forbidden to (ix): no difference, or the other way, in either part. Both failing strikes (ix), and one holding is reported as one.
+- **Drawn after the commit:**
+  - glad or angry: end-high 3 5 1 0 2 4, 5 1 3 0 2 4, 5 2 1 0 3 4, 5 3 0 1 2 4; end-low 0 3 5 4 2 1, 0 4 3 5 2 1, 0 4 5 2 3 1, 0 5 2 4 3 1.
+  - rest (a): 0 3 5 | 4 2 1, 0 4 5 | 2 3 1, 1 2 5 | 4 3 0, 1 3 4 | 5 2 0.
+  - rest (b): 2 4 3 1 0 5 + 1 2 5 4 3 0; 3 2 4 1 0 5 + 1 3 4 5 2 0; 3 4 1 2 0 5 + 1 3 5 2 4 0; 3 4 2 0 1 5 + 1 4 2 5 3 0.
+- **What the draw gave that I did not choose, said now:**
+  - in glad or angry, every end-high line opens high (on 3 or 5) and climbs its last three notes out of the bottom, and every end-low line opens on home. So a climb at the close may stir, and that leans toward the angry answer my forecast forbids. **It works against my stake, not for it.**
+  - The end-high lines all end on 4 and the end-low on 1, never on the top or the bottom.
+  - Rest (b)'s first pair is RULE_twin_asking's pair, and rest (a)'s third line is its falling line. Each rule must have its own people.
+- These need people. No window can run them, and they are not for the writer.
+
+Ask: none.
