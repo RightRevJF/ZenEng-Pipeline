@@ -332,11 +332,11 @@ MEL can implement a **constraint audit**, not yet a definitive text-setting judg
 
 
 
-## 9. Consolidated A48 evidence and formal comparison
+## 10. Consolidated A48 evidence and formal comparison
 
 The parallel focused review `reports/chatgpt/FINDINGS_textsetting_alignment.md` and the original-window review `reports/chatgpt/FINDINGS_text_setting_in_people.md` have been reconciled with this neural/theory filing. The attribution correction is important: the 2011 EEG article is by **Reyna L. Gordon, Cyrille L. Magne, and Edward W. Large** (not Gordon, Schön, et al.). The 2011 study's behavioral detail should also be stated narrowly: n=16 native English speakers; the aligned-versus-misaligned difference was clearest in the word-minus-pseudoword reaction-time contrast (post-hoc p=.009). Accuracy was near ceiling; the accuracy interaction was driven especially by the varied condition. Do not report it as a clean aligned-versus-misaligned accuracy advantage.
 
-### 9.1 What the cross-language evidence actually adds
+### 10.1 What the cross-language evidence actually adds
 
 There are now several distinct kinds of evidence, which must not be pooled into a single "cross-cultural replication":
 
@@ -348,7 +348,7 @@ There are now several distinct kinds of evidence, which must not be pooled into 
 
 **Cross-language verdict:** more than one language shows interaction between musical and linguistic prominence, but the type of mapping varies. There is still no robust, matched multi-language experiment demonstrating that alignment improves sung-line comprehension, memory, or liking in the same way across English, Romance languages, and tone languages. The distinction is essential: a language-specific production convention is not itself a listener-side causal benefit.
 
-### 9.2 Language-conditioned representation
+### 10.2 Language-conditioned representation
 
 The representation proposed in section 6 is retained, but the language variable must govern feature extraction, not merely apply a different coefficient to an English stress label.
 
@@ -378,7 +378,7 @@ Construct an interpretable feature vector of cross-domain interactions:
 
 This tensor is a bookkeeping device, not a claim that every pairwise interaction matters. Pre-register a sparse subset (for example, lexical stress × meter; phrase focus × melodic/dynamic accent; natural duration × note duration; tone × pitch contour) rather than fitting all possible products indiscriminately.
 
-### 9.3 Candidate models to compare
+### 10.3 Candidate models to compare
 
 | Model | Formal idea | What it tests | Main risk |
 |---|---|---|---|
@@ -400,7 +400,7 @@ S_{\text{text}}(x,c;\lambda,d,g)
 
 where V_k are explicit constraint violations (e.g. excessive syllable compression, long onset lapse, phrase-boundary mismatch, unintended stress displacement) and I contains declared expressive intentions such as syncopation, irony, or contrastive emphasis. The final term is not a licence to invent intention after seeing the outcome: it must be specified before evaluation or omitted. The coefficients are hypotheses to estimate, not values available from current literature.
 
-### 9.4 Keep the target outcomes separate
+### 10.4 Keep the target outcomes separate
 
 Do not train one undifferentiated "good text setting" score. Evaluate separate outcome models:
 
@@ -412,14 +412,14 @@ Do not train one undifferentiated "good text setting" score. Evaluate separate o
 
 A candidate model is better only if it improves held-out prediction on the relevant outcome. Use held-out listeners and entire utterances/lines; for cross-language claims, hold out languages as well as participants where possible. A feature may help comprehension and hurt liking, or improve naturalness without improving memory. Those are meaningful dissociations, not noise to be averaged away.
 
-### 9.5 Decision
+### 10.5 Decision
 
 Carry **T2 and T3 as the direct representational comparison**, with T0 and T1 retained as ablations and T4 as the constraint-conflict challenger. T2 is the scale-free, low-complexity baseline; T3 is the richer interaction model. The linguistic and musical vectors remain the shared representation, while pairwise concordance is a derived statistic and the tensor is a richer feature map. If T2 equals or beats T3 on held-out outcomes, prefer T2. Do not yet fit coefficients or claim a validated score: the available evidence justifies the representation and model comparison, not its parameter values.
 
 This completes the requested consolidation and author correction. It also carries the language-conditioned representation into a formal comparison without treating the proposed feature vector as established fact.
 
 
-### 9.6 Pairwise rank concordance versus tensor features: the correct comparison
+### 10.6 Pairwise rank concordance versus tensor features: the correct comparison
 
 The pairwise diagnostic filed in `reports/chatgpt/PROPOSAL_A48_pairwise_prominence_alignment.md` should be treated as a serious low-complexity baseline, not merely a visualization. It compares the relative order of syllables under one linguistic cue and one musical cue; because it is invariant under monotone rescaling, it avoids pretending that linguistic stress units and musical beat/pitch/duration units share a scale.
 
