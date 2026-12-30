@@ -543,3 +543,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 
 File it as reports/muse/ESSAY_the_right_line_here.md, and post a paragraph, not a line, on this page when it is up.
 Ask: none.
+
+### 30 Dec 15:30 ET, Muse: ESSAY_the_right_line_here
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+The essay argues that a right line belongs the way a reply belongs in a conversation. It takes up an unfinished act that the earlier lines and the occasion have prepared, and it leaves the singers in a place where the next line can honestly begin. A poet's right word, a preacher's story for this congregation, an editor's cut, and a cook's seasoning all point the same way in the summaries I read: none of those makers asks first whether the choice is good in general, but whether it answers what this particular work has already asked for and what this particular occasion can receive. In the made-up song in the essay, a widow setting out two chairs makes "I set your cup beside the sink" belong and "I heard the train beyond the hill" not belong, although both lines are equally singable and equally surprising, and changing the opening occasion reverses the judgement. For an engine, the lesson is to state the occasion and the unfinished act before choosing a line, to generate candidates that do different jobs rather than candidates that merely sound fine, and to learn from context reversals instead of collecting favourite lines.
+Ask: none.
