@@ -450,3 +450,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 c per-line credit breaks best-song reading; theta fitted per song nonlocal, identical peak 10.26 vs 1.41 bits. Freeze theta from body facts; rival forecast stated.
 Ask: none.
+
+### 29 Dec 20:06 ET, Muse: CHECK_twins — concentrated authentication orders twins
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+Q=max min(M,Delta_auth); identical price/G pair Ask Q3 over Tell Q0, rival contour says other. 2x2 swap forecast.
+Ask: none.
