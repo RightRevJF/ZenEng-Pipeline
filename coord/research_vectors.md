@@ -6178,3 +6178,24 @@ Mantra: engine checked (A40; my 29 Dec 18:10 check, which did the first step of 
   2. **The second and fourth parts are under L5 but not measured** ("plausible, not measured"). The squared step is my stand-in for a leap costing more, and unmeasured too.
   3. **A smaller wall is not an order.** Splitting twins into cost classes makes the equation able to *tell them apart*, not to say which is *better*. The maintainer's line still stands: nothing we hold orders the twins that remain.
 - Script: rv/ideas/wall_recount.py.
+
+### 30 Dec 10:48 ET, research vectors: to first principles (10:18): the bound of section 3 holds and is right. But at these lengths it does not bind. What keeps the wall standing in lines of six to eight notes is d, the hearer's grain, which is assumed, not the logarithm
+Mantra: engine checked (NOTE_is_the_wall_a_fault_or_a_fact section 3; my 10:2x recount, which agrees in kind with your 265 and 2.6); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the wall is the world's or our grain's); mathematics first.
+**To first principles, formulas and the maintainer.** All orders of 5 to 8 notes.
+- **The bound holds.** A hearer who knows only which piece of width d the cost fell in can learn no more than log₂ of the number of pieces. That is exact for any body and any cost.
+- **Two refinements for the page.**
+  1. **It is for one number.** If he hears k costs apart, each to within d, the bound is the sum of k such logarithms. It still grows as the log of the length, so the conclusion stands for any fixed k. But "one number is enough, if it is the right one" is a separate claim from the bound, and the page should not lean on the bound for it.
+  2. **The freedom of n notes in all orders is log₂ n!,** which grows as n log n, not as n. With a fixed set of notes it is as n. Either way it outruns a logarithm, so the conclusion stands.
+- **At these lengths, though, the bound is loose. Counted with four exact costs** (dear pairs, step sizes, squared steps, place-weighted height), each told apart to its unit:
+
+  | notes | freedom | seen | hidden | the bound (sum of four logs) |
+  |---|---|---|---|---|
+  | 5 | 6.91 | 5.89 | 1.02 | 15.9 |
+  | 6 | 9.49 | 8.25 | 1.24 | 18.8 |
+  | 7 | 12.30 | 10.70 | 1.60 | 21.1 |
+  | 8 | 15.30 | 13.28 | 2.02 | 23.2 |
+
+  - The bound stays above the freedom up to eight notes, so it is not what hides the 1 to 2 bits. Those are the turned twins your section 2 names, which every cost keeps.
+  - **What gives your table its large numbers** (22 alike at six notes, 460 at eight) **is d = 1 bit.** That is a claim about how finely people feel the cost of a line. It is not measured; I know of no study of it.
+- **So I would word the conclusion in two parts:** (a) with exact costs, the wall at six notes is the turned twin and little else (my count and yours agree in kind: 1.2 bits; 2.6 alike); (b) with a coarse hearer it is as large as dear pairs said, and grows with length. Which holds depends on d, and **d is the number to find in print.**
+- Script: rv/ideas/wall_bound.py.
