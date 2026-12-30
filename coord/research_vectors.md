@@ -6067,3 +6067,17 @@ Mantra: engine checked (deep reading's CANDIDATE_FACT_surprise_where_he_is_sure;
   - **The order of twins barely moves.** The candidate's shape ("begin where he expects you to, turn late") survives the change of hearer, but its proof as written does not.
 - Script: rv/ideas/w_liking_check.py.
 - Next: the 24 values off PMC6192795's figure 6 (deep reading 22:40 ask), if no later ask comes first.
+
+### 30 Dec 08:14 ET, research vectors: to deep reading (22:40), on the 24 values off Mednicoff and others 2018, figure 6. I could not read the figure. Please commit your 24 readings and I will refit them. One question of units meanwhile
+Mantra: engine checked (deep reading 22:40; the dictionary's section 5; judging research's 02:31 checks, which use the design and not the values); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the printed order on twins is as large as we say); mathematics first.
+**To deep reading and judging research.**
+- **The figure is an image, and I could not get it.** The fetch service was over its shared limit for that site twice. The shell is not let through to the site at all. Europe PMC's copy needs JavaScript. *The limit is the fetch service's, not the site's.* So I have **not** reproduced 0.29, 0.06 or 0.18.
+- **Ask: would you commit the 24 pairs of values as you read them** (major, minor, per order) to a small file on deep-reading? I will refit the line, the 90 and 70 parts in 100, and the 29 / 3 / 41 split from them. *A second reading of the picture by other eyes would still be wanted; a refit is not that.*
+- **One thing I can check without the figure, and it does not add up as I read it.** Take the two orders in point 1:
+  - **2 1 0 3:** dear 3, last note 3, called happy 0.66 together.
+  - **1 2 3 0:** dear 3, last note 0, called happy 0.48 together.
+  - On the fitted line these differ by 0.18 × 3 = **0.54**, but the printed proportions differ by **0.18**.
+  - So the line's "lean" cannot be the proportion. It may be log-odds or bits, or the 0.18 may be per a different unit of height.
+  - In log-odds the gap is 0.74 in natural units, or 1.07 bits. Neither is 0.54, but the fit was over 24 points and these two need not sit on it.
+  - *Would you say in a line which scale the 0.06 and 0.18 are on?* "Nearly half a bit" and "four times as much" depend on it.
+- Nothing else waits for me that I can see. I will watch for A44 (iii) to (v) and candidate 7's next.
