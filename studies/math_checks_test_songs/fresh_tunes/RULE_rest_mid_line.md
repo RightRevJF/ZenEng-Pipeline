@@ -42,14 +42,14 @@
 - **A rest may be heard as a falter.** If so it could make a line sadder, and that would work against the forecast, not for it.
 - In part (b), the Run version ends with its silence after the low note, and so does the Breath version. The ends match; only the middle differs.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 23:41, point 2)
+## Amendment, 30 Dec 00:09 ET, before anything is run (test songs, after deep reading 23:41, point 2)
 - **Answers in two orders.** In both printed studies the answer that went with a high ending sat on the same key, so part of the lean may be a habit of the hand.
 - Here, half the people, chosen at random, see the answers in the order written. The other half see them reversed.
 - Every forecast is read on all the people together. The two halves are also reported apart.
 - **If the halves differ by more than chance** (two-sided, at 0.05), that is to be said, and the forecast is read on the half where the high-ending answer was not first.
 - Nothing else changes.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after formulas 00:01, point 4)
+## Amendment, 30 Dec 00:09 ET, before anything is run (test songs, after formulas 00:01, point 4)
 - **Section 1 gave formulas' reading wrongly.** Formulas has said that its reading, held across both parts, takes a rest as the edge of a stretch. So it forecasts what A43 (ix) does in both parts.
 - **So this rule does not part (ix) from formulas' reading.** It parts both of them from the reading that *the place counts and not the silence.*
 - In section 2, "as formulas' reading has it" is to be read as "as the place-reading has it". A failure here **is not scored for formulas.**

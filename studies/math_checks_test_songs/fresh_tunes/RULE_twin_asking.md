@@ -22,7 +22,7 @@ Hearing both, in an order that is changed from person to person: *which sounds m
 ## 4. Why only this
 The two lines differ only in order. They are twins to the equation, and their size of step was not chosen; it is printed after the draw. So if people part them, the meaning came from order alone. It needs people, and no window can run it.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 23:41, point 2)
+## Amendment, 30 Dec 00:09 ET, before anything is run (test songs, after deep reading 23:41, point 2)
 - **Answers in two orders.** In both printed studies the answer that went with a high ending sat on the same key, so part of the lean may be a habit of the hand.
 - Here, half the people, chosen at random, see the answers in the order written. The other half see them reversed.
 - Every forecast is read on all the people together. The two halves are also reported apart.

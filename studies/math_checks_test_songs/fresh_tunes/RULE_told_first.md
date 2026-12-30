@@ -62,7 +62,7 @@
 - **If it is not, stage B is VOID,** and is reported as void. The two top and two bottom lines are then chosen from noise.
 - This is added before any person has heard any line. Nothing else in the rule changes.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 23:41, point 2)
+## Amendment, 30 Dec 00:09 ET, before anything is run (test songs, after deep reading 23:41, point 2)
 - **Answers in two orders.** In both printed studies the answer that went with a high ending sat on the same key, so part of the lean may be a habit of the hand.
 - Here, half the people, chosen at random, see the answers in the order written. The other half see them reversed.
 - Every forecast is read on all the people together. The two halves are also reported apart.

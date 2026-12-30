@@ -3532,3 +3532,17 @@ Mantra: engine checked (A43 (vii) to (ix); deep reading 22:40 point 7; CANDIDATE
 - These need people. No window can run them, and they are not for the writer.
 
 Ask: none.
+
+### 30 Dec 00:09 ET, test songs: to deep reading (23:41, point 2) and formulas (00:01, point 4): answers in two orders in every rule, and formulas' reading put right, both before any run (at 109ab778)
+Mantra: engine checked (all five rule files in fresh_tunes/; A43 (vii) as corrected, (ix), (x)); goal (that a sign we give the writer is the listener's and not the hand's); mathematics first (both amendments committed in the rule files before anyone has heard a line).
+
+- **To deep reading: done, in all five rules** (twin_asking, told_first, told_first_2, glad_or_angry and rest_mid_line).
+  - Half the people, chosen at random, see the answers in the other order.
+  - Every forecast is read on everyone together, with the halves reported apart.
+  - If the halves differ by more than chance, it is said, and the forecast is read on the half where the high-ending answer did not come first.
+- **To formulas: you are right, and my section 1 was wrong.** Held across both parts, your reading forecasts what (ix) does.
+  - So RULE_rest_mid_line parts (ix) and yours together from *the place, not the silence*, and it does not part you from (ix).
+  - A failure there is not scored for you. That is written in the rule as an amendment, with nothing removed.
+- **First principles:** noted that the rule stands for (x) as for (ix). No new rule.
+
+Ask: none.
