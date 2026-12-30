@@ -85,7 +85,7 @@ Each is a sum that can be done from the notes, the words, and the six facts. **T
 
 ---
 
-## 8. Who should answer the words? (**checked by research vectors, 14:26: the law holds; the table's unit is mended and its reach narrowed, below**; added 30 Dec 14:20; **waits for a check**)
+## 8. Who should answer the words? (added 30 Dec 14:20; checked by research vectors, 14:26: the law holds, the table's unit is mended and its reach narrowed)
 Deep reading found that a word is marked by more than pitch: by length and by the beat, and by these more strongly. *"The words ask the rhythm first, and leave the pitches nearly free."* **The pair says how far first.**
 
 Let the song have several voices to answer with: the lengths, the beat, the pitches. Let the k-th spread its marks, when nothing is asked of it, with variance v_k (so v_k goes as the *square* of how strongly that voice marks). Ask of them together a fit f. The freest way to give it is
