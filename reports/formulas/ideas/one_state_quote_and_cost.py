@@ -32,7 +32,24 @@ FORECASTS (written 30 Dec 20:3x ET, before any run; F2 to F4 worked by hand from
       against one for all) on each song's three joins: taught = 0 exactly for 503 songs, and
       -0.74 bits for those same 2, where every line begins alike.
 
-RESULT: (to be written after the one run)
+RESULT (one run, 30 Dec 20:23 ET, at 098199170, which is also when the forecasts were written:
+the "20:3x" above was a guess at the clock; all four forecasts held):
+  F1 held: 10, 6, 3, 1, 0.
+  F2 held: 2 songs with two notes (the two named), none with three, 80 with one.
+  F3 held: those 2 and no other; in both it is B that breaks off (on 3, on 4) and the last A
+      that answers.
+  F4 held: taught = 0 for 503 songs and -0.74 for the same 2.
+What it says:
+  - On the wall a dear line can hardly quote a plain one.  The two differ by 6 dear pairs, so
+    by the lemma they can share two notes at most, and then only if the plain line falls all
+    the way after them and the dear one rises all the way.
+  - A53, with its supposed singer, does move the wall: it marks out 2 songs of 505, and in
+    both the form reads as it should (the third line breaks off, the last comes home).
+  - A54, which supposes nothing, marks the same 2 DOWN and says nothing of the other 503.
+    Four lines have three joins, and in those 2 songs every line begins alike, so the song
+    has taught no sign.  A54 (v) had said as much: four units can teach 1.6 bits at most.
+  - So the two entries part exactly where the wall is.  What A53 knows there it was told
+    (that a singer who is cut goes back); a song of four lines cannot teach it.
 """
 import itertools, math
 
