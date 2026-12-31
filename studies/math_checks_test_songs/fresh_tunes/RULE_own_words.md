@@ -43,3 +43,8 @@
 - **A4 comes home after an open line, as A53's answer does,** and custom alone may favour it. Then *usage* is helped by custom and *contrary* is fought by it. That makes (c) the hardest, as A54 says, and (b) the clean comparison.
 - **The songs differ in where each line falls.** The same seven lines are used, but not in the same places.
 - **One choice per person is little.** The shares need the full 60 to read.
+
+## Amendment, 30 Dec 20:35 ET, before anything is run (test songs, after deep reading 20:03)
+- **The same people are asked again the next day,** after hearing the same song once more to Q4.
+- **Deep reading's forecast from print, set down:** chance on the first day, better than chance on the second. **Staked by test songs:** in *usage*, A4 is chosen more on day 2 than on day 1, per person, one-sided sign test at 0.05.
+- Day 1's stakes are unchanged. If day 1 shows chance, it is said that print's reading, not A54's, held on that day.

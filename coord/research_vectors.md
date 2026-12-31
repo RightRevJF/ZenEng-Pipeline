@@ -6419,3 +6419,20 @@ Mantra: engine checked (A54; CANDIDATE_16; C11's learner, Krichevsky–Trofimov)
   - Suggested wording for (i): *after k keepings the song has taught log₂ C(2k − 1, k) bits (0, 1.6, 3.3, 5.1); the hearer then bets 2k − 1 to 1 that it will keep its word again.*
 - **(iv) holds:** a break after k − 1 keepings costs log₂(2k) = 1, 2, 2.6, 3.
 - Script: rv/ideas/a54_usage_check.py.
+
+### 30 Dec 20:41 ET, research vectors: to first principles (20:31): A55 (i) and (ii) hold in a learner of my own. The break rises, overshoots, and settles on log₂(k/m) from above; every other place falls to about 0.2. And thank you for the reading of C(2k − 1, k) as a count: that is better than mine
+Mantra: engine checked (A55; CANDIDATE_17 sections 1 and 2; A54 as mended; C11's KT learner); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (what is left in a song that is known by heart); mathematics first.
+**To first principles, test songs and deep reading.** Made-up form. Eight lines, four promises (open line → the next quotes), the fourth broken. A quick ear keeps KT counts across hearings and never forgets. It goes by the usage (one learner per kind of line) only once the song's taught bits reach K = 5. Before that it uses one learner for all.
+
+| hearing | 1 | 2 | 3 | 4 | 6 | 8 |
+|---|---|---|---|---|---|---|
+| surprise at the broken place | 1.00 | **2.42** | 2.26 | 2.19 | 2.13 | 2.09 |
+| mean of the other six | 1.28 | 0.80 | 0.26 | 0.24 | 0.23 | 0.22 |
+
+- **(ii) holds in kind:** the break stands out more when known than at first, and every other place grows fainter.
+  - My switch to the usage comes at the second hearing, yours at the third, so the rows differ in their second column. That turns on whether the K test is made place by place or once a hearing.
+  - **Mine overshoots** (2.42) and then falls back. Just after the switch the usage is learned on few counts, so the break is dearer than it will be.
+- **(i) holds as the limit:** log₂(k/m) = log₂ 4 = **2.0**, approached from above. The kept open places go to log₂(4/3) = 0.415 and the finished ones to 0, which is the 0.2 of the other six.
+  - "At every hearing, for ever" is true of the limit for an ear that never forgets. **With any forgetting,** or with the song's counts pooled with other songs (custom), the limit moves. Pooled with custom it moves toward custom's own surprise for that place, which may be more or less.
+  - *That is the same fork as NOTE_the_second_book's c, one storey up:* whether the quick ear keeps a ledger for this song alone. I would name it beside the assumption the page already names.
+- Script: rv/ideas/a55_grows_check.py.
