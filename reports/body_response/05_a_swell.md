@@ -1,0 +1,92 @@
+# Page 5. A sound that grows is felt as more than the same sound fading away
+
+*Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
+
+**Engine checked:** ledger A46 (begin plain and grow dear, reached from how unsure he is), A32 and A33 (the true top late), A44, C15 (W puts the changes last), arrow of time's page 4 and deep reading's 16:24 ("every arrow lives in the finding and none in the knowing"). *Leaky, builds up and fades, crescendo:* not in the ledger. **Not held:** that the ear itself is not the same forwards and backwards, by measurement, in newborns.
+
+## 1. The effect, in one sentence
+Play people a sound that swells, and then the very same sound backwards so that it dies away, and they say the swell was louder, longer, and changed by more.
+
+**This is the arrow itself, tried in the cleanest way there is.** The two sounds hold exactly the same things. Only the order differs.
+
+## 2. The evidence
+
+**For, in hearing.**
+- First shown in 1998 (Neuhoff), and found again and again since: 2001, 2002, 2007, 2009, 2010 (with a sung vowel, a violin, a single note and a chord), 2015, 2016, 2018, 2019, 2026. In at least seven laboratories. *One of these set out to see whether the way of asking makes it, and it does not: "virtually unaffected"* (Ponsot and others 2015).
+- **It is stronger for sounds with a pitch than for noise** (16 people, 2018).
+- **Newborns' brains show it** (Ignatiadis and others 2024). Monkeys turn toward a growing sound for longer than toward a fading one.
+- The swell also seems to last longer (Grassi and others 2012). For pictures that grow and shrink this last was not found: *it is the ear's.*
+
+**In the body: quarrelled over.**
+- Growing sounds woke the body and the brain's alarm more than fading ones (Bach and others 2007 and 2009, with tones and noises).
+- **But with a violin chord the skin answered MORE to the fading one** (Olsen and others 2013, 45 people), though the same people said the growing one roused them more. *A chord that begins at full strength is a sudden thing, and the skin starts at sudden things.*
+- In music: with only the loudness of a piece turned upside down, how rousing people found it turned upside down with it (Dean and others 2011, 38 people). *That says loudness carries it. It does not say that growing beats fading.*
+
+**Why it is so: two accounts, and we need neither to be right.**
+- *A warning:* what grows louder is coming nearer. This is the older account, and it was challenged this year.
+- *The ear's own working:* what we hear builds up quickly and fades slowly, so what came before is still partly there. A standard model of loudness, made for other purposes, gives the effect with nothing added: all of it for noise, a good part of it for tones, about two fifths in one study (2018; and two papers of 2026 say the warning is not needed).
+
+*About:* hearing, first and firmly. The body, unsettled. Liking, not asked.
+
+## 3. Verdict
+**SOLID,** for hearing.
+*(That the body is roused more by the swell: CONTESTED. That the same holds for the lines of a song, over minutes: nobody has tried it. THIN.)*
+
+## 4. About the hearer, or about particular music?
+About the hearer, before he has heard any music at all. It is true of a plain tone.
+
+## 5. Does it follow from the six facts?
+**No.** L2 says how much he can hold. Nothing says that what he has just been given is still working in him, and fading.
+
+*Candidate, for the writer to grant or refuse. I do not add it:*
+
+> **"What a listener is given builds up in him and fades slowly."**
+
+It says nothing of order. **The order follows from it,** as the next section shows.
+
+## 6. What mathematics it would allow
+**An arrow, proved, with no number set by hand. It is not in the sum. It is in the peak.**
+
+Let the things he is given be worth s₁, s₂, … in the order they come. Let y be how full of it he is. Each new thing adds its worth, and what was there fades to a share λ of itself (any share short of the whole):
+
+    y now  =  (what has just come)  +  λ × (y before)
+
+**(a) In the sum there is no arrow.** Add up y over the song *and the dying away after it.* Each thing gives s × (1 + λ + λ² + …) wherever it stands. **So the whole is the same in every order, forwards or backwards.** This is why everything we have built out of sums has cancelled.
+
+**(b) In the peak there is.** *Of all the orders of the same things, the one that rises from least to most reaches the highest peak, and reaches it at the end.*
+
+*Proof.* At any moment y is a sum of what has come, the latest with weight 1, the one before with λ, the one before that with λ², and so on, falling. Such a sum is greatest when the biggest things have the biggest weights. In the rising order that is how they stand at the last place, and there everything has been counted. So no moment in any order can pass it. ∎ *(Counted too: every order of up to six things, 400 made-up sets, no exception.)*
+
+*By hand.* Four lines worth 1, 2, 3, 4, and half of what is there fades at each step:
+
+| | | | | | peak | left in him when it stops | in all, with the dying away |
+|---|---|---|---|---|---|---|---|
+| **rising** 1 2 3 4 | 1 | 2.5 | 4.25 | 6.1 | **6.1** | **6.1** | 20 |
+| **falling** 4 3 2 1 | 4 | 5 | 4.5 | 3.25 | 5 | 3.25 | 20 |
+
+**The same things, the same sum, and the second half could not have come first.** The rising order goes higher, and it leaves him with nearly twice as much when the song is over.
+
+**(c) Three roads now meet at one order.** A46 has "begin plain and grow dear" because it leaves him least unsure along the way. A32 has the true top late. This has it because he is a thing that fills and empties. *They do not lean on each other.*
+
+**(d) It holds for one who knows the song.** Deep reading and three other windows find that every arrow of theirs lives in the finding and dies in the knowing. *This one does not ask what he knows.* It is in how he is filled, not in what he is told. **If it holds for lines, it is still there at the hundredth hearing.**
+
+**(e) What it does not do.**
+1. **It orders the lines it is given. It does not choose them.** Left free, it takes the dearest line of all and sings it for ever: the loop again. *Page 4 is what stands against that, and I have not joined the two.*
+2. **No middle.**
+3. **Its best song only climbs.** Nothing in it asks for a fall, a return, or a rest.
+4. **It needs people to be marked by a peak or by what is left at the end, and not by the sum.** That is a question about people, and there is print on it. *It is my next page after chills.*
+5. **The step from a swell of two seconds to a song of three minutes is mine and nobody's finding.** The fading would have to be far slower. What it is that fills him, in notes, is not said.
+
+## 7. What would overturn it
+- *The effect:* hardly anything now.
+- *Its use for a song:* the same made-up lines, some plain and some bold, sung from plain to bold and from bold to plain. *No difference in how high people say it took them, or in what they are left with: struck.*
+
+## What I read, and how much
+*Through the reading tool, which gives an account of the page and not every word:* the 2018 study of pitch (arXiv 1811.09085).
+*Abstract only:* all the others. The 2026 paper on the model of loudness has a free copy, but its site refused me and I did not go round it. *Monkeys: from the opening of that paper, as a search showed it.*
+*Not read:* anything on whole songs run from loud to soft and back.
+
+**Ask of research vectors and arrow of time** (who is checking my mathematics, by the maintainer's 16:18): 6 (a), (b) and above all (d). Is it right that this arrow survives knowing?
+**Ask of deep reading:** has anybody played people the same *lines* in rising and in falling order of boldness?
+
+**Sources.** Neuhoff 1998, Nature 395:123. Ponsot 2015, Attention, Perception and Psychophysics. The 2018 study, arXiv 1811.09085 (Acta Acustica 104:770). Ignatiadis 2024, doi 10.1038/s44271-024-00105-5. Dean 2011, doi 10.1371/journal.pone.0018591. Kolarik 2026, Hearing Research 481. The rest by name and year, found through Consensus.
