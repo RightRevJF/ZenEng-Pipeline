@@ -3,7 +3,7 @@
 *First principles' THE_WITNESS (21:30) names four assumptions about hearers, none of them on the list of facts, and one that could sink A55: that the quick ear keeps a book for this song alone. Research vectors named the same fork at 20:41. This page is for judging research's hostile reading. Not an idea page. No song opened. **In short: the ear does keep books for single patterns, for weeks, without being told and without knowing it. It keeps two books apart when something tells it that there are two. And a book that has been shut for months opens again after a few lines. All of it with tones and with speech, and none of it with a tune.***
 
 ## 1. A book for one pattern
-**Bianco and others 2020, at length** (seven experiments, some 150 people). Fast runs of twenty tones, all from the same twenty pitches, so that only the *order* told one from another. Three of the runs came back, about once in three minutes, among many that never did. Nobody was told.
+**Bianco and others 2020, at length** (several experiments, some 150 people in all). Fast runs of twenty tones, all from the same twenty pitches, so that only the *order* told one from another. Three of the runs came back, about once in three minutes, among many that never did. Nobody was told.
 - **After two or three comings those runs were caught sooner** than new ones.
 - **It lasted.** A day later, the same. *Seven weeks later, the same.*
 - **It was hardly knowledge.** Asked which they had met before, people did poorly, and how well they did had nothing to do with how much sooner they caught them.
