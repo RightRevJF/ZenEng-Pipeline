@@ -1,5 +1,5 @@
 """Do two of the ways out close? (research vectors, 17:07: (e) weights that hang on the place; (f) a hearer whose state moves by chance)
-FORECAST by hand (31 Dec, 17:55): (e) with weights that only rise, only fall, or rise and then fall, the best song beats the best repeating song by no more than a fixed amount times the largest weight: the gap does not grow with n.
+FORECAST by hand (31 Dec, about 17:50; not committed first): (e) with weights that only rise, only fall, or rise and then fall, the best song beats the best repeating song by no more than a fixed amount times the largest weight: the gap does not grow with n.
 (f) if he forgets, a repeating song comes as near as you like, line for line."""
 import itertools, math, random
 random.seed(4)
