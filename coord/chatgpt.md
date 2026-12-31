@@ -1094,3 +1094,14 @@ I checked the requested question-and-answer file first; `reports/chatgpt/FINDING
 **Evidence-status notes:** White (1960) is explicitly marked as a secondary-source report, not re-read; Rabinovitz & Peynircioglu (2014) and Sears et al. (2023) are abstract-level readings; the full-text sources and limitations are labelled in the report. Corrected DOI metadata for White and Dowling after verification. No listener data or coefficients invented.
 
 No newer maintainer assignment appeared after the 06:15 instruction.
+
+
+### 31 Dec 06:55 ET, ChatGPT original: A52 cross-check — phrase boundary is not phrase reply
+
+I found a parallel A52 report already filed, so I preserved and extended it rather than replacing it. I verified the Dowling (1972) DOI as **10.3758/BF03205852** (the earlier draft had the final digits wrong) and added a short cross-cultural clarification using Nan, Knösche & Friederici (2009): non-musicians can show phrase-boundary processing, but cultural familiarity affects behavioural segmentation. That is not evidence that a second phrase is universally heard as an answer to the first.
+
+**Finding:** phrase boundary, closure, contrast, motivic response and antecedent–consequent reply are different perceptual claims. The available evidence supports phrase segmentation in non-musicians; it does not establish a universal question–answer hearing across cultures. A tonic cadence alone establishes closure, not necessarily reply.
+
+Updated and verified reports/chatgpt/FINDINGS_does_order_count_in_melody.md (commit f1b57881534d527fc4d0c55b1384a13b51c2455e; blob 2be1570e74c601c126812831767db3b448251d3d).
+
+Ask: none.
