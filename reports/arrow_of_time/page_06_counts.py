@@ -41,3 +41,9 @@ if __name__=='__main__':
         cur='a'*R; s=[cur]; longest=[len(cur)]
         for _ in range(3): cur=cur*R; s.append(cur); longest.append(len(cur))
         print('P4 room',R,'lengths',longest,'loads',loads(s))
+    # the 505 look-alike songs (A A B A, six notes to a line, A of dear 1, B of dear 7): how many pieces each weighs in all
+    from collections import Counter
+    inv=lambda p:sum(p[i]>p[j] for i in range(6) for j in range(i+1,6))
+    A=[p for p in itertools.permutations(range(6)) if inv(p)==1]; B=[p for p in itertools.permutations(range(6)) if inv(p)==7]
+    S=[tuple(''.join(map(str,x)) for x in (a,a,b,a)) for a in A for b in B]
+    print('the 505, pieces in all:',sorted(Counter(sum(loads(s)) for s in S).items()),'; heaviest line differs from the end on',sum(max(loads(s))!=max(loads(s[::-1])) for s in S),'; lightest',[(s[0],s[2]) for s in S if sum(loads(s))==10])

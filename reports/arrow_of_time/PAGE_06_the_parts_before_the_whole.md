@@ -51,7 +51,7 @@ Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Unchecked.
 ## 4. The questions
 - **A middle? None claimed.** The lightest of all is the loop. This says what is *too* heavy, and never what is good. *If one asks for the most news that keeps within his room, the answer is a line made of known pieces shuffled, and the shuffle has won again.*
 - **A sum of U and H? No.** **Does it depend on the song? Yes:** the same line weighs three after its parts and nine before them.
-- **The 505? No arrow in any of them,** for a loop-like form of copies has none. *But the load itself does part them, and I had not looked for that:* B is made of pieces of A, more or fewer. In all the 505 weigh 10, 11, 12, 13 or 14 pieces (2, 16, 57, 192 and 238 songs), so two in three pairs are told apart. **It says which B is more made of its A. It does not say which is the better.** *Counted after the page was written, with no forecast; it wants a second pair of hands.*
+- **The 505? No arrow in any of them:** A A B A begins with A from either end, and that is its heaviest line. *But the load itself does part them, and I had not looked for that:* B is made of pieces of A, more or fewer. In all the 505 weigh 10, 11, 12, 13 or 14 pieces (2, 16, 57, 192 and 238 songs), so some six pairs in ten are told apart. *In the two lightest, B is A cut once and its two pieces exchanged: 0 1 2 4 3 5 answered by 3 5 · 0 1 2 4.* **It says which B is more made of its A. It does not say which is the better.** *Counted after the page was written, with no forecast; it wants a second pair of hands.*
 - **When the song is known** it is all one piece, and the arrow is gone.
 
 ## 5. Which facts it needs
