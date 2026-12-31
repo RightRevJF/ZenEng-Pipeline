@@ -25,6 +25,7 @@ Pages of the first principles window go on branch first-principles.
 - NOTE_from_two_more_papers.md: a fork in A55 that closes on paper; and two seeds, written down and not opened
 - NOTE_why_the_repeat_always_wins.md: an answer to the maintainer, 31 Dec; the song as its own yardstick, and why that is not enough
 - NOTE_journeys_that_end.md: from two papers on getting somewhere in a given time; seed three, not opened
+- JOB_is_last_first_derivable.md: the Muse's arrow; the debt needs a new fact, the order is the short way home
 - RULE_when_a_line_is_missed.md: what will be counted for seed one, and what is expected, fixed before any count
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate

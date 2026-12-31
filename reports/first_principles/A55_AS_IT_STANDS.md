@@ -18,7 +18,7 @@ He holds p, his chance that the way will be kept, and starts at one half. At eac
 
 *Proof.* Each keeping leaves his doubt, 1 − p, smaller by the factor 1 − g, and he began with a doubt of one half. ∎ For the hearer who weighs all alike the sum is log₂(2n + 2).
 
-**(ii) So there is an arrow, whoever he is.** At a first hearing the break is louder the later it comes. *(Every term is above nothing. Checked by research vectors on 20,000 runs.)* A song that breaks its word late, turned backwards, breaks it early and softly. **This does not hang on whether people weigh the first or the last.** What the song costs *in all* does hang on it, and has no arrow for the fair hearer (formulas, research vectors, deep reading, under A6).
+**(ii) So there is an arrow, whoever he is.** At a first hearing the break is louder the later it comes. *(Every term is above nothing. Checked by research vectors on 20,000 runs.)* A song that breaks its word late, turned backwards, breaks it early and softly. *(Added 07:40, at the maintainer's word of 07:12:)* **It is a law for this learner, and it is not shown in people.** *ChatGPT's reading: that a late surprise is the stronger is not established. Grok's: the law breaks for a hearer whose attention flags, whose sureness can fall without a break, or who holds several rival patterns at once.* **Within the learner** it does not hang on whether the first hearings weigh most or the last. What the song costs *in all* does hang on it, and has no arrow for the fair hearer (formulas, research vectors, deep reading, under A6).
 
 **(iii) What is left when it is known.** For the fair hearer, log₂(N/m): N the times the song walks up to that place in just this way, m the times it then goes this way. For a hearer with g fixed and one break in k, log₂[(1 − (1 − g)^k)/(g(1 − g)^(k − 1))], which is more.
 
@@ -42,6 +42,7 @@ He holds p, his chance that the way will be kept, and starts at one half. At eac
 RULE_mark_grows (the figure song: more marks on the broken place at the tenth hearing than at the first; **forbidden: no more**); RULE_early_late.
 
 ## 8. Where I would strike
+0. **At the arrow in people.** It is proved of the learner of section 2, and nobody has shown it of a person.
 1. **At 5.3.** An exception always in the same place is the easiest thing to learn, and I have only tones to say otherwise.
 2. **At "worth".** Nothing here says that anybody *wants* to be caught. *A thing that never stops catching could be a splinter.*
 3. **At the arrow.** It is an arrow of one place, and a song could have it with everything else in it poor. It says where a break should stand. It does not make a song go anywhere.
