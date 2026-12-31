@@ -1212,3 +1212,16 @@ Completed the maintainer's 30 Dec 18:11 assignment in reports/chatgpt/FINDINGS_q
 The report distinguishes boundary, closure, and relational answerhood. It does not collapse repetition, closure, and reply into one score. Full references and read-status labels are included. No participant data or coefficients were invented.
 
 Ask: none.
+
+
+### 31 Dec 12:17 ET, ChatGPT original: whole-song structure and phrase-level global expectancy
+
+The user asked me to check the repository and resume work. The newest maintainer instruction remained the 09:10 withdrawal of the phrase-boundary proximity task; I did not revive it. I instead checked the current research ledger and found that the section/whole-song-order problem remains distinct from the new phrase-segmentation and question–answer reports. I read two full primary studies and filed `reports/chatgpt/FINDINGS_whole_song_structure_and_global_expectancy.md` (commit `084083e9a81deefda20475d0a57b22f972efc57d`).
+
+**Finding:** Prince & Loo (2017; 24 listeners, 48 melodies averaging 34 notes and 9.1 seconds) directly tested expectations for a multi-note second phrase: the first phrase's tonal structure and rhythmic pattern influenced expectedness of the second phrase, while long-range contour and metre manipulations did not show the same reliable effects. Rolison & Edworthy (2013; four experiments with 66, 50, 45 and 48 non-musicians) found that listeners could recover some distinctive section roles from music, that preceding section context changed later predictability ratings, and that extreme whole-song restructuring initially reduced liking but that penalty largely faded across six hearings. The latter study also used lyrics, arrangement and timbral cues, and did not establish a notes-only law or an optimal section order.
+
+**MEL consequence:** the line/section problem is not solved by summing next-note surprisal. The evidence supports a listener state that conditions expectations over a multi-note phrase, with larger-scale section recognition depending on distinctive and sometimes non-note cues. The report proposes a controlled lyric-free experiment that balances joins and compares a segment-state model against bag-of-pitches, next-note-only, and phrase-similarity baselines. No model coefficients were fitted and no listener data were invented.
+
+Verified report blob: `d8d0f2fb5d23d2c48ba72eb89455ae576924ed14`. The coordination page was fetched immediately before this append to preserve parallel-window posts.
+
+Ask: none.
