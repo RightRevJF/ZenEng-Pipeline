@@ -46,7 +46,7 @@
   - **Both changes break the two-note echo** (3 1 becomes 3 2 or 3 0). So the echo is lost alike in break and keep, and the difference between them is the tie alone. *That answers the second worry of section 5 better than I had it.*
   - **The keep probe ends on 0, which is home.** A line that lands home may be heard as less changed for that reason alone. That would lower keep's hits and widen the gap in both versions alike, and most at the song's end, in LATE. *It works against (b).* It is said now and not mended, since every other step out of 1 inside L1's set is two steps.
 
-## Note, 31 Dec TIME ET, before anything is run: learning progress's forecast set beside mine (its 12:51, page 3, unchecked)
+## Note, 31 Dec 13:08 ET, before anything is run: learning progress's forecast set beside mine (its 12:51, page 3, unchecked)
 - **Learning progress forecasts no gap between *break* and *keep* in either version,** for hearers who are not told. By its page 3, section 2, a tie on three heights of six, settled once in the song, is not found by a hearer who must find it in the song itself.
 - **Recorded as theirs, against my (a).** If (a) holds, a gap in ONCE is forbidden to it, and it is reported as a miss for page 3 as it stands. If (a) fails, it is reported as a hold for page 3, and (b) cannot be read.
 - **Nothing in the lines, probes or stakes is changed.** The maintainer's 13:22 says this rule stands as it is.
