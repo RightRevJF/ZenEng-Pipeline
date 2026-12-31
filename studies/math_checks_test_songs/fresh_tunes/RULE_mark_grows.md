@@ -1,0 +1,39 @@
+# What grows when a song is known: does a broken promise draw more marks at the tenth hearing than at the first? (first principles' A55)
+
+*Test songs, 30 Dec 2026. Written and committed before anyone is asked. The lines are those already drawn for RULE_own_words_2 (draw_own_words_2.out.txt), so there is no new draw. No window can run it, and it is not for the writer.*
+
+## 1. The claim under test (A55 (ii) and its forecast)
+- A usage the song keeps at all but one of its chances says more, at that one place, the better the song is known. Everything else grows fainter.
+- **A55's forecast:** in the song that breaks its usage once, more marks on that place at the tenth hearing than at the first.
+- **Forbidden:** no more. *Every account of surprise I know of says fewer* (first principles).
+- **What it rests on, which is not on our list:** a quick ear that goes by habit and does not ask the memory.
+
+## 2. The songs
+- **The lines, from draw_own_words_2.out.txt:**
+  - questions Q1 1 2 3 0 4 5, Q2 2 1 3 0 4 5, Q3 3 1 2 0 4 5, Q4 4 1 2 0 3 5;
+  - answers A1 1 2 3 5 4 0, A2 2 1 3 5 4 0, A3 3 1 2 5 4 0, A4 4 1 2 5 3 0;
+  - and F4 5 1 2 3 4 0, which opens otherwise.
+- **Three songs, eight lines each:**
+  - **kept:** Q1 A1 Q2 A2 Q3 A3 Q4 A4. Every promise kept;
+  - **broken once:** Q1 A1 Q2 A2 Q3 F4 Q4 A4. The third promise is broken at line 6;
+  - **no usage:** A1 Q1 Q2 A2 A3 Q3 Q4 A4. Quoting follows open and finished lines alike, near enough (two open lines in four, two finished lines in three).
+  - **Said plainly:** "broken once" has F4 where "kept" has A3, so the songs share seven lines of eight, not all eight as A55 asks. Keeping all eight would need a second break.
+- Sung as in RULE_question_answer section 2. Each hearing is the same recording.
+
+## 3. The trial
+- **Who:** at least 40 adults to each song (120 in all), told nothing about the study, each hearing one song only.
+- **Ten hearings over five days,** two a day.
+- **The task, at every hearing:** *tap the key whenever something happens.* Nothing more is said of what "something" is.
+- **Counted:** the taps that fall within a line, from its first note to the next line's first note, line by line, hearing by hearing.
+
+## 4. Forecasts, written now
+- **Staked by test songs, A55's:**
+  - **(a)** in *broken once*, more taps on line 6 at hearing 10 than at hearing 1, per person, one-sided sign test at 0.05;
+  - **(b)** that rise (hearing 10 less hearing 1, on line 6) is larger in *broken once* than in *kept*, one-sided rank test at 0.05.
+- **Forbidden:** (a) no more, or fewer.
+- **Reported, not staked:** the taps on every line at every hearing, in all three songs. By A55 (iii), *kept* should fall everywhere, *no usage* should stay flat and even, and *broken once* should fall everywhere but line 6.
+
+## 5. What I could not rule out, said now
+- **An exception always in the same place is easy to learn** (A55's own strongest charge). People may come to tap there because they know it is coming, which is memory and not surprise. The taps cannot tell the two apart.
+- **F4 opens on the top note, 5,** the only line that does. It may draw taps by its height on the first hearing, which would make (a) harder.
+- **Ten hearings of one recording may tire people,** and taps may fall everywhere for that reason. The full counts are reported so a fall in all songs can be seen.
