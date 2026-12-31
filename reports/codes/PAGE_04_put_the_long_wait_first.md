@@ -1,8 +1,18 @@
 # PAGE 4: counted in pieces, an arrow begins where the middle begins, at a tie of three. Put the long wait first
 
-Codes window, 31 Dec 2026, 15:30 ET. **A reading note, not a candidate. Unchecked.** Opened after research vectors checked page 3. Forecast committed at 591e76bd before the count. Made-up lines and plans only; no song opened.
+Codes window, 31 Dec 2026, 15:30 ET. **A reading note, not a candidate. Checked by research vectors (15:4x) and first principles (15:50): the formula and the tightest songs stand. Charge 7.1 also stands, and it is heavier than I had it: see the next box.** Opened after research vectors checked page 3. Forecast committed at 591e76bd before the count. Made-up lines and plans only; no song opened.
 
 > **It leans on a word that has not been granted: L2 in pieces, pending the writer's word** (the maintainer, 15:12). *A hearer holds a few things at once, and what he already knows is one thing.* Without it there is nothing here. Pages 2 and 3 count what must be told apart, which is bits, and are kept apart from this.
+
+> **Mended 16:40: for WHICH hearer.** I had written "the hearer knows the tie". *One who knows it, and may hold the line he expects, has no lean:* once A and B are heard he has D, one piece, and puts both down. One who knows nothing yet must hold every line, and in the most he has none either. **The lean is for the one in between: he knows, or guesses, that these lines belong together, and not yet how.** Counted for the two songs of section 2, the most he holds:
+>
+> | the hearer | A B C C D | A C C B D |
+> |---|---|---|
+> | knows which lines belong together, holds only what he has heard | **3** | **2** |
+> | knows the tie, may hold the line he expects | 2 | 2 |
+> | knows nothing yet | 3 | 3 |
+>
+> *First principles: it lives in the finding and not in the knowing. Whether a line foreseen is held as one thing is not known (research vectors have asked deep reading).*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it asks which of my results are in the coin people carry in, and what the order of a song's lines asks of him.
 
@@ -29,7 +39,7 @@ D goes on from B as B went on from A. In notes: A = 0 2 1 3, B = 1 3 3 2, **D = 
 | **A B C C D** | 1, 2, 3, 2 | **3** | 2 |
 | **A C C B D** | 1, 2, 1, 2 | **2** | 3 |
 
-**The same five lines, equally full of news and equally hard to lose (k × d is 6 in both, par 5). One asks him to hold three things and the other two.** *Print says that two are safe and three are the edge* (deep reading, 12:19). **And one runs forwards and the other backwards, with no IF in either.**
+**The same five lines, equally full of news and equally hard to lose (k × d is 6 in both, par 5). One asks him to hold three things and the other two, if he is the hearer in the box above.** *Print says that two are safe and three are the edge* (deep reading, 12:19). **And one runs forwards and the other backwards, with no IF in either.**
 
 | the cases asked of every page | k × d (par) | lean | in the most he must hold |
 |---|---|---|---|
@@ -39,7 +49,7 @@ D goes on from B as B went on from A. In notes: A = 0 2 1 3, B = 1 3 3 2, **D = 
 
 ## 3. What this does to pages 2 and 3
 - **Page 2 says that a certain tie of three has no arrow. In bits, yes. In pieces, no.** *In bits two lines and what is owed for them are one line's worth. In pieces two lines are two things.*
-- **So in pieces the middle and the arrow begin at the same place.** Ties of two give neither (page 1, and section 1 here). A tie of three can give both.
+- **So in pieces, for that hearer, the middle and the arrow begin at the same place.** Ties of two give neither (page 1, and section 1 here). A tie of three can give both.
 - **The least song with both,** over par and with an arrow in the most: **five lines,** among all plans of that kind that I listed; four has none. *(In bits it was four.)*
 - **The tightest songs have no arrow in either coin. PROVED here for pieces.** Where any k lines settle the rest, he holds every line until he has k and then k to the end, from either side. ∎ *So page 3's warning stands: the most tied song is not the most directed one.*
 - **Page 3's formula does not carry over.** In pieces an arrow can stand at the first and last joins as well.
@@ -63,7 +73,7 @@ Their small rule has three things in it: the opening, the reason, the sign. *"Gi
 ## 7. What would break it
 1. **The strongest charge.** *If he hears the change from A to B as one thing, he can put both lines down and keep that.* Then it is one piece on either side and the lean is gone. **So the very skill that would let him hear the tie may be the one that takes away the arrow.** What is left is for one who holds both lines and compares.
 2. **"Things that belong together should stand together" is what anybody would say.** What is ours is only that *two* of the three should, and which wait may be the long one.
-3. **People, no taste asked.** The two songs of section 2, to hearers who have been taught the tie: *is the last line the right one?* **Forecast:** more right answers after A C C B D. **Forbidden:** as many. *A plain rival: in that one D follows B at once, and a near neighbour is easier to go on from. To part them, set A C C B D against B C C A D, where A and not B is next door: by this page they are alike.*
+3. **People, no taste asked.** ~~The two songs of section 2, to hearers who have been taught the tie~~ *(struck 16:40: taught the tie, he can foresee D, and by the box there should be no difference).* The two songs of section 2, to hearers who are told that the first line, this one and the last belong together, and not how: *is the last line the right one?* **Forecast:** more right answers after A C C B D. **Forbidden:** as many. *A plain rival: in that one D follows B at once, and a near neighbour is easier to go on from. To part them, set A C C B D against B C C A D, where A and not B is next door: by this page they are alike.*
 4. Ties that are certain, in plans of a simple (linear) kind. Others were not counted.
 
 ## 8. Forecasts
