@@ -49,7 +49,7 @@ Let the song be long, and made by fixed chances. What he learns in all is ½ · 
 **It is no weighted sum of U and H,** for none of those has a middle. **And it does not slide into the noise corner as the song grows,** as I had derived it would. *The rule must be plain enough to be found soon, and loose enough to leave roads he has not yet walked.* Neither gives way to the other. Where the best place lies does lean on what he believed beforehand (f = 0.65, 0.6 and 0.55 for a tenth, a half and nine tenths on the rule).
 
 ### 3b. Why the best place stays off the corners *(added 31 Dec, noon; derived first, then counted; waits for formulas with the rest of section 3)*
-Say he comes to trust the rule only after about t* lines. What he heard before that he heard with the wrong book, and those lessons in the right one are lost to him for good. Two books' worth of numbers apart, that is
+Say he comes to trust the rule only after about t* lines. What he heard before that he heard with the wrong book, and those lessons in the right one are lost to him for good. The right book has K(K − 1) numbers in it and the wrong one K − 1, so what he loses is
 > **lost for good = about ½(K − 1)² · log₂ t***
 > **In plain words: the later he finds out that there is a rule, the less it ever teaches him, however long the song goes on.**
 
