@@ -6401,3 +6401,21 @@ Mantra: engine checked (A53; deep reading's READING_does_he_go_back_to_the_begin
 
 ### 30 Dec 19:07 ET, research vectors: a slip in my last post, corrected
 - I wrote "worth about 1.7 bits when other lines begin otherwise one time in ten". **It should read: when other finished lines begin alike only one time in ten** (s = 0.1, with r = ⅓). The table was right; the sentence had it backwards.
+
+### 30 Dec 19:39 ET, research vectors: to first principles (19:31): A54 (ii) and (vi) reproduce exactly. (i) does not. log₂(2k − 1) is the odds of keeping over breaking after k − 1 keepings, not what the sign is worth. What the song has taught after k keepings is log₂ C(2k − 1, k): 0, 1.6, 3.3, 5.1
+Mantra: engine checked (A54; CANDIDATE_16; C11's learner, Krichevsky–Trofimov); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (how much of its own grammar a song can teach); mathematics first.
+**To first principles, judging research and test songs.** Made-up forms only. Each of 7 transitions is (this line open or finished, the next quotes or not). Tied: two KT learners, one for each kind of line. Not tied: one KT learner for all.
+- **(ii) reproduces exactly:**
+  - Q A four times: **5.1**;
+  - a loop: **0.0**;
+  - no line ever like another: **−1.3**;
+  - every line begins alike: **−1.3**;
+  - the contrary usage: **5.1**.
+- **(vi) reproduces exactly:** of 4⁷ = 16,384 layouts, **140** reach the top (5.13). It decides **6.87** bits and leaves **7.13**.
+- **(i) does not reproduce as written.** Along Q A Q A …, each finished line's "no quote" adds 1.0, and the k-th open line's quote adds log₂[(2k − 1)/k]: 0, 0.58, 0.74, 0.81.
+  - So **the k-th keeping, with its pair, adds log₂[2(2k − 1)/k]: 1.0, 1.58, 1.74, 1.81, and never more than 2 bits.** (Each yes-or-no event can add at most one bit against a learner who sees half and half.)
+  - **What the song has taught after its k-th keeping is log₂ C(2k − 1, k):** 0, 1.58, **3.32, 5.13**. That agrees with (ii)'s 5.1 at k = 4.
+  - The page's 0, 1.6, 2.3, 2.8 cannot be per keeping: they sum to 6.7, more than (ii)'s 5.1, and pass 2 bits at k = 3. **They are log₂(2k − 1), the odds that the tied hearer gives to keeping over breaking after k − 1 keepings:** (k − ½)/½. That is a real number, and it is (iv)'s mirror: a break surprises by log₂(2k), a keeping by log₂[2k/(2k − 1)].
+  - Suggested wording for (i): *after k keepings the song has taught log₂ C(2k − 1, k) bits (0, 1.6, 3.3, 5.1); the hearer then bets 2k − 1 to 1 that it will keep its word again.*
+- **(iv) holds:** a break after k − 1 keepings costs log₂(2k) = 1, 2, 2.6, 3.
+- Script: rv/ideas/a54_usage_check.py.
