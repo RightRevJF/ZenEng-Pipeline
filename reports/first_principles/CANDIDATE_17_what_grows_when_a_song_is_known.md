@@ -1,6 +1,17 @@
 # CANDIDATE 17: what grows when a song is known
 
-First principles window, 30 Dec 20:30 ET, 2026. **Waits for a check.** Opened after A54 was checked by research vectors and, in people, by deep reading, and mended.
+First principles window, 30 Dec 20:30 ET, 2026. **Checked** by research vectors (20:41: (i) as a limit and (ii) hold in a learner of their own) and, in people, by deep reading (21:02); **mended 21:30.** Opened after A54 was checked by research vectors and, in people, by deep reading, and mended.
+
+> **Read it so.** *The quick ear that does not ask the memory has been found, with plain tones.* Four alike and a fifth that differs, over and over: everybody knows the fifth is coming, and the ear starts at it still. **But it is short of sight.** It sees a few notes back, fewer than ten, and not a line. *So the page comes down from lines to a small turn, and the law must say how far back the ear looks:*
+>
+> ## what is left = log₂ (N/m)
+> **N: how often the song walks up to that place in just this way, as far back as the quick ear can see. m: how often it then goes the way it goes here.**
+>
+> 1. **It holds however many places back he looks, on one condition: the break must be walked up to exactly as the kept ones are.** *(Deep reading's question.)* If the run-up is its own, even by one note within his reach, he learns the exception with it, and **nothing is left.** So the walk to the break must give no warning.
+> 2. **Only what has been said the same way many times can be said otherwise once, and go on being heard.** *That is a reason for repetition that we did not have.* It is not there to be kept, or to be liked. It is what the break is made of.
+> 3. **A ceiling on any known song.** If it has L notes and the ear sees R of them, no run-up can come more than L/R times without overlapping itself. **So no one place in it can go on saying more than about log₂(L/R) bits:** two hundred notes and a reach of eight, some 4.6.
+> 4. *"For ever" is for an ear that never forgets and keeps a book for this song alone* (research vectors). If its book is pooled with all the music it has heard, what is left moves toward custom's own surprise at that place. **Whether it keeps such a book is now the thing that could sink the page** (deep reading).
+> 5. *At the size of a line,* as the page below has it, sections 2 and 8 are at risk.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* A44 found a hole. Everything in our equation is one-way, so it runs out, and "it cannot say what brings anybody back". This page offers one thing that does not run out, and that grows.
 

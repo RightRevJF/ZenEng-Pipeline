@@ -18,7 +18,9 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_14_once_is_a_slip.md: a return is a witness; what a tune can ask without words, and what a dropped note says (checked and mended; ledger A52)
 - CANDIDATE_15_a_stop_that_came_too_soon.md: question and answer in notes alone; forwards an answer, backwards a rhyme (checked and mended; ledger A53)
 - CANDIDATE_16_a_song_makes_its_own_words.md: a sign means what the song has always used it for; the first time nothing; the small grammar its own, the large one borrowed (checked and mended; ledger A54)
-- CANDIDATE_17_what_grows_when_a_song_is_known.md: the broken promise is the last thing in a song to go quiet, and it grows louder first (waits for a check; ledger A55)
+- CANDIDATE_17_what_grows_when_a_song_is_known.md: the broken promise is the last thing in a song to go quiet, if it is a small one and is walked up to as the kept ones are (checked and mended; ledger A55)
+- THE_WITNESS.md: A51 to A55 on one page as they stand after their checks, for the hostile reader
+- NOTE_from_two_physics_papers.md: what the maintainer's reading hour of 30 Dec brought; not a candidate
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate
