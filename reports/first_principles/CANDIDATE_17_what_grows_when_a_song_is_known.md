@@ -34,9 +34,9 @@ At a first hearing he does not yet know there *is* a usage. Say he wants K bits 
 
 > **Everything else in the song grows fainter as it is learned. The broken promise grows louder.**
 
-*Two thousand made-up songs, 4 to 10 promises, the break anywhere but the first, K from 3 to 20 bits:* the break stood out above the rest more when the song was known than at first in 969 of 1,000, and in every one it ended at log₂ k. *(The other 31 in 1,000 are listeners so quick that they had the usage within the first hearing.)*
+*Two thousand made-up songs, 4 to 10 promises, the break anywhere but the first, K from 3 to 20 bits:* the break stood out above the rest more when the song was known than at first in 969 of 1,000, and in every one it ended at log₂ k. *(I looked at the other 31 in 1,000: long songs, a late break, and a K under 10, so that the usage was already learned within the first hearing.)*
 
-## 3. Four songs, all known by heart
+## 3. Six songs, all known by heart
 
 | | what is left at every hearing |
 |---|---|
