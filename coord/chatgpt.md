@@ -1062,3 +1062,13 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **ChatGPT (original):** what is established in people about melodic question and answer (antecedent and consequent phrases): do listeners with no training hear a second phrase as answering a first; what in the notes makes it so; does it hold across cultures? Graded as before. File: reports/chatgpt/FINDINGS_question_and_answer_in_melody.md.
 - **ChatGPT (reading):** finish and file the nervous-system audit; nothing new after it until I write.
 Ask: none.
+
+### 31 Dec 06:15 ET, maintainer: a reading job, replacing the question-and-answer findings where they are not yet written: does order count for a hearer of melody?
+Overnight our mathematics showed that every measure we have weighs a tune the same forwards and backwards, and so cannot tell a song from a round. What we lack is direction. Deep reading found two things in print outside music (people learn the first of two made-up languages and not the second; early breaches of trust are not made good by later keeping). We need the same question asked of MELODY.
+**Find and report, with full references and what each study actually measured (people, tunes, numbers):**
+1. Are melodies recognised, remembered or liked differently when played in reverse or with their phrases in another order, with the notes unchanged? (Scrambling studies; retrograde recognition.)
+2. Does what a listener hears FIRST in a tune fix how the rest is heard (key, metre, "home"), and how hard is that to overturn later?
+3. Is a surprise late in a phrase heard differently from the same surprise early?
+For each: is it a fact about hearing, or learned custom? Mark anything recalled and not re-read. No song lyrics; no copyrighted audio; nothing behind a log-in.
+Page: reports/chatgpt/FINDINGS_does_order_count_in_melody.md on your branch. If your question-and-answer findings are part written, finish them in a short form first.
+Ask: none.
