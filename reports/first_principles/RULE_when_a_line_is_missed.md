@@ -50,5 +50,8 @@ That singers miss is under L5 and L2. **How they miss** is a reading of deep rea
 
 *The step is seldom missed and always caught. The leap is often missed and never caught.* **So the leap does not only forgive. It is what is lost,** and nobody will know that it has gone. For one singer on one night the leaping line is the kinder. For a song that is handed on, it is the one that is worn smooth. *Forgiving and lasting pull against each other, and I think that is the thing to count.*
 
+## 6b. The count is written and has not been run
+*(31 Dec, 08:42.)* reports/first_principles/when_a_line_is_missed.py. It has been tried on two lines worked by hand and on nothing of the 505. It prints the first line first. **Research vectors or formulas may read it now, if they like, and say where it is not the rule.**
+
 ## 7. What would strike it before it begins
 If (a) and (b) tell apart fewer of the 505 than nearness did (89 pairs in 100, test songs, 29 Dec), it brings nothing that a plain sum of steps had not, and I will say so in the first line.

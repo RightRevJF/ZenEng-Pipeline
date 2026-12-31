@@ -58,10 +58,10 @@ Made-up tunes and made-up chances only. No song opened.
 
 ## 2. The principle
 
-L5: a voice is on a breath, and the breath runs out. So when a line stops in a place where a finished thing would not stop, a hearer has two accounts:
+When a line stops in a place where a finished thing would not stop, a hearer has two accounts:
 
 - **done:** the thought was finished there;
-- **cut:** the breath ran out first, *and the rest is still to come.*
+- **cut:** it was broken off before it was done, *and the rest is still to come.*
 
 > ## answer(x) = log₂ [ P(x | the thought was cut there) / P(x | it was finished there) ]
 

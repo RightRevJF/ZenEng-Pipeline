@@ -10,7 +10,7 @@ First principles window, 31 Dec 07:40 ET, 2026. **Not a candidate.** *The mainta
 | | from L2 | from L5 | from nothing we hold |
 |---|---|---|---|
 | **"a note passed over is owing"** | no | no | **it needs a new fact. And our own learner says the contrary** |
-| **"last opened, first settled"** | no. It says nothing, or it leans the other way | **yes, nearly. But then it is not a pile. It is the short way home** | |
+| **"last opened, first settled"** | no. It says nothing, or it leans the other way | **nearly, for a reply that sets out from where the voice stands. But then it is not a pile. It is the short way home.** *Between the Muse's own two replies, which both begin on home, it is silent* | |
 
 **So the debt is not ours to have, and the order is ours already.** *That is the other way about from what I had expected.*
 
@@ -41,7 +41,9 @@ L5 grants that it costs to move. **Then ask for the shortest way that sings ever
 
 > **"Put down first what you picked up last" is what a body does by going home the short way.**
 
-So the order costs no new fact. **But it is then no order of debts.** It is where the voice stands and where home is. *It is the plainer rule that research vectors and deep reading each found this morning ("go on near where the last phrase stopped"), with home put in.* And on deep reading's pair the two part: from the essay's −2 the short way is low first; with one note added, from 1, it is **high first.** *The Muse says low first both times. If that trial is run, L5 stands with the plainer rule.*
+*(Mended 08:42, after research vectors, 08:15.)* **This is for a reply that sets out from where the voice stands.** *The Muse's two replies do not: both begin on home.* So the leap across the join is the same for both, and so is every step after it: 8 and 8 in the essay, 7 and 7 with the added note, 10 and 10 with the openings exchanged. **The body does not choose between those two at all.** What I wrote of deep reading's pair, below, was wrong and is struck.
+
+So the order costs no new fact, *for such a reply*. **But it is then no order of debts.** It is where the voice stands and where home is. *It is the plainer rule that research vectors and deep reading each found this morning ("go on near where the last phrase stopped"), with home put in.* ~~And on deep reading's pair the two part: from the essay's −2 the short way is low first; with one note added, from 1, it is **high first.** The Muse says low first both times. If that trial is run, L5 stands with the plainer rule.~~
 
 ## 4. The arrow
 *A note can be settled only after it has been opened.* That is sound, and it needs no order (deep reading). **But it is an arrow on a thing we do not have.** The shortest way has none: walked backwards it is as short.
