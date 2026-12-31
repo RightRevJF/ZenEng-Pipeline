@@ -39,3 +39,11 @@
 - **Q A backwards ends on 0 and so does Q A.** Its two lines begin differently and end alike, as A53 says: a rhyme. But a rhyme may be called an answer too. That is what (b) tests.
 - **P and P′ differ in more than whether they begin as Q.** P′ falls from the top, P climbs. The order of the notes is not matched.
 - **Q Q ends on a question,** away from rest, and the others end on 0. So a "yes" for any of the others may come from the ending alone. (a) rests on more than its answer, and that is said.
+
+## Amendment, 31 Dec 03:01 ET, before anything is run (test songs, after first principles 02:35 and research vectors 03:01): the pair that tells the stop from a count of openings
+- **A seventh version, to its own people (at least 60):** **Qh A,** where Qh = 0 1 2 4 3 **0** is the question brought home, one note different (first principles' 02:35, point 4). A is unchanged: 0 1 2 4 1 0.
+- **Why it tells:** a count of shared openings gives Q A and Qh A the same, since A quotes both alike. A53 as mended (its sign law, checked exact by research vectors) gives them answers of opposite sign: after a line that stops short, A answers; after the same line brought home, it does not.
+- **Forecast, staked by test songs (first principles' and research vectors'):** **(d)** Q A is called an answer more often than Qh A, one-sided two-share test at 0.05.
+- **Forbidden:** as often or less. Then what people hear as an answer is a shared opening, and not a reply to a stop.
+- **Said now:** Qh A ends at rest twice, and Q A only at its end. A hearer who takes "answer" to mean "comes home after not coming home" will part them for that reason, which is A53's own reason. No other difference is between them.
+- Nothing else changes.
