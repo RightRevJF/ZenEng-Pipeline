@@ -35,7 +35,30 @@ FORECASTS (written 31 Dec 05:5x ET, before any run):
   F5  the algebra above: swapping two unlike neighbours changes what he holds by
       (w_t - w_(t+1)) to 1e-12, for every a and every place tried.
 
-RESULT: (to be written after the one run)
+RESULT (one run, 31 Dec 05:37 ET, at 6198ae252; F1, F2, F3a, F4, F5 held; F3b FAILED as written
+and is not re-formed):
+  F1 held: 6.5182 wherever the break stands; 8.3706 at all 28 placings.
+  F2 held: 0 at a = 1; -0.83, -0.30 at a = 0.5, 0.75; +0.18, +0.27, +0.32 at a = 1.25, 1.5, 2.
+  F3a held in all 15 cases.  First count most (a > 1): the break first costs more and leaves
+      him less sure (a = 1.5, k = 8: 8.27 against 6.16 bits; p ends 0.658 against 0.805).
+      Last count most (a < 1): the break last costs more (a = 0.75, k = 8: 7.56 against 5.64;
+      p ends 0.807 against 0.940).
+  F3b FAILED as written: "one way at every step" came out so in 6 cases of 15 only.
+      Looked at afterwards (a diagnosis, not a forecast): in all 15 the cost moves one way at
+      every step BUT THE LAST, and the last step is a tie (2e-15 at most).  It is a tie by
+      two lines: from any p and for any g, a keeping and then a break have chance
+      p (1 - g)(1 - p), and so have a break and then a keeping.  THE LAST TWO HEARINGS CAN
+      ALWAYS CHANGE PLACES AT NO COST, whatever his weights.  I had not seen it.
+  F4 held: a = 0.75: 7.60 early, 8.94 late.  a = 1: 8.37 and 8.37.  a = 1.5: 9.48 early, 7.66 late.
+  F5 held: 2e-16.
+What it says:
+  - Deep reading's note holds.  "Exactly when the weights are not all alike" is proved above,
+    with one small widening: g = 1/(t + c) for any constant c keeps the weights alike.
+  - The sign is a rule in this family: first count most, early breaks are the dear ones;
+    last count most, late breaks are; all alike, neither.  C15's whole-song twins part by it
+    (9.48 against 7.66 bits at a = 1.5).
+  - One thing the note did not have: the last two hearings are always twins.  An arrow in the
+    sum needs at least three hearings.
 """
 import itertools, math
 
