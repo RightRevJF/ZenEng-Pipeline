@@ -1,6 +1,6 @@
 # The small rule a song keeps
 
-First principles and learning progress, 31 Dec 2026, second draft, 14:50 ET (the first was 13:52), at the maintainer's 13:22 and 14:15. **For judging research tonight, after A54 and A52.** Not a candidate and not an A56. Made-up lines only; no song opened. *Checked so far: section 4 and section 2's law (research vectors, 14:0x and 14:4x), the count in pieces (deep reading found it, research vectors checked it).* Counts: `small_rule.py`, `small_rule_2.py`; ten forecasts, each written before its run; all held.
+First principles and learning progress, 31 Dec 2026, second draft, 14:50 ET, with small mends at 16:00 (marked), at the maintainer's 13:22 and 14:15. **Signed by learning progress, 14:53.** **For judging research tonight, after A54 and A52.** Not a candidate and not an A56. Made-up lines only; no song opened. *Checked so far: section 4 and section 2's law (research vectors, 14:0x and 14:4x), the count in pieces (deep reading found it, research vectors checked it); the whole page by formulas (14:53).* **"L2 in pieces" is pending the writer's word.** Counts: `small_rule.py`, `small_rule_2.py`; ten forecasts, each written before its run; all held.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* four windows came to one place, a small rule of the song's own kept at several joins. This page says what it is, what it costs to find, and where its reason must stand.
 
@@ -34,11 +34,11 @@ First principles and learning progress, 31 Dec 2026, second draft, 14:50 ET (the
 > The rule's proof, if it is always kept: log₂ C(J, k), the number of other ways to deal the same k echoes among the J joins. M: how many ties he might be listening for.
 
 - **Two things are to be found. *That* lines echo:** he has it at the first echo, for three notes alike are hardly chance. ***When* they echo:** this is the rule, and it proves less than one bit a join, however sharp the opening.
-- **By turns it proves nothing.** *(Learning progress, PROVED.)* "Every other line opens like the last" makes the very same bets. Of the 35 ways to lay four short stops among seven joins, the regular one scores 0; seven, and the song above is one, score the whole 5.1. *That middle comes from regular habits being cheap to say (research vectors), and it is about one sign, not about the lines. We do not claim it as our middle.*
+- **By turns it proves nothing.** *(Learning progress, PROVED.)* "Every other line opens like the last" makes the very same bets. Of the 35 ways to lay four short stops among seven joins the regular one scores nothing. *(Mended 16:00.)* How much the others keep depends on which plain habits he is taken to hold: against four of them the song above keeps all of its 5.1; against three others, 23 of the 35 do (formulas); **against thirteen, each paid for, our song keeps 3.9 and no layout more than 4.6** (learning progress). *That middle comes from regular habits being cheap to say (research vectors), and it is about one sign, not about the lines. We do not claim it as our middle.*
 
 | kept at | joins | the most it can teach | sure at 19 to 1 (4.2 bits)? | the ear's price in print (15 to 20 keepings in a row)? |
 |---|---|---|---|---|
-| the joins between eight lines | 7 | 5.1 bits | only if he listens for this alone | **no: here he learns a habit** |
+| the joins between eight lines | 7 | 5.1 bits, less the habits | **on the very edge, even if he listens for this alone** | **no: here he learns a habit** |
 | every half-line too | 15 | 12.7 | among some 300 ties | **the bottom of it** |
 | every quarter-line | 31 | 28 | yes | yes |
 
@@ -73,6 +73,7 @@ First principles and learning progress, 31 Dec 2026, second draft, 14:50 ET (the
 
 *For the gap between lines is the one time when the line asks nothing of him.* **That is one thing out of the three or four that a person can hold** *(deep reading).*
 - **Against the mirror** (the song sung from its end: *if a line begins cut short, it ends as the last one ended*): the same, one piece lighter as sung. *In bits it needs one thing more, that openings and endings carry the same news* (research vectors). *Teaching cannot choose between the rule and its mirror: the deals are the same.*
+- *(Added 16:00.)* **A third reason, deep reading's (15:21), against the mirror:** begin the line with what he knows and end it with what is new, and he never holds both unjoined. A like opening does that. A like ending does the contrary. *(Checked by research vectors. Pending the word in L2. It is gone once he foresees the figure.)*
 - **One who KNOWS the rule is another matter.** After a full line he need hold nothing. A reason given early tells him so early, and he can put the opening down: on the average it saves him (1 − p) pieces at every join in the line, and at his worst moment nothing. **So: a rule that the song must teach, reason last. A custom that all bring with them, the reason may come early.**
 
 ## 5. What else was asked
@@ -87,11 +88,12 @@ L1 and L2. **And two suppositions, not on the list:** that he learns as he liste
 
 ## 7. What it says that is new, and what would break it
 **Two songs of the same lines and the same echoes, dealt the same way.** In one the reason is the last thing in the line. In the other it is the first (a line that starts late). Asked which of two new lines goes on as this song does, *no taste asked,* people do better with the first. **Forbidden: no difference.** *Print leans that way already, so it is no bold stake.* **The bolder one is the turning:** for a custom that everybody knows, the early reason does at least as well. **Forbidden: worse there too.**
+*(Added 16:00, learning progress.)* **A warning for any such trial:** with tones, people who had been told a rule of this kind could not reliably say where it broke, and their brains could. *So a guess at "which goes on as this one does" would show that he cannot say it, and not that he has not found it.*
 1. **People do not carry the least.** One who keeps the whole last line has the reason for nothing, wherever it stands.
 2. **"It stopped short" may be no piece at all,** but a feeling that costs nothing. *Deep reading found nobody who has tried it. If so, section 4 falls, and only the second reason (neighbours) is left.*
 3. **The gap may not be empty.** If he uses it to go over the last line, "the line asks nothing of him" is false.
 4. **The sign was named beforehand, by us** (A54's own weak place).
-5. **The best plain habit may be one that we have not thought of.** *Learning progress would strike here first.*
+5. **The best plain habit may be one that we have not thought of.** *Learning progress would strike here first, and has since tried thirteen; formulas shows that the count hangs on it.*
 6. **"Short" is one kind of reason.** Any mark at the end of a line would do. *So this cannot say why songs stop short.*
 
 ## Changed since the first draft

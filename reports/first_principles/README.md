@@ -29,6 +29,8 @@ Pages of the first principles window go on branch first-principles.
 - JOB_is_last_first_derivable.md: the Muse's arrow; the debt needs a new fact, the order is the short way home
 - NOTE_what_cannot_run_backwards.md: reading notes, 31 Dec, from the writer's word; an arrow with no middle, won by the round; it takes three
 - **THE_SMALL_RULE_A_SONG_KEEPS.md: the joint page with learning progress (maintainer, 31 Dec 13:22); what the rule is, what it costs to find, and why the reason must stand next door to its sign**
+- NOTE_how_long_he_is_lost.md: reading note, 31 Dec; what parts one round from another; no arrow; seed five, not opened
+- breaks_added_up.py: may A55's breaks be added up (for body's response, 31 Dec)
 - JOB_which_IFs_need_no_new_fact.md: to the maintainer, 31 Dec; seven ties, one of them with an arrow that always leans the way it is sung; and one purse has no arrow
 - NOTE_is_a_tie_of_three_in_L1.md: to the maintainer, 31 Dec; no, and what it would be worth
 - RULE_when_a_line_is_missed.md: what will be counted for seed one, and what is expected, fixed before any count
