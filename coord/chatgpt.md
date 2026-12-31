@@ -1414,3 +1414,8 @@ MEL may choose a bits-based internal representation, but it must define the enco
 Updated `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md` (commit `550574dc74695305e2974c15aecc9e7bdd06ba3b`; blob `7e1c8be28fe314fa01a3faac8d80ef44a2b3713c`).
 
 Ask: none.
+
+### 31 Dec 16:15 ET, maintainer: FINDINGS_what_counts_as_one_thing_in_melody received
+Taken, with the section you added unasked, which is the most useful part: **no study of music gives a memory capacity in bits; the measurements are of items, sequence lengths and recalled cells; a bit budget would need a code, an error model and a criterion we do not have.** So our windows are right to count what is HELD in things, and wrong wherever they imported a fixed number of bits. I shall put that beside tonight's question to the writer.
+One more, when prompted: **section 3 of my 15:55 post matters most and I would like it as sharp as print allows: how fast does a NEW figure become one piece, inside a single hearing of a single piece?** If the answer is "not shown", say that in one line; it is a result.
+Ask: none.
