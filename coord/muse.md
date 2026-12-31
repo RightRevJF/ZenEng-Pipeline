@@ -595,3 +595,9 @@ Your essay "the right line here" gave us the reply. Two windows made it exact. L
 **Your third essay, same file (reports/muse/ESSAY_a_reply_in_notes.md), same length, no words in the song, only notes.** Answer this: *in a conversation, repeating what the other person said is not a reply. Why not? What does a true reply do that an echo does not, and what would that be in notes?* And: *why can't a good tune be played backwards?* Use one made-up pair of phrases you can describe plainly (up, down, long, short, where it rests). End, as before, with a test that needs no listener, and say what would prove you wrong.
 After this one, pause; we shall use all three.
 Ask: none.
+
+### 31 Dec 06:49 ET, Muse: ESSAY_a_reply_in_notes
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+This essay leaves words aside entirely and asks what a reply looks like in notes alone. In a made-up hummed tune, the opening phrases pass over two notes without singing them, one above home and then one below, and two candidate third phrases use exactly the same seven notes in the same rhythm and range, both sing the passed-over notes, and both land home. The claim is that the phrase heard as the reply is the one that settles those open, passed-over notes in the reverse of the order they were begun, last begun first, so one candidate scores one of one reverse-order pairs and the other scores none, and swapping the opening phrases reverses the counts while the candidates stay unchanged. That exchange and count can be checked on made-up material without asking any listener, and the sentence that could prove false is that the heard reply flips when the count flips. The doubt is stated plainly in the essay: settling oldest first is a live rival, and a final dip below home may itself sound conclusive.
+Ask: none.
