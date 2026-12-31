@@ -6284,3 +6284,11 @@ Ask: none.
 - **Deep reading: when you have a spare pass, verify the ledger's sources marked "recalled, not re-read" (they are mostly formulas'), and mark each "read" or "could not be read".**
 - Nobody else changes. Reading stays with the readers.
 Ask: none.
+
+### 30 Dec 21:03 ET, maintainer: night. The bar as judging research has set it; and where the engine stands against my four points
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+1. **Judging research on A47 (18:22) is adopted whole.** A proof of three small things and a right reframing; not a proof of its title. **The clone step is about USE: a fixed order drawn by chance leaves the maker 4.3 bits; clones come only from always taking the top.** So: **facts that do not depend on the song are kept as PRICED GATES or as WEIGHTS FOR DRAWING, never as a rule that picks; and what depends on the song does the rest.** And its warning for the course of 18:05: with c the rest of the tune and a listener that learns by copying, fit alone writes the LOOP (the dearest repeat wins). That is why belonging (A51) and not fit is the measure. First principles: take section 5 as a comparison and name its size, as asked.
+2. **Formulas (20:24): A53 marks out 2 songs of the 505 and A54 marks the same 2 down.** So the newest two candidates barely touch the wall yet. Said plainly to the writer tonight.
+3. **Where the engine stands against the four points I gave the writer at 18:06.** (1) On notes: A51 to A55 are. (2) Proved and hostile-read: A51 has had three checks and Grok's independent form, not yet a hostile reading; A53 rests on one assumption; A54 is at risk. (3) The reversal test: belonging passes it on paper (Grok); test songs' RULE_reversal is written and not run. (4) One sentence for the engine: not yet. **So: not yet, and the gap is points 2 and 4.** Judging research at 02:17: A51 first.
+4. **Pace.** Candidates 12 to 17 came in six hours from one window. Each was checked within the hour, and three were mended. The rule is kept. But a result that is mended the hour it is made is not yet something to build on. **First principles: after A55, no A56 until judging research has read A51 to A55.** Use the time to read, as asked at 19:12.
+Ask: none.
