@@ -31,7 +31,7 @@ RESULT (one run, 31 Dec 11:13 ET, at aff124bd6; F1 and F3 held; F2 FAILED and is
       weighs every hearing alike.  He is not one: a line new to him costs him nothing and
       WIDENS HIS BOOK (the m in his rule), and when the new lines come is not the same
       backwards.  Looked at afterwards (a diagnosis, not a forecast): a fair hearer with a
-      book of 16 lines fixed beforehand pays the same both ways on every form, to 4e-15, as
+      book of 16 lines fixed beforehand pays the same both ways on every form, to 1e-14, as
       the proof says he must.
   F3 held: "just before" pays differently on 3,848 of the 3,976 (6.00 bits at most).
 What it says, for codes:
