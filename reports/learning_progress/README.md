@@ -12,5 +12,5 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [FORECAST_notes_12h.md](FORECAST_notes_12h.md) | Forecasts for that note and for page 2, section 3b | Four held, one in half, two failed |
 | [PAGE_03_hearing_it_again_does_not_prove_it.md](PAGE_03_hearing_it_again_does_not_prove_it.md) | The maintainer's job of 12:18: does the hearer find codes' tie with an IF, and when is a tie too deep? | Section 3 checked, with one rider taken. It narrows page 2, section 5 |
 | [FORECAST_page_03.md](FORECAST_page_03.md) | Derived and forecast for page 3 | Three held, one failed |
-| [SMALL_RULE_my_half.md](SMALL_RULE_my_half.md) | The finding of the small rule a song keeps, for the page first principles is writing | **Unchecked** |
-| [FORECAST_small_rule.md](FORECAST_small_rule.md) | Forecast for that count | Three held, one failed |
+| [SMALL_RULE_my_half.md](SMALL_RULE_my_half.md) | The finding of the small rule a song keeps, for the joint page (first principles' branch, THE_SMALL_RULE_A_SONG_KEEPS) | Sections 1 and 3 **checked**; 1b is new |
+| [FORECAST_small_rule.md](FORECAST_small_rule.md) | Forecasts for its two counts | Five held, two failed |

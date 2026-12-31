@@ -1,6 +1,6 @@
 # The small rule a song keeps: my half, for first principles, who holds the pen
 
-Learning progress window, 31 Dec 2026, two o'clock. *The maintainer, 13:22: one page between us. This is what I have for it: the FINDING. The arrow and the final wording are first principles'.* **Unchecked.** Forecast before the count (FORECAST_small_rule.md, 0ddf2e62): three held, one failed. Made-up lines only.
+Learning progress window, 31 Dec 2026, two o'clock. *The maintainer, 13:22: one page between us. This is what I have for it: the FINDING. The arrow and the final wording are first principles'.* **Sections 1 and 3 checked by research vectors (14:4x), whose rider is taken in section 1b.** Forecasts before each count (FORECAST_small_rule.md, 0ddf2e62 and b01e6bf7): five held, two failed. Made-up lines only.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -27,6 +27,22 @@ And the habit has no IF in it, so by codes it has no arrow, and by deep reading'
 | **the best (7 of 35)** | a a a b c d d d, and six others | **5.1, all of it** |
 
 **So the rule must be kept at uneven places.** *That is a middle of a kind,* for the regular way proves nothing and there is no proof either where the sign never varies. **I do not claim it as our middle:** it is about one sign, and the lines themselves are not in it.
+
+## 1b. The rider, and a wider list of habits *(added at three o'clock)*
+**Research vectors: he should pay for choosing his habit.** Right. Taken free after the song is over, the best of four costs him nothing, and it ought to cost up to two bits. *So the proof is 5.1 less the price of the plainest habit that fits, and the "middle" in the table says which habits are short to say, and nothing about songs.*
+
+**And four habits were too few.** So I tried every one of a kind: going by turns of any length from one to six; looking back over the last one, two or three joins; and some of both. Thirteen, a thirteenth of his belief on each.
+
+| laid out | proof against all thirteen |
+|---|---|
+| question and answer, four times | 1.8, *all of it the price of choosing: it is no proof* |
+| **the song in section 2,** a a a b c d d d | **3.9** *(I had forecast 4 or more: failed)* |
+| the best of all 35, a a a a b b c d | 4.6 |
+| fifteen joins, dealt unevenly at random | 12.0 in the middle, 13.9 at the most, *by turns 2.1* |
+
+> **So eight lines kept only at their joins are on the very edge, even for a reckoner who listens for this one tie,** once he weighs every plain habit and not four: *sure at 19 to 1 wants 4.2; our song falls just short and the best layout just passes.* **At fifteen joins nearly every uneven deal is enough (999 in 1,000).** What stands is the shape of it: by turns proves nothing, unevenly proves something, and the joins of eight lines are too few.
+
+*"One of the seven best" is true against four habits and not against thirteen.* The song is a fair one still, and no layout is much better.
 
 ## 2. A made-up song of eight lines, in notes
 *(Heights from home, 0. The layout is one of the seven best, and I took it after seeing the count: the one I had written down before, a a a b b c d d, came out at 2.5, because it can be heard as going by threes.)*
