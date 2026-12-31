@@ -45,7 +45,7 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 
 > **"A listener goes on keeping the beat when some of the notes leave it, until too many leave."**
 
-It says nothing of pleasure. It is about what he does. *The writer knows better than any of us what it is for a steady beat to hold while single beats fall off it.*
+It says nothing of pleasure. It is about what he does.
 
 ## 6. What mathematics it would allow
 **A middle with a reason, and no number set by hand. No arrow measured.**
