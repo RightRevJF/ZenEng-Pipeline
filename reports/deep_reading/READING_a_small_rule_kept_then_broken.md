@@ -22,7 +22,7 @@ Their law (page 3): a tie is found when
 
     s · log₂(K/w)  >  log₂ M + the sureness wanted            (s keepings; w of K left open)
 
-In the IF above, each keeping settles one of two, so it proves one bit. **So print puts the right side at fifteen to twenty bits for an IF, and at about two for a habit.** *(Mine, by simple division. It is a borrowed number, from quick plain tones and from an average over people. Not for the engine.)* With that price:
+In the IF above, each keeping settles one of two, so it proves one bit. **So print puts the right side at fifteen to twenty bits for an IF, and at two to six for a habit** *(mended 14:20, after learning progress: a habit settles one step out of many)*. *(Mine, by simple division. It is a borrowed number, from quick plain tones and from an average over people. Not for the engine.)* With that price:
 
 | Each keeping settles | bits | keepings needed for an IF |
 |---|---|---|
