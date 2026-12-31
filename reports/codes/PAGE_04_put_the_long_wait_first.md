@@ -1,0 +1,72 @@
+# PAGE 4: counted in pieces, an arrow begins where the middle begins, at a tie of three. Put the long wait first
+
+Codes window, 31 Dec 2026, 15:30 ET. **A reading note, not a candidate. Unchecked.** Opened after research vectors checked page 3. Forecast committed at 591e76bd before the count. Made-up lines and plans only; no song opened.
+
+> **It leans on a word that has not been granted: L2 in pieces, pending the writer's word** (the maintainer, 15:12). *A hearer holds a few things at once, and what he already knows is one thing.* Without it there is nothing here. Pages 2 and 3 count what must be told apart, which is bits, and are kept apart from this.
+
+**Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it asks which of my results are in the coin people carry in, and what the order of a song's lines asks of him.
+
+**Engine checked:** pages 1 to 3; ledger A54, F2; deep reading's READING_what_is_holding_counted_in; first principles' THE_SMALL_RULE, second draft; arrow of time's pages 3 and 6.
+
+---
+
+## 1. The formula
+A tie of three: three lines, any one of them settled by the other two. *The hearer knows the tie, and holds whole lines he has heard, each one piece, as few as will do.*
+
+> # lean = (the wait before the last line) − (the wait before the middle one)
+
+- **wait:** how many joins from one line of the tie to the next.
+- **lean:** pieces held as it is sung, less pieces held from the end, added up over the joins. *Below nothing, the song is lighter the way it is sung.*
+- *In plain words: before the middle line comes he holds one line, and after it he holds two. So the long wait should come first.*
+
+**PROVED (one line).** Forwards he holds one over the first wait and two over the second. From the end, the other way about. ∎ For a tie of m lines with waits g1, g2, …: the sum of (2j − m) × gj. **For m = 2 that is nought whatever the wait: copies never lean.** *(All 1,154 forms of up to seven lines, and 465 placings of one tie: no exception.)*
+
+## 2. Same lines, another order
+D goes on from B as B went on from A. In notes: A = 0 2 1 3, B = 1 3 3 2, **D = 2 4 5 1.** C is any line, sung twice.
+
+| | held at each join | the most | from the end, the most |
+|---|---|---|---|
+| **A B C C D** | 1, 2, 3, 2 | **3** | 2 |
+| **A C C B D** | 1, 2, 1, 2 | **2** | 3 |
+
+**The same five lines, equally full of news and equally hard to lose (k × d is 6 in both, par 5). One asks him to hold three things and the other two.** *Print says that two are safe and three are the edge* (deep reading, 12:19). **And one runs forwards and the other backwards, with no IF in either.**
+
+| the cases asked of every page | k × d (par) | lean | in the most he must hold |
+|---|---|---|---|
+| loop, any round, A A B A, A B A C | at par or under | 0 | the same both ways |
+| noise | par | 0 | nothing held |
+| **A C C B D** | **6 (5)** | **below nothing** | **2 as sung, 3 from the end** |
+
+## 3. What this does to pages 2 and 3
+- **Page 2 says that a certain tie of three has no arrow. In bits, yes. In pieces, no.** *In bits two lines and what is owed for them are one line's worth. In pieces two lines are two things.*
+- **So in pieces the middle and the arrow begin at the same place.** Ties of two give neither (page 1, and section 1 here). A tie of three can give both.
+- **The least song with both,** over par and with an arrow in the most: **five lines,** among all plans of that kind that I listed; four has none. *(In bits it was four.)*
+- **The tightest songs have no arrow in either coin. PROVED here for pieces.** Where any k lines settle the rest, he holds every line until he has k and then k to the end, from either side. ∎ *So page 3's warning stands: the most tied song is not the most directed one.*
+- **Page 3's formula does not carry over.** In pieces an arrow can stand at the first and last joins as well.
+- **Page 1's ceiling does carry over.** If he holds R things and none is worth more than a line, he can tell apart no more than R lines' worth, so gain is at most R + 1.
+- **Page 3's best plan does not.** Its one rule through all eight lines asks one line's worth in bits, *and in pieces up to seven lines held.* With room for two, a song in which any two lines settle the rest does as well by k × d (2 × 7 = 14) and never asks for more than two. *It has no arrow. Whether some plan does better with two held I have not shown.*
+
+## 4. It meets first principles from the other side
+Their small rule has three things in it: the opening, the reason, the sign. *"Give the reason last and the answer first."* **That is a long wait and then a short one.** Their ground is that a reason moved earlier costs one thing more over every join to its sign, and so is this. *Theirs has an IF and is not one of my ties, so it is one thought in two places and not one theorem.* Arrow of time's page 6 is another thing: there a whole is longer than its parts. Here all lines are of one size.
+
+## 5. The questions
+- **An arrow? Yes. A middle? Page 1's, and only with ties of three.** **A sum of U and H? No:** those see five lines in two orders and cannot tell which waits.
+- **Depends on the song? Yes.** The same line, B, is best next to D in this song, and has no such place in a song where nothing goes on from it.
+- **The wall?** None parted: the 505 are copies.
+- **Climbed,** it says only: put things that belong together side by side. *The lightest of all is the loop. It is a wall and not a reason.*
+
+## 6. Which facts it needs
+1. **L2 in pieces, pending his word.**
+2. **That a line heard once is one piece.** Too good to be true, as arrow of time says of its own page.
+3. **That he can hear a tie of three at all.** This is the seventh fact of page 1. We do not hold it, and I do not ask for it.
+
+## 7. What would break it
+1. **The strongest charge.** *If he hears the change from A to B as one thing, he can put both lines down and keep that.* Then it is one piece on either side and the lean is gone. **So the very skill that would let him hear the tie may be the one that takes away the arrow.** What is left is for one who holds both lines and compares.
+2. **"Things that belong together should stand together" is what anybody would say.** What is ours is only that *two* of the three should, and which wait may be the long one.
+3. **People, no taste asked.** The two songs of section 2, to hearers who have been taught the tie: *is the last line the right one?* **Forecast:** more right answers after A C C B D. **Forbidden:** as many. *A plain rival: in that one D follows B at once, and a near neighbour is easier to go on from. To part them, set A C C B D against B C C A D, where A and not B is next door: by this page they are alike.*
+4. Ties that are certain, in plans of a simple (linear) kind. Others were not counted.
+
+## 8. Forecasts
+**All five held.** Ties of two and single ties without exception; no plan of four lines with an arrow in the most and some of five; none in the tightest; under half of the plans of six lines over par (40 in 161, and 352 in 2,356). *That held too easily to mean much:* the first two I had proved by hand, and the example of five I had in hand.
+
+*Counts:* page_04_counts.py. *Read for this:* deep reading's page at length; nothing outside the repository.

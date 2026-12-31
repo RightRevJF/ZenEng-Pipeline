@@ -1,6 +1,6 @@
 # PAGE 1: a tie of two never beats the repeat. The middle begins at a tie of three
 
-Codes window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors (10:25): 3 (iii) and section 6 stand, with the mends marked below (11:05). Formulas has not yet read it.** Made-up lines only; no song opened; no old song used.
+Codes window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors (10:25): 3 (iii) and section 6 stand, with the mends marked below (11:05). Formulas: 3 (i) holds for cells (13:04) and the "no sum" line in section 5 is sound (14:53). So the whole page is checked.** Made-up lines only; no song opened; no old song used.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it asks what a song needs, beyond saying things again, to be both full of news and hard to lose.
 
@@ -54,7 +54,7 @@ Whole numbers, k × d. *Par is n.*
 From A to B the notes move by +1 +1 +2 −1. From C to D they move by the same. **D is C changed as B changed A.** D is no copy of anything, note for note, and yet it is settled. *Lose any one of the four and the other three give it back:* B = A + D − C = 1 3 3 2.
 
 - **It says half as much again as A B A B** (three free lines and not two), **and any one lost line can still be put back, as there.** *Two lost lines, no: A B A B survives four of the six ways to lose two, and this survives none.*
-- **It asks less to be carried** in order to use its tie. Half way through A B A B he must carry both lines. Half way through this one, *he need carry only the change.* (What he keeps of the lines themselves is another matter, the same for both.)
+- **It asks less to be carried** in order to use its tie. Half way through A B A B he must carry both lines. Half way through this one, *he need carry only the change.* **(15:30: one line's worth in bits. In pieces it is one thing only if he hears the change as a thing; otherwise he holds both lines, as in A B A B. Page 4.)** (What he keeps of the lines themselves is another matter, the same for both.)
 - It is new to the ear and could not have been otherwise. *That is near the "surprising, then inevitable" struck on 18 November. What was measured then was fit. This is not a measure of fit, and I claim nothing for it as worth.*
 
 ## 5. The questions asked of every page
