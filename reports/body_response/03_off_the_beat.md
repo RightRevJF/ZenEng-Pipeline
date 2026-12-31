@@ -28,7 +28,7 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 - Céspedes-Guevara and others 2023: 76 people. Partly found.
 - A review now under way says the hump "has not been consistently observed" (Etani and others 2026).
 
-**The finding that matters most to us is about PLACING.** Sioros and others (2022) took short pieces with several players in them, took out all the pushed notes, and then had a machine push notes at random, in various amounts. The originals were liked better than the plain ones. **The random ones were not:** in the authors' words elsewhere, no better than the "deadpan" versions. In the originals some players had held the beat (the back-beat never moved, the steady cymbal hardly) while others left it. The random pushing had spread the leaving over everybody. *An earlier study by the same group, with plain piano tunes, says the same: more than none is better, and there is "no simple relation" between how much and how good.*
+**The finding that matters most to us is about PLACING.** Sioros and others (2022) took short pieces with several players in them, took out all the pushed notes, and then had a machine push notes at random, in various amounts. The originals were liked better than the plain ones. **The random ones were "not as successful"** (the abstract; in a talk the authors went further and said no better than the plain). In the originals some players had held the beat (the back-beat never moved, the steady cymbal hardly) while others left it. The random pushing had spread the leaving over everybody. *An earlier study by the same group, with plain piano tunes, says the same: more than none is better, and there is "no simple relation" between how much and how good.*
 
 *About:* wanting to move, and liking. The two go together almost perfectly in these studies, so they may be one answer given twice.
 
@@ -54,7 +54,9 @@ A note off the beat is only *off* while the hearer still has the beat. So let n 
 
     what is felt  =  n × b(n)
 
-**Nothing at one end, since nothing has left. Nothing at the other, since there is nothing left to leave. More than nothing between. So there must be a top between,** whatever the exact shape of b. *(Two numbers are not being traded here, one against the other. The thing departed from is used up by the departing.)*
+**Nothing at one end, since nothing has left. Nothing at the other, if no one is left to hold the beat. More than nothing between. So there must be a top between,** whatever the exact shape of b.
+
+*Mended after deep reading's check, 16:24: the far end is not always nothing.* With **every** note of a piano tune pushed off, people still wanted to move more than with none, *while a click went on holding the beat* (Sioros 2014). **So b does not hang on how many leave but on whether somebody stays,** which is point 1 below, tried and borne out. *(Two numbers are not being traded here, one against the other. The thing departed from is used up by the departing.)*
 
 **Our own ledger has a law of this very form, and I do not think anybody has noticed that it has a middle.** By A55 (i), each break of a usage goes on saying log₂(N/m), where the usage was offered N times and broken m times. All the breaks together say
 

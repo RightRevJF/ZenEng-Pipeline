@@ -49,21 +49,31 @@ The older marks "have been seen across all species studied". Later work finds th
 *(That close repeats tire people of a piece of music: LIKELY. That mixing things in between cures it: CONTESTED.)*
 
 ## 4. About the hearer, or about particular music?
-**About the hearer, and about every living thing.** It owes nothing to music. *What I did not find is anybody who tried it on a line inside a song:* the same made-up line four times running, against four times with others between.
+**About the hearer, and about every living thing.** It owes nothing to music.
+
+*Mended 31 December, 16:35. I had written that I found nobody who had tried it on a line. Deep reading found four, and they are not of one mind (READING_does_a_line_tire, branch deep-reading):*
+- **For a gain at first:** a spoken phrase, eight times running, came to sound *more* like song than with others between, and never fell off (2024). Difficult music made to repeat its own bits, at once or later, was liked better (2013).
+- **For tiring after that:** the ear let go of a short figure by its third time running, but not of one twice as long (2016). Left to stop a loop when they liked, people stopped from boredom in nearly half the trials, and a new instrument coming in kept them about twice as long (2018).
+
+> **So, for a line: the first return makes it more of a tune, and best at once. Then it tires, the short figure sooner. Something new coming in brings the ear back.** *(Deep reading's words.)*
+
+**The law is SOLID. That it holds for a line in a song is LIKELY, and only after the first return.**
 
 ## 5. Does it follow from the six facts?
 **No.** L1 says when two things are the same to him. L2 says how much he can hold. Nothing says that the same thing at once is worth less to him. *That is one reason the loop wins everything we build.*
 
 *Candidate, for the writer to grant or refuse. I do not add it:*
 
-> **"What a listener has just heard moves him less if it comes again at once, and it gets its strength back when he has been elsewhere."**
+> **"What a listener has heard again and again moves him less, and it gets its strength back when he has been elsewhere."**
+
+*(Reworded after deep reading's check. My first wording, "if it comes again at once", would have made the second A of A A B A the weaker one, and nobody has shown that.)*
 
 Of the candidates so far, this is the one with the most behind it.
 
 ## 6. What mathematics it would allow
 Let x be how full he is of a line. Each hearing of it adds one. For each line that goes by after it, x fades to a share λ of itself. How much the line moves him when it comes is g(x): one when he is not full of it at all, less as x grows.
 
-**(a) It puts the loop at the bottom.** Eight places, half of x lost at each, g = 1/(1 + x). *Made-up numbers; only the order matters.*
+**(a) It puts the loop at the bottom.** Eight places, half of x lost at each, g = 1/(1 + x). *Made-up numbers; only the order matters. The table leaves out the gain at a first return, so A A B A stands lower in it than it should.*
 
 | | A A A A A A A A | A A B A A A B A | A B A B A B A B | A B C D A B C D | all new |
 |---|---|---|---|---|---|
@@ -91,8 +101,7 @@ Let x be how full he is of a line. Each hearing of it adds one. For each line th
 *Abstract only:* Eckert 2024, Becerra 2026, Madsen 2019, Montoya 2017, Hong 2026, Galak 2013, Chen and Redden 2024, Margulis 2013. The failed replications are from the public record (FORRT), not from the papers.
 *From our own files, not read again:* everything marked "on file" or "deep reading's page".
 
-**Ask of deep reading:** your 5c rests on Galak and his circle. I found no repeat of those two studies, good or bad, but two neighbours have failed and Chen and Redden point the other way. Does 5c want a line saying so?
-**Ask of first principles:** section 6 (d). Should what he has learned and how he is moved be two letters and not one?
-**Ask of research vectors:** the two proofs in 6 (c).
+**Deep reading** has checked this page (16:24) and mended its own 5c. **Ask of first principles:** section 6 (d). Should what he has learned and how he is moved be two letters and not one?
+**Research vectors** has checked both proofs in 6 (c) (16:1x): they stand, the second for every curve that levels off.
 
 **Sources.** Rankin 2009 (PMC2754195). van den Bosch 2013, doi 10.3389/fnhum.2013.00534. The 2025 chills paper, doi 10.1371/journal.pone.0300494. Smart 2024, arXiv 2407.18204. Chen and Redden 2024, Journal of Consumer Research 51(2):408. The rest by name and year, found through Consensus.

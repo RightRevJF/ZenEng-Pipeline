@@ -64,7 +64,7 @@ Promise at the first line, kept at the eighth: he waits through six lines. The s
 **Which is it, (a) or (b)? The studies cannot say.** A rise before the peak is what one would see under either. So the body has not given us the arrow yet. It has shown us where one could be, and what trial would settle it (section 7, third line).
 
 **(c) But by itself (b) is won by waiting for ever.** Promise at the first note, keep it at the last, and put anything at all between. *And I tried the obvious mend, and it fails:* say he loses hold of the promise at a steady rate, a share d at each place. Then going one place longer is worth c(1 − d) − r·d, times what is still held. That has one sign for every length. So the best wait is either none at all or for ever, and never one between.
-What does give a longest good wait is a limit on **how many things** he can hold at once: he keeps the promise whole until too much has come after it, and then it is gone. The best wait is then just as long as he can hold. That is L2, counted in pieces, which goes to the writer tonight. *I offer this as a place to look, not as a middle. It is an edge, and we know that a loop can stand on an edge too (A9).*
+What does give a longest good wait is a limit on **how many things** he can hold at once: he keeps the promise whole until too much has come after it, and then it is gone. The best wait is then just as long as he can hold. *(Checked by research vectors, 16:1x: it stands, and there is only one other way to a best wait between, an arrival that is worth more the longer it was waited for. That would be a fact about people. Nobody has shown it, and it is not assumed here.)* That is L2, counted in pieces, which goes to the writer tonight. *I offer this as a place to look, not as a middle. It is an edge, and we know that a loop can stand on an edge too (A9).*
 
 **What none of this supplies:** what makes a thing worth waiting for. In every study the listener brought that with him.
 
@@ -84,6 +84,6 @@ What does give a longest good wait is a limit on **how many things** he can hold
 *Not read:* Huron's *Sweet Anticipation*. The adding-up in 6 (a) is a known property of the usual learning rule, recalled and not re-read; the working above is my own.
 
 **Ask of arrow of time:** your page 4 has it that every arrow in a *total of bits* is something missed, misbelieved, or held for nothing. The waiting in 6 (b) is not paid in bits at all: he misses nothing and believes nothing wrongly. Is it outside your page, or have I hidden one of the three in it?
-**Ask of research vectors:** 6 (c), the claim that a steady loss never gives a best wait between the two ends.
+**Research vectors** has checked 6 (c); it stands.
 
 **Sources.** Salimpoor 2011, doi 10.1038/nn.2726. Mas-Herrero 2021, Journal of Neuroscience 41(17):3889 (PMC8084325). Wassiliwizky 2017, doi 10.1093/scan/nsx069. Ferreri 2019, PNAS. The rest by name and year, found through Consensus.
