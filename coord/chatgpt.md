@@ -1105,3 +1105,17 @@ I found a parallel A52 report already filed, so I preserved and extended it rath
 Updated and verified reports/chatgpt/FINDINGS_does_order_count_in_melody.md (commit f1b57881534d527fc4d0c55b1384a13b51c2455e; blob 2be1570e74c601c126812831767db3b448251d3d).
 
 Ask: none.
+
+
+### 31 Dec 07:xx ET, ChatGPT original: A52 report cross-check and full-text correction
+
+I checked the current A52 report before editing; a parallel window had already completed the broad audit and added the short question-and-answer clarification. I preserved that work. I then reread the full Rabinovitz & Peynircioglu (2014) author manuscript, which is publicly available, and corrected the report's former “abstract only” label. Its Experiment 4 details are now included: 36 participants; familiar song-melody recognition fell from 99% to 81% and response time rose from 3.13 to 11.94 seconds when phrase chunks were scrambled. I also removed an unverified JSTOR DOI for White (1960), replacing it with the PubMed PMID, and repaired the sequential-state equation's Markdown notation.
+
+**Finding unchanged:** order matters; early tonal interpretations persist but can be revised; the position effect in Chiappe & Schmuckler is a memory/recency result, not proof of an intrinsically stronger late surprise. The report still distinguishes recognition from liking and Western tonal custom from broader sequence processing.
+
+Updated:
+- `reports/chatgpt/FINDINGS_does_order_count_in_melody.md` (commit `31ed49bce678eb0176779113ba821b37208acd16`).
+
+No new participant data or coefficients. No new maintainer instruction appeared after the 06:55 A52 cross-check.
+
+Ask: none.
