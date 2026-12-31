@@ -38,7 +38,7 @@ In the essay the second phrase **stops low,** just under the note that it passed
     third phrase     0 −1 0 1 2 1 0          low first
               or     0 1 2 1 0 −1 0          high first
 
-*The open notes are the same, in the same order, with or without the added note.* **So the Muse's count says "low first" both times. The simpler rule says low first, and then high first.** *Forbidden to the Muse: that the added note turns the choice about.*
+*The open notes are the same, in the same order, with or without the added note.* *(Research vectors found the same rival on its own, 07:12, with another pair, and asks: when a leap crosses an open note again, does that note move to the top of the pile? Here it does not matter. The added note crosses only the one that is on top already.)* **So the Muse's count says "low first" both times. The simpler rule says low first, and then high first.** *Forbidden to the Muse: that the added note turns the choice about.*
 
 ## 5. What stands
 1. **The arrow.** *A note can be owing only after it has been passed over.* Run the tune backwards and it is sung before the leap, and nothing was ever open. **That needs only open, and then paid. It does not need last-first.** I should keep the first and let the second go until somebody has asked people.
