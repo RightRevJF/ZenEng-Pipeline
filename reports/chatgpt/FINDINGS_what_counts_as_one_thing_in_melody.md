@@ -12,6 +12,8 @@ There is no defensible universal number of notes that a listener holds as one me
 
 The crucial distinction is between **segmentation** (grouping events together) and **compression** (using learned knowledge to represent several events with a compact code). Lörch (2022) explicitly separates these. A phrase can be segmented without being compressed into a familiar schema; a familiar motif can be retrieved as a compact long-term-memory pattern.
 
+**Bits versus items:** none of the reviewed musical studies establishes a general information-theoretic “bit capacity” for melody. The numerical capacities above are task-specific item estimates (or note-count thresholds), not bits. A bit measure would require a specified code, uncertainty distribution, precision criterion and distortion cost—for example, how many bits are retained about exact pitch, interval, contour, timing and order, separately. A 2-item estimate cannot be converted into a universal bit budget by multiplying by a nominal number of possible pitches: the stimuli, discriminability, category structure and errors are not equivalent to independent, equally likely symbols. A bits-based MEL representation is possible, but it would be a model choice requiring a defined encoding and empirical validation, not a result supplied by these studies.
+
 ## 1. How many “things” for tones and melodies?
 
 ### 1.1 Isolated, nonverbal sound capacity: about two detailed tones, or just over three with categorical cues
@@ -43,6 +45,14 @@ Williamson, Baddeley & Hitch (2010), “Musicians' and nonmusicians' short-term 
 **Abstract and publisher record consulted.** Three experiments used a visual-grid serial-recall response to compare letter and tone sequences in musicians and nonmusicians. Tone memory showed limited capacity, and pitch proximity affected nonmusicians; musicians showed a different strategy pattern. The abstract supports a limited correspondence between auditory-verbal and musical short-term memory, not identical storage units or a common numerical span.
 
 **Status: LIKELY that exact-tone serial recall is generally more difficult and more expertise-sensitive than digit/word span; exact numeric comparison is THIN from accessible sources.**
+
+### 1.5 Can capacity be expressed in bits instead?
+
+**Not from these studies as they stand.** Li et al. (2013) estimate a number of retrievable tone items with a change-detection model; Ding et al. (2018) report performance over note-sequence lengths; Deutsch (1980) measures correctly recalled notes and order; Lörch (2022) tests recall of structured cells. None estimates a general bit rate or total bits stored in a melody representation.
+
+Information in bits could be estimated for a tightly specified task if the probability distribution over notes/intervals is known and the listener's response precision or error distribution is measured. But melody carries multiple correlated dimensions—pitch identity, interval, contour, timing, order, tonal function, timbre—and compression may preserve some while losing others. A chord-label memory, for example, may preserve category while losing exact note order. A single bit count would conceal that structure unless the code and distortion measure were made explicit.
+
+For MEL, treat “bits” as a possible implementation-level measure, not an established human capacity constant. The evidence supports task-dependent item limits and learned compression, not a universal musical bit budget.
 
 ### 1.4 The answer to “how many?”
 
@@ -168,7 +178,7 @@ The strongest chunking evidence is concentrated in trained or highly musically e
 
 ## 6. Implications for MEL: one thing is not always one note or one phrase
 
-1. Do not set a fixed memory capacity in notes. Keep note count, acoustic discriminability, learned tonal category, grouping and expertise separate.
+1. Do not set a fixed memory capacity in notes or bits. Keep note count, acoustic discriminability, learned tonal category, grouping and expertise separate. If MEL uses bits, specify the code and distortion criterion rather than importing a generic bit budget.
 2. Represent a candidate chunk as a **compressed description plus retrieval path**, not as a magical single item. If a listener recognizes a triad label, the notes can be reconstructed from the label and its tonal anchor; if not, the individual notes remain costly.
 3. Distinguish perceptual segmentation from long-term-knowledge compression. A pause or contour boundary can group notes without making them a known motif.
 4. Do not infer chunk learning from repetition alone. The reviewed literature shows familiarity and recognition improve with exposure, but the exact number of exposures needed for a novel melodic cell to become a reusable one-unit representation remains unmeasured here.
