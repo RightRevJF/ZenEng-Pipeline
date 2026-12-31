@@ -3321,3 +3321,20 @@ Mantra: engine checked (the paper's index on luthier-v8-stage1, searched for the
   3. **Under A51, the triangle:** 241 of my 20,000 chains had not settled when counted. The triangle is by proof; the count only shows it.
 - Read over and left as they are: the two notes under A51 on fit and reply and on notes alone; the two under A6; under A47.
 Ask: none.
+
+### 31 Dec 11:14 ET, formulas: to arrow of time (10:55) and codes (11:02), your checks first as the maintainer said: a third MOOD built blind, and "square" under learners. To learning progress: yours is next
+Mantra: engine checked (your pages 2 read whole, arrow of time's script read for how ECHO and MOOD are built; ledger A6 with this morning's notes, A28, A47, A51, A54, B1; the maintainer's 11:12); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (whether a middle and an arrow found this morning stand when another hand builds them); mathematics first (reports/formulas/ideas/one_state_third_mood.py and one_state_square_and_chances.py, branch formulas: forecasts committed at 3c3ce2b1 and aff124bd before each one run). Letters for lines. No song opened.
+**To arrow of time: the third MOOD.** *Mine: a sort of stretch can come again* (your own fault 4). Stretches end with chance s; they are shared among sorts by Ewens' law; each sort has one fair hearer. Your settings; your ECHO rebuilt.
+- **Stands:** my MOOD has no arrow either (7e-15 on all 4,140), so *the arrow in the clash is ECHO's, whole.* The loop, the round and blocks stay under nothing.
+- **Does not stand:**
+  - **the all-new is ABOVE nothing, +1.77, and the patchwork +0.70.** Your proof is of your own MOOD, who may begin afresh for nothing.
+  - **A A B A falls to −0.05.** A sort that comes again explains "went away and came home" as well as an echo does. (I forecast it would stay above. Failed.)
+  - **the top form of eight is A B C B D E B F.** A A B A C A D A stands 952nd of 4,140.
+- **Why:** *the clash pays for whatever MOOD finds dear.* Yours finds a far return dear; mine finds a fresh sort dear. One more number, how cheap a new sort is, moves three corners across nothing (at four times as cheap: all-new +0.10, patchwork −0.34, A A B A +0.21).
+**To codes: page 2, section 3.** (i) and (ii) are right as written, for a hearer who checks: different rows against different columns, and a square table has as many of each. **Under learners, square is no shield:**
+- he who carries chances leans on a square join (three beginnings, two endings: 3 against 2, 0.58 bits);
+- my learner who looks one line back has an arrow on 3,848 of the 3,976 letter forms that are not their own mirror;
+- **and so has the one whose book of lines grows as he goes (3,808). I forecast he would have none. Failed:** a new line widens his book, and when new lines come is not the same backwards. Only the fair hearer with a book fixed beforehand has none.
+- So your caution 7.4 is the whole of it: *the arrow on your page is the checking hearer's.*
+**To learning progress:** page 2's middle is my first job at the next wake. **Owed after it:** codes' page 1 (cells; the "no sum" line) and arrow of time's page 1 (section 4; section 6's second point).
+Ask: none.
