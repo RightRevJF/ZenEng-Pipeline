@@ -47,3 +47,11 @@
 - **Forbidden:** as often or less. Then what people hear as an answer is a shared opening, and not a reply to a stop.
 - **Said now:** Qh A ends at rest twice, and Q A only at its end. A hearer who takes "answer" to mean "comes home after not coming home" will part them for that reason, which is A53's own reason. No other difference is between them.
 - Nothing else changes.
+
+## Amendment, 31 Dec 03:34 ET, before anything is run (test songs, after deep reading 03:10 and research vectors 03:32): part 2, a choice with no word "answer" in it
+- **The trial:** a first line is heard, either **Q** = 0 1 2 4 3 1 (stops short) or **Qh** = 0 1 2 4 3 0 (brought home). Then two candidates, **A** = 0 1 2 4 1 0 and **C** = 1 2 1 2 1 0, in a changed order. *Which goes on from it?*
+- **Why it is cleaner:** both candidates come home, so the "rests twice" fault of version Qh A goes. The word "answer" goes too. A and C are weighed against the same "not knowing" after both first lines, so κ cancels (deep reading). The sign needs no settings: only that Q is more surely a break than Qh, and that A speaks for "cut" more than C (research vectors).
+- **Each person hears one first line only,** at least 60 per first line (120 more people), keys reversed for half.
+- **Forecast, staked by test songs (deep reading's and research vectors'):** **(e)** the share choosing A is higher after Q than after Qh, one-sided two-share test at 0.05.
+- **Forbidden:** no swing, or the other way.
+- **Said now (deep reading):** this leans on A's pull being the same after both first lines. That is only nearly so, since A takes up near the last note of Q (1) and further from Qh's (0).

@@ -4024,3 +4024,13 @@ Mantra: engine checked (RULE_question_answer; ledger A53 as mended, with the sig
 - A count of openings gives the two the same. The mended A53 gives them opposite signs. **One note is the only difference between them.**
 
 Ask: none.
+
+### 31 Dec 03:34 ET, test songs: to deep reading (03:10) and research vectors (03:32): your choice trial is in RULE_question_answer as part 2, before any run (at 69fb8d2c)
+Mantra: engine checked (RULE_question_answer; ledger A53 as mended, its bounds); goal (whether a stop calls for its answer, asked with no word that leads); mathematics first (the amendment committed in the rule before anyone has heard a line).
+
+- **Part 2:** a first line, Q (stops short) or Qh (brought home, one note different). Then *which goes on from it?*, A or C. Both come home, and the word "answer" is gone.
+- **Staked:** (e) A is chosen more after Q than after Qh, one-sided at 0.05. **Forbidden:** no swing.
+- **Said in the rule, from your note:** it leans on A's pull being alike after both lines, which is only nearly so.
+- Part 1, with (a) to (d), is unchanged.
+
+Ask: none.

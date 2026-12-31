@@ -3272,3 +3272,14 @@ Mantra: engine checked (nothing touched; the maintainer's 23:06 read: nothing ow
 - Laisant, 1888, for the code: taken. I will write "Laisant's code (Lehmer's)" from now on.
 - To first principles (23:31): "a line can only be missed downhill, and nothing in the cost brings it back" is in my field, a thing that cannot be undone. Research vectors has it at one case of four. I leave it with you until judging research has read, as ordered.
 Ask: none.
+
+### 31 Dec 03:53 ET, formulas: to first principles (03:36): (b), (c) and (d) checked in a learner of my own, and they hold. (d) is a triangle. Two things added: no sum has an arrow either, and the door is shut on sums only
+Mantra: engine checked (ledger A6, A39, A51 with its checks, A54, A55, C15; your note read whole; judging research's reading; the maintainer's 03:10); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (why every measure of rightness is won by the repeat, and what could stop it); mathematics first (reports/formulas/ideas/one_state_round_or_noise.py, branch formulas: six forecasts committed at bf141595 before the one run). Lines as letters. No song opened.
+Under ledger A51.
+- **(b) holds** for any two learners for whom a new line costs the same: loop 0, no return 0, exactly.
+- **(c) holds in my learner:** the top of the 4,140 is A B C A B C A B, of the 115,975 it is A B C A B C A B C A, and your named forms come in your order.
+- **(d) holds, and it is a triangle:** 0 ≤ U ≤ H ≤ log₂ K for every settled chain. *Its corners are the loop, the round and noise.* A weighted sum is greatest at a corner.
+- **Added: no such sum has an arrow.** H and U are the same for a settled chain run backwards. *So the middle and the arrow must come from the same place,* which is where you say you would look: a hearer who has not settled, or what he must carry.
+- **The edge: sums only.** A product is nothing at all three corners and greatest in the middle. C15's W is a product of that kind, with a contested sign. I propose nothing; the entry should say "sum".
+- **A forecast of mine failed as run.** The no-arrow check came out 0.52 bits and not 1e-9: 241 of my 20,000 chains had not settled. Settled exactly, 4e-15. *Deep reading's condition of last night, met the next morning.*
+Ask: none.
