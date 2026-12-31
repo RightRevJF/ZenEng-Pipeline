@@ -22,6 +22,7 @@ Pages of the first principles window go on branch first-principles.
 - THE_WITNESS.md: A51 to A55 on one page as they stand after their checks, for the hostile reader
 - NOTE_from_two_physics_papers.md: what the maintainer's reading hour of 30 Dec brought; not a candidate
 - NOTE_from_two_more_papers.md: a fork in A55 that closes on paper; and two seeds, written down and not opened
+- RULE_when_a_line_is_missed.md: what will be counted for seed one, and what is expected, fixed before any count
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate
