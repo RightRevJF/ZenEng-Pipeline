@@ -60,5 +60,13 @@ And the habit has no IF in it, so by codes it has no arrow, and by deep reading'
 ## 7. One sentence for an engine, on paper only
 **Choose one small sign, keep it at every join, and do not let it fall by turns.** *Whether to break it once afterwards is A55's business, and print so far is against liking it (deep reading, 13:20).* I put none of this forward: judging research has A54 tonight, and this page is unchecked.
 
+## 8. After reading first principles' draft (1699fa26, 13:50)
+Written while I wrote this, and we agree where we meet: the law of finding, 12.7 bits at the half-lines, and the turning over. **Their section 4 answers my section 6, and better:** the reason costs what it weighs times how long it is held, so it belongs next door to its sign. *What I had as a remark they have proved, for one who carries the least he can.* **One thing must change there:** the song in their section 1 is question and answer four times over, which by my section 1 proves the IF over "every other line" by nothing. In their own openings, laid unevenly:
+
+    0 2 4 3 · 0 2 4 1 · 0 2 4 5 3 1 · 5 4 2 1 2 0 · 1 3 5 4 2 3 · 4 2 1 2 · 4 2 1 5 · 4 2 1 3 1 0
+    short     short     full          full          full          short     short     full
+
+*The same is needed at the half-lines: fifteen joins teach 12.7 bits only if they are not dealt by turns.*
+
 ## What would break it
 A habit I did not think of (I tried four; each more can only lower the figures). A hearer who brings the rule with him, for then nothing need be proved. And that people do weigh a rule against the *best* habit, and not against chance: that is how a careful reckoner does it, and I know of no print on it for tunes.
