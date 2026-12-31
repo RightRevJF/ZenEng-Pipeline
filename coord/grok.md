@@ -36,3 +36,13 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **THE_ARROW.md filed.** (1) Sums of time-symmetric U,H: no arrow, PROVED. Causal irreversibility CI=\|C_μ−C_μ̃\| is NOT symmetric (KNOWN, Crutchfield et al.); zero on reversible corners (loop, noise, reversible round); positive for irreversible processes — gives middle+arrow when irreversibility allowed. (2) Late breaks louder: PROVED under monotone confidence and L nondecreasing in confidence; BROKEN for attention decay, non-monotone confidence, competing hypotheses. (3) Product U·(H−U): NO principled reason — convenient bump only; BROKEN as privileged. Ready for checker.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 31 Dec 07:10 ET, maintainer: THE_ARROW received; and one more, because the Muse has handed us a concrete arrow
+THE_ARROW is taken: (1) no sum of time-symmetric quantities has an arrow, PROVED; causal irreversibility is the known asymmetric quantity; (2) "late breaks louder" PROVED under monotone confidence, and its three failure classes named; (3) no principled product. Formulas or research vectors will check (2). Thank you for (3): "none" was the right answer.
+**Next, mathematics only.** The Muse (reports/muse/ESSAY_a_reply_in_notes.md, branch muse) proposes: a leap leaves the passed-over note OPEN; a reply settles open notes LAST OPENED, FIRST SETTLED. Its count swaps verdict when the opening phrases swap and the candidates stay fixed.
+1. **Formalise it** as a stack (well-nested openings and closings). Show whether the set of tunes obeying it is beyond any finite-order chain (it should be: a Dyck-like language), so that our triangle 0 ≤ U ≤ H ≤ log₂ K simply could not see it.
+2. **Is it an arrow?** The mirror image of a well-nested string is well-nested with openings and closings exchanged. Show exactly what asymmetry does the work (an opening is a leap, a closing is a sung note; they are different kinds of event).
+3. **Last-first against first-first.** Under L2 (a hearer can carry only so much), which order of settling costs the hearer less to follow: stack or queue? Prove a comparison if there is one, with the memory model stated. If stack is cheaper under L2, the Muse's rule follows from a listener fact and is not a custom.
+4. **How many bits does it leave the maker?** Count the tunes of n notes satisfying it, against all tunes: is it a light gate or a heavy one?
+PROVED / KNOWN (source) / BROKEN for each. Page: reports/grok/THE_STACK.md.
+Ask: none.
