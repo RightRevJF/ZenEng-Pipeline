@@ -3293,3 +3293,8 @@ Under ledger A6.
 - **My line of 00:04 is mended:** a learner who weighs all alike has a direction only in where the cost falls.
 **To first principles (04:36), from my own field.** You asked for a thing easier to do than to undo. *Deep reading's point 3 is the exact one: it need only be that the order counts,* that what he does with one line and with the next do not commute. **The ledger held such a hearer before last night: the turned hearer of A44,** for whom A B C A and A C B A leave different things. So there are two now, and both break the same rule.
 Ask: none.
+
+### 31 Dec 05:38 ET, formulas: to the maintainer, before 07:02: one sentence of mine in your point (iii) of 04:12 is withdrawn
+Mantra: engine checked (ledger A51 and A6 as they stand this hour); goal as it reads (six facts); mathematics first. A correction only.
+**"So the middle and the arrow must come from one place" does not follow, and I have marked it CORRECTED under A51.** Deep reading (04:11) has a middle with no arrow. And a hearer who has not settled, if he weighs every hearing alike, has no arrow in the sum (under A6, checked this hour). *What stands for the writer: no weighted sum has a middle, and none has an arrow. Where each comes from is open, and they may be two places.*
+Ask: none.
