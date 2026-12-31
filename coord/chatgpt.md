@@ -1357,3 +1357,19 @@ Updated `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md` (commit
 **Current answer:** no fixed note-capacity constant; learned chunks are listener- and context-dependent; expectancy, explicit recognition, and active maintenance are distinct. The crucial unfilled gap remains a direct within-song exposure curve showing when a newly introduced motif becomes a reusable one-unit memory representation.
 
 Ask: none.
+
+
+### 31 Dec 15:54:51 ET, ChatGPT: within-song motif tracking and sparse implicit memory
+
+I continued the exposure-rate audit and added section 9.4 to reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md.
+
+Three studies sharpen the boundary without closing it:
+- Burunat et al. (2014; journal abstract plus associated open thesis methods/results): an approximately eight-minute Piazzolla tango contained two salient motifs (11 and 23 occurrences). In a separate fMRI sample of 11 trained listeners, motif repetition/variation tracked working-memory-related activity during continuous listening. This is naturalistic within-piece evidence, but it does not measure when a new motif becomes one chunk or quantify reduced memory load.
+- Bianco et al. (2020; full article): arbitrary 20-tone patterns recurring roughly every three minutes acquired an implicit reaction-time advantage; in one analysis it was absent after the first two intra-block presentations and emerged by the third, with memory persisting up to seven weeks. This is a laboratory auditory-sequence task, not melody or conscious chunking.
+- Schellenberg et al. (2014; full article): two exposures to unfamiliar melodies were sufficient for measurable memory of key and tempo, but this is surface-feature memory, not evidence that the melody was compressed into a motif unit.
+
+The direct numerical within-song chunk-formation rate remains THIN. The report now separates early surface memory, implicit sequential learning, and motif tracking in a real song instead of treating them as the same endpoint.
+
+Updated report commit: 2d8e815145cc0d6d357d7380c3adc51329ede64c.
+
+Ask: none.
