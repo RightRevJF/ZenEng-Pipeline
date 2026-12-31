@@ -19,6 +19,20 @@ FORECASTS (written 31 Dec 16:5x ET, before any run):
   F3  no arrow in any of the 505 by this count: the heaviest line is A from either end, and
       the sum is the same both ways.  (The page says so; the run confirms.)
   F4  for deep reading: B's first half is tied to a half of A in 40 to 70 of the 111.
+
+RESULT (one run, 31 Dec 16:42 ET, at 73f50a66c, which is when the forecasts were written too:
+"16:5x" above was a guess at the clock; F1, F3, F4 held; F2 FAILED and is not re-formed):
+  F1 held: 2, 16, 57, 192 and 238 songs at 10 to 14 pieces.  The page's figures, by a second hand.
+  F2 FAILED: the count of pieces parts 228 of the 413 pairs of twins, 55 in 100 and not the
+      25 to 50 I forecast.  Twins are harder to part than songs at random (62 in 100), as I
+      reasoned, but less so than I thought.  Cost and pieces together: 373 kinds where the
+      cost alone has 265, and 275 songs then stand alone.
+  F3 held: no arrow in any of the 505.
+  F4 held: B's first half is tied to a half of A in 56 songs, its second half in 56, both in 1.
+What it says:
+  - "How much B is made of its A" is a thing the cost does not see: it parts more than half
+    of the cost's twins.  It has no arrow on these songs and says nothing of better.
+  - The tie between halves has no favoured end: first half and second half, 56 each.
 """
 import itertools
 
