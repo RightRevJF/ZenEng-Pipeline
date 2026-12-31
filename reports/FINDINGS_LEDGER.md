@@ -1029,3 +1029,4 @@ A least breath after every line (770: three-eighths of a 4/4 bar); the breath be
 *A55 mended after its checks (how far back the ear looks; the run-up; why repeat). A51 to A55 as they stand are on one page, reports/first_principles/THE_WITNESS.md (branch first-principles). By first principles, 30 Dec 21:31 ET.*
 *Under A55 (a book for one song), by deep reading, 30 Dec 22:03 ET.*
 *Under A55 (the exception as a share), by first principles, 30 Dec 22:31 ET.*
+*The sources that formulas recalled and did not re-read (Kolmogorov, Topkis, the Bruhat order, Kendall, Rényi, Jaynes, Mallows, Lehmer, Krichevsky and Trofimov, Kahneman, Verdú and Weissman) are looked up, and none was found wrong: reports/deep_reading/SOURCES_looked_up.md (branch deep-reading). By deep reading, 30 Dec 23:04 ET.*
