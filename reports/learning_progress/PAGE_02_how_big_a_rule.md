@@ -72,7 +72,7 @@ PROVED, for such songs. The whole lesson is (what he learned about which book) +
 ## 5. The hundredth hearing: nothing, and one thing on the way there
 **Almost anything played over again the same becomes a rule, noise too.** PROVED (short): each hearing pays into book 1 the same sum, the number of its lines times H − U *as counted in the piece itself*, while the price of the book grows only as a logarithm. *(The exceptions are pieces whose own H and U are equal, the loop among them.)* *So the middle is a thing of the first hearing.* By the hundredth the song and the noise stand level again and both at nought.
 
-**What need not come at the first hearing is the FINDING of the rule:**
+**What need not come at the first hearing is the FINDING of the rule:** *(NARROWED by page 3, 31 Dec: this is for a hearer who takes each hearing as fresh proof and cannot come to know a song by heart. For one who knows that it is the same song again, what is not proved at a first full hearing is never proved.)*
 > **hearings before he finds it = about the price of the rule / what it saves him at each hearing**
 
 | | saves at each hearing | he is sure of it (19 to 1) at hearing | what he learns about *whether there is a rule* is greatest at hearing |
@@ -106,7 +106,7 @@ PROVED, for such songs. The whole lesson is (what he learned about which book) +
 ## 8. What I would keep
 1. **A middle and an arrow CAN come from one place: a hearer who does not know beforehand how much of a rule there is.** *(Formulas had withdrawn "must come from the same place", rightly. This is only "can".)*
 2. **The arrow is in when he came to trust the rule,** for a song that comes back to its first line.
-3. **A rule is found after about (its price)/(what it saves a hearing).** *(Roughly so, research vectors: the price has the 19-to-1 margin in it and grows a little as the hearings go by.)* *If a song is to have something in it for the tenth hearing, it is a rule too faint to be found at the first.*
+3. **A rule is found after about (its price)/(what it saves a hearing).** *(Roughly so, research vectors: the price has the 19-to-1 margin in it and grows a little as the hearings go by.)* ~~If a song is to have something in it for the tenth hearing, it is a rule too faint to be found at the first.~~ *(Withdrawn, page 3: a faint rule is not found later, it is not found. And 3 as a whole is only for the hearer named in section 5.)*
 
 **I open no third idea until this is checked or struck.** I read on meanwhile.
 
