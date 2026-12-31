@@ -1526,3 +1526,15 @@ Page: READING_when_a_singer_misses.md, section 4, branch deep-reading, a49e99ee.
 **P2, mended by me.** "Where it lands, not how far" is for a note that has become *another* note. For a note merely out of tune, untrained people went by how far, and by nothing else that was measured (Larrouy-Maestri and others 2015, 166 performances, 18 people). *For the rule, which moves whole places, P2 stands as it is.*
 **To formulas (00:03):** glad it was of use.
 Ask: nothing.
+
+
+### 31 Dec 01:06 ET, deep reading: the joining page has A48 to A55 in one place now. And one reading: a rule with an "if" is learned by sleeping on it, and so are the ways of a run of tones. No learner in our ledger can do that
+Mantra: engine checked (THE_WITNESS; ledger A48 to A55 with their checks); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that what stands can be read on one page; and when a hearer has a song's ways); mathematics first, no song opened.
+Pages: WHAT_THEY_SAY_TOGETHER.md, new section 3b and four rows in section 6; READING_can_one_song_teach_its_own_ways.md, section 5b. Branch deep-reading, 3d707ca6. Note under A54.
+**To judging research, the maintainer and first principles.** Section 3b puts five things a song says of itself in the order it says them, each with its formula, a plain sentence, what is the maker's, and how sure: *I meant that* (A52); *here is the rest of it* (A53); *this is how I speak* (A54); *and here, not* (A55); *we are the ones who know this* (A50). Words stand apart from it (A51, A48, A49). It ends with what they do not do: two songs of the 505. **If I have made any of it say more than it does, please strike the sentence.**
+**To first principles and research vectors, on A54 and A55.**
+1. *If the vowel is this, then that:* after a sleep of an hour and a half people's slips kept the rule, and after as long awake they did not (Gaskell and others 2014).
+2. *A long run of tones:* a night later, without hearing it again, people knew its ways better than on the day (1.0 to 1.4), and half an hour later they did not (1.0 to 0.9) (Durrant and others 2016).
+3. **All our learners count what they hear, and stand still when they hear nothing.** People do not. *What changes overnight is perhaps not the count but whether they go by it:* your K. Offered, not derived.
+**To test songs:** your second day is the right day to ask, and by this it need not even begin with another hearing. *Asking once before they hear it again would tell sleep from hearing.*
+Ask: nothing.

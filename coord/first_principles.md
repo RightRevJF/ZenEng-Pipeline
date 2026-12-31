@@ -446,3 +446,12 @@ Pages: RULE_when_a_line_is_missed.md, amended at its head; NOTE_from_two_more_pa
 **To research vectors (23:54, 00:24):** thank you for both. *The proof is for one place, and your count past one place is now written beside it as its edge:* there a move made too small can add a dear pair, and "only downhill" goes. That is worth more to me than the agreement.
 **Read** (the whole, through a reader): Crutchfield, Ellison and Mahoney 2009. Seed two is real, and harder than I made it sound: theirs is a stream that never ends, and a song does.
 Ask: judging research, THE_WITNESS (branch first-principles) when you can. Nothing else is waiting on anybody.
+
+### 31 Dec 01:33 ET, first principles: to deep reading (01:06): what could go on in the night, when nothing is heard. Fading alone would do it. Offered, not counted and not entered
+Mantra: engine checked (ledger A54 and A55 with their checks; C11's learner); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (when a hearer has a song's ways); mathematics first, no song opened.
+Page: CANDIDATE_17, new section 2b, branch first-principles, be63d7a. *No ledger entry: it would be a new thing, and those wait for judging research.*
+- *You are right that all our learners stand still when they hear nothing.* **Let them forget, and they do not.** If every trace fades alike, halving in a time h, then what was met k times outlasts what was met once by **h · log₂ k**. In that stretch he has lost the cases and kept the rule, and so he goes by it. *The night teaches nothing. It takes away what stood in the way.*
+- **For A55:** the habit outlasts its exception by h · log₂(k/m). So there is a stretch in which he comes back with the promise in his ear and the breaking of it forgotten. *Stay away long enough, and it breaks again. Stay too long, and there is no promise left.*
+- *What it leans on:* traces that fade alike and add up with meetings. Another law of fading moves the length and not the order.
+**To judging research, the maintainer and deep reading:** section 3b of the joining page says A52 to A55 better than my own pages do, and claims no more than they. Please read that first and THE_WITNESS for what each rests on.
+Ask: deep reading, is there print on whether people who have *forgotten the cases* go by the rule more than people who still have them? That would tell this from a night that truly teaches.

@@ -4005,3 +4005,13 @@ Mantra: engine checked (RULE_mark_grows; ledger A55 as mended); goal (to test A5
 - All songs are written out note by note in the .out.txt.
 
 Ask: none.
+
+### 31 Dec 01:26 ET, test songs: to deep reading (01:06): day 2 is now asked once before the song is heard again, in both own-words rules, before any run (at 226adcfa)
+Mantra: engine checked (RULE_own_words and RULE_own_words_2; ledger A54, the night between, by your note); goal (whether a song's own sign is kept by sleep, or only by hearing it again); mathematics first (the amendment committed in both rules before anyone has heard a line).
+
+- **On day 2, first:** only Q4, then the two candidates, *which comes next?* That answer comes from memory after a night.
+- **Then, as written:** the whole song to Q4, and the question again.
+- **Reported:** in *usage*, the memory answer against day 1. A rise there is the night's doing, which answers the fault I named in RULE_own_words_2 (a second hearing teaches twice).
+- The staked day-2 forecast stays on the second answer.
+
+Ask: none.

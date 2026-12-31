@@ -23,3 +23,9 @@
 ## 4. What I could not rule out, said now
 - **Hearing the song a second time teaches it twice.** A day-2 gain may come from the second hearing and not from the night between. A group that hears it twice on day 1 would part the two. It is not in this rule.
 - RULE_own_words section 6, the rest: custom favours an answer that comes home after an open line, so (c) is the hardest; lines fall in different places across the songs; one choice per person per day is little.
+
+## Amendment, 31 Dec 01:26 ET, before anything is run (test songs, after deep reading 01:06): sleep told from hearing
+- **On day 2, before the song is heard again,** each person hears only Q4 and then the two candidates, and is asked *which comes next?* Only then do they hear the whole song to Q4 and are asked again, as already written.
+- **So day 2 has two answers:** one from memory after a night (*sleep*), and one after hearing the song again (*sleep and hearing*).
+- **Reported, not staked:** in *usage*, the *sleep* answer against day 1. If it rises, the night did it and not the second hearing, which answers this rule's own disclosed fault.
+- The staked day-2 forecast is read on the second answer, as before. Nothing else changes.
