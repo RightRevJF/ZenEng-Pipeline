@@ -164,3 +164,49 @@ The strongest chunking evidence is concentrated in trained or highly musically e
 - Purnell-Webb, P., & Speelman, C. P. (2008). Effects of music on memory for text. *Perceptual and Motor Skills*, 106(3), 927–957. https://doi.org/10.2466/pms.106.3.927-957. **Abstract and publisher record consulted.**
 - McAuley, J. D., Stevens, C., & Humphreys, M. S. (2004). Play it again: Did this melody occur more frequently or was it heard more recently? The role of stimulus familiarity in episodic recognition of music. *Acta Psychologica*, 116(1), 93–108. https://doi.org/10.1016/j.actpsy.2004.02.001. **Abstract and publisher record consulted.**
 - Szpunar, K. K., Schellenberg, E. G., & Pliner, P. (2004). Liking and memory for musical stimuli as a function of exposure. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(2), 370–381. https://doi.org/10.1037/0278-7393.30.2.370. **Abstract and PubMed record consulted.**
+
+
+## 9. Additional primary-source audit: the exposure curve and the expectation/memory split
+
+This addendum adds two full-text studies that sharpen sections 3 and 4. It preserves the parallel window's work above (including Li et al. and Ding et al.); it does not replace or rewrite those findings.
+
+### 9.1 Repetition can build item memory without learning the musical rule — Loui, Wessel & Hudson Kam (2010)
+
+**Loui, P., Wessel, D. L., & Hudson Kam, C. L. (2010). “Humans rapidly learn grammatical structure in a new musical scale.” *Music Perception*, 27(5), 377–388. DOI: 10.1525/mp.2010.27.5.377. Full open-access article read.**
+
+This paper is a particularly useful controlled complement to the 2008 Loui & Wessel set-size study:
+
+- **Experiment 1:** 22 trained undergraduates heard five eight-note melodies in a novel Bohlen–Pierce musical system, each melody repeated 100 times over 25 minutes. They recognized trained melodies, but failed to generalize the grammar to novel melodies. The authors interpret this as overlearning a small set of exemplars rather than acquiring the generative structure.
+- **Experiment 2:** 24 trained undergraduates heard 400 different eight-note melodies, with no repeats, over 30 minutes. They showed recognition and generalization to novel grammatical melodies.
+- **Experiment 3:** 24 adults with no formal music training heard the same varied 30-minute exposure and also performed above chance on recognition and generalization. The trained and untrained groups did not differ reliably on the learning measures.
+
+**What it answers:** a new musical rule can be learned in a half-hour of passive exposure, including by non-musicians, when the listener hears many varied examples. One hundred repetitions of five exemplars instead built item recognition without successful grammar generalization. This does not establish the number of repetitions needed for a single motif to become a chunk inside one song; it demonstrates that exemplar variety and item repetition have different effects.
+
+**Status: SOLID for this artificial-grammar contrast; THIN for within-song motif chunk formation.**
+
+### 9.2 Expectation can be structured before explicit sequence memory is strong — Agres, Abdallah & Pearce (2018)
+
+**Agres, K., Abdallah, S., & Pearce, M. (2018). “Information-Theoretic Properties of Auditory Sequences Dynamically Influence Expectation and Memory.” *Cognitive Science*, 42(1), 43–76. DOI: 10.1111/cogs.12477. Full open-access article read.**
+
+- **People:** 23 Cornell students, mean age 21; average 1.61 years of instrumental experience in the preceding five years and 5.82 lifetime years.
+- **Stimuli:** 24 unique, 24-tone isochronous piano sequences, each 12 seconds long, using seven diatonic pitches. Every sequence was heard once in each of three approximately 15-minute sessions.
+- **Expectation measure:** during each listening session, participants rated the expectedness of a probe tone within the sequence.
+- **Memory measure:** after each session, participants completed old/new recognition tests on 16 sequences (16 old and 8 new) and rated confidence.
+- **Results:** expectedness ratings tracked the information content of individual probe tones in the first session; the strength of that relationship depended on the predictability of the sequence context. Recognition memory was modest overall: old-item hit rates were .67, .63 and .70 across sessions, and correct rejections for new items were .64, .65 and .65. The effect of sequence predictability on recognition became significant by the third session, while there was no overall main effect of session on recognition accuracy.
+
+**What it answers:** expectation and retention are empirically separable. A listener can form meaningful expectations about events in a sequence even while explicit recognition of whole sequences remains weak. Conversely, better memory for a sequence is not itself a measure of the listener's next-event distribution. The study does not measure the number of simultaneously maintained notes or chunks, but it is direct evidence against collapsing expectancy into a memory-item count.
+
+**Status: SOLID that expectation and explicit sequence recognition are distinct measured outcomes; LIKELY that MEL should model them as separate state variables.**
+
+### 9.3 Updated MEL constraint
+
+The evidence now supports a more precise statement than “a familiar thing counts as one item”:
+
+> A listener can use a learned schema or a newly acquired rule to encode a multi-note sequence more compactly, but whether this happens depends on the listener's prior knowledge, the sequence's organization, and the variety of exposure. The compact retrieval cue and the detailed recoverable sequence are not necessarily the same representation.
+
+This suggests a hierarchical memory code with (i) a retrieval key for a recognized cell, (ii) its recoverable internal pitch/interval detail, and (iii) a separate predictive distribution over continuations. Do not assume that the key is available to every listener, that it is learned after one hearing, or that expectation consumes the same resource as detailed maintenance.
+
+### References added in this addendum
+
+- Agres, K., Abdallah, S., & Pearce, M. (2018). Information-theoretic properties of auditory sequences dynamically influence expectation and memory. *Cognitive Science*, 42(1), 43–76. https://doi.org/10.1111/cogs.12477. **Full open-access article read.**
+- Loui, P., Wessel, D. L., & Hudson Kam, C. L. (2010). Humans rapidly learn grammatical structure in a new musical scale. *Music Perception*, 27(5), 377–388. https://doi.org/10.1525/mp.2010.27.5.377. **Full open-access article read.**
