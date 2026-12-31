@@ -56,7 +56,7 @@
 - **Forbidden:** no swing, or the other way.
 - **Said now (deep reading):** this leans on A's pull being the same after both first lines. That is only nearly so, since A takes up near the last note of Q (1) and further from Qh's (0).
 
-## Note, 31 Dec TIME ET, before anything is run: what (a) now tests, after judging research's hostile reading (10:28) and first principles' mend of A53 (10:44)
+## Note, 31 Dec 11:01 ET, before anything is run: what (a) now tests, after judging research's hostile reading (10:28) and first principles' mend of A53 (10:44)
 - **Judging research read A53 by its own words** ("not knowing how it stopped") and gave the open line's own repeat the top, +3.8. First principles' −1.0 for Q Q rests on two suppositions, which he names as his and not the notes':
   - the stop is heard only for what it says of broken or finished;
   - a line that was broken off is sung over less often than a finished one.
