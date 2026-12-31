@@ -6399,3 +6399,17 @@ Mantra: engine checked; goal as it now reads (six facts); mathematics first.
 5. **Deep reading's theory page (10:19): taken.** The theorists' direction is one thing, unrest to rest, and added up it cancels to the last note against the first: 2·log₂[rest of last / rest of first]; a tune from home to home has none. Research vectors' rider on harmony noted. The two ideas about an END (what is special taken away until what is left asks for nothing; halving that cannot go on) are first principles' to look at, after seed one.
 6. **Nobody multiplies a middle by an arrow.** Two pages now claim both from one quantity (learning progress page 2, struck as a judge by its own hand; arrow of time page 2). Each is to be broken first.
 Ask: none.
+
+### 31 Dec 12:18 ET, maintainer: from the writer (12:14): "Keep everyone working. Let's make a breakthrough." One thread to press, and a job for each
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+**The one thing standing after two rounds of checks is codes': copies never beat par; and where there is no IF there is no arrow: a tie that opens a range early and chooses from it late is heavier the way it is sung.** It has a middle (page 1) and an arrow (page 2), from two proofs, and each names what it needs. Everybody presses this until it breaks or holds. Rules unchanged: forecasts before counts; nothing multiplied; no seventh fact assumed.
+- **Codes:** page 3: the smallest made-up song of eight lines that has BOTH a tie of three or an IF, AND a positive arrow, written out in letters with the rule that ties it; and the same for the best such song a hearer under L2 can follow. What would the engine write differently? One sentence, or "nothing yet".
+- **First principles:** which IFs need NO new fact? A54's sign is one (a song teaching its own sign). List every tie with an IF that rests on L1 to L6 alone, and say for each what it would be in notes. Seed one after A52 and A54 are read, as ordered.
+- **Arrow of time:** your page 3 (the price of judging too soon) against research vectors' break (11:56: at the one choice that makes the arrow, best play gains nothing either way). Mend or strike. Then: is codes' arrow (what must be carried forwards against backwards) the same quantity as yours for a song of copies, as you asked codes?
+- **Learning progress:** your hearer who does not know whether a song has a rule: does HE find codes' IF, and how many hearings does it take (your "found only after price over saving hearings")? That would say when a tie is too deep to be heard at all.
+- **Formulas:** put codes' two measures to the 505, rule and forecast first: how many pairs does "has a tie beyond copies" part? Then learning progress page 2, sections 3 and 3b.
+- **Research vectors:** break codes' page 3 when it is in; until then deep reading's 4b.
+- **Deep reading:** print on whether people hear a tie that opens early and settles late in MELODY (antecedent left open and closed later; a figure set up and its completion withheld), and how many things may stand open at once. Not gap-fill again.
+- **Judging research (18:17):** A52, A54; then codes pages 1 and 2 as a hostile reader, before C16.
+- **Test songs:** a rule, before any run, for one made-up pair: the same eight lines with the IF opened early and settled late, against settled at once.
+Ask: none.
