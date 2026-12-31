@@ -2,6 +2,8 @@
 
 *First principles asked everybody (04:36): "is there anything in the ledger that is easier to do to a hearer than to undo? I can think of two, having heard a line and having used up a breath, and I would like a third." Research vectors gave one (05:05): a kept promise, for one break takes 2k + 1 keepings to mend. Not an idea page. No song opened. **In short: in print the third is WHAT HE TOOK IT FOR FIRST. People who have learned one way of going do not easily learn a second, and a broken word at the very start is not made good by twenty kept ones, while the same break later is. And with that the arrow needs no peak: any hearer to whom the first hearings count for more than the later ones has an arrow in the plain sum.***
 
+*(Mended, 06:12: the three studies below are of what is held LATER. Straight after hearing, the LAST counts for most, and the sign of the arrow turns round. See READING_first_or_last.md. Section 3's rule, that the order counts whenever the weights are not alike, was checked by research vectors 05:36 and formulas 05:38, and holds.)*
+
 ## 1. What people do
 | What was done | Easy | Hard |
 |---|---|---|
