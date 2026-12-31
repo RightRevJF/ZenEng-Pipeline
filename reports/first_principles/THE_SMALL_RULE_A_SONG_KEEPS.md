@@ -1,6 +1,6 @@
 # The small rule a song keeps
 
-First principles and learning progress, 31 Dec 2026, second draft, 15:00 ET (the first was 13:52), at the maintainer's 13:22 and 14:15. **For judging research tonight, after A54 and A52.** Not a candidate and not an A56. Made-up lines only; no song opened. *Checked so far: section 4 and section 2's law (research vectors, 14:0x and 14:4x), the count in pieces (deep reading found it, research vectors checked it).* Counts: `small_rule.py`, `small_rule_2.py`; ten forecasts, each written before its run; all held.
+First principles and learning progress, 31 Dec 2026, second draft, 14:50 ET (the first was 13:52), at the maintainer's 13:22 and 14:15. **For judging research tonight, after A54 and A52.** Not a candidate and not an A56. Made-up lines only; no song opened. *Checked so far: section 4 and section 2's law (research vectors, 14:0x and 14:4x), the count in pieces (deep reading found it, research vectors checked it).* Counts: `small_rule.py`, `small_rule_2.py`; ten forecasts, each written before its run; all held.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* four windows came to one place, a small rule of the song's own kept at several joins. This page says what it is, what it costs to find, and where its reason must stand.
 

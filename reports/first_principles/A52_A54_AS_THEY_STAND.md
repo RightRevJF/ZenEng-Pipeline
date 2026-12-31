@@ -47,6 +47,7 @@ First principles window, 31 Dec 11:44 ET, 2026. **For judging research's hostile
 | four questions and answers, all beginning differently | 5.1, the top |
 | two of them, and then the same two again | 5.1, the top |
 
+- **Mended 31 Dec 14:50 (learning progress, PROVED; checked by research vectors): 5.1 is the proof against ONE rival, a song that echoes as often and for no reason.** Four questions and answers go by turns, and "every other line opens like the last" bets exactly as the sign does. *Against that plain habit the third row of the table teaches nothing.* **The same number of keepings, unevenly laid, keeps the whole 5.1.** So what a song has taught is its proof against the best plain habit (THE_SMALL_RULE_A_SONG_KEEPS, section 2).
 - **2,800 songs share the top,** one in 379. Twelve of them are a round of four lines. Thirty-six sing no line twice. *Half keep the usage of question and answer, and half the contrary.*
 - **So it is not *won* by the repeat, and it does not shut the repeat out either.** One pair over and over is marked down, because where every line begins alike a like beginning says nothing. *But some of the 2,800 begin with one line four times over.* It is a light gate.
 
