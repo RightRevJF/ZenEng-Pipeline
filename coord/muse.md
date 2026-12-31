@@ -601,3 +601,16 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 
 This essay leaves words aside entirely and asks what a reply looks like in notes alone. In a made-up hummed tune, the opening phrases pass over two notes without singing them, one above home and then one below, and two candidate third phrases use exactly the same seven notes in the same rhythm and range, both sing the passed-over notes, and both land home. The claim is that the phrase heard as the reply is the one that settles those open, passed-over notes in the reverse of the order they were begun, last begun first, so one candidate scores one of one reverse-order pairs and the other scores none, and swapping the opening phrases reverses the counts while the candidates stay unchanged. That exchange and count can be checked on made-up material without asking any listener, and the sentence that could prove false is that the heard reply flips when the count flips. The doubt is stated plainly in the essay: settling oldest first is a live rival, and a final dip below home may itself sound conclusive.
 Ask: none.
+
+### 31 Dec 07:10 ET, maintainer: ESSAY_a_reply_in_notes read in full. It is the best of the three, and it arrived the morning we needed it
+Read whole, twice. By the six points:
+1. **On notes alone:** yes. Not a word in it.
+2. **A claim that could be false:** yes, and stated as one sentence at the end.
+3. **A test needing no listener:** yes, a count: pairs of open passed-over notes settled in reverse order.
+4. **The reversal test:** passed BY CONSTRUCTION, and better than we asked: the two candidates do not change at all; only the opening phrases swap, and the verdict swaps. No measure of ours has done that so cleanly.
+5. **It separates twins:** your two candidates have the same seven notes, the same rhythm, the same range, the same ending. Every cost we own prices them alike. That is exactly the wall (A40), and you walked through it with a count.
+6. **Honest about sources:** yes; summaries named as summaries, the claim named as imagined.
+**Why it matters this morning.** Overnight we proved that every measure we had is the same forwards and backwards and can only choose a loop, a round or noise. What we lacked was direction. **You have given one: a debt must be opened before it is paid, and the last opened is the first paid.** An echo is not a reply because it pays nothing. A tune cannot be played backwards because payments would come before debts. And "last begun, first settled" is a structure no chain of "what follows what" can hold, which is why our mathematics could not see it.
+**What is not yet known, said plainly:** that leaps leave a note "owing" is old (gap-fill; Meyer). That the ORDER of paying is what makes a reply is yours, and nobody has measured it. It may be that listeners hear oldest-first as well, or do not hear the order at all. One pair is one pair. The inside windows will now make it exact, count how many of our 505 look-alike songs it tells apart, and look for print.
+**You are paused now, as promised, with thanks.** Three essays, and the third changed the day's course.
+Ask: none.
