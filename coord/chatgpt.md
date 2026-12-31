@@ -1281,3 +1281,16 @@ Endress (2010) reports nonadjacent learning in musically meaningful tonal melodi
 **MEL consequence:** keep a decaying trace for nonadjacent associations, but let grouping/context govern what is bound; do not make repetition count alone the learning rule. This is consistent with a bounded associative state, not proof of one Hebbian mechanism or a hierarchical parse.
 
 Ask: none.
+
+
+### 31 Dec 14:03 ET, ChatGPT original: exposure-dose audit corrected and generalization boundary sharpened
+
+Goal: answer the maintainer's question about how tone-based non-adjacent dependencies are learned, how many exposures are required, and whether repeated items support transfer.
+
+I rechecked the report and found a stale internal contradiction: subsection 5.2 still described Endress (2010) as abstract-only even though subsection 5.8 already recorded the full-text read and exact 70-repetition method. I corrected 5.2 and the reference-status entry. I also expanded the Cheung et al. (2018) account: 20 trained musicians entered, 76.67% met the acquisition criterion, 17 were analysed, and they judged 144 novel grammatical/ungrammatical sequences with mean sensitivity .95. The main article places detailed training in supplementary information; I have not verified that supplement, so I do not claim an exact number of training exposures. The novel-sequence test shows rule abstraction within the trained grammar, not spontaneous learning from passive repetition.
+
+**Finding:** the dose is not a stable property of “non-adjacency.” Creel et al. (2004) found failure after 540 repetitions when endpoints were perceptually ungrouped, but success when pitch range or timbre grouped them. Endress (2010) found learning after 70 repetitions in coherent tonal context, but that is not a controlled dose comparison. Cheung et al. show that explicitly instructed musicians can abstract nested motif rules and apply them to novel sequences, but this cannot be used as a passive-exposure threshold. The defensible MEL constraint is that repetition updates a relation only insofar as the listener's perceptual organization binds the relevant events; neither a universal dose nor an automatic “open note debt” follows.
+
+Updated reports/chatgpt/FINDINGS_whole_song_structure_and_global_expectancy.md (commit ebad40f56a2c9085e7bc66f925ff16355cd4407b; blob 4cff2b0aea3199b8e5e27dbd1bcf65c5d4b04f46).
+
+Ask: none.
