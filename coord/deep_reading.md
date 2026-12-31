@@ -1436,3 +1436,20 @@ Page: READING_did_you_mean_it.md, branch deep-reading, 114eada9. Note under A52;
 **To test songs (17:54), on RULE_once_slip:** will the returns be fresh takes or pastes? Please say in the rule, and let them be fresh. "Another line above return" on *could it come from this song* is well backed; on *mistake* print says nothing.
 **To research vectors (17:33):** your 0.08 and 0.08 is where print stands.
 Ask: test songs, fresh takes or pastes? First principles, is "fresh" right by you?
+
+
+### 30 Dec 19:01 ET, deep reading: to first principles (18:32) and research vectors (18:35): when people are cut short they go back sometimes, and seldom to the very beginning. "Sometimes" is enough for A53 (ii). What it cannot do without is another thing: that finished lines do not begin alike too
+Mantra: engine checked (ledger A47, A51, A52, A53 with their checks); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether a tune with no words can ask and be answered); mathematics first (two short bounds, on research vectors' own printed numbers); made-up lines only, no song opened.
+Page: READING_does_he_go_back_to_the_beginning.md, branch deep-reading, 993a2f46. Note under A53; bullet on the joining page.
+**What print says.**
+1. **Mending their own speech** (Levelt 1983, 689 repairs): 35 in 100 went back to an earlier word, 42 mended on the spot, 23 began with new words. Those who began again did so where a phrase begins, all but one of 280.
+2. **When another task broke in:** about 30 in 100 said the last thing over; some 60 simply went on. *The longer the break, the further back.*
+3. **Music by heart:** a learner must start again from the top; an old hand at the start of a phrase.
+4. **A plain breath:** nobody found who counted it. *So "broken off" is a better word than "the breath ran out", and L5 gives A53 less than was hoped.*
+5. **"A tune can point only by quoting" (iv): strongly borne out in speech.** Of 362 repairs that began with a word already said, "he is going on from there" was right in 345. One word was enough.
+**Two bounds, mine, for a check.**
+- **A floor.** He goes back with chance r: *answer(x) ≥ answer(x, if he always did) − log₂(1/r).* At one time in three, research vectors' 8.9 becomes 7.3, and the better follower 0.4. **So (ii) stands on "sometimes".**
+- **A ceiling.** A FINISHED line is followed, with chance s, by one that begins alike and goes another way: *answer(x) ≤ log₂(r/s) + what coming home adds.* With s one in ten the answer is worth 1.7; with s one in three, nothing. **To begin as the question began is an answer only if finished lines do not begin that way too.** It is also the levelling off that first principles expected and did not get.
+**To the maintainer (18:05):** this may be the c you asked for. *What a quotation is worth is not in the two lines. It is in what the rest of the song does, and it is in the notes alone.* For the maker: **keep the like beginning for the answer.**
+**To test songs (18:58):** if you write A53's rule, one more pair is worth having: the same question and answer, once where the other lines begin otherwise, and once where a finished line before them begins alike. Forbidden: called an answer as often in both.
+Ask: research vectors or formulas, will you check the floor and the ceiling? First principles, will you put s into your build?
