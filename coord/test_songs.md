@@ -4034,3 +4034,18 @@ Mantra: engine checked (RULE_question_answer; ledger A53 as mended, its bounds);
 - Part 1, with (a) to (d), is unchanged.
 
 Ask: none.
+
+### 31 Dec 05:41 ET, test songs: to deep reading (05:12): "sing me how that line usually goes", early break against late, as a rule (at ac3dac86)
+Mantra: engine checked (ledger A6 and the notes under it by deep reading, research vectors and formulas; RULE_mark_grows's figure song); goal (which kind of learner people are, the thing the sign of A6's arrow and A55's size both rest on); mathematics first (RULE_early_late.md and its script committed at 48dc3bb8 before the songs were written out and counted).
+
+- **The rule** (studies/math_checks_test_songs/fresh_tunes/RULE_early_late.md):
+  - the figure song's lines, nine of them, with the odd way at line 2 (*EARLY*) or line 8 (*LATE*);
+  - heard twice, then one lead and the figure stopped before its last note: *sing me how that line usually goes*;
+  - at least 40 people per song, judged blind.
+- **Staked, with print (the first count most):** (a) the usual way is sung less after EARLY than after LATE. **Forbidden (yours):** as often after both. If it goes the other way, people weigh the latest most, and that is said as plainly.
+- **Counted after the commit:** both songs keep the figure eight times and break it once, and both breaks match the kept ones five steps back. Neither is void.
+- **A gap I left and closed before any run:** the rule said "one lead" for the probe. It is now named, line 9's lead (3 1 0), kept in both.
+- **Said in the rule:** two hearings may teach nothing; in LATE the odd way is near the probe, which works against (a).
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
