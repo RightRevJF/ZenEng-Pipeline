@@ -65,7 +65,7 @@ L1 (a line heard again is the same line). **And the law of keeping, which is non
 
 ## 7. What would break it
 - **The trial:** made-up tunes; home short or long; the same away; home again. *Forecast: after the long home the return is felt as a return, after the short one it is not.* If the two are alike, this page, learning progress's page 4 and formulas' idea fall together.
-- People do what matter cannot: *after something new, a tired answer comes back, and the thing is still known.* If that holds for lines, **fresh and left of home are not one stock shared out, and the trade is false of people.** *Body's response has the law (SOLID for simple things); nobody has it for a line that is home.* Then he needs two letters, how much he has of it and how tired of it he is, as first principles said at 17:51.
+- People do what matter cannot: *after something new, a tired answer comes back, and the thing is still known.* If that holds for lines, **fresh and left of home are not one stock shared out, and the trade is false of people.** *Body's response has the law (SOLID for simple things); nobody has it for a line that is home.* Then he needs two letters, how much he has of it and how tired of it he is, as first principles said at 16:53.
 
 ## 8. My judgement
 **A wall and a trial, not a judge.** It stands beside learning progress's page 4 and adds the kind of away. *It is not worth building on until somebody has changed the length of home.*

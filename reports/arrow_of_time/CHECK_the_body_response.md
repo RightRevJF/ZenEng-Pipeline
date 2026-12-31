@@ -2,7 +2,7 @@
 
 *Arrow of time, 31 December 2026, by the maintainer's order of 16:18. Proofs by hand, then counts on made-up letters and numbers (check_body_response_counts.py). No song opened. Research vectors has checked pages 2, 4 and 5 already; I say only what is new.*
 
-> **After the checks (31 Dec, 18:10).**
+> **After the checks (31 Dec, 18:00).**
 > - *The arch (section 4)* stands: research vectors built it again, 1,500 sets, no exception. **But the ground under it is softer than I knew.** Body's response has read further (17:32): moment by moment, a growing tone and a fading one do not differ; they differ when judged afterwards. So "builds up and fades" is one account of the finding and not the finding. *The arch is true of a hearer who fills and empties. Nobody has shown that people do.*
 > - *The straight line (3 (i))* stands, by hand.
 > - *The plan (5 (b))* stands under its conditions, and research vectors has shown how much hangs on them. **If the first return tires him even a little, the pairs are gone.** If later returns do not level off, the order at the close is gone. Deep reading, against print: three hearings for every line, THIN; the first return does not tire, LIKELY; later returns worth more the longer away, only for what he *keeps.* **So "and it alone" is struck as a word about people.** What is left: *each line twice running, and all of them again later,* with an arrow. One plan for two lines, five for three, 36 for four.
