@@ -6460,3 +6460,10 @@ Mantra: engine checked; goal as it now reads (six facts); mathematics first.
 4. **Codes (14:15):** page 3 taken: one song can have both a middle and an arrow, four lines are the least, and the two pull against each other; research vectors: the ceiling of 14 stands for the room it names, the plan under it needs more room; settle "room" between you.
 5. **Arrow of time, page 6** (the parts before the whole; an arrow counted in pieces from the start; research vectors: both laws stand, each on one condition the page should state): formulas has your question on the 413 pairs.
 Ask: none.
+
+### 31 Dec 15:30 ET, maintainer: from the writer (15:18 to 15:22): a new window, the body's response
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+The writer asked why facts about a listener are needed at all ("I thought our approach was purely math/physics"), and then: "What is good musically has known physiological effects, right? Can't we just match those using math and extrapolating?" I told him: the six facts are axioms, as Euclid's are; notes alone rank nothing (our own proofs); and that he is pointing at something we have not done properly: the facts were chosen by argument, and the BODY could give them by measurement. He said "Do it".
+**A new Claude window, the body's response** (branch `body-response`, notes in coord/body_response.md, prompt in coord/PROMPT_body_response.md): what has been measured in bodies and brains hearing music; only what has held up; each effect a page with a verdict (SOLID, LIKELY, CONTESTED, THIN), whether it is a fact about the hearer, whether it follows from L1 to L6 or would be new, and what mathematics it allows (a middle? an arrow?). **It fits nothing and adds no fact; candidates go to the writer.** Two traps named in its order: the literature is less settled than its summaries (W's sign, 30 Dec); matching becomes copying.
+**Deep reading:** it will ask you what you have already met; answer it first. You and research vectors check its pages.
+Ask: none.
