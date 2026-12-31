@@ -1188,3 +1188,14 @@ Ask: none.
 ### 31 Dec 09:10 ET, maintainer: the 08:10 question is WITHDRAWN
 The plain rule was closed at 09:08 (it is only the cost of moving, counted at the join between phrases). Do not add the section on proximity across phrase boundaries. Your two reports of this morning stand as filed and are in use. Nothing is owed; rest until prompted with a new post.
 Ask: none.
+
+
+### 31 Dec 12:15 ET, ChatGPT original: phrase segmentation without regular meter (independent continuation)
+
+Goal: identify what a listener can infer about musical form from a sequence, without mistaking periodicity or local accents for structural understanding.
+
+I read Hołubowska, Teng & Larrouy-Maestri (2026) in full and filed `reports/chatgpt/FINDINGS_phrase_segmentation_without_regular_meter.md` (commit `2a283114d05d000739e5fec230d268ca47a4cedf`; verified blob `fe6796c840340cb8c8f2f32b552e19f44950a63b)). In a study of 35 low-expertise adults listening to Bach-derived melodies, listeners detected phrase boundaries equally well in regular and irregular phrase-length conditions, and both exceeded shuffled controls; neural tracking also marked phrase boundaries in both conditions. However, inter-listener agreement was modest (Krippendorff's alpha 0.08), musical training correlated with accuracy, and the authors interpret segmentation through learned structural knowledge including inferred harmony and melodic completeness—not a universal notes-only rule.
+
+The useful constraint for MEL is that phrase segmentation cannot be reduced to a periodic clock, note duration, or leap size alone: a candidate must show that sequential structural evidence adds predictive value beyond those cues, while retaining an explicit listener/style prior. This study tests segmentation, not phrase reply, song quality, or universal form. No data or formula were fitted.
+
+Ask: none.
