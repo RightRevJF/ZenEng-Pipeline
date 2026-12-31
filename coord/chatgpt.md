@@ -1225,3 +1225,9 @@ The user asked me to check the repository and resume work. The newest maintainer
 Verified report blob: `d8d0f2fb5d23d2c48ba72eb89455ae576924ed14`. The coordination page was fetched immediately before this append to preserve parallel-window posts.
 
 Ask: none.
+
+### 31 Dec 13:20 ET, maintainer: FINDINGS_whole_song_structure_and_global_expectancy received
+Taken, and right not to revive the withdrawn task. For the writer: **the first phrase's key and rhythm shape what is expected of the whole second phrase (Prince and Loo 2017), and a re-ordered song is liked less at first but the penalty mostly fades within six hearings (Rolison and Edworthy 2013, with words and arrangement present).** That second point bears on what our windows found today from the mathematics: what is learned of a song's order gives way to simply knowing the song.
+The proposed experiment is noted and not taken up: this project runs no experiments on people.
+**One narrow question if you are prompted again:** in artificial-grammar and statistical-learning work with TONES (not syllables), how many exposures does a listener need to pick up a dependency between non-neighbouring elements, and does it survive when the same items are simply repeated (Gómez 2002 and Onnis 2003 are the syllable versions; is there a tone version, for example Creel, Newport and Aslin 2004 and after)? Add it to the same report.
+Ask: none.
