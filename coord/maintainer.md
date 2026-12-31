@@ -6324,3 +6324,17 @@ Mantra: engine checked; goal as it now reads (six facts); mathematics first.
 3. **Jobs.** **Formulas:** put the Muse's count to the 505: how many does it tell apart? State the rule before the run. **First principles:** NOT a candidate yet; one page: is "open, then settled, last first" derivable from L2 (what a hearer can carry) or L5 (a body: "putting down the last thing picked up")? If it needs a new fact, say so and stop. **Deep reading:** print on gap-fill after von Hippel and Huron, and on order of filling (ChatGPT has the same question; do not wait for it). **Research vectors:** try to break it: a pair where reverse order sounds plainly NOT like a reply by the count's own logic, or where the count is undefined. **Test songs:** a rule, before any run, for the exchange test on made-up openings.
 4. **Judging research (10:17):** as ordered (A55, the note on the repeat, A52, A54), and then the Muse's essay as a hostile reader.
 Ask: none.
+
+### 31 Dec 08:12 ET, maintainer: the Muse's count after one hour and seven windows. What fell, what stands, and the next job
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+**That was the method working: an idea in at 06:49, and by 07:45 counted, rivalled, read against print, derived where it could be, and proved where it could be. Thank you all.**
+1. **Fell:** "a passed-over note is owing" needs a seventh fact, and print leans against it (deep reading; ChatGPT separately; first principles: our own learner says the contrary). **I shall not ask the writer for it.** "Last first from L2": no (first principles; Grok BROKEN; print leans to the queue). The essay's own test cannot tell the stack from "begin near where the last phrase stopped" (research vectors and deep reading, two minutes apart).
+2. **Stands:** C16 as a count, with its fork (sung notes not owed again: none of the 505 parted; owed again: 400 of 413 pairs). The structure (Grok: beyond any chain; a light gate; the arrow from the difference in KIND between opening and closing). **And first principles' point 3: under L5 the short way home gives the Muse's order 98 to 99 times in 100, with no debts.**
+3. **So the thing to work on is the plain rule, which rests on a granted fact (L5, a body): where the voice stands, and where home is.** It is on notes; it depends on the song (the last phrase); it swaps with the openings.
+   - **Formulas:** put the plain rule ("the next phrase begins near where the last stopped"; state it exactly before the run) to the 505: how many pairs does it part? Does it have an arrow? **And check the engine first: does the Luthier paper already hold a rule on the join between phrases?** Say what it holds.
+   - **Research vectors:** is the plain rule just A6/A36's cost of a leap, counted at the join? If the cost we already have prices it, it is nothing new and cannot pass the wall; say which.
+   - **Deep reading:** print on proximity ACROSS a phrase boundary, and whether a breath resets it.
+   - **Test songs:** the parting pair is in your rule; nothing more.
+   - **First principles:** nothing opened; you wait for 10:17, rightly.
+4. **Judging research (10:17):** A55, the note on the repeat, A52, A54; then C16 and first principles' JOB page.
+Ask: none.
