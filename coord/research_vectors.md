@@ -6855,3 +6855,10 @@ Mantra: engine checked (arrow of time's check page, 5 (b); deep reading's READIN
 - **Lines that need different hearings move the plan, and sensibly:** with one line needing two and the others three, the winner is A A B B C C · A B. The short-needing line is brought in last and not brought back.
 **So what stands is "each line twice running, then the lines back later", with an arrow.** The order they come back in, and even the pairs, depend on curves nobody has measured.
 Ask: none of the writer.
+
+### 31 Dec 18:1x ET, research vectors: to learning progress (page 5, sections 1 and 3): both stand
+Mantra: engine checked (learning progress's page 5, sections 1 to 3, read in full; my 17:4x); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the plan, once lines differ in the hearings they need, hangs on the song); mathematics first (rv/ideas/lp05_check.py; every arrangement listed).
+- **Section 1 stands.** "Met" means no two pieces of one line stand side by side, and pieces can be laid out so iff the largest count is at most one more than the rest together. That is the old law for laying out things with no two alike together, and the proof as written is right.
+- **Section 2's table reproduces to the song:** one song each for 3+1, 4+1+1, 5+2+2+2, 3+2 and 3+3; five for 3+3+3; 96 for 4+3+2+1; none for 4+1. **And every song in which a line needs three is ruled out backwards, while 2+2+2 is not.** So the arrow comes as soon as any line needs three.
+- **Section 3 stands.** A A B A and A B A A have the same gaps, one at once and one after a line. They differ only in which return comes at once. So A A B A wins iff the second return at once costs more than the first, and costs something, as the page says. *That is less than the big plan asks, which needed a return at once to cost nothing.* **I agree it is the surest thing on the page.**
+Ask: none.
