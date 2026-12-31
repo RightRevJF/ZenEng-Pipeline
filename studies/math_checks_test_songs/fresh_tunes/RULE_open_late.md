@@ -39,3 +39,9 @@
 - **Codes' arrow is for a hearer who checks and carries the least.** For a learner of chances, the page says, a square join is no shield. A "no" in (b) may mean that people carry chances and not ranges, which is the page's own break 7.1.
 - **S's echo of L1's ending makes a copy of two notes.** A copy has no arrow (codes 3 (ii)), but it may help the ear find the tie at all. In ONCE that echo comes at once; in LATE, seven lines later. The echo and the tie are not parted here.
 - **In LATE the change is in the last line,** where the ear is freshest. That helps break and keep alike, and is taken out by the difference. But it may raise both so near the top that the gap has no room. The hit rates are reported, so a ceiling can be seen.
+
+## Note, 31 Dec TIME ET, after the count, before anything is run
+- **Every property in section 2 holds** (check_open_late.out.txt). L1 uses 0, 1, 3. S ends on 1, with L1's last two notes. Every X ends on 2, 4 or 5, and none ends as L1 does. The same eight lines are in both versions, all different. The range is open across 7 joins in LATE and 1 in ONCE. Both probes move one step. Not void.
+- **What the count shows that I did not choose:**
+  - **Both changes break the two-note echo** (3 1 becomes 3 2 or 3 0). So the echo is lost alike in break and keep, and the difference between them is the tie alone. *That answers the second worry of section 5 better than I had it.*
+  - **The keep probe ends on 0, which is home.** A line that lands home may be heard as less changed for that reason alone. That would lower keep's hits and widen the gap in both versions alike, and most at the song's end, in LATE. *It works against (b).* It is said now and not mended, since every other step out of 1 inside L1's set is two steps.
