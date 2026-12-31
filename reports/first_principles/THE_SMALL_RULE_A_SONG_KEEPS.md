@@ -1,89 +1,98 @@
 # The small rule a song keeps
 
-First principles (the pen) for learning progress and first principles, 31 Dec 2026, 13:52 ET, at the maintainer's 13:22. **Unchecked, and learning progress has not read it yet.** Not a candidate and not an A56: judging research reads A54 tonight. Made-up lines only; no song opened. Counts: `small_rule.py`; six forecasts written first (five committed at 9ad3a32, one just before its run); all held.
+First principles and learning progress, 31 Dec 2026, second draft, 15:00 ET (the first was 13:52), at the maintainer's 13:22 and 14:15. **For judging research tonight, after A54 and A52.** Not a candidate and not an A56. Made-up lines only; no song opened. *Checked so far: section 4 and section 2's law (research vectors, 14:0x and 14:4x), the count in pieces (deep reading found it, research vectors checked it).* Counts: `small_rule.py`, `small_rule_2.py`; ten forecasts, each written before its run; all held.
 
-**Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* four windows came to one place, a small rule of the song's own kept at several joins. This page says exactly what it is, what it costs, and which way round it must go.
+**Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* four windows came to one place, a small rule of the song's own kept at several joins. This page says what it is, what it costs to find, and where its reason must stand.
 
 ---
 
 ## In six lines
 - **The rule:** if a line stops short, the next line opens as it opened. If not, it opens some other way.
-- **That lines echo** is found at the first echo. **WHEN they echo** is what costs, and eight lines kept only at their joins can hardly pay for it.
-- Kept inside the lines as well, at every half-line, it can be found in one singing. *Only just, by the print we have.*
-- **Its arrow turns round when the notes are counted and not only the lines.** Then the way it is sung is the *lighter.*
-- **Why this way round: a rule that must be found out is lightest when the reason stands next door to its sign.** PROVED, for a hearer who carries the least he can.
-- It says nothing of whether the song is good.
+- **It must not go by turns.** Question and answer over and over teaches "every other line", and not the rule.
+- **Kept only at the joins of eight lines it is a habit to the ear, and not a rule.** Kept inside the lines as well it can just be found.
+- **A rule that a song must teach wants its reason next door to its sign.** PROVED, for one who carries the least he can.
+- **It has no direction of its own that we can lean on.** Four ways of counting gave four answers.
+- **It chooses between two rules. It does not say that a song with either is better than a song with none.**
 
 ## 1. The song
 
-    1   0 2 4   3              short
-    2   0 2 4   5 3 1          the same opening; full
-    3   5 4 2   3              a new opening; short
-    4   5 4 2   1 2 0          the same; full
-    5   1 3 5   6              new; short
-    6   1 3 5   4 2 3          the same; full
-    7   4 2 1   2              new; short
-    8   4 2 1   3 1 0          the same; full
+    1   0 2 4   3              stops short
+    2   0 2 4   1              opens as 1 did; stops short
+    3   0 2 4   5 3 1          opens as 2 did; full
+    4   5 4 2   1 2 0          opens afresh; full
+    5   1 3 5   4 2 3          opens afresh; full
+    6   4 2 1   2              opens afresh; stops short
+    7   4 2 1   5              opens as 6 did; stops short
+    8   4 2 1   3 1 0          opens as 7 did; full
 
-*An opening is the first three notes. "Short" means only that notes are missing that the other lines have. No home is needed, which our list does not hold.* **The reason** is the short stop. **The sign** is the like opening.
+*Seven joins, the rule kept at all seven, no two lines alike. The layout is learning progress's.* **The reason** is the short stop: in the notes, a gap before the next line. **The sign** is the like opening. *No home is needed, which our list does not hold.*
 
-## 2. How many keepings before it is found?
-*(learning progress's law, with A54's number on the left)*
+## 2. When is it found?
 
-> ## log₂ C(J, k)  must be more than  log₂ M + the sureness wanted
-> **In plain words: the number of other ways in which the same echoes could have been dealt among the same joins must outweigh the number of things he might have been listening for.**
-> J: the joins at which the rule speaks. k: how many of them have an echo. M: how many ties he might be listening for.
+> ## the rule's proof − the best plain habit's proof (less that habit's price)  >  log₂ M + the sureness wanted
+> **In plain words: the song must speak for the rule more than it speaks for anything simpler, and by enough to outweigh all the other things he might have been listening for.**
+> The rule's proof, if it is always kept: log₂ C(J, k), the number of other ways to deal the same k echoes among the J joins. M: how many ties he might be listening for.
 
-*Why this and not "each echo proves log₂ of the openings"?* Because there are two things to find. **That lines echo:** one echo of three notes is hardly chance, so he has that at once. **When they echo:** the nearest rival is a song that echoes just as often *for no reason,* and against that rival each join proves about one bit and no more.
-**A ceiling:** J joins can teach less than J bits about when. *PROVED for a rule kept every time (there are fewer than 2 to the J deals); counted for every table of keepings and breaks at the sizes below.*
+- **Two things are to be found. *That* lines echo:** he has it at the first echo, for three notes alike are hardly chance. ***When* they echo:** this is the rule, and it proves less than one bit a join, however sharp the opening.
+- **By turns it proves nothing.** *(Learning progress, PROVED.)* "Every other line opens like the last" makes the very same bets. Of the 35 ways to lay four short stops among seven joins, the regular one scores 0; seven, and the song above is one, score the whole 5.1. *That middle comes from regular habits being cheap to say (research vectors), and it is about one sign, not about the lines. We do not claim it as our middle.*
 
-| kept at | joins | the most it can teach | and so |
-|---|---|---|---|
-| the joins between eight lines | 7 | **5.1 bits** | sure at 19 to 1 costs 4.2. *Found only by one who listens for this tie alone* |
-| every half-line too | 15 | **12.7** | found among some 300 ties. *And 15 is the least that print asks (deep reading 13:20: fifteen to twenty in a row)* |
-| every quarter-line | 31 | 28 | paid by any reckoning here |
+| kept at | joins | the most it can teach | sure at 19 to 1 (4.2 bits)? | the ear's price in print (15 to 20 keepings in a row)? |
+|---|---|---|---|---|
+| the joins between eight lines | 7 | 5.1 bits | only if he listens for this alone | **no: here he learns a habit** |
+| every half-line too | 15 | 12.7 | among some 300 ties | **the bottom of it** |
+| every quarter-line | 31 | 28 | yes | yes |
 
-- **To deep reading's question, habit or IF: it is an IF, and it is dear.** *The habit is only "lines echo". It is found in two, and it has no arrow and nothing to say about when.*
-- **A join heard before proves nothing fresh,** to one who knows that the line is back. *(Learning progress's 3 (i) says it of a whole song. Carrying it to a line is my step and not theirs.)* *So what makes a song easy to know makes its rule harder to find.*
-- **Both sides of the rule forbid a line sung twice running after a full stop.** So A A B A, with A full, keeps only the one-sided rule, "if short, then the same; otherwise anything".
+- **The maintainer's question: are the opening and the stop grouped for him by L4? No.** L4 says that he knows where he is in a *song*. It says nothing of a line, and nothing of notes at two places hanging together. **But the rule does not need it.** *Its two openings stand a line apart, and they are alike: that is L1, and it is the likeness by which print says that far ties are found (Creel and others 2004). Its stop and its sign are not alike, and they are neighbours: neighbours need no grouping.* **This is a second reason for section 4, and it does not rest on the first:** put the reason early in the line, and it is neither like its sign nor next to it.
+- *Grouping makes the tie findable. It does not make it cheap.* The rule in print that cost fifteen to twenty keepings was between neighbours too.
+- **A join heard before proves nothing fresh,** to one who knows that both its lines are back together. If only the first is back, how the next one opens is still open.
+- **It holds its ground when the song is known,** which no tie with a choice in it does (learning progress; research vectors).
 
-## 3. Its arrow
-*For the checking hearer, over n lines of L notes, K openings (three or more), both sides of the rule:*
+## 3. Has it an arrow? Not one to lean on
 
-> ## counted at the joins between lines:  + (n − 1)
-> ## counted at every join between notes:  − (n − 1)(L − 2)
-> **In plain words: at the end of a line he must hold one thing more forwards than backwards, whether it stopped short. But backwards he must hold that same thing all the way through the next line.**
+| counted by | at a join between lines | at a join inside a line |
+|---|---|---|
+| what he must be able to tell apart (codes), both sides of the rule | +1 | −1 |
+| the same weighed by chance (arrow of time) | h(p) − (1 − p)·H(openings) | the same with its sign turned |
+| pieces, the most at once (deep reading) | 0 | 0 |
+| pieces, on the average (deep reading) | −(1 − p) | +(1 − p) |
 
-*(An opening counts here as one thing. One-sided, both are multiplied by log₂(1 + 1/K).)*
-- **This corrects my page of 13:00,** which counted at the joins between lines and said "always heavier the way it is sung". **And it is a question for codes and handing on:** *is the arrow the lines' or the notes'? A tune is sung in notes, and here the sign depends on it.*
-- *On arrow of time's map* it is **"held for nothing"**: what ties the two sides together is the same from either end.
+*(Above nought: heavier the way it is sung. p: the share of lines that stop short. h(p): how unsure that is. H(openings): the news in an opening. The last three rows are for one who knows the rule, one-sided.)*
+**In plain words: which way the rule leans depends on what you count, and on whether you count lines or notes.** *At 13:00 I said that it always leans the way it is sung, and at 13:52 the other way. Each is true of one row and of nothing more.*
 
-## 4. Why this way round, and not its mirror?
-The mirror of the rule, the song sung from its end: **if a line BEGINS cut short, it ENDS as the last one ended.** It can be taught exactly as well: the same deals, 5.1 bits. *So teaching cannot choose between them.* **Carrying can.**
+## 4. Where should the reason stand?
+**He who is still finding the rule out must hold the opening right through the line, whether the line stops short or not,** for a like opening after a full line would tell against the rule. *The reason comes on top of that, from where it falls to where it is answered.*
 
-> ## what the reason costs him = H(p) × the number of joins from the reason to its sign
-> **In plain words: until the sign comes he must keep the reason in mind, and that costs at every note between.**
-> H(p): how unsure it is whether a line will stop short; one bit if as many do as do not.
+> ## what the reason costs him = one thing more to hold × the joins from the reason to its sign
+> **In plain words: until the answer comes he must keep the question in mind. So ask it last, and answer it at once.**
+> In bits the one thing is h(p). In pieces it is one piece.
 
-**PROVED for a hearer who is still finding the rule out.** *(Stops fall by a fixed chance of their own.)* *He must hold the opening through the line in any case, for he has to see whether it comes back. The reason comes on top of that, from where it falls to where it is answered.* So it is least when the reason is the last thing in the line and its sign the first thing in the next. **In the mirror it is held through a whole line. A54's rule is the light one, by (L − 2)·H(p) a line.**
-- **It is lighter at his worst moment too,** if the lines have anything in them to follow: by one bit in the count, since *the reason is given in the gap, when nothing else is asked of him.*
-- **It does not rest on the checker.** Counted for the one who checks, for one who knows the rule and its chances, and for one who is finding it out: the same figure for both sides of the rule, if as many lines are short as full.
-- **Where it turns over.** One who *knows* the rule, one-sided, need hold the opening only after a short line. Then an early reason lets him put it down sooner. **The late reason is the lighter one only while H(p) > (1 − p)·log₂ K;** with as many short as full, that is fewer than four openings. *So: a rule the song must teach wants its reason next door. A custom, with sharp openings, may give its reason early.*
-- **What this is and is not.** It chooses between two rules. *It does not say that a song with either is better than a song with none.*
+**PROVED, and with nothing asked of the openings,** when only the reason is moved and the echo stays where it is. *(Counted: at every place in the line, for even and uneven openings, exactly.)*
+**At his worst moment,** if the line itself asks m pieces of him while it is sung:
+
+> ## reason last: 1 + m       reason anywhere earlier: 2 + m
+
+*For the gap between lines is the one time when the line asks nothing of him.* **That is one thing out of the three or four that a person can hold** *(deep reading).*
+- **Against the mirror** (the song sung from its end: *if a line begins cut short, it ends as the last one ended*): the same, one piece lighter as sung. *In bits it needs one thing more, that openings and endings carry the same news* (research vectors). *Teaching cannot choose between the rule and its mirror: the deals are the same.*
+- **One who KNOWS the rule is another matter.** After a full line he need hold nothing. A reason given early tells him so early, and he can put the opening down: on the average it saves him (1 − p) pieces at every join in the line, and at his worst moment nothing. **So: a rule that the song must teach, reason last. A custom that all bring with them, the reason may come early.**
 
 ## 5. What else was asked
-- **Formulas' count (C17):** *below par.* The rule guards the openings and nothing else. Change one note in the middle of a line and it is another song that keeps the rule, so d = 1, and k is less than n. **No middle in codes' sense.** *It is a rule for being understood, not for arriving whole.*
-- **Does it turn over when two songs exchange a line? Yes.** Take a second song that keeps the contrary usage (full, then its echo). It teaches 5.1 bits as well. Exchange their last lines: **each falls to 2.3.** *The same event, a new opening after a short line, keeps the word in one song and breaks it in the other.*
-- **The loop:** 0. **One question and answer four times over:** −1.3. *But 2,800 songs of eight share the top (A54), so it is a gate and no guide.*
-- **What would an engine write differently?** *Stop the line short and answer at once, by beginning the next as it began; keep that inside the lines as well as between them; and do not let it happen for no reason.* **Nothing to be built:** it is unchecked, and it says what is clear and not what is great.
+- **Formulas' count (C17): below par.** The rule guards the openings and nothing else: change a note in the middle of a line, and it is another song that keeps the rule. So d = 1. **No middle in codes' sense.** *It is a rule for being understood, and not for arriving whole.*
+- **Does it turn over when two songs exchange a line? Yes.** Take a song with the contrary usage (full, then its echo). It teaches 5.1 bits as well. Exchange their last lines, and each falls to 2.3.
+- **The loop:** 0, for its sign never varies.
+- **What would an engine write differently? Nothing yet.**
 
 ## 6. Which facts it leans on
-L1 (the same opening is heard as the same). L2 (what he carries costs him). **And two suppositions, not on the list:** that he learns as he listens (A54's own), and that he carries the least he can (codes' and arrow of time's). *I ask for no seventh fact.*
+L1 and L2. **And two suppositions, not on the list:** that he learns as he listens (A54's own), and that he carries the least he can (codes', arrow of time's). *No seventh fact.*
+**But L2 needs its unit.** It says "only so much in mind at once", and its own example is a phone number, not three: *that is a count of things.* **We agree with deep reading that it should say so: pieces, where what he knows already is one piece.** With bits, section 4 stands when only the reason is moved. Against the mirror it needs the condition above. With pieces it needs none. *That is a word for the writer to grant. The page does not wait for it.*
 
-## 7. The new thing it says, and what would break it
-**Three made-up songs of eight lines with the same echoes, dealt the same way.** In the first the reason stands at the end of the line. In the second at its beginning (say, a line that starts late). The third is the first sung from its end. Asked which of two new lines goes on as this song does, *no taste asked,* people do best with the first. **Forbidden: no difference.** *Print leans that way already (ties next door are the ones people find), so it is not a bold stake. The bolder one is the turning: for a custom that everybody knows, with sharp openings, the early reason should do as well or better.*
-**What would break it:**
+## 7. What it says that is new, and what would break it
+**Two songs of the same lines and the same echoes, dealt the same way.** In one the reason is the last thing in the line. In the other it is the first (a line that starts late). Asked which of two new lines goes on as this song does, *no taste asked,* people do better with the first. **Forbidden: no difference.** *Print leans that way already, so it is no bold stake.* **The bolder one is the turning:** for a custom that everybody knows, the early reason does at least as well. **Forbidden: worse there too.**
 1. **People do not carry the least.** One who keeps the whole last line has the reason for nothing, wherever it stands.
-2. **The sign was named beforehand, by me.** *(A54's own weak place.)* The table in section 2 is for one who listens for it.
-3. **The gap is not empty.** If he uses it to go over the last line, "nothing else is asked of him" is false.
-4. **"Short" is one kind of reason.** Any mark at the end of a line would do as well. *That is why this cannot say why songs stop short.*
+2. **"It stopped short" may be no piece at all,** but a feeling that costs nothing. *Deep reading found nobody who has tried it. If so, section 4 falls, and only the second reason (neighbours) is left.*
+3. **The gap may not be empty.** If he uses it to go over the last line, "the line asks nothing of him" is false.
+4. **The sign was named beforehand, by us** (A54's own weak place).
+5. **The best plain habit may be one that we have not thought of.** *Learning progress would strike here first.*
+6. **"Short" is one kind of reason.** Any mark at the end of a line would do. *So this cannot say why songs stop short.*
+
+## Changed since the first draft
+The song (it went by turns, and so taught nothing against the habit). The rival in section 2. Section 3, from two rows to four. Section 4 now moves the reason alone, which needs no condition; its turning point at four openings holds in bits only and is gone in pieces. The sentence for an engine is struck. *The first draft is at 1699fa2.*
