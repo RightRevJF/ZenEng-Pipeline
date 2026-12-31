@@ -37,3 +37,24 @@
 - **An exception always in the same place is easy to learn** (A55's own strongest charge). People may come to tap there because they know it is coming, which is memory and not surprise. The taps cannot tell the two apart.
 - **F4 opens on the top note, 5,** the only line that does. It may draw taps by its height on the first hearing, which would make (a) harder.
 - **Ten hearings of one recording may tire people,** and taps may fall everywhere for that reason. The full counts are reported so a fall in all songs can be seen.
+
+## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 21:02): a song with a short promise
+- **Deep reading:** by print, a long promise (a line-long "if") is the one likelier to fail. A short one (a turn of three or four notes, kept ten times or more, broken once) would tell whether A55 fails or only its size.
+- **The promise, set down here:** *a rise of two steps is always followed by a step down.* No draw: every line is written now. Lines may repeat a note.
+- **Short, broken once** (eight lines of two three-note cells; ten keepings and one break, at line 6):
+  - 0 2 1 | 5 4 3
+  - 1 3 2 | 2 1 0
+  - 2 4 3 | 4 3 2
+  - 3 5 4 | 3 2 1
+  - 0 2 1 | 1 3 2
+  - 2 4 3 | **2 4 5** (the break: the rise of two steps is followed by a step up)
+  - 1 3 2 | 3 5 4
+  - 2 4 3 | 2 1 0
+  - Checked by hand: no other rise of two steps in it, inside a line or across lines.
+- **Short, kept:** the same, with line 6 as 2 4 3 | 1 3 2 (eleven keepings, no break).
+- **Two more groups,** at least 40 each, run as section 3.
+- **Forecasts:**
+  - **(c), staked:** in *short, broken*, more taps on line 6 at hearing 10 than at hearing 1, per person, one-sided sign test at 0.05;
+  - **(d), deep reading's, staked by test songs:** that rise is larger in *short, broken* than in the long *broken once*, one-sided rank test at 0.05.
+  - **Forbidden to (d):** the long one holds as well as the short one.
+- If (a) fails and (c) holds, A55 holds for short promises only, and that is to be said. If both fail, A55 (ii) is not shown in people.
