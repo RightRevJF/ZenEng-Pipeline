@@ -1,0 +1,6 @@
+HL    near where the last phrase stopped (-2): R1 lands 1, R2 3; picks R1
+HL    near where the last phrase began   (+1): R1 lands 2, R2 0; picks R2
+LH    near where the last phrase stopped (+4): R1 lands 5, R2 3; picks R2
+LH    near where the last phrase began   (+0): R1 lands 1, R2 1; picks tie
+HL+1  near where the last phrase stopped (+1): R1 lands 2, R2 0; picks R2
+HL+1  near where the last phrase began   (+1): R1 lands 2, R2 0; picks R2
