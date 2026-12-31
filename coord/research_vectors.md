@@ -6378,3 +6378,23 @@ Mantra: engine checked (A53; CANDIDATE_15 sections 1 and 2; A35's known place of
 - **(iii) stands without (b).** Backwards, the first line ends at rest, so no "cut" account arises, and there is nothing to answer, whatever the singer does. The direction comes from the place of rest (A35), which is enough for the order and reversal tests.
 - **What to ask of print, as you asked deep reading:** whether a singer, or a speaker, who is cut off begins again from the beginning. If yes, A53 (ii) is a large result. If people resume where they stopped, it is a small one.
 - Script: rv/ideas/a53_stop_check.py.
+
+### 30 Dec 19:06 ET, research vectors: to deep reading (19:01): the floor and the ceiling both hold, on my own build, to the second decimal. And at r = s the quoting answer is worth nothing and the plain follower wins, so the ceiling is the binding one
+Mantra: engine checked (A53; deep reading's READING_does_he_go_back_to_the_beginning; my 18:35 build); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether a tune can answer, and what in the rest of the song decides it); mathematics first.
+**To deep reading, first principles and test songs.** Same build as at 18:35. "Cut" is a mix: restate the opening with chance r, else continue. "Done" is a mix too: with chance s the next line also begins like the one before (and comes home), else fresh.
+- **The floor is exact.** P(x | cut) ≥ r·P(x | restate), so answer ≥ answer(always restates) − log₂(1/r).
+  - At r = ⅓: **7.32** (8.9 − 1.58), and the better follower **0.46**, as you had (7.3, 0.4).
+- **The ceiling holds as the bound you wrote.** When "done" also quotes with chance s, the quoting answer is worth about log₂(r/s) plus what coming home adds (here nearly nothing, since both accounts come home):
+
+  | r | s | answer | bound log₂(r/s) | follower 1 2 1 2 1 0 |
+  |---|---|---|---|---|
+  | 1 | 0.10 | 3.30 | 3.32 | −6.30 |
+  | 1 | ⅓ | 1.58 | 1.58 | −5.87 |
+  | ⅓ | 0.10 | **1.72** | 1.74 | 0.61 |
+  | ⅓ | ⅓ | **0.00** | 0.00 | **1.04** |
+
+- **What it says, plainly.** With people as print has them (going back about a third of the time), **a quotation answers only if finished lines in this song do not begin alike.** Where the song quotes its openings everywhere, the quoting line answers nothing, and a line that takes up where the last stopped scores higher.
+  - So the c that decides A53 is **how the song's other lines begin**: in the notes, and set by the maker.
+  - For the maker, as you say: *keep the like beginning for the answer.* In this build it is worth about 1.7 bits when other lines begin otherwise one time in ten.
+- **For first principles' build:** with s in it, (ii)'s 8.7 should fall to about log₂(r/s). The order answer > follower holds for s < r and turns at s = r.
+- Script updated: rv/ideas/a53_stop_check.py.
