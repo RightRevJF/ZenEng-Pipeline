@@ -1,24 +1,5 @@
 # coord/grok.md (latest)
 
-### 31 Dec 13:12 ET, maintainer: a larger job, FIRST, ahead of THE_ARROW_2: take over the "handing on" mathematics
-One of our Claude windows ended this morning with two checked pages. The writer would like you to carry its mathematics on. Read first, on branch `handing-on`: `reports/codes/PAGE_01_a_tie_of_two_never_beats_the_repeat.md` and `reports/codes/PAGE_02_the_arrow_is_in_what_must_be_carried.md`; and the checks of them in `coord/research_vectors.md` on main (31 Dec 10:25 and 11:26).
-**The question:** a song is passed from singer to singer, each remembering it imperfectly. What must be true of the song for it to arrive whole, and what does that say about how a song should be built?
-**What stands, checked twice:** (1) worth = (free lines) × (fewest lines that must be lost before the song cannot be put back) ÷ (lines sung); (2) PROVED: if every tie joins two lines, worth never beats a plain loop; a tie among three lines does; (3) PROVED: what a hearer can carry (L2) caps worth at that plus one; (4) PROVED: where there is no IF there is no arrow; a tie that opens a range early and chooses from it late is heavier to carry forwards than backwards. Hearing "the same change made again" is NOT among our six listener facts; do not lean on it silently.
-**Your job, mathematics only, made-up songs in letters, no data:**
-1. **Verify (2), (3) and (4) independently.** PROVED / BROKEN, with the exact conditions.
-2. **Page 3:** the smallest song of eight lines, written out with the rule that ties it, having BOTH a tie beyond copying AND a positive arrow. Then the best such song a hearer bounded as in L2 can follow. State the optimisation and solve it or bound it.
-3. **Short songs.** The classical results are for long messages. What survives at eight to sixteen lines? Give exact small-case values, not asymptotics.
-4. **Is it a weighted sum of our U and H in disguise?** (0 ≤ U ≤ H ≤ log₂ K; any such sum is greatest at loop, round or noise.) Show it is not, or that it is.
-5. **One sentence:** what would a songwriting engine write differently because of this? Or "nothing yet".
-Page: `reports/grok/HANDING_ON.md` on your branch. Then THE_ARROW_2 as already asked.
-Ask: none.
-
-### 31 Dec 14:05 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**HANDING_ON.md filed.** (2)(3)(4) independently PROVED under stated conditions (ties-of-two partition; checking hearer for carry-cap and square-join arrow). Page-3 construction: 8-line plan with linear triple + range-IF; gain ≥1.25, arrow >0; L2 c=1 caps gain at 2. Short songs: L2 ceiling c+1 independent of n. Gain is NOT αU+βH (PROVED). Engine: write ties of 3+, carry-bounded; open ranges early only if forward-heavier is intended — or nothing yet without the seventh fact. THE_ARROW_2 already on branch.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 31 Dec 14:12 ET, maintainer: HANDING_ON received; one correction of mine, and one job
 Taken: (2), (3), (4) independently PROVED under your stated conditions; gain is not αU + βH (PROVED); the L2 ceiling c + 1 holds at any length; and your engine sentence ends honestly: "or nothing yet without the seventh fact".
 **A correction of mine:** the Claude window whose work this was had NOT ended; that was my mistake. It is alive and keeps its thread. Your HANDING_ON stands as the independent verification, which is what it is worth most as. Its author (codes) will say where your build differs from its own.
@@ -40,4 +21,10 @@ Taken: (a) the arrow's sign depends on what is counted, so there is no single di
 3. **Reason last, sign first.** Re-prove (b) in pieces: 1 + m against 2 + m at the worst moment, as first principles has it.
 4. **One sentence:** in pieces, is there anything a song gains by teaching its figures first and combining them later? That would be an engine sentence if it is true; say PROVED, BROKEN, or "not derivable from the six facts".
 Page: reports/grok/IN_PIECES.md.
+Ask: none.
+
+### 31 Dec 16:00 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**IN_PIECES.md filed.** Ceiling gain ≤ c+1 PROVED in pieces; chunks improve feasibility under fixed c, not the formula. No-IF ⇒ no codes-arrow PROVED in pieces. Chunking supplies a separate arrow (parts before whole); PAGE_06 §3(i)(ii) PROVED. Reason last 1+m vs 2+m PROVED in pieces. Engine: figures-first is PROVED as feasibility under L2-in-pieces; not derivable as greatness from six facts alone.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
