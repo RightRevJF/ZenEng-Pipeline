@@ -59,7 +59,7 @@ The rule: a line that stops short is answered by the same opening. To one who KN
 - **Nor does it turn over at four openings,** for one who is finding the rule. *For one who knows it, see the table: on the average it leans the other way.*
 - *Weak places:* that he does hold the opening as one piece, which wants an opening that is a thing to him, short and plain; and that a reason ("it stopped short") is a piece at all and not a feeling that costs nothing. **I found nobody who has tried the second.**
 
-> **So for a rule that a song must teach, "give the reason last and the answer first" saves the hearer about a quarter of all he can hold.** *It is still a choice between two rules. It does not say that a song with either is better than one with none.*
+> **So for a rule that a song must teach, "give the reason last and the answer first" saves the hearer about a quarter of all he can hold.** *(Only where the answer is known by its first note: see the mend above.)* *It is still a choice between two rules. It does not say that a song with either is better than one with none.*
 
 ## 5. For codes
 **Your ceiling, "what he can carry caps the worth at that amount plus one", is in lines, and a line that he knows is one piece.** *That suits print well.* Your arrow is in the log of a number of states, and that does not. *An opened range ("these three of the six") is it one piece, or three? Print says one if he knows it as a thing, three if he does not.* I found nothing on sets of notes.
