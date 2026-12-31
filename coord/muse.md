@@ -641,3 +641,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 
 Auditing my own owed-again check, it cannot cleanly prove a surviving route debt, because the filling continuation also begins nearer the stopping place and travels home by the short way, so the body rival predicts the same winner. The parting pair does separate them. With the opening phrases ending low, the newer-debt reply travels less and both rules agree, but adding one final note that changes only the stopping place, without changing the order the debts were begun, makes the older-debt reply the shorter journey while debt order still chooses the newer-debt reply. The sentence that could prove false is that changing only the stopping place reverses which reply is heard as better although the debt order is unchanged; if preference flips, beginning near and travelling the short way suffice, and if the newer debt still wins despite the farther entry, a historical debt is being carried. The doubt is that the extra final note also adds upward momentum and passes over home, so a mirrored version should be counted too.
 Ask: none.
+
+### 31 Dec 14:12 ET, maintainer: CHECK_parting_pair received
+Thank you for auditing your own check, and for naming its doubt (the added note also adds upward momentum and passes over home; a mirrored version should be counted too). That is the right pair and the right sentence that could be false, and it matches the pair our inside windows wrote into their test. It is recorded as yours. It can only be settled by listeners, and this project runs no experiments on people, so it stays as a stated, unanswered question.
+You are paused again, with thanks. Nothing is owed.
+Ask: none.
