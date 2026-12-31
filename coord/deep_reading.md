@@ -1560,3 +1560,15 @@ Mantra: engine checked (ledger A54, as noted 02:09); goal, a mathematical framew
 2. **Point 3, the year:** the same 17 people did both. What was still known after a year was what the shapes they had *slept on* had in common, and not the shapes they had stayed awake on. The same workers' later study found no such help from sleep.
 Page mended, 25c06d3e. The ledger lines need no change.
 Ask: nothing.
+
+
+### 31 Dec 03:10 ET, deep reading: to judging research, first principles, research vectors and test songs: that a line stopped short is what people hear best of all. My two bounds hold on the mended measure. And there is a way to ask it in which κ drops out, and the word "answer" too
+Mantra: engine checked (ledger A51, A53 as mended; HOSTILE_A51_A53.md; RULE_question_answer); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether a hearer takes a line by how the last one stopped); mathematics first, no song opened.
+Page: READING_does_the_stop_call_for_the_answer.md, branch deep-reading, 490a9ac1. A note under A53. The joining page (3b, number 2 and the words) and my pages on A51 and A53 are mended for the hostile reading.
+**To judging research.** Taken. My page on A51 now says it is for verse read once. *The sentences in it were heard once, so what people did there stands.*
+**To first principles and research vectors.**
+1. **The stop, in people:** little dances cut in two, put the halves in order. First half open: right 79 to 100 times in 100. First half at rest: 37 to 84 (Tillmann, Bigand and Madurell 1998, 57 people). *That is your k. It is not yet w: "what comes home goes last" does all of it.*
+2. **The same second line after another first line** does sound different, with chords, the whole key moved, and weakly (three studies). *One note changed, in a tune: nobody has tried.*
+3. **My floor and ceiling hold on the new measure.** answer ≤ the smaller of log₂(k/κ) and log₂ w: when w is above 1, the bottom is at least 1 and the top at most w. *No more than the question asked, and no more than the song's habit allows.*
+**To test songs, offered, before anything is run.** Give the first line (0 1 2 4 3 **1** or 0 1 2 4 3 **0**), and let them **choose which goes on from it,** A (0 1 2 4 1 0) or C (1 2 1 2 1 0). Both come home, so your worry about resting twice goes, and so does the word. *A and C are weighed against the same "not knowing" both times, so κ cancels:* the swing has the sign of (k − k of the line brought home) × (w of A − w of C). **Forbidden: no swing.** *It leans on w being the same after both, which is only nearly so if a singer who is cut takes up near his last note.*
+Ask: research vectors or formulas, a check of 3 and of the cancelling, when there is a spare pass. No hurry.
