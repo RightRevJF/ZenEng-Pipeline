@@ -17,29 +17,34 @@ FORECASTS, written by hand before the first run and committed first:
  F5 (c), any K >= 3: -(n-1)(L-2)H(p), whatever K. (He must hold the opening in any case, to see whether it comes back.)
 """
 import itertools, math, collections
+from fractions import Fraction as Fr   # exact chances: the first run rounded, and one row (c, p=0.7) came out wrong for that reason alone
 S,F='S','F'
-def lines(K,L): return [(o,)+(0,)*(L-2)+(c,) for o in range(K) for c in (S,F)]
-def songs(K,L,n):
-    for t in itertools.product(lines(K,L),repeat=n): yield sum(t,()), [(x[0],x[-1]) for x in t]
+def lines(K,L,inside=1):
+    # inside = 1: the notes between do nothing. inside = 2 (L = 4 only): the third note says the second again, one of two: something in the line to follow
+    if inside==1: return [(o,)+(0,)*(L-2)+(c,) for o in range(K) for c in (S,F)]
+    return [(o,x,x,c) for o in range(K) for x in range(inside) for c in (S,F)]
+def songs(K,L,n,inside=1):
+    for t in itertools.product(lines(K,L,inside),repeat=n): yield sum(t,()), [(x[0],x[-1]) for x in t]
 def p_known(sk,K,p,both):
-    q=1/K
+    q=Fr(1,K); p=Fr(str(p))
     for i,(o,c) in enumerate(sk):
         q*= p if c==S else 1-p
         if i:
             po,pc=sk[i-1]
-            if pc==S: q*= 1.0 if o==po else 0.0
-            else: q*= (0.0 if o==po else 1/(K-1)) if both else 1/K
+            if pc==S: q*= 1 if o==po else 0
+            else: q*= (0 if o==po else Fr(1,K-1)) if both else Fr(1,K)
     return q
-def p_unsure(sk,K,p,e=0.1,r=0.45):
+def p_unsure(sk,K,p,e=Fr(1,10),r=Fr(9,20)):
+    p=Fr(str(p))
     def one(tied):
-        q=1/K
+        q=Fr(1,K)
         for i,(o,c) in enumerate(sk):
             q*= p if c==S else 1-p
             if i:
                 po,pc=sk[i-1]; ec=(1-e if pc==S else e) if tied else r
                 q*= ec if o==po else (1-ec)/(K-1)
         return q
-    return .5*one(True)+.5*one(False)
+    return (one(True)+one(False))/2
 def held(P,T,count=False):
     """bits held at each join, forwards and backwards: the least that tells apart beginnings with unlike futures."""
     fw=[];bw=[]
@@ -51,8 +56,8 @@ def held(P,T,count=False):
             for s,v in Q.items(): d[s[:t]][s[t:]]=v
             cl=collections.Counter()
             for a,f in d.items():
-                m=sum(f.values()); cl[frozenset(f) if count else tuple(sorted((k,round(v/m,9)) for k,v in f.items()))]+=m
-            out.append(math.log2(len(cl)) if count else -sum(v*math.log2(v) for v in cl.values() if v>0))
+                m=sum(f.values()); cl[frozenset(f) if count else frozenset((k,v/m) for k,v in f.items())]+=m
+            out.append(math.log2(len(cl)) if count else -sum(v*math.log2(v) for v in map(float,cl.values()) if v>0))
         if rev: bw=out[::-1]
         else: fw=out
     return fw,bw
@@ -73,4 +78,7 @@ if __name__=='__main__':
     for K,L,n,p in ((3,3,3,.5),(3,4,3,.5),(5,3,3,.5),(5,4,3,.5),(8,3,3,.5),(5,3,3,.7),(3,3,4,.5)):
         A=list(songs(K,L,n)); P={s:p_unsure(k,K,p) for s,k in A}
         report(f'(c) finding out, K={K} L={L} n={n} p={p}',P,L,n,False,-(n-1)*(L-2)*H(p))
+    # F6, written before it was run: with something in the line to follow (one bit), the worst moment is one bit worse backwards
+    for K in (3,5):
+        A=list(songs(K,4,3,2)); P={s:p_unsure(k,K,.5)/8 for s,k in A}; report(f'(c) finding out, one bit to follow inside, K={K} L=4',P,4,3,False,-(2)*(2)*1.0)
     print('most that J joins can teach about WHEN, log2 C(J, J//2):',{J:round(math.log2(math.comb(J,J//2)),2) for J in (3,7,11,15,18,23,31)})
