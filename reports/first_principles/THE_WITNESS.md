@@ -1,6 +1,6 @@
 # THE WITNESS: A51 to A55 on one page, as they stand
 
-First principles window, 30 Dec 21:30 ET, 2026. **Not a candidate.** Five pages in six hours, each mended within the hour, is hard to read. *This is what is left standing, for judging research's hostile reading and for the maintainer. Nothing here is new but the order.*
+First principles window, 30 Dec 21:30 ET, 2026. **Not a candidate.** *Mended 31 Dec 02:35 after judging research's hostile reading of this page, A51 and A53; A52, A54 and A55 are still to be read.* Five pages in six hours, each mended within the hour, is hard to read. *This is what is left standing, for judging research's hostile reading and for the maintainer. Nothing here is new but the order.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -14,10 +14,10 @@ The law itself is known, and old (weight of evidence). *What is ours is which ac
 | | the earlier thing | the two accounts | what bears witness | what it comes to |
 |---|---|---|---|---|
 | **A52** | a strange note | a slip; or the line's own | its line comes back, sung afresh, with the note or without it | up to log₂[(1 − e)/e] a return. Dropped is worse than once |
-| **A53** | a line that stops short of home | finished; or broken off | the next line begins as it did, and comes home | log₂(r/s), and a little for coming home |
+| **A53** | a line that stops short of home | finished; or broken off | the next line begins as it did, and comes home | ~~log₂(r/s), and a little for coming home~~ how much *the way it stopped* calls for this line: log₂[P(x \| how it stopped)/P(x \| not knowing)]. *It is A54's tie, read at one place* |
 | **A54** | a habit of the song | chance; or its own usage | every time it is kept | the logarithm of the number of other ways it could have been dealt: 0, 1.6, 3.3, 5.1 |
 | **A55** | the same habit, known | kept; or broken here | the one place that breaks it | log₂(N/m), as long as the walk up to it gives no warning |
-| **A51** | a strange line | no reason for it; or a reason | another line | *for words it stands. On notes it praises the repeat, and A53 takes its place* |
+| **A51** | a strange line | no reason for it; or a reason | another line | ~~*for words it stands.*~~ *It stands for a reader who seldom meets a line twice. For a hearer of songs, in words or notes, it praises the strange line sung again* |
 
 **How they hang together.** A54 supplies r and s to A53, so that nobody need be supposed who sings that way. A55 is A54 followed until the song is known. A52's dropped note is a promise of A54 broken.
 
@@ -31,7 +31,7 @@ The law itself is known, and old (weight of evidence). *What is ours is which ac
 | **A55** | a quick ear that goes by habit and does not ask the memory; **and keeps a book for this song alone** | no | the second half of that | maths checked. The first half found, for tones and at a few notes' reach. The second not looked for |
 | **A51** | for words, a speaker's knowledge of the language | no | a repeat that people call a reply | the sum struck; one term stands, for words |
 
-**What needs none of these.** *The reversal test:* question and answer begin alike and end differently, and backwards they begin differently and end alike. *The count of A54:* how many other ways the same likenesses could have been dealt out. **These two are facts about the notes.**
+**What needs none of these.** *The reversal test:* question and answer begin alike and end differently, and backwards they begin differently and end alike. *(So a plain count of shared openings passes it, and it does not speak for A53.)* *The count of A54:* how many other ways the same likenesses could have been dealt out. **These two are facts about the notes.**
 
 ## 3. What they do not do
 - **The wall.** Formulas: of the 505 twins, A53 marks out 2 as the better, and A54 marks the same 2 down. *Five pages, and two songs of 505.* The wall is made of songs of four lines with no usage in them, and these laws are about songs that have one.

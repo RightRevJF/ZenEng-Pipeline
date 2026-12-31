@@ -16,7 +16,7 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_12_what_a_song_tells_when_it_has_nothing_to_tell.md: what brings a company back to a song it knows; the door and the house (ledger A50)
 - CANDIDATE_13_a_strange_line_is_a_question.md: a reply is what lowers the strangeness of the strangest line before it; the Muse's removal test made exact (checked and mended; ledger A51)
 - CANDIDATE_14_once_is_a_slip.md: a return is a witness; what a tune can ask without words, and what a dropped note says (checked and mended; ledger A52)
-- CANDIDATE_15_a_stop_that_came_too_soon.md: question and answer in notes alone; forwards an answer, backwards a rhyme (checked and mended; ledger A53)
+- CANDIDATE_15_a_stop_that_came_too_soon.md: question and answer in notes alone; how much the way one line stops calls for the next (checked; read by a hostile reader and mended, 31 Dec; ledger A53)
 - CANDIDATE_16_a_song_makes_its_own_words.md: a sign means what the song has always used it for; the first time nothing; the small grammar its own, the large one borrowed (checked and mended; ledger A54)
 - CANDIDATE_17_what_grows_when_a_song_is_known.md: the broken promise is the last thing in a song to go quiet, if it is a small one and is walked up to as the kept ones are (checked and mended; ledger A55)
 - THE_WITNESS.md: A51 to A55 on one page as they stand after their checks, for the hostile reader

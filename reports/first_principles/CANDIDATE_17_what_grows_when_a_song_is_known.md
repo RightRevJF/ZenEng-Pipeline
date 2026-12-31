@@ -50,11 +50,13 @@ At a first hearing he does not yet know there *is* a usage. Say he wants K bits 
 ## 2b. The night between *(31 Dec 01:33; offered to deep reading, not counted, and not entered in the ledger)*
 Deep reading, 01:06: a rule with an "if" shows after a night's sleep, with nothing more heard. *"All our learners count what they hear, and stand still when they hear nothing. People do not."* What could go on in the quiet?
 
+> **Answered by deep reading, 02:09, and mostly against me.** *It is not what a night does.* After a nap the sleepers had the rule **and the cases too,** as well as the others had them; sleep even made the cases stronger. **It is what a year does:** then the cases were gone and what they shared was still known. *And a tune is not a heap of cases:* heard twice, it was known a week later as well as after ten minutes. **So "it takes away what stood in the way" is struck for the night, and "stay away long enough" means years and not days.** The sum below is known in kind (Hintzman and Ludlam 1980).
+
 **Fading would do it, and nothing more is needed.** Let every trace fade alike, and let a thing be lost when its trace falls under some mark. What was met k times starts k times as strong as what was met once. If traces halve in a time h, it outlasts it by
 
 > **h · log₂ k**
 
-*So there is a stretch in which he has lost the cases and still has the rule.* While he holds each case he need not go by a rule: he remembers that this line was followed by that. When the cases are gone, the rule is all that he has, and he goes by it. **By this the night teaches nothing. It takes away what stood in the way.**
+*So there is a stretch in which he has lost the cases and still has the rule.* While he holds each case he need not go by a rule: he remembers that this line was followed by that. When the cases are gone, the rule is all that he has, and he goes by it. ~~**By this the night teaches nothing. It takes away what stood in the way.**~~
 
 **And the same for the break.** The habit was met k times at each hearing and its exception m times, so the habit outlasts the exception by h · log₂(k/m). *That is the page's own number once more, as a length of time.* In that stretch he comes back to the song with the promise in his ear and the breaking of it forgotten. **Stay away long enough, and it breaks again. Stay too long, and there is no promise left to break.**
 

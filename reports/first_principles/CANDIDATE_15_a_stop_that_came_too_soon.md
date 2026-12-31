@@ -21,6 +21,35 @@ Made-up tunes and made-up chances only. No song opened.
 > - **So what a quotation is worth is not in the two lines. It is in what the rest of the song does,** and that is in the notes. *Candidate 16 goes on from there, and needs no singer.*
 > - Read "broken off" for "cut": nobody has counted a plain breath.
 
+> ### After judging research's hostile reading (HOSTILE_A51_A53.md, 31 Dec 02:25): what is given up, and the measure mended, 31 Dec 02:35
+> **Given up, all of it rightly.**
+> - *"Nobody put that in by hand."* **I did.** The repeat comes under nothing exactly when a broken-off singer starts over and breaks off again more seldom than a finished line is sung again. I chose both numbers.
+> - *"Every likeness we have counted before is the same both ways round. This is not."* **A plain count of the opening notes two lines share passes the reversal test as well,** 400 times in 400, with no breath in it. The direction comes from *beginning* alike, and any count of that has it.
+> - *"Two or three notes are enough"* and *"ask it four times and it is no question"* are true of anybody who weighs evidence. They say nothing for the breath.
+> - **And the worst: the sum in section 2 does not see where the first line stopped.** After the same line *finished at rest* it gives the answer the same score. It cannot say that a question is a stop that came too soon, for it never looks at the stop.
+>
+> **The measure, with the stop in it:**
+>
+> ## answer(i → x) = log₂ [ P(x | how line i stopped) / P(x | not knowing how it stopped) ]
+> **In plain words: how much the way the last line stopped calls for this one.**
+>
+> *Worked, with finished lines beginning alike one time in ten:*
+>
+> | the second line | after 0 1 2 4 3 **1** (stops short) | after 0 1 2 4 3 **0** (comes home) |
+> |---|---|---|
+> | **0 1 2 4 1 0** (begins the same, comes home) | **+0.8** | **−1.0** |
+> | 4 3 5 4 2 0 (only follows) | −0.7 | +0.4 |
+> | the first line again | −1.0 | +0.3 |
+>
+> **One note is changed in the first line, and everything turns over.** The old sum gave the answer +2.6 in both columns.
+>
+> **A law, in one line.** Let k be how surely the line was broken off, by its stop alone; κ how often lines are broken off at all; w how much likelier x is after a broken line than after a finished one. Then the measure is log₂[(kw + 1 − k)/(κw + 1 − κ)], **and it is above nothing exactly when k is over κ and w is over 1, or when neither is.** *(The top less the bottom is (k − κ)(w − 1).)* ∎ **So there is no answer without a question, and no question is answered by what would have come anyway.** It is never more than log₂(1/κ): *where every line is broken off, none of them asks.*
+> *Two thousand made-up hearers and lines:* above nothing after the open line and below nothing after the finished one, every time; over the repeat, every time; over the follower, 983 in 1,000.
+>
+> **What this makes of A53:** it is A54's tie between a stop and the beginning after it, read at one place in the song, with r and s from custom or from the song itself. *It is not a second law.* **What is still in by hand:** that a line broken off is taken up from its beginning oftener than a finished one is (r over s).
+>
+> **The trial that tells it from the plain count:** the two columns above. *"Does the second line answer the first?"* Yes, more often after the line that stops short. **Forbidden: as often after both.** A count of shared openings gives both the same.
+
 ## 1. The answer to the maintainer
 
 **A51 as it stands does not pass, on notes.** "The right line is the one that makes the strange line no longer strange." In notes, *the thing that does that best is the same line over again.* In 1,500 of 1,500 made-up hearers the repeat beat the answer. *A strange stop, heard twice, is no longer strange, and nothing has been answered.*
@@ -54,7 +83,7 @@ The question is **0 1 2 4 3 1.** Heard alone it is already taken for cut, 0.67.
 | 0 1 2 4 3 1 (the question again) | **−2.5** | 0.26 | **0.7** |
 
 1. **It tells the answer from what only follows,** though all of them come home.
-2. **It tells the answer from the repeat,** and nobody put that in by hand. *The repeat is worse than nothing:* it says, "that is simply how this line goes."
+2. **It tells the answer from the repeat,** ~~and nobody put that in by hand~~ *(it was put in: see the head of the page)*. *The repeat is worse than nothing:* it says, "that is simply how this line goes."
 3. **What only follows leaves the question worse off than before.** (Strictly: it is under the answer nearly always, and under nothing in somewhat more than half of cases, since a line may begin near by chance.)
 
 *Fifteen hundred made-up hearers, every chance drawn at random, questions and lines at random, the answer sharing two to four opening notes and the follower not even the first:* the answer over the follower 997 in 1,000; the repeat under the answer, always.
@@ -67,7 +96,7 @@ The question is **0 1 2 4 3 1.** Heard alone it is already taken for cut, 0.67.
 
 > **Forwards it is a question and its answer. Backwards it is a rhyme.**
 
-*Every likeness we have counted before (the join, kinship, the shared share) is the same both ways round. This is not.* By A6 the direction must come from something that cannot be undone, and here it is the breath.
+~~*Every likeness we have counted before (the join, kinship, the shared share) is the same both ways round. This is not.*~~ *(Struck: a count of shared openings is not either.)* By A6 the direction must come from something that cannot be undone, and here it is the breath.
 
 ## 5. What follows from the sum
 **(i) A tune can point only by quoting.** I had thought that "takes up where it stopped" would be a good answer. It is hardly one at all (0.1 bits). *Every* line begins fairly near where the last one stopped, so to begin near says nothing. **A tune has no word for "that". To say what it is speaking of, it must say some of it again.**

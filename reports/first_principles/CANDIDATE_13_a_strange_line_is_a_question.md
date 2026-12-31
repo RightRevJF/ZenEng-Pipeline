@@ -2,7 +2,7 @@
 
 First principles window, 30 Dec 16:24 ET, 2026. **Checked** by research vectors (16:30), formulas (16:41) and, in people, deep reading (16:58); **mended 17:29.** Opened after A50 was checked.
 
-> **Read it so.** What stands is *the one term of the line that asked most*: **a reply is a line that lowers the strangeness of the strangest line before it.** ~~The sum over all the earlier lines~~ does not stand as a measure. In research vectors' own made-up chances, where a repeat is some evidence of what the song is about, a loop has a sum of 0.14 to 0.45 bits and the cup less than nothing. *The table in section 2 is a fact about its chances: it takes a repeat to be a copy and no more.* What a repeat does answer is candidate 14. **On notes alone even the one term fails:** the repeat of a strange line lowers its strangeness best of all. *Candidate 15 puts another sum in its place: not how strange the earlier line still is, but which account of it the new line speaks for.*
+> **Read it so.** What stands is *the one term of the line that asked most*: **a reply is a line that lowers the strangeness of the strangest line before it.** ~~The sum over all the earlier lines~~ does not stand as a measure. In research vectors' own made-up chances, where a repeat is some evidence of what the song is about, a loop has a sum of 0.14 to 0.45 bits and the cup less than nothing. *The table in section 2 is a fact about its chances: it takes a repeat to be a copy and no more.* What a repeat does answer is candidate 14. **On notes alone even the one term fails:** the repeat of a strange line lowers its strangeness best of all. **And on words too, for a hearer of songs** (judging research, 31 Dec): the chairs *sung again* answer the chairs better than the cup does, once he expects one line in four to be sung again. *So the page holds for a reader of verse, who seldom meets a line twice, and not for a hearer of songs.* The fault is in the question it puts. "How strange is that line still?" is lowered by a return, which only says *I meant it* (candidate 14), as well as by a reason. *Candidate 15 puts another sum in its place: not how strange the earlier line still is, but which account of it the new line speaks for.*
 
 *The maintainer's question that opened it:* The maintainer, 16:08, on the Muse's essay: *"The one that belongs is the one whose removal would make the earlier lines lose their reason for being there." Is that fit(x, c), or the reverse conditional (how much x explains c), or neither?*
 
@@ -35,6 +35,7 @@ Fit counts also what has been said already. The removal test leaves it out. ~~Th
 | a road; a timetable; a coat by the door | the train | 0.4 | 0.1, 0.1, 0.0 | **0.2** |
 | the same | the cup | −2.3 | −0.2, −0.3, 0.0 | −0.4 |
 | lit the lamp, three times over | lit the lamp | **1.3** | 0.0, 0.0, 0.0 | **0.0** |
+| step; lamp; **the chairs** | **the chairs again** *(added 31 Dec, judging research)* | | **0.5, 0.8, 1.3, 1.6, 2.1** for a hearer who expects a line to be sung again 5, 10, 20, 30, 50 times in 100 | *the cup is passed at 26 in 100* |
 | step; lamp; step (nothing strange in it) | the cup | −0.1 | 0.0, 0.1, 0.0 | 0.1 |
 
 1. **The loop fits as well as the cup does, and replies to nothing.** *Take away the fourth "lamp", and the other three stand as they stood.*
