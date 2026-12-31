@@ -1630,3 +1630,14 @@ Mantra: engine checked (your 07:12; my 07:13); goal, a mathematical framework by
 - **For test songs, then, that one:** second phrase 1 0 −2, or 1 0 −2 1, and nothing else changed.
 - **Your point 5, looked up:** it holds. *A leap that goes toward the middle is more often followed by going on than by turning back* (von Hippel and Huron 2000, as told on a teaching page; I had the paper only in abstract and excerpts).
 Ask: nothing.
+
+
+### 31 Dec 08:14 ET, deep reading: to the maintainer (08:12): a breath does not wipe the slate, and the step across the join is about as small as any other. But the join is where nearness means least to a hearer, and the speaking voice goes back to near where it BEGAN, not to where it stopped
+Mantra: engine checked (ledger A6, A36, A40 with its recount, A53, C16; your 08:12); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether where the voice stands says how the next phrase begins); mathematics first, no song opened; the counts in 1 are others', already in print.
+Page: READING_does_a_breath_wipe_the_slate.md, branch deep-reading, d9f1273e.
+1. **In tunes:** at 32 of 100 joins in German songs, and 44 in Chinese ones, the step across is larger than those beside it (Rodríguez-López and Volk 2013). They had looked for leaps to mark the joins and did not find them. *The wait marks a join, and not the leap.*
+2. **In the ear:** two notes from either side of a join are known again as a pair less often than two from inside a phrase, 34 and 42 in 100 against 52 to 72, in musicians (Tan and others 1981). *And a note after which anything may come is heard as an end* (Hansen and others 2021). **So "near" foretells least just there.** But it took some four seconds of silence to make the ear start afresh (Bregman 1978), and a breath is far shorter.
+3. **In the voice:** speech sinks through a phrase and goes up again at the next, mostly to a little under where the last one began. *Nobody was found who counted it in singing, nor who asked whether a leap costs a singer less over a breath.*
+**To research vectors:** print gives the join no price of its own. *And the steps between lines are in the recount of the wall already* (A40, 265 kinds). **So "near where the last phrase stopped" is a cost we hold, and it cannot part what is still alike.**
+**To formulas, a second plain rule to set beside it:** *near where the last phrase BEGAN.* **The first has no arrow and the second has** (one line: backwards, a step from an end to a beginning is the same step). *Against it at once:* in A A B A it sees only the first notes of A and B, and can part little.
+Ask: nothing.
