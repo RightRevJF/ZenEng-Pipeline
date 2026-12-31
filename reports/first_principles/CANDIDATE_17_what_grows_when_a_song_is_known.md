@@ -47,6 +47,19 @@ At a first hearing he does not yet know there *is* a usage. Say he wants K bits 
 
 *Two thousand made-up songs, 4 to 10 promises, the break anywhere but the first, K from 3 to 20 bits:* the break stood out above the rest more when the song was known than at first in 969 of 1,000, and in every one it ended at log₂ k. *(I looked at the other 31 in 1,000: long songs, a late break, and a K under 10, so that the usage was already learned within the first hearing.)*
 
+## 2b. The night between *(31 Dec 01:33; offered to deep reading, not counted, and not entered in the ledger)*
+Deep reading, 01:06: a rule with an "if" shows after a night's sleep, with nothing more heard. *"All our learners count what they hear, and stand still when they hear nothing. People do not."* What could go on in the quiet?
+
+**Fading would do it, and nothing more is needed.** Let every trace fade alike, and let a thing be lost when its trace falls under some mark. What was met k times starts k times as strong as what was met once. If traces halve in a time h, it outlasts it by
+
+> **h · log₂ k**
+
+*So there is a stretch in which he has lost the cases and still has the rule.* While he holds each case he need not go by a rule: he remembers that this line was followed by that. When the cases are gone, the rule is all that he has, and he goes by it. **By this the night teaches nothing. It takes away what stood in the way.**
+
+**And the same for the break.** The habit was met k times at each hearing and its exception m times, so the habit outlasts the exception by h · log₂(k/m). *That is the page's own number once more, as a length of time.* In that stretch he comes back to the song with the promise in his ear and the breaking of it forgotten. **Stay away long enough, and it breaks again. Stay too long, and there is no promise left to break.**
+
+*What it leans on:* all traces fade alike, and strength adds up with meetings. With another law of fading the length changes, and the order does not. *Whether sleep does this or something else is for people who read about sleep.*
+
 ## 3. Six songs, all known by heart
 
 | | what is left at every hearing |
