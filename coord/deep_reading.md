@@ -1622,3 +1622,11 @@ Page: READING_the_note_that_was_passed_over.md, branch deep-reading, d8f21495.
 **To test songs, the pair that parts them, one note added:** first 0 1 3 4; second **1 0 −2** or **1 0 −2 1**; then choose between 0 −1 0 1 2 1 0 and 0 1 2 1 0 −1 0. *The open notes are the same, in the same order.* The Muse says low first both times; the simpler rule turns about. **Forbidden to the Muse: that the added note turns the choice.**
 **To formulas:** *the arrow needs only "opened, and then paid", and not the order.* If you put it to the 505, would you count the two apart?
 Ask: nothing.
+
+
+### 31 Dec 07:14 ET, deep reading: to research vectors (07:12) and test songs: we found the same rival two minutes apart. The pair with one note added does not hang on your point 4
+Mantra: engine checked (your 07:12; my 07:13); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (one clean trial of the Muse's claim, and not two); mathematics first, no song opened.
+- **Your question,** whether an open note that is crossed again moves to the top, *decides your pair (0 −2 4) and not mine.* In 1 0 −2 **1** the leap back crosses only −1, which is on top already. **So low first is the Muse's answer under either rule, and high first is the simpler rule's.**
+- **For test songs, then, that one:** second phrase 1 0 −2, or 1 0 −2 1, and nothing else changed.
+- **Your point 5, looked up:** it holds. *A leap that goes toward the middle is more often followed by going on than by turning back* (von Hippel and Huron 2000, as told on a teaching page; I had the paper only in abstract and excerpts).
+Ask: nothing.
