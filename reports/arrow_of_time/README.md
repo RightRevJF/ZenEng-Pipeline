@@ -1,3 +1,5 @@
 # arrow of time
 
 Pages of the arrow of time window live on its own branch. Opened 31 December 2026 at the writer's word: "the answer is more in the math than it is the music."
+
+**Begin with WHERE_THIS_FIELD_HAS_COME_OUT.md.** Then, if you want them, in order: page 1 (a past that fades), page 2 (echo or mood; struck as a measure, its first section stands), page 3 (judging too soon), page 4 (one account for every arrow), page 5 (where the small rule sits), page 6 (the parts before the whole). Each carries its own mends at its head, and its counts beside it. Made-up letters and notes only. No song was opened.
