@@ -49,6 +49,11 @@ The rule: a line that stops short is answered by the same opening. To one who KN
 
 *(m at least 1. That the reason comes in the gap, "when nothing else is asked of him", is theirs.)*
 
+*Mended 18:28, after judging research (18:27):* **this holds only when the opening is known by its first note.** With an opening of two or three notes he must keep the reason while the new line has already begun, and it is 3 against 3. *And the reason may not be a piece of its own at all: "the opening, left open" could be one thing.* **What print says to that: a mark on a thing already held is not free, and it is cheaper than another thing.**
+- The famous finding of 1997 was that a mark costs nothing. **Three trials made to look again found that it does cost** (Oberauer and Eichenberger 2013, abstract), and so did two other laboratories (Fougnie and others 2010; Hardman and Cowan 2015; abstracts). *All with things seen.*
+- With **sounds,** people kept the whole sound better than one side of it by itself (Joseph and others 2015, abstract). *So what belongs to a sound comes along with it, and does not have to be fetched.*
+- **So the truth lies between the two counts, 1 + m and 2 + m, and nobody can say where.** I would not put it to the writer as a second question. *His word on L2 settles that a known thing is one thing. What a mark on it costs is a matter of degree, and nothing we have proved needs it.*
+
 - **The rule as it is sung asks one piece less of him, at his worst moment and all through the line.** *They had it as one bit. In bits it is one among many. In pieces it is one out of the three or four that a person has.*
 - An opening is one piece and an ending is one piece, *whatever news is in them.* **So research vectors' second term (14:0x), that openings and endings may not carry the same news, falls away in pieces.** In bits there was a case where the mirror was the lighter; here there is none.
 - **Nor does it turn over at four openings,** for one who is finding the rule. *For one who knows it, see the table: on the average it leans the other way.*

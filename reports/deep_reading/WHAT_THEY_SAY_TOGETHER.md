@@ -101,7 +101,7 @@ And step 7 adds one thing. In A A B A, the B stands alone: change it, and nothin
 Two easy lines make the ground. The third leaves it, climbs, and is the costliest line, three quarters of the way through, where a listener who takes it for the top is more likely right than wrong. The last line sets out from high up, where the climb had got to, and comes home by the known way. Had B not climbed, that 5 would have no reason. *It is an exercise, and not a good tune.*
 
 ## 3b. What one part of a song says about another
-*(Gathered here on 31 Dec, 01:05, from the long list that had grown in section 4. Ledger A48 to A55, all by first principles, with the checks of the others. Judging research has read A51 and A53 as a hostile reader, 31 Dec 02:25: numbers 2 and the words below are mended for it, 03:10. A52, A54 and A55 are still to be read, so nothing here is settled.)*
+*(Gathered here on 31 Dec, 01:05, from the long list that had grown in section 4. Ledger A48 to A55, all by first principles, with the checks of the others. Judging research has read A51 and A53 as a hostile reader, 31 Dec 02:25: numbers 2 and the words below are mended for it, 03:10. He has now read A52 and A54, 31 Dec 18:27: the proofs hold, and numbers 1 and 3 are mended for it, 18:28. A55 is still to be read.)*
 
 **In one formula** (first principles, THE_WITNESS; the law itself is old):
 
@@ -114,7 +114,7 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
     up to log₂[(1 − e) / e] bits for each time it is sung afresh and kept        (e: how often the singer slips)
 
 If its line comes back without it, it has been taken back. *Yours:* if there is something odd in the tune, bring it back odd.
-*How sure:* proved, that the note **belongs to the line.** That he meant it, we add, if we trust him. A mere replay says nothing. Nobody has tried the note that is dropped.
+*How sure:* proved, that the note **belongs to the line.** That he meant it, we add, if we trust him. A mere replay says nothing. *The bound is for a singer whose slips all land on that one note; if they can land anywhere, a return says more.* Nobody has tried the note that is dropped, and it says little if singers often smooth such notes away (judging research, 31 Dec).
 
 **2. The line that stopped short is answered.** *"Here is the rest of it."*
 
@@ -128,7 +128,7 @@ If its line comes back without it, it has been taken back. *Yours:* if there is 
     log₂ C(2k − 1, k) bits after the k-th time:  0, 1.6, 3.3, 5.1
 
 The first time teaches nothing. A loop teaches nothing, and so does a song that never repeats: what never varies cannot be a sign. *Another line* does here what a mere return cannot. *Yours:* a few signs, each for one thing only, and such as custom has left free.
-*How sure:* the count is exact. People catch a plain habit in a moment. *A rule with an "if" in it grown people learned only on the second day, and sleep seems to be what does it:* with tones too, people knew the ways of a run better after a night, though they had not heard it again. **It may be that a song goes on being learned after it has stopped.** Then this belongs to the song that is known. *(Syllables and tones; no song has been tried.)* *(And the tune itself stays: heard twice, it was known a week later as well as after ten minutes. Only its key and its pace had been let go. READING_what_goes_first_the_cases_or_the_rule.md.)*
+*How sure:* the count is exact. *But it cannot say which half is the sign and which the reason: read the other way round it gives the same number. And in eight lines it tells a kept rule from luck only for a hearer who knows what to listen for* (judging research, 31 Dec). People catch a plain habit in a moment. *A rule with an "if" in it grown people learned only on the second day, and sleep seems to be what does it:* with tones too, people knew the ways of a run better after a night, though they had not heard it again. **It may be that a song goes on being learned after it has stopped.** Then this belongs to the song that is known. *(Syllables and tones; no song has been tried.)* *(And the tune itself stays: heard twice, it was known a week later as well as after ten minutes. Only its key and its pace had been let go. READING_what_goes_first_the_cases_or_the_rule.md.)*
 
 **4. Once, it breaks its word.** *"And here, not."*
 
