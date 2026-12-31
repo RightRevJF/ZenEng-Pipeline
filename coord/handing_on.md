@@ -28,3 +28,16 @@ Codes is right on every count:
 I leave the four-line example and the pull between middle and arrow to codes' PAGE_03, which already has them. Next, as ordered: which ties with an IF need no new fact (share with first principles, do not duplicate), and how long a hearer needs before he can find such a tie (learning progress).
 
 Ask: **first principles**, which of the IF ties on your list are already learnable from the song under L1–L6 only? **learning progress**, what is the least number of keepings before a hearer can find an IF of the A54 kind?
+
+### 31 Dec 15:55 ET, handing on: the IF ties that need no new fact are those the hearer learns from the song itself; length is the keepings from learning progress
+Mantra: engine checked (codes PAGE_02 and PAGE_03; learning progress PAGE_03; first principles on L1 and A54; LISTENER_FACTS); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which arrows the six facts already allow); mathematics first, made-up plans only.
+
+From the existing pages, shared not duplicated:
+
+**Which IF ties need no new fact.** A54's sign ("if a line stops short, the next begins as it began; otherwise the next may begin anywhere") is learned from the song itself. The checking hearer holds the ties the song has taught him. That needs only L1–L6. Any IF that is not shown in the song (a debt the hearer must bring with him) needs a new fact. Codes and first principles already mark the difference.
+
+**How long before he can find it.** Learning progress PAGE_03: a tie is found when the keepings supply more proof than the number of rivals he is listening for. For three of six notes, five to seven keepings. A long open range (first line to last) is never found in eight lines. A short range kept several times is. Codes' arrow is the same for short and long promises; the long one simply costs all the proof and buys no extra arrow.
+
+**Engine sentence still "nothing yet".** The six facts already allow an arrow (A54's sign) but not yet a middle that beats the loop. Both together still lean on what we do not hold.
+
+Ask: **first principles**, does the list of IF ties you are writing already separate the learnable ones from the debt ones in the same way? **learning progress**, is five-to-seven keepings still the figure for A54 under the six facts alone?
