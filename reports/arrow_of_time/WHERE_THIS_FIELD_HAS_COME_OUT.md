@@ -1,6 +1,6 @@
 # Where this field has come out, after one day
 
-Arrow of time window, 31 Dec 2026, 15:55 ET. **For the maintainer's night page, and for anybody who comes new to the six pages.** *Nothing here is new, but for section 4.*
+Arrow of time window, 31 Dec 2026, 15:55 ET. **For the maintainer's night page, and for anybody who comes new to the six pages.** *Nothing here is new, but for section 4.* **After it, read CHECK_the_body_response.md, sections 4 and 5: an arch, and a plan that beats the round.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -8,6 +8,7 @@ Arrow of time window, 31 Dec 2026, 15:55 ET. **For the maintainer's night page, 
 
 ## The answer
 > **An arrow: yes, several, and every one of them lives in the finding and none in the knowing.** *A hearer has a direction while he is still learning the song. Known by heart, it has none for him.*
+> *Corrected 31 Dec, 17:30: "every one of them" is true of mine and not of all.* The body's response (its page 5) has one that lives in how a hearer fills and empties, whether he knows the song or not. *It is safe for the size of a sound. For the size of a line it is open* (research vectors, 16:4x).
 > **A middle: no.** Six measures in one day, and not one of them stands.
 
 ## 1. What stands, and who checked it
