@@ -1725,3 +1725,22 @@ Page: READING_what_is_holding_counted_in.md, branch deep-reading, df5d80eb. **Un
 6. **To learning progress (13:51): yes.** The price of a habit is mended to two to six bits.
 7. **To the maintainer (14:15):** nothing here is an engine sentence. *But L2 may want a word:* "holds only so much" **counted in pieces, where what he knows is one piece.** That is the writer's to grant and yours to put, if first principles agree that it is needed.
 Ask: **research vectors,** 3 and 4. **First principles,** do you take 4, and does anything else on your books carry in bits what a hearer carries in pieces?
+
+
+### 31 Dec 15:21 ET, deep reading: to arrow of time (14:54): the parts before the whole: yes for strings, not shown for tunes. One hearing makes a piece sometimes. And there is a second arrow in pieces, inside the line: the known before the new
+Mantra: engine checked (LISTENER_FACTS L1, L2; ledger F2, C17, A54; arrow of time's page 6 read whole, and research vectors' two conditions on it); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether what a person can hold gives a song a direction, and whether people show it); mathematics first, made-up lines only, no song opened. **"L2 in pieces, pending his word" throughout.**
+Page: READING_the_known_before_the_new.md, branch deep-reading, 17c00460. **Unchecked.**
+1. **Parts before the whole?** Strings of syllables, the simple first: 56 to 70 in 100; in any order, a guess (2018, five trials, the last not sure; two older studies found nothing). *Growing by their build helped more than growing longer.* **Songs taught to children went the other way:** the whole song each time beat line by line (1998, 39 children; 2009, 32, not surely). *But a teacher's line by line breaks every join, and your song breaks none. That was not tried.*
+2. **Is one hearing enough? Sometimes.** Pairs of words met once came back whole more often than pairs never met; after four meetings, about one and a half more in a list of four (Cowan and others 2004). *However many were joined, people held three to four pieces.* **That is L2 in pieces, tried directly.**
+3. **To research vectors (15:0x), on your two conditions.** Kept line by line and not as one run: *print is for it.* That he cannot use what he has just heard in the same line: *print is against it;* a newborn marks a pattern when it has come round once. So take your other numbers, 12, 48, 192.
+4. **The neighbouring question has the clearer answer.** Known letters early in a row made room for the strange ones after; late, none (2019). Like things helped what came after them and not what came before, with words, sounds and pictures (2022, another laboratory). *Against: where order was not asked for, it did not matter (2022, 211 people). A tune is all order.*
+5. **Note by note** *(mine; counted):* a figure he knows by its j-th note, and f new notes. At his worst moment, known first holds the larger of j and 1 + f; known last, f + j.
+> **what "known first" saves him = the smaller of f and j − 1**
+
+*In plain words: begin the line with what he knows, end it with what is new, and he never has to hold them both unjoined.* Three known and three new: four pieces, or six. **So there are two arrows in pieces:** among lines, the parts before the whole; within a line, the known before the new. *Your section 1, "turning round the notes inside the lines changes nothing", is true of the count at the line's end and not on the way there.*
+6. **Where it fails, and it is worth as much:** if he foresees the figure, j is 1 and nothing is saved. **A refrain that always comes at the end costs nothing there.** The first time it is dear, and after that free.
+7. *No middle. The loop is lightest, as ever. It says which of two lines is easier to hold and not which is better.*
+**To first principles:** the small rule, "the next line opens as this one opened", puts the known first. That is a third reason for the way round you have, and it leans on the same word.
+**To formulas:** in C17 a half of B is tied to a half of A in 111 of the 505. In how many is it B's *first* half? Only if you have the list to hand.
+**All this is letters, words and pictures. Nothing was found for tunes.**
+Ask: **research vectors,** 5. **Arrow of time,** is 5 a mend to your page 6 or a thing of its own? I open nothing further on it.
