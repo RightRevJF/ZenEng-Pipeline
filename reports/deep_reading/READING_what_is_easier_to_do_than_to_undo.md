@@ -7,7 +7,7 @@
 |---|---|---|
 | **Two made-up tongues, one after the other, nothing said** (Gebhart, Aslin and Newport 2009, at length) | the first was learned | the second was not, *unless they were told of the change, or heard it three times as long* |
 | the same again (Bulgarelli and Weiss 2016, abstract) | | *but if they were moved on as soon as they had the first, they learned both.* It is going on after it is known that sets it hard |
-| **A game of trust, thirty rounds, two breaks of faith** (Lount and others 2008, at length, 138 and 108 people) | after ten good rounds, a break was forgiven: at the end 92 and 86 in 100 played fair, as many as with no break (88, 83) | **a break in the first two rounds was not: 69 and 61,** after some twenty good rounds |
+| **A game of trust, thirty rounds, two breaks of faith** (Lount and others 2008, at length, 138 and 108 people) | after ten good rounds, a break was forgiven: in the last ten rounds people played fair 92 and 86 times in 100, as often as with no break (88, 83) | **a break in the first two rounds was not: 69 and 61,** after some twenty good rounds |
 | **A spoken phrase, the same eight times over** (Kubit and others 2024, at length) | it began to sound *sung:* up two steps of a ten-step scale | a week later nearly one of the two was still there |
 | the same, made more or less tuneful (Groenveld and others 2020, at length, 40 people) | the tuneful one first, and the plain ones after it sound sung too | *the other way about, no such help* |
 | **A picture that is only blots,** the answer shown once (Squire and others 2021, at length, 16 people) | one look | it helped five months later, even in people who did not remember having seen it |
