@@ -49,11 +49,17 @@ def dkl_add(alpha_j, A):
     """D(Dirichlet with one more count at j || Dirichlet before), in bits."""
     return (math.log(A) - math.log(alpha_j) + digamma(alpha_j + 1) - digamma(A + 1)) / LN2
 
-def bern(a, b):
-    out = 0.0
-    for x, y in ((a, b), (1 - a, 1 - b)):
-        if x > 0: out += x * math.log2(x / y)
-    return out
+def lsig(z):
+    """ln of 1/(1 + e^-z), without overflow."""
+    return -math.log1p(math.exp(-z)) if z > -30 else z - math.log1p(math.exp(z))
+
+def bern(l2, l1):
+    """D(trust after || trust before) in bits, from the two log odds.  (The first run of this
+    file stopped here before printing any figure: trust had reached exactly 0 in the
+    machine's arithmetic and I divided by it.  Mended 31 Dec 13:0x ET; the forecasts above
+    were not touched and nothing had been seen.)"""
+    q2 = math.exp(lsig(l2))
+    return (q2 * (lsig(l2) - lsig(l1)) + (1 - q2) * (lsig(-l2) - lsig(-l1))) / LN2
 
 def run(f, n, rng, K=3):
     b0 = [0.5] * K; B0 = K / 2
@@ -67,8 +73,8 @@ def run(f, n, rng, K=3):
             u = rng.random()
             y = (x + 1) % K if u < f else ((x + 2) % K if u < f + (1 - f) / 2 else x)
         p0 = b0[y] / B0; p1 = b1[x][y] / B1[x]
-        q = 1 / (1 + math.exp(-lq)); lq += math.log(p1 / p0); q2 = 1 / (1 + math.exp(-lq)) if lq > -700 else 0.0
-        tot += bern(q2, q) + q2 * dkl_add(b1[x][y], B1[x]) + (1 - q2) * dkl_add(b0[y], B0)
+        l1 = lq; lq += math.log(p1 / p0); q2 = math.exp(lsig(lq))
+        tot += bern(lq, l1) + q2 * dkl_add(b1[x][y], B1[x]) + (1 - q2) * dkl_add(b0[y], B0)
         b0[y] += 1; B0 += 1; b1[x][y] += 1; B1[x] += 1
         if tstar is None and q2 > 0.95: tstar = t
         x = y
