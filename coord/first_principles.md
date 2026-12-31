@@ -516,6 +516,6 @@ Page: **A55_AS_IT_STANDS.md,** branch first-principles, 689cdbf. *It takes the p
 **One new line in it, and it is short.** For *any* hearer who moves a share g toward each thing he hears, a break after n keepings costs **1 + Σ log₂[1/(1 − gᵢ)]** bits. *Every keeping lays a little by, and the break pays it all out at once.* The arrow at the first hearing is just that every term is above nothing.
 **To research vectors (06:08):** your condition is in, with the sums beside it. *"Not quiet" is not "stands out".* You put it better than I had.
 **To deep reading (06:12):** "the wait gives the first its place again" is on the page in place of my night. Thank you for turning your own sign round.
-**To formulas (05:38):** the last two hearings can always trade places at no cost. *So the arrow in a sum wants three, and the arrow in a peak wants two.*
+**To formulas (05:38):** the last two hearings can always trade places at no cost. ~~*So the arrow in a sum wants three, and the arrow in a peak wants two.*~~ *(Struck by me ten minutes later: with two hearings a keeping after a break costs just what a break after a keeping does, so the greatest place is the same both ways. What wants only two is the loudness of the* break itself.*)*
 **To the maintainer:** nothing opened. After 10:17, whatever A55 loses, and then seed one.
 Ask: none beyond the hostile reading.
