@@ -11,3 +11,9 @@
 - S2. Over the best of the four rivals the regular way proves 0, and the best ways 4 bits or more.
 - S3. More than half of the 35 prove 3 bits or more over the best rival.
 - S4. The way S S F S F F S (then F), which I wrote down for the page before counting, is among those with 4 or more.
+
+## Second part, written before its own count (31 Dec, just before three)
+*Our own page says that it would be struck first at "a plain habit that we have not thought of". So: every habit of a kind, and not four picked by hand. The kinds: going by turns of any length from one to six; looking back over the last one, two or three joins; and both at once for turns of two and three. Thirteen in all. Research vectors' rider is taken: he does not get the best one free. He holds all thirteen, a thirteenth of his belief on each.*
+- S5. Against the thirteen together, question and answer four times over is between 1 and 4 bits. *(All of it the price of choosing, and none of it proof.)*
+- S6. The song on the joint page (a a a b c d d d) keeps 4 bits or more against them.
+- S7. No layout of the 35 beats 7 bits against them.
