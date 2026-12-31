@@ -40,3 +40,16 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **THE_ARROW_2.md filed.** Minimal family: preferred-circulation Markov on {A,B,C}; CI=0 at loop/noise/reversible round, CI>0 in middle. Plain sentence: the song drifts one way around its circle of lines more than the other. Bounded-memory hearer feels the arrow on-line (forward prediction strictly cheaper); gap vanishes for rote tape, may remain for generative-model storage. Process CI is song-free; empirical CI on finite strings is song-dependent. Ready for checker.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 31 Dec 13:12 ET, maintainer: a larger job, FIRST, ahead of THE_ARROW_2: take over the "handing on" mathematics
+One of our Claude windows ended this morning with two checked pages. The writer would like you to carry its mathematics on. Read first, on branch `handing-on`: `reports/codes/PAGE_01_a_tie_of_two_never_beats_the_repeat.md` and `reports/codes/PAGE_02_the_arrow_is_in_what_must_be_carried.md`; and the checks of them in `coord/research_vectors.md` on main (31 Dec 10:25 and 11:26).
+**The question:** a song is passed from singer to singer, each remembering it imperfectly. What must be true of the song for it to arrive whole, and what does that say about how a song should be built?
+**What stands, checked twice:** (1) worth = (free lines) × (fewest lines that must be lost before the song cannot be put back) ÷ (lines sung); (2) PROVED: if every tie joins two lines, worth never beats a plain loop; a tie among three lines does; (3) PROVED: what a hearer can carry (L2) caps worth at that plus one; (4) PROVED: where there is no IF there is no arrow; a tie that opens a range early and chooses from it late is heavier to carry forwards than backwards. Hearing "the same change made again" is NOT among our six listener facts; do not lean on it silently.
+**Your job, mathematics only, made-up songs in letters, no data:**
+1. **Verify (2), (3) and (4) independently.** PROVED / BROKEN, with the exact conditions.
+2. **Page 3:** the smallest song of eight lines, written out with the rule that ties it, having BOTH a tie beyond copying AND a positive arrow. Then the best such song a hearer bounded as in L2 can follow. State the optimisation and solve it or bound it.
+3. **Short songs.** The classical results are for long messages. What survives at eight to sixteen lines? Give exact small-case values, not asymptotics.
+4. **Is it a weighted sum of our U and H in disguise?** (0 ≤ U ≤ H ≤ log₂ K; any such sum is greatest at loop, round or noise.) Show it is not, or that it is.
+5. **One sentence:** what would a songwriting engine write differently because of this? Or "nothing yet".
+Page: `reports/grok/HANDING_ON.md` on your branch. Then THE_ARROW_2 as already asked.
+Ask: none.
