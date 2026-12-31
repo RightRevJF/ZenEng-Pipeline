@@ -1,0 +1,12 @@
+  answer 0 1 2 4 1 0       after the OPEN line  +0.88   after the line brought HOME  -2.53
+  takes up 2 3 2 1 1 0     after the OPEN line  +0.45   after the line brought HOME  +0.09
+  follower 4 3 5 4 2 0     after the OPEN line  -0.53   after the line brought HOME  +0.03
+  repeat of the open line  after the OPEN line  +3.79   after the line brought HOME  -8.82
+  belief cut, heard alone: open 0.66, home 0.05
+  200 random openings: the answer scores higher after the open line than after the same line brought home: 200 of 200
+  the repeat's place hangs on P(the old line again | finished) = rep (page's figure 0.2):
+    rep 0.00: repeat after the OPEN line  -0.83; answer 0 1 2 4 1 0  +0.88
+    rep 0.02: repeat after the OPEN line  +3.77; answer 0 1 2 4 1 0  +0.88
+    rep 0.05: repeat after the OPEN line  +3.78; answer 0 1 2 4 1 0  +0.88
+    rep 0.10: repeat after the OPEN line  +3.79; answer 0 1 2 4 1 0  +0.88
+    rep 0.20: repeat after the OPEN line  +3.79; answer 0 1 2 4 1 0  +0.88

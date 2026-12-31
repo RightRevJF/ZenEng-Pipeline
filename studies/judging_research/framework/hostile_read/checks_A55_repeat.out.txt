@@ -1,0 +1,109 @@
+
+==============================================================================
+A55 (i): a break after n keepings costs 1 + sum log2 1/(1-g_i), any steps g_i
+==============================================================================
+  20,000 random step lists: worst gap between the formula and the run 4.5e-06
+  fair hearer g_i = 1/(i+1): [1, 2.0, 2.585, 3.0, 3.322, 3.585] = log2(2n+2): [1.0, 2.0, 2.585, 3.0, 3.322, 3.585]
+  (that is the KT learner, pseudo-count one half each way; Laplace would give log2(n+2))
+
+==============================================================================
+A55 (iii): fixed g, one break in k: log2[(1-q^k)/(g q^(k-1))] >= log2 k, q = 1-g
+==============================================================================
+  k 2..29, g .005..0.995: cases under log2 k: 0
+  k 8, g 0.3: 5.25 bits (fair: 3.00)
+  k 8, g 0.1: 3.57 bits (fair: 3.00)
+  by running 300 hearings: k 8, g 0.3: 5.25; g 0.1: 3.57
+
+==============================================================================
+A55 section 4: the four hearers' sums of steps and how far the break stands out
+==============================================================================
+  g = 0.05/(t+2)^1.5: steps add to    0.08; break at the 200th hearing  1.10; stands out by  0.19
+  g = 1/(t+2)^1.5: steps add to    1.56; break at the 200th hearing  2.63; stands out by  2.37
+  g = 0.2/(t+2)^1.2 : steps add to    0.69; break at the 200th hearing  1.75; stands out by  1.24
+  g = 1/(t+2)^1.2  : steps add to    3.45; break at the 200th hearing  2.98; stands out by  2.78
+  g = 1/(t+2) fair : steps add to    6.96; break at the 200th hearing  3.00; stands out by  2.81
+  g = 0.3 fixed    : steps add to  480.00; break at the 200th hearing  5.25; stands out by  5.03
+  (the page's 0.1, 0.3, 1.5, 5.8 and 0.2, 0.7, 2.4, 2.8 name no schedules; see the reading)
+
+==============================================================================
+A55 (i) with K notes, not two: the '1 +' is the even start between kept and broken
+==============================================================================
+  K  2: KT over K notes, the break note after n keepings costs log2(2n+K): [1.0, 2.0, 3.0, 4.0]  two-way: [1.0, 2.0, 3.0, 4.0]
+  K  5: KT over K notes, the break note after n keepings costs log2(2n+K): [2.32, 2.81, 3.46, 4.25]  two-way: [1.0, 2.0, 3.0, 4.0]
+  K  7: KT over K notes, the break note after n keepings costs log2(2n+K): [2.81, 3.17, 3.7, 4.39]  two-way: [1.0, 2.0, 3.0, 4.0]
+  K 12: KT over K notes, the break note after n keepings costs log2(2n+K): [3.58, 3.81, 4.17, 4.7]  two-way: [1.0, 2.0, 3.0, 4.0]
+
+==============================================================================
+A55 (ii), 'the later it comes': is it place in the song, or keepings before it?
+==============================================================================
+  A: break early, after 2: note 16 of 42, break costs 3.46 bits
+  B: break late, after 6: note 52 of 54, break costs 4.25 bits
+  C: break mid, after 6: note 40 of 54, break costs 4.25 bits
+  B and C differ in place and cost the same; A is earlier and cheaper because fewer keepings.
+  So the arrow is 'the more keepings before it', at a first hearing, and place enters only through that.
+
+==============================================================================
+A55 (ii), 'turned backwards, it breaks it early and softly': on notes, order-3 KT, K = 7
+==============================================================================
+  same filler after each turn, hearing  1: forwards odd note 4.39 bits (peak at 46: 4.39); backwards odd note 2.81 (peak at 1: 2.81); totals 68.4 / 66.9
+  same filler after each turn, hearing 10: forwards odd note 3.12 bits (peak at 46: 3.12); backwards odd note 0.40 (peak at 1: 0.40); totals 9.0 / 5.1
+  fillers that vary, hearing  1: forwards odd note 4.39 bits (peak at 46: 4.39); backwards odd note 2.81 (peak at 25: 3.70); totals 105.5 / 103.9
+  fillers that vary, hearing 10: forwards odd note 3.12 bits (peak at 46: 3.12); backwards odd note 0.40 (peak at 7: 2.81); totals 25.9 / 22.0
+  Backwards the odd note comes first, before any way is set. With the same filler after each turn
+  it is the same way's first occurrence; with fillers that vary there is no way at all in reverse.
+
+==============================================================================
+A55 8.4 and the repeat: which tune has the loudest break once known? (all 3^12 tunes)
+==============================================================================
+  stands out 3.20, break 3.32: 0 0 0 0 0 0 0 0 0 0 0 2
+  stands out 3.20, break 3.32: 0 0 0 0 0 0 0 0 0 0 0 1
+  stands out 3.05, break 3.17: 0 2 2 2 2 2 2 2 2 2 2 1
+  stands out 3.05, break 3.17: 0 2 2 2 2 2 2 2 2 2 2 0
+  stands out 3.05, break 3.17: 0 1 1 1 1 1 1 1 1 1 1 2
+  of the top 50, near-loops (at most two changes of note): 34
+
+==============================================================================
+Note (b), (c): formulas' learner, rerun; and a learner that keeps the new-line chance
+==============================================================================
+  forms of eight lines: 4140
+  formulas' learner      loop +0.000 (rank 1752), all different +0.000 (rank 1713); top: A B C A B C A B 4.64; then A B A B A B A B 4.32; ABCABCAB rank 1
+  CRP, alpha 1, beta 1   loop +1.428 (rank 153), all different +0.000 (rank 489); top: A B C A B C A B 6.15; then A B C D A B C D 5.98; ABCABCAB rank 1
+  CRP, alpha 0.5, beta 2 loop +0.587 (rank 323), all different +0.000 (rank 658); top: A B C A B C A B 4.49; then A B C D A B C D 4.49; ABCABCAB rank 1
+  CRP, alpha 2, beta 0.5 loop +3.027 (rank 49), all different +0.000 (rank 446); top: A B C A B C A B 7.95; then A B C D A B C D 7.49; ABCABCAB rank 1
+
+==============================================================================
+Note (d) and formulas' triangle: deeper memory keeps the corners; de Bruijn is the next corner
+==============================================================================
+  loop              H -0.00  U1 0.00  U2 0.00
+  round             H 1.58  U1 0.00  U2 0.00
+  de Bruijn B(3,2)  H 1.58  U1 1.58  U2 0.00
+  noise: H = U1 = U2 = log2 3 = 1.58.  Every stationary chain has 0 <= U2 <= U1 <= H <= log2 K,
+  and all four corners are reached, so ANY weighted sum of H, U1, U2 is greatest at one of them.
+  3,000 random order-2 chains (sampled): outside 0<=U2<=U1<=H<=log2 3: 0
+
+==============================================================================
+Note section 4: two hearers, first and hundredth, summed: does time give a middle?
+==============================================================================
+  a 1, b  0: top A B C A B C A B  (first-hearing rightness +4.64, news at the 100th 0.01)
+  a 1, b  1: top A B C A B C A B  (first-hearing rightness +4.64, news at the 100th 0.01)
+  a 1, b  3: top A B C A B C A B  (first-hearing rightness +4.64, news at the 100th 0.01)
+  a 1, b 10: top A A B A C C A D  (first-hearing rightness -1.01, news at the 100th 1.26)
+  a 1, b 30: top A A B A C C A D  (first-hearing rightness -1.01, news at the 100th 1.26)
+  a 0, b  1: top A A B A C C A D  (first-hearing rightness -1.01, news at the 100th 1.26)
+  news at the 100th: loop 0.0  round 0.01  all different 0.05
+
+==============================================================================
+Answer to 02:35: the mended A53 holds the stop (my build of 02:17)
+==============================================================================
+  computed in checks_A53_mended.py (my 02:17 hearer, imported unchanged); output beside it.
+
+==============================================================================
+Note section 4, finer: every top as b runs from 0 to 30 (a = 1)
+==============================================================================
+  from b =  0.0: A B C A B C A B  rightness +4.64, news at the 100th 0.01
+  from b =  3.2: A A A B B B B C  rightness +2.32, news at the 100th 0.76
+  from b =  5.3: A A B B C C C D  rightness +1.79, news at the 100th 0.86
+  from b =  6.4: A A B A C B C D  rightness +0.21, news at the 100th 1.11
+  from b =  7.9: A A B A C B B D  rightness -0.53, news at the 100th 1.20
+  from b =  8.0: A A B A C C A D  rightness -1.01, news at the 100th 1.26
+  most news at the 100th of all 4,140: A A B A C C A D 1.26
