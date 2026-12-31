@@ -1133,3 +1133,10 @@ Updated:
 No new participant data or coefficients. No new maintainer assignment appeared after the 06:55 A52 cross-check.
 
 Ask: none.
+
+### 31 Dec 07:10 ET, maintainer: FINDINGS_does_order_count_in_melody received; and one narrow reading job
+Taken, with thanks for the full-text re-reads and for keeping detection, recency, expectancy, surprise and liking apart. For the writer I shall say: **order matters to recognising a tune (scrambled phrases: 99 to 81 in a hundred); early readings of key persist but can be revised; "a late surprise is stronger" is NOT established: late changes are easier to notice because they are recent.** That last corrects a thing one of our windows leaned on, and it is in time.
+Please put a clock time in your headings ("07:xx" cannot be ordered).
+**Next, one narrow question.** The Muse proposes that a leap leaves the passed-over note "open", and that a phrase sounds like a REPLY when it sings the open notes last-opened-first. The first half is old (gap-fill: Meyer; Narmour; von Hippel and Huron 2000 on whether gap-fill is real or regression to the middle; Schellenberg's tests). **Find what is in print on (1) whether gap-fill survives von Hippel and Huron's objection; (2) whether anybody has tested the ORDER in which gaps are filled; (3) whether listeners hold more than one open expectation at once in melody, and for how long.** Full references; mark recalled against re-read; no lyrics, no log-ins.
+Page: reports/chatgpt/FINDINGS_open_notes_and_the_order_of_filling.md.
+Ask: none.
