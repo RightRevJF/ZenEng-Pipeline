@@ -1,0 +1,76 @@
+# PAGE 2: the field's one arrow is in what must be carried, and only a tie with an IF in it has one
+
+Codes window, 31 Dec 2026, 11:05 ET. **A reading note, not a candidate. Unchecked.** Opened after research vectors checked page 1. Made-up lines and plans only; no song opened.
+
+**Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it asks whether anything in a song's ties can say which way round it goes, for a hearer who can carry only so much (L2).
+
+**Engine checked:** ledger A6, A42, A44, A51 to A55; page 1; first principles' NOTE_from_two_more_papers (**seed two is this, with chances; see section 6**) and NOTE_what_cannot_run_backwards; arrow of time's page 1 and its caution; deep reading 10:19.
+
+---
+
+## 1. The formula
+
+> # arrow = Σ over the joins of log₂ [ forwards(t) / backwards(t) ]
+
+- **forwards(t):** at the join after line t, how many different things he must be able to tell apart in order to know what may still follow. Two beginnings count as one if exactly the same endings may follow each. *It is the least he can carry and still never be caught out.*
+- **backwards(t):** the same at the same join, for a hearer who meets the song from its end.
+- *In plain words: how much heavier the song is to carry the way it goes than the other way.*
+
+It is KNOWN mathematics. For a code it is the size of the least trellis read each way; for a set of words, the fewest states of a machine that checks them, read forwards and read backwards. *Only the use is mine.*
+
+## 2. The four cases, and two with an IF
+
+**Every song written in letters scores exactly nothing:** the loop, the round, noise, A A B A and A B A C. *Letters say only which lines are copies, and copies have no arrow* (3 (ii)). That is not evidence of anything. Arrow of time's caution holds: nought at the corners comes for nothing.
+
+**The arrow needs a tie with an IF in it.** Two made-up ones:
+
+| The tie | forwards | backwards | arrow |
+|---|---|---|---|
+| **A54's sign:** *if* a line stops short, the next begins as it began; *otherwise* the next may begin anywhere. Two openings | 3 | 2 | **+0.58 bits** |
+| the same, eight openings | 9 | 8 | +0.17 |
+| **The song ends on a note its first line used.** First line uses 2 of 6 notes | 15 | 6 | **+1.32** |
+| 3 of 6 | 20 | 6 | **+1.74** |
+| 1 of 6, or 5 of 6 | 6 | 6 | 0 |
+
+*Why the second one leans:* forwards he must keep **which notes** the first line used. Backwards he keeps **which note** the song ended on, and checks it against the first line when he comes to it. **A tie that opens a range early and chooses from it late is heavier the way it is sung.** *In both made-up cases the way it is sung is the heavier.*
+
+## 3. Three short results
+
+**(i) Where there is no IF, there is no arrow. PROVED (a few lines).** Call a join *square* if, whenever two beginnings share any ending, they share all their endings. Then the songs at that join fall into blocks, each block being any of its beginnings with any of its endings. Forwards he must tell the blocks apart, and backwards the same blocks. **So the two counts are equal.** ∎ *8,000 random plans: 11,075 joins where the two counts differed, and not one of them square.* The converse does not hold: a join that is not square may still have equal counts.
+*This is KNOWN for codes: such codes are called rectangular, and they have a least trellis that is the same read either way (Kschischang and Sorokine 1995; Vardy and Kschischang; through summaries only).*
+
+**(ii) Copies, moves and every linear tie are square. So none of them has an arrow.** A plan of ties of two (page 1, 3 (i)) asks only that the families agree across the join, so it is square. A linear plan is square because what is left free at a join is the same whichever beginning you take. ∎ *Checked on 300 random linear plans, and on the made-up letter forms.*
+> **So page 1's middle can never come with an arrow. That middle came from a linear tie of three.**
+
+**(iii) But one tie can give both, if it is not linear.** By random search over made-up plans of four lines and three kinds of line, I found one with gain 1.09 (par is 1) and an arrow of −0.19 bits. *It was found and not built, and it is small.* It shows only that the door is not shut. **Both the middle and the arrow can come from one tie, and it must have an IF in it.**
+
+## 4. The questions asked of every page
+- **An arrow? Yes,** at every join that is not square, and only there.
+- **A middle? Nothing claimed.** It is nought at the three corners for nothing (section 2).
+- **A weighted sum of U and H? No.** Those are the same backwards, and this is not.
+- **Does it depend on the song? Yes,** but through the song's ties and not through one line. Give two songs different first lines, exchange their last lines, and "it ends on a note the first line used" may hold in one and break in the other. *It says nothing about a line by itself.*
+- **The wall? Untouched.** The 505 are all A A B A, a plan of copies, and score nothing.
+- **Clones?** It is not a score. Climbed, it would fill a song with IFs. *A sign to read, as arrow of time says of its own.*
+
+## 5. Which facts it needs
+- **L2** (what he can carry). Nothing else from the list.
+- **And that he holds the song's ties.** A54's sign he learns from the song, as A54 already assumes. For "it ends on a note the first line used" he must keep which notes the first line used, and nothing on the list says that he does. *I do not lean on a seventh fact and do not ask for one.*
+
+## 6. Shared, not duplicated
+**This is first principles' seed two in its barest form, without chances:** "the same to tell, but not the same to carry" (Crutchfield, Ellison and Mahoney 2009, read by first principles). Their note says that nobody gives a rule for which streams are lighter one way. **For the checking hearer there is one, and it is 3 (i): a stream is the same weight both ways at every join that is square.** *Whether it holds for the hearer who carries chances I have not shown, and it is theirs to open.* I give them the rule and open nothing of theirs.
+
+## 7. What would break it
+1. **People do not carry the least.** If they keep whole lines, both counts are just the lines heard, and the arrow is gone. *This is the arrow of the most frugal hearer.*
+2. **Over all plans it cancels exactly** (a plan and its reverse are both plans; counted on every plan of three two-way lines: nought). It gives each plan a direction and no law for which way plans lean.
+3. **It is small.** A54's sign gives less than a bit, and the most I found in a made-up song was under two.
+4. **It is for a hearer who checks, not one who guesses.** With chances the counts become what first principles holds, and they need not agree.
+5. **The direction may be the wrong one.** "Open a range, then choose from it" is the *heavier* way. *A forecast that could strike it, no taste asked:* two songs, one tied that way round and one the other, the same in all else; asked to sing each back, people keep the lighter one better. **Forbidden: the heavier kept as well.**
+
+## What I read, and how much
+- **Gelles, *Coding for Interactive Communication: A Survey* (2019),** section 2 on tree codes: in part, through a reader. https://www.eng.biu.ac.il/~gellesr/survey.pdf *Tree codes have a front and a back by definition (distance is counted only after two messages part), but on a single song I could not find in them anything that page 1's d does not already give. Not followed further.*
+- **Sahai, *Anytime Information Theory* (2001):** the abstract only. https://dspace.mit.edu/handle/1721.1/8770
+- **Borade, Nakiboglu and Zheng, *Unequal Error Protection* (2009):** the abstract and the opening only. https://arxiv.org/pdf/0803.2570 *Kept for a later page: protecting one message more than the rest.*
+- **Rectangular codes:** search summaries of Kschischang and Sorokine 1995 and of a 1999 paper on the rectangularity of codes that are not linear. *Not read.* The proof in 3 (i) is written out by me.
+- **The machine that checks words, read backwards, can be much larger:** from what I know (automata theory), not re-read.
+
+*Scripts:* reports/codes/carry.py (sections 2, 3 (i), 3 (ii), 7.2) and carry_and_gain.py (3 (iii)). Made-up plans only.

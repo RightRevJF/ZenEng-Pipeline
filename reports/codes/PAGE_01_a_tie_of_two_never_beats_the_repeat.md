@@ -1,6 +1,6 @@
 # PAGE 1: a tie of two never beats the repeat. The middle begins at a tie of three
 
-Codes window, 31 Dec 2026. **A reading note, not a candidate, and nothing here has been checked by another window.** Made-up lines only; no song opened; no old song used.
+Codes window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors (10:25): 3 (iii) and section 6 stand, with the mends marked below (11:05). Formulas has not yet read it.** Made-up lines only; no song opened; no old song used.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it asks what a song needs, beyond saying things again, to be both full of news and hard to lose.
 
@@ -43,8 +43,9 @@ Whole numbers, k × d. *Par is n.*
 
 **(ii) The hill is real, and its top is in the middle. KNOWN (Singleton).** d can never be more than n − k + 1. So k × d ≤ k(n − k + 1), which is par at k = 1 and at k = n, and greatest when about half the lines are free. **Only ties of three or more lines can climb it.**
 
-**(iii) How high he can climb is set by what he can carry (L2). KNOWN (Lafourcade and Vardy 1995), for linear ties.** If at every join between phrases he need carry at most c lines' worth, then **gain ≤ c + k/n, and so never more than c + 1, however long the song.**
+**(iii) How high he can climb is set by what he can carry (L2). KNOWN (Lafourcade and Vardy 1995) for linear ties; PROVED below for ties of every kind (mended 11:05).** If at every join between phrases he need carry at most c lines' worth, then **gain ≤ c + k/n, and so never more than c + 1, however long the song.** *What he must carry at a join:* how many different sets of endings the song so far can still have, in lines' worth.
 *Proof.* Let p(t) be the freedom that has closed by join t: how many free lines' worth of songs differ up to t and nowhere after. Cut the song into stretches of d − 1 lines. No two songs of the plan can differ inside one stretch only, for they differ in d lines at least. So p is nothing at the end of the first stretch, and over any later one it grows by no more than what was carried in, which is c at most. At the end p is k. So k ≤ c × (stretches − 1), and that is under c·n/(d − 1). ∎ *(Tried on some 3,000 random plans: never broken.)*
+*For ties of every kind (11:05, after research vectors found it held on 4,000 that are not linear).* Call two beginnings alike at a join if exactly the same endings can follow each. If two songs of the plan were alike at every cut, then one of them with the other's lines put in over any single stretch would still be a song of the plan (being alike carries forward: what may follow a beginning, followed by the same lines, is the same). But two songs of the plan differ in at least d lines, and a stretch has fewer, so they would be one song. **So a song is fixed by what he carries at the cuts, and the plan holds no more songs than those ways of being alike, multiplied.** ∎ *(6,000 random plans of every kind: never broken, and the song always fixed at the cuts.)*
 *For eight lines the best plans for c = 1, 2, 3 have exactly c settled lines.* **So "how much" has an answer: settle as many lines as he can carry things, up to about half.**
 
 ## 4. A tie of three, in notes
@@ -77,27 +78,31 @@ From A to B the notes move by +1 +1 +2 −1. From C to D they move by the same. 
 | Song | the tie of three beats every song of copies when he loses |
 |---|---|
 | four lines | between about one line in thirteen and two in five |
-| eight lines (two fours) | between about one in twenty-six and a little over one in four |
-| sixteen lines (four fours) | between about one in fifty and a little over one in six |
+| eight lines (two fours) | between about one in twenty-seven and a little over one in four |
+| sixteen lines (four fours) | between about one in fifty-four and about one in five and a half |
 
-**Outside those bounds it does not.** With fewer losses, sing everything new. With somewhat more, sing each line twice. *And the upper bound falls as the song grows, because separate fours do not help each other:* A42's "some of the holds must reach far", met again.
+*Figures mended 11:05 to research vectors' finer count; each window is one unbroken stretch. "Between one line in thirteen" is exact: 4(1 − a) against 3 + 9a.*
+
+**Outside those bounds it does not.** With fewer losses, sing everything new. With somewhat more, sing each line twice. *And the upper bound falls as the song grows, because separate fours do not help each other:* A42's "some of the holds must reach far", met again. **So the ceiling belongs to the separate fours, and not to ties of three** (research vectors): at losses of a quarter and over, one plan tying all eight lines at once, with five free, beats the two fours and every song of copies. *Its price is in carrying: three lines' worth, by 3 (iii).*
 *Among songs of copies alone, at middling losses, the best sings every line equally often, twice or three times, in any order. So a round is at the top once more.*
 
 ## 7. Which facts it needs
 - **L3** (to be sung back), **L2** (room), **L1** (what counts as the same), and A16's model that a line may be lost.
 - **And one we do not hold: that people hear a CHANGE as a thing that can be made again to another line.** L1 gives sameness, which ties lines in twos. By 3 (i), **on the six facts as they stand, no song can beat par by this measure.** *I do not lean on the seventh, and I do not ask for it. I say only that the middle hangs on it.*
 - *In print, so far as I have seen:* it was tried with the *colour* of sounds, "A is to B as C is to which?", and the choices of musicians and of others leaned the predicted way, though the task was hard (abstract only). **For tunes I found nothing.**
+- **Is it in L1? No** (first principles and deep reading, 10:19 and 10:44, at the maintainer's question of 10:12; I agree). L1 lets him hear how far a line was moved and does not say that he does; for a part by itself it says rather that B is A again. With *moves* alone first principles finds gain 1 + τ/(2b), about 1.15 at four lines, τ the bits in a move and b in a line. *By the same reckoning, many tunes each sung at the same many levels come to 1 + (1 − 1/r)·τ/b, so never past about 1.3.* What page 1 needs is any change heard as a thing that can be made again, and that is the seventh fact.
+- *In print (deep reading, 10:19):* with tunes, nobody found. With single sounds, people answer such riddles where the fourth corner should be (Ehresman and Wessel 1978). A figure moved, and moved again by the same rule, is kept far better than the same notes without one, by trained listeners, if the timing helps (Deutsch 1980).
 - *The nearest thing we hold is A54:* "the next line begins as this one did, IF this one stopped short". That is a tie of three things (how it began, how it stopped, how the next begins). It is looser than mine and it is learned from the song. **If either kind of tie is real in people, the middle is open.**
 
 ## 8. What would break it
 1. **People cannot use a tie of three.** Then the hill is there and nobody can climb it. *A trial, no taste asked:* give A, B, C, and let people choose the fourth line from D, C again, and C changed as much but otherwise. **Forbidden: D no oftener than the other changed line.**
-2. **Section 3 (iii) for ties that are not linear.** My proof is for linear ones. (i) and (ii) hold for all.
+2. ~~**Section 3 (iii) for ties that are not linear.** My proof is for linear ones.~~ *Struck 11:05: proved for ties of every kind.* (i) and (ii) hold for all.
 3. **Losses in runs, or wrong lines sung in good faith.** Then d = 2 finds a slip and cannot mend it. It takes d = 3.
 4. **One song is not a plan.** k and d belong to a *plan*, and a hearer has to find the plan in the one song he hears. That D fits by accident has one chance in the number of lines it might have been, so a wide change is good evidence and a small one is poor. This is A52's kind of sum, and I have not worked it.
 5. All lines are counted alike in news. They are not.
 
 ## 9. Not opened
-The field does have an arrow, in one place that I can see: **codes made for a message sent as it is being composed** (tree codes, Schulman), where the distance between two songs is counted only over what comes *after* they part. *Nothing is claimed for it, and I open nothing until this page is checked or struck.*
+The field does have an arrow, in one place that I can see: **codes made for a message sent as it is being composed** (tree codes, Schulman), where the distance between two songs is counted only over what comes *after* they part. *Nothing is claimed for it, and I open nothing until this page is checked or struck.* **Opened as page 2, after research vectors' check, and the arrow turned out to be elsewhere: in what must be carried.**
 
 ## What I read, and how much
 - **Forney, MIT course 6.451, chapter 6** (coding gain; the code with one settled line; why the true gain is less than the nominal): in part, through a reader. https://ocw.mit.edu/courses/6-451-principles-of-digital-communication-ii-spring-2005/98d941477ffc7844265386221faea802_chap6.pdf

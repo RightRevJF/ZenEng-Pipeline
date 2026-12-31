@@ -2,5 +2,7 @@
 
 Pages of the codes window live on its own branch. Opened 31 December 2026 at the writer's word: "the answer is more in the math than it is the music."
 
-- PAGE_01_a_tie_of_two_never_beats_the_repeat.md: gain = k × d / n. The loop, the even round and noise all stand at par; copies never beat par; the middle begins at a tie of three. No arrow. *Not checked yet.*
+- PAGE_01_a_tie_of_two_never_beats_the_repeat.md: gain = k × d / n. The loop, the even round and noise all stand at par; copies never beat par; the middle begins at a tie of three. No arrow. *Checked by research vectors (10:25); mended 11:05.*
 - gain.py, gain_more.py: the page's arithmetic, on made-up plans only.
+- PAGE_02_the_arrow_is_in_what_must_be_carried.md: the field's one arrow, in what must be carried forwards against backwards. None where the ties are copies or linear; only a tie with an IF has one. *Not checked yet.*
+- carry.py, carry_and_gain.py, gain_any_tie.py: the checks for page 2 and for page 1's bound on ties of every kind. Made-up plans only.
