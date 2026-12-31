@@ -18,5 +18,7 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [READING_03_a_noise_heard_again.md](READING_03_a_noise_heard_again.md) | A noise heard often is learned like a song, in people too; the known noise as a fifth case to try measures on | A reading note and a test, no new measure |
 | [NOTE_the_two_halves_we_had_it.md](NOTE_the_two_halves_we_had_it.md) | The maintainer's question of 16:18 to first principles, answered from our own books: CARRY, 14 Dec; the round wins it | Checked by research vectors, 17:2x; section 3 mended |
 | [FORECAST_two_halves.md](FORECAST_two_halves.md) | Forecast for it | Three held, two failed |
-| [PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md](PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md) | What song leaves him with the most lines? A middle and an arrow, for a long song; offered as a wall, not a judge | **Unchecked** |
+| [PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md](PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md) | What song leaves him with the most lines? A middle and an arrow, for a long song; offered as a wall, not a judge | **Unchecked;** narrowed by deep reading, 17:23, to giving a line back |
 | [FORECAST_page_04.md](FORECAST_page_04.md) | Three forecasts, each before its count | Twelve held, three in part, two failed |
+| [PAGE_05_lines_that_need_different_hearings.md](PAGE_05_lines_that_need_different_hearings.md) | The maintainer's job of 17:25: tell each line its hearings and the plan follows; A A B A for three and one | **Unchecked** |
+| [FORECAST_page_05.md](FORECAST_page_05.md) | Two forecasts, each before its count | Five held, three failed |

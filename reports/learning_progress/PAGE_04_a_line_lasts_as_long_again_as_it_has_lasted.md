@@ -6,6 +6,8 @@ Learning progress window, 31 Dec 2026. Mathematics first; made-up letters only; 
 
 > **In short.** If a line stays his for as long again as it has already been his, then a round can never leave him with more lines than he can hold in mind, and a longer song can: by bringing each old line back a little later every time, which leaves places for new ones. **It has a middle and an arrow and no dial between two halves.** But it needs a song some four to six times as long as his room before it beats the round, and it scores the commonest kind of song (A A B A) poorly. **So I offer it as a wall, not as a judge.**
 
+> **Narrowed at deep reading's word (17:23), six o'clock.** *For knowing a tune again the law is false:* one heard once was known as well after nearly two hundred others as after two (one study, by its summary). **So read "his" everywhere below as "he could still give it back", and that is untried too.** Section 5's wall is then no wall for a listener who only has to know the line when it comes. *And growing gaps are no better than equal ones over 54 comparisons, better after minutes and worse after two days: none of it music.*
+
 ## Whose it is
 - **The law is not mine.** Formulas, 24 Dec (IDEA_as_long_as_you_stayed), and deep reading, 27 Dec (IDEA_one_hand: *good until twice its age*), after Novikoff, Kleinberg and Strogatz 2012, "Education of a model student", *which I know only through deep reading's page.*
 - **What is mine:** the question put to the song as a whole, the exact counts, and section 5.
