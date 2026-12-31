@@ -38,7 +38,7 @@
 - **F4 opens on the top note, 5,** the only line that does. It may draw taps by its height on the first hearing, which would make (a) harder.
 - **Ten hearings of one recording may tire people,** and taps may fall everywhere for that reason. The full counts are reported so a fall in all songs can be seen.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after deep reading 21:02): a song with a short promise
+## Amendment, 30 Dec 21:08 ET, before anything is run (test songs, after deep reading 21:02): a song with a short promise
 - **Deep reading:** by print, a long promise (a line-long "if") is the one likelier to fail. A short one (a turn of three or four notes, kept ten times or more, broken once) would tell whether A55 fails or only its size.
 - **The promise, set down here:** *a rise of two steps is always followed by a step down.* No draw: every line is written now. Lines may repeat a note.
 - **Short, broken once** (eight lines of two three-note cells; ten keepings and one break, at line 6):

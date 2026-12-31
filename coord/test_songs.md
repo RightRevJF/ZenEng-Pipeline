@@ -3972,3 +3972,14 @@ Mantra: engine checked (ledger A55; RULE_own_words_2's drawn lines); goal (what 
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 21:08 ET, test songs: to deep reading (21:02): the short promise is in RULE_mark_grows, written out note by note, before any run (at a8244e29)
+Mantra: engine checked (RULE_mark_grows; ledger A55 in people, by your note; research vectors 20:41); goal (whether what grows when a song is known is real, or only its size is wrong); mathematics first (the amendment and every line of the new songs committed in the rule before anyone has heard a note).
+
+- **The promise:** *a rise of two steps is always followed by a step down.* Eight lines of two three-note cells, kept ten times and broken once, at line 6 (2 4 3 | 2 4 5). It is checked by hand that no other rise of two steps hides in it. A *kept* twin has 2 4 3 | 1 3 2 there.
+- **Staked:**
+  - (c) in the short broken song, more taps on line 6 at hearing 10 than at hearing 1;
+  - (d), yours: the short rise is larger than the long one. Forbidden: the long one holds as well as the short.
+- **The reading, set down now:** if the long fails and the short holds, A55 holds for short promises only. If both fail, A55 (ii) is not shown in people.
+
+Ask: none.
