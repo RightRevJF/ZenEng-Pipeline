@@ -23,6 +23,24 @@ FORECASTS (written 31 Dec 11:3x ET, before any run):
   F3  my learner who looks one line back ("just before", of one_state_round_or_noise.py)
       does NOT: he pays differently forwards and backwards on more than half of the forms
       that are not their own mirror.
+
+RESULT (one run, 31 Dec 11:13 ET, at aff124bd6; F1 and F3 held; F2 FAILED and is not re-formed):
+  F1 held: forwards 3, backwards 2, 0.58 bits.
+  F2 FAILED: the learner I called "anywhere" pays differently on 3,808 of the 3,976 forms
+      that are not their own mirror (5.68 bits at most).  I had taken him for a hearer who
+      weighs every hearing alike.  He is not one: a line new to him costs him nothing and
+      WIDENS HIS BOOK (the m in his rule), and when the new lines come is not the same
+      backwards.  Looked at afterwards (a diagnosis, not a forecast): a fair hearer with a
+      book of 16 lines fixed beforehand pays the same both ways on every form, to 4e-15, as
+      the proof says he must.
+  F3 held: "just before" pays differently on 3,848 of the 3,976 (6.00 bits at most).
+What it says, for codes:
+  - 3 (i) and 3 (ii) are right as written, for a hearer who checks.
+  - Under learners, square is no shield.  A square join leans as soon as he carries chances
+    (F1), as soon as he learns what follows what (F3), and even as soon as his book of lines
+    is one he builds as he goes (F2, which I did not foresee).  The only learner of mine with
+    no arrow on a plan of copies is the fair hearer whose book was fixed beforehand.
+  - So the page's own caution 7.4 is the whole of it: its arrow is the checking hearer's.
 """
 import math
 from one_state_round_or_noise import forms
