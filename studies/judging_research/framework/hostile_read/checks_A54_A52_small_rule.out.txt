@@ -1,0 +1,59 @@
+== A54 (1): a song that keeps its word every time: taught = log2 C(J, k)?
+   all J <= 15, all k: largest gap 1.8e-15   (Q and A four times: J=7, k=4: 5.129)
+
+== A54 (2): all songs of eight lines (opening up to relabelling x stop): 4140 x 256 = 1059840
+   top 5.129 bits; songs at the top 2800 (one in 378.5); songs that go round every four lines 12, of which with four different lines 4; no line twice 36; usage {'short then echo': 1400, 'full then echo': 1400}
+   base rate of "no line twice": all songs 0.0306; the top 0.0129  (the top leans to repeated lines by a factor 2.4)
+   rows: loop 0.0 | one Q and A over and over -1.29 | four Q and A, all beginning differently 5.13 | two, then the same two again 5.13
+
+== A54 (3): noise. (a) Signs drawn as the untied hearer expects: mean of the ratio, every stop pattern of 7 joins
+   largest |mean - 1| over all 128 stop patterns: 0.0e+00  -> Markov: P(taught >= t) <= 2^-t exactly
+   (b) signs by a fixed chance theta of their own, stops fair coins: mean ratio and share >= 5 bits (bound 2^-5 = 31 in 1000)
+     theta 0.1: mean 0.815; P(>= 5 bits) 0.4 in 1000
+     theta 0.2: mean 1.140; P(>= 5 bits) 2.2 in 1000
+     theta 0.3: mean 1.394; P(>= 5 bits) 5.1 in 1000
+     theta 0.5: mean 1.611; P(>= 5 bits) 8.5 in 1000
+   (c) the look-elsewhere price: if he may be listening for M ties, a top song (5.13 bits) by noise has chance at most M/35:
+     M =  1: <= 0.029
+     M =  2: <= 0.057
+     M =  5: <= 0.143
+     M = 13: <= 0.371
+     M = 30: <= 0.857
+
+== A54 (4): read the other way round (the sign as the reason for the stop). Same number?
+   songs whose rule is kept at every join: largest gap 0.0e+00 (256 patterns)
+   all 16,384 patterns: largest gap 1.29 bits, mean 0.146; same sign 1.000
+
+== the small rule, section 2: the uneven song against plain habits that never look at the stop (not priced)
+   signs EE...EE stops SSFFFSS
+   against one even coin (A54):          5.13
+   against "echoes come in runs":        5.45
+   against "every other join" (turns):   5.87
+   the same tie read the other way (a like opening is the reason the last line stopped short): 5.13
+
+== the small rule, section 4: pieces at the worst moment, when an opening takes o notes to know
+   o = 1: {1: [3, 3, 3, 3, 2], 2: [4, 4, 4, 4, 3]}  (lists: reason at place 1..5 of a six-note line; last = reason last)
+   o = 2: {1: [3, 3, 3, 3, 3], 2: [4, 4, 4, 4, 4]}  (lists: reason at place 1..5 of a six-note line; last = reason last)
+   o = 3: {1: [3, 3, 3, 3, 3], 2: [4, 4, 4, 4, 4]}  (lists: reason at place 1..5 of a six-note line; last = reason last)
+
+== A52 (1): candidate 14 section 3, rebuilt (slip .8, line .15, song .05; e .01; a line owns one 3 in 100 alone, half under the song's way)
+   once  A Bx C   : meant 0.60  song's way 0.32  next new line has it 0.17
+   return A Bx C Bx: meant 0.99  song's way 0.60  next new line has it 0.31
+   drop  A Bx C B  : meant 0.16  song's way 0.01  next new line has it 0.02
+   other A Bx C Dx : meant 0.98  song's way 0.91  next new line has it 0.46
+
+== A52 (2): 20,000 made-up hearers (accounts Dirichlet(1,1,1); e < a < b drawn uniform and sorted; e < 0.5)
+   hearers kept 17467: {'slip: drop > once > other > return': 1.0, 'next: return > once > drop': 1.0, 'next: other > return': 0.36} | other > return with e < 0.1: 0.703
+
+== A52 (3): the drop, when a singer smooths an owned strange note more often than he slips into one (e .01, the page's priors)
+   smoothed 0.01: meant once 0.60, after the drop 0.16  (drop worse than once: True)
+   smoothed 0.10: meant once 0.60, after the drop 0.24  (drop worse than once: True)
+   smoothed 0.30: meant once 0.60, after the drop 0.37  (drop worse than once: True)
+   smoothed 0.50: meant once 0.57, after the drop 0.44  (drop worse than once: True)
+   smoothed 0.90: meant once 0.35, after the drop 0.34  (drop worse than once: True)
+   proof: the drop lowers "meant" iff e_drop < 1 - e_slip (an owned note smoothed less often than an unowned one is sung plain).
+
+== A52 (4): "rise by at most log2[(1-e)/e]": a slip that lands on any of W wrong notes
+   W = 1: the return moves the odds on "meant" by 6.45 bits (the page's cap 6.63)
+   W = 3: the return moves the odds on "meant" by 8.15 bits (the page's cap 6.63)
+   W = 6: the return moves the odds on "meant" by 9.18 bits (the page's cap 6.63)
