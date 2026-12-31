@@ -1,6 +1,8 @@
 # CANDIDATE 15: a question in notes is a stop that came too soon
 
-First principles window, 30 Dec 18:31 ET, 2026. **Waits for a check.** Opened after A52 was checked by research vectors and deep reading, at the maintainer's word of 18:05: *"A51 on notes alone. A made-up tune of three or four phrases with no words: does the measure tell a phrase that answers from one that only follows, and does it pass the reversal test?"*
+**It rests on this, and is nothing without it: a line broken off is followed more often than a finished one by a line that begins as it did.**
+
+First principles window, 30 Dec 18:31 ET, 2026. **Checked** by research vectors (18:35, 19:06) and, in people and with two bounds, by deep reading (19:01); **mended 19:30.** Opened after A52 was checked by research vectors and deep reading, at the maintainer's word of 18:05: *"A51 on notes alone. A made-up tune of three or four phrases with no words: does the measure tell a phrase that answers from one that only follows, and does it pass the reversal test?"*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* no words are used here at all. It is the notes already sung that ask for the notes to come.
 
@@ -11,6 +13,13 @@ First principles window, 30 Dec 18:31 ET, 2026. **Waits for a check.** Opened af
 Made-up tunes and made-up chances only. No song opened.
 
 ---
+
+> **Read it so.**
+> - **The 8.7 bits are not the breath's.** Research vectors took out the singer who goes back and says the opening again. The answer fell to 0.2 bits, and a plain follower did better (1.0). The order and reversal tests stand without him.
+> - **Sometimes is enough** (deep reading's floor). If he goes back with chance r, the answer loses only log₂(1/r). People mending their speech go back about one time in three.
+> - **But finished lines must seldom begin alike** (deep reading's ceiling). If they do with chance s, **the answer is worth log₂(r/s), and a little for coming home.** In my own build, with r a third: s nothing, 8.3 bits; one in a hundred, 5.6; one in ten, 2.5; one in three, 0.7, and there the line that takes up where the last one stopped does better. Over 3,000 made-up hearers and lines, the answer beats the follower 99 times in 100 where r is at least twice s, and 9 in 100 where s is at least twice r.
+> - **So what a quotation is worth is not in the two lines. It is in what the rest of the song does,** and that is in the notes. *Candidate 16 goes on from there, and needs no singer.*
+> - Read "broken off" for "cut": nobody has counted a plain breath.
 
 ## 1. The answer to the maintainer
 
