@@ -6,7 +6,7 @@
 | What | How far back |
 |---|---|
 | **The ear's quick guesses,** two syllables in long runs (Maheu, Dehaene and Meyniel 2019, at length, 18 people) | *a quarter of a second after the sound,* a thing counts half as much once some 9 more have gone by; *half a second after,* once some 4 have |
-| the very first stir of the ear, a twentieth of a second in (the same) | **all alike, from the beginning.** *Here is our fair learner. He is in there, but he only counts how common a sound is, and not what follows what* |
+| the very first stir of the ear, within a tenth of a second (the same) | **all alike, from the beginning.** *Here is our fair learner. He is in there, but he only counts how common a sound is, and not what follows what* |
 | **Which tongue was it?** (Bulgarelli and Weiss 2016, at length, 47 people) | moved on as soon as they had the first, they were better at the *second* just after |
 
 ## 2. The first counts for most, later, and for what a thing is
@@ -19,7 +19,7 @@
 
 ## 3. And the one turns into the other
 **Bjork 2001, at length,** gathers forty years of it. *As time goes by, what was learned last loses its lead, and what was learned first comes back.*
-- Lists learned on one day: the last list best that evening, no better the day after.
+- Lists learned in one sitting: the last list best at the end of it, and no better the day after.
 - Five lists: the last best at once, **the first best a week later.**
 - Rats taught that a tone means a shock, and then that it means food: a day later they went for the food. *Four weeks later the fear was back.*
 - The swing that an athlete has unlearned returns after a lay-off. *(He says himself that this is told and not measured.)*
