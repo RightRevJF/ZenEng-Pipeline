@@ -1,0 +1,36 @@
+A51. The chairs sung again, against the cup (page: cup's term for the chairs 1.4, reply 1.5)
+  lam 0.05: repeat of the chairs answers the chairs by  0.47 bits (ask 4.60)
+  lam 0.10: repeat of the chairs answers the chairs by  0.81 bits (ask 4.60)
+  lam 0.20: repeat of the chairs answers the chairs by  1.29 bits (ask 4.60)
+  lam 0.23: repeat of the chairs answers the chairs by  1.41 bits (ask 4.60)
+  lam 0.25: repeat of the chairs answers the chairs by  1.48 bits (ask 4.60)
+  lam 0.30: repeat of the chairs answers the chairs by  1.64 bits (ask 4.60)
+  lam 0.50: repeat of the chairs answers the chairs by  2.11 bits (ask 4.60)
+  lam 0.70: repeat of the chairs answers the chairs by  2.43 bits (ask 4.60)
+  the repeat out-replies the cup (1.5) once lam > 0.256
+
+A53, my build of the page's hearer (r = 1/2; values mine, orders to compare):
+  answer 0 1 2 4 1 0        +6.92
+  takes up 2 3 2 1 1 0      +0.53
+  follower 4 3 5 4 2 0      -1.07
+  follower 5 4 2 3 1 0      -1.86
+  repeat 0 1 2 4 3 1       -18.30
+
+A53 (a). The repeat's place is set by two chances the page chose:
+  P(the question again | finished) = rep, and P(the question again | cut) = rho
+  rho 0.00: repeat -18.30   (rep 0.2)
+  rho 0.05: repeat  -2.00   (rep 0.2)
+  rho 0.10: repeat  -1.00   (rep 0.2)
+  rho 0.20: repeat  -0.00   (rep 0.2)
+  rho 0.30: repeat  +0.58   (rep 0.2)
+
+A53 (b). The reversal test against a plain count of shared opening notes, no breath:
+  page's pair forwards: shared opening 4; backwards: 0; the repeat shares 6, the most of all
+  400 random question-answer pairs: answer forwards > backwards 400; shared-opening count forwards > backwards 400; the two agree 400
+
+A53 (c). The measure does not look at where the first line stopped.
+  sigma 0.00: after the OPEN line  answer  +6.92, cut 1.00;  after the FINISHED line  answer  +6.92, cut 0.87
+  sigma 0.01: after the OPEN line  answer  +5.16, cut 0.99;  after the FINISHED line  answer  +5.16, cut 0.67
+  sigma 0.10: after the OPEN line  answer  +2.29, cut 0.90;  after the FINISHED line  answer  +2.28, cut 0.22
+  sigma 0.33: after the OPEN line  answer  +0.61, cut 0.75;  after the FINISHED line  answer  +0.60, cut 0.08
+  heard alone: open line cut 0.66; finished line cut 0.05
