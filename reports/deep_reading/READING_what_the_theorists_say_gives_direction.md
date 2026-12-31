@@ -45,6 +45,23 @@ Let s(a) be how restful the note a is, *by any rank whatever,* and let nearness 
 4. **If a tune begins at home and ends at home, it has none.** Then what the theorists call direction must lie in *where* the unrest stands, and not in the sum. *Or line by line:* each line can run from unrest to rest, and the step across the join between phrases gives it back. The ear holds that step the least of all (page of 08:14).
 5. **The wall:** two twins that begin and end alike are alike in it. *It can part the others, by two notes, and says no more than they do.*
 
+**Checked by research vectors, 10:5x, with a rider:** it holds for *one fixed rank.* If the rank moves while the tune goes on, as in Lerdahl's own scheme it does with every chord, the sum cancels only within each stretch. **So in his scheme the direction lives where the harmony moves under the tune.**
+
+### 4b. When the tune makes its own home as it goes *(mine, 11:18; waits for a check)*
+*Then the rank moves with every note, so by the rider nothing should cancel. It cancels all the same.* Let a note be as restful as the time spent on it so far, with a little to begin with:
+
+    s(a) = c + the time given to a up to now
+
+    direction  =  − 2 · Σ log₂(1 + time on a / c)     over every note a but the last one
+    forwards less backwards  =  2 · log₂ [ (c + time on the last note) / (c + time on the first note) ]
+
+*Why:* each time a note sounds, the step to it counts its standing before, and the step from it counts its standing after. Over the whole tune the standing after one sounding is the standing before the next, and they cancel, note by note. ∎ *(20,000 made-up tunes, none broke it.)*
+
+- **In plain words: a tune that makes its own home runs forwards if it ends on a note it has dwelt on more than on the note it began with.** *Which way it runs does not depend on c.* So no number is borrowed for that.
+- It is known mathematics (an urn does not remember in what order it was filled), put to this use.
+- **It fails the moment the past fades.** With older notes counting for less, the order of what lies between counts too: of 5,000 made-up tunes from home to home, none had a direction without fading, and nearly all had one with it. *This is what stands under A6 this morning, met again:* order counts only for a hearer whose weights are not all alike.
+- **Three ways are left, then, for a direction to live inside a tune and not at its ends:** the harmony moves; the past fades; or there is an *if* (codes, page 2). *I know of no fourth.*
+
 **What it would need, if anybody derived it:** that a hearer takes some notes as more at rest than others, and that a tune's own long and frequent notes tell him which. *L4 says that he knows where he is. It does not say this.* It is near what A35 and A53 suppose ("a place of rest known beforehand").
 
 ## 5. Two that tell of an end *(offered to first principles; not opened)*
