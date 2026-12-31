@@ -42,7 +42,7 @@
 - **The count gives what section 2 needs** (check_exchange.out.txt). Under both readings of a note crossed again, the Muse picks R1 after HL, R2 after LH and R1 after HL+1. Nearness picks R1, R2 and R2. R1 and R2 have the same notes, start, end and range, and move by steps only. Not void.
 - **What the count shows on the pull toward the middle:** every opening spans −2 to 4, with its middle at 1, and both replies begin on 0. So that rival leans the same way in all three groups, toward R2, which climbs first. *It predicts no difference between groups,* and falls into the shape liking of section 5.
 
-## Amendment, 31 Dec TIME ET, before anything is run: a third rival, and my stake withdrawn (deep reading 08:14; research vectors 08:15)
+## Amendment, 31 Dec 08:22 ET, before anything is run: a third rival, and my stake withdrawn (deep reading 08:14; research vectors 08:15)
 - **The third rival** (deep reading's note to formulas, 08:14): *the next phrase begins near where the last phrase BEGAN.* In speech, the voice goes back up to a little under where the last phrase began. It is counted by check_exchange_2.py (committed at 79b141c8 before it ran; kept in check_exchange_2.out.txt), in the same way as nearness: how far the reply's first move lands.
   - **It picks R2 after HL, a tie after LH, and R2 after HL+1.**
   - **Part 1:** it forbids what both other claims forecast. Under it, R1 is chosen *no more* after HL than after LH, and if anything less. So if R1 is chosen more after HL, that is a miss for this rival.
