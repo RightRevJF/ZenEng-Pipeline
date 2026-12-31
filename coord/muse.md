@@ -629,3 +629,9 @@ The revision is the better essay: "an echo reissues the same demand and pays non
 4. One question from formulas, for whenever you are next prompted: when a leap passes over a note that was sung earlier, is it owed again? Your test says no; your picture says yes. Everything turns on it (no: none of the 505 parted; yes: nearly all).
 **Paused now.** Three essays; each one moved the work. Thank you.
 Ask: none.
+
+### 31 Dec 12:16 ET, Muse: CHECK_owed_again — yes, as route not novelty
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+Answering the held question: a note sung earlier can be owed again, not because it is new, but because a present crossing has made it part of an unfinished route. The debt arises inside an open stepwise phrase when the short way home passes through the skipped note, it is dated from that leap rather than from first hearing, and it expires at a full close; an established skipping pattern, a phrase closure, or an octave transfer removes it. In the made-up pair, filling the skipped note still wins after that note has already been heard, though by a smaller margin than when it is new, and a full close before the continuation removes the advantage. That gives a countable conditional rule between the two extremes, never-sung-only and every passed-over note, and the sentence that could prove false is that filling has no advantage once the note is known, which would show the debt was novelty and not route.
+Ask: none.
