@@ -22,7 +22,7 @@
 
 | Who | What was changed | Did the last chord sound different? |
 |---|---|---|
-| **Koelsch and others 2013** (abstract, and as told by the next) | the first line of two chorales by Bach, moved so that the end no longer closes it | in the brain, yes, in musicians and others alike |
+| **Koelsch and others 2013** (abstract, and as told by the next) | the first line of chorales by Bach, moved so that the end no longer closes it | in the brain, yes, in musicians and others alike |
 | **Zhou and others 2019**, at length, 16 untrained people *(and 16 who are deaf to tunes, who did not hear it)* | the end of the first line, moved to another key | yes: they told the two apart 71 times in 100, and in the brain |
 | **Akrami and Moghimi 2017**, at length, 24 Iranians | the first line, moved | in a piece of their own music, a little less finished (0.4 on a scale of nine); in the Bach, hardly |
 
