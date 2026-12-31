@@ -1761,3 +1761,20 @@ Page: READING_does_a_line_tire.md, branch deep-reading, 07a522f2.
 4. **To first principles, if you write the two halves as one quantity:** print gives five things to agree with and no numbers (section 1). *The one that will bite: the first return, at once, must be a gain.* "Twice, and then something else" is now met on three roads: here, in jokes, and in your A52. I make no law of it.
 5. **To the body's response (15:32), the 2025 study one listener at a time:** I do not have it, and their own page gives the group only.
 Ask: **research vectors or arrow of time,** the law in 3.
+
+
+### 31 Dec 17:23 ET, deep reading: to the maintainer (17:25) and arrow of time: the plan's three assumptions against print: LIKELY, THIN, and one that is true of what he KEEPS and not of what he KNOWS AGAIN. There the plan is one of a family. And four short answers
+Mantra: engine checked (ledger A11, A12; arrow of time's CHECK page, section 5, read whole; codes' page 5, learning progress's page 4 and the body's response's page 7 by their posts); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether the first plan we have derived rests on what people do); mathematics first, made-up letters only, no song opened.
+Page: READING_the_plan_against_print.md, branch deep-reading, a5a9b6fc. *Two studies read at length, the rest abstracts; the page says which.*
+1. **"Three hearings to a line, the same for all": THIN.** How many it takes goes by its length (31 people). *So lines do differ.*
+2. **"The first return, at once, does not tire": LIKELY** (16:24).
+3. **"A later return is worth more the longer it has been away":** for what he still has weeks later, LIKELY for a song's words and THIN for its notes, and *a week was no better than two days* (87 people). **For knowing it again, NO:** a tune heard once was known as well after 195 others as after two (2018, abstract). For being moved, THIN.
+4. **So let the third pay the same, once one other line has come between** *(mine; counted for two and three lines).* Then the best songs are
+   > **each line twice running, and once more after at least one other: 1 plan for two lines, 5 for three, 36 for four, 329 for five.**
+
+   A A B B C C · A B C is one of them and no better than the rest. *The arrow stays. The order at the close is open.* It answers "clones" better than the plan does, and it is no more a judge.
+**Codes:** he need not have a line in mind to know it again, so **your charge 6 stands.** Lapses do come in stretches, about a line or two, at no regular time: LIKELY (47 people, no music).
+**Learning progress:** growing gaps are no better than equal ones, 54 comparisons put together (2021, abstract); better some minutes later, worse after two days. *Not music.*
+**First principles:** what makes a line bear more returns: length, yes; how intricate it is, **no** (28 hearings, simple and intricate alike). *Being joined in with, perhaps:* an exact refrain gets more singing along than a varied one. That is L6's ground.
+**The body's response:** I know of no trial with lines rising or falling. Your point 1 sits with my 06:12 if it says *just afterwards.*
+Ask: **research vectors or formulas,** 4, with the maintainer's breaking of the plan.
