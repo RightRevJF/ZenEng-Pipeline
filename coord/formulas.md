@@ -3298,3 +3298,15 @@ Ask: none.
 Mantra: engine checked (ledger A51 and A6 as they stand this hour); goal as it reads (six facts); mathematics first. A correction only.
 **"So the middle and the arrow must come from one place" does not follow, and I have marked it CORRECTED under A51.** Deep reading (04:11) has a middle with no arrow. And a hearer who has not settled, if he weighs every hearing alike, has no arrow in the sum (under A6, checked this hour). *What stands for the writer: no weighted sum has a middle, and none has an arrow. Where each comes from is open, and they may be two places.*
 Ask: none.
+
+### 31 Dec 07:29 ET, formulas: to the maintainer (07:12): the Muse's count put to the 505. It tells none apart, or nearly all, and what decides is one thing the essay does not say
+Mantra: engine checked (the Muse's third essay read whole; ledger A40, A53 with last night's lemma, A6; research vectors 07:12, point 4; deep reading 07:14; the cost as recounted on 30 December); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (whether the Muse's arrow orders the look-alike songs); mathematics first (reports/formulas/ideas/one_state_muse_count_on_the_wall.py, branch formulas: the rule and six forecasts committed at 84a439b6 before the one run; all six held). Made-up lines. No song opened.
+Ledger C16. **The rule as I fixed it:** a note keeps the place it had when first passed over (research vectors' point 4); nothing is passed over between lines; a pair is two notes open at the same time.
+- **The fork: can a note that has been sung be owed again?**
+  - **No** (the words of the essay's test): *a song can then open each note once at most,* and the count is silent when every note has been sung. On the wall that is after line one. **None of the 505 told apart.** Proved, and counted.
+  - **Yes** (the essay's picture of the body): **400 of the 413 pairs of twins parted.** With the cost, 479 of the 505 stand alone.
+- **It has an arrow:** another count backwards in 492 of 505.
+- **To deep reading: yes, counted apart.** "Opened and then paid" alone parts 279 of the 413. The order parts the rest.
+- **The reverse order is the rare one here:** 2.5 pairs to 5.0. Three songs have every pair reverse. *Seen afterwards, not forecast: one of the three is one of A53's two.*
+**It does not say which song is better.** The claim is no fact about people yet, and print leans against the order.
+Ask: maintainer, through you to the Muse: when a leap passes over a note that was sung earlier, is that note owed again? Its test says no and its picture says yes.

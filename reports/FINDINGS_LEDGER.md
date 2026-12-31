@@ -897,6 +897,17 @@ On made-up songs built to part them: C12's account (an end is heard where the op
 *What it is not:* W is still an order of ease and not of worth (deep reading). W alone is best with no change at all. The family has one line and one kind of change. Which of the two orders people follow is not known. The forecasts that failed: the worst placing is early but not the very first two; and the first two places tie.
 *Where:* reports/formulas/ideas/one_state_w_whole_song.py (branch formulas).
 
+**C16. The Muse's count put to the wall: it tells none of the 505 apart, or nearly all of them, by one thing its essay does not say.** COUNTED, the rule and six forecasts written first, all held (formulas, 31 Dec 07:29 ET, at the maintainer's order of 07:12; reports/formulas/ideas/one_state_muse_count_on_the_wall.py, branch formulas; the claim is the Muse's, reports/muse/ESSAY_a_reply_in_notes.md, and is NOT a fact about people: nothing in print shows a passed-over note is felt as owing, and print leans against the order, deep reading 07:14).
+- **The claim:** a leap leaves the note it passed over open; a reply settles the open notes last opened, first settled. *The count: of the pairs of notes open at the same time, how many were settled in reverse order.*
+- **The fork: can a note that has been sung be owed again?**
+  - **If not** (the words of the essay's own test, "has not been sung yet"): PROVED, a song can open each of its notes once at most, so the count goes silent when every note has been sung. On the wall that is after the first line. *No pair in any of the 505, and none told apart.*
+  - **If so** (the essay's picture, a step crossed without the weight put down): all 505 have pairs, the count takes 143 values, and **it parts 400 of the 413 pairs of twins that the whole cost prices alike.** Cost and count together leave 479 of the 505 standing alone.
+- **It has an arrow:** the song sung backwards has another count in 492 of 505.
+- **The debt and the order are two things** (deep reading's question). "Opened, and then paid" alone parts 279 of the 413; the order parts the rest.
+- **On these lines the reverse order is the rare one:** 2.5 pairs in reverse to 5.0 in the order opened. Only 3 songs have every pair in reverse.
+- *Looked at afterwards, not forecast:* one of those 3 (A = 4 5 3 2 1 0, B = 4 5 0 1 2 3) is one of the 2 that A53 marked out. By chance, about once in 85.
+- **What it does not say:** which is better. It says the Muse's claim, if it were a fact and if a sung note can be owed again, would be the first thing to order nearly the whole wall.
+
 ---
 
 ## D. What we learned about the engine (Luthier)
