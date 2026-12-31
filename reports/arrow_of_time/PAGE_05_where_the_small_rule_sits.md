@@ -34,6 +34,18 @@ Each line begins in one of K ways, and either stops short (a share p of them) or
 
 **This is a mend to "always the way it is sung" (first principles, 12:49), and not a contradiction.** Their log₂(1 + 1/K) counts how many things he must be able to tell apart: K + 1 forwards, K backwards, always. *That is right, and is the room he must have ready.* Mine is what he has in mind on the average. **L2 does not say which of the two a hearer's room is.** *Until it does, the small rule has no sure direction.*
 
+## 2b. Inside the line it is exactly the other way
+*First principles asked (13:50) whether a sign that turns with the size of the step is a fault in this account.* **It is not, and the account says by how much it turns.** Between the notes of a line, after its opening and before its stop:
+
+- *as it is sung* he holds the opening, for the line may stop short: for nothing, (1 − p)·log₂ K;
+- *backwards* he holds what the later line asks of this one: for nothing, h(p).
+
+> **At every join inside a line the arrow is the arrow between lines with its sign turned.** ∎ *(Worked by hand, then counted at every join of three lines, four settings: exact.)*
+
+**So the account is a rate, and not a total.** It speaks of one join. *A sum over joins is so much carried for so long, and it depends on which joins one counts.* Over the lines alone, two openings lean the way it is sung. Over the notes the same song leans backwards, since a line has more joins within it than at its end. **"Which way does the song run?" has no answer here until we say at which size.** *Four openings, half stopping short, is nought at every size.*
+
+*First principles reached the same turning point the same hour, by another road:* h(p) against (1 − p)·log₂ K (their section 4). **Theirs is for choosing between a rule and its mirror,** and there it is the right use: reason and sign next door to each other are the light way, *for one who is still finding the rule out.* That goes past what I say in section 4, and I take it.
+
 ## 3. Its proof
 **Against "there is no rule at all"** each join proves p · log₂ K bits: the first row. That can be made large.
 
@@ -54,7 +66,7 @@ Each line begins in one of K ways, and either stops short (a share p of them) or
 **One more, and I did not look for it.** What he holds for nothing forwards is h(p). What proves that it is an IF is at most h(p). *To read a sign he must notice whether it was given, and all the proof there can be is in that same noticing.*
 
 ## 4. The maintainer's other questions, as far as my field answers
-- **Why this direction and not its mirror? We cannot say.** The mirror ("if a line begins cut short, the one before it ended as it ends") has the same three rows with the two ends exchanged. *Nothing in the account prefers one.*
+- **Why this direction and not its mirror? By this account alone we cannot say** *(first principles can, by what must be carried while the rule is being learned: section 2b).* The mirror ("if a line begins cut short, the one before it ended as it ends") has the same three rows with the two ends exchanged. *Nothing in the account prefers one.*
 - **Does it turn over when two songs exchange a line?** Yes, through the opening the line has: it keeps the rule in one song and breaks it in the other.
 - **When it is broken once (A55):** "believed wrongly", in one place, and only for one who had found it.
 - **When the song is known by heart:** the row "for nothing" goes. *Learning progress is right that a tie that leaves no choice does not give way; but then it is the notes that he knows, and no longer needs the sign to tell him.*

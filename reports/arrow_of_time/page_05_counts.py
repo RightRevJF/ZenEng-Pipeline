@@ -51,3 +51,25 @@ for _ in range(300):
     w=max(w,abs(holds-(tog+(holds-sf)-missed)))
     coin=H(marg(J,S))-holds
 print('S5 with a coin in his memory: worst error %.1e (last coin share %.2f bits)'%(w,coin))
+
+# section 2b: inside the line
+def notes(K,p,n,mid):  # each line: opening, mid plain notes (always the same), stop
+    P={():1.}
+    for i in range(n):
+        Q=defaultdict(float)
+        for x,q in P.items():
+            prev=None if i==0 else (x[-(mid+2)],x[-1])
+            for o in (range(K) if prev is None or prev[1]=='home' else (prev[0],)):
+                a=q*(1/K if prev is None or prev[1]=='home' else 1)
+                for s in('short','home'): Q[x+(o,)+('.',)*mid+(s,)]+=a*(p if s=='short' else 1-p)
+        P=dict(Q)
+    return P
+for K,p,mid in ((2,.5,1),(4,.5,1),(8,.5,1),(4,.75,2)):
+    P=notes(K,p,3,mid); N=len(next(iter(P))); r={}
+    for way in(1,-1):
+        Q=defaultdict(float)
+        for x,q in P.items(): Q[x[::way]]+=q
+        for t in range(1,N):
+            S=least(Q,t); u=I(Q,S,lambda x:x[:t])-I(Q,lambda x:x[:t],lambda x:x[t:]); r[(way,t if way==1 else N-t)]=u
+    L=mid+2
+    print('K',K,'p',p,'| at each join, for nothing (as sung, backwards, arrow):',[('LINE' if t%L==0 else 'note',round(r[(1,t)],2),round(r[(-1,t)],2),round(r[(1,t)]-r[(-1,t)],2)) for t in range(1,N)],'| sum %.2f'%sum(r[(1,t)]-r[(-1,t)] for t in range(1,N)))
