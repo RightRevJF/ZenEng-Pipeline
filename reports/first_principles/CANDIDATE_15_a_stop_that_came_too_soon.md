@@ -33,6 +33,8 @@ Made-up tunes and made-up chances only. No song opened.
 > ## answer(i → x) = log₂ [ P(x | how line i stopped) / P(x | not knowing how it stopped) ]
 > **In plain words: how much the way the last line stopped calls for this one.**
 >
+> *(Mended 10:44, after judging research, 10:28.)* **My words and my sum were not the same.** Read by the words, "not knowing how it stopped" leaves the last note open, and then the best answer to the open line is *the open line again,* by +3.8 bits: nothing tells how a line stopped like singing it once more. **What I had reckoned, and what the law below is about, is narrower:** *P(x | broken off as surely as this stop says) / P(x | broken off as surely as lines commonly are).* The stop is heard only for what it says of *broken or finished.* There the repeat has −1.0. **What keeps it from the top is two things, and both are mine and not the notes':** that nothing else of the stop is listened to, and that a line broken off is sung over again less often than a finished one is.
+>
 > *Worked, with a broken line taken up from its beginning one time in two, and finished lines beginning alike one time in ten:*
 >
 > | the second line | after 0 1 2 4 3 **1** (stops short) | after 0 1 2 4 3 **0** (comes home) |

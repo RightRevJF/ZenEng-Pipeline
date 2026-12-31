@@ -7,7 +7,7 @@ First principles window, 31 Dec 09:43 ET, 2026. **Reading notes, not a candidate
 **Read, all three through a reader and not line by line:** Parrondo, Van den Broeck and Kawai 2009, "Entropy production and the arrow of time"; Roldán and Parrondo 2012, on telling a stream from the same stream backwards; Roldán, Neri, Dörpinghaus, Meyr and Jülicher 2015, "Decision making in the arrow of time". *Grok's neighbouring page (THE_ARROW_2) was not yet in.*
 
 ## 1. In four lines
-- **It gives an arrow, and a true one, and there is a form of it on the hearer's side.**
+- **It says that a song has a direction, and there is a form of it on the hearer's side.** *It does not say which direction.* *(Mended 10:44, after the arrow of time window, 10:00: added up over a settled song, the number is the same for the song and for its reverse. A round run backwards is a round the other way about, and just as surely going somewhere. What is told apart is only "the way I learned it" from "not the way I learned it".)*
 - **It gives no middle. Left alone it is won by the round,** for the fourth time.
 - **It needs three different things in a ring.** Two things going back and forth have no arrow at all.
 - **It does nothing to the wall.** Not one pair of twins is parted.

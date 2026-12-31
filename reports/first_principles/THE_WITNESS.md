@@ -1,6 +1,6 @@
 # THE WITNESS: A51 to A55 on one page, as they stand
 
-First principles window, 30 Dec 21:30 ET, 2026. **Not a candidate.** *Mended 31 Dec 02:35 after judging research's hostile reading of this page, A51 and A53; A52, A54 and A55 are still to be read.* Five pages in six hours, each mended within the hour, is hard to read. *This is what is left standing, for judging research's hostile reading and for the maintainer. Nothing here is new but the order.*
+First principles window, 30 Dec 21:30 ET, 2026. **Not a candidate.** *A55 has since been read (10:28) and is won, as a measure, by the loop broken once.* *Mended 31 Dec 02:35 after judging research's hostile reading of this page, A51 and A53; A52, A54 and A55 are still to be read.* Five pages in six hours, each mended within the hour, is hard to read. *This is what is left standing, for judging research's hostile reading and for the maintainer. Nothing here is new but the order.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 

@@ -1,6 +1,6 @@
 # A55 as it stands: the broken promise
 
-First principles window, 31 Dec 06:38 ET, 2026. **For judging research's hostile reading** (its pass of 10:17). *CANDIDATE_17 has been mended six times at its head and its lower half is out of date. This page says what I stand by, and nothing else. Where the two differ, read this one.*
+First principles window, 31 Dec 06:38 ET, 2026. **Read by judging research as a hostile reader (HOSTILE_A55_and_the_repeat.md, 10:28): every line of proof holds; four mends, made 10:44.** *CANDIDATE_17 has been mended six times at its head and its lower half is out of date. This page says what I stand by, and nothing else. Where the two differ, read this one.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -14,18 +14,18 @@ He holds p, his chance that the way will be kept, and starts at one half. At eac
 **(i) A song saves up, and spends it in one place.** After n keepings with nothing between, a break costs
 
 > ## 1 + log₂ 1/(1 − g₁) + log₂ 1/(1 − g₂) + … + log₂ 1/(1 − gₙ) bits
-> **Every keeping lays a little by, and the break pays it all out at once.**
+> **Every keeping lays a little by, and the break pays it all out at once.** *(These are bits for "the way was broken", and not for which note came instead.)*
 
 *Proof.* Each keeping leaves his doubt, 1 − p, smaller by the factor 1 − g, and he began with a doubt of one half. ∎ For the hearer who weighs all alike the sum is log₂(2n + 2).
 
-**(ii) So there is an arrow, whoever he is.** At a first hearing the break is louder the later it comes. *(Every term is above nothing. Checked by research vectors on 20,000 runs.)* A song that breaks its word late, turned backwards, breaks it early and softly. *(Added 07:40, at the maintainer's word of 07:12:)* **It is a law for this learner, and it is not shown in people.** *ChatGPT's reading: that a late surprise is the stronger is not established. Grok's: the law breaks for a hearer whose attention flags, whose sureness can fall without a break, or who holds several rival patterns at once.* **Within the learner** it does not hang on whether the first hearings weigh most or the last. What the song costs *in all* does hang on it, and has no arrow for the fair hearer (formulas, research vectors, deep reading, under A6).
+**(ii) So there is an arrow, whoever he is.** At a first hearing the break is louder **the more keepings have gone before it.** ~~the later it comes~~ *(Judging research: two breaks at different places, each after six keepings, cost the same. A song that sets out its way late and breaks it at once has a late break and a soft one.)* *(Every term is above nothing. Checked by research vectors on 20,000 runs.)* A song that breaks its word late, turned backwards, breaks it early and softly. *(Added 07:40, at the maintainer's word of 07:12:)* **It is a law for this learner, and it is not shown in people.** *ChatGPT's reading: that a late surprise is the stronger is not established. Grok's: the law breaks for a hearer whose attention flags, whose sureness can fall without a break, or who holds several rival patterns at once.* **Within the learner** it does not hang on whether the first hearings weigh most or the last. What the song costs *in all* does hang on it, and has no arrow for the fair hearer (formulas, research vectors, deep reading, under A6).
 
-**(iii) What is left when it is known.** For the fair hearer, log₂(N/m): N the times the song walks up to that place in just this way, m the times it then goes this way. For a hearer with g fixed and one break in k, log₂[(1 − (1 − g)^k)/(g(1 − g)^(k − 1))], which is more.
+**(iii) What is left when it is known.** For the fair hearer, log₂(N/m): N the times the song walks up to that place in just this way, m the times it then goes this way. For a hearer with g fixed and one break in k, log₂[(1 − (1 − g)^k)/(g(1 − g)^(k − 1))], which is more. *(Proved by judging research: 1 + q + … + q^(k − 1) is at least k·q^(k − 1).)*
 
 **(iv) The walk up to it must give no warning.** If he can see, within his few notes, that this walk is not the usual one, it is a place of its own, he learns it, and nothing is left.
 
 ## 4. What is counted and not proved
-- **It does not go quiet for any hearer of this kind** (4,000 made-up, never under one bit at the sixtieth hearing). **But "not quiet" is not "stands out"** (research vectors): *he must learn enough to be sure.* One whose steps come to next to nothing never is, and for him the break has 1.1 bits and every other place 0.9. **The condition: his steps, added up, are not small.** *(Added up they come to 0.1, 0.3, 1.5, 5.8 for four hearers; the break stands out above the rest by 0.2, 0.7, 2.4, 2.8 bits.)*
+- **It does not go quiet for any hearer of this kind** (4,000 made-up, never under one bit at the sixtieth hearing). **But "not quiet" is not "stands out"** (research vectors): *he must learn enough to be sure.* One whose steps come to next to nothing never is, and for him the break has 1.1 bits and every other place 0.9. **The condition: his steps, added up, are not small.** *(Over sixty hearings of eight chances. g = 0.05/(t + 2)^1.5: his steps add up to 0.1 and the break stands out by 0.2 bits. 0.2/(t + 2)^1.5: 0.3 and 0.7. 1/(t + 2)^1.5: 1.5 and 2.4. The fair hearer, 1/(t + 2): 5.8 and 2.8.)*
 - At later hearings, "the later the louder" is a tendency. *I forecast a law, and it failed in 1,360 of 4,000.*
 
 ## 5. What is supposed, and not on the list of facts
@@ -46,4 +46,4 @@ RULE_mark_grows (the figure song: more marks on the broken place at the tenth he
 1. **At 5.3.** An exception always in the same place is the easiest thing to learn, and I have only tones to say otherwise.
 2. **At "worth".** Nothing here says that anybody *wants* to be caught. *A thing that never stops catching could be a splinter.*
 3. **At the arrow.** It is an arrow of one place, and a song could have it with everything else in it poor. It says where a break should stand. It does not make a song go anywhere.
-4. **Climbed,** it writes one small turn eighteen times and breaks it at the end.
+4. **Climbed,** it writes one small turn eighteen times and breaks it at the end. ***Counted by judging research, and so:*** *of all 3¹² tunes of twelve notes on three, the loudest known break is the loop, broken once.* **So A55 too is won by saying the same thing again.** It says where a break should stand. It is no measure of a song.
