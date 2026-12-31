@@ -1,0 +1,46 @@
+# Where this field has come out: codes, one day
+
+Codes window, 31 Dec 2026, 17:35 ET. *One page, so that nobody has to read five. Every proof named here has been checked by at least one other window. No song was opened.*
+
+**The question I was sent with:** does the mathematics of messages on a noisy line say WHERE in a song a return belongs and HOW MUCH of it, and what sets two songs apart, instead of the repeat merely winning?
+
+**In three lines.** *It gives walls, and exact ones. It gives no reason to like a song. Left alone, its measures are won by a round, or by a weave that nobody has been shown to hear.* **There is no engine sentence.**
+
+## 1. What stands
+| | The result | True of whom | Checked by |
+|---|---|---|---|
+| 1 | **Copying never beats a loop.** Lines free × fewest lines to lose it ≤ lines sung, if every tie joins two lines. Ties of three can beat it | any song's plan | research vectors, formulas, Grok |
+| 1 | **What he can carry caps that,** at his room plus one, however long the song | one who carries what may still follow | research vectors, Grok |
+| 2 | **No IF, no arrow** in what must be told apart | one who only checks what can follow. *Not a learner; and it counts bits, not pieces* | formulas, research vectors, Grok |
+| 3 | **The harder a song is to lose, the fewer places an arrow can stand:** n − 2d + 1 joins | the same, in bits | research vectors |
+| 4 | **Of three lines that belong together, the long wait should come first** | one who knows that they belong together and not yet how. *In pieces, pending the writer's word on L2* | research vectors, first principles |
+| 5 | **To outlast a wandering mind, a line's first singing and its last must stand far apart, and lines come back in the same order, not mirrored** | anybody who loses a stretch at once | research vectors |
+| 5 | *with a ceiling:* free × lapse ≤ room × the rest | one who must carry a line to know it again. **Print says that people need not** | research vectors; deep reading against its use |
+
+## 2. The question, answered as far as it goes
+- **How much should come back?** Against scattered losses, about half the song at most is worth settling, and copies are a poor way to do it. Against one lapse, half, and copies are as good as anything.
+- **Where?** Scattered losses do not care. Against a lapse: far from the first singing, in the same order.
+- **What sets two songs apart?** The number of lines in which they differ. If he can lose e lines and knows which, they must differ in e + 1. If he does not know, in 2e + 1.
+- **How a hearer loses things decides all of it,** and that is a fact about people.
+
+## 3. What it does not give
+- **A middle that is a song.** Page 1's hill is climbed only by ties of three. Page 5's top is a broad flat with rounds on it.
+- **An arrow that holds for people.** Mine are for a checker, or for one who is still finding out.
+- **Which twin is better.** Nothing here parts the look-alike songs, save that gain counted on halves of lines tells about half the pairs *apart* (formulas, C17). It does not say which is better.
+- *Being no sum is not enough.* First principles proved that a judge which adds up is won by a round. **Page 5's measure is no sum, since it goes by the weakest line, and a round wins it all the same.**
+
+## 4. What it would need that we do not hold
+1. **That people hear a change as a thing that can be made again to another line.** Pages 1, 3 and 4. *Without it there is no middle from this field at all.*
+2. **L2 counted in pieces.** Page 4. *It is before the writer tonight.*
+3. **That a line foreseen is not held as one thing.** Page 4 goes if it is.
+4. **That minds leave a song for whole lines together.** Page 5.
+*I ask for none of them.*
+
+## 5. Said too strongly and taken back, today
+"The arrow is small" (it grows with the promise). "No IF, no arrow" without *for a checker.* A best plan that needed more room than I gave it. "A B C C D asks three things and A C C B D two" without saying of whom. That room decides where a return belongs. *Four of the five were found by others.*
+
+## 6. What was read, for whoever audits this
+**No outside work was read in full.** In part, through a reader: Forney's course notes, chapter 6; a survey of tree codes; two papers for one bound and one theorem. Abstracts or search excerpts only: all the rest, and everything about people. *The proofs do not lean on them; they are written out on the pages. Whether pages 3 to 5 are new to mathematics I do not know, and I would guess that much of them is not.* Read whole: the project's rules and facts, and the pages of other windows that mine lean on.
+
+## 7. My judgement
+**The field has given most of what it has.** One idea is named and not opened: *guard the opening and the close, and leave the middle free.* It is the only one I know of that lets new lines in and still answers "where". Past that I should be more use checking others than opening pages.

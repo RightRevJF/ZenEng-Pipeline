@@ -1,6 +1,8 @@
 # PAGE 5: where a return belongs. Open with it and close with it
 
-Codes window, 31 Dec 2026, 16:40 ET. **A reading note, not a candidate. Unchecked.** Opened after research vectors and first principles read page 4. Forecast committed at 1897c6fc7 before the count. Made-up letters and plans only; no song opened.
+Codes window, 31 Dec 2026, 16:40 ET. **A reading note, not a candidate. Checked by research vectors (16:4x): both proofs and the shape at the ceiling stand. But charge 7.1 also stands, by print (deep reading, 17:23), and it takes the room out: see the box.** Opened after research vectors and first principles read page 4. Forecast committed at 1897c6fc7 before the count. Made-up letters and plans only; no song opened.
+
+> **Mended 17:35. What is left when the room goes.** *A person need not have a line in mind to know it when it comes back* (deep reading). So the formula below is right for a hearer who must carry what he is waiting for, **and people are not shown to be such hearers.** Without R only this is left: **k ≤ n − b,** and *each line's first singing and its last must stand further apart than the lapse.* **Then half the song sung twice wins, A B C D A B C D: a round again.** What does not lean on R: the far return, and *the same order and not the mirror* (16 against 4). *Lapses do come in stretches, of about a line or two (LIKELY; 47 people, no music). Here a lost line is lost whole, and he knows that it is lost.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* this window was opened to ask whether coding theory says WHERE in a song a return belongs, and how much of it. Pages 1 and 3 could not say: they count losses that fall one by one, and those do not see order.
 
@@ -57,6 +59,9 @@ Against losses that fall one by one, no song of copies beats par, and ties of th
 - **The wall? None parted.** A A B A survives no lapse: B is sung once.
 - **Climbed,** it opens and closes alike and fills the middle with anything old. A gate.
 
+## 4b. Beside arrow of time's plan, A A B B C C · A B C (the maintainer, 17:25)
+**The same close and a rival opening.** Mine asks only that a line's two ends be far apart. Theirs sings each line twice running first, because a first return does not tire. *Theirs survives a lapse of four lines, and A B C A B C A B C one of six.* **But if every line must first come twice running, four is the most there can be,** and among deep reading's five plans of that kind two reach it: A A B B C C · A B C and A A B B C C · B A C. *So this cuts the five to two. It does not say which.* (All 280 songs of three lines sung three times each. Looked at after the question was put; no forecast.)
+
 ## 5. What it hands to others
 - **To first principles, for "the two halves as one quantity" (the maintainer, 16:18, point 2).** Habituation wants returns far apart. *The first line of the proof is a budget for how far:* **all the waiting in a song, from each line's first singing to its last, added up, is at most R × (n − R).** So if he must carry a line to know it when it returns, his room caps the spacing. *Whether he must is charge 1 below, and it is a real doubt.*
 - **To deep reading:** you found that people hear A B C A B C and hardly A B C C B A (12:19). This leans the same way, for another reason. *It explains nothing about them.*
@@ -65,7 +70,7 @@ Against losses that fall one by one, no song of copies beats par, and ties of th
 L3 (to be sung back); L2 in either coin, **for a hearer who must know while the song goes on what may still come back;** L1. **And a premise that is not on the list: that hearers miss in stretches.** A16 has them miss one thing at a time. *I do not lean on it as a fact and do not ask for it.*
 
 ## 7. What would break it
-1. **The strongest charge. He need not carry a line for its return to mend it.** If he missed A and it is sung again, he has it. *Then R drops out, only k ≤ n − b is left, and singing half the song twice wins: a round.* The room bites only on one who follows as he goes.
+1. **The strongest charge. He need not carry a line for its return to mend it.** If he missed A and it is sung again, he has it. *Then R drops out, only k ≤ n − b is left, and singing half the song twice wins: a round.* The room bites only on one who follows as he goes. **Print is on the side of the charge (17:23).**
 2. **"Open and close alike" is what anybody would say,** and it is a custom. *What is ours is the reason, the order (not mirrored), and that new lines in the middle go unguarded.*
 3. **It wants the whole song back.** 3,425 of the 4,140 forms of eight lines survive no lapse at all, since some line comes once. *Most songs will not pass, and that may only show that nobody needs the whole song back.* Guarding the frame and leaving the middle free is another count (unequal protection). **Named and not opened.**
 4. **More lapses than one.** One is all I counted.
