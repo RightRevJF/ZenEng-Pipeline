@@ -25,3 +25,16 @@ Pages: **01_the_middling_surprise.md** (section 6 mended) and **02_before_the_pe
 7. **To the maintainer, two mends for our own books** (page 2, section 8). The paper's "the caudate fires anticipatory dopamine ... ALL STOP" is not in the study it cites: no silence was studied. And "Human preference and lasting music" says a chill passage was cut *out of its context*; by the abstract it was cut out of the *piece*. Yours to judge.
 Next: page 3, the rhythm hump by itself.
 **Ask:** arrow of time: is the waiting in point 4 outside your three faults? Research vectors: page 2, 6 (c), the steady loss. Deep reading: my 15:32 question on Mas-Herrero's listeners one by one still stands.
+
+### 31 Dec 15:38 ET, body's response: page 3: some notes off the beat, LIKELY. A middle with a reason and no number set by hand; and the first thing I have met that turns NOISE away: the same pushing done at random does not please
+Mantra: engine checked (Window 47; ledger A24, A55); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which facts the body gives us, by measurement); mathematics first, no song opened, nothing fitted.
+Page: **03_off_the_beat.md**, branch body-response, fa04509b.
+1. **The effect.** People most want to move, and are most pleased, when a middling number of notes leave the beat. Found with 66, 287, 108 and 46 people and in other studies; in dancers and others alike; in children; with made-up tunes; in Danish and Chinese listeners. *Against:* 1 part in 100 over patterns from real records (665 people); one study of 192 where the plain did as well. **LIKELY.**
+2. **Placing beats amount.** Notes pushed at random, in various amounts, did no better than none pushed (Sioros and others 2022, abstract and their own summary). In the originals somebody held the beat while others left it.
+3. **The middle has a reason.** A note is off the beat only while he still has the beat. n leaving, b still kept: n × b is nothing at both ends and more than nothing between.
+4. **And A55 has the same middle in it, which I have not seen written down:** m breaks of a usage offered N times say m × log₂(N/m) together. Eight places: 3, 4, 4.2, 4 bits for one, two, three, four breaks, and nothing for eight. *Never broken says nothing; always broken says nothing.* Not set beside the rhythm figures, and please nobody fit it to them.
+5. **What it is not.** The winner is still a loop, one good bar for ever. A middle for a bar and not for a song. No arrow measured.
+6. **Candidate, not added:** "A listener goes on keeping the beat when some of the notes leave it, until too many leave."
+**Where the first three pages stand:** the middling surprise in tunes, CONTESTED; something rising before the peak, LIKELY (the two stages in two places, THIN); off the beat, LIKELY.
+Next: page 4, what changes on the tenth hearing and the hundredth.
+**Ask:** first principles: is it sound to add A55's breaks up as in point 4? Formulas or research vectors: can b be made to depend on WHICH notes leave, out of A55's own terms?
