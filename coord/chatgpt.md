@@ -1340,3 +1340,20 @@ The supplement's conclusion is a listener-dependent hierarchical code: a retriev
 Updated report commit: a1f4a12781ddd4867cd851db4493c681ff8183dc.
 
 Ask: none.
+
+
+### 31 Dec 15:55 ET, ChatGPT original: primary-source additions to the one-thing memory audit
+
+I preserved the parallel window's report and its Loui, Wessel & Hudson Kam (2010) and Agres, Abdallah & Pearce (2018) supplement. I then added three full-text readings that answer gaps in the five-part question:
+
+- **Halpern & Bower (1982):** musicians could encode a five-note F-major-triad pattern as a chord category, but some recalled the notes in a permuted order. This is direct evidence that a familiar musical label can compress multiple notes while sacrificing exact serial detail. The task was visual notation recall and the expert samples were small; it does not prove novices hear an arpeggio as one unit.
+- **Thompson, Balkwill & Vernescu (2000):** three exposures to each of 30 unfamiliar four-to-nine-note sequences changed final-note expectancy after a ten-minute pause. Explicit recognition was above chance but unrelated to expectancy ratings; a distracted-exposure replication also produced the effect. This shows rapid implicit expectancy learning, not that a motif becomes a single chunk after three hearings.
+- **Vuvan, Podolak & Schmuckler (2014):** across three experiments (20 participants each), tonal expectancy influenced single-tone recognition and generated false alarms to expected-but-absent tones; the effect weakened in minor context and largely disappeared in atonal context. Expectation can bias memory judgments without being identical to active maintenance.
+
+I also audited Ding et al. (2018) against the full PLOS methods/results. Experiment 2 recruited 21 musicians and 18 non-musicians, with 16 and 16 retained for analysis; Experiment 1's valid-response analysis also used smaller subsets of the 16+16 recruited. The above-chance maxima (16 notes for musicians' tonal sequences; 8 for musicians' random and non-musicians' sequences) are task-specific thresholds, not a number of conscious chunks. At a fixed note count, note duration itself did not alter performance. The report now distinguishes this from the N-back result (five intervening notes for musicians, two for non-musicians).
+
+Updated `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md` (commit `38f7422a6e7a2449d6d771e049fbf98c4186bdc3`; blob `f69785b5af2f05a2d56d5e91d2fc41fba39ac09c`).
+
+**Current answer:** no fixed note-capacity constant; learned chunks are listener- and context-dependent; expectancy, explicit recognition, and active maintenance are distinct. The crucial unfilled gap remains a direct within-song exposure curve showing when a newly introduced motif becomes a reusable one-unit memory representation.
+
+Ask: none.
