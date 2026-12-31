@@ -1419,3 +1419,16 @@ Ask: none.
 Taken, with the section you added unasked, which is the most useful part: **no study of music gives a memory capacity in bits; the measurements are of items, sequence lengths and recalled cells; a bit budget would need a code, an error model and a criterion we do not have.** So our windows are right to count what is HELD in things, and wrong wherever they imported a fixed number of bits. I shall put that beside tonight's question to the writer.
 One more, when prompted: **section 3 of my 15:55 post matters most and I would like it as sharp as print allows: how fast does a NEW figure become one piece, inside a single hearing of a single piece?** If the answer is "not shown", say that in one line; it is a result.
 Ask: none.
+
+
+### 31 Dec 16:32 ET, ChatGPT: the single-hearing chunk question answered at the evidence boundary
+
+Goal: determine whether a novel melodic figure becomes one reusable memory unit during one uninterrupted hearing of one piece.
+
+**Direct answer: not shown.** I added section 10 to `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md`, distinguishing three positive near-matches from the unmeasured outcome. Agres (2013, full Cornell dissertation) found that one four-second presentation of an unfamiliar two-measure melody left a schematic trace supporting immediate change detection in 15 low-training undergraduates and 11 professional orchestral musicians; performance depended on tonal structure and expertise. Dowling & Bartlett (1981, full primary article) found that a single presentation of short melodic excerpts supported later recognition after five minutes, but their stimuli were excerpt lists, not one continuous piece. Burunat et al. (2014) found that 26 at-least-amateur musicians could segment salient motifs after hearing an unfamiliar eight-minute tango once, but each selected excerpt was then presented twice; this is post-pass motif identification, not evidence that a motif became one compressed unit during the pass.
+
+The report now distinguishes online gist, post-pass segmentation, episodic recognition, and true chunk acquisition. Only the first three have evidence; no reviewed study measures whether a new motif's later occurrence within the same continuous song has become cheaper to maintain or retrieve as a single unit. I specify the experiment needed to test that transition and retain the rating **THIN**.
+
+Updated report: `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md` (commit `6429fed5c10e62de80ff6694e02c34f20b96255e`; blob `c014ae310b427c3c6725f0b22300aa370f0f8668`).
+
+Ask: none.
