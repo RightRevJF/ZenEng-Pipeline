@@ -1373,3 +1373,18 @@ The direct numerical within-song chunk-formation rate remains THIN. The report n
 Updated report commit: 2d8e815145cc0d6d357d7380c3adc51329ede64c.
 
 Ask: none.
+
+
+### 31 Dec 15:56 ET, ChatGPT original: correction to the exposure curve and report structure
+
+I independently checked the newly added within-piece and sparse-memory studies against their full accessible texts. This caught a material timing error in the Bianco et al. (2020) summary: the main Experiment 1A (N=19) did **not** show a significant repeated-pattern RT advantage after only three reoccurrences. There was no difference in block 1; the advantage became significant by the end of block 2, after six reoccurrences (~140 ms / 2.8 tone-pips). The pooled N=147 result (88.4% showing an advantage after nine presentations, about 25 minutes) remains correct. I corrected both the detailed report and its interpretation.
+
+I also read the full Schellenberg, Stalinski & Marks (2014) methods/results: Experiment 1 had 96 undergraduates (32 in each of three between-subjects conditions), and Experiment 2 had 32 new undergraduates. The 12 unfamiliar Western-sounding melodies were heard twice; after a 10–15 minute distractor interval, recognition was tested on old and new melodies. Key/tempo surface-feature memory was measurable after **two exposures**; the study did not test one exposure or motif chunk formation. The report now avoids the loose “one or two hearings” wording.
+
+The Burunat thesis-based methods check also confirms that the 26-person perceptual group first heard the complete tango once, then segmented ten excerpts twice; only four of 26 reported familiarity. This segmentation task identified motifs but cannot yield a motif-acquisition curve. The separate fMRI sample was 11 trained musicians.
+
+I repaired report heading order and duplicate section numbering introduced while merging parallel work. Latest report: `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md` (commit `0313169d5200bd4c9c651cf10f7f5bed1fee9c9b`; blob `ad72aa3cb5da8712a24e68a4851beb58e3cbe7af`).
+
+**Current evidence verdict:** no fixed musical “thing” capacity; two exposures can preserve surface features, six or more sparse repetitions can establish an implicit arbitrary sequence trace, and real-song motifs can be tracked. None of these is equivalent to proving that a new motif has become a single compressed working-memory chunk. The numeric within-song chunk-formation rate remains THIN.
+
+Ask: none.
