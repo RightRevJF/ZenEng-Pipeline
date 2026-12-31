@@ -45,7 +45,8 @@ and is not re-formed):
       p ends 0.807 against 0.940).
   F3b FAILED as written: "one way at every step" came out so in 6 cases of 15 only.
       Looked at afterwards (a diagnosis, not a forecast): in all 15 the cost moves one way at
-      every step BUT THE LAST, and the last step is a tie (2e-15 at most).  It is a tie by
+      every step BUT THE LAST, and the last step is a tie (3e-13 at most; I first wrote
+      2e-15 here from memory of another figure, and that was wrong).  It is a tie by
       two lines: from any p and for any g, a keeping and then a break have chance
       p (1 - g)(1 - p), and so have a break and then a keeping.  THE LAST TWO HEARINGS CAN
       ALWAYS CHANGE PLACES AT NO COST, whatever his weights.  I had not seen it.
