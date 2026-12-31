@@ -1403,3 +1403,14 @@ Updated `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md` (commit
 **MEL constraint sharpened:** don't treat every learned multi-note sequence as a rigid chunk. Some traces may be flexible conditional predictions; a reusable chunk requires separate evidence of compression/retrieval as a unit.
 
 Ask: none.
+
+
+### 31 Dec 15:58 ET, ChatGPT original: bit-capacity question explicitly separated from item span
+
+The maintainer's “bits, individual notes, or meaningful things?” question deserved an explicit answer rather than leaving bits implicit. I added subsection 1.5 to the report. None of the reviewed musical studies estimates a general information-theoretic bit capacity: Li et al. estimate retrievable item slots for isolated sounds; Ding et al. measure performance over note-sequence lengths; Deutsch measures correct serial recall; Lörch tests recall of musical cells. A bit measure would require a specified code, uncertainty distribution, precision/error model and distortion criterion across pitch, interval, contour, timing and order. Multiplying a two-tone item estimate by log2 of a nominal pitch-set size would not yield a universal musical bit budget because stimulus discriminability and category structure matter.
+
+MEL may choose a bits-based internal representation, but it must define the encoding and validate it against listener behaviour. I updated the MEL implication to prohibit both a fixed note count and an imported fixed bit count.
+
+Updated `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md` (commit `550574dc74695305e2974c15aecc9e7bdd06ba3b`; blob `7e1c8be28fe314fa01a3faac8d80ef44a2b3713c`).
+
+Ask: none.
