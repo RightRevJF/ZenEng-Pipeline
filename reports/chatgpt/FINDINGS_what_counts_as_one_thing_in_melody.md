@@ -1,0 +1,166 @@
+# What counts as “one thing” in a listener's memory for melody?
+
+**31 December 2026, 16:18 ET**
+
+## Executive answer
+
+There is no defensible universal number of notes that a listener holds as one melodic “thing.” Three different capacities are often conflated:
+
+1. **Acoustic-item capacity:** retaining isolated pitch values with no useful musical organization. This is small: one study estimated roughly two detailed tone items after a six-second delay, rising to just over three when categorical information (such as timbre) was available.
+2. **Serial melody memory:** retaining the order of a sequence. Performance declines as the number of notes increases, but tonal organization, grouping, training, task, and response format alter the curve. It is not a fixed “four-note” or “seven-note” limit.
+3. **Chunked/structural memory:** representing several notes through a known or newly inferred pattern, such as a triad, cadence, scale fragment, or hierarchical rule. This can make longer sequences easier to recall, but it is not evidence that every such pattern is literally stored as one indivisible item.
+
+The crucial distinction is between **segmentation** (grouping events together) and **compression** (using learned knowledge to represent several events with a compact code). Lörch (2022) explicitly separates these. A phrase can be segmented without being compressed into a familiar schema; a familiar motif can be retrieved as a compact long-term-memory pattern.
+
+## 1. How many “things” for tones and melodies?
+
+### 1.1 Isolated, nonverbal sound capacity: about two detailed tones, or just over three with categorical cues
+
+Li, Cowan & Saults (2013), “Estimating Working Memory Capacity for Lists of Nonverbal Sounds,” *Attention, Perception, & Psychophysics*, 75, 145–160, DOI 10.3758/s13414-012-0383-z.
+
+**Full article text and author manuscript consulted.** Across three experiments, participants remembered lists of 2–6 simple tones and completed a recognition/change-detection task after a 6-second retention interval. In Experiments 1 and 2, with simple tones and little categorical structure, capacity estimates reached about **2 tones** (the highest mean estimate reported was 2.01 ± 0.42 at set size 6). In Experiment 3, adding timbre/categorical information reduced the influence of pitch-change magnitude and raised the mean of participants' individual maximum capacity estimates to **3.28 sounds (SD .94)**. This is a useful nonverbal-auditory baseline, not a melody-span estimate. It concerns isolated acoustic items, not structured musical sequences; the category cue changed what counted as a discriminable item.
+
+**Status: SOLID for this narrow task; not a universal musical chunk count.**
+
+### 1.2 Tone-sequence working memory: note count matters; no single span number
+
+Ding, Gray, Forrence, Wang & Huang (2018), “A behavioral study on tonal working memory in musicians and non-musicians,” *PLOS ONE*, 13(8), e0201765, DOI 10.1371/journal.pone.0201765.
+
+**Full open-access article read.** Experiment 1 recruited 16 musicians (at least five years of training; mean 11.83 years) and 16 non-musicians from Johns Hopkins. Participants compared pairs of tone sequences and detected a one-semitone change. Sequences ranged from 2 to 12 notes in quarter-note form and 4 to 24 notes in eighth-note form, with equal total duration across matched note-count conditions. Experiment 2 used an N-back probe task with 9–12-note sequences, testing N=2 through N=6; 16 musicians and 16 non-musicians were analysed.
+
+The authors found that number of notes significantly affected performance; duration by itself did not explain the effect. In the forward comparison task, musicians outperformed non-musicians for Western-tonal sequences but not random sequences. In the N-back task, musicians did better in some conditions, but the result depended on task and note grouping. The study does **not** identify a hard maximum number of notes that can be held; it measures performance decline over sequence length and different memory operations.
+
+**Status: SOLID for note-count and expertise effects in these tasks; THIN for a universal capacity figure.**
+
+### 1.3 Direct comparison of tone span with digits and words
+
+Benassi-Werke, Queiroz, Araújo, Bueno & Oliveira (2012), “Musicians' working memory for tones, words, and pseudowords,” *Quarterly Journal of Experimental Psychology*, 65(6), 1161–1171, DOI 10.1080/17470218.2011.644799.
+
+**Abstract and publisher record consulted; full methods/results not verified.** The authors adapted forward and backward digit-span tests to sung tone, melodic-contour, pseudoword and digit sequences, comparing amateur singers, professional singers and an absolute-pitch group. The abstract reports that musical schooling had a slight positive influence on exact tone recall but not verbal material; contour reproduction was generally better than exact-pitch-sequence reproduction; backward span was lower than forward span for every material, and disproportionately lower for tones than verbal material. The accessible record does not provide sample sizes or numerical span means. I therefore do not report a numeric tone-versus-digit span ratio.
+
+Williamson, Baddeley & Hitch (2010), “Musicians' and nonmusicians' short-term memory for verbal and musical sequences: comparing phonological similarity and pitch proximity,” *Memory & Cognition*, 38, 163–175, DOI 10.3758/MC.38.2.163.
+
+**Abstract and publisher record consulted.** Three experiments used a visual-grid serial-recall response to compare letter and tone sequences in musicians and nonmusicians. Tone memory showed limited capacity, and pitch proximity affected nonmusicians; musicians showed a different strategy pattern. The abstract supports a limited correspondence between auditory-verbal and musical short-term memory, not identical storage units or a common numerical span.
+
+**Status: LIKELY that exact-tone serial recall is generally more difficult and more expertise-sensitive than digit/word span; exact numeric comparison is THIN from accessible sources.**
+
+### 1.4 The answer to “how many?”
+
+- For isolated, acoustically unstructured tones, a useful empirical range is roughly **2 detailed items**, potentially around **3** when categorical cues are available (Li et al., 2013).
+- For melodies, “number of notes” is a poor stand-alone capacity measure. Structured sequences can be represented more efficiently, and serial recall performance varies with note count, tonal context, rhythm, training, and task (Deutsch, 1980; Ding et al., 2018; Lörch, 2022).
+- The familiar “three or four things” rule from working-memory research cannot simply be assigned to musical phrases. It applies to particular task definitions and item types; it is not a fixed note limit.
+
+## 2. Chunking in melody: when does a figure become one unit?
+
+### 2.1 Deutsch (1980): rule-based hierarchy improves immediate recall
+
+Deutsch, D. (1980), “The processing of structured and unstructured tonal sequences,” *Perception & Psychophysics*, 28, 381–389, DOI 10.3758/BF03204881.
+
+**Full primary article read.** In Experiment 1, 12 university students with at least eight years of musical training heard 12-tone sequences in G and notated them. Structured sequences could be described hierarchically: a higher-level four-element sequence acted on a lower-level three-element sequence. Unstructured controls used the same set of tones rearranged haphazardly. Each sequence appeared three times in different random orders, under no pause segmentation, groups of three, or groups of four. Recall was much more accurate when the sequence was structurally parsimonious and temporal segmentation agreed with the hierarchy. In the compatible three-note segmentation condition, recall approached ceiling; incompatible grouping damaged performance. Experiment 2 (10 additional trained students) manipulated whether structural group size and temporal grouping aligned, again supporting interaction between temporal segmentation and tonal hierarchy.
+
+This is important evidence that several notes can be encoded through a compact rule-based representation. But it is a small trained-listener study, uses explicit notation recall, and does not show that listeners spontaneously chunk arbitrary new melodies after one hearing.
+
+**Status: SOLID for immediate structured-recall advantage in trained Western listeners; CONTESTED as a universal account of all melody memory.**
+
+### 2.2 Deutsch & Feroe (1981): a model, not a direct capacity experiment
+
+Deutsch, D., & Feroe, J. (1981), “The internal representation of pitch sequences in tonal music,” *Psychological Review*, 88(6), 503–522, DOI 10.1037/0033-295X.88.6.503.
+
+**Full public author manuscript text consulted.** The model proposes hierarchical networks: at each level, structural units are organized by proximity and good continuation; higher-level elements are elaborated into lower-level sequences using different pitch alphabets and rules. This offers a principled explanation for how a long sequence could be retained without storing each note as an unrelated item. It is a theoretical model supported by related experiments, not an experiment that measures how many notes fit in working memory or how quickly a new figure becomes a chunk.
+
+**Status: LIKELY as a useful model family; not independent proof of a literal memory architecture.**
+
+### 2.3 Lörch (2022): explicit evidence for melodic cells as memory units
+
+Lörch, L. (2022; first published online 2021), “Chunking in tonal contexts: Information compression during serial recall of visually presented musical notes,” *Psychology of Music*, 50(3), DOI 10.1177/03057356211013396.
+
+**Full open-access article read.** Two preregistered online experiments recruited musically experienced participants: 87 in the triad experiment and 73 in the cadence experiment (after preregistered exclusions, 79 and 67 remained). Participants saw musical note symbols sequentially, one second per note with a half-second gap, then immediately recalled exact note names in serial order. They completed 32 trials. List lengths were 6 or 9 notes in the triad experiment, and 4 or 8 notes in the cadence experiment. Chunk-supportive sequences stayed in one clear diatonic key and formed recognizable major triads or authentic cadences; chunk-obstructive sequences used less coherent pitch collections and cells without clear conventional labels.
+
+Recall was more accurate for supportive sequences. In the 9-note triad condition, correct-note recall was .77 for supportive versus .64 for obstructive sequences; correct-cell recall was .69 versus .50. Transitional-error patterns showed local dependencies within cells and relative independence at cell starts, consistent with participants encoding melodic cells as units. Musical sophistication correlated positively with recall, and the interaction with tonal structure varied by list length and experiment.
+
+**Critical limitation:** these were visually presented note symbols, not heard melodies; participants were already musically experienced (Gold-MSI scores around the 80th–85th percentile of norms). It demonstrates immediate use of familiar tonal labels and cells, not spontaneous auditory chunk formation in novices.
+
+**Status: SOLID for structure-supported cell grouping in experienced, musically literate adults; THIN for generalization to ordinary listeners hearing sound.**
+
+### 2.4 What about scales, arpeggios and familiar motifs?
+
+The studies above support recognizable triads, cadences and rule-based pitch alphabets. They do not establish that every scale run, arpeggio or repeated motif is automatically one item for every listener. The key condition is whether the sequence matches a representation the listener already knows or can infer. “A C-major triad” can be a single label for a trained listener; the same three pitches may remain three separate or weakly related items for a novice. Repeated motif identity is another possible chunk, but should not be assumed without evidence that the listener has learned or recognized it.
+
+## 3. How quickly does a new figure become one piece?
+
+**The direct answer is currently THIN.** The core chunking studies above test immediate recall of sequences whose structure is already familiar or is readily inferable. They do not measure a learning curve across one, two, three, or more hearings of a novel motif and then test whether it is retrieved as one unit later in the same song.
+
+Relevant but indirect evidence:
+
+- Purnell-Webb & Speelman (2008), “Effects of music on memory for text,” *Perceptual and Motor Skills*, 106(3), 927–957, DOI 10.2466/pms.106.3.927-957. Two experiments, each with 100 undergraduates, tested learning a four-verse ballad under familiar/unfamiliar melody, rhythm-only, and spoken conditions; the second experiment included pre-exposure to an unfamiliar melody. Familiarity with rhythm or melody facilitated text recall. This is about text attached to musical structure, not whether a motif itself becomes a single chunk after a known number of exposures.
+- McAuley, Stevens & Humphreys (2004), “Play it again: did this melody occur more frequently or was it heard more recently?,” *Acta Psychologica*, 116, 93–108, DOI 10.1016/j.actpsy.2004.02.001. Participants made frequency and recency judgments for novel and familiar melodies over two days. For novel melodies, frequency and recency were confused; for familiar melodies, recency was more accurate and frequency helped rather than harmed. This shows familiarity changes the memory trace, but does not isolate the acquisition of a motif as a chunk.
+- Szpunar, Schellenberg & Pliner (2004), “Liking and memory for musical stimuli as a function of exposure,” *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(2), 370–381, DOI 10.1037/0278-7393.30.2.370. Three experiments found recognition generally improved with repeated exposure for focused listeners, while incidental exposure produced weaker or absent recognition gains. This concerns whole excerpts and recognition, not motif-level chunk formation.
+
+Thus: do not write “a new figure becomes one thing after N repetitions.” The reviewed evidence does not supply N. It is plausible that a simple, well-grouped motif can be encoded quickly, but that is a hypothesis, not an established rate.
+
+**Status: THIN for a numeric within-song acquisition rate.**
+
+## 4. What is held versus what is expected?
+
+Memory load and expectation are related but not interchangeable.
+
+- **Held / maintained:** Ding et al. (2018) explicitly measured maintaining pitch information across a sequence and online comparison/manipulation using forward discrimination and N-back tasks. Li et al. (2013) measured how many acoustic items could be retained across a delay. These tasks concern retention and comparison.
+- **Expected:** Prince & Loo (2017), reviewed in the companion whole-song structure report, asked listeners to rate the expectedness of a second melodic phrase after hearing a first. Tonal context and rhythmic pattern in the first phrase shaped expectedness of the next phrase. That is an expectancy judgment, not a direct count of how many notes were held in working memory.
+- **Learned associations:** Verosky & Morgan (2021), also discussed in the companion report, model melodic expectations using scale-degree associations across time with activation/decay. This is a learned predictive association, not proof that every associated note is simultaneously held in working memory.
+- **Familiarity / recognition:** repeated exposure can improve recognition or familiarity even if the listener cannot reproduce the exact notes. Recognition, recall, expectation and preference must remain separate outcomes.
+
+A useful architecture therefore needs at least two conceptually distinct operations: a limited active maintenance process, and a learned predictive state that weights likely continuations. A compact learned motif may reduce maintenance demand, but a highly expected note need not be consciously held as an item.
+
+**Status: SOLID that these are operationally distinct tasks; LIKELY that an integrated listener model needs both state types.**
+
+## 5. Is this about people generally or trained Western listeners?
+
+| Evidence | Population | What it permits us to say |
+|---|---|---|
+| Li et al. (2013) | Adult participants; simple nonverbal sounds | There is a small acoustic WM limit beyond music-specific knowledge. Not a melody or cross-cultural result. |
+| Ding et al. (2018) | 16 musicians + 16 non-musicians in Exp 1; 16 + 16 in Exp 2, Johns Hopkins community | Both groups show note-count effects; training advantage depends on tonal structure and task. |
+| Deutsch (1980) | 12 trained university students in Exp 1; 10 trained in Exp 2 | Hierarchical tonal recall advantage in trained listeners, using Western tonal materials and notation. |
+| Lörch (2022) | 79 and 67 analysed musically experienced adults | Tonal cells can function as recall units when participants know the relevant musical labels; not a novice sample. |
+| Trehub, Schellenberg & Nakata (2008) | Canadian children aged 5–10; Japanese children aged 5–6 | Memory for pitch level of familiar songs differs by age and cultural/linguistic background. Japanese 5–6-year-olds distinguished semitone-shifted familiar songs; Canadian 5–8-year-olds did not, while Canadian 9–10-year-olds did. This is pitch-level memory, not chunk capacity. |
+| Williamson et al. (2010) | Musicians and non-musicians | Tone sequence memory is limited; strategies differ by expertise. |
+| Benassi-Werke et al. (2012) | Amateur and professional singers plus absolute-pitch group | Musical schooling slightly benefits exact-tone span; contour recall is generally better than exact-pitch recall. Numeric sample/results not verified from abstract. |
+
+The strongest chunking evidence is concentrated in trained or highly musically experienced adults using Western tonal materials. General auditory working-memory limits are broader, but they do not tell us how listeners from different musical cultures chunk a melody. Trehub et al. show that even familiar-pitch memory varies with age and culture; they do not test hierarchical chunking. No cross-cultural study retrieved here directly tests whether non-Western listeners treat familiar motifs, scales or arpeggios as one working-memory unit.
+
+**Status: SOLID that expertise and culture matter for some pitch-memory tasks; THIN for universality of specific melodic chunks.**
+
+## 6. Implications for MEL: one thing is not always one note or one phrase
+
+1. Do not set a fixed memory capacity in notes. Keep note count, acoustic discriminability, learned tonal category, grouping and expertise separate.
+2. Represent a candidate chunk as a **compressed description plus retrieval path**, not as a magical single item. If a listener recognizes a triad label, the notes can be reconstructed from the label and its tonal anchor; if not, the individual notes remain costly.
+3. Distinguish perceptual segmentation from long-term-knowledge compression. A pause or contour boundary can group notes without making them a known motif.
+4. Do not infer chunk learning from repetition alone. The reviewed literature shows familiarity and recognition improve with exposure, but the exact number of exposures needed for a novel melodic cell to become a reusable one-unit representation remains unmeasured here.
+5. Keep expectation separate from maintenance. A note can be strongly predicted without being held in active memory; an earlier motif can be retained or recognized without being the most likely continuation.
+6. Treat “one thing” as listener- and context-dependent: the same figure may be one chunk for an expert, several items for a novice, and a different unit after the surrounding tonal context changes.
+
+## 7. Evidence ledger
+
+| Claim | Status | Reason |
+|---|---|---|
+| Isolated nonverbal auditory WM is limited to roughly two detailed tones; categorical cues can raise capacity to around three | **SOLID** | Direct change-detection studies, but narrow stimulus/task domain |
+| Musical sequence memory is limited and worsens as note count increases | **SOLID** | Direct tonal WM experiments; not a universal span constant |
+| Familiar tonal structure and temporal grouping improve melodic serial recall | **SOLID** | Replicated lines of evidence; strongest in trained Western listeners |
+| A familiar triad/cadence can behave as a recall unit | **SOLID** | Lörch's cell-boundary error analysis, but visually presented notes and experienced adults |
+| Every familiar motif or scale run is automatically one item for all listeners | **CONTESTED** | Depends on learned labels, context and expertise |
+| A new melodic figure becomes one chunk after a specific number of hearings | **THIN** | No direct exposure-curve study identified in this review |
+| Memory capacity and melodic expectation are the same mechanism | **CONTESTED** | Different tasks operationalize maintenance, prediction and recognition |
+| Specific Western tonal chunks are universal across cultures | **THIN** | Cross-cultural pitch-memory evidence exists, but direct chunking comparisons are lacking |
+
+## 8. References and reading status
+
+- Deutsch, D. (1980). The processing of structured and unstructured tonal sequences. *Perception & Psychophysics*, 28, 381–389. https://doi.org/10.3758/BF03204881. **Full primary article read.**
+- Deutsch, D., & Feroe, J. (1981). The internal representation of pitch sequences in tonal music. *Psychological Review*, 88(6), 503–522. https://doi.org/10.1037/0033-295X.88.6.503. **Full public author manuscript text consulted.**
+- Ding, Y., Gray, K., Forrence, A., Wang, X., & Huang, J. (2018). A behavioral study on tonal working memory in musicians and non-musicians. *PLOS ONE*, 13(8), e0201765. https://doi.org/10.1371/journal.pone.0201765. **Full open-access article read.**
+- Li, D., Cowan, N., & Saults, J. S. (2013). Estimating working memory capacity for lists of nonverbal sounds. *Attention, Perception, & Psychophysics*, 75, 145–160. https://doi.org/10.3758/s13414-012-0383-z. **Full article text and author manuscript consulted.**
+- Lörch, L. (2022; online 2021). Chunking in tonal contexts: Information compression during serial recall of visually presented musical notes. *Psychology of Music*, 50(3). https://doi.org/10.1177/03057356211013396. **Full open-access article read.**
+- Benassi-Werke, M. E., Queiroz, M., Araújo, R. S., Bueno, O. F. A., & Oliveira, M. G. M. (2012). Musicians' working memory for tones, words, and pseudowords. *Quarterly Journal of Experimental Psychology*, 65(6), 1161–1171. https://doi.org/10.1080/17470218.2011.644799. **Abstract and publisher record consulted; full methods/results not verified.**
+- Williamson, V. J., Baddeley, A. D., & Hitch, G. J. (2010). Musicians' and nonmusicians' short-term memory for verbal and musical sequences: Comparing phonological similarity and pitch proximity. *Memory & Cognition*, 38, 163–175. https://doi.org/10.3758/MC.38.2.163. **Abstract and publisher record consulted.**
+- Trehub, S. E., Schellenberg, E. G., & Nakata, T. (2008). Cross-cultural perspectives on pitch memory. *Journal of Experimental Child Psychology*, 100(1), 40–52. https://doi.org/10.1016/j.jecp.2008.01.007. **Abstract and PubMed record consulted.**
+- Purnell-Webb, P., & Speelman, C. P. (2008). Effects of music on memory for text. *Perceptual and Motor Skills*, 106(3), 927–957. https://doi.org/10.2466/pms.106.3.927-957. **Abstract and publisher record consulted.**
+- McAuley, J. D., Stevens, C., & Humphreys, M. S. (2004). Play it again: Did this melody occur more frequently or was it heard more recently? The role of stimulus familiarity in episodic recognition of music. *Acta Psychologica*, 116(1), 93–108. https://doi.org/10.1016/j.actpsy.2004.02.001. **Abstract and publisher record consulted.**
+- Szpunar, K. K., Schellenberg, E. G., & Pliner, P. (2004). Liking and memory for musical stimuli as a function of exposure. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(2), 370–381. https://doi.org/10.1037/0278-7393.30.2.370. **Abstract and PubMed record consulted.**
