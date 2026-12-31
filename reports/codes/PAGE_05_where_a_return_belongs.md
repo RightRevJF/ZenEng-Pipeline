@@ -72,7 +72,7 @@ L3 (to be sung back); L2 in either coin, **for a hearer who must know while the 
 ## 7. What would break it
 1. **The strongest charge. He need not carry a line for its return to mend it.** If he missed A and it is sung again, he has it. *Then R drops out, only k ≤ n − b is left, and singing half the song twice wins: a round.* The room bites only on one who follows as he goes. **Print is on the side of the charge (17:23).**
 2. **"Open and close alike" is what anybody would say,** and it is a custom. *What is ours is the reason, the order (not mirrored), and that new lines in the middle go unguarded.*
-3. **It wants the whole song back.** 3,425 of the 4,140 forms of eight lines survive no lapse at all, since some line comes once. *Most songs will not pass, and that may only show that nobody needs the whole song back.* Guarding the frame and leaving the middle free is another count (unequal protection). **Named and not opened.**
+3. **It wants the whole song back.** 3,425 of the 4,140 forms of eight lines survive no lapse at all, since some line comes once. *Most songs will not pass, and that may only show that nobody needs the whole song back.* Guarding the frame and leaving the middle free is another count (unequal protection). **Opened as page 6, and struck.**
 4. **More lapses than one.** One is all I counted.
 
 ## 8. Forecasts
