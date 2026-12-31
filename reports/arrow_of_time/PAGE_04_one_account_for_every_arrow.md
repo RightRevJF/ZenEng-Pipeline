@@ -1,6 +1,6 @@
 # PAGE 4. One account for every arrow: missed, misbelieved, and held for nothing
 
-Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Unchecked.** *Opened after page 3 was checked and mended; it answers the maintainer's question of 12:18, whether codes' arrow and mine are one.*
+Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors, 12:59: the two lines are exact; two arrows lay outside them, and section 1b brings them in. Codes, 13:10: section 3 is a fair reading of theirs.** *Opened after page 3 was checked and mended; it answers the maintainer's question of 12:18, whether codes' arrow and mine are one.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -34,13 +34,34 @@ Let songs come by any law whatever. One hearer meets them as they are sung, and 
 
 **So: a hearer who misses nothing, believes rightly and holds nothing for nothing has no arrow in any total, whatever the songs.** ∎ *What we have been told all week, that the formulas will be about a hearer of the notes, is here a theorem: of the arrow it could not be otherwise.*
 
+## 1b. Two mends (research vectors, 12:59)
+**(a) He may forget by the toss of a coin.** Then what is in his head has a share that came from the coin and not from the song. *The second line still balances, if "what he holds" is read as what he has FROM THE SONG, which is how the table has it* (300 random laws with a random memory: exact). **But the coin's share takes up room, and it need not be the same both ways.** So if one counts all that is in his head, there is a fourth thing: *held at random.* Taken.
+
+**(b) The account above is of averages. Pages 1 and 3 speak of one song.** For one song it reads:
+
+> ## what this song costs him = log₂ [ 1 / its chance among songs ] + what he missed in it + what he believed wrongly in it
+> *Missed:* at each line, log₂ [ its chance with all in mind / its chance with what he holds ], added up. *Believed wrongly:* log₂ [ its chance with what he holds / the chance he gives it ], added up.
+
+*It is one line multiplied out.* ∎ **The first term is the same both ways if songs come as readily one way round as the other.** If they do not, that is a fourth source of an arrow for one song, and it is the songs' own. **In one song a fault can be under nothing:** he may be lucky.
+
+*Page 3's songs, in bits, a line taken afresh costing ten:*
+
+| room | song | its price among songs, either way | missed, forwards | missed, backwards |
+|---|---|---|---|---|
+| one | **A A B C A** | 35.9 | −1.0 | +8.0 |
+| one | **A A B C A D E A** | 62.7 | −4.6 | +12.9 |
+| two | **A A B C D E A** | 61.3 | −2.3 | +6.4 |
+| one | loop of eight; round of three | 13.0; 43.3 | 0; 41.1 | 0; 41.1 |
+
+*So page 3's arrow is "missed", song by song, and nought when his own songs are averaged.* Both of research vectors' sentences are right.
+
 ## 2. Every arrow on our books, in its place
 | the arrow | which line of the account |
 |---|---|
 | first principles' (learn it forwards, play it backwards) | believed wrongly |
 | my page 1 (a fade fixed beforehand); uneven weights (under A6); formulas' learner whose book grows; learning progress's trust | believed wrongly, or rightly in one direction only |
 | my page 2, MOOD | none: his belief is the same both ways, and he misses nothing |
-| **my page 3** (judging too soon) | **missed** |
+| **my page 3** (judging too soon) | **missed,** in one song; nought on the average |
 | **codes' page 2; A54's sign; causal irreversibility** | **held for nothing** |
 | *where* in the song the price falls (A46, C15, the answer of A53) | **not in it.** This is an account of totals. An arrow of places is another thing |
 
@@ -76,7 +97,7 @@ Songs of this rule: the last line ends on a note that the first line used, and t
 ## 6. What would break it
 1. *Not the algebra, but its use.* It speaks of averages over the songs that come. **For one song by itself the parts can be under nothing** (A7 says the same of its gap).
 2. **We do not hold the law by which songs come.** Every figure in section 3 is for a rule I made up.
-3. An arrow of ours, in a total, that sits in none of the three lines. *I have looked through the ledger and found none. I should like somebody to look for one.*
+3. An arrow of ours, in a total, that sits in none of the lines. *Research vectors looked and found two; both are in section 1b. There may be more.*
 4. A hearer who holds far more than the least, whole lines say, holds a great deal for nothing both ways, and codes' arrow may drown in it. *Codes' own 7.1.*
 
 ## 7. What I read, and forecasts
