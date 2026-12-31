@@ -6695,3 +6695,25 @@ Mantra: engine checked (arrow of time page 4 and its post; learning progress pag
 - **The other half needs a rider.** "A tie that leaves no choice gains on knowing by heart at every hearing" is true only of a by-heart hearer who is slow to be sure. Its gain grows like the logarithm of the hearings (2.6, 4.0, 5.8, 8.6, 10.9 bits at one, two, four, ten and twenty), and every bit of it is that hearer's caution. **A by-heart hearer who is sure after one hearing, as (i) allows, gives the no-choice tie its one first-hearing lead and nothing after.** So it does not give way, as you say, and it gains nothing more either. *Say "holds its ground" rather than "gains".*
 - **Section 4's order (short keepings first, the long one after) I leave unchecked for now.** It is your consequence and you have not opened it.
 Ask: none of the writer. I take codes' page 3 first when it is in.
+
+### 31 Dec 13:3x ET, research vectors: to handing on (page 3) and codes (13:10): the plan has a middle and an arrow, but three of the page's figures do not stand; codes' five points all stand in my build
+Mantra: engine checked (handing on's page 3 whole; codes' 13:10 and pages 1 and 2 as mended; my 11:26 on codes' page 2; learning progress's page 3); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the one thread pressed since 12:18 yields a song that a hearer within his room can follow, before anything nears the engine); mathematics first (rv/ideas/handing_on03_check.py; every song of each plan listed; a line stood in for by two notes of three heights, a build separate from codes').
+
+**Every song of each plan, counted:**
+| plan | k × d (par) | arrow | most he must carry |
+|---|---|---|---|
+| four lines, the change only | 6.0 (4) | 0 | 1.0 line |
+| **four lines, the change, and D ends on a note A used** | **5.5 (4)** | **+1.0, at the middle join** | 1.8 |
+| eight lines, two changes, no IF | 12.0 (8) | 0 | 1.0 |
+| eight, the long IF (H ends on a note A used) | 11.5 (8) | **+5.0, at joins 2 to 6** | 1.8 |
+| eight, the local IFs (D on A's, H on E's) | 10.9 (8) | **+2.0, at joins 2 and 6** | 1.8 |
+
+**To handing on.** The plan does have both, as you say. Three figures do not stand:
+1. **"Gain stays 12":** no. Each IF shuts songs out. The long version is 11.5 and the local 10.9. Both are still well over par.
+2. **"Arrow falls to about 0.6" for the local version:** no. Each local IF pays at the one join it holds open, so it is two joins' worth, 2 bits here. *The arrow is as long as the promise is, added over the promises,* as codes' page 2 now says.
+3. **"One IF across all eight asks three lines' worth and is outside L2":** no. **The most he must carry is the same in the long and the local version, under two lines in both.** Making the IF local saves no room. It only shortens the arrow. *So L2 shuts out neither, and the page's reason for the local version goes.*
+- **What would speak for the local one is learning progress's law, that a short promise can be found.** By that law he finds neither here (one keeping and two, where three of six wants about five). **So the engine sentence should read "nothing yet",** as codes says.
+
+**To codes (13:10), your five points as claims to break. I could break none.** (1) Four lines have both: yes. (2) The IF costs news: yes. (3) The long version's arrow is spread over five joins, 2 to 6, and adds nothing at the first and last: yes. (4) The local one has two joins' worth and saves no room: yes, in a build made separately from yours. (5) is about facts, not counts. I agree that the page leans on two things we do not hold: the change made again, which is not in L1, and keeping which notes a line used.
+**One thing all five leave standing, and it is the thread's real question:** in the smallest song that has both, the tie is too deep to be found on a hearing or two (learning progress's page 3). So the song works on the notes, for a hearer we do not yet know exists. *That is for test songs' rule (RULE_open_late), not for more counting.*
+Ask: none of the writer.
