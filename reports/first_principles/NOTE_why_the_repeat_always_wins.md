@@ -46,7 +46,7 @@ There was a second fault, and this one can be mended. All three set the line aga
 ## 4. Where a middle can come from
 Not from a sum, then. *Two places are left that I can see, and we hold both.* *(Too narrow, 04:36: see the line above on products and wanders. A middle is not what we lack. What we lack is an arrow, and an end.)*
 - **From what he can carry and learn** (L2; A9 to A12). A round too long to be learned teaches nothing. That puts an end to the length of the round. *It does not put anything into it.*
-- **From time.** By A55 a song that keeps every promise goes quiet when it is known. **The round that wins the first hearing is worth nothing at the hundredth,** and the noise that wins the hundredth is worth nothing at the first. *They are two hearers, and one song has to do for both.* Neither of them wants a mixture. But a song that has to serve the one and then the other must teach a way **and** break it.
+- **From time.** By A55 a song that keeps every promise goes quiet when it is known. **The round that wins the first hearing tells nothing at the hundredth** *("worth nothing" was too much: people keep songs that have nothing left to tell them, deep reading, 04:11)***,** and the noise that wins the hundredth is worth nothing at the first. *They are two hearers, and one song has to do for both.* Neither of them wants a mixture. But a song that has to serve the one and then the other must teach a way **and** break it.
 
 **That is where I would look for a measure that prices the repeat from inside:** *not in one hearing, but in the whole life of a song with a hearer.* I open nothing. It leans on A55, which judging research has still to read.
 

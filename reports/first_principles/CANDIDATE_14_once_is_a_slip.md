@@ -76,6 +76,7 @@ A strange thing asks two questions, and I had run them together:
 - **L6, a company.** If N people sing the strange note together, and miss each by himself, a slip has chance eᴺ, **so singing it together once is worth as much as N − 1 returns.** *A strange note is safest in the refrain.* (By A45's lesson, people who sing side by side do not miss each by himself, so read N as the smaller number there.)
 
 ## 6. For the maker, in plain words
+*(31 Dec, 09:43: what would follow if the page is true of people. The drop has never been tried, and "never" in 2 below is the page's word and not a finding.)*
 1. **If there is something strange in the tune, bring its line back with the strange thing in it.**
 2. **Never bring the line back with the strange thing smoothed away.** That says you had not meant it.
 3. **If you want it to be how this song speaks, and not only how that line goes, put it in a second line.**

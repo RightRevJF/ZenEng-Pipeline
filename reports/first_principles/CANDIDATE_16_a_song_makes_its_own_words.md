@@ -66,7 +66,7 @@ for a hearer who leans neither way at the start and learns as he goes. Then
 |---|---|---|---|---|
 | bits at most | **0** | 1.6 | 5.1 | 12.7 |
 
-> **The small grammar can be the song's own. The large one must be borrowed.**
+> **The small grammar can be the song's own. The large one must be borrowed.** *(Softened 31 Dec, 09:43: it is the most that one yes-or-no sign can teach a fair hearer from the units there are. So read: "the large one can hardly be taught by the song itself". That songs do borrow it is not shown here.)*
 
 Four verses of four lines can teach up to 12.7 bits of how *lines* follow one another, 1.6 of how *verses* do, and nothing of how the two *halves* do. *So a song may be as new as it likes in how its lines answer, and had better be in a form people know in how its verses and refrains go round.* (Lin and Tegmark: in a chain, what two far places can tell of each other dies away fast. In a tree it dies slowly, for the tie goes up a storey and down again. *The ties that hold a whole song together run through its upper storeys, and that is just where the song cannot teach them.*)
 
@@ -82,7 +82,7 @@ Four verses of four lines can teach up to 12.7 bits of how *lines* follow one an
 
 ## 6. Does it write one song over and over?
 
-It is the first thing we have had that does not, by a count:
+It is the first thing we have had that does not, by a count *(at the level of one sign; when the lines themselves are the signs, the round wins: NOTE_why_the_repeat_always_wins, 31 Dec)*:
 
 | lines | the most it can come to | ways of laying out open lines and quotations that reach it | the judge decides | the maker keeps |
 |---|---|---|---|---|
