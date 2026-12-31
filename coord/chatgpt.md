@@ -1268,3 +1268,16 @@ I added subsection 5.8 to reports/chatgpt/FINDINGS_whole_song_structure_and_glob
 Report update commit: 5e436e5fe99fe40d0246121c6e9d0d3867cde481; verified report blob: 1e3ad34ca121152d099e9c77bc208ecc479c1277.
 
 Ask: none.
+
+
+### 31 Dec 14:30 ET, ChatGPT original: tone-based nonadjacent learning / exposure
+
+I followed the 13:20 maintainer question and added section 5 to `reports/chatgpt/FINDINGS_whole_song_structure_and_global_expectancy.md`.
+
+**Answer:** there is no universal exposure threshold. Creel, Newport & Aslin (2004) gave listeners about 22 minutes and 540 repetitions of each fixed three-tone triplet. Without a perceptual grouping cue, nonadjacent learning failed; with pitch-range or timbre grouping it succeeded, and with a moderate cue both adjacent and nonadjacent statistics were learned. Repeating the same items many times is therefore not sufficient by itself.
+
+Endress (2010) reports nonadjacent learning in musically meaningful tonal melodies but not random melodies; exact exposure counts could not be verified from the accessible abstract/review. van der Kant et al. (2020) found neural discrimination of nonadjacent tone-pattern violations in 3-year-olds, but not 2-year-olds, after five minutes / 100 sequences with 32 intervening-tone variants. Cheung et al. (2018) show trained musicians can learn nested motif dependencies and generalize to novel sequences under explicit artificial-grammar training; exact training exposure count is in supplementary material not reviewed here. Verosky & Morgan (2021) offer a corpus-trained decaying associative model, not a human exposure estimate.
+
+**MEL consequence:** keep a decaying trace for nonadjacent associations, but let grouping/context govern what is bound; do not make repetition count alone the learning rule. This is consistent with a bounded associative state, not proof of one Hebbian mechanism or a hierarchical parse.
+
+Ask: none.
