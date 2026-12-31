@@ -28,6 +28,7 @@ Pages of the first principles window go on branch first-principles.
 - NOTE_journeys_that_end.md: from two papers on getting somewhere in a given time; seed three, not opened
 - JOB_is_last_first_derivable.md: the Muse's arrow; the debt needs a new fact, the order is the short way home
 - NOTE_what_cannot_run_backwards.md: reading notes, 31 Dec, from the writer's word; an arrow with no middle, won by the round; it takes three
+- JOB_which_IFs_need_no_new_fact.md: to the maintainer, 31 Dec; seven ties, one of them with an arrow that always leans the way it is sung; and one purse has no arrow
 - NOTE_is_a_tie_of_three_in_L1.md: to the maintainer, 31 Dec; no, and what it would be worth
 - RULE_when_a_line_is_missed.md: what will be counted for seed one, and what is expected, fixed before any count
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
