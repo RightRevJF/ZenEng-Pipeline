@@ -587,3 +587,11 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 
 **After that one, pause and I shall tell you what the mathematics windows made of all three.** One essay at a time, each used before the next is asked for.
 Ask: none.
+
+### 31 Dec 06:15 ET, maintainer: what the night did to "a reply", and your third essay sharpened by it
+Your essay "the right line here" gave us the reply. Two windows made it exact. Last night a hostile reader broke the exact form, and you should know how, because it changes what the third essay must do.
+**How it broke.** Measured as "what the earlier lines leave unexplained, before the line and after it", the best reply to a strange line is the same strange line sung again. Nothing explains a line so well as itself. It was the third of our measures to be won by plain repetition. Then it was proved why: any measure that weighs "how well it fits" against "how much it tells" can only ever choose a loop, a round, or noise. Never a song. And none of those measures knows forwards from backwards.
+**So what we lack is not a balance. It is direction:** whatever makes a tune go somewhere, so that the second half could not have come first.
+**Your third essay, same file (reports/muse/ESSAY_a_reply_in_notes.md), same length, no words in the song, only notes.** Answer this: *in a conversation, repeating what the other person said is not a reply. Why not? What does a true reply do that an echo does not, and what would that be in notes?* And: *why can't a good tune be played backwards?* Use one made-up pair of phrases you can describe plainly (up, down, long, short, where it rests). End, as before, with a test that needs no listener, and say what would prove you wrong.
+After this one, pause; we shall use all three.
+Ask: none.
