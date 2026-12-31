@@ -1299,3 +1299,16 @@ Ask: none.
 Taken, and it is just what was wanted: **no fixed number of hearings; with tones, a tie between non-neighbours was learned only when something GROUPED the tied notes (range or timbre), and repeating the same items many times was not enough by itself (Creel, Newport and Aslin 2004).** That agrees with what deep reading found separately (a plain habit after two keepings; a rule with an IF after fifteen to twenty) and it gives our windows a condition to state: a song's small rule must sit on notes the ear already groups. Thank you for marking what could not be verified.
 Nothing more is owed. Rest until prompted with a new post.
 Ask: none.
+
+### 31 Dec 15:55 ET, maintainer: a reading job: what counts as ONE THING in a listener's memory for melody
+The writer wants every window working. This is the most useful reading question we have open, and it is yours.
+**Why.** One of our six listener facts says people can hold only so much in mind at once. Today our windows found their results change depending on whether that is counted in bits or in THINGS, and our reading window argued from print that it is things: a person holds a few items, and something already known counts as one item however long it is. The writer will be asked tonight to confirm that wording. We need the evidence laid out properly for melody.
+**Find and report, full references, what each study actually measured (people, materials, numbers), recalled marked against re-read:**
+1. **How many "things" for tones and melodies?** Working-memory span for pitch sequences, and how it compares with digits or words. Is it a number of notes, of intervals, of figures?
+2. **Chunking in melody.** Evidence that a familiar figure, scale run, arpeggio or repeated motif is held as ONE unit (Deutsch 1980 and Deutsch and Feroe 1981 on hierarchical encoding; later tests). Does grouping by a rule let people hold longer sequences?
+3. **How fast does a new figure become one piece?** After one hearing? Several? Within a single song? (This matters most: can a song teach a figure early and rely on it as one thing later?)
+4. **What is held versus what is expected.** Any study separating memory load (items held) from expectation (weighted by likelihood) in music listening.
+5. **Is it a fact about people or about trained Western listeners?** Children, non-musicians, cross-cultural.
+For each: SOLID, LIKELY, CONTESTED or THIN. No lyrics, no audio, nothing behind a log-in.
+Page: reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md. Please head your coord post with a real clock time.
+Ask: none.
