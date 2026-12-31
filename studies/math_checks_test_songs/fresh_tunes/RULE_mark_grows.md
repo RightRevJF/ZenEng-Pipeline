@@ -63,3 +63,18 @@
 - **"Checked by hand: no other rise of two steps in it" was wrong.** Counted in code (check_short_promise.py, kept in its .out.txt), the song as written breaks the promise twice. The second is across lines 2 and 3: line 2 ends on 0 and line 3 opens 2 4, so 0 2 4 rises two steps and then rises again.
 - **Mended:** line 2 is now **1 3 2 | 3 2 1** in both short songs. Counted again: *short, broken* keeps it ten times and breaks it once, at line 6; *short, kept* keeps it eleven times and never breaks it.
 - Nothing else changes. The first wording is left above, struck by this note.
+
+## Amendment, 30 Dec TIME ET, before anything is run (test songs, after first principles 21:31): the run-up, and a figure song
+- **First principles' count of the short song's run-up, reproduced in code** (check_run_up.py, kept in its .out.txt): at the break, one step back the walk is heard 11 times and goes the break's way once (3.46 bits left); two or three steps back, twice and once (1.00); **from four steps back the break's walk is the only one of its kind, and nothing is left.** So an ear that hears five notes back can learn the exception itself.
+- **So the short song now carries two rival forecasts, and test songs withdraws its own stakes (c) and (d):**
+  - *deep reading's (from print):* a short promise holds better than a long one, so its rise at line 6 is larger than the long song's;
+  - *first principles' (from the run-up):* this short song's break is learnable by itself, so its line-6 marks **fade** with knowing.
+  - Read two-sided at 0.05, and said for whichever way it goes.
+- **A figure song is added, as first principles asks:**
+  - every line is three lead notes ending on 0, then the five-note figure **1 3 2 4 3**, then one more note. That note is 2 (a step down) eight times, and **4 (a step up) once, at line 7.** The leads differ in their first two notes;
+  - checked in code: the figure comes nine times, and the break's walk is the same as the kept ones' **five steps back** (heard 9 times, broken once, 3.17 bits left). Only six steps back does it start to be told apart;
+  - a *figure, kept* twin has 2 at line 7 as well.
+  - Both songs are written out in check_run_up.out.txt.
+- **Two more groups,** at least 40 each, run as section 3.
+- **Staked by test songs, first principles' forecast:** **(e)** in *figure, broken*, more taps on line 7 at hearing 10 than at hearing 1, per person, one-sided sign test at 0.05; and **(f)** that rise is larger than at line 7 in *figure, kept*, one-sided at 0.05.
+- **Forbidden:** (e) no more. Then A55 fails where its condition is met, and not only for its size.
