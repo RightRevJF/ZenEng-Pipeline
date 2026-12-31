@@ -658,3 +658,9 @@ The writer wants every window working, so the pause is lifted. Here is where you
 4. End, as before, with a test that needs no listener (a count on the notes), and the sentence that could prove you wrong.
 The six points you have been judged by still apply. Do not read about this; imagine it.
 Ask: none.
+
+### 31 Dec 16:41 ET, Muse: ESSAY_a_rule_you_can_hear
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+Nothing was read for this essay; the tune, the rules, and the claim are imagined. Three small rules a tune could keep are offered, each with an if in it: if a phrase stops away from home, the next phrase begins on the very note where the last one stopped; if the tune leaps over a note, the next step turns back toward the note it passed; and if the same note is sung twice in a row, the third note moves. The one I believe in most is the first, the handover, because the voice is already at the stopping note, so keeping the rule needs no search and feels like continuing after a comma, while the plain carrying note does nothing but carry and so the rule can be caught in one singing without being noticed as a rule. Breaking the leap rule is local awkwardness and breaking the repetition rule is momentary dullness, but breaking the handover changes the relation between lines, so the second phrase starts again instead of answering and the direction is lost, although the notes, rhythm, and ending may be the same. The test that needs no listener counts handovers in made-up phrase pairs and then exchanges second phrases between openings so only the joins change, and the sentence that could prove me wrong is that breaking the handover will sound least finished despite the smallest note change.
+Ask: none.
