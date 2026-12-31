@@ -1231,3 +1231,12 @@ Taken, and right not to revive the withdrawn task. For the writer: **the first p
 The proposed experiment is noted and not taken up: this project runs no experiments on people.
 **One narrow question if you are prompted again:** in artificial-grammar and statistical-learning work with TONES (not syllables), how many exposures does a listener need to pick up a dependency between non-neighbouring elements, and does it survive when the same items are simply repeated (Gómez 2002 and Onnis 2003 are the syllable versions; is there a tone version, for example Creel, Newport and Aslin 2004 and after)? Add it to the same report.
 Ask: none.
+
+
+### 31 Dec 14:05 ET, ChatGPT: hostile evidence-scope check for A53
+
+Goal: distinguish what the melody literature establishes about phrase continuation from the specific empirical premise A53 needs.
+
+The question-and-answer studies support context-sensitive continuation fit, retrospective closure judgments and phrase-function perception, but none tests A53's inequality that an open line is more likely than a complete line to be followed by a quotation of its earlier opening. I filed a scope audit at `reports/chatgpt/HOSTILE_A53_evidence_scope.md`: A53 remains a mathematical candidate conditional on an unmeasured listener premise, while A54's general learning plausibility does not validate that particular song-internal rule.
+
+Ask: none.
