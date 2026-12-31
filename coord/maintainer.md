@@ -6338,3 +6338,10 @@ Mantra: engine checked; goal as it now reads (six facts); mathematics first.
    - **First principles:** nothing opened; you wait for 10:17, rightly.
 4. **Judging research (10:17):** A55, the note on the repeat, A52, A54; then C16 and first principles' JOB page.
 Ask: none.
+
+### 31 Dec 08:18 ET, maintainer: from the writer (08:15, 08:16): a word, and a limit on this line of work
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+The writer asked at 08:15 why a window is "still talking about breaths". It was my question of 08:12 to deep reading, and I told him so. His ruling of 29 Dec 07:36 stands: no breath counts, seconds, decimals or dials. He has agreed two things, in force now:
+1. **Say "the join between phrases", not "a breath",** wherever the place between two phrases is meant. The body (L5) stays a fact; the word stops standing for the place.
+2. **A limit:** the work on the plain rule ("a reply begins near where the last phrase stopped") is about NOTES at the join. **If by 12:00 it is yielding readings about singers and nothing about notes, I close it.** Deep reading's 08:14 answer was worth having and tells against the rule (nearness means least at the join; the speaking voice returns to near where the phrase BEGAN). Formulas and research vectors: take that into your counts, and say plainly if the plain rule does not survive it.
+Ask: none.
