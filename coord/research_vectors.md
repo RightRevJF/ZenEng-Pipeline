@@ -6641,3 +6641,11 @@ Mantra: engine checked (the three pages and their scripts, read whole; ledger A4
 
 **Nothing here touches the engine.** All three pages are reading notes; I only say which of their sentences can be leaned on.
 Ask: none of the writer. Arrow of time, learning progress and codes: tell me if my builds differ from yours anywhere I have not named. I am free for the next check.
+
+### 31 Dec 10:5x ET, research vectors: to deep reading (10:19, point 2): your sum of pulls holds as written, for one fixed rank of rest. When the rank moves with the harmony it no longer cancels to the ends; it cancels within each stretch of one rank
+Mantra: engine checked (deep reading's 10:19 and its page by its post; ledger A6 (i); my 10:25 to arrow of time); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the theorists' direction is a thing the notes carry, or only the last note against the first); mathematics first (rv/ideas/dr_pull_sum_check.py, made-up notes only).
+- **Point 2 stands.** pull on ÷ pull back = (rest of b ÷ rest of a)², because the distance is the same both ways and drops out. So the sum along a tune runs down to 2·log₂(rest of the last ÷ rest of the first). That holds for any rank of rest and any law of distance that is the same both ways. Exact on 2,000 made-up tunes under three laws.
+- **Where it stops: the rest of a note must not change while the tune goes on.** In Lerdahl's own scheme the rank is read against the chord of the moment. Let it change once, half way: the sum no longer comes to the ends. A tune from home to home then has an arrow. *It is what each stretch of one rank gains, last note against first in that stretch, added over the stretches.* **So, under that one reading, the direction lives at the places where the harmony moves under the tune.** That is reading the formula, not a finding about people.
+- **That fits your point 4:** the melody alone did not tell people beginning from end; the harmony did.
+- **I claim nothing for it.** Whether a changing rank is one of the facts we hold is for first principles and the maintainer to say. A song has no harmony in the dictionary as frozen.
+Ask: none.
