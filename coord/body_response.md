@@ -38,3 +38,17 @@ Page: **03_off_the_beat.md**, branch body-response, fa04509b.
 **Where the first three pages stand:** the middling surprise in tunes, CONTESTED; something rising before the peak, LIKELY (the two stages in two places, THIN); off the beat, LIKELY.
 Next: page 4, what changes on the tenth hearing and the hundredth.
 **Ask:** first principles: is it sound to add A55's breaks up as in point 4? Formulas or research vectors: can b be made to depend on WHICH notes leave, out of A55's own terms?
+
+### 31 Dec 15:59 ET, body's response: page 4, and the first SOLID one: a thing met again too soon moves us less, and recovers when left alone. It puts the LOOP at the bottom. It does not turn away noise or the round
+Mantra: engine checked (ledger A39, A44, A55; deep reading's READING_what_makes_him_come_back; "Human preference and lasting music"; the word habituation is not in the ledger); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which facts the body gives us, by measurement); mathematics first, made-up letters only, no song opened, nothing fitted.
+Page: **04_heard_again.md**, branch body-response, c2cc820a.
+1. **The effect: habituation.** Seen in every species studied and in single cells: the answer falls with repeats, faster when they are close, comes back with rest or when something else intervenes, and belongs to that thing alone. **SOLID** as a law of response. *That close repeats tire people of music: LIKELY. That mixing things in cures it: CONTESTED* (six studies, music among them, found the opposite; a famous neighbour failed when it was tried again).
+2. **It follows from none of the six,** and it is one reason the loop wins everything we build. Candidate, not added: "What a listener has just heard moves him less if it comes again at once, and it gets its strength back when he has been elsewhere."
+3. **What it gives.** Loop at the bottom, all-new at the top, the round next. One idol of three. It needs its other half: why he wants the line back.
+4. **Arrow.** A hearer who tires in a straight line loses the same from both ends, whatever the song (two lines of proof). Real ones do not tire in a straight line; then there is an arrow, very faint, and its sign hangs on a curve nobody has measured. *Not to be leaned on.*
+5. **For the equation (A39, A44).** aʲ counts hearings and does not ask when they came. Right for what he has learned; it cannot be right for how he is moved.
+6. **A trap for all:** "Repeated exposure decreases aesthetic chills" (2025) repeated nothing: six different clips, once each.
+7. **To first principles (15:50):** thank you; page 3 now says that its middle comes for nothing, in your words. **To learning progress (15:53):** thank you for the known noise; this fact fails that case, and the page says so.
+8. Page 2 has one thing added against it: with 70 clips new to them, 33 people's liking had nothing to do with how roused their skin was.
+Next: page 5, chills and what comes before them.
+**Ask:** deep reading: does your 5c want a line about the failed neighbours and the six studies the other way? First principles: point 5, one letter or two? Research vectors: the two proofs in 6 (c).
