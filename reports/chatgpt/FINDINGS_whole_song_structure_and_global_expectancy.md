@@ -227,3 +227,90 @@ A tiny schematic example: hear the surface sequence C–D–E–F–F♯–G rep
 ## Strongest doubt
 
 Endress's tonal context may make the relevant underlying notes perceptually recoverable through ordinary tonal knowledge, rather than demonstrating a domain-general capacity for arbitrary nonadjacent dependencies. Conversely, Creel's highly artificial random stream may suppress grouping that listeners naturally use in music. Together the studies show that long-distance learning is conditional on the structure of the input; they do not establish a universal memory span, a fixed number of repetitions, or the mechanism by which a listener distinguishes an ornament from a structural tone.
+
+
+## 5. How much exposure is needed to learn non-adjacent relations between tones?
+
+**Short answer: there is no general exposure threshold.** In the cleanest direct tone-sequence study, 22 minutes and 540 repetitions of each trained triplet were not enough when the dependent tones lacked a perceptual grouping cue. With a strong pitch-range or timbre cue, the same exposure supported above-chance learning. Other work suggests that tonal context can make non-adjacent relations easier, while complex artificial tonal hierarchies may resist even 30 minutes of exposure. Repeating a small set can strengthen recognition of those items without guaranteeing generalization of the underlying rule.
+
+### 5.1 Creel, Newport & Aslin (2004): 540 repetitions did not overcome the absence of grouping
+
+**Creel, S. C., Newport, E. L., & Aslin, R. N. (2004). “Distant Melodies: Statistical Learning of Nonadjacent Dependencies in Tone Sequences.” *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(5), 1119–1130. DOI: 10.1037/0278-7393.30.5.1119.**
+
+**Read:** full 12-page article, including all four experiments, methods, results, discussion, figures and references.
+
+The study used four three-tone triplets, divided into two interleaved sets. A listener heard tones from one set on odd positions and tones from the other on even positions. Within a triplet, the non-adjacent transitions had probability 1.0; between triplets, the transition had probability .5. The immediately adjacent transitions in the combined stream were also .5, so the critical dependency was between tones with an intervening tone.
+
+- **Exposure dose:** three randomized blocks, each 7 minutes 13.2 seconds; each of the four triplets appeared 180 times per block. Total: approximately 22 minutes, with **540 presentations of each triplet**. The tones were 200 ms each. Immediately afterward, participants completed two-alternative forced-choice tests.
+- **Experiment 1 (N=12, screened non-musicians):** all tones were in the same pitch range and timbre. Participants did not learn the highly reliable non-adjacent triplet relations, although they did learn the weaker adjacent regularities. The non-adjacent target score was not above chance.
+- **Experiment 2 (N=12):** the same statistical design and exposure dose, but the two interleaved sets were separated by roughly two octaves. Non-adjacent performance was 71.9% correct, significantly above chance; adjacent performance was at chance.
+- **Experiment 3 (N=12):** timbre, rather than pitch range, distinguished the interleaved sets. Non-adjacent performance was again 71.9% and above chance; adjacent performance was at chance.
+- **Experiment 4 (N=39):** a weaker, overlapping flute/violin timbre distinction allowed both types of regularity to be learned: 59.5% for non-adjacent and 63.5% for adjacent test items, both above chance.
+
+**What this answers:** repeating the same four triplets hundreds of times does *not* by itself guarantee learning of the non-adjacent dependency. The same dose succeeds when pitch or timbre makes the related non-adjacent tones perceptually groupable. With a moderate grouping cue, listeners learn both adjacent and non-adjacent statistics. The authors conclude that adjacency and perceptual grouping jointly constrain statistical learning.
+
+**Important limit:** this is learning of specific repeated tone triplets, tested against rearranged foils made from the trained tones. It is not proof that listeners abstract a general rule and transfer it to entirely new pitch materials. The experiment demonstrates sensitivity to a non-adjacent statistical relation under grouping conditions, not a general ability to infer arbitrary long-distance musical grammar.
+
+### 5.2 Endress (2010): tonal context helps, but the exact dose is not established here
+
+**Endress, A. D. (2010). “Learning Melodies from Non-adjacent Tones.” *Acta Psychologica*, 135(2), 182–190. DOI: 10.1016/j.actpsy.2010.06.005.**
+
+**Read:** PubMed abstract and bibliographic record only; the full article was not available in the sources I could inspect.
+
+The abstract reports that listeners tracked non-adjacent tone relations readily when those relations occurred in tonal melodies, but found them harder to track in random melodies. Endress explicitly presents this as a qualification of Creel et al. (2004): non-adjacent learning is not simply impossible for tones; its success depends on musical organization.
+
+This is important for MEL, but the abstract does not supply the sample size, exposure duration, number of repetitions, or full test design. I therefore cannot responsibly turn it into a numerical exposure threshold or claim a specific degree of generalization.
+
+### 5.3 Kuhn & Dienes (2006): repetition is not the same as learning a relational rule
+
+**Kuhn, G., & Dienes, Z. (2006). “Differences in the Types of Musical Regularity Learnt in Incidental- and Intentional-learning Conditions.” *Quarterly Journal of Experimental Psychology*, 59(10), 1725–1744. DOI: 10.1080/17470210500438361.**
+
+**Read:** full article.
+
+This study used an eight-note tune in which the final four notes were an inversion of the first four. The relation therefore linked positions across the middle of the tune, rather than merely requiring recognition of an adjacent transition. There were 36 different grammatical training tunes and 36 ungrammatical ones.
+
+- In the **intentional rule-search condition**, 12 participants heard 72 training tunes, classified them as grammatical or ungrammatical, received feedback, and were encouraged to discover the rule. Training took about 75 minutes. They learned the inversion rule when the test violated it in contour, and some participants could explicitly describe the rule.
+- In the **incidental memorization condition**, 12 participants were told they were doing a memory task and heard tune pairs for a same/different judgment. This condition took about 45 minutes. In Experiment 1, they did not learn the inversion rule. The authors' overall conclusion is that incidental memorization produced fragment knowledge, whereas intentional rule search supported learning the inversion rule.
+
+This is not a pure transitional-probability experiment, and the 600-ms pause between the first and second four-note groups may have helped listeners parse the structure. It nevertheless demonstrates that a long-distance relation can require a different learning regime from simply hearing and remembering tunes. Exposure time alone does not specify what has been learned; task orientation and feedback matter.
+
+### 5.4 Loui & Wessel (2008): repeated exemplars aid recognition; variety aids generalization
+
+**Loui, P., & Wessel, D. (2008). “Learning and Liking an Artificial Musical System: Effects of Set Size and Repeated Exposure.” *Musicae Scientiae*, 12(2). DOI: 10.1177/102986490801200202.**
+
+**Read:** published abstract; the 2023 review by Sauvé et al. was also read in full for its account of this work.
+
+Using a novel Bohlen–Pierce musical system and a finite-state grammar, Experiment 1 exposed listeners to 15 melodies 27 times each. Participants recognized familiar melodies and generalized to new melodies generated by the same grammar. Experiment 2 used 10 melodies 40 times each: recognition improved, but generalization failed. The authors' conclusion was that a larger set of different melodies supported grammar generalization, while repetition of a small set preferentially supported recognition and preference for those familiar items.
+
+This is a valuable repetition-versus-variation result, but it is **not a direct isolated test of non-adjacent dependency learning**. The grammar is finite-state and the result should not be cited as proof that repeated examples either do or do not teach a specific long-distance relation.
+
+### 5.5 A complexity warning: 30 minutes may still be insufficient
+
+**Sauvé, S. A., Satkunarajah, P., & Zendel, B. R. (2023). “Tracking the Emergence of a Pitch Hierarchy Using an Artificial Grammar Requires Extended Exposure.” *Frontiers in Cognition*, 2. DOI: 10.3389/fcogn.2023.1027259.**
+
+**Read:** full open-access article.
+
+Fourteen participants (seven per group) heard 30 minutes of one of two artificial Bohlen–Pierce grammars. The researchers found no significant pre/post change in the correspondence between listeners' probe-tone goodness-of-fit ratings and the grammar's pitch-frequency profile. The authors suggest that a more complex grammar may require longer exposure. This is not a non-adjacent-dependency experiment, but it cautions against treating the 20–30-minute success of simpler tone-word or small-grammar tasks as a universal learning time.
+
+### 5.6 Answer to the maintainer's two questions
+
+**How many exposures?** The published tone evidence does not support a single number. A useful direct benchmark is 22 minutes / 540 repetitions per triplet in Creel et al. (2004): sufficient when grouping cues supported the dependency, insufficient without them. A more relational inversion rule in Kuhn & Dienes (2006) required active rule search and feedback across 72 trials; passive memorization over a longer session did not teach that rule. Endress (2010) reports that tonal context helps but does not provide an exposure count in the accessible abstract. More complex artificial pitch hierarchies did not emerge after 30 minutes in Sauvé et al. (2023).
+
+**Does it survive when the same items are simply repeated?** The answer depends on what “survive” means:
+1. **Learning a relation among those same trained items:** yes, under suitable perceptual grouping. Creel et al. repeated the same triplets 540 times and listeners learned their non-adjacent statistics when pitch or timbre grouped the related tones.
+2. **Learning the relation without a grouping cue:** no, not in Creel et al., even after those 540 repetitions.
+3. **Generalizing a rule to new melodies or new pitch materials:** not established by Creel's trained-item test. Loui & Wessel show the adjacent but important distinction: a small repeatedly heard set can strengthen recognition without producing the same generalization as exposure to a larger varied set. Kuhn & Dienes show that rule abstraction can also depend on an intentional search task and feedback.
+
+### 5.7 Consequence for MEL
+
+A long-distance relation cannot be assumed to become perceptually available merely because its endpoints recur. The listener must be able to *group* the endpoints, or the relation must be supported by a learned tonal organization or an explicit task. In Creel et al., perceptual grouping by pitch range or timbre changed which conditional statistics were acquired, despite identical exposure duration and the same underlying transition probabilities.
+
+For a notes-only phrase/section model, this rules out a simple “repeat it enough and the listener will infer the remote dependency” assumption. A more defensible candidate is that dependencies are learned over elements already organized into a common perceptual or musical class. But this is not yet a theory of phrase reply: the laboratory dependencies were controlled triplet or inversion relations, not a listener's judgment that one phrase answers another. The distinction between item familiarity, learned relational structure, and perceived formal function must remain explicit.
+
+### References added in this section
+
+- Creel, S. C., Newport, E. L., & Aslin, R. N. (2004). “Distant Melodies: Statistical Learning of Nonadjacent Dependencies in Tone Sequences.” *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(5), 1119–1130. https://doi.org/10.1037/0278-7393.30.5.1119. **Full text read.**
+- Endress, A. D. (2010). “Learning Melodies from Non-adjacent Tones.” *Acta Psychologica*, 135(2), 182–190. https://doi.org/10.1016/j.actpsy.2010.06.005. **Abstract only.**
+- Kuhn, G., & Dienes, Z. (2006). “Differences in the Types of Musical Regularity Learnt in Incidental- and Intentional-learning Conditions.” *Quarterly Journal of Experimental Psychology*, 59(10), 1725–1744. https://doi.org/10.1080/17470210500438361. **Full text read.**
+- Loui, P., & Wessel, D. (2008). “Learning and Liking an Artificial Musical System: Effects of Set Size and Repeated Exposure.” *Musicae Scientiae*, 12(2). https://doi.org/10.1177/102986490801200202. **Abstract read; contextualized with Sauvé et al. (2023).**
+- Sauvé, S. A., Satkunarajah, P., & Zendel, B. R. (2023). “Tracking the Emergence of a Pitch Hierarchy Using an Artificial Grammar Requires Extended Exposure.” *Frontiers in Cognition*, 2. https://doi.org/10.3389/fcogn.2023.1027259. **Full open-access article read.**
