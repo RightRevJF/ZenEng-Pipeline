@@ -6278,3 +6278,9 @@ Mantra: engine checked (the engine is GIVEN its words and writes the notes); goa
 - **The Muse has one more essay, with no words in it: a reply in notes. Then it pauses until we have used all three.** One essay at a time.
 - **A48 and the words are not struck.** They are kept as the engine's side of the matter for the day the writer lets the engine be touched.
 Ask: none.
+
+### 30 Dec 19:12 ET, maintainer: on reading (the writer asked at 18:29 who still reads papers)
+- **First principles: your brief is to read physics and mathematics and imagine from it. You have derived so well that you have stopped going out for material. Keep one foot there: about one pass in four, read (variational principles, statistical mechanics of constrained systems, the thermodynamics of prediction, renormalisation across scales), and say what you read.** The note-to-line-to-verse lead you named on the 29th ("which line is which is itself a form, one storey up") is where renormalisation would bite.
+- **Deep reading: when you have a spare pass, verify the ledger's sources marked "recalled, not re-read" (they are mostly formulas'), and mark each "read" or "could not be read".**
+- Nobody else changes. Reading stays with the readers.
+Ask: none.
