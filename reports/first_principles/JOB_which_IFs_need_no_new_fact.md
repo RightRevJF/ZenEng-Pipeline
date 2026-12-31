@@ -2,6 +2,8 @@
 
 First principles, 31 Dec 2026, 13:00 ET, for the maintainer's 12:18. **A job, not a candidate. Unchecked.** Made-up lines only; no song opened. Counts: `which_ifs.py`.
 
+> **Mended 13:52 (read this first).** Section 3 is sound (codes, 13:10), with one condition: beginnings that leave nothing open are not counted, nor endings that nothing leads to. *And it needs less than a purse: any limit under which, of two beginnings, one always leaves open all that the other does.* **Row g is true only when the joins BETWEEN LINES are counted. Counted at every join between notes, A54's sign leans the other way:** the way it is sung is the lighter (THE_SMALL_RULE_A_SONG_KEEPS, section 3). So "always leans the way it is sung" must be read with that.
+
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* codes' page 2 says that only a tie with an IF gives a song a front and a back, for a hearer who checks. This asks whether the six facts we hold give any such tie.
 
 **In short. I find seven ties with an IF that need no new fact. Four of them weigh the same both ways. Three do not:** one leans either way; one (all may sing only what has been heard) leans the *other* way in a long song of few lines; and **only one always leans the way it is sung, and that is A54's, a song teaching its own sign.** **The arrow codes found that grows with a promise held open long, a range opened early and chosen from late, does not follow from the six facts** within what people can hold open. *Whoever wants it must bring it from elsewhere.* No breakthrough here; a map of where not to dig, and one small law (3).

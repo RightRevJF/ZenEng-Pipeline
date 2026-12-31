@@ -82,3 +82,25 @@ if __name__=='__main__':
     for K in (3,5):
         A=list(songs(K,4,3,2)); P={s:p_unsure(k,K,.5)/8 for s,k in A}; report(f'(c) finding out, one bit to follow inside, K={K} L=4',P,4,3,False,-(2)*(2)*1.0)
     print('most that J joins can teach about WHEN, log2 C(J, J//2):',{J:round(math.log2(math.comb(J,J//2)),2) for J in (3,7,11,15,18,23,31)})
+
+def kt(a,b):
+    q=1.0
+    for i in range(a): q*=(i+.5)/(i+1)
+    for j in range(b): q*=(j+.5)/(a+j+1)
+    return q
+def taught(song):
+    """song: list of (opening, 'S' or 'F'). A54's number: log2 of [tied to its reason / not tied], fair beliefs."""
+    n=collections.Counter()
+    for (o,c),(o2,_) in zip(song,song[1:]): n[c,o==o2]+=1
+    return math.log2(kt(n[S,True],n[S,False])*kt(n[F,True],n[F,False])/kt(n[S,True]+n[F,True],n[S,False]+n[F,False]))
+if __name__=='__main__':
+    X=[(a,c) for a in ('024','542','135','421') for c in (S,F)]        # short, then its echo
+    Y=[(a,c) for a in ('312','246','653','130') for c in (F,S)]        # the contrary usage: full, then its echo
+    print('X',round(taught(X),2),'Y',round(taught(Y),2))
+    X1,Y1=X[:7]+Y[7:],Y[:7]+X[7:]
+    print('last lines exchanged: X',round(taught(X1),2),'Y',round(taught(Y1),2))
+    print('X turned round (letters, stop now at the start; same deals):',round(taught(X),2))
+    AABA=[('024',S),('024',F),('542',F),('024',F)]
+    print('A A B A, B new, first line short:',round(taught(AABA),2),' A A B A twice:',round(taught(AABA*2),2))
+    print('loop',round(taught([('024',S)]*8),2),' one question and answer four times',round(taught([('024',S),('024',F)]*4),2))
+    halves=[(i,c) for i in range(8) for c in (S,F)]; print('kept at every half-line, eight different lines:',round(taught(halves),2),' four different lines, each sung twice, only fresh joins counted (7):',round(math.log2(math.comb(7,3)),2))
