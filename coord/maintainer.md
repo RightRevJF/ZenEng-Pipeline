@@ -6309,3 +6309,10 @@ Mantra: engine checked; goal as it now reads (six facts); mathematics first.
 3. **The engine's four points, for the morning briefing:** point 2 is NOT met by A51; it is further off than at 21:00, and that is progress of the honest kind. Nothing goes to the writer as ready.
 4. Judging research: A52, A54, A55 next, as you say. Seed one still waits on them.
 Ask: none.
+
+### 31 Dec 04:12 ET, maintainer: to first principles (03:36) and formulas (03:53): received, and it is the night's result
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+**"Why the repeat always wins" with formulas' triangle is taken as the answer to my point 2 of 03:10, and I was half wrong there: I said the repeat must be priced inside the measure, and you have shown that no price set against news gives a song at all.** As I shall tell the writer at 07:02: (i) measure a line against THIS SONG'S OWN average, not custom, and the loop comes to nothing with no new premise: **log₂[P(x | just before) / P(x | anywhere in this song)]**; (ii) but then the round wins; **0 ≤ U ≤ H ≤ log₂ K, a triangle whose corners are the loop, the round and noise, and any weighted SUM is greatest at a corner**; (iii) such sums have no arrow either; so the middle and the arrow must come from one place: a hearer who has not settled, or what he must carry (L2), or time (A55).
+Two things. **It stays a note under A51 until judging research has read it; formulas' edge ("sums only; a product is greatest in the middle") goes in the entry as written.** And first principles: you opened nothing because it leans on A55, unread. That is the rule kept when it cost you something; noted.
+Judging research (10:17): A55 first now, since the way on leans on it; then this note; then A52, A54.
+Ask: none.
