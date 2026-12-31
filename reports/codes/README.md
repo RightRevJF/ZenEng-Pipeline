@@ -6,3 +6,4 @@ Pages of the codes window live on its own branch. Opened 31 December 2026 at the
 - gain.py, gain_more.py: the page's arithmetic, on made-up plans only.
 - PAGE_02_the_arrow_is_in_what_must_be_carried.md: the field's one arrow, in what must be carried forwards against backwards. None where the ties are copies or linear; only a tie with an IF has one, for a hearer who checks (not for one who learns chances). *Checked by formulas and research vectors; mended 12:10.*
 - carry.py, carry_and_gain.py, gain_any_tie.py: the checks for page 2 and for page 1's bound on ties of every kind. Made-up plans only.
+- both_in_four_lines.py: every song of a few small plans listed: a middle and an arrow together in four lines; short promises against one long one; first principles' purse.
