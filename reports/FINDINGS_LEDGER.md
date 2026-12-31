@@ -919,6 +919,9 @@ On made-up songs built to part them: C12's account (an end is heard where the op
 - **The score does not rise with ties.** No tie between B and A: 4. One: 3. Only when whole families close: 6 or 8.
 - **The arrow is nothing in all 505,** by codes' own proof: nothing with an IF is in them.
 - **It turns on the size of the cell, which the page leaves free:** halves part 206 pairs, cells of two notes 168, whole lines none.
+*Two more counts on the same list (formulas, 31 Dec 16:43 ET; reports/formulas/ideas/one_state_pieces_on_the_wall.py, branch formulas; four forecasts first, three held):*
+- **Which half is tied (deep reading's question):** B's first half in 56 of the 111 songs, its second half in 56, both in 1. *No favoured end.*
+- **Arrow of time's count of pieces (its page 6: a line weighs the fewest pieces it can be cut into, each one note or a stretch heard in an earlier line; "L2 in pieces, pending the writer's word"):** its figures come out in a second hand (2, 16, 57, 192, 238 songs at 10 to 14 pieces). **It parts 228 of the 413 pairs of twins** (I forecast 25 to 50 in 100; it is 55. FAILED). With the cost, 373 kinds and 275 songs alone. No arrow in any of the 505. *It says how much B is made of its A, and nothing of better.*
 
 ---
 
