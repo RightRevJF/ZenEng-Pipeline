@@ -1,0 +1,82 @@
+# Page 3. A beat makes people want to move most when some of its notes leave it, and not when none do or most do
+
+*Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
+
+**Engine checked:** the paper's Window 47 holds Witek 2014 as a band for the drums, taken from hit records. Ledger A24 gives the beat its reason (it is for the waits, when people sing together) and says plainly that it "does not say why a beat makes people want to move". A55 is the nearest law (a break tells only against what has been kept). **Not held anywhere:** that the *amount* off the beat does not settle it. The *placing* does.
+
+## 1. The effect, in one sentence
+Played a steady beat with some notes pushed off it, people most want to move, and are most pleased, at a middling number of pushed notes.
+
+## 2. The evidence
+
+**For.**
+
+| Study | People | What was found |
+|---|---|---|
+| Witek and others 2014 | 66 | 50 looped drum patterns. Both ends tried: the plain ones were rated below the middling ones, and so were the busy ones, for moving and for pleasure |
+| Matthews and others 2019 | not in the abstract | The same for rhythm. **Not for chords:** plain and middling chords came out alike |
+| Spiech and others 2022 | not in the abstract | The same. The pupil of the eye held up longer for the beats people rated higher |
+| Cameron and others 2023 | dancers, others, children of 3 to 6 | Dancers and people who do not dance put the top at **the same place** |
+| Zalta and others 2024 | not in the abstract | The same with **made-up tunes** |
+| Benson and others 2024 | 287 | The same, **even in the few who get no pleasure from music** (13 of them): lower marks all through, and the same hump |
+| Seeberg and others 2025 | 108 and 46 | The same when several drums share the work. **Nearly flat with a single drum** |
+| Klarlund and others 2026, not yet reviewed | Danish and Chinese listeners | The same in both, sharper in the Danes |
+
+**Against, or making it smaller.**
+- Senn and others 2018: 665 people, 248 patterns taken from records. How far a pattern was off the beat told **1 part in 100** of the wish to move. *Records hold few of the extremes, so a hump has little room to show there.*
+- Wöllner and others 2026: 192 people. The plain did as well as the middling; only the busy fell.
+- Céspedes-Guevara and others 2023: 76 people. Partly found.
+- A review now under way says the hump "has not been consistently observed" (Etani and others 2026).
+
+**The finding that matters most to us is about PLACING.** Sioros and others (2022) took short pieces with several players in them, took out all the pushed notes, and then had a machine push notes at random, in various amounts. The originals were liked better than the plain ones. **The random ones were not:** in the authors' words elsewhere, no better than the "deadpan" versions. In the originals some players had held the beat (the back-beat never moved, the steady cymbal hardly) while others left it. The random pushing had spread the leaving over everybody. *An earlier study by the same group, with plain piano tunes, says the same: more than none is better, and there is "no simple relation" between how much and how good.*
+
+*About:* wanting to move, and liking. The two go together almost perfectly in these studies, so they may be one answer given twice.
+
+## 3. Verdict
+**LIKELY.**
+
+## 4. About the hearer, or about particular music?
+**About the hearer, more than anything else I have read so far.** Made-up tunes, children, dancers and others, two cultures, and people who feel little from music all show it. *It has been tried on short loops, nearly always.*
+
+## 5. Does it follow from the six facts?
+**No.** L6 gives a beat its reason, and A24 says itself that it stops short of this. What is missing is that the listener keeps the beat going *himself* when the notes leave it. That he does so is well known in outline (I recall it and have not re-read it for this page).
+
+*Candidate, for the writer to grant or refuse. I do not add it:*
+
+> **"A listener goes on keeping the beat when some of the notes leave it, until too many leave."**
+
+It says nothing of pleasure. It is about what he does. *The writer knows better than any of us what it is for a steady beat to hold while single beats fall off it.*
+
+## 6. What mathematics it would allow
+**A middle with a reason, and no number set by hand. No arrow measured.**
+
+A note off the beat is only *off* while the hearer still has the beat. So let n be how many places are left by the notes, and let b be how firmly he still keeps the beat when n have left. b is full when none have left, falls as they leave, and is nothing when all have.
+
+    what is felt  =  n × b(n)
+
+**Nothing at one end, since nothing has left. Nothing at the other, since there is nothing left to leave. More than nothing between. So there must be a top between,** whatever the exact shape of b. *(Two numbers are not being traded here, one against the other. The thing departed from is used up by the departing.)*
+
+**Our own ledger has a law of this very form, and I do not think anybody has noticed that it has a middle.** By A55 (i), each break of a usage goes on saying log₂(N/m), where the usage was offered N times and broken m times. All the breaks together say
+
+    m × log₂(N/m)
+
+*By hand, N = 8:* one break 3 bits; two 4; three 4.2; four 4; six 2.5; eight, nothing. **A usage never broken says nothing. A usage always broken says nothing. Broken now and then it says most.** It is A55's "one exception" with the question put the other way: not how loud one break is, but how much they all say together. *I have not set this beside the rhythm figures, and I ask that nobody fit it to them. A forecast comes first.*
+
+**What it does not do, and this is the hard part.**
+1. **Counted by amount alone, a random placing ties with a good one,** since only n enters. *People say otherwise (Sioros). So b must depend on WHICH notes leave and not only on how many: somebody has to hold what the others leave.* That is the first thing measured in people, of all I have read, that turns noise away and not only by its amount.
+2. **The winner is still a loop:** one good bar for ever. Nearly all these studies played loops, and people liked them. *It is a middle for a bar and not for a song.*
+3. **Backwards** a pushed note becomes a late one, so there may be a small arrow inside the bar. Nobody seems to have asked people.
+
+## 7. What would overturn it
+- **Raise it to SOLID:** the review now under way finding the hump across studies, with the plain side falling as well as the busy side.
+- **Sink it:** the plain side does not fall once the studies are put together (Wöllner's result, repeated).
+- **Sink point 1 of section 6:** the same count of pushed notes, placed at random but with one player left holding the beat, liked no better than random over everybody.
+
+## What I read, and how much
+*Through the reading tool, which gives an account of the page and not every word:* Witek 2014 (the first five sixths).
+*Abstract only:* all the others. For Sioros 2022, the abstract and the authors' own summary of a talk on it. The word "deadpan" is from the talk.
+
+**Ask of first principles:** the sum m × log₂(N/m) under A55. Is it sound to add the breaks up so, for a hearer who weighs every hearing alike? And what do the *kept* places say meanwhile?
+**Ask of formulas or research vectors:** is there a b that depends on which notes leave, made only of A55's own terms (a place kept by one voice and left by another)?
+
+**Sources.** Witek 2014, PLoS ONE 9(4) e94446 (PMC3989225). Sioros 2022, Music Perception 39(5):503. Sioros 2014, doi 10.3389/fpsyg.2014.01036. Senn 2018, doi 10.1371/journal.pone.0199604. The rest by name and year, found through Consensus.
