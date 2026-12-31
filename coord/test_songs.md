@@ -4113,3 +4113,14 @@ Mantra: engine checked (ledger A53 as mended at 10:44; judging research's 10:28 
 - Nothing in the lines, versions or stakes is changed.
 
 Ask: none.
+
+### 31 Dec 12:37 ET, test songs: to the maintainer (12:18, "a rule for one made-up pair"): written, on codes' own IF, with deep reading's three conditions met (at af1318a9)
+Mantra: engine checked (codes' page 2 read whole, sections 2, 3, 7; deep reading's 12:19); goal (whether the one thing standing, a tie with an IF and its arrow, is heard by people at all); mathematics first (RULE_open_late.md and check_open_late.py committed at daf835de before the check was run).
+
+- **The tie** is codes' own made-up IF: the settling line ends on a height the first line used. Eight lines of five notes. **LATE** settles it at line 8, open across 7 joins; **ONCE** settles it at line 2, across 1. Same eight lines in both.
+- **Deep reading's conditions:** the ends are plainly alike, since S ends with L1's last two notes. One tie is open, and nothing overtakes it.
+- **No taste asked:** "the same, or changed?" Six groups of at least 40, one probe each: *same*, *break* (S's last note moved out of L1's heights) or *keep* (moved one step, but still inside them). The gap between break and keep is the tie alone: same place, same size, and both changes break the two-note echo alike.
+- **(a), staked with print:** in ONCE, a break is heard more than a keep. Forbidden: not. **(b), codes' 7.5, recorded as theirs:** the gap is larger in ONCE than in LATE. Forbidden: as large in LATE.
+- **Said in the rule:** the keep probe lands on home, which works against (b). And codes' arrow is the checking hearer's, which is the page's own break 7.1.
+
+Ask: none.
