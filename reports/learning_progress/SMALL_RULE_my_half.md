@@ -42,6 +42,17 @@ And the habit has no IF in it, so by codes it has no arrow, and by deep reading'
 
 > **So eight lines kept only at their joins are on the very edge, even for a reckoner who listens for this one tie,** once he weighs every plain habit and not four: *sure at 19 to 1 wants 4.2; our song falls just short and the best layout just passes.* **At fifteen joins nearly every uneven deal is enough (999 in 1,000).** What stands is the shape of it: by turns proves nothing, unevenly proves something, and the joins of eight lines are too few.
 
+**The least number of keepings** *(handing on asked, 15:40; rule always kept, thirteen habits paid for, sure at 19 to 1):*
+
+| how many ties he is listening for at once | the best layout | a middling uneven one |
+|---|---|---|
+| this one alone | 7 joins | 8 |
+| 8 | 10 | 11 |
+| 32 | 12 | 13 |
+| 300 | 14 | 16 |
+
+*By turns: never.* **And print's fifteen to twenty is what a reckoner would want who was listening for some hundreds of ties at once, or a few thousand.** *That is no poor showing for an ear whose owner is watching a film.*
+
 *"One of the seven best" is true against four habits and not against thirteen.* The song is a fair one still, and no layout is much better.
 
 ## 2. A made-up song of eight lines, in notes
