@@ -1,0 +1,155 @@
+# Open notes and the order of filling
+
+**31 December 2026, 07:39 ET**
+
+## Question and short answer
+
+The Muse's proposal contains three claims that must not be conflated:
+
+1. A leap creates a perceptual obligation to hear the skipped pitches later.
+2. Several such obligations can remain active together.
+3. A phrase sounds like a reply when it fulfils those obligations in last-opened, first-filled order.
+
+The evidence is uneven. The familiar post-skip reversal is real as a statistical feature of many melodic corpora, but von Hippel and Huron showed that it need not be caused by a listener's gap-filling expectation: bounded tessitura and regression toward the middle explain much of it. Listeners do show some post-leap reversal expectation, particularly trained listeners, but the direct evidence does not establish a durable, literal memory trace for each omitted scale degree. I found no published experiment that directly manipulates two or more independently created melodic gaps and tests whether listeners prefer or expect their completion in last-opened-first order. There is evidence that listeners can maintain several kinds of melodic expectation at once, and can entertain several possible continuations, but that is not the same as evidence for a stack of discrete open notes.
+
+**Verdict:** gap-fill survives as a possible listener heuristic under some conditions, not as a universal law of composition or perception. Last-opened-first filling is an untested hypothesis in the literature located here. Multiple simultaneous expectations are well supported in the broad sense; the number and lifetime of specifically skipped-note obligations are not established.
+
+## 1. Does gap-fill survive von Hippel and Huron?
+
+### The objection is substantial, but narrower than “listeners never expect reversal”
+
+**von Hippel, Paul, and David Huron (2000). “Why Do Skips Precede Reversals? The Effect of Tessitura on Melodic Structure.” *Music Perception* 18(1):59–85. DOI: 10.2307/40285901.**
+
+**Read:** full author-uploaded article, public ResearchGate manuscript.
+
+The paper analyses vocal melodies from four broad geographical groupings: 42 Ojibway songs, 35 Schubert Lieder, 24 South African folk songs, 30 Chinese folk songs, and 80 European folk songs (the authors' sample description and grouping; not 211 independent listeners). It asks whether post-skip reversal in the repertory is better explained by expectation rules or by the bounded range/tessitura of a melody. The central finding is that when tessitura is controlled, the tendency toward reversal largely disappears; when range constraints are imposed on otherwise random melodies, reversals emerge. An upward leap often lands near the upper edge of a melody's usable range, leaving fewer possible continuations in the same direction. This is a corpus explanation, not a listener experiment.
+
+The authors explicitly distinguish Meyer's gap-fill account from Narmour's registral-direction and registral-return principles. Meyer's account is stronger than “a leap is followed by a reversal”: it proposes that listeners infer a scale, register its incomplete use as dissatisfaction, retain that dissatisfaction, and feel relief when omitted scale degrees occur. Von Hippel and Huron note that most of these psychological links had not been tested. Their corpus result challenges the inference from musical regularity to listener expectation; it does not by itself prove that listeners never expect reversal.
+
+### A second challenge: the supposed gap-fill archetype in classification
+
+**von Hippel, Paul (2000). “Questioning a Melodic Archetype: Do Listeners Use Gap-Fill to Classify Melodies?” *Music Perception* 18(2):139–153. DOI: 10.2307/40285906.**
+
+**Read:** abstract and bibliographic record; full article not publicly accessible in the sources located.
+
+The paper reanalyses Rosner and Meyer's earlier experiments on whether listeners classify melodies by an underlying gap-fill schema. Its published abstract says gap-fill played “little or no role” in those data. This directly weakens the claim that gap-fill is a robust higher-level melodic archetype used in melody classification. Because I did not read the full article, I do not report unverified sample sizes, stimuli, or analysis details.
+
+The original studies are often described more positively:
+
+- **Rosner, B. S., and Leonard B. Meyer (1982), “The Perceptual Roles of Melodic Process,” *Music Perception* 1(1):1–11.** Secondary account in Diana Deutsch's *The Psychology of Music*, chapter 10, reports that untrained listeners learned to sort short classical-music excerpts into gap-fill versus changing-note groups without being told the theoretical categories.
+- **Rosner, B. S., and Leonard B. Meyer (1986), “The Perceptual Roles of Melodic Process: Further Studies,” *Music Perception* 4(1):1–11.** Secondary account reports that untrained listeners rated melodies with the same underlying schema as more similar than melodies with different schemas.
+
+**Read status:** these original papers were not reread. The positive interpretation above is recalled through a published secondary account; it must be weighed against von Hippel's 2000 reanalysis, not repeated as settled fact.
+
+### Direct listener evidence for post-leap reversal remains
+
+**Schellenberg, E. Glenn (1996). “Expectancy in Melody: Tests of the Implication-Realization Model.” *Cognition* 58(1):75–125. DOI: 10.1016/0010-0277(95)00665-6.**
+
+**Read:** abstract and bibliographic record; not full text in this audit.
+
+Three experiments tested listeners' ratings of how well individual test tones continued melodic fragments, across British and Chinese folk songs and Webern Lieder, and across trained/untrained and Chinese/American listeners. The full I-R model predicted responses, but its predictors were collinear; a simplified model retained predictive power. The result supports measurable continuation expectations, but does not establish a separate memory trace for every note skipped over.
+
+**Schellenberg, E. Glenn, Mayumi Adachi, Kelly T. Purdy, and Margaret C. McKinnon (2002). “Expectancy in Melody: Tests of Children and Adults.” *Journal of Experimental Psychology: General* 131(4):511–537. DOI: 10.1037/0096-3445.131.4.511.**
+
+**Read:** full public article.
+
+Experiment 1: 14 adults, 14 older children, and 32 younger children rated 15 possible continuation tones for each of four 14–15-note Acadian folk-song fragments (60 test tones per age group/experiment). Fragments ended in open intervals; test tones occupied identical temporal locations. Experiment 2: 45 musically screened children (15 each aged 11, 8, and 5) sang continuations to two-tone stimuli; the first sung continuation tone was analysed. Listeners of all ages showed pitch-proximity expectations. Pitch-reversal expectations were more developed in older participants, consistent with maturation and/or greater exposure. The two-factor proximity/reversal model equalled or outperformed the more elaborate I-R model.
+
+This is evidence that listeners can expect a reversal after an interval, with developmental variation. It is not a test of whether the *particular skipped-over pitch classes* remain open for several later notes, nor whether several leaps create a ranked queue of missing notes. The experiment asks about the next continuation tone.
+
+**von Hippel, Paul (2002). “Melodic-Expectation Rules as Learned Heuristics.” Proceedings of the 7th International Conference on Music Perception and Cognition, Sydney.**
+
+**Read:** public abstract only.
+
+In a direction-prediction experiment, 28 trained musicians and 12 non-musicians heard controlled melodies. The abstract reports that musicians' expectations fit two familiar rules, while the rules were not evident in non-musicians; the rules only approximately matched melodic structure. This is consistent with a learned heuristic in trained listeners, and with the possibility that musical training teaches gap-fill as a compositional convention. It does not demonstrate a universal, innate open-note mechanism. Full methodological detail was not available in the source read.
+
+### What the objection actually establishes
+
+Three different propositions are often run together:
+
+- **Corpus proposition:** a large leap is often followed by a reversal. True in many repertories.
+- **Expectation proposition:** listeners often predict reversal after a leap. Supported in continuation tasks, with qualifications and developmental/training effects.
+- **Gap-memory proposition:** each passed-over scale degree remains an active, individually addressable unresolved obligation until it is sung. Not established by the above evidence.
+
+A fourth proposition—that listeners prefer the missing notes to be completed in a particular order—is a further step and has not been tested in the studies located here.
+
+## 2. Has anyone tested the ORDER in which multiple gaps are filled?
+
+I found no study that directly compares last-opened-first (LIFO), first-opened-first (FIFO), nearest-gap-first, largest-gap-first, or unconstrained filling while holding the number and identity of completed notes constant.
+
+This is a bounded literature-search conclusion, not proof that no such experiment exists anywhere.
+
+The main experimental traditions do not answer the question:
+
+- Post-skip reversal studies test the next interval's direction after one implicative interval.
+- Rosner and Meyer classify whole melodies by a proposed schema; von Hippel's reanalysis questions whether listeners actually use gap-fill to classify them.
+- Narmour's I-R theory analyses local, overlapping two-interval patterns and larger melodic archetypes. It does not provide a tested memory-stack in which several leaps open separate omitted-note obligations and the listener ranks their order of completion.
+- Studies of phrase closure or antecedent–consequent relations test closure, continuation, or response, not a serial order for filling multiple skipped-note gaps.
+
+A clean experiment is straightforward to specify. Construct matched melodies that create two or three non-overlapping gaps, then complete exactly the same omitted notes in different orders: LIFO, FIFO, and a shuffled control. Counterbalance interval direction, distance, scale-degree salience, register, timing, phrase position, and whether the completion is stepwise or by leap. Ask for continuation probability and completion ratings at each point, and separately measure perceived tension/closure and preference. Include controls where the same pitches occur but no prior leap has made them “missing.” If LIFO has a distinct advantage after those controls, the Muse's ordering proposal earns support. If only recency, pitch proximity, or tonal stability predicts responses, the stack interpretation is unnecessary.
+
+## 3. Do listeners hold more than one open expectation at once, and for how long?
+
+### Several possible continuations can coexist
+
+**Trower, Hayley L. (2019). *Repeated Music Listening: Mapping the Development of Melodic Expectations*. PhD thesis, University of Roehampton.**
+
+**Read:** full thesis, publicly available.
+
+Trower distinguishes schematic expectations (long-term learned stylistic probabilities), veridical expectations (specific knowledge from repetition or familiarity), and within-group expectations (short-term regularities extracted from the current unfolding group). The thesis explicitly describes within-group expectations as yielding a range of values because several pitch and temporal regularities can operate simultaneously, producing a plurality of logical continuations. It also distinguishes low-level expectations (adjacency/range) from higher-level ones (scale degree/phrase boundary). This is a theoretical synthesis, not a direct test of multiple open gap-fill obligations.
+
+The adult experiment used 43 participants (34 completed the second session), a 26-note melody repeated four times in each of two sessions separated by one week, and continuous note-by-note expectedness ratings. Adults' overall expectedness ratings rose over repetitions (trial effect: F(3.642,120.184)=17.192, p<.001; session effect: F(1,33)=19.570, p<.001). The thesis interprets within-group expectations as remaining influential while veridical expectations strengthen with repetition and show a drop across the week-long break. This shows multiple sources of expectation can contribute over the same listening episode; it does not count simultaneously active skipped pitches.
+
+### An event can fulfil one expectation and create another
+
+**Bailes, Freya, Roger T. Dean, and Marcus T. Pearce (2013). “Music Cognition as Mental Time Travel.” *Scientific Reports* 3:2690. DOI: 10.1038/srep02690.**
+
+**Read:** full open-access article.
+
+Sixteen non-musician undergraduates (four men, 12 women; mean age 20.5) heard five chords in one key followed by a three-note arpeggio that challenged that key. The arpeggio notes occurred at 600-ms inter-onset intervals. Listeners rated the fit of probe tones presented immediately or after 1.8, 6, or 19.2 seconds. Expectations based on the most recent arpeggio remained significant at all four delays. For the more unstable stimulus, the influence of the opening tonality became increasingly visible in ratings after 6 and 19.2 seconds, consistent with retrospective integration of recent and earlier context. The authors interpret this as consolidation/reappraisal rather than simple sensory decay.
+
+This is useful evidence for layered, revisable context: the most recent local event and the earlier tonal context both remain relevant, and their relative influence changes over seconds. It is a tonal-probe task, not a test of multiple skipped notes. The persistence of a tonal context for 19.2 seconds must not be converted into a claim that an individual gap-fill expectation lasts 19.2 seconds.
+
+**Pearce, Marcus T., and Geraint A. Wiggins (2006). “Expectation in Melody: The Influence of Context and Learning.” *Music Perception* 23(5):377–405. DOI: 10.1525/mp.2006.23.5.377.**
+
+**Read:** cited and discussed in the literature; full article not reread in this audit.
+
+This is the statistical-learning model that compares expectations derived from a listener's learned melodic style with the immediate musical context. Alan Marsden's full 2012 discussion reports that the learning model fit earlier experimental expectation data better than simple proximity/reversal principles, and that adding reversal predictors did not significantly improve the fit. This is important as a competing explanation: multiple candidate continuations can be represented probabilistically without storing literal open gaps.
+
+### Time scale: what can and cannot be said
+
+The literature gives no single lifetime for “an open note.” It measures different things:
+
+- **Immediate local continuation:** I-R and two-factor studies ask which next tone is expected from the last one or two intervals. The relevant context is local; the experiments do not track a gap's survival across a long phrase.
+- **Short-term melodic context:** Bailes et al. found tonal/contextual influences across delays up to 19.2 seconds. That is a retained and reappraised tonal representation, not a skipped-note token.
+- **Repetition-derived expectation:** Trower followed a 26-note melody over eight presentations across two sessions a week apart. Specific expectations strengthened with repetition and weakened over the break; schematic and within-group expectations remained distinguishable.
+- **Long-term stylistic expectation:** learned statistical expectations can influence even novel melodies, but this is not a trace left by a particular leap.
+
+So: multiple kinds of expectation can coexist, and some context can remain influential for seconds or across repeated hearings. The duration, capacity, and ordering of multiple *gap-specific* expectations remain unknown.
+
+## Implications for the Muse's proposal and MEL
+
+1. Do not encode “leap = missing-note debt” as a fact. At most, encode a candidate local expectation distribution whose strength depends on listener training, learned style, register, pitch proximity, and context.
+2. Do not assume the skipped pitches are individually stored. A direction-reversal expectation, a distribution over next pitches, and a literal set of omitted scale degrees are different representational claims.
+3. Do not add LIFO ordering to a score until a direct experiment supports it. The idea is precise and testable, but at present it is a conjecture.
+4. Multiple expectations are plausible, but should be represented as competing, weighted possibilities (e.g. local contour, tonal function, learned motif, and timing) rather than a stack of open notes. A listener's current event can both satisfy one prediction and update the probabilities of later events.
+5. The question-answer hypothesis must therefore be tested against repeat and unrelated-phrase controls. A phrase that happens to sing notes skipped earlier may be a reply, but the present evidence does not show that listeners hear it as a reply *because* it completes the gaps in a particular temporal order.
+
+### Most important unresolved experiment
+
+The decisive study is not another corpus count of leaps followed by reversals. It is a controlled, listener-facing test of multiple gap openings and completion order, with exact pitch content held constant. Measure continuation expectation, perceived closure, felt reply, tension, and liking separately. Include both trained and untrained listeners and at least one culturally distinct musical-experience group. Preregister the LIFO-versus-FIFO contrast and the competing explanations (recency, tessitura, proximity, tonal stability, and learned style).
+
+## References and reading status
+
+- Bailes, F., Dean, R. T., & Pearce, M. T. (2013). Music Cognition as Mental Time Travel. *Scientific Reports*, 3, 2690. https://doi.org/10.1038/srep02690. **Full text read.**
+- Marsden, A. (2012). Position Paper: Counselling a Better Relationship Between Mathematics and Musicology. *Journal of Mathematics and Music*, 6(2), 145–153. https://doi.org/10.1080/17459737.2012.694713. **Full public preprint read.** (The PDF's first-page pagination appears misprinted as 145–143; journal citation is 145–153.)
+- Pearce, M. T., & Wiggins, G. A. (2006). Expectation in Melody: The Influence of Context and Learning. *Music Perception*, 23(5), 377–405. https://doi.org/10.1525/mp.2006.23.5.377. **Not reread; used through Marsden's discussion.**
+- Rosner, B. S., & Meyer, L. B. (1982). The Perceptual Roles of Melodic Process. *Music Perception*, 1(1), 1–11. **Not reread; details recalled from Deutsch's secondary account.**
+- Rosner, B. S., & Meyer, L. B. (1986). The Perceptual Roles of Melodic Process: Further Studies. *Music Perception*, 4(1), 1–11. **Not reread; details recalled from Deutsch's secondary account.**
+- Schellenberg, E. G. (1996). Expectancy in Melody: Tests of the Implication-Realization Model. *Cognition*, 58(1), 75–125. https://doi.org/10.1016/0010-0277(95)00665-6. **Abstract and bibliographic record read.**
+- Schellenberg, E. G., Adachi, M., Purdy, K. T., & McKinnon, M. C. (2002). Expectancy in Melody: Tests of Children and Adults. *Journal of Experimental Psychology: General*, 131(4), 511–537. https://doi.org/10.1037/0096-3445.131.4.511. **Full text read.**
+- Trower, H. L. (2019). *Repeated Music Listening: Mapping the Development of Melodic Expectations*. PhD thesis, University of Roehampton. **Full thesis read.**
+- von Hippel, P. (2000). Questioning a Melodic Archetype: Do Listeners Use Gap-Fill to Classify Melodies? *Music Perception*, 18(2), 139–153. https://doi.org/10.2307/40285906. **Abstract only.**
+- von Hippel, P. (2002). Melodic-Expectation Rules as Learned Heuristics. Proceedings of the 7th International Conference on Music Perception and Cognition, Sydney. **Abstract only.**
+- von Hippel, P., & Huron, D. (2000). Why Do Skips Precede Reversals? The Effect of Tessitura on Melodic Structure. *Music Perception*, 18(1), 59–85. https://doi.org/10.2307/40285901. **Full text read.**
+- Deutsch, D. (ed.). *The Psychology of Music*, chapter 10, “The Processing of Pitch Combinations.” **Secondary account consulted for Rosner & Meyer (1982, 1986); edition/page details should be verified before formal citation.**
