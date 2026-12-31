@@ -42,7 +42,7 @@ And in the body: over forty short piano pieces from ten tunes, the part of the b
 - *Against it:* others have explained the maze by a change of caution and not of memory (1989, and with pigeons 2008; abstracts).
 - **What nobody has tried:** a thing foreseen that must first be *made,* out of two others. *That is codes' D.* So codes' lean goes for one who knows the tie, as you and first principles have it, and print cannot speak for one who has to make it.
 
-**And there is a small law in it** *(mine; two lines; to be checked).* At a join let F be what he must keep of what has been, and B what he must keep of what is to come, in pieces, either of which would do. One who knows may choose:
+**And there is a small law in it** *(mine; two lines; checked by research vectors, 31 Dec: one law with codes' page 2).* At a join let F be what he must keep of what has been, and B what he must keep of what is to come, in pieces, either of which would do. One who knows may choose:
 
     what he holds  =  the smaller of F and B
 

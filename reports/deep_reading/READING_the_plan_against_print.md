@@ -12,7 +12,7 @@
 | *worth to his knowing it again* | **NO** | A tune heard once was known again as well after 195 other tunes as after two. **Only the very next one did harm** (2018, abstract, four trials) |
 | *worth to how it moves him* | **THIN** | one minute's rest kept people from tiring; mixing did not (16:24) |
 
-## 2. What that does to the plan *(mine; counted; to be checked)*
+## 2. What that does to the plan *(mine; counted; the counts 1, 5, 36 checked by research vectors, 31 Dec 17:4x)*
 Let the third singing pay the same however long the line has been away, *so long as one other line has come between.* Then, with any gain at all for a second singing at once:
 
 > **the best songs are all those, and only those, in which each line is sung twice running and comes back once more after at least one other line.**
