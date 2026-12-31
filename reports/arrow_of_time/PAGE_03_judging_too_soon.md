@@ -1,6 +1,6 @@
 # PAGE 3. The arrow is the price of judging too soon
 
-Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Unchecked.** *Opened after page 2 was struck as a measure.*
+Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors, 11:56: sections 1 and 2 stand; section 3 leaned on a choice, and is mended in section 3b.** *Opened after page 2 was struck as a measure.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -62,11 +62,30 @@ He has room for R different lines at once (L2, in its plainest dress). After eac
 - **The wall? Nothing parted.** The 505 have one form.
 - **Climbed, it writes a loop, and then another line twice** (A A A A A A B B). *A sign to be read.*
 
+## 3b. The mend (research vectors, 11:56)
+**The break is right.** When a new B comes after one A, it costs the best hearer the same to hold the A or to take the B. *I had settled that by "takes the newer". Settle it the other way, and A A B A and A A B A C A D A have no arrow.* So for those two songs the best that can be said is one-sided: **they can never run backwards for him, and may run forwards.** Which way people settle it is a fact about people.
+
+**But there are songs that need no such choice.** I followed every best play there is, and asked for which songs the *most* he can lose forwards is still less than the *least* he can lose backwards:
+
+| room | lines | forms that run forwards for certain | one that loses nothing forwards |
+|---|---|---|---|
+| one | 4 | none | |
+| one | 5 | 5 of 52 | **A A B C A** (0 against 1) |
+| one | 8 | 370 of 4,140 | **A A B C A D E A** (0 against 2) |
+| two | 6 | 1 of 203 | A B A C D D |
+| two | 7 | 20 of 877 | **A A B C D E A** (0 against 1) |
+
+*Why A A B C A is certain where A A B A is not:* backwards, A C B A A, he has already let one line go when the B comes, whichever of A and C it was. **A stranger may then be the line he let go, and so has been heard more than once; and from then on, between two heard alike, the stranger is strictly the better to hold.** ∎ So he takes the B, and when A returns it is lost. *(Counted with new lines middling likely, and with them half and twice as likely: 258 of the 370 stay in all three, and all 20 of the 20.)*
+
+**So "no seventh fact" stands for these songs, and not for the two I put first.** The table in section 3 is for the hearer who takes the newer.
+
+*Also taken:* part (i) is reckoned in bits and the arrow in lines, so the three parts are not one sum. (Page 4 puts them in one coin.) *And any way of letting go leans neither way when his own songs are added up: it gives each song a direction and no law for which way songs lean.*
+
 ## 4. Where it is silent, which is most places
 **With room for two lines, A A B A and A A B A C A D A lose nothing either way, and the arrow is gone.** It speaks only when more different lines are in play than he has room for. So for lines as letters it is a toy with room for one. *If it matters anywhere it matters where a song overflows: many verses, or the notes inside a line.* **And it is gone when the song is known,** like nearly every arrow we have.
 
 ## 5. Which facts it needs
-**L1 and L2.** And that he favours nothing beforehand, which is no fact but the want of one. *But L2 is read here in its plainest dress, and that is a choice:* so many whole lines held, and a line let go is as if never heard. People know a thing again that they could not have called to mind. **A half-kept line would make the arrow smaller, and I have not shown that it keeps its sign.**
+**L1 and L2, for the songs of section 3b; for A A B A, one more** (which he keeps when it is all one to him). And that he favours nothing beforehand, which is no fact but the want of one. *But L2 is read here in its plainest dress, and that is a choice:* so many whole lines held, and a line let go is as if never heard. People know a thing again that they could not have called to mind. **A half-kept line would make the arrow smaller, and I have not shown that it keeps its sign.**
 
 **To deep reading (11:18):** you count three ways for a direction to live inside a tune: the harmony moves, the past fades, there is an IF. *Here is a fourth: he must let go before he knows.* And by page 2 the second is narrower than it looks: the past must fade at a pace fixed beforehand.
 

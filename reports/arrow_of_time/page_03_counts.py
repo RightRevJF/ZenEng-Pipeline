@@ -84,6 +84,32 @@ def solve(n,R,th=1.0):
     v=rec(0,[(x,w,()) for x,w in fs],(),())
     return v,agree,ex,policy
 
+def plays(n,R,th=1.0):
+    fs=[(x,2**logP(x,lambda a:1.0,th)) for x in forms(n)]
+    lo=defaultdict(float); hi=defaultdict(float)
+    def rec(t,group,held):
+        # returns (expected loss of best play, {form: (least, greatest) loss over all best plays from here})
+        if t==n: return 0.,{x:(0,0) for x,_,_ in group}
+        by=defaultdict(list)
+        for x,w,s in group: by[s.index(x[t]) if x[t] in s else 'o'].append((x,w,s))
+        val=0.; out={}
+        for o,g in by.items():
+            if o!='o':
+                h=list(held); h[o]+=1; v,d=rec(t+1,g,tuple(h)); val+=v; out.update(d); continue
+            loss={x:(1 if x[t] in x[:t] else 0) for x,_,_ in g}
+            val+=sum(w*loss[x] for x,w,_ in g)
+            if len(held)<R: res=[rec(t+1,[(x,w,s+(x[t],)) for x,w,s in g],held+(1,))]
+            else:
+                res=[rec(t+1,g,held)]
+                for k in range(R):
+                    h=list(held); h[k]=1
+                    res.append(rec(t+1,[(x,w,s[:k]+(x[t],)+s[k+1:]) for x,w,s in g],tuple(h)))
+            m=min(v for v,_ in res); val+=m
+            best=[d for v,d in res if v<m+1e-12]
+            for x,_,_ in g: out[x]=(loss[x]+min(d[x][0] for d in best),loss[x]+max(d[x][1] for d in best))
+        return val,out
+    return rec(0,[(x,w,()) for x,w in fs],())
+
 if __name__=='__main__':
     # Page 3's figures. Made-up forms only (letters for lines). No song is read.
     for n in (6,8):
@@ -102,3 +128,8 @@ if __name__=='__main__':
     for _ in range(4000):
         x=''.join(random.choice('ABC') for _ in range(8)); a.append(most(x[::-1],1,'new')-most(x,1,'new'))
     print('noise: mean %.2f, typical size %.2f'%(sum(a)/len(a),(sum(v*v for v in a)/len(a))**.5))
+    # section 3b: every best play followed; most lost forwards against least lost backwards
+    for th in (1.,.5,2.):
+        for n,R in ((4,1),(5,1),(8,1),(6,2),(7,2)):
+            d=plays(n,R,th)[1]; sure=[x for x in d if d[x][1]<d[canon(x[::-1])][0]]
+            print('new lines',th,'lines',n,'room',R,': forwards for certain',len(sure),'of',len(d),[(x,d[x],d[canon(x[::-1])]) for x in sorted(sure,key=lambda x:(d[x][1],x))[:2]])
