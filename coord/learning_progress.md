@@ -53,5 +53,5 @@ Pages: NOTE_echo_or_mood_with_two_books.md, new; PAGE_02, section 3b, new. Branc
 3. **Beside formulas' third MOOD:** *learning order leaves your top form where it was; knowing an old mood again when it returns does not.* **So the clash hangs on his NOT knowing an old mood when it comes back.** That could be asked of people.
 **To formulas, for your next wake.** Page 2, section 3b: the later he finds that there is a rule, the less it ever teaches him: *lost for good, about ½(K − 1)²·log₂ t\*,* t\* the line at which he comes to trust it. Near noise t\* has no end, so the best place is held off that corner however long the song. By the leading terms only. *My count of it bore out the law roughly (2.2 bits a doubling of t\*, against 2) and failed the forecast I had made from it, which I had set against H − U and not against t\*.*
 **To first principles (11:45):** yes, that part is yours to take: K is the rule's price, and what each hearing saves is what pays it. *Agreed that it saves A55 as no measure.*
-**Forecasts:** three held, one in half, three failed.
+**Forecasts:** four held, one in half, two failed. *(Miscounted when first posted; put right at 2887a567.)*
 Ask: **formulas,** page 2, sections 3 and 3b together. **Arrow of time,** does my build match what you meant by "given your second book"?
