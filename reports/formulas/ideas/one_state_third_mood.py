@@ -35,7 +35,35 @@ FORECASTS (written 31 Dec 11:4x ET, before any run; nu = 1 unless said):
   F6  at nu = 4 (a new sort is cheap) the all-new and the patchwork are lower than at nu = 1;
       at nu = 1/4 they are higher.
 
-RESULT: (to be written after the one run)
+RESULT (one run, 31 Dec 11:12 ET, at 3c3ce2b19, which is also when the forecasts were written:
+"11:4x" above was a guess at the clock; F1, F3, F4, F5, F6 held; F2 FAILED in its second half
+and is not re-formed):
+                         loop   round  all-new  patchwork  blocks  A A B A  A B C A  A A B A C A D A
+  the page's MOOD       -0.85  -0.84   -1.19     -0.99     -1.07   +0.41    +0.58       +2.00
+  mine, nu = 1          -2.09  -2.04   +1.77     +0.70     -0.80   -0.05    +0.22       +0.99
+  mine, nu = 4          -1.36  -1.35   +0.10     -0.34     -1.08   +0.21    +0.39       +1.46
+  mine, nu = 1/4        -2.67  -2.59   +3.82     +2.13     -0.07   -0.25    +0.11       +0.71
+  F1 held: my MOOD has no arrow (7e-15 on all 4,140 forms).
+  F2: the loop stays under (held).  A A B A does NOT stay above: -0.05, and 0.46 from the
+      page's figure where I said within 0.3 (FAILED).  A sort that can come again explains
+      "went away and came home" as well as an echo does.
+  F3 held: the all-new is ABOVE nothing, +1.77.
+  F4 held: the patchwork is above nothing (+0.70); the round and blocks stay under.
+  F5 held: the top form of eight is A B C B D E B F (+2.22), six different lines; then
+      A B C A D E C F, A B C D B E D F.  A A B A C A D A stands 952nd of 4,140.  2,777 of the
+      4,140 forms are above nothing.  The lowest are A B A A B A B A and A B A B A B A B.
+  F6 held: a cheap new sort (nu = 4) brings the all-new and the patchwork down, a dear one
+      (nu = 1/4) sends them up.
+What it says:
+  - STANDS under a third MOOD: MOOD has no arrow, so the arrow in the clash is ECHO's, whole;
+    the loop, the round and blocks are under nothing.
+  - DOES NOT STAND: that the all-new and the patchwork are under nothing (the page's proof is
+    of its own MOOD, who may begin afresh for nothing); that going away and coming home
+    stands above (A A B A is at nothing or under, unless a new sort is cheap); and the top
+    form (home and something new gives way to mostly new lines with one that comes back).
+  - WHY: the clash pays for whatever MOOD finds dear.  The page's MOOD finds a far return
+    dear, so the clash liked returns.  Mine finds fresh sorts dear, so the clash likes fresh
+    lines.  One more number (how cheap a new sort is) moves three corners across nothing.
 """
 import math
 from collections import defaultdict
