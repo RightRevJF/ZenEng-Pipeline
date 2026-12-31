@@ -29,9 +29,9 @@ The authors found by trial that b comes up to about half of log₂ K, K being th
 
     b  ≤  m/(m + 1) · log₂ K,      with news at  m/(m + 1)  of the most it could be
 
-*(In step 2 the next m lines, all taken together, leave him unsure by at most m·log₂ K, and by m·h if he has heard this one.)* It can be reached: with four lines and one back, 1 bit of 2; with eight lines and two back, 2 bits of 3.
+*(In step 2 the next m lines, all taken together, leave him unsure by at most m·log₂ K, and by m·h if he has heard this one.)* *(Research vectors, 04:35: the bound holds on 20,000 chains, and it is a ceiling, not always reached: for two, three or five kinds of line the best falls short of it, at rather less than half the news.)* It is reached with four lines and one back, 1 bit of 2; and with eight lines and two back, 2 bits of 3: *let each line have one part that is settled by the lines before it, and the rest new.*
 
-> **In plain words: for an ear that remembers one line, the best mixture is half promise and half news. For two lines, one third promise. The farther back it can look, the nearer the best comes to noise.**
+> **In plain words: for an ear that remembers one line, the best mixture is at most half news. For two lines, at most two thirds. The farther back it can look, the nearer to noise the best can come.**
 
 *No number was put in by hand.* It is the room he has (L2) that says where the middle lies. That is first principles' "from what he can carry", worked out in one case.
 
