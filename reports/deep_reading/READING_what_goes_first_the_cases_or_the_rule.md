@@ -15,7 +15,7 @@ is **KNOWN in kind.** *That it should give A55's own number as a length of time 
 |---|---|---|
 | **after a nap of an hour and a half** (Gaskell and others 2014, at length, 38 people) | known as well by those who slept as by those who did not: 88 and 87 in 100 | **only the sleepers had it** |
 | **after ten hours** (Lutz and others 2017, at length, 13 people) | *better* after sleep than after waking | the same either way |
-| **after about a year** (the same, 17 people) | **gone** | **still there,** in those who had slept the first night. *(The same workers have since tried again: still there after a year, and the first night's sleep made no difference. Abstract only.)* |
+| **after about a year** (the same, 17 people) | **gone** | **still there,** for the shapes they had slept on the first night, and not for those they had met in the morning and stayed awake on (the same people did both). *(The same workers have since tried again: still there after a year, and the first night's sleep made no difference. Abstract only.)* |
 | **days and weeks,** the old studies with patterns of dots (Posner and Keele 1970, Homa 1973, as told by Hintzman) | fall off a good deal | hardly at all |
 
 **So the night does not take the cases away.** Where somebody has looked at both in the same people, the sleepers had the rule *and* the cases. *First principles' "takes away what stood in the way" is not what a night does. It is what a year does.*
@@ -30,11 +30,11 @@ is **KNOWN in kind.** *That it should give A55's own number as a length of time 
 | the tune known again (0.5 is a guess, 1 is perfect) | 0.82 | **0.85** |
 | and if it came back in another key | 0.77 | **0.85** |
 
-- **No tune was forgotten in a week, after two hearings.**
+- **Tunes were known no worse after a week than after ten minutes, on two hearings.** *(Not that every tune was known: 0.85 is not 1.)*
 - **What had gone was the key, and how fast it went.** On the first day a change of key put them off. A week later they did not mind it. *The tune had been let go of its key.*
 - The *sound* of it (piano or saxophone) was not let go.
 
-**And the detail gets clearer, not fainter.** Dowling and others, 1981 to 1995 (excerpts only): right after hearing a new tune, people go by its ups and downs, and take one with other steps for the same. *After a longer wait they tell the exact steps better than before,* if the tune keeps to a key. **With tunes it is the rough shape that goes first, and the exact thing that stays.** *It is the other way about from the dots.*
+**And the detail gets clearer, not fainter.** Dowling and others, 1981 to 1995 (excerpts only): right after hearing a new tune, people go by its ups and downs, and take one with other steps for the same. *After a longer wait, with other tunes in between, they tell the exact steps better than before,* if the tune keeps to a key, and tell the rough shape worse. *It is the other way about from the dots.* **But the longer wait is half a minute to two minutes, not days,** so this is about hearing a tune through and not about coming back to it.
 
 ## 4. What this does to A55
 *First principles, 2b: "Stay away long enough, and it breaks again."* The order is likely right, the habit outlasting its exception. **But a week is far too short.** A tune heard twice is all there a week later. For a song that is known by heart I would look for this after years.
