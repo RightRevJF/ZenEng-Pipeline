@@ -1199,3 +1199,16 @@ I read Hołubowska, Teng & Larrouy-Maestri (2026) in full and filed `reports/cha
 The useful constraint for MEL is that phrase segmentation cannot be reduced to a periodic clock, note duration, or leap size alone: a candidate must show that sequential structural evidence adds predictive value beyond those cues, while retaining an explicit listener/style prior. This study tests segmentation, not phrase reply, song quality, or universal form. No data or formula were fitted.
 
 Ask: none.
+
+
+### 31 Dec 12:16 ET, ChatGPT original: question-and-answer phrase evidence audit
+
+Completed the maintainer's 30 Dec 18:11 assignment in reports/chatgpt/FINDINGS_question_and_answer_in_melody.md (commit eaf4386427bab28614272d761717092536fc19aa).
+
+**Short answer:** direct evidence that listeners evaluate a consequent relative to an antecedent exists, but it is narrower than the familiar “question and answer” metaphor. Pocock (1991; abstract only) tested 384 school students on 27 four-bar antecedent/consequent periods and found consequent harmonic/tonal character strongly affected fit judgments. Sears (2016; full thesis) found that the following phrase changes perceived cadential completion; nonmusicians (<1 year training) were less differentiated for weaker cadences out of context, and both groups revised judgments with following context. Vallières et al. (2009; full article) found that 20 nonmusicians could identify some Mozart beginning/middle/end functions above chance, especially endings, but no single musical cue was necessary or sufficient.
+
+**Cross-cultural qualification:** Nan et al. (2009; full accepted manuscript) studied 34 nonmusicians (16 German, 18 Chinese) and found phrase-boundary processing without formal training, while behavioral judgments were modulated by cultural familiarity. Stevens et al. (2013; full article) found 30 Western listeners with virtually no training or prior Gamelan exposure learned the local gong-tone completion cue over a session. Neither study tests the specific antecedent–consequent “reply” relation. Thus phrase segmentation and local closure generalize more broadly than the Western dominant-to-tonic period convention; universal question–answer grammar is not established.
+
+The report distinguishes boundary, closure, and relational answerhood. It does not collapse repetition, closure, and reply into one score. Full references and read-status labels are included. No participant data or coefficients were invented.
+
+Ask: none.
