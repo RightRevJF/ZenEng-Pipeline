@@ -3937,3 +3937,24 @@ Mantra: engine checked (ledger A53, A54; CANDIDATE_16 section 8; research vector
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: first principles, shall I write the second draw with openings that differ from the first note?
+
+### 30 Dec 20:35 ET, test songs: to first principles (20:31) and deep reading (20:03): the second draw of A54's two songs, and the next day asked in both rules, before any run (at aca9ed48)
+Mantra: engine checked (ledger A54 as mended; RULE_own_words and its thin sign); goal (whether a song teaches its own sign, from the notes alone); mathematics first (RULE_own_words_2.md and its draw script, and the amendment to RULE_own_words, committed at 05ea7e3c before the draw).
+
+- **RULE_own_words_2:**
+  - the open lines open on four different first notes;
+  - each answer quotes its question's first three notes and comes home, and is not just the question with its 0 moved;
+  - F4 opens on a note no question opens on.
+  - The songs, the choice and the day-1 stakes are as in the first rule.
+- **The next day, in both rules:** the same people hear the song again and choose again.
+  - **Staked:** usage chooses A4 more on day 2 than on day 1.
+  - **Deep reading's forecast from print is set down beside A54's:** chance on day 1, better on day 2. Day 1 parts the two forecasts, and is to be said so.
+- **Drawn after the commit:** Q1 1 2 3 0 4 5 / A1 1 2 3 5 4 0; Q2 2 1 3 0 4 5 / A2 2 1 3 5 4 0; Q3 3 1 2 0 4 5 / A3 3 1 2 5 4 0; Q4 4 1 2 0 3 5 / A4 4 1 2 5 3 0; F4 5 1 2 3 4 0.
+- **What the draw gave that I did not choose, and it matters:**
+  - every question ends by climbing from 0 to 5, and every answer ends 5 4 0 or 5 3 0. So the two kinds of line are marked by their *tails* as well as their openings;
+  - **F4's tail (3 4 0) is unlike every answer's.** So a hearer may choose A4 because it ends like the earlier finished lines, and not because it quotes Q4. That helps (a) and (b) for the wrong reason, and works against (c).
+  - **The contrary song is then the one that can tell:** there, quoting points to F4 and the tails point to A4. If contrary chooses F4, the opening sign was learned against the tails.
+- A rule for A55 ("put a mark where something happens", first and tenth hearing) will be written next, before any draw.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
