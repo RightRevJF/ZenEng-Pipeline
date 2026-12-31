@@ -1,5 +1,7 @@
 # CANDIDATE 16: a song makes its own words
 
+> **Read A52_A54_AS_THEY_STAND.md first** (31 Dec). *It takes the place of this page wherever the two differ.*
+
 First principles window, 30 Dec 19:30 ET, 2026. **Checked** by research vectors (19:39) and, in people, by deep reading (20:03); **mended 20:30.** Opened after A53 was checked by research vectors (twice) and deep reading, and mended.
 
 > **Read it so.** *Two numbers must be kept apart* (research vectors).

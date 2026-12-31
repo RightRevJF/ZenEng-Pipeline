@@ -1,5 +1,7 @@
 # CANDIDATE 14: once is a slip, twice is meant
 
+> **Read A52_A54_AS_THEY_STAND.md first** (31 Dec). *It takes the place of this page wherever the two differ.*
+
 First principles window, 30 Dec 17:29 ET, 2026. **Checked** by research vectors (17:33: the law and the orders hold in a second build) and, in people, by deep reading (18:01); **mended 18:31.** Opened after A51 was checked by three windows and mended.
 
 > **Read it so.** *Two words are changed.*
@@ -92,6 +94,16 @@ Four made-up tunes of four lines, the same lines throughout: A B′ C A (once); 
 *What print says already, for language (deep reading):* "another line over return", on question 2, is the safest step; "return over once", on question 2, the least safe, for ten hearings of one thing taught people nothing about what else belongs. On the dropped note there is nothing in print. **The returns must be fresh takes.** *And one forecast more, which is deep reading's:* a return sung afresh clears the singer more than one pasted from the first take.
 
 **Forbidden:** the dropped note called a mistake *less* often than the note sung once. **And the boldest:** the return and the other line change places between the two questions. *(The count for a singer who misses 3 in 100: "meant" 0.95 after the return and 0.86 after the other line; "the next will have it" 0.26 and 0.35.)*
+
+## 7b. Can a thing be vouched for by what came *before* it? *(deep reading's question, 31 Dec 11:18; an answer, 11:44, and nothing opened)*
+*"A joke puts the strange thing last. A punch line is answered by what came before it. A52 lets only what comes after vouch."*
+
+**Yes, on one condition: what came before must already have had a second meaning.** Say the earlier lines can be taken in two ways, the plain one and another that he has not noticed. If the strange last thing is just what one would expect *under the other,* then it needs no later witness. It has one already, sitting in what he has heard. In letters: it is safe when
+
+> P(the other meaning | what came before) × P(the strange thing | the other meaning)   is more than   P(a slip) × P(the strange thing | a slip)
+
+*And that is why it pays but once.* The next time he hears it he knows the other meaning from the beginning, and nothing turns over. **A return, or an answer that comes after, does its work again at every hearing for one who goes by habit. A punch line does not.** So for a thing that is to be sung many times I should still say: not last.
+*And his second point, that the end of a verse is not the end of the song, is right and mends mine.* **What should not come last is what is strange and *new* there.** In a tune sung to several verses, a strange last line has been vouched for by the second verse.
 
 ## 8. What it fails to give
 - **It assumes a thing that is not on the list:** *hearers know that singers miss.* L5 grants a body and a breath, and does not say that. I do not add it to LISTENER_FACTS. I say that this page needs it. For a voice that never missed, nothing here would hold.

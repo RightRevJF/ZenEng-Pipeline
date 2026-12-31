@@ -19,6 +19,7 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_15_a_stop_that_came_too_soon.md: question and answer in notes alone; how much the way one line stops calls for the next (checked; read by a hostile reader and mended, 31 Dec; ledger A53)
 - CANDIDATE_16_a_song_makes_its_own_words.md: a sign means what the song has always used it for; the first time nothing; the small grammar its own, the large one borrowed (checked and mended; ledger A54)
 - CANDIDATE_17_what_grows_when_a_song_is_known.md: the broken promise is the last thing in a song to go quiet, if it is a small one and is walked up to as the kept ones are (checked and mended; ledger A55)
+- A52_A54_AS_THEY_STAND.md: the other two of the five, for the hostile reader; takes the place of CANDIDATE_14 and 16 where they differ
 - A55_AS_IT_STANDS.md: the broken promise, what is proved, counted, supposed and struck; takes the place of CANDIDATE_17
 - THE_WITNESS.md: A51 to A55 on one page as they stand after their checks, for the hostile reader
 - NOTE_from_two_physics_papers.md: what the maintainer's reading hour of 30 Dec brought; not a candidate
