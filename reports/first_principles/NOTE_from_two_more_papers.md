@@ -28,5 +28,8 @@ A6 says that every likeness, summed, is the same forwards and backwards. Shalizi
 
 **What it would say to us.** A song and the same song backwards tell equally much. *Do they take equally much to carry?* If a song is lighter to carry in the way it was written, that is an arrow which needs no home note, no breath, and no custom. It would be the first of its kind that we have had, and it would have to be counted, both ways, on made-up tunes. *I do not know which way it would come out, or whether it would come out at all.*
 
+*Added 31 Dec 00:32, after reading the paper that measures it* (Crutchfield, Ellison and Mahoney 2009, "Time's barbed arrow"; the whole, through a reader). **It is so, and they give a case.** A small random stream, made by a rule: forwards 1.52 bits must be held to follow it as well as can be, backwards 1.85, and what past and future tell of each other is 1.25 both ways. *They also show that how much must be held can be great while how much is told is next to nothing, so a count of what is told can miss most of what is there.* **That is a fair warning about nearly every measure we have had.**
+**Two things stand in the way,** and I would sooner write them here than find them later. (1) Theirs is a stream that never ends and never changes its ways. *A song is short and has a beginning and an end.* What must be held to follow eight lines depends on who is following. (2) They give no rule for which streams are lighter one way. It must be counted each time. **So seed two is a harder thing than I made it sound,** and it stays second.
+
 ## 4. Which first?
 Seed one, if I am let. It speaks to the wall, and it uses facts that are already half granted: a body sings, often in company, and bodies miss.
