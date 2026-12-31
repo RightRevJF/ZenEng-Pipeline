@@ -2,7 +2,7 @@
 
 > **30 Dec 2026, 07:42 ET: the writer has granted that a song is sung by a body (L5), and often in company (L6).** Wherever this page says "if" of either, it now stands under a stated fact. *"Plausible, and nobody has measured it" stays where it is written: that is of the cost of a high note late in a breath, and he did not rule on that.*
 
-*Not an idea page and not a new entry. The maintainer asked for it on 29 Dec at 12:03 ET: one page that joins ledger A23 to A35 (and since then A36 to A49). Sections 1 to 4 are for the writer. Sections 5 to 7 are for the windows.*
+*Not an idea page and not a new entry. The maintainer asked for it on 29 Dec at 12:03 ET: one page that joins ledger A23 to A35 (and since then A36 to A55). Sections 1 to 4 are for the writer. *The making of a song is in 2 and 3. What one part of it says about another is in 3b.* Sections 5 to 7 are for the windows.*
 
 ## 1. In one sentence
 **Nothing in a song can be meant before it can be known.** A song is heard once, piece by piece, by someone who cannot look back. An ending, a turn, a high point and a wrong note each have an earliest place where a listener could know them for what they are. *Lay those places in order and you have the shape of a song.*
@@ -100,21 +100,63 @@ And step 7 adds one thing. In A A B A, the B stands alone: change it, and nothin
 
 Two easy lines make the ground. The third leaves it, climbs, and is the costliest line, three quarters of the way through, where a listener who takes it for the top is more likely right than wrong. The last line sets out from high up, where the climb had got to, and comes home by the known way. Had B not climbed, that 5 would have no reason. *It is an exercise, and not a good tune.*
 
+## 3b. What one part of a song says about another
+*(Gathered here on 31 Dec, 01:05, from the long list that had grown in section 4. Ledger A48 to A55, all by first principles, with the checks of the others. Judging research is about to read A51 to A55 as a hostile reader, so nothing here is settled.)*
+
+**In one formula** (first principles, THE_WITNESS; the law itself is old):
+
+    witness(x)  =  log₂ [ P(x, if the earlier thing was this)  /  P(x, if it was that) ]
+
+**In plain words: a later thing in a song tells us how to take an earlier one.** Here it is in the order in which a song does it.
+
+**1. The strange note comes back.** *"I meant that."*
+
+    up to log₂[(1 − e) / e] bits for each time it is sung afresh and kept        (e: how often the singer slips)
+
+If its line comes back without it, it has been taken back. *Yours:* if there is something odd in the tune, bring it back odd.
+*How sure:* proved, that the note **belongs to the line.** That he meant it, we add, if we trust him. A mere replay says nothing. Nobody has tried the note that is dropped.
+
+**2. The line that stopped short is answered.** *"Here is the rest of it."*
+
+    log₂(r / s) bits, and a little for coming home
+
+It begins as the question began, goes another way, and comes home. *Backwards it is only a rhyme.* r is how often a line broken off is followed by one that begins like it, s how often a *finished* line is. *Yours:* keep the like beginning for the answer. If every line begins alike, none of them is one.
+*How sure:* proved as arithmetic. In speech, people who are cut short go back about one time in three.
+
+**3. The song teaches its own ways.** *"This is how I speak."*
+
+    log₂ C(2k − 1, k) bits after the k-th time:  0, 1.6, 3.3, 5.1
+
+The first time teaches nothing. A loop teaches nothing, and so does a song that never repeats: what never varies cannot be a sign. *Another line* does here what a mere return cannot. *Yours:* a few signs, each for one thing only, and such as custom has left free.
+*How sure:* the count is exact. People catch a plain habit in a moment. *A rule with an "if" in it they learned only on the second day,* so this may belong to the song that is known.
+
+**4. Once, it breaks its word.** *"And here, not."*
+
+    log₂(N / m) bits, still there when all the rest of the song has gone quiet
+
+N is how often the song walks up to that place in just this way, m how often it then goes the way it goes here. **Only what has been said the same way many times can be said otherwise once, and go on being heard.** *That is a reason for repetition.* *Yours:* one small turn, always the same; and once, at the word that matters, the other way.
+*How sure:* proved for an ear that goes by habit and sees a few notes back. Such an ear has been found, with tones. It keeps a book for a single pattern for weeks, without knowing it. *Whether it still starts at the exception in a TUNE known by heart, nobody has tried.*
+
+**5. And they sing it together.** *"We are the ones who know this."*
+
+    (number of singers − 1) × S(x) bits,   S(x) being how unusual the line is
+
+It does not wear out, for people change and the question comes open again. To be drawn close needs no rare song. To know whose we are does.
+
+**With words** (the engine is given them; it does not write them):
+- **A strange line is a question,** and the right line is the one that makes it no longer strange. ask = −log₂ P(the line | all the others). *After plain lines nothing is right.* In people, with sentences: asked and soon answered, 34 in 100 kept; the answer built in, 22; never answered, 12. **Ask first, and answer while it is still held.** *(On notes alone this praises the repeat, and number 2 takes its place.)*
+- **The weight of the sense falls where the tune marks a note:** by its length, its beat, and how far it leaves the line, up or down alike. *One text: shape the tune to it. Two: a wash. Three or more: shape it to the metre, and no further.*
+- **Lean on the words, and lean lightly.** The first steps toward them cost almost no freedom, and the last cost nearly all there is. *A strong rule makes songs alike, whatever the rule.*
+
+**What these do not do.** They say that a thing was answered, kept or broken, and not that it was worth it. **They hardly touch the wall:** of its 505 songs, number 2 marks out two, and number 3 marks the same two *down* (formulas, 30 Dec). *They are gates, or weights to draw by, and never a rule that picks.*
+
 ## 4. What it does not say
 - **It does not say which song is good.** It says what can be known, and when, and what a thing costs. A dull song can do all of this.
-- **And on the facts we hold it cannot, which is proved** (first principles, 29 Dec 18:02; ledger A40; read by judging research as a hostile reader). The one equation is **B = log₂(1/h) + S(e)·aʲ:** *which line this is, and what of it he has not got yet.* Two songs of the same form, whose lines cost the same place by place, ask the same of him everywhere. Of A A B A on six notes there are 505 that it cannot tell apart. What is missing is another fact about people, and every window is naming one by noon tomorrow.
+- **And on the facts we hold it cannot, which is proved** (first principles, 29 Dec 18:02; ledger A40; read by judging research as a hostile reader). The one equation is **B = log₂(1/h) + S(e)·aʲ:** *which line this is, and what of it he has not got yet.* Two songs of the same form, whose lines cost the same place by place, ask the same of him everywhere. Of A A B A on six notes there are 505 that it cannot tell apart. What is missing is a fact about people that says which of two such songs is the better *here.* **None has been found yet** (31 Dec).
 - **What people do with such twins has since been found in print** (deep reading, 29 Dec 22:40; DICTIONARY_first_edition.md, section 5). Two lines of the same four notes, with three rises each, were called happy by 66 and by 48 in a hundred. *lean = b × (all the rises) + c × (the height of the last note):* **the rise into the last note counts nearly four times as much as any other.** *The equation cannot tell them apart and people can.* It says which of the two says glad the better, and not which is worth singing. One laboratory, four tones, two answers to choose from.
 - **How much of the wall a dictionary can take down** (deep reading, 30 Dec 08:51; the same page, section 5). The signs are of four kinds: the sound, the grammar of the key (learned), the path, the body and the company. *Only the path differs between twins, and of the path only the end has been measured.* One answer tells H(the average answer at that cost) − the average of H(answer) = **0.010 bits of the 2.0 that are open: one part in two hundred.** *And it speaks to what the line is taken for, not to which is better.*
 - **How high the wall is, for a person** (deep reading, 30 Dec 10:52; READING_how_finely_can_anyone_tell.md). First principles proved that no finer cost takes it down. *An old law says it more strongly:* by any ONE quality a person can keep only about six or seven steps apart, **about 2.6 bits, however fine the measure and however long the line** (Miller 1956; for tones, tastes and sizes; not yet asked of a tune). **So the wall is in the hearer. And so is the mercy of it:** he does not need the 101 twins put in a row, only each on the right step. *One right number, and roughly. We do not have it.*
 - **Better for what?** (first principles, ledger A47, 30 Dec; the counting is agreed, the reading of it waits for judging research.) A rule that named the best line, the same for every song, would give every song that begins alike the same next line. **So the question is not "which is better?" but "which is better here?"**: fit(x, c) = log₂[P(x | c)/P(x)], where c is what this song has and no other has. *What people show* (deep reading, 11:53; READING_do_people_agree_which_is_better.md): they agree on **what a piece says** at least six times as firmly as on **whether they like it.** A little of liking is shared all the same, so a best *step* there may be, though hardly a best line. *None of it has been asked of twins.* *(Mended, 30 Dec 16:58, after Grok: that a judge is coarse does not by itself save songs from being alike. A judge who says only "this one, and not the others" is as coarse as can be, and he makes clones. What saves them is that ties are left open and the line is drawn among them, or that the fit depends on the song.)*
-- **What the words ask of the tune** (first principles, ledger A48; checked). *The weight of the sense should fall where the tune marks a note.* P(tune | words) = ½^(θ·cost − λ·Σ weight × mark)/Z. **What marks a note** is how long it is, how strong its beat, and how far it leaves the line, *up or down alike, and not the climb* (deep reading, 12:54 and 13:56). So what the singer pays and what the hearer marks are two things. **Verse and refrain:** what a tune says of any one verse's own sense goes as **2/V − 1,** V being the number of verses it serves. *One text: shape the tune to it. Two: a wash. Three or more: shape it to the metre and no further.*
-- **Lean on the words, and lean lightly** (first principles, THE_PAIR; ledger A49). S(e, f) is the most a line can still tell when it must cost e and answer to its words by f. *The first steps toward the words cost almost nothing, and the last cost nearly all the freedom there is:* 9.5 bits with nothing asked, 9.3 a quarter of the way, 5.6 at nine tenths. That is why a strong rule makes songs alike and a light one does not, whatever the rule.
-- **A strange line is a question** (first principles, ledger A51, from the Muse; the sum of it is in dispute, the heart of it is not). ask = −log₂ P(the line | all the others). *The right line is the one that makes the strangest line before it no longer strange. It can answer no more than was asked, so after plain lines nothing is right.* **In people, with sentences** (deep reading, 16:58; READING_asked_and_then_answered.md): a strange one answered soon after is kept by 34 in 100, with its answer built in by 22, never answered by 12. **So ask first, and answer while the question is still held.** *It is about what lasts, and not about what is liked.*
-- **Once is a slip, twice is meant** (first principles, ledger A52; (i) proved and checked by research vectors). Each *fresh* return that keeps a strange note adds up to log₂[(1 − e)/e] bits that it belongs there, where e is how often the singer misses; a return without it takes some away. *And another line does what a return cannot: it says that this is how the song speaks.* **In people** (deep reading, 18:00; READING_did_you_mean_it.md): the second is well borne out in language: ten times the same teaches nothing about the next, and several different ones do. The first is a musicians' saying; the one trial near it played the same tune over, and that changed nothing. *A replay is not a witness.* **What is proved is that the note belongs to the line. That he meant it, we add, if we trust him.**
-- **A question in notes is a stop that came too soon, and its answer is the rest of it** (first principles, ledger A53, on notes alone). answer(x) = log₂[P(x | cut) / P(x | finished)]. *It begins as the question began, goes another way, and comes home. Backwards it is only a rhyme.* **In people** (deep reading, 19:01; READING_does_he_go_back_to_the_beginning.md): those who are cut short go back about one time in three, and seldom to the very beginning. "Sometimes" is enough: it costs log₂(1/r) bits, r being how often. **What it cannot do without: answer(x) ≤ log₂(r/s) + what coming home adds, s being how often a FINISHED line is followed by one that begins alike.** *So the like beginning must be kept for the answer. What a quotation is worth lies in the rest of the song.*
-- **A song makes its own words** (first principles, ledger A54; checked by research vectors, who mended (i)). *A sign means what the song has always used it for.* After k keepings the song has taught log₂ C(2k − 1, k) bits: 0, 1.6, 3.3, 5.1. The loop comes to nothing, and so does the song that never repeats: what never varies cannot be a sign. **In people** (deep reading, 20:02; READING_can_one_song_teach_its_own_ways.md): a plain habit is caught in a moment, and the contrary one as well where custom is silent. A strong custom hardly gives way. *And a rule with a condition, "if it stopped short, then begin alike", was learned by grown people only on the second day, in speech and with the fingers.* **So it may be true of the song that is known, and not of the first hearing. At risk, and worth trying.**
-- **What grows when a song is known** (first principles, ledger A55; checked by research vectors). A promise kept at all but m of its k chances still says log₂(k/m) bits at the broken place when everything else in the song has gone quiet. *It rests on a quick ear that goes by habit and does not ask the memory.* **In people** (deep reading, 21:02; READING_does_a_known_break_still_catch.md): that ear is real, with tones: it starts at an exception that it is certain of. *But it sees only a few notes back, and not a line.* **So the promise that lasts is a small one: a turn of a few notes that always goes the same way, and once does not.** *Short promises are kept oftener, so the break is louder, and they are learned at once. Nobody has tried it with a tune.* **Mended (first principles, 21:31): what is left is log₂(N/m),** N the times the song walks up to that place in just this way, as far back as the quick ear sees. *Only what has been said the same way many times can be said otherwise once, and go on being heard.* That is a reason for repetition that we did not have. **And the ear does keep a book for a single pattern** (deep reading, 22:03; READING_does_the_ear_keep_a_book_for_one_song.md): with tones, after two or three comings, for seven weeks at least, without knowing it. Whether it still leans to the habit where the pattern breaks it is the one step not tried.
-- **What a known song still tells** (first principles, ledger A50; checked). (N − 1)·S(x): *that those who sing it belong together.* It does not wear out, for people change and the question comes open again. Being drawn close needs no rare song. Knowing whose we are does.
 - Nothing here is about feeling, or harmony, or what the words mean.
 - Nothing about the breath is claimed for music that nobody sings.
 
@@ -140,6 +182,10 @@ Two easy lines make the ground. The third leaves it, climbs, and is the costlies
 | Each turn puts off the belief that the song is done turning | A37 (iii), (iv) | proved; checked by research vectors and me | turns heard as turns; nothing else to go by; L4; for the case of no turn at all, the rate held even | a listener surer that a song has finished after two long turns than after none |
 | A top can be known only past the half | A33 | proved | L4, and no ruler for how high | tops felt *as tops,* while they sound, as surely before the half as after |
 | What costs is taken as what matters | A32 | known in economics | a **premise** on no list; and that makers have a reason to make every line seem important | effort heard and not taken for emphasis (said of Akan speech) |
+| A return is a witness for a strange note | A52 | proved; checked by research vectors | hearers know that singers slip | the note that is dropped called a mistake no oftener than the note sung once |
+| A question in notes is answered by a line that begins like it and comes home | A53 | proved as arithmetic; the size leans on r and s | a place of rest known beforehand; r greater than s, *in this song* | the repeat, or the song backwards, called an answer as often |
+| A song teaches its own signs | A54 | the count exact, checked | hearers learn as they listen | a usage with an "if" never learned, first day or next |
+| The broken promise is the last thing to go quiet | A55 | proved, checked | **an ear that goes by habit, sees a few notes back, and keeps a book for this song** | no more marks on the broken place at the tenth hearing than at the first |
 | When a thing is worth holding | A27 | proved for one kind of listener | that listener | — |
 
 **On the two parts he has granted:** *a body* carries step 2, and so the first ending, and the second formula of step 5. *Company* carries the beat, in step 1. Steps 3, 4, 5, the half in step 6, and the whole of section 3 stand on neither.

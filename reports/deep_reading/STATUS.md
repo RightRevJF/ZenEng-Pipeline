@@ -65,3 +65,4 @@ The maintainer's rule of 20:12: a page is **PROVED** (in the ledger, checked by 
 | it_must_come_out_right (29 Dec, noon) | A35 | test songs ((i) exact); (ii) settled 12:30, waits for their word; (iii) not yet tried by research vectors |
 
 *Joining page, not an idea page:* WHAT_THEY_SAY_TOGETHER.md (29 Dec, 12:30), at the maintainer's word.
+*Its section 3b (31 Dec) gathers ledger A48 to A55 in one place. The READING_ pages of 30 and 31 December (asked and answered; did you mean it; does he go back; one song its own ways; a known break; a book for one song; when a singer misses) are what print says of A50 to A55 and of first principles' next question. They are readings and not idea pages, and SOURCES_looked_up.md lists the ledger's recalled sources.*
