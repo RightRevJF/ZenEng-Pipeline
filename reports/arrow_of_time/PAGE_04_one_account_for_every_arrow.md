@@ -8,6 +8,8 @@ Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Checked by
 
 ---
 
+> **A mend, 31 Dec 14:58, from deep reading's print (14:21).** *What a hearer awaits is weighed in bits; what he holds is counted in pieces.* **So the first line, what he pays, is in the right coin. The second, what he holds, is right as mathematics and is not how people carry.** With that, section 4 (1) falls: I had said that codes' kind of arrow is the one to press, since it hangs on the song alone. *In pieces it may not be there: for the small rule it is not.* **What is left standing in the right coin is "missed",** the arrow of page 3, which was counted in whole lines from the start. Page 6 goes on from there.
+
 ## In five lines
 - **Two lines of account, true of any hearer and any songs.** One for what he pays, one for what he carries. *The part that belongs to the songs is the same both ways. Only his faults are not.*
 - There are three faults: what he **missed,** what he **believed wrongly,** and what he **held for nothing.** Every arrow in a total, on any of our pages, is a difference in one of these.

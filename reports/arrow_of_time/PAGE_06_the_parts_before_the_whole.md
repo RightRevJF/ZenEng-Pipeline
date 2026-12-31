@@ -1,0 +1,73 @@
+# PAGE 6. The parts before the whole
+
+Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Unchecked.** *Opened after page 5 was checked and mended.*
+
+**Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+**Engine and ledger checked:** L1, L2; ledger A1, A9 to A12, A46, B1, F2; deep reading's READING_what_is_holding_counted_in (14:21); first principles' small rule, second draft; my pages 3 to 5. *No page of ours was found that says this, under "parts", "whole", "starting small" or "Lempel".* Made-up notes only. No song opened.
+
+**It leans on a word that has not been granted.** *L2 says that a hearer holds only so much. This page reads it as deep reading and first principles now do: he holds a few PIECES, and what he already knows is one piece.* Without that word there is nothing here.
+
+---
+
+## In five lines
+- **What cannot be undone in a hearer is that several things have become one.** Once he knows a figure it is one piece, and he does not go back to hearing it as three.
+- **So a line is as heavy as the fewest pieces it can be cut into, of those he already knows.**
+- **Sing the parts and then the whole, or the whole and then the parts: in all it weighs the same. The heaviest moment does not** (PROVED).
+- **A hearer with room for three things can be brought to follow a line of nine notes, or of twenty-seven, if its parts come first.** Turned round, the same song asks nine of him at once, or twenty-seven, and he is lost at the first line.
+- **It is a wall and not a reason.** It says what can be followed. It gives no middle.
+
+## 1. The formula
+> ## load of a line = the fewest pieces it can be cut into, each piece one note, or a stretch he has heard in an earlier line
+> ## arrow = (the heaviest line, sung from the end) − (the heaviest line, as it is sung), in pieces
+> **In plain words: how much more the song asks of him at its worst moment when its lines come in the other order.**
+
+*Turning round the notes inside the lines as well changes nothing:* a line cut into stretches, read backwards, is the same cuts read backwards. ∎ So the arrow is all in the order of the lines.
+
+*In my field's words:* to make one piece of three is to throw three states into one, and that is the one step that has no way back. *In another field it is KNOWN:* the fewest pieces of this kind are Lempel and Ziv's, on which the squeezing of computer files rests. That their number can change when a text is turned round is known too, and it can come near to threefold.
+
+## 2. What it gives
+| the lines, in order | as sung | from the end |
+|---|---|---|
+| **0 1 2 · 4 3 5 · 6 8 7 · 0 1 2 4 3 5 6 8 7** | 3, 3, 3, **3** | **9,** 1, 1, 1 |
+| **0 1 · 0 1 2 · 0 1 2 3 · … up to eight notes** | 2, 2, 2, 2, 2, 2, 2 | **8,** 1, 1, 1, 1, 1, 1 |
+| nine figures of three, three lines of nine, one of twenty-seven | 3 every time | **27,** and then 1 every time |
+| loop | 4, 1, 1, 1 | the same |
+| round of three | 3, 3, 3, 1, 1, 1 | the same |
+| all new | 4, 4, 4, 4 | the same |
+| A A B A in letters | 4, 1, 4, 1: heaviest 4 | 4, 4, 1, 1: heaviest 4 |
+
+**An arrow? Yes,** and there is no top to it. **In letters there is none:** copies do not build. *It is in the notes, where a line is made of pieces of other lines.*
+
+## 3. Two small laws
+**(i) In all it is the same; at the worst it is not. PROVED.** *Let a whole of w notes be cut exactly into k parts that share nothing.* Parts first: they weigh w between them, and then the whole weighs k. Whole first: it weighs w, and then each part weighs one, k in all. **Both ways w + k.** The heaviest moment is w one way, and the other way the longest part or k, whichever is more. ∎
+
+*If the whole uses one of its parts twice, parts first is lighter in all as well (8 against 10 in a made-up case). If the parts overlap in it, whole first is (8 against 9).*
+
+**(ii) How far he can be brought. PROVED.** With room for R pieces and no line ever over it, a line can be at most R times as long as the longest before it. **So n lines can bring him to a line of Rⁿ notes, and no further.** From the other end, the first line must fit in R. ∎
+
+> **What this says of order.** *A thing that fits in his hand may be given whole and then taken apart. A thing that does not must be built.*
+
+## 4. The questions
+- **A middle? None claimed.** The lightest of all is the loop. This says what is *too* heavy, and never what is good. *If one asks for the most news that keeps within his room, the answer is a line made of known pieces shuffled, and the shuffle has won again.*
+- **A sum of U and H? No.** **Does it depend on the song? Yes:** the same line weighs three after its parts and nine before them.
+- **The 505? No arrow in any of them,** for a loop-like form of copies has none. *But the load itself does part them, and I had not looked for that:* B is made of pieces of A, more or fewer. In all the 505 weigh 10, 11, 12, 13 or 14 pieces (2, 16, 57, 192 and 238 songs), so two in three pairs are told apart. **It says which B is more made of its A. It does not say which is the better.** *Counted after the page was written, with no forecast; it wants a second pair of hands.*
+- **When the song is known** it is all one piece, and the arrow is gone.
+
+## 5. Which facts it needs
+L2 **with its unit said,** as above; L1, that a stretch heard again is the same stretch. **And that one hearing is enough to make a piece, which is too good to be true.** *If it takes two, each part must be sung twice before the whole, and the song is longer: the law keeps its shape.* That a figure heard inside a line becomes a piece at all is also assumed.
+
+**Is it so in people? Print leans this way and is not of one mind.** With made-up strings of syllables, a grammar of parts inside parts was learned when the simple ones came first and not when they came in any order (Lai and Poletiek 2011). It helped more when the strings grew by their build than when they only grew longer (Poletiek and others 2018). *Others found no such help, as those authors say.* Abstracts and excerpts only, and nothing on tunes. **Deep reading would know better than I where to look.**
+
+## 6. What would break it
+1. **A tune need not be held whole.** He may hear a long line as it goes by and be content. *Then nothing overflows.* This is a law for one who is to hold the line, L3's singing back above all.
+2. **His cuts are not the fewest.** I give him the best cutting there is.
+3. **People, no taste asked.** One made-up line of nine notes, its three figures plainly set apart. Some hear the figures and then the line; others the line and then the figures; *as many notes in all, and the line once each.* Then: sing it back. **Forecast:** more of it comes back from the first. **Forbidden:** as much. *A plain rival: whatever is heard last comes back best. So the line must not stand last for one and first for the other without a wait before the singing.*
+
+## 7. How my forecasts did
+**Held:** the turning of notes changes nothing (3,000 made-up songs); copies have none; both laws; the two cases that lean in all. **Failed:** among random songs of long and short lines I said the heaviest moment would mostly be the same both ways; it differs in 73 of 100. **Half:** that the way with the shorter lines first would be the lighter in nearly every one; it is in 76 of 100.
+
+## 8. What I read
+*In search results and abstracts:* Lai and Poletiek 2011; Poletiek, Conway, Ellefson, Lai, Bocanegra and Christiansen 2018; a 2026 paper on turning texts round and the Lempel and Ziv count. *Through deep reading's page:* the print on pieces.
+
+*Counts:* page_06_counts.py, beside this page.

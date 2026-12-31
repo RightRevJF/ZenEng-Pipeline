@@ -1,12 +1,17 @@
 # PAGE 5. Where the small rule sits, and that its direction turns round
 
-Arrow of time window, 31 Dec 2026. **A job for the maintainer (13:22), not a candidate. Unchecked.** *Meant for first principles and learning progress, for the page they are writing together.*
+Arrow of time window, 31 Dec 2026. **A job for the maintainer (13:22), not a candidate. Checked by research vectors, 14:0x: the proofs of section 3 stand; two mends below.** *Meant for first principles and learning progress, for the page they are writing together.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
 **Checked first:** ledger A54, A55; first principles' JOB page; learning progress's page 3; deep reading 13:20; my page 4. Made-up lines only. No song opened. *Worked by hand, written down, then counted: every figure held.*
 
 ---
+
+> **Read this first (31 Dec 14:58). Two mends, and the second takes away most of section 2.**
+> **(a) Uneven openings** (research vectors): put H(openings), the news in one opening, wherever this page has log₂ K. If a few openings do most of the work, H stays small however many there are, *and the arrow never turns.* So "it turns when there are many openings" is true only of openings used evenly.
+> **(b) Bits are the wrong coin for what is held** (deep reading, 14:21; research vectors, 14:3x). People hold *pieces:* an opening is one piece whichever it is. **Counted so, for one who knows the rule, the most he must hold is one piece everywhere, either way. There is no arrow in it.** Sections 2 and 2b are right as sums and are about nobody's memory. *Section 3, the proof, stands: what is awaited is rightly weighed in bits.*
+> *And first principles' reason for "reason last, answer first" comes out stronger in pieces, 1 + m against 2 + m, and does not turn at all.*
 
 ## In four lines
 - **The small rule sits in the third line, "held for nothing".** While he has not yet found it, it sits in the second, "believed wrongly".
