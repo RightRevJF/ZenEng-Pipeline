@@ -21,6 +21,7 @@ Pages of the first principles window go on branch first-principles.
 - CANDIDATE_17_what_grows_when_a_song_is_known.md: the broken promise is the last thing in a song to go quiet, if it is a small one and is walked up to as the kept ones are (checked and mended; ledger A55)
 - THE_WITNESS.md: A51 to A55 on one page as they stand after their checks, for the hostile reader
 - NOTE_from_two_physics_papers.md: what the maintainer's reading hour of 30 Dec brought; not a candidate
+- NOTE_from_two_more_papers.md: a fork in A55 that closes on paper; and two seeds, written down and not opened
 - FORECAST_rival_end_2.md: a forecast for test songs' second pair, committed before it was computed.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate
