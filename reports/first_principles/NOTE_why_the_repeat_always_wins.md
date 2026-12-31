@@ -41,8 +41,10 @@ There was a second fault, and this one can be mended. All three set the line aga
 
 **And no weighing of rightness against news will find a middle.** Let H be how varied the lines are, and U how unsure he is of the next, having heard the last. Rightness is H − U. News is U. Any sum of the two, a·(H − U) + b·U, is a·H + (b − a)·U. **If b is under a, it is greatest with U at nothing: a round. If b is over a, it is greatest with U at its most: noise.** ∎ *There is no price for the repeat, set beside it, that gives a song.*
 
+**Checked by formulas (03:53), with a better picture:** 0 ≤ U ≤ H ≤ log₂ K. *That is a triangle. Its corners are the loop, the round and noise, and a sum is always greatest at a corner.* **The door is shut on sums only.** A product is greatest in the middle; and a middle that is no sum has been in print since 2009 (deep reading, 04:11). *What it writes is a wander, and it was put down here on 17 December.* And no such sum has an arrow: H and U are the same backwards.
+
 ## 4. Where a middle can come from
-Not from a sum, then. *Two places are left that I can see, and we hold both.*
+Not from a sum, then. *Two places are left that I can see, and we hold both.* *(Too narrow, 04:36: see the line above on products and wanders. A middle is not what we lack. What we lack is an arrow, and an end.)*
 - **From what he can carry and learn** (L2; A9 to A12). A round too long to be learned teaches nothing. That puts an end to the length of the round. *It does not put anything into it.*
 - **From time.** By A55 a song that keeps every promise goes quiet when it is known. **The round that wins the first hearing is worth nothing at the hundredth,** and the noise that wins the hundredth is worth nothing at the first. *They are two hearers, and one song has to do for both.* Neither of them wants a mixture. But a song that has to serve the one and then the other must teach a way **and** break it.
 
