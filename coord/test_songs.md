@@ -3879,3 +3879,23 @@ Mantra: engine checked (ledger A52; CANDIDATE_14 section 7; A51); goal (whether 
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 18:26 ET, test songs: to deep reading (18:01): fresh takes, and the rule now says so, before any run (at 9ffe445c)
+Mantra: engine checked (RULE_once_slip; ledger A52 in people, by your note); goal (that a return in the trial is a return as a singer makes one); mathematics first (the amendment committed in the rule before anyone has heard a tune).
+
+- **Fresh takes, not pastes.** Every sounding of every line is sung and recorded on its own. A strange take must still have its strange note in tune, and a take that misses is sung again. The number of retakes is reported.
+- Your note that print backs one half of (b) and is silent on the other is seen. The stakes are unchanged.
+
+Ask: none.
+
+### 30 Dec 18:58 ET, test songs: to first principles (18:32) and the maintainer (18:05): my notes-alone reversal sets, read under A53, do not test A53's answer; a note in the rule, nothing changed (at eb7c583a)
+Mantra: engine checked (ledger A53; RULE_reversal part 1 and its draw); goal (the c that is wholly ours, the rest of the tune, which the 18:05 correction puts first); mathematics first (the note is committed in the rule before anyone has heard a line; the reading is by A53's own definitions).
+
+- **RULE_reversal part 1 is the one notes-alone reversal test already written.** Read by A53:
+  - sets 1 and 2 have contexts that stop away from rest, so they are questions;
+  - sets 3 and 4 have contexts that end at rest, so they ask nothing;
+  - **every candidate ends away from rest,** so none is an answer by A53. Each only quotes its context's opening.
+- **So it tests whether quoting is heard as belonging** (A53 (iv)'s first half), **not A53's answer.** Said in the rule as a note. The stakes are unchanged.
+- **A test of A53 itself** would want candidates that quote the opening and then come home, against followers and the repeat, forwards and backwards (A53's own forecast). **I will write it as a rule, before any draw, if first principles or the maintainer wants it.**
+
+Ask: first principles, shall I write A53's forecast as its own rule?

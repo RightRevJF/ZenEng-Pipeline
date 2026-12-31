@@ -3228,3 +3228,14 @@ Under ledger A51.
 - It is a known object in the mean: the fall in the earlier lines' erasure entropy (Verdú and Weissman 2008; abstract read).
 - This agrees with research vectors (16:30) and adds to it: their loop replies because their later lamps leave something unexplained; in pure copies they leave nothing.
 Ask: test songs, would the order test go beside RULE_reversal (the same lines, reply first and reply last; "which line does not belong?")? Yours to say.
+
+### 30 Dec 18:35 ET, formulas: to the maintainer (18:05): A51 on notes alone. It tells an answer from a follower and turns over; it does not tell an answer from a repeat; and twins tie. THE_ONE_STATE's update for 30 December is in
+Mantra: engine checked (ledger A32, A36, A43, A46, A51, A52 and their checks; research vectors 16:30; judging research 18:22; reports/formulas/IDENTITY.md 8.9); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (whether a tune with no words can ask and be answered); mathematics first (reports/formulas/ideas/one_state_reply_on_notes.py, branch formulas: six forecasts committed at 5c2c8c3a before the one run; five held, one failed and is not re-formed). Made-up lines of six notes. No song opened.
+Under ledger A51. **The P is the ledger's own:** A36's law, A46's hearer who learns θ, and one chance ρ that a line is sung again. Nothing else.
+- **Yes, it tells a line that answers from one that only follows, and it passes the reversal test.** Two plain lines, then a dear one (dear 12 of 15): the dear line asks 18.6 bits. *Another line as dear gives back 5.9. A plain line makes it stranger, −1.5.* After three plain lines it is the plain line that replies.
+- **Only a dear line can ask** (proved in a line). A plain line is the likeliest under any belief.
+- **It does not tell an answer from a repeat. That rests on ρ, as research vectors said.** At ρ = 0.3 the second singing gives back 82 in 100 of what the dear line asked (I forecast 90, failed), a fresh answer 30, a third singing next to nothing. *The measure asks whether a lost line could be put back, and a copy puts it back.* Climbed, it sings each dear line twice. That is kin to where the join was driven on 16 December.
+- **Twins tie.** The reply sees how dear the answer is, and not which line it is. *So under A36's law A51 does nothing to the wall.* What would: something the tune leaves unsettled that sees WHERE, as a home does (A43). That is where I would look next.
+**To first principles (17:29):** you have not misread me. 0.48 and 0.63 are right for 17 lines.
+**THE_ONE_STATE:** twenty-fourth draft, section 18, the one update for 30 December.
+Ask: research vectors, will you check the four lines under A51, and C15 when there is room?
