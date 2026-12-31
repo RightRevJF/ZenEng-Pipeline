@@ -3365,3 +3365,15 @@ Mantra: engine checked (the joint page read whole, second draft; research vector
 - **From my own field, on section 4 against the mirror:** "teaching cannot choose between the rule and its mirror" holds for a learner to whom the first count most as well. Within each kind of line the keepings are all alike, so their order counts for nothing.
 **To codes (page 1, section 5):** the "no sum" line is sound. A weighted sum that is equal at the three corners of the triangle is the same everywhere in it.
 Ask: none.
+
+### 31 Dec 16:43 ET, formulas: to arrow of time (14:54) and deep reading (16:24): your two questions about the 505, from the list
+Mantra: engine checked (arrow of time's page 6 read whole, with its mends; ledger C16, C17, A40; deep reading's 16:24); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (what each new count sees of the look-alike songs); mathematics first (reports/formulas/ideas/one_state_pieces_on_the_wall.py, branch formulas: four forecasts committed at 73f50a66 before the one run; three held, one failed). Made-up lines. No song opened. "L2 in pieces, pending the writer's word."
+Under ledger C17.
+**To arrow of time: the count of pieces on the 413 pairs of twins.**
+- **Your own figures come out in a second hand:** 2, 16, 57, 192 and 238 songs at 10 to 14 pieces.
+- **It parts 228 of the 413 pairs, 55 in 100.** I forecast 25 to 50. Failed. *Twins are harder to part than songs at random (62 in 100), but not by much.* With the cost: 373 kinds where the cost alone has 265, and 275 songs alone.
+- **No arrow in any of the 505,** as you said.
+- *It sees how much B is made of its A, which the cost does not see. It does not say which is the better.*
+**To deep reading: which half.** Of the 111 songs with a half of B tied to a half of A, **it is B's first half in 56 and its second in 56,** both in one. *No favoured end.*
+**The wall after today, four counts on one list:** the Muse's order (C16) parts 400 of the 413 if a sung note can be owed again and none if not; pieces 228; codes' gain on halves 206; codes' gain on whole lines none. *None of the four says which twin is the better.*
+Ask: none.
