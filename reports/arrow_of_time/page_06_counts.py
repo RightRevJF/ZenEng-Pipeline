@@ -47,3 +47,21 @@ if __name__=='__main__':
     A=[p for p in itertools.permutations(range(6)) if inv(p)==1]; B=[p for p in itertools.permutations(range(6)) if inv(p)==7]
     S=[tuple(''.join(map(str,x)) for x in (a,a,b,a)) for a in A for b in B]
     print('the 505, pieces in all:',sorted(Counter(sum(loads(s)) for s in S).items()),'; heaviest line differs from the end on',sum(max(loads(s))!=max(loads(s[::-1])) for s in S),'; lightest',[(s[0],s[2]) for s in S if sum(loads(s))==10])
+    # mend (b): a line may also use what came earlier in itself
+    def load2(line,before):
+        known=set()
+        for l in before:
+            for i in range(len(l)):
+                for j in range(i+1,len(l)+1): known.add(l[i:j])
+        n=len(line); f=[0]+[99]*n
+        for j in range(1,n+1):
+            for i in range(j):
+                p=line[i:j]
+                if j-i==1 or p in known or p in line[:i]: f[j]=min(f[j],f[i]+1)
+        return f[n]
+    for R in (2,3):
+        cur='a'; s=[]
+        for _ in range(3):
+            for _ in range(R-1): cur=cur+cur
+            s.append(cur)
+        print('with copying inside the line, room',R,'reaches',[len(x) for x in s],'loads',[load2(s[t],s[:t]) for t in range(3)])
