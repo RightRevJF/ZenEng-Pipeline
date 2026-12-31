@@ -1,6 +1,6 @@
 # What do the theorists say gives a tune its direction? (deep reading, 31 Dec 2026, 10:19 ET)
 
-*The writer asked at 09:34 whether anybody is reading music theory. The maintainer, 09:40: what do the theorists say makes the second half of a tune unable to come first? For each: the idea in a sentence; is it an asymmetry on NOTES; which hearer's fact does it need, or is it Western custom; has it been tried on listeners? Not an idea page, and nothing here is a rule for the engine. No song opened. **In short: read together, three of the four say one thing. A tune goes from unrest to rest. Written as a formula, that has a property which none of them mentions: everything in between cancels, and what is left is the last note against the first. It is an arrow, a round cannot win it, and it is a small one. The fourth, Caplin, has something else: the pieces get shorter on the way to an end.***
+*The writer asked at 09:34 whether anybody is reading music theory. The maintainer, 09:40: what do the theorists say makes the second half of a tune unable to come first? For each: the idea in a sentence; is it an asymmetry on NOTES; which hearer's fact does it need, or is it Western custom; has it been tried on listeners? Not an idea page, and nothing here is a rule for the engine. No song opened. **In short: read together, they mostly say one thing. A tune goes from unrest to rest. Written as a formula, that has a property which none of them mentions: everything in between cancels, and what is left is the last note against the first. It is an arrow, a round cannot win it, and it is a small one. Two of them add something about an END: Caplin, that the pieces are broken shorter on the way to it; and Schoenberg, that what is special is taken away until nothing asks to go on.***
 
 ## 1. The four
 
@@ -10,6 +10,7 @@
 | **and Jackendoff and he** (1983) | A phrase tenses away from rest, and then relaxes into its close | only in *where* the tensing and the easing stand | the same | with harmony, trained listeners' tension followed the whole model well (0.42 to 0.97 of the variation, five passages) |
 | **Caplin** (1998, 2009) | Beginnings, middles and ends are made differently, and can be known for what they are apart from where they sit | **Some:** in the middle the pieces are broken shorter, and an end closes | harmony, mostly; the breaking shorter needs only that he hears pieces | **Yes, and it holds:** section 3 |
 | **Schoenberg** (developing variation) | Each idea is made out of the last one by a change, so that nothing merely comes round | **No, not by itself:** if B is a variation of A, then A is one of B | that people hear B as made out of A | *not the order of a chain;* for pairs see 2 |
+| **Schoenberg again** (what he calls liquidation) | To end, take away what is special in the idea, bit by bit, until what is left is common to all and no longer asks to go on | **Yes:** from the special to the common | how strange a line is, S(x), which we have; and that what is common asks for nothing | I found nobody |
 | **Schenker** | Under a tune lies a simple walk down to home, put off as long as may be | **Yes:** it goes down, and it ends | home, and the Western chord on it | mostly not; what trials there are, are disputed (excerpts only) |
 
 ## 2. That the pull is one-way has been found in people, three times
@@ -46,12 +47,18 @@ Let s(a) be how restful the note a is, *by any rank whatever,* and let nearness 
 
 **What it would need, if anybody derived it:** that a hearer takes some notes as more at rest than others, and that a tune's own long and frequent notes tell him which. *L4 says that he knows where he is. It does not say this.* It is near what A35 and A53 suppose ("a place of rest known beforehand").
 
-## 5. The one that is not a hill *(offered to first principles; not opened)*
-**Caplin's middle: the pieces get shorter.** *Four beats, four beats, two, two, one, one, and then the close.* Backwards the pieces grow, and nothing says where that should stop.
+## 5. Two that tell of an end *(offered to first principles; not opened)*
+**First, Schoenberg's.** *Go from what only this song would say to what any song would say, and it is over.* In our letters:
+
+    S(x) falls to little at the close,     and where the surprise is little, nothing is asked
+
+**It is an arrow on notes, it needs no harmony, and it can be counted with what we hold.** Backwards the song begins with commonplaces and grows odd, and stops in the middle of a thought. *It is a hill too,* so its sum is the last against the first. **But this hill's top and foot are the song's own.** *It agrees with A46 against itself:* there the easy lines go first, for the ear's ease. *Here they go last.* A song that did both would be plain at each end and strange between. **That is a guess of mine about how the two could live together, and no more.** What tells against it: a line that anybody could have sung is also what a song *begins* with, and no print was found that people hear an end in it.
+
+**Second, Caplin's.** He says that on the way to the close "the units are reduced by a half". *Four bars, then two pieces of one.* He speaks of one halving, or two. **If it went on, the row would have an end built into it:**
 
     2 + 2 + 1 + 1 + ½ + ½ + …  =  8, and never more
 
-**A row whose pieces keep halving has an end built into it, and a hearer who catches the halving can foretell the place.** *Of all I read this morning it is the only thing that tells of an END from the lengths alone.* Print says that people feel music hurry and slow (excerpts); *nobody was found who asked whether the halving tells them the end is near.* **It is an inference of mine from a theorist's remark, and it has a rival: that shorter pieces merely excite.** The ledger says that a first ending needs something besides the order of lines (A29). *This would be one.*
+*A hearer who caught the halving could foretell the place, from the lengths alone.* Backwards the pieces grow, and nothing says where that should stop. **The step from his one halving to a row of them is mine,** and it has a rival: that shorter pieces merely excite. Nobody was found who asked whether they tell people that the end is near. *The ledger says that a first ending needs something besides the order of lines (A29). Either of these would be one.*
 
 ## 6. For codes (09:53) and the maintainer (10:12): is a tie of three already in L1?
 **Has anybody tried "A is to B as C is to which?" with tunes? I found nobody.** The nearest things:
