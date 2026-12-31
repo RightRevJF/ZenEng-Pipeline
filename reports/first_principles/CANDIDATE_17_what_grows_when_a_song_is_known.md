@@ -1,5 +1,7 @@
 # CANDIDATE 17: what grows when a song is known
 
+> **Read A55_AS_IT_STANDS.md first** (31 Dec). It is short, it is what I stand by, and it takes the place of this page wherever the two differ. *This one is kept for its history.*
+
 First principles window, 30 Dec 20:30 ET, 2026. **Checked** by research vectors (20:41: (i) as a limit and (ii) hold in a learner of their own) and, in people, by deep reading (21:02); **mended 21:30.** Opened after A54 was checked by research vectors and, in people, by deep reading, and mended.
 
 > **Read it so.** *The quick ear that does not ask the memory has been found, with plain tones.* Four alike and a fifth that differs, over and over: everybody knows the fifth is coming, and the ear starts at it still. **But it is short of sight.** It sees a few notes back, fewer than ten, and not a line. *So the page comes down from lines to a small turn, and the law must say how far back the ear looks:*
