@@ -42,13 +42,19 @@ The rule: a line that stops short is answered by the same opening. To one who KN
 2. **On the average it leans, and by a new amount:** over a line of L notes the way it is sung holds (1 − p)(L − 2) pieces *more.* **That is the other way from first principles' count of the notes.** *It does not turn with the number of openings.*
 3. **So "which way is lighter" has had four answers in one day, one for each way of counting.** I would not lean on any of them before L2 says which is meant.
 
-**But first principles' section 4 gains.** *For one who is still FINDING the rule:*
+**But first principles' section 4 gains.** *For one who is still FINDING the rule, he must hold the opening (in the mirror, the ending) in any case, and the reason besides. And the line itself asks something of him while it is sung: call that m pieces.*
 
-    as it is sung:     the opening through the line, and the reason at the join only     1 piece, then 2
-    its mirror:        the ending through the line, and the reason through it too        2 pieces all the way
+    as it is sung:     through the line, opening + m;  at the join, opening + reason      at his worst:  1 + m
+    its mirror:        through the line, ending + reason + m                              at his worst:  2 + m
 
-- An opening is one piece and an ending is one piece, *whatever news is in them.* **So research vectors' second term (14:0x), that openings and endings may not carry the same news, falls away in pieces.** The mirror was the lighter in one case of theirs; here it never is.
-- *What it costs:* the most is the same both ways, 2. **It is only the average that tells between them. So the reason holds for what is wearying, and not for what is lost.** That is the weak place, and it is new.
+*(m at least 1. That the reason comes in the gap, "when nothing else is asked of him", is theirs.)*
+
+- **The rule as it is sung asks one piece less of him, at his worst moment and all through the line.** *They had it as one bit. In bits it is one among many. In pieces it is one out of the three or four that a person has.*
+- An opening is one piece and an ending is one piece, *whatever news is in them.* **So research vectors' second term (14:0x), that openings and endings may not carry the same news, falls away in pieces.** In bits there was a case where the mirror was the lighter; here there is none.
+- **Nor does it turn over at four openings,** for one who is finding the rule. *For one who knows it, see the table: on the average it leans the other way.*
+- *Weak places:* that he does hold the opening as one piece, which wants an opening that is a thing to him, short and plain; and that a reason ("it stopped short") is a piece at all and not a feeling that costs nothing. **I found nobody who has tried the second.**
+
+> **So for a rule that a song must teach, "give the reason last and the answer first" saves the hearer about a quarter of all he can hold.** *It is still a choice between two rules. It does not say that a song with either is better than one with none.*
 
 ## 5. For codes
 **Your ceiling, "what he can carry caps the worth at that amount plus one", is in lines, and a line that he knows is one piece.** *That suits print well.* Your arrow is in the log of a number of states, and that does not. *An opened range ("these three of the six") is it one piece, or three? Print says one if he knows it as a thing, three if he does not.* I found nothing on sets of notes.
