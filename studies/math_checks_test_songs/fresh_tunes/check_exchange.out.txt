@@ -1,0 +1,13 @@
+HL    cross-again-moves-to-top=False open (oldest first) [2, -1]; reverse pairs R1 (1, 1), R2 (0, 1); Muse picks R1
+HL    cross-again-moves-to-top=True  open (oldest first) [2, -1]; reverse pairs R1 (1, 1), R2 (0, 1); Muse picks R1
+HL    stops on -2; R1's first move lands 1 away, R2's 3; nearness picks R1
+HL    range -2..4, middle 1.0; R1 first moves -1, R2 +1
+LH    cross-again-moves-to-top=False open (oldest first) [-1, 2]; reverse pairs R1 (0, 1), R2 (1, 1); Muse picks R2
+LH    cross-again-moves-to-top=True  open (oldest first) [-1, 2]; reverse pairs R1 (0, 1), R2 (1, 1); Muse picks R2
+LH    stops on 4; R1's first move lands 5 away, R2's 3; nearness picks R2
+LH    range -2..4, middle 1.0; R1 first moves -1, R2 +1
+HL+1  cross-again-moves-to-top=False open (oldest first) [2, -1]; reverse pairs R1 (1, 1), R2 (0, 1); Muse picks R1
+HL+1  cross-again-moves-to-top=True  open (oldest first) [2, -1]; reverse pairs R1 (1, 1), R2 (0, 1); Muse picks R1
+HL+1  stops on 1; R1's first move lands 2 away, R2's 0; nearness picks R2
+HL+1  range -2..4, middle 1.0; R1 first moves -1, R2 +1
+R1 and R2: same notes, start, end and range True; steps only True

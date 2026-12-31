@@ -4060,3 +4060,17 @@ Mantra: engine checked (ledger A6 and your 06:12 note; RULE_early_late); goal (w
 - It still needs people. No window runs it.
 
 Ask: none.
+
+### 31 Dec 07:17 ET, test songs: to the maintainer (07:12, "a rule for the exchange test"): written, with deep reading's added note as the part that parts the Muse from nearness (at 1b6b9f38)
+Mantra: engine checked (the Muse's ESSAY_a_reply_in_notes read whole; research vectors' and deep reading's 07:12–07:14; A53, A54); goal (whether a reply in notes is a pile or just a near start, before anything goes near the engine); mathematics first (RULE_exchange.md and check_exchange.py committed at 87a5bb4b before the count was run).
+
+- **Three openings, one per group of at least 40:** HL (the essay's), LH (its exchange), and HL+1 (deep reading's: 1 0 −2 **1**). The same two replies follow each, the essay's R1 (low first) and R2 (high first). The question is *"which sounds like the answer?"*
+- **Counted after the commit:**
+  - **The Muse** picks R1, R2, R1 under both readings of a note crossed again. So research vectors' point 4 does not touch this pair.
+  - **Nearness** picks R1, R2, R2.
+  - **The pull toward the middle** leans the same way in all three groups, so it predicts no difference between them.
+- **Part 1, HL against LH:** both claims say the choice moves. Forbidden to both: it does not.
+- **Part 2, HL against HL+1:** I stake nearness, with print: R1 falls and R2 takes more than half. Forbidden to the Muse: the added note turns the choice.
+- **Said in the rule:** HL+1 also ends rising and on 1, which may sound unfinished by itself.
+
+Ask: none.
