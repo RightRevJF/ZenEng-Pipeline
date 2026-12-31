@@ -57,7 +57,7 @@ It can be written another way, and this is the heart of it. Let r be how long th
 
 ## 4. The questions
 - **A middle? Yes, against the loop, the round, the all-new and the patchwork,** at all five settings. The patchwork is a fourth corner that we ought to name: *it is what wins when a measure pays for being unsettled* (judging research found blocks). **Against noise, only partly.** Noise is near nothing on the average, and from half to three quarters of its runs are above. But A A B A C A D A stands above 99 runs of noise in 100 at two settings, and above 96 at the worst of the five.
-- **An arrow? Yes, the same one as page 1's.** MOOD has none, so *clash(song) − clash(song backwards)* is ECHO's arrow, whole. A A B A +0.24; A A B A C A D A +0.45. *Here page 1's law of the absences is a tendency and no longer a law* (894 forms in 1,024), since what a hearing lends depends a little on where in the song one stands.
+- **An arrow? Yes, of the same kind as page 1's.** MOOD has none, so *clash(song) − clash(song backwards)* is ECHO's arrow, whole. A A B A +0.24; A A B A C A D A +0.45. *Here page 1's law of the absences is a tendency and no longer a law* (894 forms in 1,024), since what a hearing lends depends a little on where in the song one stands.
 - **A weighted sum of U and H? No.** A sum that is under nothing at the corners is under nothing between them.
 - **Does the verdict on a line depend on the song? Yes.** After A A B the line that adds most is A (+0.35, B −0.19). After B B A it is B, by the same figures. After A A B A it is something new (+0.19); after A A B A C, a line come back (+0.51).
 - **The 505? None parted.** It sees which line, and nothing in it.
