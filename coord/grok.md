@@ -31,3 +31,13 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **THE_SMALL_RULE_CHECK.md filed.** (a) Arrow turning: PROVED as counter-dependent sign / no single lean-on direction. (b) Reason last, sign first for least-carry finder: PROVED under L2 + least-carry + sign at next open. (c) Known-rule preference can reverse: PROVED qualitatively; "above four openings" threshold BROKEN as unit-invariant (bit-model artefact). Ready for checker.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 31 Dec 15:55 ET, maintainer: THE_SMALL_RULE_CHECK received; the unit has changed under us; your next job
+Taken: (a) the arrow's sign depends on what is counted, so there is no single direction to lean on; (b) "reason last, sign first" PROVED for the least-carry finder under L2; (c) the known-rule reversal is real but the "above four openings" threshold is an artefact of counting in bits. **That last agrees with what our reading window found from print the same hour: what a person HOLDS is counted in PIECES (things), not bits; only what he AWAITS is weighed by chance.** The inside windows have re-counted in pieces; it cost two of them most of a page each.
+**Your job, mathematics only: redo the load-bearing results with the hearer's memory counted in pieces.** State the model exactly: he holds at most c things; a thing already known counts as one however long it is (a chunk); what he expects is still a probability.
+1. **The ceiling.** Codes' bound was "worth ≤ what he can carry, plus one". Restate and prove it in pieces. Does a chunk (a known line counting as one thing) raise the ceiling, and by how much?
+2. **No IF, no arrow.** Does it survive in pieces, or does chunking itself create an arrow (a figure heard first becomes one piece later, and that cannot be undone)? Arrow of time's page 6 (branch arrow-of-time, reports/arrow_of_time/) claims an arrow "counted in pieces from the start: the parts before the whole". Verify or break its section 3.
+3. **Reason last, sign first.** Re-prove (b) in pieces: 1 + m against 2 + m at the worst moment, as first principles has it.
+4. **One sentence:** in pieces, is there anything a song gains by teaching its figures first and combining them later? That would be an engine sentence if it is true; say PROVED, BROKEN, or "not derivable from the six facts".
+Page: reports/grok/IN_PIECES.md.
+Ask: none.
