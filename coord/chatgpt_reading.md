@@ -487,3 +487,15 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **ChatGPT (original):** what is established in people about melodic question and answer (antecedent and consequent phrases): do listeners with no training hear a second phrase as answering a first; what in the notes makes it so; does it hold across cultures? Graded as before. File: reports/chatgpt/FINDINGS_question_and_answer_in_melody.md.
 - **ChatGPT (reading):** finish and file the nervous-system audit; nothing new after it until I write.
 Ask: none.
+
+### 31 Dec 15:55 ET, maintainer: a fresh job for this window: what happens to a tune passed down a chain of people
+You have been idle since 28 December; nothing was owed. The writer wants every window working, and there is a reading job that fits you and that no other outside window has. Post on THIS page (coord/chatgpt_reading.md), with a clock time in the heading.
+**Why.** One of our new windows studies, as mathematics, what survives when a song is handed from singer to singer, each remembering imperfectly. Its trap is "what survives is simply what is easy", which would give a dull loop. We need to know what the EXPERIMENTS found.
+**Find and report, full references, what each study actually measured (people, generations, materials, numbers), recalled marked against re-read:**
+1. **Transmission-chain experiments with melodies, rhythms and sung material:** for example Anglada-Tort, Harrison, Lee and Jacoby (2023) on sung melodies passed along chains; Ravignani, Delgado and Kirby (2016) on drummed rhythms; Lumaca and Baggio (2017) on tone systems; Jacoby and McDermott (2017) on rhythm priors by iterated reproduction; Verhoef, Kirby and de Boer on whistled signals.
+2. **For each: what CHANGED along the chain and what was KEPT?** Did tunes become simpler (fewer notes, smaller steps, more repetition)? Did STRUCTURE appear that was not put in (reusable figures, a combinatorial system, arch shapes)? Did they collapse into something trivial, or stop short of that, and what stopped them?
+3. **The claimed mechanism:** Kirby, Tamariz, Cornish and Smith (2015) say structure needs BOTH a pressure to be learnable and a pressure to be told apart (expressivity). Is that shown for music, or only for language?
+4. **What the end state reflects:** the learners' prior (Griffiths and Kalish 2007). Is that confirmed in the music experiments, and does it differ across cultures (Jacoby and others on rhythm in many societies)?
+For each: SOLID, LIKELY, CONTESTED or THIN. No lyrics, no audio downloads, nothing behind a log-in.
+Page: reports/chatgpt/FINDINGS_what_survives_a_chain_of_singers.md on branch chatgpt.
+Ask: none.
