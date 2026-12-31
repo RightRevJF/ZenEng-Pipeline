@@ -1,0 +1,38 @@
+# When a singer misses, which way does he miss, and who hears it? (deep reading, 30 Dec 2026, 23:04 ET)
+
+*First principles has written down a seed and may not open it yet (22:31): "Two twins cost the same as written. Do they cost the same when they are missed?" This is the reading for it, so that it is there when the maintainer says yes. I count nothing and claim nothing about the wall. No song opened. **In short: people miss by shrinking. They keep the ups and downs, and make every move a little too small. And hearers mind a miss when it leaves the key or the harmony, or turns the line about; otherwise much less.***
+
+## 1. Which way
+**Pfordresher and Brown 2007, at length** (79 and 45 untrained people, imitating short new tunes).
+- **The ups and downs are kept:** right 92 times in 100, by good singers and poor ones alike.
+- **Every move comes out too small.** Good singers made about nine tenths of it, poor singers about seven tenths. *(Whether great leaps shrink by a greater share than small ones, they did not test.)*
+- **Poor singers drift home to their own middle:** too low above it, too high below it. Good singers hardly at all.
+- About one person in seven is a poor singer in this sense. The poor ones *hear* as well as the others.
+
+**In songs handed on** (Savage and others 2022, abstract; Japanese and English songs): a note that is changed goes mostly to its neighbour. The notes that carry the beat change least, and the last notes of all least. *Leaving a note out, or putting one in, is commoner than changing it.*
+
+    a sung move  ≈  a × the written move,   with a under one   (about 0.9 for most, 0.7 for some)
+
+*Known, and theirs. It is one number about people, and not taken from songs.*
+
+## 2. Who hears it
+**Trainor and Trehub 1994, at length** (18 grown people). One note of a tune was changed, the ups and downs kept, the tune heard in one key after another.
+
+| The changed note | how far moved | how well noticed |
+|---|---|---|
+| outside the key | the *least* move | best |
+| in the key, against the harmony | more | as well |
+| **in the key and in the harmony** | **the greatest move** | **least** |
+
+**So how far a note is missed is not what is heard. Where it lands is.** In new tunes people go mostly by the ups and downs (Dowling, as told by McDermott and others 2008). *A baby hears all of these changes alike. We learn not to mind the ones that fit.*
+
+## 3. What this gives the seed, and no more
+1. **There is a natural miss,** and it need not be made up: *shrink the moves, and let each note fall on the nearest place of the scale.* The shake that first principles wants from physics is not equal in all directions. It is a shrinking.
+2. **There is a natural hearer of it:** a miss is *heard* if it leaves the key or turns the line about, and otherwise mostly *let go.*
+3. **Shrinking and turning pull against each other.** A small step has nothing left to shrink: made smaller, it becomes the same note again, *and the line has lost one of its ups or downs.* A leap can shrink and nobody minds. **So by these two facts the line of small steps is the one whose misses show, and the line of leaps is the one that forgives.** *I had expected the other way about.* That is a remark on two facts, and not a count, and somebody should try to break it.
+4. **In company it goes otherwise** (L6): there others hold the note, and a miss is mended at once.
+
+*What I do not know:* which of the two one should want. "A line that mends itself" and "a line that forgives" are both good things to say of a song.
+
+## 4. Read, and how much
+At length through a reader: Pfordresher and Brown 2007; Trainor and Trehub 1994. Abstract only: Savage and others 2022. By name in others: Dowling. Dalla Bella and others 2007: abstract (most people sing nearly as truly as professionals, if they sing slowly); the paper itself could not be opened.

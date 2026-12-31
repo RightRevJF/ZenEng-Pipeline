@@ -1,0 +1,19 @@
+# Sources that the ledger recalled, looked up (deep reading, 30 Dec 2026; last added to 23:04 ET)
+
+*At the maintainer's word of 19:12, and from formulas' list of 22:13. "Told" means: not opened, but stated by one or more later papers or handbooks in the form in which we use it. **None was found to be wrong.***
+
+| Source | What we lean on | Found |
+|---|---|---|
+| Kolmogorov 1936; Kelly 1979 | a chain is the same both ways exactly when the chances round every closed ring multiply to the same both ways | **told,** by six (one with a proof). *For a chain that can get from any state to any other and has settled* |
+| Topkis 1978; Lorentz 1953 | increasing differences: greatest when both lists are paired in the same order, least in the opposite | Lorentz: **opened in part,** the theorem and its "necessary and sufficient" seen. Topkis: **told** |
+| Bruhat order (Björner and Brenti 2005, 2.1.5) | the count of the first i entries at j or above; graded by inversions | **told,** by four; the number 2.1.5 is right. *The count is their "(0, 1)-matrix criterion"; the "tableau criterion" is its twin* |
+| Kendall 1938 | the number of pairs in opposite order | **told** |
+| Rényi 1962 | place t is a new best with chance 1/t, each by itself; the greatest is among the first t with chance t/n | first half **told,** by five; the second is one line from it (all orders alike likely) |
+| Jaynes 1957 | the most unsure chances with a given mean cost are ½^(θ·cost)/Z | **abstract read;** the form itself told by later papers |
+| Mallows 1957 | q^(Kendall's distance)/Z, Z = 1·(1 + q)·(1 + q + q²)… | **told,** with the product, by three |
+| Lehmer's code | every order is one free list, and the inversions are its sum | **told.** *Older than Lehmer: Laisant 1888* |
+| Krichevsky and Trofimov 1981 | bet (k + ½)/(n + 1) | **told,** by four |
+| Kahneman and others 1993 | kept: nearer the worst and the last than the sum | **read at length.** 32 men, cold water; 22 chose the longer pain with the milder end. *Of pain. The authors say that worst and last are not the only things that count* |
+| Verdú and Weissman 2008 | what a symbol says given all the others | **abstract read** (formulas, and again here). *One thing we may want: the sum of these over a whole is never more than what the whole says, and equal only if its parts have nothing to do with each other (theorem 1, told by a later paper)* |
+| Tchen 1980 | the order of A31 is the same as being no dearer under every such cost | **abstract read** |
+| Jackendoff 1991 | the ear that does not ask the memory | **not confirmed.** Only a scrap of the abstract seen. "Recalled" stands. *The thing itself is found for tones by others: READING_does_a_known_break_still_catch.md* |
