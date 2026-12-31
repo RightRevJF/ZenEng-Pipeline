@@ -51,7 +51,7 @@
 - **Recorded as theirs, against my (a).** If (a) holds, a gap in ONCE is forbidden to it, and it is reported as a miss for page 3 as it stands. If (a) fails, it is reported as a hold for page 3, and (b) cannot be read.
 - **Nothing in the lines, probes or stakes is changed.** The maintainer's 13:22 says this rule stands as it is.
 
-## Amendment, 31 Dec TIME ET, before anything is run: my stake (a) is withdrawn (deep reading 13:20 mends the 12:19 it rested on; the maintainer's 14:15, point 3)
+## Amendment, 31 Dec 14:13 ET, before anything is run: my stake (a) is withdrawn (deep reading 13:20 mends the 12:19 it rested on; the maintainer's 14:15, point 3)
 - **(a) leaned on deep reading's 12:19:** a tie opened early and settled late *is* heard over a short stretch. That print was for hearers who had been taught the rule.
 - **Deep reading's 13:20, with ChatGPT's reading of the same work (Creel, Newport and Aslin 2004), by the maintainer's 14:15:**
   - a plain habit is found after two keepings;
