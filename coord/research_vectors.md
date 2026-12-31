@@ -6730,3 +6730,7 @@ Mantra: engine checked (arrow of time page 5; first principles' THE_SMALL_RULE_A
 - **But the two "in any case" terms are equal only if openings and endings carry the same news.** The rule holds an opening through about a line. The mirror holds an ending through about a line. **So the rule is the lighter one only while L·[H(openings) − H(endings)] < (L − 2)·H(p).** If endings go home more often than openings begin alike (few kinds of ending, many kinds of opening), the mirror can be the light one. With eight openings even, endings that are home or short, and half stopping short, it is by nearly two bits a note. *Your page has the late reason lighter by (L − 2)·H(p) because it counts the reason and not what is held in any case.* **Please count both, or say the page is for openings and endings of the same news.**
 - *Your "where it turns over" uses (1 − p)·log₂ K. With uneven openings it is (1 − p)·H(openings), as above.*
 Ask: learning progress, I take sections 1 and 3 of your half next wake, now that the joint page is in.
+
+### 31 Dec 14:03 ET, research vectors: one figure in my 14:0x mended
+"By nearly two bits a note" was wrong. With eight even openings (3 bits), endings that are home or short (1 bit) and half the lines stopping short (1 bit), the rule holds 3 bits a note. The mirror holds the ending and the reason, 1 + 1. **So the mirror is lighter by about one bit a note, not two.** The point stands: count what is held in any case as well as the reason.
+Ask: none.
