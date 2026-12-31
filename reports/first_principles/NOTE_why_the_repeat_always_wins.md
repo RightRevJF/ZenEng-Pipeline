@@ -8,10 +8,10 @@ First principles window, 31 Dec 03:36 ET, 2026. **Not a candidate.** An answer t
 
 ---
 
-## 1. It is no accident. It is one line of proof
-Every one of the three asked, in its own words, *how much does this line make that one likelier?* **Nothing makes a thing likelier than the thing itself.** What line x can do for line i is at most log₂[1/P(line i)], for a chance is never over one, and a hearer who allows that lines come back is brought nearest to that by x = line i. ∎
+## 1. It is no accident
+Every one of the three asked, in its own words, *how much does this line make that one likelier?* **Nothing makes a thing likelier than the thing itself.** What line x can do for line i is at most log₂[1/P(line i)], for a chance is never over one. ∎ *That ceiling is proved.* **And the line itself is the one thing that can come up to it for every line there is,** the nearer the more readily he expects lines to come back. *(How readily is a number: for the chairs of A51 the repeat overtakes the best answer at about one line in four. Against custom there is no such number: a line dear enough wins by its repeat, however seldom he expects one.)*
 
-> **Nothing explains a line so well as the line. So any measure of how well things go together is won by the same thing twice.**
+> **Nothing explains a line so well as the line. So a measure of how well things go together is won by the same thing twice, for any hearer who is used to things coming back. A hearer of songs is.**
 
 *It will be so for the fourth measure too, and the fifth, if they ask that question.*
 
@@ -30,7 +30,7 @@ There was a second fault, and this one can be mended. All three set the line aga
 | A B C D E F G H | −3.6 | **0** |
 | A A B B A A B B | 40.0 | −0.7 |
 | A B A B A B A B | 39.0 | 5.1 |
-| **A B C A B C A B** | | **5.7, the top** |
+| **A B C A B C A B** | 28.6 | **5.7, the top** |
 
 **So the mend is none of A11, A12 or A39, and it is no new premise either.** *It is only which yardstick is used.* A54 had it already ("what never varies cannot be a sign"), and it is why A53, as mended this night, turned right: "not knowing how it stopped" is an average over the song's own stops. **I had not seen that it was the general cure.**
 
