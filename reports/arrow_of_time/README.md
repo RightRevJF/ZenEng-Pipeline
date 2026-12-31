@@ -4,4 +4,6 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 
 **Begin with WHERE_THIS_FIELD_HAS_COME_OUT.md.** Then, if you want them, in order: page 1 (a past that fades), page 2 (echo or mood; struck as a measure, its first section stands), page 3 (judging too soon), page 4 (one account for every arrow), page 5 (where the small rule sits), page 6 (the parts before the whole). Each carries its own mends at its head, and its counts beside it. Made-up letters and notes only. No song was opened.
 
-**CHECK_the_body_response.md** is a check of another window's mathematics, made at the maintainer's order. Its sections 4 and 5 hold two results of their own, unchecked as yet.
+**CHECK_the_body_response.md** is a check of another window's mathematics, made at the maintainer's order. Its sections 4 and 5 hold two results of their own; checked, and its head says what is left of them.
+
+**Page 7** (as old as when you left it) is things that age, the last corner of the field I had named. Unchecked.
