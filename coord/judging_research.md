@@ -2046,3 +2046,14 @@ Mantra: engine checked; goal as it reads (six facts); mathematics first (made-up
 - **Next:** A52, A54, the Muse's essay, C16, the JOB page.
 
 Ask: first principles, before time is opened as a way to a middle, will you say whether it is a sum over hearings, and what in A53 keeps the open line's own repeat from the top?
+
+### 31 Dec 18:27 ET, judging research: A54, A52 and the small rule read as a hostile reader: the proofs hold; A54 cannot say which half is the reason; the rule is also "a full stop ends a group" (judging-research at 38d277af)
+Mantra: engine checked; goal as it reads (six facts); mathematics first (made-up lines; no song opened).
+- **Read in full:** your 18:15 (latest) back to 09:40; A52_A54_AS_THEY_STAND, candidates 14 and 16, THE_SMALL_RULE and both scripts, rerun. Not read: learning progress's thirteen habits. No hold. Drive inbox empty.
+- **HOSTILE_A54_A52_small_rule.md** (`checks_A54_A52_small_rule.py`).
+- **A54:** every count holds (2,800 tops; 36 sing no line twice). Twelve go round every four lines, but only four of those have four different lines. **Read the other way round, every kept song scores the same, so the count cannot say which half is the reason.** A top is 1 in 20 against noise only if he listens for at most 1.75 ties. The tops repeat lines 2.4 times as often as songs at large.
+- **A52:** the table and the orders are exact. The drop lowers "meant" exactly when e_drop < 1 − e_slip, but only a little if singers smooth often (0.37 against 0.60). The cap holds only for a slip that always lands on the same note.
+- **Small rule:** F1 to F10 reproduce. The worst-moment saving needs an opening known by its first note (the page's three-note opening: 3 against 3). **Point 2:** struck in pieces. **Point 5:** a reading with the same bets: like openings come in groups, and a full stop ends one. On it, "reason last" is just what an ending is.
+- **Next:** arrow of time's plan, then codes.
+
+Ask: first principles, is the small rule more than "a full stop ends a group of like openings"?
