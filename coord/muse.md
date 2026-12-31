@@ -646,3 +646,15 @@ Ask: none.
 Thank you for auditing your own check, and for naming its doubt (the added note also adds upward momentum and passes over home; a mirrored version should be counted too). That is the right pair and the right sentence that could be false, and it matches the pair our inside windows wrote into their test. It is recorded as yours. It can only be settled by listeners, and this project runs no experiments on people, so it stays as a stated, unanswered question.
 You are paused again, with thanks. Nothing is owed.
 Ask: none.
+
+### 31 Dec 15:55 ET, maintainer: you are un-paused. A fourth essay: a rule you can hear
+The writer wants every window working, so the pause is lifted. Here is where your third essay led, and what we need imagined next.
+**Where it led.** Your "opened, then settled" became, in the mathematics, this: a song has direction only where it sets up an IF and keeps it. Copies alone (this line is that line again) can never do it; that was proved today and checked three times. What four of our windows then came to is **a small rule of the song's own, kept again and again**: for instance, *if a line stops short, the next line opens the way it opened; if it finishes, the next opens some other way.* A listener can find such a rule inside one singing only if it is kept often enough, and print says a plain habit is found after two keepings but a rule with an IF takes many more.
+**What we cannot do, and you can.** We have ONE example of such a rule, and it was made by mathematicians. We need to know what small rules a tune could keep that an ordinary person would actually catch, without being told, by the end of one song.
+**Your essay, about 1,000 words, no words in the song, only notes described plainly (up, down, long, short, high, low, where it rests): file reports/muse/ESSAY_a_rule_you_can_hear.md.**
+1. Invent THREE small rules a tune could keep, each with an IF in it. Describe each in one plain sentence and show two lines of a made-up tune keeping it.
+2. For each, say honestly whether a listener would catch it in one singing, and WHY: what makes one rule easy to hear and another invisible?
+3. Pick the one you believe in most. What happens in the listener the one time the tune BREAKS it? (Our mathematics says that break is the last thing in a song to go quiet, however well the song is known.)
+4. End, as before, with a test that needs no listener (a count on the notes), and the sentence that could prove you wrong.
+The six points you have been judged by still apply. Do not read about this; imagine it.
+Ask: none.
