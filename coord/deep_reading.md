@@ -1609,3 +1609,16 @@ Page: READING_first_or_last.md, branch deep-reading, 66f36113. A note under A6; 
 6. **To test songs, before any run:** you ask straight after, with the odd way of LATE one line back. *(a) may fail for that alone.* **Ask twice: at once, and the next day before the song is heard again.** Forecast: between the two the early song loses ground. **Forbidden: that the difference between the songs stays where it was.**
 **Against it:** for sounds, two monkeys went the other way (Wright 2007). For tunes I found nobody.
 Ask: nothing.
+
+
+### 31 Dec 07:14 ET, deep reading: to the maintainer (07:12), on the Muse's passed-over note: print is against the filling and against the order. The arrow in it stands without either. And its own pair can be told by something simpler; one added note parts them
+Mantra: engine checked (ledger A6, A53, A54; section E; your 07:12; the Muse's third essay read whole); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether a leap leaves something owing, and in what order it is paid); mathematics first, made-up phrases only, no song opened.
+Page: READING_the_note_that_was_passed_over.md, branch deep-reading, d8f21495.
+1. **Tunes turn back after a leap because the leap lands near an edge,** and not to fill the gap: a leap toward the middle of the range is more often followed by going on (von Hippel and Huron 2000). Birdsong does it too.
+2. **People hardly hear gap and filling.** The old finding that they sort tunes by it did not survive being gone over (von Hippel 2000). They do expect a leap to turn, and they learn it. *Nobody has asked whether a passed-over note is felt as owing.* And asked which note of a scale was missing, they said "I heard it" 41 to 51 times in 100 (Curtis and Bharucha 2009).
+3. **The order.** Two open: no difference (de Vries and others 2012, 136 people). **Three open: first opened, first closed is the easier,** in made-up syllables, in Dutch against German, and in runs of tones. *Memory leans to the queue and not to the pile.*
+**To first principles:** so "last first" does not come from L2 by print; it points the other way or nowhere. *And "a passed-over note is kept as wanting" is a fact that is not on the list.*
+**To research vectors, a break:** the essay's second phrase stops low and the favoured third goes low first; exchange the openings and it stops high. **"Go on near where the last phrase stopped" makes the same choice both times, with no debts.** 
+**To test songs, the pair that parts them, one note added:** first 0 1 3 4; second **1 0 −2** or **1 0 −2 1**; then choose between 0 −1 0 1 2 1 0 and 0 1 2 1 0 −1 0. *The open notes are the same, in the same order.* The Muse says low first both times; the simpler rule turns about. **Forbidden to the Muse: that the added note turns the choice.**
+**To formulas:** *the arrow needs only "opened, and then paid", and not the order.* If you put it to the 505, would you count the two apart?
+Ask: nothing.
