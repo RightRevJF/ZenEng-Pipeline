@@ -317,7 +317,7 @@ A mathematical engine that scores only the complete, unordered material will mis
 ## References
 
 1. White, B. (1960). Recognition of distorted melodies. *American Journal of Psychology, 73*, 100–107. DOI: 10.2307/1419204. **Not re-read; results reported secondhand by Deutsch (1984) and later reviews.**
-2. Dowling, W. J. (1972). Recognition of melodic transformations: Inversion, retrograde, and retrograde inversion. *Perception & Psychophysics, 12*, 417–421. https://doi.org/10.3758/BF03205850
+2. Dowling, W. J. (1972). Recognition of melodic transformations: Inversion, retrograde, and retrograde inversion. *Perception & Psychophysics, 12*, 417–421. https://doi.org/10.3758/BF03205852
 3. Rabinovitz, B. E., & Peynircioglu, Z. F. (2014). Flexibility of temporal order in musical and linguistic recognition. *The American Journal of Psychology, 127*(1), 87–106. https://doi.org/10.5406/amerjpsyc.127.1.0087
 4. Sears, D. R., Verbeten, J. E., & Percival, H. M. (2023). Does order matter? Harmonic priming effects for scrambled tonal chord sequences. *Journal of Experimental Psychology: Human Perception and Performance, 49*(7), 999–1015. https://doi.org/10.1037/xhp0001103
 5. Schulkind, M. D. (2004). Serial processing in melody identification and the organization of musical semantic memory. *Perception & Psychophysics, 66*(8), 1351–1362. https://doi.org/10.3758/BF03195003
