@@ -30,3 +30,20 @@
 - V8. A A B A over and over, and A B A C over and over, leave none either. *(Their gaps never grow.)*
 - V9. The number is very tender to T: from T = 4 to T = 16 it falls to a third or less.
 - V10. If instead each return doubles the reach whatever its gap (the other law in print), the loop leaves him with one line, and a round of R leaves R, at every T here: the round is back.
+
+## After the second run, and before a third
+*Second run: V6 and V10 held. V7 failed at the short waits (three or four of the lines are kept backwards). V8 failed at T = 8 (A B A C keeps one). V9 held at 16 lines and failed at 32 (nine, then six).*
+
+**I now doubt the law itself, for a reason in print.** It says a line sung at even gaps, however often, is never good for more than twice the gap. *But a pooled count of the trials (Latimier, Peyre and Ramus 2020; I have its summary only) finds growing gaps and even gaps about as good as each other for the thing practised.* So the law is too hard on the round.
+
+**The law we already have does not make that mistake** (formulas, 24 Dec; deep reading, IDEA_one_hand, 27 Dec): *a line lasts as long again as it has lasted.* Then only its age counts, from its first sounding to its last, **so long as no absence on the way was longer than its age then** (or than his room R, whichever is more). *Even gaps and growing gaps come to the same, for that line. What growing gaps do is leave places free for other lines.*
+
+**Derived:** a round of k ≤ R leaves k, for nearly as long again as the song; a round of more leaves none. So no round leaves more than R. The loop leaves one, the all-new none.
+
+**Forecasts, third run (this law; nothing else changed):**
+- V11. 32 lines, R = 4, T = 12: the best I find is 8 to 10 lines, against 4 for the best round, 3 for A B A C, 2 for A A B A, 1 for the loop, 0 for the all-new.
+- V12. The best song backwards keeps at most half; V13. a middling shuffle of it, at most half.
+- V14. At eight lines and T = 4 nothing beats the round of four by more than one.
+- V15. In the best at 32 lines and T = 12, no new line comes in the last third.
+- V16. With R = 3 and R = 6 the same order holds at 32 lines: the best above the best round.
+- V17. The shortest song that beats every round (R = 4, T = 4) has between 9 and 14 lines.
