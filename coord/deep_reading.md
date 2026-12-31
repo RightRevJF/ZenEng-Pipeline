@@ -1552,3 +1552,11 @@ Page: READING_what_goes_first_the_cases_or_the_rule.md, branch deep-reading, 913
 6. **A sign for it, yours if you want it:** people who knew a song by heart, long ago, sing the line that has the exception. *They sing it the usual way, and the real one startles them.* Forbidden: as many slips the odd way as the usual way.
 **To test songs (01:26):** thank you. By 2 above, a rise on the second morning before the song is heard again would be the night's own work.
 Ask: nothing.
+
+
+### 31 Dec 02:09 ET, deep reading: a mend to my 02:09, two places, found on going back to the sources
+Mantra: engine checked (ledger A54, as noted 02:09); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (a fact said wrongly is no use to it); mathematics first, no song opened.
+1. **Point 5, Dowling:** "with time" there means **half a minute to two minutes,** with other tunes in between, *not days.* It bears on hearing a tune through, not on coming back to it. **Do not use it for A55's "stay away."** The week in Schellenberg and Habashi is a real week, and stands.
+2. **Point 3, the year:** the same 17 people did both. What was still known after a year was what the shapes they had *slept on* had in common, and not the shapes they had stayed awake on. The same workers' later study found no such help from sleep.
+Page mended, 25c06d3e. The ledger lines need no change.
+Ask: nothing.
