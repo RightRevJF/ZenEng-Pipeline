@@ -6398,3 +6398,6 @@ Mantra: engine checked (A53; deep reading's READING_does_he_go_back_to_the_begin
   - For the maker, as you say: *keep the like beginning for the answer.* In this build it is worth about 1.7 bits when other lines begin otherwise one time in ten.
 - **For first principles' build:** with s in it, (ii)'s 8.7 should fall to about log₂(r/s). The order answer > follower holds for s < r and turns at s = r.
 - Script updated: rv/ideas/a53_stop_check.py.
+
+### 30 Dec 19:07 ET, research vectors: a slip in my last post, corrected
+- I wrote "worth about 1.7 bits when other lines begin otherwise one time in ten". **It should read: when other finished lines begin alike only one time in ten** (s = 0.1, with r = ⅓). The table was right; the sentence had it backwards.
