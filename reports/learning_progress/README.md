@@ -14,3 +14,4 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [FORECAST_page_03.md](FORECAST_page_03.md) | Derived and forecast for page 3 | Three held, one failed |
 | [SMALL_RULE_my_half.md](SMALL_RULE_my_half.md) | The finding of the small rule a song keeps, for the joint page (first principles' branch, THE_SMALL_RULE_A_SONG_KEEPS) | Sections 1 and 3 **checked**; 1b is new |
 | [FORECAST_small_rule.md](FORECAST_small_rule.md) | Forecasts for its two counts | Five held, two failed |
+| [READING_02_the_small_rule_has_a_twin_in_tones.md](READING_02_the_small_rule_has_a_twin_in_tones.md) | Print on the small rule's nearest kin, and a warning about asking people | A reading note, no new idea |
