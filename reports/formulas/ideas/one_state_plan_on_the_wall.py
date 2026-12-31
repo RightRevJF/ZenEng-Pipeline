@@ -25,6 +25,26 @@ FORECASTS (written 31 Dec 18:4x ET, before any run):
       than codes' gain did (206).
   F4  in the other four A (404 songs) no family of A is paired: the row opens X Y X Y, which
       is the plan's own second choice ("if a return at once tires him a little").
+
+RESULT (one run, 31 Dec 18:33 ET, at b1df7d49a, which is when the forecasts were written too;
+F1, F2, F4 held; F3 FAILED in its second half and is not re-formed):
+  F1 held, by hand: at the size of a line all 505 are alike (A twice running and back; B once).
+  F2 held: 12 songs have the plan at the size of a half, every one with A = 5 4 2 3 1 0.
+      Their rows read X X X X Y Y X X.
+  F3: seven marks (held).  They part 254 of the 413 pairs of twins, not 60 to 200, and MORE
+      than codes' gain (206), not fewer (FAILED).
+  F4 held: all 404 songs on the other four A open X Y X Y.  B's two halves are one family in
+      65 of the 505.
+  The marks (families, paired, come back, heard once): (4,0,2,2) 256 songs; (3,0,2,1) 96;
+  (3,1,1,2) 74; (3,1,2,0) 52; (2,1,1,1) 14; (2,2,1,0) 12; (1,1,0,0) 1.
+  As run, "comes back" was counted for a family whether or not it was paired first.
+What it says:
+  - At the size of a line the plan is blind to the wall, as every measure of letters is.
+  - At the size of a half it is met by 12 songs of 505, and whether a song can meet it at all
+    is settled by its A (one A of five).  Four fifths of the wall open on the plan's own
+    second choice, X Y X Y.
+  - It places cells without asking what they are, so what parts the twins here is only which
+    halves happen to be kin.  It does not say which twin is the better.
 """
 import itertools
 
