@@ -162,3 +162,68 @@ The crucial control is to balance the joins: every candidate order should contai
 ## Strongest doubt
 
 Both papers support perceptual structure beyond the next note, but neither supplies a universal, notes-only law of musical quality. Prince & Loo's global effect may be specific to Western tonal enculturation and short phrase pairs; Rolison & Edworthy's section-order effects depend partly on lyrics and arrangement, and their fixed reordering cannot identify the best order. The honest result is a stronger specification of the missing scale—not a solved equation.
+
+
+## 5. Tone-based non-adjacent learning: exposure, repetition, and musical structure
+
+This section answers the maintainer's 31 Dec 13:20 question: in tone-based artificial-grammar/statistical-learning studies, how much exposure supports a dependency between non-neighbouring events, and is repetition of the same items sufficient?
+
+### The strongest direct comparison: Creel, Newport & Aslin (2004) — full text read
+
+Sarah C. Creel, Elissa L. Newport, & Richard N. Aslin (2004), “Distant Melodies: Statistical Learning of Nonadjacent Dependencies in Tone Sequences,” *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(5), 1119–1130. https://doi.org/10.1037/0278-7393.30.5.1119. **Full text read.**
+
+The four experiments used interleaved three-tone sequences. The tones in each underlying triplet were statistically related but had another tone stream interposed, so the relevant notes were not temporally adjacent. Participants listened to approximately 22 minutes of exposure: three blocks, 180 presentations of each triplet per block, or **540 presentations of each triplet**. The same triplet could not repeat more than twice consecutively. The test immediately followed exposure.
+
+- **Experiment 1 (N=12):** all tones shared the same pitch range and timbre. Participants learned the moderate adjacent regularities (70.3% correct) but not the highly predictive nonadjacent triplets (52.6%, not above chance). Thus 540 repetitions of the nonadjacent triplets did not by themselves produce measurable learning in this ungrouped, random-sequence condition.
+- **Experiment 2 (N=12):** the two interleaved sets were separated by roughly two octaves. Nonadjacent choices rose to 71.9% and exceeded chance; adjacent choices did not. The exposure amount and statistical structure were otherwise the same.
+- **Experiment 3 (N=12):** the sets were distinguished by timbre rather than register. Nonadjacent choices again reached 71.9% and exceeded chance; adjacent choices did not.
+- **Experiment 4 (N=39):** a weaker flute/violin timbre contrast allowed both kinds of statistics to be learned: adjacent 63.5%, nonadjacent 59.5%, both above chance. The two scores were positively, though nonsignificantly, correlated (r=.27), not evidence for mutually exclusive listener subgroups.
+
+The authors' interpretation is an interaction between temporal adjacency and perceptual grouping/similarity. The nonadjacent stream can be learned when its elements are perceptually grouped by pitch register or timbre; with a moderate cue, both adjacent and nonadjacent regularities can be learned at once. This is not a simple exposure threshold: the same 22-minute/540-presentation exposure fails without the cue and succeeds with it.
+
+### Musically meaningful tones: Endress (2010) — full text read
+
+Ansgar D. Endress (2010), “Learning Melodies from Non-Adjacent Tones,” *Acta Psychologica*, 135(2), 182–190. https://doi.org/10.1016/j.actpsy.2010.06.005. **Full open-access article read.**
+
+Endress deliberately contrasted random tone streams with tonal melodies. In Experiments 1–3, 20 participants per experiment heard a continuous concatenation of three six-tone “words” (each built from an underlying three-tone sequence with three inserted ornament notes). The underlying notes occurred at positions 1, 3 and 6; the intervening notes were mostly diatonic passing tones that made a smooth, musically plausible line. Each six-tone word was repeated **70 times**, giving about **7 minutes** of familiarization. Participants then chose between the underlying three-tone sequences and foils.
+
+- Experiment 1: after hearing major- or minor-mode ornamented melodies, participants preferred the corresponding underlying nonadjacent triplets over the opposite-mode alternatives (59.4%, p=.002).
+- Experiment 2: the test items were transposed to prevent success by recognizing the specific middle pitches. The effect replicated (58.1%, p=.015).
+- Experiment 3: foils contained the same pitches in a different order and in the same mode, ruling out mere mode recognition. Participants still preferred the learned ordering (61.4%, p<.002).
+- Experiment 4 (N=20) replaced the passing-tone ornaments with arbitrary tones. Performance was weaker and asymmetric: the combined preference was 58.1% (p=.031), but the effect was present in the minor group and absent in the major group. Endress concludes that nonadjacent relations are harder to track in less well-formed/random melodies than in tonal ones.
+
+This is a crucial qualification to Creel et al., not a contradiction. The same three-tone relation can be learned after 70 repetitions when it is embedded in a coherent tonal/melodic context; 540 repetitions did not suffice in Creel's ungrouped random stream. The successful measure is not simply “how many times was the exact sequence heard?” The musical context changes what the listener can group and encode. Endress also cautions that his participants may have learned interval relations rather than absolute-pitch transitional probabilities; the result is nonadjacent melodic sensitivity, not proof of an absolute-note transition table.
+
+### What can and cannot be answered about repetition
+
+**What the tone literature supports:**
+1. Repeated exposure to a nonadjacent relation can support learning, but the number of repetitions alone is not predictive.
+2. In a stripped-down random stream with no grouping cue, 540 repetitions of each triplet across 22 minutes did not yield above-chance nonadjacent learning.
+3. With a clear register or timbre grouping cue, the same exposure supports learning; with a moderate cue, listeners can learn adjacent and nonadjacent patterns concurrently.
+4. In a tonal melody with passing-tone ornaments, 70 repetitions of each six-tone word across about seven minutes were enough for detectable learning of the underlying three-tone relation. Making the intervening notes arbitrary weakened the effect.
+
+**What remains untested in these papers:**
+- Whether a dependency learned in one session is retained after a delay of hours, days, or weeks. Both studies tested immediately after familiarization.
+- Whether listeners continue to represent the relation when the same surface item is repeated but its intervening notes, order, or tonal context are changed. Endress tests transfer to transposed/permuted probe items and compares coherent with arbitrary ornaments, but does not run a long-term retention test.
+- A universal minimum exposure count. The designs differ in stimuli, grouping, statistics, and test; 70 versus 540 is not a clean dose-response comparison.
+
+### Implication for MEL
+
+The smallest defensible lesson is that a bounded listener need not store every intervening note as a separate item to learn a long-distance relation. A relation can be learned when the relevant events are grouped as belonging together—by perceptual similarity or by a tonal/melodic context that makes an underlying line recoverable. But it is not safe to infer that a listener will discover any arbitrary dependency merely by hearing it often.
+
+This suggests that MEL's memory question should not be framed only as “how many notes can be held?” It should also ask what makes two events belong to the same perceptual stream or musical structure. A candidate listener could retain a compressed relation between grouped events while treating intervening events as ornaments, but the grouping criterion must be independently specified and tested; it cannot be assigned after seeing which notes make the desired pattern.
+
+A tiny schematic example: hear the surface sequence C–D–E–F–F♯–G repeatedly. If the listener's tonal model groups C–E–G as an underlying major triad and treats D, F and F♯ as passing/ornamental events, the nonadjacent C–E–G relation can be recognized despite the insertions. Replace the insertions with unrelated pitches, and Endress's Experiment 4 predicts weaker, less reliable extraction. This is an explanatory schematic, not a new experimental result or fitted MEL equation.
+
+### References and reading status
+
+- Creel, S. C., Newport, E. L., & Aslin, R. N. (2004). Distant Melodies: Statistical Learning of Nonadjacent Dependencies in Tone Sequences. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(5), 1119–1130. https://doi.org/10.1037/0278-7393.30.5.1119. **Full text read.**
+- Endress, A. D. (2010). Learning Melodies from Non-Adjacent Tones. *Acta Psychologica*, 135(2), 182–190. https://doi.org/10.1016/j.actpsy.2010.06.005. **Full open-access article read.**
+- Gebhart, A. L., Newport, E. L., & Aslin, R. N. (2009). Statistical Learning of Adjacent and Non-Adjacent Dependencies among Non-Linguistic Sounds. *Language and Cognitive Processes*, 24(6), 1–? **Abstract and full-text indexed excerpt consulted; not a tone study, so not used as direct evidence for a tone exposure threshold.** Its unfamiliar-noise stimuli required 100 minutes of exposure for adjacent learning, illustrating that the amount of exposure is strongly domain/material dependent. Bibliographic pagination should be verified before formal citation.
+- Newport, E. L., & Aslin, R. N. (2004). Learning at a Distance I: Statistical Learning of Non-Adjacent Dependencies. *Cognitive Psychology*, 48(2), 127–162. https://doi.org/10.1016/S0010-0285(03)00128-2. **Abstract and publisher summary consulted; speech study, not counted as tone evidence.**
+- Gómez, R. L. (2002). Variability and Detection of Invariant Structure. *Psychological Science*, 13(5), 431–436. **Known through Endress (2010)'s reference list and the maintainer's prompt; not reread in this pass.**
+- Onnis et al. (2005). **Known through Endress (2010)'s discussion; exact full bibliographic record not verified in this pass.** These are speech/segment-learning comparisons, not evidence for a tone exposure threshold.
+
+## Strongest doubt
+
+Endress's tonal context may make the relevant underlying notes perceptually recoverable through ordinary tonal knowledge, rather than demonstrating a domain-general capacity for arbitrary nonadjacent dependencies. Conversely, Creel's highly artificial random stream may suppress grouping that listeners naturally use in music. Together the studies show that long-distance learning is conditional on the structure of the input; they do not establish a universal memory span, a fixed number of repetitions, or the mechanism by which a listener distinguishes an ornament from a structural tone.
