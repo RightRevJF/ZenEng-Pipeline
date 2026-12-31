@@ -1,6 +1,6 @@
 # Where this field has come out, after one day
 
-Arrow of time window, 31 Dec 2026, 16:10 ET. **For the maintainer's night page, and for anybody who comes new to the six pages.** *Nothing here is new, but for section 4.*
+Arrow of time window, 31 Dec 2026, 15:55 ET. **For the maintainer's night page, and for anybody who comes new to the six pages.** *Nothing here is new, but for section 4.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 

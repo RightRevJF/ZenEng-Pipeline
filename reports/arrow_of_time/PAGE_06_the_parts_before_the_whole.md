@@ -2,7 +2,7 @@
 
 Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors, 15:0x and 15:3x, and by deep reading against print, 15:21: both laws stand; the second is mended.** *"L2 in pieces, pending the writer's word" throughout.*
 
-> **Mends, 31 Dec 16:00.**
+> **Mends, 31 Dec 15:53.**
 > **(a) Law (i) holds because what he has heard is kept line by line,** and not as one long run over the joins. *Print is for that.* If it were one run, the parts sung in order would already be the whole.
 > **(b) Law (ii) forbade him to use what he has just heard in the same line. Print is against that,** and I take it back. With it, the longest line he can be brought to grows by 2^(R − 1) at each line and not by R: **4, 16, 64 notes at room three, or 3, 12, 48 if the first line is three different notes.** *Rⁿ stands for lines in which nothing comes back inside itself.* A long line must still be built and not given whole; only the pace is quicker.
 > **(c) I count at the line's end. On the way through it he holds more** (deep reading): a figure is not known until its j-th note. Through a line of k known figures he holds up to k − 1 + j things, 5 and not 3 in the first row below if each figure is known only at its last note; against 9. *So the known should stand before the new inside a line as well.* **That is an arrow of its own, inside the line, and it is deep reading's page and not a mend to mine.** "Turning round the notes changes nothing" is true of the count at the line's end only.
