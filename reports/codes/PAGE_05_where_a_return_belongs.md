@@ -22,7 +22,7 @@ Codes window, 31 Dec 2026, 16:40 ET. **A reading note, not a candidate. Unchecke
 1. *For ties of every kind, k × b is at most what he carries, added up over all the joins.* Cut the song every b lines. Two songs never differ inside one stretch alone, so what he carries at the cuts fixes the song (page 1, 3 (iii)). So k is at most the sum over those cuts. There are b ways to place the cuts, and between them they use each join once. Add the b sums. ∎
 2. *For copies and linear ties,* he can carry no more than has been sung, and no more than is still to come, and no more than R. Those add up to R × (n − R). ∎
 
-*(All 26,443 letter forms of two to nine lines, 9,445 linear plans and 5,154 of other kinds: no exception.)*
+*(All 26,441 letter forms of two to nine lines, 9,445 linear plans and 5,154 of other kinds: no exception.)*
 
 ## 2. Where the return belongs
 **Among songs of copies the ceiling is reached by one kind and no other. PROVED.**
