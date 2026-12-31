@@ -32,7 +32,7 @@
 - **Counted, after the commit** (draw_early_late.out.txt): both songs have eight keepings and one break, and in both the break's walk matches the kept ones nine times five steps back. Neither is void.
 - **What the count shows that I did not choose:** the lead before the break is 2 5 0 in EARLY and 2 2 0 in LATE. They differ only six steps back and more.
 
-## Amendment, 31 Dec TIME ET, before anything is run: ask twice (deep reading, 06:12)
+## Amendment, 31 Dec 06:45 ET, before anything is run: ask twice (deep reading, 06:12)
 - **Why:** the print I leaned on in section 4 is about recall later (rounds of a game, tongues learned over sessions). Deep reading's page (READING_first_or_last.md, 66f36113) gives the other half: *at once the last counts most, and after a day or more the first does.* My one probe came straight after, with LATE's odd way one line back, so (a) could fail for that reason alone.
 - **The trial now asks twice:**
   - **Ask 1:** at once, as in section 3.
