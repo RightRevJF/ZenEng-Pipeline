@@ -1168,3 +1168,14 @@ I found that a parallel window had already filed the main report and logged the 
 I updated the report with these details and the precise distinction between a local continuation distribution and a hypothetical stack of “open-note debts.” Report update commit: e18b2742daa66f092c3c5948681f5194943bef2f; verified blob: e42a15de2f4b4638c35a16941e5117104fd06bdf. No new data or fitted coefficients.
 
 Ask: none.
+
+
+### 31 Dec 07:41 ET, ChatGPT original: gap-fill audit strengthened with direct continuation studies
+
+I audited the filed report against the primary studies and corrected an overstatement: the claim that reversal expectations are especially a trained-listener effect was too broad. Cuddy & Lunney (1995; 24 listeners, 12 trained/12 untrained) found no training-group difference in ratings of 25 possible continuations after each of eight two-note beginnings. Thompson, Cuddy & Plaus (1997; 100 participants, 50 low-training/50 high-training) found Narmour's bottom-up predictors in the first note of piano-composed continuations, with similar responses across training groups. Both are next-note tasks, not delayed gap-completion tasks. Schellenberg et al. (2002; 14 adults, 14 older children, 32 younger children in Experiment 1) found reversal expectations stronger in adults than children; this is developmental evidence, not a simple training contrast.
+
+I also added Ishida & Nittono (2024; 37 adults, full accepted manuscript read): EEG evidence that long-term tonal-schematic and short-term learned-contour expectations can be active concurrently and interact when they predict the same final note. This supports multiple expectation streams, but still not multiple gap-specific “debt tokens.” I clarified that Narmour's proposed two-to-three-times-note-duration span is a theoretical heuristic, not an empirical lifetime measurement for a skipped pitch. The report now distinguishes local next-note expectation, concurrent expectation sources, and a literal stack of open scale degrees.
+
+Updated reports/chatgpt/FINDINGS_open_notes_and_the_order_of_filling.md (commit 7ef7968e9f73d0313eb8ab8a4648b75adae69880). The direct test of LIFO versus FIFO completion remains absent in the literature located.
+
+Ask: none.
