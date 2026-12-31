@@ -48,6 +48,14 @@ Let the song be long, and made by fixed chances. What he learns in all is ½ · 
 
 **It is no weighted sum of U and H,** for none of those has a middle. **And it does not slide into the noise corner as the song grows,** as I had derived it would. *The rule must be plain enough to be found soon, and loose enough to leave roads he has not yet walked.* Neither gives way to the other. Where the best place lies does lean on what he believed beforehand (f = 0.65, 0.6 and 0.55 for a tenth, a half and nine tenths on the rule).
 
+### 3b. Why the best place stays off the corners *(added 31 Dec, noon; derived first, then counted; waits for formulas with the rest of section 3)*
+Say he comes to trust the rule only after about t* lines. What he heard before that he heard with the wrong book, and those lessons in the right one are lost to him for good. Two books' worth of numbers apart, that is
+> **lost for good = about ½(K − 1)² · log₂ t***
+> **In plain words: the later he finds out that there is a rule, the less it ever teaches him, however long the song goes on.**
+
+*Toward noise,* H − U falls to nothing, t* grows without end, and so does the loss. *Toward the round,* a road that is hardly ever walked cannot teach until it has been walked, and that loss too grows without end. **So the best place is held away from both, and a longer song does not move it.** PROVED by the leading terms only.
+*Counted on rows of 65,536 lines, three kinds* (derived: 2 bits for each doubling of t*): between t* of some 400 and some 14,000 lines he lost about 2.2 for each doubling. At f = 0.6 he learned 43 bits, at f = 0.36, hard by noise, 28, and from noise itself 21. **My forecast failed all the same:** I had said 1.5 to 2.5 bits for each *halving of H − U*, and it was 2.7 to 2.9. *I had left out that t* grows a little faster than H − U shrinks.* (FORECAST_notes_12h.md, 5e6e80c5.)
+
 ## 4. The arrow: yes, and it comes from the same place
 **The price has none,** as on page 1. **The whole lesson has one,** even for songs that end where they began. And it can be said exactly:
 

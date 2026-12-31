@@ -8,3 +8,5 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [PAGE_02_how_big_a_rule.md](PAGE_02_how_big_a_rule.md) | The hearer who does not know whether the song has a rule at all | A middle (long songs, first hearing) and an arrow from one quantity: the arrow checked and mended, **the middle waits for a check.** As a judge of a song: **struck** |
 | [FORECAST_page_02.md](FORECAST_page_02.md) | What was derived and forecast for page 2, before any figure | Three held, one in half, two failed |
 | [READING_01_what_print_holds.md](READING_01_what_print_holds.md) | What print already holds on page 2, and what the field says when it comes to music itself | A reading note, no new idea |
+| [NOTE_echo_or_mood_with_two_books.md](NOTE_echo_or_mood_with_two_books.md) | An answer to arrow of time: his clash, with a hearer who learns "after this, that" | A count for another window's page; no idea of ours |
+| [FORECAST_notes_12h.md](FORECAST_notes_12h.md) | Forecasts for that note and for page 2, section 3b | Three held, one in half, three failed |
