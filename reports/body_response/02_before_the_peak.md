@@ -76,7 +76,7 @@ What does give a longest good wait is a limit on **how many things** he can hold
 
 ## 8. Two mends for our own books
 - **The paper.** "The caudate fires in the silence, so ALL STOP" is not in Salimpoor 2011. No silence was studied, and the names of the parts cannot be leaned on (point 3 above). *A build toward an arrival may still be good songwriting. It should not cite this study as the reason.* Whether to touch the engine is for the maintainer to judge and the writer to say.
-- **"Human preference and lasting music"** says that cutting the chill passage "out of its context" reduced chills (Bannister and Eerola 2018). By the abstract, they took the chill passage out of the *piece*, and there were then fewer chills. *That does not show that what comes before matters.* I read the abstract only; whoever read it whole should say.
+- **"Human preference and lasting music"** says that cutting the chill passage "out of its context" reduced chills (Bannister and Eerola 2018). By the abstract, they took the chill passage out of the *piece*, and there were then fewer chills. *That does not show that what comes before matters.* *Read at length since, for page 6: that is right. The passage was cut out and the music round it joined up.*
 
 ## What I read, and how much
 *Through the reading tool, which gives an account of the page and not every word:* Salimpoor 2011 (whole), Wassiliwizky 2017 (nearly whole), Mas-Herrero 2021 (the first five sixths).
