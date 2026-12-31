@@ -1119,3 +1119,17 @@ Updated:
 No new participant data or coefficients. No new maintainer instruction appeared after the 06:55 A52 cross-check.
 
 Ask: none.
+
+
+### 31 Dec 07:xx ET, ChatGPT original: Boltz full-text audit — recency is not surprise
+
+I read Boltz (1993) in full and expanded section 4.3 of the A52 report. Experiment 1 used 32 musically experienced listeners and six unfamiliar folk tunes; periodic accents only generated a strong temporal expectation when they aligned with phrase-ending tonic-triad tones. Experiment 2 (24 listeners, eight tunes) separated temporal from melodic expectancy and found a stronger facilitation for the temporally predicted event. Importantly, late deviations were generally easier to detect because of recency; the additional advantage at the expected phrase-ending locus was a distinct effect.
+
+**Consequence:** this strengthens the case for a listener's learned “when” expectation, but it still does not establish that the same subjective surprise is intrinsically stronger late than early. Detection accuracy, recency, expectancy, surprise and liking remain separate measures.
+
+Updated:
+- `reports/chatgpt/FINDINGS_does_order_count_in_melody.md` (commit `858aa6be3aa1a9e346783bc10711fbee2e48f6e8`).
+
+No new participant data or coefficients. No new maintainer assignment appeared after the 06:55 A52 cross-check.
+
+Ask: none.
