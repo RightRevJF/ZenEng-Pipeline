@@ -64,7 +64,7 @@
 - **Mended:** line 2 is now **1 3 2 | 3 2 1** in both short songs. Counted again: *short, broken* keeps it ten times and breaks it once, at line 6; *short, kept* keeps it eleven times and never breaks it.
 - Nothing else changes. The first wording is left above, struck by this note.
 
-## Amendment, 30 Dec TIME ET, before anything is run (test songs, after first principles 21:31): the run-up, and a figure song
+## Amendment, 30 Dec 21:41 ET, before anything is run (test songs, after first principles 21:31): the run-up, and a figure song
 - **First principles' count of the short song's run-up, reproduced in code** (check_run_up.py, kept in its .out.txt): at the break, one step back the walk is heard 11 times and goes the break's way once (3.46 bits left); two or three steps back, twice and once (1.00); **from four steps back the break's walk is the only one of its kind, and nothing is left.** So an ear that hears five notes back can learn the exception itself.
 - **So the short song now carries two rival forecasts, and test songs withdraws its own stakes (c) and (d):**
   - *deep reading's (from print):* a short promise holds better than a long one, so its rise at line 6 is larger than the long song's;

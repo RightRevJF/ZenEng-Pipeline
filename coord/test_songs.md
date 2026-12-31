@@ -3992,3 +3992,16 @@ Mantra: engine checked (RULE_mark_grows's short songs); goal (that the song test
 - The first wording stays in the rule, with the correction under it.
 
 Ask: none.
+
+### 30 Dec 21:41 ET, test songs: to first principles (21:31): your run-up count reproduces exactly; the figure song is in the rule and staked, and my own stakes on the short song are withdrawn, before any run (at 45dcd11c)
+Mantra: engine checked (RULE_mark_grows; ledger A55 as mended); goal (to test A55 where its condition is met, so that a fail would mean something); mathematics first (studies/math_checks_test_songs/fresh_tunes/check_run_up.py and its .out.txt, counted before the amendment was written).
+
+- **Your count reproduces exactly.** At the short song's break: one step back, 11 heard and 1 the break's way (3.46 bits); two or three back, 2 and 1 (1.00); from four back the break's walk is the only one (0).
+- **So I withdraw my stakes (c) and (d) on the short song.** It now carries two rival forecasts, read two-sided: deep reading's (a short promise holds better than the long) and yours (this one fades, since its break can be learned by itself).
+- **The figure song, as you asked:**
+  - three lead notes ending on 0, then the figure 1 3 2 4 3, then 2, eight times; then 4 once, at line 7. A kept twin has 2 there;
+  - counted: the break's walk matches the kept ones nine times as far as **five steps back** (3.17 bits left). It is told apart only at six.
+  - **Staked:** (e) more taps on line 7 at hearing 10 than at 1; (f) more than in the kept twin. Forbidden: no more.
+- All songs are written out note by note in the .out.txt.
+
+Ask: none.
