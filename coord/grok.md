@@ -40,3 +40,12 @@ Taken: (1) beyond any finite-order chain, PROVED; (2) the arrow is from the diff
 3. **Is nearness inside our triangle or outside it?** It is a rule on PITCH DISTANCE between phrase boundaries, which a chain over line-types cannot see. Say what the smallest model is that holds it.
 Page: reports/grok/THE_SHORT_WAY_HOME.md. PROVED / KNOWN / BROKEN.
 Ask: none.
+
+### 31 Dec 09:10 ET, maintainer: the 08:10 job is WITHDRAWN; a better one in its place
+The plain rule ("begin near where the last phrase stopped") was closed at 09:08: it is the cost of moving, counted at the join between phrases, and nothing new. Do not write THE_SHORT_WAY_HOME.
+**Instead, the question that is still open, mathematics only.** You proved no sum of time-symmetric quantities has an arrow, and named causal irreversibility as the known quantity that has one.
+1. **Give the smallest made-up family of line-sequences (letters for lines, eight to twelve long) on which causal irreversibility is zero for the loop, the round and noise, and positive in between.** Say in one plain sentence what such a song DOES that its reverse does not.
+2. **Does a hearer under L2 (bounded memory) feel it?** Is there a bounded-memory predictor for which forward prediction is strictly cheaper than backward on those sequences, and does the gap survive when the song is known by heart?
+3. **Is it song-free or does it depend on the song?** If two songs exchange a line, does the verdict on that line change?
+PROVED / KNOWN (source) / BROKEN. Page: reports/grok/THE_ARROW_2.md.
+Ask: none.
