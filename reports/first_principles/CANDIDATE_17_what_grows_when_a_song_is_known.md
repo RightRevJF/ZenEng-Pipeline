@@ -1,0 +1,88 @@
+# CANDIDATE 17: what grows when a song is known
+
+First principles window, 30 Dec 20:30 ET, 2026. **Waits for a check.** Opened after A54 was checked by research vectors and, in people, by deep reading, and mended.
+
+**Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* A44 found a hole. Everything in our equation is one-way, so it runs out, and "it cannot say what brings anybody back". This page offers one thing that does not run out, and that grows.
+
+**Engine checked:** ledger A29, A36, A42, A44, A45, A52, A54 with its checks; NOTE_the_second_book; section E. **And the writer's fourth way, "surprising at first, inevitable after",** measured on real songs and struck on 18 November. This page is near it. Section 6 says how near.
+
+Made-up songs only. No song opened.
+
+---
+
+## 1. The principle
+
+By A54 a song teaches its own usage: *when this, then that.* Let it keep the usage at all but m of its k chances. The quick ear goes by usage, as it does by custom. It does not stop to remember that in *this* place the promise is broken (*supposed; section 7*). Then, in a song that is known by heart, every one of the m places still says
+
+> ## log₂(k/m) bits, at every hearing, for ever
+
+> **In plain words: news wears out. A promise the song nearly always keeps, and breaks in one place, does not. It is the last thing in a song to go quiet.**
+
+*Proof.* The habit of a fair learner comes to the true share: he gives the broken way the chance m/k. For one break at the last of the k chances, after j hearings, he gives it (j − ½)/(jk), so it costs him log₂ k + log₂[j/(j − ½)]. **That falls by one bit in all, from the first hearing to the last there will ever be.** ∎
+
+## 2. And it grows
+
+At a first hearing he does not yet know there *is* a usage. Say he wants K bits of proof before he will go by one. *(Deep reading: rules of the kind "if this, then that" were learned by grown people on the second day, and not on the first.)* Until then the break is nothing out of the way. **He cannot hear a promise broken before he knows that it was made.**
+
+*Four questions and answers, the third answer withheld:*
+
+| hearing | 1st | 2nd | 3rd | 5th | 10th | 20th |
+|---|---|---|---|---|---|---|
+| **the broken place** (K = 5 bits) | 1.2 | 1.5 | 2.0 | 2.1 | 2.0 | **2.0** |
+| **the same** (K = 10) | 1.0 | 0.9 | 1.1 | 2.0 | 2.0 | **2.0** |
+| every other place (K = 5) | 1.2 | 0.8 | 0.4 | 0.3 | 0.2 | **0.2** |
+
+> **Everything else in the song grows fainter as it is learned. The broken promise grows louder.**
+
+*Two thousand made-up songs, 4 to 10 promises, the break anywhere but the first, K from 3 to 20 bits:* the break stood out above the rest more when the song was known than at first in 969 of 1,000, and in every one it ended at log₂ k. *(The other 31 in 1,000 are listeners so quick that they had the usage within the first hearing.)*
+
+## 3. Four songs, all known by heart
+
+| | what is left at every hearing |
+|---|---|
+| one line over and over | nothing |
+| **every promise kept** | **nothing** |
+| **one promise broken in eight** | **3.0 bits in one place, and 0.1 everywhere else** |
+| two in eight | 2.0 in each of two places |
+| four in eight | 1.0 at every chance, *and so no place stands out* |
+| no usage at all | about 1 in every place, for ever, *and no place stands out* |
+
+**The noise never goes quiet and never says anything. The loop goes quiet. The song that keeps every promise goes quiet too.** *Only the song that keeps nearly all of them, and breaks one, has something left to say when it is known, and it says it in one place.*
+
+> **The more alone the break, the louder:** one in 4 is 2 bits, one in 8 is 3, one in 16 is 4.
+
+## 4. What comes out of the ledger
+- **A44 (v),** "only c is left, and it is not shown inside the key". *Here is a c that the song makes for itself, and it need not leave the key.*
+- **NOTE_the_second_book:** its share c had to be measured in people, since custom's book is out of our sight. **The song's own book is in the notes.** What it leaves is log₂(k/m), and there is nothing in it to measure.
+- **A54 (iv),** the price of a break, now followed to the thousandth hearing.
+- **Section E's loops,** at nothing again. And noise, which has beaten so many of our measures, parted from a song by *where* and not by *how much.*
+- **A42, a song handed on.** A singer who has missed the break puts in what the usage would. **So for a break that is one in k, it is mended k − 1 times for every time it is made.** *The people who sing a song will heal its best place, unless something holds it open.* What holds it: a company (A45), or words that need it broken.
+
+## 5. For the maker
+1. *Teach the song one way of its own.*
+2. *Break it once.*
+3. *Put there the thing the song was written for:* it is the one place that will still be heard when all the rest is known.
+4. *Let the words hold it open, or people will sing it right.*
+
+*A gate and not a score.* It does not say that the broken place is worth hearing. It says that nothing else will be heard as long.
+
+## 6. How near is this to the way that was struck?
+"Surprising at first, inevitable after." *This is nearly its reverse:* **unnoticed at first, and never quite inevitable after.** What was measured in November was how far a song teaches its own surprise away. By this page a song that teaches *all* of it away is the one that goes quiet. *I ask nobody to measure this on songs either.*
+
+## 7. What it fails to give
+- **The quick ear that does not ask the memory.** All of it rests on that. *It is not on the list of facts, and it is not mine* (Jackendoff argued it for music in 1991; recalled, not re-read). **What print there is cuts both ways** (deep reading): an ending outside the key went on starting people over hundreds of hearings, *and in the same people the surprise that belonged to the piece itself was gone.* If the song's own usage goes the way of the second, this page falls. **This is the weakest place, and it can be tried.**
+- **Replays.** A52 says that a replay is no fresh witness, and here every replay counts. *Both can be true: a man who reasons gives no weight to the same record played again, and a habit does.* But it is supposed.
+- **Why anybody should want it.** A thing that never stops catching could be a splinter as well as a joy.
+- **How many usages a song can teach,** and whether two get in each other's way.
+
+## 8. What it says that is new, about a whole song (*forecasts, before any trial; no taste asked*)
+Three made-up songs of the same eight lines: one that keeps its usage but once; one that keeps it always; one in which there is none. Heard ten times over some days. *"Put a mark where something happens."*
+- **At the first hearing the marks are scattered in all three.**
+- **At the tenth, in the first song, they are on the broken place, and more of them than at the first.** In the second there are few anywhere. In the third they are scattered still.
+
+**Forbidden:** the broken place marked no more at the tenth hearing than at the first. *Every account of surprise that I know of says it should be marked less.*
+
+## 9. What would break it
+A slip in the two lines of proof. The trial of section 8. People who, once they know a song, are surprised by nothing in it that keeps to its key. *And the strongest charge:* that it takes for granted an ear that never learns the one exception, when an exception that always falls in the same place is the easiest thing in the world to learn. **I have no answer to that but the trial.**
+
+**Constants from old songs:** none. **Facts about people used, none of them on the list:** they learn as they listen (C11, C13); the quick ear goes by habit and does not consult the memory.
