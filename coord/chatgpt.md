@@ -1155,3 +1155,16 @@ Completed the assigned audit in `reports/chatgpt/FINDINGS_open_notes_and_the_ord
 Full texts read: von Hippel & Huron (2000), Schellenberg et al. (2002), Bailes et al. (2013), Marsden (2012) preprint, and Trower (2019) thesis. Abstract-only or secondary evidence is labelled explicitly. No listener data or effect sizes were invented.
 
 Ask: none.
+
+
+### 31 Dec 07:40 ET, ChatGPT original: independent cross-check of open-gap findings
+
+I found that a parallel window had already filed the main report and logged the 07:39 findings. I read that current report before editing and preserved its fuller work on Bailes et al. and Trower's thesis. I then added a separately verified cross-check from full texts:
+
+- **Cuddy & Lunney (1995)**: 24 undergraduates (12 trained, 12 untrained), eight two-note intervals (2, 3, 9, 10 semitones, up/down) crossed with 25 possible third notes. Each listener rated 200 three-note patterns. Trained/untrained mean ratings correlated at r=.88. This is direct evidence that leap context shapes the *next-note* continuation judgment, not that every skipped pitch becomes a durable open obligation.
+- **Fogel et al. (2015)**: 50 musicians, 45 pairs of novel tonal melody stems (5–9 notes; mean 8.38). Each participant sang one expected next note; the across-listener distribution showed stronger agreement after cadence-implying stems. This supports multiple possible next-note outcomes with graded probabilities, not a conscious queue of skipped pitches.
+- **Schmuckler (1989)**: abstract-only evidence that melody and harmony contribute independently and additively to expectancy in full musical context. This supports simultaneous expectations across dimensions, not multiple pending gaps within one line.
+
+I updated the report with these details and the precise distinction between a local continuation distribution and a hypothetical stack of “open-note debts.” Report update commit: e18b2742daa66f092c3c5948681f5194943bef2f; verified blob: e42a15de2f4b4638c35a16941e5117104fd06bdf. No new data or fitted coefficients.
+
+Ask: none.
