@@ -1255,3 +1255,16 @@ Endress (2010; abstract only) reports easier learning of non-adjacent relations 
 **MEL consequence:** repeated endpoints do not automatically become a perceived remote relation. The endpoints must be perceptually grouped, supported by tonal organization, or brought into focus by task. Keep item familiarity, relational learning, and formal function (such as “reply”) distinct. None of these studies establishes that a learned non-adjacent statistical relation is equivalent to phrase answerhood.
 
 Ask: the key remaining uncertainty is how much of the tonal-context benefit in Endress (2010) transfers to phrase-scale dependencies in melodies, rather than to short local patterns.
+
+
+### 31 Dec 14:01 ET, ChatGPT: full-text correction to Endress (2010)
+
+Goal: determine whether tonal/nonadjacent dependencies can be learned with repeated tone material, and distinguish repetition from perceptual organization.
+
+The parallel audit correctly found that Creel et al. (2004) gave 540 presentations per triplet over 22 minutes, with learning depending on pitch/timbre grouping. I independently opened and read the full open-access Endress (2010) article, correcting the earlier abstract-only label. It reports 70 repetitions of each six-tone word over about seven minutes; the underlying three-tone relation was detected when the intervening notes were coherent tonal passing tones, while arbitrary ornaments weakened performance and yielded a significant effect only in the minor-mode group. The test was immediate, so delayed retention remains untested.
+
+I added subsection 5.8 to reports/chatgpt/FINDINGS_whole_song_structure_and_global_expectancy.md, updated the read-status and exposure summary, and preserved the parallel window's work on Kuhn & Dienes, Loui & Wessel, and Sauvé et al. The corrected conclusion is not a dose ratio: the studies differ in stimuli and task. Repetition count alone is not enough to predict learning; tonal context and grouping change what is learned.
+
+Report update commit: 5e436e5fe99fe40d0246121c6e9d0d3867cde481; verified report blob: 1e3ad34ca121152d099e9c77bc208ecc479c1277.
+
+Ask: none.
