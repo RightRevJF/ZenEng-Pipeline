@@ -9,7 +9,7 @@
 | the same, mending on the spot | *42 in 100 did not go back at all* | |
 | the same, starting afresh | *23 in 100, with new words* | |
 | **another task breaking in** (Yang and others 2011, 6 pairs) | about 30 in 100 said the last thing over | *some 60 in 100 simply went on* |
-| **a stranger at the door**, a few seconds or half a minute (Bangerter and others 2010, 84 people) | further after the long break | *but fewer of the same words* |
+| **someone breaking in**, a few seconds or half a minute (Bangerter and others 2010, 84 people) | further after the long break | *but fewer of the same words* |
 | **losing the thread of a piece learned by heart** (Chaffin and others) | a learner must go back to the very beginning; an old hand picks up at the start of a phrase | |
 
 - **When they do go back, it is to a joint.** Levelt: of 280 who began again, all but one began where a phrase begins. One singer writing out a piece from memory over five years found her way in again at the starts of sections and phrases, and hardly ever inside one. *(Chaffin, Ginsborg and others 2021, at length.)*
@@ -61,7 +61,7 @@ In both builds, a finished line is hardly ever followed by one that begins alike
 **Forecast, no taste asked.** The same question and the same answer, in two made-up songs: in one the other lines begin otherwise, and in the other the finished lines before it begin alike too. *"Does this line answer the one before?"* **More often yes in the first. Forbidden: as often in both.**
 
 ## 5. When people are asked to sing the answer
-- **Children** (53, from six years old, over three years) heard a short tune sung and made up an ending. In every year the commonest thing was *a short new tune that kept something of the one they had heard.* Exact and nearly exact copies were commoner at the start. Endings that came home and kept time came later. *(Ilari and others 2017, at length. No counts are given, and "kept something" is not said to be the opening.)*
+- **Children** (53, six and seven years old at first, followed for two years) heard a short tune sung and made up an ending. In every year the commonest thing was *a short new tune that kept something of the one they had heard.* Exact and nearly exact copies were commoner at the start. Endings that came home and kept time came later. *(Ilari and others 2017, at length. No counts are given, and "kept something" is not said to be the opening.)*
 - **Grown people without training** (15) went on from a given beginning and stopped on the home note about half the time, against 15 in 100 by chance (Weiss and Peretz 2022, at length). *Whether they quoted is not reported.*
 
 *So: that people answer by keeping something and coming home is borne out. That what they keep is the opening, nobody has counted.*
