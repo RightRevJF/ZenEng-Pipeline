@@ -34,7 +34,29 @@ FORECASTS (written 31 Dec 13:2x ET, before any run; the page's own trial figures
       and by 3 to 5.5 for noise (derived: 4).
   F6  at 65,536 lines f = 0.4, hard by noise, has taught him 6 to 18 bits LESS than f = 0.6.
 
-RESULT: (to be written after the one run)
+RESULT (31 Dec 13:03 ET, at 3b6e87f00; the first run, at 1d07ccdf0, stopped on an arithmetic
+fault before printing anything, see bern(); all six forecasts held; three runs for each f):
+     f      at 4,096   at 65,536   grew   comes to trust the rule at line
+   noise      18.9       22.9       4.0    never
+   0.40       22.7       34.7      12.0    2386, 872, 19
+   0.45       31.5       43.5      12.0    347, 20, 219
+   0.50       30.6       42.6      12.0    93, 9, 224
+   0.60       31.6       43.5      12.0    14, 16, 9
+   0.70       31.0       43.0      12.1    6, 16, 19
+   0.80       29.6       41.6      11.9    9, 13, 8
+   0.90       27.1       39.0      11.9    6, 8, 8
+   round       3.5        3.5       0.0    6
+  F1 held (18.9; the page 17).  F2 held (31.6; the page 31; 12.7 above noise).  F3 held (3.5,
+  the page's figure).  F4 held (0.6 at both lengths).  F5 held to the tenth (12.0 and 4.0:
+  the derived 12 and 4).  F6 held (8.9 bits less).
+What it says:
+  - Section 3 stands in another hand's build: the numbers of numbers are right, the rates are
+    the derived ones exactly, the round has an end, and the best place does not move toward
+    noise as the song grows sixteenfold.
+  - Section 3b stands: between f = 0.4 and noise everything turns on WHEN he finds the rule,
+    and that is a matter of luck there (line 19 in one run, line 2,386 in another).
+  - One caution the page should carry: the top is a broad flat, 0.45 to 0.7 within a bit of
+    each other on three runs.  "A middle" is shown; WHERE in the middle is not.
 """
 import math, random
 
