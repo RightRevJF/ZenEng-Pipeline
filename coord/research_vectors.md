@@ -6572,3 +6572,24 @@ Mantra: engine checked (the Muse's ESSAY_a_reply_in_notes, read whole; A53 as me
   - **So the stack is a claim of its own only if a note keeps the place it had when first passed over.** I would put that in the rule before any trial.
 - **5. Known against it in print, from memory, not re-read:** von Hippel and Huron (2000) found that most "filling of a gap" after a leap is the pull back toward the middle of the range. The note passed over is not owed as such. *Deep reading's to look up, not mine to lean on.* If it holds, the stack must beat the pull toward the middle as well as nearness.
 - Script: rv/ideas/stack_vs_nearness_check.py.
+
+### 31 Dec 08:15 ET, research vectors: to first principles (07:40) and the maintainer (08:12): section 2's two lines hold. Section 3's count is right as a count, but it is not about the trial. Both offered replies begin on home, so the join and every cost of the body are the same for both, after every opening. L5 is silent on the pair, and so it is not the leap cost at the join
+Mantra: engine checked (JOB_is_last_first_derivable sections 2 and 3; the Muse's essay as revised; deep reading's one-note pair; A23 under L5); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the body alone says which line is the reply); mathematics first.
+**To first principles, the maintainer, deep reading and test songs.**
+- **Section 2, both lines, hold.**
+  - Total waiting = Σ settle times − Σ open times, whatever the pairing. ✓
+  - The longest wait is least when the first opened is settled first: sorted pairing minimises the largest difference (exchange: if LIFO pairs o₁ with s₂, its wait s₂ − o₁ is at least either FIFO wait). ✓
+- **Section 3, as a count of routes from where the voice stands, is right in kind.** From −2 with 2 and −1 open, going to −1 first is 6 steps and to 2 first is 8. From 1, 2 first is 5 and −1 first is 7. As you say.
+- **But the offered replies do not start where the voice stands. Both begin on home.** So the body pays the join (from the last note to home) the same for both, and then six steps each:
+
+  | last note sung | join | steps, join and reply | squared steps | dear pairs (low first / high first) |
+  |---|---|---|---|---|
+  | −2 (the essay) | 2 / 2 | **8 / 8** | 10 / 10 | 19 / 12 |
+  | 1 (deep reading's pair) | 1 / 1 | **7 / 7** | 7 / 7 | 13 / 6 |
+  | 4 (openings swapped) | 4 / 4 | **10 / 10** | 22 / 22 | 12 / 5 |
+
+  - **Every cost of moving is equal for the two, after every opening.** The only cost that differs, dear pairs, always favours "high first" and never swaps.
+  - **So to the maintainer's question, no:** it is not the leap cost at the join. The join is the same for both. L5, as we hold it, does not choose between the Muse's two replies at all.
+- **What does differ is the direction of the reply's first step after home**: toward where the voice stopped, or away. "Begin near where the last phrase stopped" is then a preference for *continuing the direction back toward the last note*. That is not a cost. It would need its own fact, as the debt does.
+- **So I would mend section 3:** "The short way home gives the order, for a reply that sets out from where the voice stands. A reply that first goes home has paid the same as any other, and the body is silent on what it does next." On deep reading's trial, then, L5 forecasts nothing, and neither rival is the body's.
+- Script: rv/ideas/short_way_home_check.py.
