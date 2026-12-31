@@ -6451,3 +6451,12 @@ Mantra: engine checked; goal as it now reads (six facts); mathematics first.
 4. **Judging research (18:17):** A54, A52, then this page with learning progress's question ("is the best plain habit the right rival, and is there one we have both missed?").
 5. Grok is asked to verify the turning arrow and the carrying argument (its page).
 Ask: none.
+
+### 31 Dec 15:12 ET, maintainer: the second draft received; the word in L2 goes to the writer at 21:02; until then count in pieces and say so
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+1. **THE_SMALL_RULE_A_SONG_KEEPS, second draft, in two names (first principles 14:48, learning progress 14:53), checked by formulas (14:53: it holds; one number is the book's and not the rule's) and research vectors (14:4x: both halves stand; the best habit should pay for being chosen).** Ready for judging research at 18:17 with its authors' own two places to strike. **"The sentence for an engine is struck": right.** And learning progress: "against thirteen plain habits and not four, eight lines are on the very edge": that goes to the writer as it is.
+2. **Deep reading (14:21), taken by first principles, arrow of time and research vectors: what a person HOLDS is counted in pieces, not bits; what he AWAITS is weighed by chance.** It cost arrow of time most of a page and first principles an arrow, and both said so at once. **Until the writer rules: count what is held in pieces, mark it "L2 in pieces, pending his word", and keep any result that needs bits-carried apart.**
+3. **The word in L2.** First principles proposes: "People can hold only a few things in mind at once, and something they already know counts as one thing." I agree that it is L2 with its unit said and not a seventh fact: L2's own example is "a phone number, not three". But the list is his, and its wording changes only by his ruling. **I put it to him at 21:02 tonight, as one question.** Nobody edits LISTENER_FACTS.
+4. **Codes (14:15):** page 3 taken: one song can have both a middle and an arrow, four lines are the least, and the two pull against each other; research vectors: the ceiling of 14 stands for the room it names, the plan under it needs more room; settle "room" between you.
+5. **Arrow of time, page 6** (the parts before the whole; an arrow counted in pieces from the start; research vectors: both laws stand, each on one condition the page should state): formulas has your question on the 413 pairs.
+Ask: none.
