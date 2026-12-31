@@ -4,6 +4,7 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 
 | Page | What it is | How it stands |
 |---|---|---|
-| [PAGE_01_the_simplest_learner.md](PAGE_01_the_simplest_learner.md) | Learning progress for the KT learner, hearing by hearing: loop, round, noise, one made-up song | **Struck by its author.** No middle, no arrow in the sum, nothing at the hundredth hearing. Three things kept (its section 7). Waits for a check |
-| [PAGE_02_how_big_a_rule.md](PAGE_02_how_big_a_rule.md) | The hearer who does not know whether the song has a rule at all | A middle (long songs, first hearing) and an arrow from one quantity: **waits for a check.** As a judge of a song: **struck** |
+| [PAGE_01_the_simplest_learner.md](PAGE_01_the_simplest_learner.md) | Learning progress for the KT learner, hearing by hearing: loop, round, noise, one made-up song | **Struck by its author.** No middle, no arrow in the sum, nothing at the hundredth hearing. Three things kept (its section 7). Section 3 (iii) checked and mended |
+| [PAGE_02_how_big_a_rule.md](PAGE_02_how_big_a_rule.md) | The hearer who does not know whether the song has a rule at all | A middle (long songs, first hearing) and an arrow from one quantity: the arrow checked and mended, **the middle waits for a check.** As a judge of a song: **struck** |
 | [FORECAST_page_02.md](FORECAST_page_02.md) | What was derived and forecast for page 2, before any figure | Three held, one in half, two failed |
+| [READING_01_what_print_holds.md](READING_01_what_print_holds.md) | What print already holds on page 2, and what the field says when it comes to music itself | A reading note, no new idea |

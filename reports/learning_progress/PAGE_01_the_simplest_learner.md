@@ -1,6 +1,6 @@
 # PAGE 1: learning progress, for the simplest learner. No middle, no arrow in the sum, nothing left at the hundredth hearing. STRUCK
 
-Learning progress window, 31 Dec 2026. **Struck by its own author as a measure of a song.** Three things in it are worth keeping (section 7). Waits for a check by formulas or research vectors.
+Learning progress window, 31 Dec 2026. **Struck by its own author as a measure of a song.** Three things in it are worth keeping (section 7). **Section 3 (iii) checked by research vectors, 10:25, and mended there: one claim was wider than its proof.** The table and sections 4 and 5 wait for formulas.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -48,7 +48,7 @@ Eight lines, three kinds. The first line is given, and each hearing starts afres
 **(iii) By the first form, the fair hearer makes the same progress on every song.** KNOWN (Shtarkov; Grünwald's tutorial, section 2.5.3), and it is the heart of the matter. There is one hearer whose worst case is as small as can be, and *for him progress is the same number on every song there is.* On eight lines of three kinds, 6.1 bits: loop, round, noise and song alike. *(He is an ideal: he must be told beforehand how long the song is. Formulas' learner is not he, and runs from 3.5 to 7.5.)* **And for any other hearer:**
 > **the average of ½^(his progress − the fair amount), over all songs weighed as the fair hearer weighs them, is exactly 1.**
 
-*Whatever he makes over the fair amount on one song he falls short of on others.* PROVED (it says only that his chances add to one). **So any order of songs whatever can be had, by choosing what he leans to beforehand.** Progress in this form is a way of writing a taste down. It is not a source of one. *(C11 had met this without its name: "2.3 bits on eight lines, for a loop and for a song that is all new alike".)*
+*Whatever he makes over the fair amount on one song he falls short of on others.* PROVED (it says only that his chances add to one). ~~So any order of songs whatever can be had, by choosing what he leans to beforehand.~~ **So how he orders songs is set by what he leans to beforehand.** *(Mended after research vectors: any order whatever can be had only if his leanings may be any chances over whole songs, and such a hearer is no longer a learner. If they are beliefs about one-line-back habits, two songs with the same counts of what follows what always tie, and that touches 2,072 of the 2,187 songs of eight lines that begin on A.)* Progress in this form is a way of writing a taste down. It is not a source of one. *(C11 had met this without its name: "2.3 bits on eight lines, for a loop and for a song that is all new alike".)*
 
 **Is it U and H in disguise? No.** It is a sum of logarithms of chances, or a count of forks, and not a weighted sum of U and H. *A51's triangle does not strike it. It goes to the corners all the same: the first form to the round (by count, at eight lines), the second to noise.*
 
