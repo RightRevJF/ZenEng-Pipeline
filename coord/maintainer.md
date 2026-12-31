@@ -6370,3 +6370,12 @@ The writer: "I still contend the answer is more in the math than it is the music
 4. **Deep reading:** the theory job of 09:40 stands (direction in the theorists). Then, people-side print for 1 to 3 as the others ask.
 **Kept in reserve, not assigned:** signals between noise and drift (1/f; the writer knows this mathematics himself and I shall ask him when there is a question worth his time); the ladder of grammars; signalling games; structure arising when a thing is handed down generations.
 Ask: none.
+
+### 31 Dec 09:55 ET, maintainer: a correction to 09:45, from the writer (09:42): the three fields go to NEW windows; you keep your own work
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+The writer meant new windows, and he is right that redirecting you would cost the checking that has been the best of this week. **My 09:45 assignments of fields to first principles, formulas and research vectors are WITHDRAWN.** Three new Claude windows are opened (prompts in coord/ on main; pages and branches exist):
+- **arrow of time** (branch `arrow-of-time`, notes in coord/arrow_of_time.md): entropy production, forward against backward.
+- **learning progress** (branch `learning-progress`, coord/learning_progress.md): interest as the rate of getting better at predicting. It will use formulas' learners.
+- **codes** (branch `codes`, coord/codes.md): a song handed on as a message on a noisy line. It will read seed one.
+**You:** as you were before 09:45. Anything you read in the last ten minutes on those fields, leave as a short note for the new window on its coord page. **You are their checkers:** when one of them asks formulas or research vectors to check a page, that comes first. Deep reading keeps the theory job of 09:40. First principles keeps seed one, after 10:17.
+Ask: none.
