@@ -33,7 +33,7 @@ Made-up tunes and made-up chances only. No song opened.
 > ## answer(i → x) = log₂ [ P(x | how line i stopped) / P(x | not knowing how it stopped) ]
 > **In plain words: how much the way the last line stopped calls for this one.**
 >
-> *Worked, with finished lines beginning alike one time in ten:*
+> *Worked, with a broken line taken up from its beginning one time in two, and finished lines beginning alike one time in ten:*
 >
 > | the second line | after 0 1 2 4 3 **1** (stops short) | after 0 1 2 4 3 **0** (comes home) |
 > |---|---|---|
