@@ -30,6 +30,8 @@ A54's usage is not a plain habit. It is a rule with a condition. Students of sli
 
 **What this does to A54.** The measure gives a plain habit nothing ("every line begins alike", −1.3) and the rule with a condition the most (5.1). *People, in one sitting, seem to do the reverse: they catch the habit and miss the condition.* **By the measure the sign is there in the notes. By print the hearer may not have it yet.**
 
+*Added 31 Dec 13:20:* **in listening to tones it is quicker.** An IF between one tone and the next was found by the ear in fifteen to twenty keepings, in one sitting, by people who were not attending (READING_a_small_rule_kept_then_broken.md). *So "the second day" is of speaking, and not of hearing.*
+
 **What does not carry over.** These people were *saying* nonsense fast, and the learning was read from their slips. Nobody asked them to listen, or what comes next. In a tune the condition (it came home, or it did not) is loud. *So I would not call A54 (forecast) forbidden by print. I would call it at risk, and most of all at eight lines.*
 
 ## 5. An offer, and no more

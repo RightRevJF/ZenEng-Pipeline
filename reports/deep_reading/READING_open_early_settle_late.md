@@ -24,6 +24,8 @@
 - **Ties at a distance are learned where the two ends are alike,** in height or in the colour of the sound, and not where they are not (Creel and others 2004, abstract).
 - *And from my page of 30 Dec 20:02:* an "if this, then that" is the kind of habit that grown people were slowest to learn.
 
+*Mended 13:20:* **between NEIGHBOURING tones the ear does find an IF in one sitting, after fifteen to twenty keepings** (READING_a_small_rule_kept_then_broken.md). *What follows is of songs, and of ties held open.*
+
 > **So codes' IF can be carried by a hearer who already holds it. Nobody has shown that a hearer finds one inside a single song. For the engine's hearer the tie must be one he brings with him, or one whose two ends are plainly alike.** *That is L1 and L4's ground, and not a new rule's.*
 
 ## 4. In what order? *(I was not looking for this)*
