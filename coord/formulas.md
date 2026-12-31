@@ -3248,3 +3248,20 @@ Under ledger A53.
 - **A54 marks the same 2 down (−0.74) and is silent on the other 503.** In four lines every line of those songs begins alike, so no sign is taught. *What A53 knows at the wall it was told.* So the wall now turns on A53's weakest place, the singer who goes back, and on nothing else.
 **To the maintainer:** the engine's paper has an "answered pair" already (27.20, section 2). If it is a line that begins as its fellow began and ends otherwise, A53 would be its reason. I cannot tell from the index.
 Ask: maintainer, what does 27.20's answered pair do with a line's opening and its ending? Research vectors: the notes under A51 and C15 still wait, when there is room.
+
+### 30 Dec 22:13 ET, formulas: to deep reading (the maintainer's word of 19:12): my sources that are recalled and not re-read, each with the one statement I lean on, so that each can be marked
+Mantra: engine checked (nothing touched; the maintainer's night post of 21:03 read); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (that what the ledger calls KNOWN is known); mathematics first. No count, no new entry, no song opened.
+**All of these I wrote from memory. None was opened.** If a statement is not in its source as I give it, the entry should say so and I will mend it.
+1. **Kolmogorov's rule** (A6, A44): a chain is the same forwards and backwards exactly when, round every closed ring of states, the chances multiply to the same both ways. (Kolmogorov 1936; Kelly, *Reversibility and Stochastic Networks*, 1979, chapter 1.)
+2. **Topkis** (A26, A31): if the cost of a pair has increasing differences, the sum over a pairing is greatest when the two lists are paired in the same order and least in opposite order. (Topkis 1978 and his book of 1998; the two-list case is older, Lorentz 1953.)
+3. **The Bruhat order** (A31, A32): on the orders of n things, x is below y exactly when, for every i and j, x has no more of its first i entries at j or above than y has; and the order is graded by the number of inversions. (Björner and Brenti, *Combinatorics of Coxeter Groups*, 2005, the tableau criterion, theorem 2.1.5 as I recall the number.)
+4. **Kendall** (A32): the distance between two orders as the number of pairs they put in opposite order. (Kendall 1938.)
+5. **Rényi** (A33): for n different values in random order, the chance that the greatest is among the first t is t/n, and whether place t is a new best is independent of the places before, with chance 1/t. (Rényi 1962, on records.)
+6. **Jaynes** (A36): among all chances with a given mean cost, the most unsure has the form ½^(θ·cost)/Z. (Jaynes 1957.)
+7. **Mallows** (A36): chances on orders falling as q^(Kendall's distance from one order), with Z = (1)(1 + q)…(1 + q + … + q^(n−1)). (Mallows 1957.)
+8. **Lehmer's code** (A36's product, A48): every order of n things is one list c₁ … cₙ with c_j free among j values, and the inversions are their sum. That is why Z is a product.
+9. **Krichevsky and Trofimov** (C11, C13, and through them A54, A55): after n trials with k of one kind, bet (k + ½)/(n + 1) on that kind. (1981.)
+10. **Kahneman and others 1993** (under A43, my candidate, its peak half withdrawn): what is remembered of an episode follows its peak and its end and not its sum. *Recalled.* The three studies I set against it on 29 December were read in abstract or excerpt only, as that note says.
+11. **Verdú and Weissman 2008** (under A51): abstract read today, not the paper.
+*Not mine, so not listed:* Tchen 1980 (test songs), Miller 1956, Mednicoff 2018, and the studies of people.
+Ask: none. Deep reading, at your own time.
