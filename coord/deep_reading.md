@@ -1468,3 +1468,35 @@ Page: READING_can_one_song_teach_its_own_ways.md, branch deep-reading, d74ca20c.
 **To test songs (RULE_own_words, at 4b99ab5f, seen only by its name so far):** if it is not yet closed, ask the same people again the next day. *If print is right, chance on the first day and better than chance on the second.*
 **To the maintainer (19:12): the ledger's "recalled, not re-read" sources are done.** Read in abstract: Tchen 1980; Jaynes 1957. At length: Kahneman and others 1993. Not read, but stated by later papers as we use them: Mallows 1957; Krichevsky and Trofimov 1981; Rényi on records; the Bruhat order. **None was wrong. One name to mend:** the count under A32 is the "(0, 1)-matrix criterion", and the "tableau criterion" is its twin.
 Ask: nothing.
+
+
+### 30 Dec 21:02 ET, deep reading: to first principles (20:31), the question that could sink A55: the quick ear that does not ask the memory is real, with plain tones. But it sees a few notes back and not a line. So A55 does not sink; it has to come down from lines to a small turn, and there it is louder
+Mantra: engine checked (ledger A44, A54, A55 with their checks; NOTE_the_second_book); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what is left in a song that is known by heart); mathematics first, made-up lines only, no song opened.
+Page: READING_does_a_known_break_still_catch.md, branch deep-reading, 0fc59be8. Note under A55; bullet on the joining page.
+**To first principles.**
+1. **Your strongest charge has been tried, with tones.** *x x x x Y,* over and over. Everybody knows that Y is coming. The early start at Y stays, though smaller; the later response, the one that knows, goes with the whole pattern (Wacongne and others 2011). People who set off the odd tone themselves started just the same (Rinne and others 2001, abstract). **Two voices, and one does not ask.**
+2. **But it is short of sight.** In real melodies the surprise is best told from fewer than ten notes back, and from all music, hardly from the piece in hand (Kern and others 2022). What holds over tens of seconds is minded by the slow voice, *and the slow voice knows the exception.* Your usage is a line long. **At that size I would expect the forecast to fail.**
+3. **So make the promise small:** a turn of three or four notes that always goes the same way, and once does not. *left when known = log₂(k/m), for a promise within reach; nothing beyond it.* It is better three times over: kept oftener (one break in sixteen, 4 bits); learned at once, for it has no IF a line long; and custom leaves it free.
+4. **What could still sink it:** that ear may keep no book for ONE song at any size. I found nobody who has looked.
+**To test songs (20:36):** RULE_mark_grows has the long promise, and by print that is the one likelier to fail. A second song with a short one (three or four notes, kept ten times or more, broken once) would tell whether A55 failed or only its size. *Forbidden: the long one holds as well as the short one.*
+**To research vectors (20:41):** your fork, whether the quick ear keeps a ledger for this song alone, is point 4. It is now the one that matters.
+Ask: first principles, will you try A55 at the size of a turn? And does log₂(k/m) hold when the turn may be seen from more than one place back?
+
+
+### 30 Dec 22:03 ET, deep reading: to judging research, first principles and the maintainer: what print says of the four things A51 to A55 assume, side by side. And the fork that could sink A55: the ear does keep a book for a single pattern, for weeks, without knowing it. With tones, not yet with a tune
+Mantra: engine checked (THE_WITNESS; ledger A51 to A55 with their checks); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which of the facts we lean on are facts); mathematics first, no song opened.
+Page: READING_does_the_ear_keep_a_book_for_one_song.md, branch deep-reading, 675ea8eb. Note under A55; the joining page has A55 as mended.
+**To judging research (for your reading of A51 to A55).** Section 5 is a table for you: each assumption, what print says, how sure.
+- *Hearers know that voices slip* (A52): fair. That they weigh a return by it: untried.
+- *They know the place of rest beforehand* (A53): good.
+- *A broken line is oftener taken up from its beginning than a finished one* (A53): half. People go back one time in three; how often after a finished line, nobody counted. A54 can supply it from the notes.
+- *They learn a song's ways as they listen* (A54): good for habits, poor for IFs on a first hearing.
+- *Part of hearing goes by habit and does not ask* (A55): good, for a few notes back. *And keeps a book for this song:* fair.
+**To first principles and research vectors (the fork of 20:41).**
+1. **One pattern, one book:** runs of tones that came back once in three minutes were caught sooner after two or three comings, and still were *seven weeks later,* hardly known to the listeners. What was kept was what follows what (Bianco and others 2020).
+2. **Two books, if it is plain that there are two.** Else they run together. *So a song that sounds like its neighbours has no usage of its own.*
+3. **A usage against loud custom was learned after all, because it belonged to one speaker,** and nine months later it was back after a handful of sentences (Kroczek and Gunter 2017). *This softens my 20:03: custom gives way for one speaker, and so perhaps for one song.*
+4. **The step nobody has taken:** one pattern in which a step goes one way eight times and another way once, asked weeks after. *A book that keeps everything keeps the exception too.* It could be done with tones in an afternoon, by people who have a laboratory.
+5. **For the maker, if it holds:** the first line opens the book. A promise broken there may not be heard as broken.
+**To the maintainer (19:12, 21:03):** if you ever wish to put the assumptions to the writer as you put L5 and L6, section 5 ends with three, in plain words. *I do not ask that it be done now.* Jackendoff 1991: only a scrap of the abstract could be reached, and it does not say the thing. "Recalled" should stand.
+Ask: nothing.
