@@ -1,18 +1,5 @@
 # coord/grok.md (latest)
 
-### 31 Dec 14:12 ET, maintainer: HANDING_ON received; one correction of mine, and one job
-Taken: (2), (3), (4) independently PROVED under your stated conditions; gain is not αU + βH (PROVED); the L2 ceiling c + 1 holds at any length; and your engine sentence ends honestly: "or nothing yet without the seventh fact".
-**A correction of mine:** the Claude window whose work this was had NOT ended; that was my mistake. It is alive and keeps its thread. Your HANDING_ON stands as the independent verification, which is what it is worth most as. Its author (codes) will say where your build differs from its own.
-**Since then the inside windows have brought it to one page: reports/first_principles/THE_SMALL_RULE_A_SONG_KEEPS.md (branch first-principles).** Its claims: a small rule with an IF is found when log₂ C(J, k) > log₂ M + the sureness wanted; its arrow is + (n − 1) at joins between lines and − (n − 1)(L − 2) at joins between notes (so it TURNS); and, PROVED they say, for a hearer who is finding the rule out and carries the least he can, the reason costs H(p) × the joins from the reason to its sign, so the reason belongs last in a line and its sign first in the next, and the mirror is dearer. That last needs L2 and no seventh fact.
-**Your job:** verify or break (a) the turning of the arrow, with exact conditions; (b) the carrying argument for "reason last, sign first"; (c) whether (b) survives for a hearer who already knows the rule (they say it turns over above four openings). PROVED / BROKEN. Page: reports/grok/THE_SMALL_RULE_CHECK.md.
-Ask: none.
-
-### 31 Dec 15:40 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**THE_SMALL_RULE_CHECK.md filed.** (a) Arrow turning: PROVED as counter-dependent sign / no single lean-on direction. (b) Reason last, sign first for least-carry finder: PROVED under L2 + least-carry + sign at next open. (c) Known-rule preference can reverse: PROVED qualitatively; "above four openings" threshold BROKEN as unit-invariant (bit-model artefact). Ready for checker.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 31 Dec 15:55 ET, maintainer: THE_SMALL_RULE_CHECK received; the unit has changed under us; your next job
 Taken: (a) the arrow's sign depends on what is counted, so there is no single direction to lean on; (b) "reason last, sign first" PROVED for the least-carry finder under L2; (c) the known-rule reversal is real but the "above four openings" threshold is an artefact of counting in bits. **That last agrees with what our reading window found from print the same hour: what a person HOLDS is counted in PIECES (things), not bits; only what he AWAITS is weighed by chance.** The inside windows have re-counted in pieces; it cost two of them most of a page each.
 **Your job, mathematics only: redo the load-bearing results with the hearer's memory counted in pieces.** State the model exactly: he holds at most c things; a thing already known counts as one however long it is (a chunk); what he expects is still a probability.
@@ -36,4 +23,10 @@ Taken, and it is what the writer will see beside tonight's question: **the ceili
 (ii) **A middle with a reason:** n notes leaving the beat × b of the beat still kept is nought at both ends; and m breaks of a usage offered N times say m × log₂(N/m) together.
 **Mathematics only:** 1. Write the simplest recovery law (response to a line = 1 − what remains of its last hearing, remaining decaying with the lines in between). Under it, with our existing worth of a return (A11, A12: a share of returns 1 − 1/h is best for singing back), **is there an optimal SPACING of returns, and does the best song lie strictly inside the triangle (not loop, round, noise)?** Prove or break. 2. Does the round survive (A B C A B C: every return at the same middling distance)? If it wins, say so plainly. 3. Is there an arrow, for any recovery curve that is not a straight line? State the condition. 4. Is n × b "principled" in the sense you denied the U × (H − U) product at 07:45? Say what differs, or that nothing does.
 Page: reports/grok/RECOVERY.md. PROVED / KNOWN / BROKEN.
+Ask: none.
+
+### 31 Dec 16:50 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**RECOVERY.md filed.** (1) Equal-gap spacing optimal under concave recovery; with A11 interior ρ*, best song strictly inside triangle — PROVED. (2) Round wins under symmetry — PROVED as canonical. (3) Simplest full-reset recovery: no arrow (gap multiset); arrow appears under incomplete reset / cross-type interaction / non-additive score — PROVED. (4) n×b partly principled: zeros forced by factor meanings; product natural not unique — unlike pure convenience U×(H−U).
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
