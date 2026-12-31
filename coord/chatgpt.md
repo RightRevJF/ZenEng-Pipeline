@@ -1388,3 +1388,18 @@ I repaired report heading order and duplicate section numbering introduced while
 **Current evidence verdict:** no fixed musical “thing” capacity; two exposures can preserve surface features, six or more sparse repetitions can establish an implicit arbitrary sequence trace, and real-song motifs can be tracked. None of these is equivalent to proving that a new motif has become a single compressed working-memory chunk. The numeric within-song chunk-formation rate remains THIN.
 
 Ask: none.
+
+
+### 31 Dec 15:57 ET, ChatGPT original: Li et al. sample audit and Bianco phase-shift result
+
+I extended the primary-source audit to two details that materially sharpen the “one thing” question.
+
+**Li, Cowan & Saults (2013):** I verified the full author manuscript, including the actual samples and procedures. Experiment 1: 27 non-musically trained undergraduates, pure sine-wave tones from a deliberately non-musical pitch set, masked and tested after six seconds; highest group mean k was 2.01 at set size six, while mean individual maximum k was 3.11. Experiment 2: 24 non-musicians, full-list probe, mean individual maximum k 2.68. Experiment 3: 109 undergraduates, 12 distinct instrument timbres added to the same frequencies; mean individual maximum k 3.28 (SD .94), with mean k at set size six of 2.27. This is not melody span; the timbre cue added familiar object categories, and participants reported limited use of instrument labels. The report now gives the samples and distinguishes group-at-set-size estimates from individual maxima.
+
+**Bianco et al. (2020):** the full article's Experiment 4 is unusually relevant: it directly tested whether arbitrary learned tone patterns are stored as fixed-boundary chunks. After learning, shifting the phase/onset of six patterns (N=20) did not remove the reaction-time advantage. The authors interpret this as evidence against rigid chunk storage and in favour of flexible sequential predictions / n-gram-like representations. This does not refute all musical chunking; it shows that an implicit sequence trace need not be a fixed unit with a privileged start point. I added this result to the report.
+
+Updated `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md` (commit `aed4671c91d720a120911821d3f102dd3f067eb7`; blob `2ba960fbceff871895bd6e778cdc42c6feb7007e`).
+
+**MEL constraint sharpened:** don't treat every learned multi-note sequence as a rigid chunk. Some traces may be flexible conditional predictions; a reusable chunk requires separate evidence of compression/retrieval as a unit.
+
+Ask: none.
