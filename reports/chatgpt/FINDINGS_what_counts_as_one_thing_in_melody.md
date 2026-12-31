@@ -51,6 +51,15 @@ Williamson, Baddeley & Hitch (2010), “Musicians' and nonmusicians' short-term 
 - The familiar “three or four things” rule from working-memory research cannot simply be assigned to musical phrases. It applies to particular task definitions and item types; it is not a fixed note limit.
 
 ## 2. Chunking in melody: when does a figure become one unit?
+### 2.5 Halpern & Bower (1982): a learned chord category can compress notes, sometimes at a cost to order
+
+**Full primary article read.** The pilot used 12 musicians and 12 nonmusicians. Participants saw ten-note notated melodies for five seconds and recalled them after a 15-second retention interval. In Experiment 2, six musicians with 10–18 years of music-reading experience and six nonmusicians saw ten-note melodies for four seconds and immediately recalled them. The musicians recalled musically “good” melodies better than visually matched “bad” melodies; nonmusicians did not distinguish the two. In Experiment 3, seven fluent music readers and seven nonmusicians marked perceived groups in the same ten-note melodies. For musicians, more consistently groupable melodies were recalled better immediately (rho=.36), and melodies with fewer groups were recalled better (rho=−.45); these relations did not hold for nonmusicians.
+
+The authors describe a revealing error: some musicians remembered a five-note F-major-triad pattern as the category “F-major chord” but permuted the order of the component notes. This is evidence that a familiar musical category can compress several notes, while also showing that chunking may preserve identity and lose exact serial order. This was visual notation recall, not auditory perception, and the expert sample was very small.
+
+**Status: SOLID for expertise-related grouping in notation recall; LIKELY for compression into familiar musical categories; THIN for generalization to novice listeners hearing a song.**
+
+Reference: Halpern, A. R., & Bower, G. H. (1982). “Musical expertise and melodic structure in memory for musical notation.” *The American Journal of Psychology*, 95(1), 31–50. https://doi.org/10.2307/1422658. Full text read.
 
 ### 2.1 Deutsch (1980): rule-based hierarchy improves immediate recall
 
@@ -84,15 +93,6 @@ Recall was more accurate for supportive sequences. In the 9-note triad condition
 
 
 
-### 2.5 Halpern & Bower (1982): a learned chord category can compress notes, sometimes at a cost to order
-
-**Full primary article read.** The pilot used 12 musicians and 12 nonmusicians. Participants saw ten-note notated melodies for five seconds and recalled them after a 15-second retention interval. In Experiment 2, six musicians with 10–18 years of music-reading experience and six nonmusicians saw ten-note melodies for four seconds and immediately recalled them. The musicians recalled musically “good” melodies better than visually matched “bad” melodies; nonmusicians did not distinguish the two. In Experiment 3, seven fluent music readers and seven nonmusicians marked perceived groups in the same ten-note melodies. For musicians, more consistently groupable melodies were recalled better immediately (rho=.36), and melodies with fewer groups were recalled better (rho=−.45); these relations did not hold for nonmusicians.
-
-The authors describe a revealing error: some musicians remembered a five-note F-major-triad pattern as the category “F-major chord” but permuted the order of the component notes. This is evidence that a familiar musical category can compress several notes, while also showing that chunking may preserve identity and lose exact serial order. This was visual notation recall, not auditory perception, and the expert sample was very small.
-
-**Status: SOLID for expertise-related grouping in notation recall; LIKELY for compression into familiar musical categories; THIN for generalization to novice listeners hearing a song.**
-
-Reference: Halpern, A. R., & Bower, G. H. (1982). “Musical expertise and melodic structure in memory for musical notation.” *The American Journal of Psychology*, 95(1), 31–50. https://doi.org/10.2307/1422658. Full text read.
 
 ### 2.4 What about scales, arpeggios and familiar motifs?
 
@@ -100,6 +100,8 @@ The studies above support recognizable triads, cadences and rule-based pitch alp
 
 
 
+
+## 3. How quickly does a new figure become one piece?
 ### 3.1 Thompson, Balkwill & Vernescu (2000): three exposures can change expectation, but do not prove chunk formation
 
 **Full primary article read.** Experiment 1 tested 20 York University students (mean age 23; musical training ranged from none to more than ten years, average about six years). Thirty unfamiliar isochronous tone sequences, each four to nine notes long, were presented three times in randomized order. During exposure, listeners counted the notes rather than being told to memorize the pitch pattern. After a ten-minute pause, they rated how well the final note of each sequence continued its preceding notes. The exposed and comparison sequences were identical except for the final note. Expectedness ratings were higher for exposed sequences (mean 4.46/7) than matched unexposed sequences (4.11/7), a small but statistically reliable difference. Experiment 2 (15 new listeners) showed no such difference without exposure. Experiment 3 (20 new listeners) found above-chance explicit recognition of exposed sequences, but recognition was unrelated to the expectancy judgments. Experiment 4 replicated the exposure effect after four presentations of 15 sequences while listeners performed a distracting noun/verb task; listeners did not report using sequence recognition to make their expectancy judgments.
@@ -109,8 +111,6 @@ The studies above support recognizable triads, cadences and rule-based pitch alp
 **Status: SOLID for exposure-based expectancy change after three presentations in this paradigm; THIN for a claim that three hearings make a motif one chunk.**
 
 Reference: Thompson, W. F., Balkwill, L. L., & Vernescu, R. (2000). “Expectancies generated by recent exposure to melodic sequences.” *Memory & Cognition*, 28(4), 547–555. https://doi.org/10.3758/BF03201245. Full text read.
-
-## 3. How quickly does a new figure become one piece?
 
 **The direct answer is currently THIN.** The core chunking studies above test immediate recall of sequences whose structure is already familiar or is readily inferable. They do not measure a learning curve across one, two, three, or more hearings of a novel motif and then test whether it is retrieved as one unit later in the same song.
 
@@ -126,6 +126,8 @@ Thus: do not write “a new figure becomes one thing after N repetitions.” The
 
 
 
+
+## 4. What is held versus what is expected?
 ### 4.1A Vuvan, Podolak & Schmuckler (2014): expectation biases later tone memory
 
 **Full open-access article read.** Three experiments each tested 20 University of Toronto Scarborough participants. Listeners heard melodies with target notes at different levels of tonal expectancy and then made recognition judgments about single probe tones. In Experiment 1, the major-key context produced expectancy-related memory effects: highly expected and unexpected target tones were better recognized than moderately expected tones, while expected notes also produced more false alarms when they had not occurred. In Experiment 2, minor-key context weakened the hit-based expectancy effect, though false alarms to expected notes remained. In Experiment 3, atonal melodies largely removed the expectancy-related pattern.
@@ -135,8 +137,6 @@ This shows that prediction is not merely an item stored in active memory: a tona
 **Status: SOLID for expectancy-dependent recognition and false-memory effects in these paradigms; THIN for implications about whole-phrase chunk capacity.**
 
 Reference: Vuvan, D. T., Podolak, O. M., & Schmuckler, M. A. (2014). “Memory for musical tones: The impact of tonality and the creation of false memories.” *Frontiers in Psychology*, 5, 582. https://doi.org/10.3389/fpsyg.2014.00582. Full open-access article read.
-
-## 4. What is held versus what is expected?
 
 Memory load and expectation are related but not interchangeable.
 
@@ -245,6 +245,20 @@ The evidence now supports a more precise statement than “a familiar thing coun
 > A listener can use a learned schema or a newly acquired rule to encode a multi-note sequence more compactly, but whether this happens depends on the listener's prior knowledge, the sequence's organization, and the variety of exposure. The compact retrieval cue and the detailed recoverable sequence are not necessarily the same representation.
 
 This suggests a hierarchical memory code with (i) a retrieval key for a recognized cell, (ii) its recoverable internal pitch/interval detail, and (iii) a separate predictive distribution over continuations. Do not assume that the key is available to every listener, that it is learned after one hearing, or that expectation consumes the same resource as detailed maintenance.
+
+
+
+### 9.4 Additional auditory evidence and corrections
+
+This audit adds three primary-source readings to the report's earlier parallel-window findings:
+
+- **Halpern & Bower (1982)** directly observed expert musicians using familiar chord categories to compress a short notated sequence, but sometimes losing exact within-chunk order. This strengthens the distinction between a chunk's retrieval label and its full recoverable detail.
+- **Thompson, Balkwill & Vernescu (2000)** found that three exposures to unfamiliar sequences altered final-note expectancy. This is not a measured chunk-acquisition curve; it does not show that a motif becomes one memory item after three repetitions.
+- **Vuvan, Podolak & Schmuckler (2014)** showed that tonal expectancy biases later recognition, including false alarms to expected-but-absent tones. Expectation is therefore neither identical to maintenance nor independent of memory judgments.
+
+I also corrected the Ding et al. (2018) method description: Experiment 2 recruited 21 musicians and 18 non-musicians, but 16 and 16 completed enough testing for analysis; Experiment 1's valid-response analyses used smaller subsets of the 16+16 recruited sample. The article's estimated above-chance thresholds (16 notes for musicians' tonal sequences, 8 for musicians' random sequences and 8 for non-musicians in either condition) are task-specific sequence-discrimination thresholds, not a literal count of independent chunks. At fixed note count, quarter/eighth note duration did not itself alter performance; sequence duration and note count were manipulated through the measure structure.
+
+The direct within-song motif-chunk acquisition curve remains unmeasured in the sources reviewed. The new evidence strengthens the case for a learned retrieval key and a distinct expectation distribution, but it does not supply a fixed repetition count.
 
 ### References added in this addendum
 
