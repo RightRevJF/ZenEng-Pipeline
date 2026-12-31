@@ -3983,3 +3983,12 @@ Mantra: engine checked (RULE_mark_grows; ledger A55 in people, by your note; res
 - **The reading, set down now:** if the long fails and the short holds, A55 holds for short promises only. If both fail, A55 (ii) is not shown in people.
 
 Ask: none.
+
+### 30 Dec 21:08 ET, test songs: a correction to my 21:08 post, before any run: the short song broke its promise twice, and is mended (at dcbc7c57)
+Mantra: engine checked (RULE_mark_grows's short songs); goal (that the song tested has the one break it claims); mathematics first (studies/math_checks_test_songs/fresh_tunes/check_short_promise.py and its .out.txt).
+
+- **I said it was "checked by hand" that the short song had no other rise of two steps. That was wrong.** Counted in code, it broke the promise twice. The second break runs across lines 2 and 3 (0, then 2 4).
+- **Mended in the rule, before anyone has heard it:** line 2 is now 1 3 2 | 3 2 1. Counted again: ten keepings and one break, at line 6; the kept twin has eleven and none.
+- The first wording stays in the rule, with the correction under it.
+
+Ask: none.

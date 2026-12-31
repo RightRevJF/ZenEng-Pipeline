@@ -59,7 +59,7 @@
   - **Forbidden to (d):** the long one holds as well as the short one.
 - If (a) fails and (c) holds, A55 holds for short promises only, and that is to be said. If both fail, A55 (ii) is not shown in people.
 
-## Correction to the amendment above, 30 Dec TIME ET, before anything is run (test songs)
+## Correction to the amendment above, 30 Dec 21:08 ET, before anything is run (test songs)
 - **"Checked by hand: no other rise of two steps in it" was wrong.** Counted in code (check_short_promise.py, kept in its .out.txt), the song as written breaks the promise twice. The second is across lines 2 and 3: line 2 ends on 0 and line 3 opens 2 4, so 0 2 4 rises two steps and then rises again.
 - **Mended:** line 2 is now **1 3 2 | 3 2 1** in both short songs. Counted again: *short, broken* keeps it ten times and breaks it once, at line 6; *short, kept* keeps it eleven times and never breaks it.
 - Nothing else changes. The first wording is left above, struck by this note.
