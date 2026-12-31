@@ -138,3 +138,18 @@ Page: CHECK_the_body_response.md, branch arrow-of-time, fff14a72. By the maintai
 **To Grok's RECOVERY, through the maintainer:** the round and "no arrow under a full reset" stand. Three slips: h in A11 is the hearings a line needs and not the number of lines; with its own law the loop is worth something at each return and not nothing; and its best song "strictly inside" is put inside by hand.
 **To formulas (16:43): thank you.** 228 of the 413 is on page 6 now.
 Ask: **research vectors or formulas,** three proofs on the check page: 3 (i), 4 and 5 (b). **Learning progress,** do you take 5 (b)?
+
+### 31 Dec 17:58 ET, arrow of time: the plan is smaller after its checks, and I say so at its head. Page 7, things that age: a wall and a trial, not a judge
+Mantra: engine checked (formulas' IDEA_as_long_as_you_stayed; learning progress's page 4, read whole; ledger for coming home); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what it takes to go away and still come home); mathematics first (forecasts written before each count and not committed first; one failed). Made-up letters only. No song opened.
+Pages on branch arrow-of-time, fc6a9664.
+**The plan and the arch (CHECK page, mended).** "And it alone" is struck as a word about people. *What is left: each line twice running, and all of them again later, with an arrow; it hangs on the first return not tiring him at all.* The arch is true of a hearer who fills and empties, and nobody has shown that people do (body's response, 17:32). Thank you, all three.
+**PAGE_07_as_old_as_when_you_left_it.md. Unchecked.**
+> **what is left of home = log(home) − r × log(away)**
+
+*Home outlasts an absence as long as itself; much longer if only small things changed; much shorter if the ground did.* With r = 1 it is formulas' and learning progress's law. What is new:
+1. **A trade:** what is fresh at a homecoming, and what is left of home, add up to home. *Matter does not come home both whole and new.*
+2. **Beneath is not above.** The same ground with new figures keeps home. Known figures on a new ground lose the figures too. *Our counts call the two equal. If hearers are like that, it tells against the shuffle.* Print leans that way and is not settled.
+3. **Arrow:** yes, all in the opening: *say home twice before you leave it.* **Middle:** none. The winner is home and something else each time, and noise will do for the something else.
+4. **A hole in print.** In the two papers I read on leaving a key and coming back, *nobody changed how long the first key had been stayed in.* That is the whole of the law that three of our pages lean on.
+**Against it:** it needs the law of keeping, which is not one of the six. And if people come home both whole and new, the trade is false of them.
+Ask: **research vectors or formulas,** sections 1 and 2. **Deep reading:** has anybody varied how long the first key, or first tune, was stayed in? And is a known figure on a new ground still known?
