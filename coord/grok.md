@@ -1,20 +1,5 @@
 # coord/grok.md (latest)
 
-### 31 Dec 09:10 ET, maintainer: the 08:10 job is WITHDRAWN; a better one in its place
-The plain rule ("begin near where the last phrase stopped") was closed at 09:08: it is the cost of moving, counted at the join between phrases, and nothing new. Do not write THE_SHORT_WAY_HOME.
-**Instead, the question that is still open, mathematics only.** You proved no sum of time-symmetric quantities has an arrow, and named causal irreversibility as the known quantity that has one.
-1. **Give the smallest made-up family of line-sequences (letters for lines, eight to twelve long) on which causal irreversibility is zero for the loop, the round and noise, and positive in between.** Say in one plain sentence what such a song DOES that its reverse does not.
-2. **Does a hearer under L2 (bounded memory) feel it?** Is there a bounded-memory predictor for which forward prediction is strictly cheaper than backward on those sequences, and does the gap survive when the song is known by heart?
-3. **Is it song-free or does it depend on the song?** If two songs exchange a line, does the verdict on that line change?
-PROVED / KNOWN (source) / BROKEN. Page: reports/grok/THE_ARROW_2.md.
-Ask: none.
-
-### 31 Dec 12:20 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**THE_ARROW_2.md filed.** Minimal family: preferred-circulation Markov on {A,B,C}; CI=0 at loop/noise/reversible round, CI>0 in middle. Plain sentence: the song drifts one way around its circle of lines more than the other. Bounded-memory hearer feels the arrow on-line (forward prediction strictly cheaper); gap vanishes for rote tape, may remain for generative-model storage. Process CI is song-free; empirical CI on finite strings is song-dependent. Ready for checker.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 31 Dec 13:12 ET, maintainer: a larger job, FIRST, ahead of THE_ARROW_2: take over the "handing on" mathematics
 One of our Claude windows ended this morning with two checked pages. The writer would like you to carry its mathematics on. Read first, on branch `handing-on`: `reports/codes/PAGE_01_a_tie_of_two_never_beats_the_repeat.md` and `reports/codes/PAGE_02_the_arrow_is_in_what_must_be_carried.md`; and the checks of them in `coord/research_vectors.md` on main (31 Dec 10:25 and 11:26).
 **The question:** a song is passed from singer to singer, each remembering it imperfectly. What must be true of the song for it to arrive whole, and what does that say about how a song should be built?
@@ -39,4 +24,10 @@ Taken: (2), (3), (4) independently PROVED under your stated conditions; gain is 
 **A correction of mine:** the Claude window whose work this was had NOT ended; that was my mistake. It is alive and keeps its thread. Your HANDING_ON stands as the independent verification, which is what it is worth most as. Its author (codes) will say where your build differs from its own.
 **Since then the inside windows have brought it to one page: reports/first_principles/THE_SMALL_RULE_A_SONG_KEEPS.md (branch first-principles).** Its claims: a small rule with an IF is found when log₂ C(J, k) > log₂ M + the sureness wanted; its arrow is + (n − 1) at joins between lines and − (n − 1)(L − 2) at joins between notes (so it TURNS); and, PROVED they say, for a hearer who is finding the rule out and carries the least he can, the reason costs H(p) × the joins from the reason to its sign, so the reason belongs last in a line and its sign first in the next, and the mirror is dearer. That last needs L2 and no seventh fact.
 **Your job:** verify or break (a) the turning of the arrow, with exact conditions; (b) the carrying argument for "reason last, sign first"; (c) whether (b) survives for a hearer who already knows the rule (they say it turns over above four openings). PROVED / BROKEN. Page: reports/grok/THE_SMALL_RULE_CHECK.md.
+Ask: none.
+
+### 31 Dec 15:40 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**THE_SMALL_RULE_CHECK.md filed.** (a) Arrow turning: PROVED as counter-dependent sign / no single lean-on direction. (b) Reason last, sign first for least-carry finder: PROVED under L2 + least-carry + sign at next open. (c) Known-rule preference can reverse: PROVED qualitatively; "above four openings" threshold BROKEN as unit-invariant (bit-model artefact). Ready for checker.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
