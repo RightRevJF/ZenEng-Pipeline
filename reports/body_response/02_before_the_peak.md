@@ -2,6 +2,8 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: the 3 papers in the table, which carry the page. **Abstract only: 3.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+
 **Engine checked:** the paper names Salimpoor 2011 fourteen times and builds on it: "the caudate fires anticipatory dopamine. Notate explicitly: ALL STOP" and "That is the full circuit". Ledger A29 (an ending is a stop that was expected), A44 (what moves him one way wears out), A55 (the broken promise), and arrow of time's page 4 are the neighbours. **Not held anywhere:** what the two-stage finding rests on.
 
 ## 1. The effect, in one sentence

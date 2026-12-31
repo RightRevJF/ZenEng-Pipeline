@@ -2,6 +2,8 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 2 papers (Bannister and Eerola 2018, de Fleurian 2024), which carry the page. **Abstract only: 3. Second hand: 1** (Sloboda 1991). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+
 **Engine checked:** the paper's Window 49 (Sloboda's structures counted in records: they are common, and hits have no more of them); "Human preference and lasting music", the part on peak moments, which holds most of the print. **New here:** the two studies that carry the weight read at length, one correction, and what is left when they are weighed.
 
 ## 1. The effect, in one sentence

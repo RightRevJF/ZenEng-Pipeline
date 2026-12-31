@@ -2,6 +2,8 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up letters only.*
 
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 4 papers (Rankin 2009, which carries the law; van den Bosch 2013; the 2025 chills paper; Smart 2024). **Abstract only: 8,** all of them on liking. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+
 **Engine checked:** ledger A44 (one-way things wear out; "what is wound up again between hearings"), A39 (aʲ, what he has still not got at the j-th hearing), A55; deep reading's READING_what_makes_him_come_back, 5 to 5c; "Human preference and lasting music" on wearing in and wearing out. The word *habituation* is nowhere in the ledger. **Not held:** the law by which a response tires and recovers, and that our equation has nothing in it that recovers.
 
 ## 1. The effect, in one sentence
@@ -85,7 +87,7 @@ Let x be how full he is of a line. Each hearing of it adds one. For each line th
 
 **(c) An arrow? For the simplest hearer none; for a real one, a faint one.**
 - *If g falls in a straight line,* what he loses is the sum, over every pair of hearings of the same line, of λ to the power of the gap between them. A gap is as long from either end. **So he loses the same forwards and backwards, whatever the song.** (PROVED, in those two lines. Checked on every song of seven places and three letters.)
-- *But a creature whose answer is a straight line cannot habituate at all* (Smart and others 2024 prove it for all such systems). So g must bend.
+- ~~*But a creature whose answer is a straight line cannot habituate at all. So g must bend.*~~ *Struck after arrow of time's check, 16:58, and tried by me: it does not follow. What Smart and others rule out is a system that is straight all the way through. This hearer answers only when the line comes, and with a straight g he still tires, levels off, and recovers.* **So habituation gives no arrow by itself.** It would need a bend, and nobody has shown the bend. *(Arrow of time also proved the other half: the straight-line hearer is the only one with no arrow on any song.)*
 - *If it bends by levelling off,* as 1/(1 + x) does, then of three hearings with one long gap and one short, **the long gap first is always worth more:** A · · · · · A A before A A · · · · · A. (PROVED: the two orders give the same total of x, and the second spreads it more evenly, which a curve of that shape pays less for.)
 - *It is very faint* (7.648 against 7.644 in the example), **and with another bend, 1/(1 + x²), it often turns round.** Nobody has measured the bend for tunes. *So this is an arrow in principle, and nobody should lean on it.*
 
@@ -101,7 +103,7 @@ Let x be how full he is of a line. Each hearing of it adds one. For each line th
 *Abstract only:* Eckert 2024, Becerra 2026, Madsen 2019, Montoya 2017, Hong 2026, Galak 2013, Chen and Redden 2024, Margulis 2013. The failed replications are from the public record (FORRT), not from the papers.
 *From our own files, not read again:* everything marked "on file" or "deep reading's page".
 
-**Deep reading** has checked this page (16:24) and mended its own 5c. **Ask of first principles:** section 6 (d). Should what he has learned and how he is moved be two letters and not one?
+**Deep reading** has checked this page (16:24) and mended its own 5c. **First principles** on 6 (d), 16:53: two letters, yes.
 **Research vectors** has checked both proofs in 6 (c) (16:1x): they stand, the second for every curve that levels off.
 
 **Sources.** Rankin 2009 (PMC2754195). van den Bosch 2013, doi 10.3389/fnhum.2013.00534. The 2025 chills paper, doi 10.1371/journal.pone.0300494. Smart 2024, arXiv 2407.18204. Chen and Redden 2024, Journal of Consumer Research 51(2):408. The rest by name and year, found through Consensus.

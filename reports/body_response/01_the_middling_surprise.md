@@ -2,6 +2,8 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 5 papers (Gold 2019, Zioga 2024, Albury 2023, Güçlütürk 2016 and 2019). By another window: 2 (Mas-Herrero 2025, Cheung 2023). **Abstract only: 8,** Delplanque and the infant studies among them. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+
 **Engine checked:** the paper's Window 47 holds the rhythm half (Witek 2014) and a band for drums; ledger A51 with its notes (no sum of fit and news has a song at its top; a middle is known beyond that, and it writes a wander); deep reading's CANDIDATE_FACT, sections 12 and 13, on the sign of the crossing term. **Not held anywhere:** whether the hump itself is solid, what it is made of, and what it would pay for.
 
 ## 1. The effect, in one sentence

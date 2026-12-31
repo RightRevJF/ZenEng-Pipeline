@@ -2,6 +2,8 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 4 papers (Witek 2014, Matthews 2019, Sioros 2014, Senn 2018; the last three read after the page was first posted, and two of them changed it). **Abstract only: 9.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+
 **Engine checked:** the paper's Window 47 holds Witek 2014 as a band for the drums, taken from hit records. Ledger A24 gives the beat its reason (it is for the waits, when people sing together) and says plainly that it "does not say why a beat makes people want to move". A55 is the nearest law (a break tells only against what has been kept). **Not held anywhere:** that the *amount* off the beat does not settle it. The *placing* does.
 
 ## 1. The effect, in one sentence
@@ -14,7 +16,7 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 | Study | People | What was found |
 |---|---|---|
 | Witek and others 2014 | 66 | 50 looped drum patterns. Both ends tried: the plain ones were rated below the middling ones, and so were the busy ones, for moving and for pleasure |
-| Matthews and others 2019 | not in the abstract | The same for rhythm. **Not for chords:** plain and middling chords came out alike |
+| Matthews and others 2019 | 201 | The same for rhythm. **Not for chords:** plain and middling chords came out alike |
 | Spiech and others 2022 | not in the abstract | The same. The pupil of the eye held up longer for the beats people rated higher |
 | Cameron and others 2023 | dancers, others, children of 3 to 6 | Dancers and people who do not dance put the top at **the same place** |
 | Zalta and others 2024 | not in the abstract | The same with **made-up tunes** |
@@ -23,7 +25,8 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 | Klarlund and others 2026, not yet reviewed | Danish and Chinese listeners | The same in both, sharper in the Danes |
 
 **Against, or making it smaller.**
-- Senn and others 2018: 665 people, 248 patterns taken from records. How far a pattern was off the beat told **1 part in 100** of the wish to move. *Records hold few of the extremes, so a hump has little room to show there.*
+- **Senn and others 2018: 665 people, 248 patterns taken from records. They looked for the hump and did not find it.** A curve did no better than a straight line. How far a pattern was off the beat told **1 part in 100** of the wish to move, and nothing that could be told from chance for people who were not musicians. Knowing the pattern told five times as much, and liking its style twelve. *(Mended on reading it at length: I had passed over this. Records hold few of the extremes, which may be why, but that is my excuse for it and not their finding.)*
+- **The middling rhythms are often old favourites.** In Matthews 2019 (201 people) two of the three were well-known Cuban patterns. *Its authors say themselves that familiarity may have helped.*
 - Wöllner and others 2026: 192 people. The plain did as well as the middling; only the busy fell.
 - Céspedes-Guevara and others 2023: 76 people. Partly found.
 - A review now under way says the hump "has not been consistently observed" (Etani and others 2026).
@@ -33,7 +36,7 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 *About:* wanting to move, and liking. The two go together almost perfectly in these studies, so they may be one answer given twice.
 
 ## 3. Verdict
-**LIKELY.**
+**LIKELY, for rhythms made for the laboratory. Not found in rhythms taken from records.**
 
 ## 4. About the hearer, or about particular music?
 **About the hearer, more than anything else I have read so far.** Made-up tunes, children, dancers and others, two cultures, and people who feel little from music all show it. *It has been tried on short loops, nearly always.*
@@ -48,7 +51,9 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 It says nothing of pleasure. It is about what he does.
 
 ## 6. What mathematics it would allow
-**A middle with a reason, and no number set by hand. No arrow measured.**
+**~~A middle with a reason, and no number set by hand.~~ No middle that is proved, and no arrow measured.**
+
+*Mended after arrow of time's check, 16:58. The proof below was sound while the far end was nothing. Deep reading showed that it is not, once somebody holds the beat. **Then a top between is no longer proved:** the far end may be the greatest. There is a middle only if b falls fast enough, and that is a thing to measure. What is left of this section is the picture and point 1.*
 
 A note off the beat is only *off* while the hearer still has the beat. So let n be how many places are left by the notes, and let b be how firmly he still keeps the beat when n have left. b is full when none have left, falls as they leave, and is nothing when all have.
 

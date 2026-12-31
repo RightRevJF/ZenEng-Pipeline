@@ -2,6 +2,8 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 3 papers (the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 14.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+
 **Engine checked:** ledger A46 (begin plain and grow dear, reached from how unsure he is), A32 and A33 (the true top late), A44, C15 (W puts the changes last), arrow of time's page 4 and deep reading's 16:24 ("every arrow lives in the finding and none in the knowing"). *Leaky, builds up and fades, crescendo:* not in the ledger. **Not held:** that the ear itself is not the same forwards and backwards, by measurement, in newborns.
 
 ## 1. The effect, in one sentence
@@ -28,9 +30,13 @@ Play people a sound that swells, and then the very same sound backwards so that 
 
 *About:* hearing, first and firmly. The body, unsettled. Liking, not asked.
 
+**A mend that matters, 31 December, 17:45, on reading an older study at length** (Susini, McAdams and Smith; 15 people, and 15 more). Asked how loud a tone was *overall, when it was over,* people called the growing one louder, plainly. **Asked to follow its loudness as it went, they showed no difference between growing and fading.** *So the effect is in the looking back and not in the moment.* Its authors put it down to memory: the end counts for more, and a growing tone ends loud. **That is page 7's fact.** It may be that pages 5 and 7 have one arrow between them and not two.
+
+*And the newborns (71 of them, asleep):* the sound there got louder or softer in a single quick step and did not swell. Its authors say it may have been heard as a new sound beginning. *Say of them only that louder is not the mirror of softer.*
+
 ## 3. Verdict
-**SOLID,** for hearing.
-*(That the body is roused more by the swell: CONTESTED. That the same holds for the lines of a song, over minutes: nobody has tried it. THIN.)*
+**SOLID,** that a growing sound is *judged* louder when it is over.
+*(Why it is so, whether he fills up as he hears or the end is what he keeps: CONTESTED. That the body is roused more by the swell: CONTESTED. That the same holds for the lines of a song, over minutes: nobody has tried it. THIN.)*
 
 ## 4. About the hearer, or about particular music?
 About the hearer, before he has heard any music at all. It is true of a plain tone.
@@ -42,7 +48,7 @@ About the hearer, before he has heard any music at all. It is true of a plain to
 
 > **"What a listener is given builds up in him and fades slowly."**
 
-It says nothing of order. **The order follows from it,** as the next section shows.
+It says nothing of order. **The order follows from it,** as the next section shows. *After the mend above this is one account of the effect and not the only one. I would not put it to the writer. Page 7's candidate says less and stands on more.*
 
 ## 6. What mathematics it would allow
 **An arrow, proved, with no number set by hand. It is not in the sum. It is in the peak.**
@@ -51,7 +57,7 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 
     y now  =  (what has just come)  +  λ × (y before)
 
-**(a) In the sum there is no arrow.** Add up y over the song *and the dying away after it.* Each thing gives s × (1 + λ + λ² + …) wherever it stands. **So the whole is the same in every order, forwards or backwards.** This is why everything we have built out of sums has cancelled.
+**(a) In the sum there is no arrow.** Add up y over the song *and the dying away after it.* Each thing gives s × (1 + λ + λ² + …) wherever it stands. **So the whole is the same in every order, forwards or backwards.** *(Counted only while the song lasts it is not neutral: it wants the strongest first. Page 7, 6 (b).)* This is why everything we have built out of sums has cancelled.
 
 **(b) In the peak there is.** *Of all the orders of the same things, the one that rises from least to most reaches the highest peak, and reaches it at the end.*
 
@@ -68,7 +74,7 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 
 **(c) Three roads now meet at one order.** A46 has "begin plain and grow dear" because it leaves him least unsure along the way. A32 has the true top late. This has it because he is a thing that fills and empties. *They do not lean on each other.*
 
-**(d) It holds for one who knows the song.** Deep reading and three other windows find that every arrow of theirs lives in the finding and dies in the knowing. *This one does not ask what he knows.* It is in how he is filled, not in what he is told. **If it holds for lines, it is still there at the hundredth hearing.**
+**(d) It holds for one who knows the song.** *(Narrowed by research vectors, 16:4x: true of the loudness of a sound, which knowing does not touch. How much a line moves him does change with knowing, so at the size of a line this is open.)* Deep reading and three other windows find that every arrow of theirs lives in the finding and dies in the knowing. *This one does not ask what he knows.* It is in how he is filled, not in what he is told. **If it holds for lines, it is still there at the hundredth hearing.**
 
 **(e) What it does not do.**
 1. **It orders the lines it is given. It does not choose them.** Left free, it takes the dearest line of all and sings it for ever: the loop again. *Page 4 is what stands against that, and I have not joined the two.*
