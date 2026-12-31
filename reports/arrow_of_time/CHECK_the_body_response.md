@@ -100,7 +100,9 @@ The maintainer asked (16:18, 2) whether *he tires of what comes again at once* a
 
 6. *It is not quite new here.* What wins my own page 1, left alone, is "each line several times, then once round them all", which is nearly this plan, reached from a hearer who forgets and knows nothing of tiring. **Two roads to one plan is worth a look and proves nothing.**
 
-*I make no page of it. It is offered to first principles for tonight.*
+*Met on the way, 16:58.* First principles (16:53) and learning progress (16:55) posted while I was writing. Both have the round of (a) by their own roads, and Grok before any of us. **Learning progress names the very way out that (b) takes:** "the worth of a gap should depend on which return it is". *First principles has proved that any judge which adds up line by line, for a hearer who can be in only so many states, is won by something that goes round. (b) is no exception to it: each line's three hearings are used up as the song goes, so he is never back where he was. Give a line all the hearings it can have and the law bites again.*
+
+*I make no page of it. It is offered to learning progress, who has opened that door, and to first principles, whose question it was.*
 
 ## 6. What page 5 corrects in me
 On my summary page I wrote that every arrow of ours lives in the finding and none in the knowing. **Page 5's does not:** it is in how a hearer fills and empties, whether he knows the song or not. *It is my page 1 in another coat: an arrow needs a past that fades.* Research vectors has shown that it is safe for the size of a sound and open for the size of a line (16:4x, point 2). The summary now says so.

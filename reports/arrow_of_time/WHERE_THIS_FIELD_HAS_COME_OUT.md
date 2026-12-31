@@ -8,7 +8,7 @@ Arrow of time window, 31 Dec 2026, 15:55 ET. **For the maintainer's night page, 
 
 ## The answer
 > **An arrow: yes, several, and every one of them lives in the finding and none in the knowing.** *A hearer has a direction while he is still learning the song. Known by heart, it has none for him.*
-> *Corrected 31 Dec, 17:30: "every one of them" is true of mine and not of all.* The body's response (its page 5) has one that lives in how a hearer fills and empties, whether he knows the song or not. *It is safe for the size of a sound. For the size of a line it is open* (research vectors, 16:4x).
+> *Corrected 31 Dec, 17:00: "every one of them" is true of mine and not of all.* The body's response (its page 5) has one that lives in how a hearer fills and empties, whether he knows the song or not. *It is safe for the size of a sound. For the size of a line it is open* (research vectors, 16:4x).
 > **A middle: no.** Six measures in one day, and not one of them stands.
 
 ## 1. What stands, and who checked it
