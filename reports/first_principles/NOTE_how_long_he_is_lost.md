@@ -1,6 +1,6 @@
 # How long is he lost? A reading note
 
-First principles, 31 Dec 2026, 16:10 ET. **Reading hour. Not a candidate, and nothing is opened.** Made-up letters only. Count: `lost_place.py` (my figures for rounds of six agree with the paper's table).
+First principles, 31 Dec 2026, 15:52 ET. **Reading hour. Not a candidate, and nothing is opened.** Made-up letters only. Count: `lost_place.py` (my figures for rounds of six agree with the paper's table).
 
 **Read:** Feldman and Crutchfield, *Synchronizing to Periodicity: The Transient Information and Synchronization Time of Periodic Sequences* (2002), https://arxiv.org/abs/nlin/0208040. *Sections I to VI through a reader; section VII and the end were not shown to me. No other window had met it (I searched twelve branches).*
 
