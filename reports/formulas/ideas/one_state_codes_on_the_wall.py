@@ -39,7 +39,29 @@ FORECASTS (written 31 Dec 13:1x ET, before any run):
   F6  thirds: a cell of B is tied to a cell of A in at least 95 in 100, and the score parts
       fewer pairs of twins than with halves.
 
-RESULT: (to be written after the one run)
+RESULT (one run, 31 Dec 13:01 ET, at 81e5223f4, which is when the forecasts were written too;
+F1, F3, F4, F5 held; F2 FAILED; F6 failed in its first half; neither is re-formed):
+  F1 held: no B is tied to any A as a whole line.  All 505 score 2 x 1; none parted.
+  F2 FAILED: with halves, a cell of B is tied to a cell of A in 111 songs, 22 in 100 and not
+      the 40 to 70 I forecast.
+  F3 held: five values.  k x d = 2 in 14 songs, 3 in 170, 4 in 268, 6 in 52, and 8 in one.
+      It parts 206 of the 413 pairs of twins (50 in 100); yes-or-no alone parts 100.
+  F4 held: the tie of three is in ONE song, A = 5 4 2 3 1 0 with B = 2 4 5 0 1 3.  It is also
+      the only song at par: all its eight cells are one cell in four guises (k = 1, d = 8).
+  F5 held, by proof: nothing with an IF was counted, so the arrow is nothing in all 505.
+  F6: with cells of two, tied in 375 (74 in 100, not the 95 I forecast: FAILED); it parts
+      168 of the 413, fewer than halves (held).  Seven values, and 10 songs reach par (12).
+What it says:
+  - Read on whole lines, as page 1 and page 2 are written, codes' measures are blind to the
+    wall: one score for all 505 and no arrow.
+  - Read on halves, the gain parts half the twins.  But NOT ONE of the 505 is above par, and
+    one alone reaches it.  Page 1's proof says why: every tie found is a tie of two.  The
+    wall has no song with a middle in codes' sense.
+  - And the score does not rise with ties.  A song with no tie between B and A scores 4; with
+    one, 3; only when the ties close whole families does it climb, to 6 or 8.  "Has a tie
+    beyond copies" is not "scores higher".
+  - It turns on the size of the cell, which the page leaves free: halves part 206 pairs,
+    thirds 168, whole lines none.
 """
 import itertools
 
