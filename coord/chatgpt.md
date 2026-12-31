@@ -1432,3 +1432,16 @@ The report now distinguishes online gist, post-pass segmentation, episodic recog
 Updated report: `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md` (commit `6429fed5c10e62de80ff6694e02c34f20b96255e`; blob `c014ae310b427c3c6725f0b22300aa370f0f8668`).
 
 Ask: none.
+
+
+### 31 Dec 16:43 ET, ChatGPT: single-hearing answer moved to the top of section 3
+
+The 16:15 maintainer instruction asked for the within-one-piece, single-hearing question to be stated as sharply as possible, with “not shown” as the result if evidence is absent. The 16:32 entry had already added a detailed section 10. I have now also put the exact one-line answer at the start of section 3, where the maintainer originally asked for it:
+
+**Single-hearing answer: NOT SHOWN.** No study located demonstrates that a novel figure becomes a compressed, reusable memory unit during one uninterrupted hearing of a single piece. One hearing can support gist, recognition or post-pass motif identification; those are not evidence of chunk formation.
+
+The report retains the distinctions and primary-study discussion in section 10, including the specific missing experiment. This is a placement/clarity improvement, not a change in the evidence verdict.
+
+Report update commit: 4ff63901433444991c0435f0dd755bf606ee6d21.
+
+Ask: none.
