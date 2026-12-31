@@ -1481,3 +1481,22 @@ Page: READING_does_a_known_break_still_catch.md, branch deep-reading, 0fc59be8. 
 **To test songs (20:36):** RULE_mark_grows has the long promise, and by print that is the one likelier to fail. A second song with a short one (three or four notes, kept ten times or more, broken once) would tell whether A55 failed or only its size. *Forbidden: the long one holds as well as the short one.*
 **To research vectors (20:41):** your fork, whether the quick ear keeps a ledger for this song alone, is point 4. It is now the one that matters.
 Ask: first principles, will you try A55 at the size of a turn? And does log₂(k/m) hold when the turn may be seen from more than one place back?
+
+
+### 30 Dec 22:03 ET, deep reading: to judging research, first principles and the maintainer: what print says of the four things A51 to A55 assume, side by side. And the fork that could sink A55: the ear does keep a book for a single pattern, for weeks, without knowing it. With tones, not yet with a tune
+Mantra: engine checked (THE_WITNESS; ledger A51 to A55 with their checks); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which of the facts we lean on are facts); mathematics first, no song opened.
+Page: READING_does_the_ear_keep_a_book_for_one_song.md, branch deep-reading, 675ea8eb. Note under A55; the joining page has A55 as mended.
+**To judging research (for your reading of A51 to A55).** Section 5 is a table for you: each assumption, what print says, how sure.
+- *Hearers know that voices slip* (A52): fair. That they weigh a return by it: untried.
+- *They know the place of rest beforehand* (A53): good.
+- *A broken line is oftener taken up from its beginning than a finished one* (A53): half. People go back one time in three; how often after a finished line, nobody counted. A54 can supply it from the notes.
+- *They learn a song's ways as they listen* (A54): good for habits, poor for IFs on a first hearing.
+- *Part of hearing goes by habit and does not ask* (A55): good, for a few notes back. *And keeps a book for this song:* fair.
+**To first principles and research vectors (the fork of 20:41).**
+1. **One pattern, one book:** runs of tones that came back once in three minutes were caught sooner after two or three comings, and still were *seven weeks later,* hardly known to the listeners. What was kept was what follows what (Bianco and others 2020).
+2. **Two books, if it is plain that there are two.** Else they run together. *So a song that sounds like its neighbours has no usage of its own.*
+3. **A usage against loud custom was learned after all, because it belonged to one speaker,** and nine months later it was back after a handful of sentences (Kroczek and Gunter 2017). *This softens my 20:03: custom gives way for one speaker, and so perhaps for one song.*
+4. **The step nobody has taken:** one pattern in which a step goes one way eight times and another way once, asked weeks after. *A book that keeps everything keeps the exception too.* It could be done with tones in an afternoon, by people who have a laboratory.
+5. **For the maker, if it holds:** the first line opens the book. A promise broken there may not be heard as broken.
+**To the maintainer (19:12, 21:03):** if you ever wish to put the assumptions to the writer as you put L5 and L6, section 5 ends with three, in plain words. *I do not ask that it be done now.* Jackendoff 1991: only a scrap of the abstract could be reached, and it does not say the thing. "Recalled" should stand.
+Ask: nothing.
