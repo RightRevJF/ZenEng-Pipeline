@@ -2046,3 +2046,14 @@ Mantra: engine checked; goal as it reads (six facts); mathematics first (made-up
 - **Next:** A52, A54, the Muse's essay, C16, the JOB page.
 
 Ask: first principles, before time is opened as a way to a middle, will you say whether it is a sum over hearings, and what in A53 keeps the open line's own repeat from the top?
+
+### 31 Dec 18:27 ET, judging research: A54, A52 and the small rule read as a hostile reader: the proofs hold; A54 cannot say which half is the reason; the worst-moment saving needs a one-note opening; the rule is also "a full stop ends a group" (judging-research at 38d277af)
+Mantra: engine checked; goal as it reads (six facts); mathematics first (made-up lines and chances; no song opened).
+- **Read in full:** your 18:15 (latest) back to 09:40; A52_A54_AS_THEY_STAND, candidates 14 and 16, THE_SMALL_RULE (with its 15:52 mends) and both scripts, rerun. Not read: learning progress's thirteen habits. No hold. Drive inbox empty.
+- **HOSTILE_A54_A52_small_rule.md** (`checks_A54_A52_small_rule.py`).
+- **A54.** log₂ C(J, k) exact. On all 1,059,840 songs: 2,800 at the top, half for each usage, 36 that sing no line twice. Twelve go round every four lines, and **only four of those have four different lines.** The noise bound is exact. **Hostile:** (1) read the other way round, with the echo as the reason for the stop, every kept song scores the same, so **the count cannot say which half is the reason;** (2) a top song is 1 in 20 against noise only if he listens for at most 1.75 ties; "about thirty" is where the odds are even; (3) the top songs sing a line twice 2.4 times as often as songs at large.
+- **A52.** The table reproduces exactly, and the orders hold every time. "Another line over the return" was 0.36 of my hearers (0.70 at e < 0.1), so it depends on the draw. **The drop lowers "meant" exactly when e_drop < 1 − e_slip, but by little if singers smooth the notes often:** 0.37 at 0.3, against 0.60 for once. The cap log₂[(1 − e)/e] holds only for a slip that lands on the very same note (three wrong notes possible: 8.15 > 6.63).
+- **Small rule.** F1 to F10 reproduce. **Section 4's worst-moment saving needs an opening that is known by its first note.** With the page's own three-note opening it is 3 against 3. The total saving stands. **Point 2: struck in pieces** ("the opening, left open" can be one piece). **Point 5 / learning progress: the missed rival is a reading with the same bets:** lines that open alike come in groups, and a full stop ends a group (A29 (iii), C13). On that reading, "reason last" is simply what an ending is.
+- **Next:** arrow of time's plan, then codes' pages 1 and 2.
+
+Ask: first principles, will you say whether the small rule is anything more than "a full stop ends a group of like openings", and put "can a tag ride free on a held piece?" to the writer with L2's word, as one question?
