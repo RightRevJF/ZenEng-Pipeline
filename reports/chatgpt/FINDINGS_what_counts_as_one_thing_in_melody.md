@@ -308,3 +308,57 @@ Two additional studies sharpen the “within one song” question, but neither s
 - Bianco, R., Harrison, P. M. C., Hu, M., Bolger, C., Picken, S., Pearce, M. T., & Chait, M. (2020). Long-term implicit memory for sequential auditory patterns in humans. *eLife*, 9:e56073. https://doi.org/10.7554/eLife.56073. **Full open-access article read.**
 - Burunat, I., Alluri, V., Toiviainen, P., Numminen, J., & Brattico, E. (2014). Dynamics of brain activity underlying working memory for music in a naturalistic condition. *Cortex*, 57, 254–269. https://doi.org/10.1016/j.cortex.2014.04.012. **Journal abstract and associated open thesis methods/results consulted.**
 - Schellenberg, E. G., Stalinski, S. M., & Marks, B. M. (2014). Memory for surface features of unfamiliar melodies: Independent effects of changes in pitch and tempo. *Psychological Research*, 78, 84–95. https://doi.org/10.1007/s00426-013-0483-y. **Full open-access article read.**
+
+
+## 10. The single-hearing question: can a new figure become one unit inside one uninterrupted piece?
+
+**Direct answer: not shown.** I found evidence that listeners encode a schematic gist from one presentation of a short unfamiliar melody, and evidence that listeners can identify motifs after hearing a whole unfamiliar piece once. I did not find a study that demonstrates the intervening claim: that a novel multi-note figure becomes a reusable, compressed *single memory unit* during that one continuous hearing.
+
+Three near-matches clarify exactly what is and is not known.
+
+### 10.1 One presentation of a short melody can leave a schematic trace — Agres (2013)
+
+Agres, K. R. (2013). *The Learning Trajectory of Musical Memory: From Schematic Processing of Novel Melodies to Robust Musical Memory Representations*. Doctoral dissertation, Cornell University. Open full dissertation consulted: https://ecommons.cornell.edu/bitstream/1813/33890/1/kra9.pdf.
+
+Chapter 2, Experiment 1 tested 26 listeners: 15 Cornell undergraduates with little or no current musical activity (mean prior study 2.9 years) and 11 professional Indianapolis Symphony musicians (mean 44.9 years' musical experience). They heard 72 unfamiliar, newly composed two-measure melodies (four seconds each). Each trial presented one melody once, a 500-ms noise interval, then either the same melody or a version with one pitch changed while preserving contour. The task was immediate same/different confidence rating. Both groups detected changes in stylistic tonal melodies; professionals were better overall. Performance deteriorated as musical structure became less conventional; non-musicians performed poorly on non-stylistic and random melodies.
+
+**What this establishes:** a single four-second presentation can leave enough short-term schematic information to support comparison of a second presentation. Tonal and metrical organization, plus expertise, shape what is retained.
+
+**What it does not establish:** the listener was not asked to recognize or reproduce a motif later in the same piece; the task repeats the same short melody immediately, and it does not measure compression into one retrievable chunk. The dissertation itself calls the representation a *gist*—schematically consistent tones, not a complete verbatim trace.
+
+Status: **SOLID** for single-presentation gist in this short, immediate comparison task; **THIN** for single-hearing chunk acquisition.
+
+### 10.2 Motifs can be identified after one whole-piece pass — Burunat et al. (2014)
+
+The naturalistic study already described in section 9.5 is the closest match to the requested listening situation. Its separate perceptual group of 26 at-least-amateur musicians first heard the complete approximately eight-minute *Adiós Nonino* once. They then segmented ten excerpts, each presented twice. Four of the 26 reported prior familiarity. The researchers identified two recurring motifs (11 and 23 occurrences in the piece), which varied in tempo, contour, ornamentation and instrumentation.
+
+This shows that a first pass through a whole piece can provide enough global context for listeners to locate and label recurring material when subsequently asked to segment excerpts. But the segmentation task included two presentations of each excerpt, and the study did not test whether a listener had stored each motif as one compressed unit during the first uninterrupted pass. The separate fMRI sample (11 trained listeners) showed working-memory-related activity associated with motif recurrences; it did not measure a chunk's formation threshold.
+
+Status: **LIKELY** for post-pass identification of salient recurring motifs in this naturalistic piece; **THIN** for chunk formation during the pass itself.
+
+### 10.3 A single exposure can support later recognition of a melodic excerpt — Dowling & Bartlett (1981)
+
+Dowling, W. J., & Bartlett, J. C. (1981). “The importance of interval information in long-term memory for melodies.” *Psychomusicology*, Spring 1981, 30–49. https://bpb-us-e2.wpmucdn.com/labs.utdallas.edu/dist/f/100/files/2021/03/1981.pdf.
+
+In Experiment 1, 48 high-school girls (16–17 years; mean 4.7 years of musical experience, with both experienced and inexperienced listeners) heard a list of 20 brief excerpts from unfamiliar Beethoven string-quartet passages. Each excerpt contained one researcher-defined thematic “chunk” and lasted about 2–8 seconds. After a five-minute intervening music task, listeners completed recognition tests. Exact copies of the heard excerpts were recognized well (mean area-under-MOC .76), whereas new excerpts sharing the contour but differing in interval sizes were only slightly above chance (.54). Experiment 2 (53 university students) produced a similar pattern (.76 for exact targets, .53 for related items). Experiment 3 (41 university students) used novel seven-note melodies and found weaker recognition (.58 for targets, .52 for related items).
+
+**What this establishes:** one presentation of a short melodic passage can leave a recognizable episodic trace minutes later. It also cautions against assuming that contour alone is a robust chunk code: in the naturalistic Beethoven materials, listeners retained more exact information than the authors expected.
+
+**What it does not establish:** the input was a list of isolated excerpts, not one continuous hearing of a complete piece; the test measured recognition of the excerpt, not whether it had become one unit within an unfolding song.
+
+Status: **SOLID** for single-exposure excerpt recognition in this paradigm; **THIN** for within-piece chunk formation.
+
+### 10.4 What the evidence permits MEL to say
+
+Keep these outcomes separate:
+
+1. **Online gist:** after one short phrase, the listener can retain a schematic, selective trace sufficient for immediate comparison.
+2. **Post-pass segmentation:** after one pass through a whole piece, a listener may be able to identify salient recurring passages when prompted to segment excerpts.
+3. **Episodic recognition:** a single short excerpt can be recognized minutes later.
+4. **Chunk acquisition:** a new figure becomes a compact, reusable unit that reduces the active memory cost of its later occurrence.
+
+The first three have evidence. The fourth—the precise transition the maintainer asks about—does not yet have a direct within-one-piece learning curve. Do not infer it from motif detection, expectancy change, or old/new recognition.
+
+**The missing experiment is specific:** present an unfamiliar piece continuously once, with a novel motif introduced and recurring in controlled variants. After the pass, test recognition and reproduction of the motif, transfer to a new position or transposition, and whether later occurrences are processed with lower cost than matched novel figures. Include a single-occurrence motif control and a repeated-but-unvaried control. Measure listeners with and without musical training. A claim of “one chunk” requires evidence of compact retrieval or reduced load, not merely detection that the motif has returned.
+
+**MEL conclusion:** do not set a one-hearing chunk-formation rule. The strongest defensible statement is that gist and episodic traces can arise on one exposure, while compression of a novel figure into a reusable unit within the same continuous song remains unmeasured.
