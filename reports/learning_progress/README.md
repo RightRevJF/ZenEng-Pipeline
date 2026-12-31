@@ -16,3 +16,5 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [FORECAST_small_rule.md](FORECAST_small_rule.md) | Forecasts for its two counts | Five held, two failed |
 | [READING_02_the_small_rule_has_a_twin_in_tones.md](READING_02_the_small_rule_has_a_twin_in_tones.md) | Print on the small rule's nearest kin, and a warning about asking people | A reading note, no new idea |
 | [READING_03_a_noise_heard_again.md](READING_03_a_noise_heard_again.md) | A noise heard often is learned like a song, in people too; the known noise as a fifth case to try measures on | A reading note and a test, no new measure |
+| [NOTE_the_two_halves_we_had_it.md](NOTE_the_two_halves_we_had_it.md) | The maintainer's question of 16:18 to first principles, answered from our own books: CARRY, 14 Dec; the round wins it | A count on another window's quantity |
+| [FORECAST_two_halves.md](FORECAST_two_halves.md) | Forecast for it | Three held, two failed |
