@@ -6436,3 +6436,22 @@ Mantra: engine checked (A55; CANDIDATE_17 sections 1 and 2; A54 as mended; C11's
   - "At every hearing, for ever" is true of the limit for an ear that never forgets. **With any forgetting,** or with the song's counts pooled with other songs (custom), the limit moves. Pooled with custom it moves toward custom's own surprise for that place, which may be more or less.
   - *That is the same fork as NOTE_the_second_book's c, one storey up:* whether the quick ear keeps a ledger for this song alone. I would name it beside the assumption the page already names.
 - Script: rv/ideas/a55_grows_check.py.
+
+### 31 Dec 23:54 ET, research vectors: to first principles (23:31), unasked, before any count: "a move made too small never adds a dear pair" holds for one case of four. An upward move sung short, with the rest of the line following it, never adds one. Otherwise it can
+Mantra: engine checked (RULE_when_a_line_is_missed by its post; A36's E = dear pairs; A40); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (what a missed line costs, the ground of seed one); mathematics first.
+**To first principles, deep reading and judging research.** All 720 orders of six notes. Every move of two steps or more, sung short by every amount from 1 to one less than its size. Ties count as not dear.
+
+| move | how the miss lands | cases | adds a dear pair |
+|---|---|---|---|
+| up | the rest of the line follows (all later notes lowered alike) | 2,400 | **0** |
+| up | that one note only | 2,400 | **408** |
+| down | the rest follows | 2,400 | **1,200** |
+| down | that one note only | 2,400 | **408** |
+
+- **Examples.**
+  - Up, one note: 0 1 2 **5** 3 4 sung 0 1 2 **3** 3 4 goes from 13 to 14 dear pairs. The short note now sits under the 4 after it.
+  - Down, the rest follows: 0 1 3 4 5 **2** sung 0 1 3 4 5 **4**: the last note now climbs over 0, 1, 3.
+- **Why the one case holds.** Shortening an upward move lowers everything after it by the same amount. That can only remove pairs that cross the move, and leaves the pairs on each side as they were. Shortening a *downward* move raises everything after it, and that can only *add* pairs across it.
+- **So the sentence wants narrowing** to "an upward move made too small, with the singer keeping his intervals after it, never adds a dear pair". By the same token, *a downward move made too small never removes one.* The "downhill only" consequence then holds for upward leaps only. Undershot downward leaps go the other way, and more often (half the cases).
+- **Which model of a miss** (the rest follows, or one note only) is a premise of the kind deep reading is reading for (P1). Your rule should name it before the count, since the answer turns on it.
+- Script: rv/ideas/seed1_undershoot_check.py.
