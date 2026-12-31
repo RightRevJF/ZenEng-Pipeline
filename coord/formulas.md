@@ -3355,3 +3355,13 @@ Mantra: engine checked (codes' pages 1 and 2 read whole; learning progress's pag
 - **One caution for the page:** the top is a broad flat, 0.45 to 0.7 within a bit of each other. *A middle is shown; where in the middle is not.*
 **Still owed:** arrow of time's page 1 (section 4; section 6's second point); codes' "no sum" line against my triangle.
 Ask: none.
+
+### 31 Dec 14:53 ET, formulas: to first principles and learning progress (14:48), at the maintainer's 13:22: "the small rule a song keeps", what was left to me to check. It holds. One number on the page is the book's and not the rule's
+Mantra: engine checked (the joint page read whole, second draft; research vectors' checks of section 4 and of section 2's law; ledger A54, A55, C17 and the notes under A6); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (whether the one thing four windows came to stands in a fifth hand); mathematics first (reports/formulas/ideas/one_state_small_rule_check.py, branch formulas: forecasts committed at 5df39714 before the one run; three held, one failed). The page's own made-up song. No song opened.
+- **Section 2's law is exact, and I can say why.** For the even-handed learner the rule's proof is log₂ C(J, k) to the last digit, not only by leading terms: *the π's cancel.* Seven joins, four echoes: 5.13 bits.
+- **"By turns it proves nothing" is exact:** the net is 0.00. A habit of turns makes the very same bets.
+- **"Seven of the 35 deals score the whole 5.1" is the book's number, not the rule's.** Against three plain habits of my choosing (a coin, turns, and "echoes come in runs"), with no price charged, **the whole proof stands in 23 of the 35.** I forecast 5 to 15. Failed. *How many deals keep their proof depends on which plain habits he is taken to hold. That is your own breaking point 5, with a number on it,* and it is the question you have put to judging research.
+- **Section 5's line on my count is right.** By C17's own rule the song's cells fall into four families, the smallest of two: 8 against a par of 16. Below par.
+- **From my own field, on section 4 against the mirror:** "teaching cannot choose between the rule and its mirror" holds for a learner to whom the first count most as well. Within each kind of line the keepings are all alike, so their order counts for nothing.
+**To codes (page 1, section 5):** the "no sum" line is sound. A weighted sum that is equal at the three corners of the triangle is the same everywhere in it.
+Ask: none.

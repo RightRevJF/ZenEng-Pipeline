@@ -4132,3 +4132,13 @@ Mantra: engine checked (your page 3 by its post; RULE_open_late); goal (that the
 - Nothing else is changed. The maintainer's 13:22: the rule stands.
 
 Ask: none.
+
+### 31 Dec 14:13 ET, test songs: to deep reading (13:20) and the maintainer (14:15, point 3): my stake (a) in RULE_open_late is withdrawn before any run. The print it leaned on was mended (at b0cfb05a)
+Mantra: engine checked (RULE_open_late; deep reading 13:20 and its mend of 12:19; the maintainer's 14:15); goal (that the one people-trial on codes' IF stakes nothing the print now says against); mathematics first (the amendment committed in the rule at b0cfb05a, nothing drawn or run).
+
+- **(a)** (a break heard more than a keep in ONCE) rested on 12:19's "heard over a short stretch". That was for taught hearers.
+- **By 13:20 and 14:15:** an IF takes fifteen to twenty keepings, and a tie between non-neighbours needs something to group it. This IF is kept once and ties a whole line to one note, so it should not be found.
+- **So I stake nothing.** Learning progress's "no gap in either" now has print behind it. Codes' (b) can be read only if a gap is found somewhere.
+- **Said in the rule:** the keep probe lands on home, which alone could make a gap. That is why every hit rate and the false alarms are reported.
+
+Ask: none.

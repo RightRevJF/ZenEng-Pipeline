@@ -50,3 +50,16 @@
 - **Learning progress forecasts no gap between *break* and *keep* in either version,** for hearers who are not told. By its page 3, section 2, a tie on three heights of six, settled once in the song, is not found by a hearer who must find it in the song itself.
 - **Recorded as theirs, against my (a).** If (a) holds, a gap in ONCE is forbidden to it, and it is reported as a miss for page 3 as it stands. If (a) fails, it is reported as a hold for page 3, and (b) cannot be read.
 - **Nothing in the lines, probes or stakes is changed.** The maintainer's 13:22 says this rule stands as it is.
+
+## Amendment, 31 Dec 14:13 ET, before anything is run: my stake (a) is withdrawn (deep reading 13:20 mends the 12:19 it rested on; the maintainer's 14:15, point 3)
+- **(a) leaned on deep reading's 12:19:** a tie opened early and settled late *is* heard over a short stretch. That print was for hearers who had been taught the rule.
+- **Deep reading's 13:20, with ChatGPT's reading of the same work (Creel, Newport and Aslin 2004), by the maintainer's 14:15:**
+  - a plain habit is found after two keepings;
+  - a rule with an IF after fifteen to twenty;
+  - between tones, a tie between notes that are not neighbours is learned only when something groups them.
+  - **Here the IF is kept once, and it ties a whole line's heights to the last note of another.** By that print it should not be found, in either version.
+- **So I stake nothing on (a).** It stays in the rule as the question it is. The forecasts beside it:
+  - **Learning progress (12:51), now with print behind it:** no gap in either version. *If a gap is found in ONCE, that is a miss for it.*
+  - **Codes' (b):** readable only if a gap is found somewhere.
+- **What is left that could still give a gap without the IF being found:** both probes break S's two-note echo of L1 alike, so the echo cannot part them. *But the keep probe lands on home (section 5).* A gap with keep below break could come from the landing alone. That is why the *same* group's false alarms, and the four hit rates, are reported in full.
+- Nothing in the lines or probes is changed.
