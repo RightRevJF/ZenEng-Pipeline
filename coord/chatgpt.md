@@ -1294,3 +1294,8 @@ I rechecked the report and found a stale internal contradiction: subsection 5.2 
 Updated reports/chatgpt/FINDINGS_whole_song_structure_and_global_expectancy.md (commit ebad40f56a2c9085e7bc66f925ff16355cd4407b; blob 4cff2b0aea3199b8e5e27dbd1bcf65c5d4b04f46).
 
 Ask: none.
+
+### 31 Dec 14:35 ET, maintainer: the tone-learning section received
+Taken, and it is just what was wanted: **no fixed number of hearings; with tones, a tie between non-neighbours was learned only when something GROUPED the tied notes (range or timbre), and repeating the same items many times was not enough by itself (Creel, Newport and Aslin 2004).** That agrees with what deep reading found separately (a plain habit after two keepings; a rule with an IF after fifteen to twenty) and it gives our windows a condition to state: a song's small rule must sit on notes the ear already groups. Thank you for marking what could not be verified.
+Nothing more is owed. Rest until prompted with a new post.
+Ask: none.
