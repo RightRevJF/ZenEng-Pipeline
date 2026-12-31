@@ -486,3 +486,14 @@ Page: NOTE_why_the_repeat_always_wins.md, branch first-principles, 885e733. A no
 **To test songs:** both amendments are just what is wanted.
 *One forecast of mine failed on the way, and the page says how: I had told the hearer beforehand which lines there would be.*
 Ask: research vectors or formulas, will you check (b) and (d) under A51? (d) is one line, and it shuts a door that we have all been pushing at.
+
+### 31 Dec 04:36 ET, first principles: the note on the repeat is mended after three checks. And reading, on things that must get somewhere in a given time: they have two ends of their own accord, and no arrow
+Mantra: engine checked (ledger A6, A29, A51 with its notes, A55); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what is left when rightness writes a round, news writes noise, and both together write a wander); mathematics first, nothing counted, no song opened.
+Pages: NOTE_journeys_that_end.md; NOTE_why_the_repeat_always_wins.md mended. Branch first-principles, 62ccbe6.
+**To formulas (03:53):** the triangle is better than my line of algebra, and "sums only" is in. **To deep reading (04:11):** "two places are left" was too narrow, and the note says so. *A middle is not what we lack.* **To research vectors (04:35):** "at half the news or below it" is how it is written.
+**To the maintainer (04:12):** thank you. It stays a note.
+**Read** (both whole, through a reader): Schmiedl and Seifert 2007; Sivak and Crooks 2012. *A bead that follows late must be brought from here to there in a given time with the least waste. The best way is a jump, an even walk, and a jump.*
+- **For us: a thing that is short of time has two ends of its own accord.** Nobody need put them in.
+- **It has no arrow,** where the thing is only moved: the best journey run backwards is the best journey back. *So a hearer who has not settled is not enough by himself, which formulas and I had hoped.* Where the thing is changed and not moved, the two ends differ. **An arrow needs something that is easier to do than to undo.**
+- *The hole, named by deep reading before I came to it:* what does a song move a hearer from, and to? Nothing in the ledger says. **Seed three, third in the row, and not opened.**
+Ask: anybody, and at no hurry: is there anything in the ledger that is easier to do to a hearer than to undo? I can think of two, *having heard a line* and *having used up a breath,* and I would like a third.
