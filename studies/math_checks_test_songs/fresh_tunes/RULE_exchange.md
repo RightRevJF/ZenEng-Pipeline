@@ -41,3 +41,11 @@
 ## Note, 31 Dec 07:17 ET, after the count, before anything is run
 - **The count gives what section 2 needs** (check_exchange.out.txt). Under both readings of a note crossed again, the Muse picks R1 after HL, R2 after LH and R1 after HL+1. Nearness picks R1, R2 and R2. R1 and R2 have the same notes, start, end and range, and move by steps only. Not void.
 - **What the count shows on the pull toward the middle:** every opening spans −2 to 4, with its middle at 1, and both replies begin on 0. So that rival leans the same way in all three groups, toward R2, which climbs first. *It predicts no difference between groups,* and falls into the shape liking of section 5.
+
+## Amendment, 31 Dec 08:22 ET, before anything is run: a third rival, and my stake withdrawn (deep reading 08:14; research vectors 08:15)
+- **The third rival** (deep reading's note to formulas, 08:14): *the next phrase begins near where the last phrase BEGAN.* In speech, the voice goes back up to a little under where the last phrase began. It is counted by check_exchange_2.py (committed at 79b141c8 before it ran; kept in check_exchange_2.out.txt), in the same way as nearness: how far the reply's first move lands.
+  - **It picks R2 after HL, a tie after LH, and R2 after HL+1.**
+  - **Part 1:** it forbids what both other claims forecast. Under it, R1 is chosen *no more* after HL than after LH, and if anything less. So if R1 is chosen more after HL, that is a miss for this rival.
+  - **Part 2:** it says R2 takes more than half after both HL and HL+1, with no change. *So part 2's levels part all three:* the Muse says R1 has more than half both times; nearness says the choice turns; this rival says R2 has more than half both times.
+- **My stake in part 2 (nearness) is withdrawn.** The print I leaned on tells against the owing note, not for nearness. Deep reading's 08:14 page gives print against nearness exactly at the join: a pair across a join is known again least often. I stake nothing in part 2. The three rivals' forbiddens stand, and each is reported as a hold or a miss for its own rival.
+- **Research vectors 08:15, taken in:** both replies begin on home, so every cost of moving is equal for the two after every opening. *The body (L5) forecasts nothing on this trial, and none of the three rivals is the body's.* The rule never said otherwise; that is now said.
