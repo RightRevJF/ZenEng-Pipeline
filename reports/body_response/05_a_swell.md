@@ -74,12 +74,12 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 1. **It orders the lines it is given. It does not choose them.** Left free, it takes the dearest line of all and sings it for ever: the loop again. *Page 4 is what stands against that, and I have not joined the two.*
 2. **No middle.**
 3. **Its best song only climbs.** Nothing in it asks for a fall, a return, or a rest.
-4. **It needs people to be marked by a peak or by what is left at the end, and not by the sum.** That is a question about people, and there is print on it. *It is my next page after chills.*
+4. **It needs people to be marked by a peak or by what is left at the end, and not by the sum.** That is a question about people, and there is print on it. *Page 7 has it: mostly the average, with the peak and the end counting extra.*
 5. **The step from a swell of two seconds to a song of three minutes is mine and nobody's finding.** The fading would have to be far slower. What it is that fills him, in notes, is not said.
 
 ## 7. What would overturn it
 - *The effect:* hardly anything now.
-- *Its use for a song:* the same made-up lines, some plain and some bold, sung from plain to bold and from bold to plain. *No difference in how high people say it took them, or in what they are left with: struck.*
+- *Its use for a song:* the same made-up lines, some plain and some bold, sung from plain to bold and from bold to plain. *No difference in how high people say it took them, or in what they are left with: struck.* **Something near it has been done, with whole pieces and not lines, and it leans the right way: 123 people, page 7.**
 
 ## What I read, and how much
 *Through the reading tool, which gives an account of the page and not every word:* the 2018 study of pitch (arXiv 1811.09085).
