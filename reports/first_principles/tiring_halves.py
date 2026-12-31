@@ -1,6 +1,6 @@
 """WORKING SUMS (held; not a candidate): tiring and knowing as one quantity.
 what a line gives when it comes = (share of it he knows) x (share of his answer that has come back).   known 1-a^j (j hearings, this one in); rested g(x), x = sum over earlier hearings of lam^gap.
-FORECASTS by hand before the run (31 Dec 16:55):
+FORECASTS by hand before the run (31 Dec, about 16:50; not committed first):
  1. lines only: the top is a round, for nearly every setting; which round is set by lam. Loop never; all-new when a is small.
  2. lines and pairs and every longer stretch, each tiring by itself: the top is neither loop, round nor all-new.
  3. a first hearing counted as nothing (he knows none of it): lines only, still a round."""

@@ -1,5 +1,5 @@
 """WORKING SUMS (held). The song goes on for ever and every line is known. Line x gives S_x g(x's fullness). Which cycle gives most per place?
-FORECASTS by hand (31 Dec 17:10): (i) lines alike: a round of all of them, or as many as the hearer wants, never a mixed cycle.
+FORECASTS by hand (31 Dec, about 16:52; not committed first): (i) lines alike: a round of all of them, or as many as the hearer wants, never a mixed cycle.
 (ii) three lines of unlike size: mixed cycles in which the largest comes oftenest; A B A C A B A among them for some lam.
 (iii) no long random song beats the best cycle."""
 import itertools, math, random

@@ -1,6 +1,6 @@
 # Why something that goes round always wins, and what that leaves us
 
-First principles, 31 Dec 2026, 17:10 ET. **Part 1 is a reading note with a proof, for checking now. Parts 2 and 3 are working sums for the maintainer's question of 16:18 (tiring and coming back, as one quantity). They are HELD: no number, no candidate, until judging research has read A54 and A52.** Made-up letters only; no song opened. Unchecked.
+First principles, 31 Dec 2026, 16:58 ET. **Part 1 is a reading note with a proof, for checking now. Parts 2 and 3 are working sums for the maintainer's question of 16:18 (tiring and coming back, as one quantity). They are HELD: no number, no candidate, until judging research has read A54 and A52.** Made-up letters only; no song opened. Unchecked.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it says of a whole family of judges, before anybody builds one, what will win it.
 
@@ -24,7 +24,7 @@ First principles, 31 Dec 2026, 17:10 ET. **Part 1 is a reading note with a proof
 
 **What it does for us.**
 - *It is wider than what we had.* We had shown that a weighted sum of U and H is won at a corner. **This is any sum at all, of any amounts, for any hearer of limited mind.** Whatever is won, it is won by something with no news left in it.
-- **It gives the only ways out.** A judge can escape if (a) it is not a sum: *the highest moment, or the end* (body's response, pages 5 and 7); (b) his mind has no limit: he goes on learning for ever; (c) what he gets hangs on the song's *chances* and not on the line sung (all our entropies do, and there noise can win); or (d) the song is short, so that the fixed amount counts. **Eight lines are short. That is where our songs live, and this law does not reach them.**
+- **It gives the only ways out.** A judge can escape if (a) it is not a sum: *the highest moment, or the end* (body's response, pages 5 and 7); (b) his mind has no limit: he goes on learning for ever; (c) what he gets hangs on the song's *chances* and not on the line sung (our U and H do, and there noise can win); or (d) the song is short, so that the fixed amount counts. **Eight lines are short. That is where our songs live, and this law does not reach them.**
 
 ## 2. Tiring and coming back, as one quantity *(held)*
 *What a line gives when it comes = how much of it he knows by now × how much of his answer to it has come back.* No dial between the two. All 4,140 forms of eight lines, three strengths of learning, three of recovery, four shapes of tiring.
@@ -52,7 +52,7 @@ Let line x be worth S when he is fresh for it. Let G(t) be the share of his answ
 | **A B A C** | **1.00** | **0.50** | 1.58 |
 | **A B A C A B A** | **0.52** | **0.86** | 1.58 |
 
-> **So, to the question asked: with lines unlike, and a hearer who does not see the whole round, the best song does lie strictly inside. It is the first judge on our books that puts a refrain with changing lines above a loop, a round and noise.**
+> **So, to the question asked: with lines unlike, and a hearer who does not see the whole round, the best song does lie strictly inside.** *One other on our books put a refrain with changing lines on top, the clash of two hearers (arrow of time's page 2, A A B A C A D A), and it was struck because whoever chose the second hearer chose the winner. The charge here is the same in another place: whoever chooses S.*
 
 ## 4. Against it, strongest first
 1. **What is S?** *If "worth more" means bolder, it is already dead:* "bolder lines sung more often" was read on real songs on 16 December and killed (A11), and the bench found the *plainer* lines returning more (A16). If it means "tires more slowly" or "sooner known", it says something else each time.
