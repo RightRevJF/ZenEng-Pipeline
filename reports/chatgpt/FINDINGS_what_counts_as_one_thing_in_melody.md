@@ -51,15 +51,6 @@ Williamson, Baddeley & Hitch (2010), “Musicians' and nonmusicians' short-term 
 - The familiar “three or four things” rule from working-memory research cannot simply be assigned to musical phrases. It applies to particular task definitions and item types; it is not a fixed note limit.
 
 ## 2. Chunking in melody: when does a figure become one unit?
-### 2.5 Halpern & Bower (1982): a learned chord category can compress notes, sometimes at a cost to order
-
-**Full primary article read.** The pilot used 12 musicians and 12 nonmusicians. Participants saw ten-note notated melodies for five seconds and recalled them after a 15-second retention interval. In Experiment 2, six musicians with 10–18 years of music-reading experience and six nonmusicians saw ten-note melodies for four seconds and immediately recalled them. The musicians recalled musically “good” melodies better than visually matched “bad” melodies; nonmusicians did not distinguish the two. In Experiment 3, seven fluent music readers and seven nonmusicians marked perceived groups in the same ten-note melodies. For musicians, more consistently groupable melodies were recalled better immediately (rho=.36), and melodies with fewer groups were recalled better (rho=−.45); these relations did not hold for nonmusicians.
-
-The authors describe a revealing error: some musicians remembered a five-note F-major-triad pattern as the category “F-major chord” but permuted the order of the component notes. This is evidence that a familiar musical category can compress several notes, while also showing that chunking may preserve identity and lose exact serial order. This was visual notation recall, not auditory perception, and the expert sample was very small.
-
-**Status: SOLID for expertise-related grouping in notation recall; LIKELY for compression into familiar musical categories; THIN for generalization to novice listeners hearing a song.**
-
-Reference: Halpern, A. R., & Bower, G. H. (1982). “Musical expertise and melodic structure in memory for musical notation.” *The American Journal of Psychology*, 95(1), 31–50. https://doi.org/10.2307/1422658. Full text read.
 
 ### 2.1 Deutsch (1980): rule-based hierarchy improves immediate recall
 
@@ -100,6 +91,16 @@ The studies above support recognizable triads, cadences and rule-based pitch alp
 
 
 
+
+### 2.5 Halpern & Bower (1982): a learned chord category can compress notes, sometimes at a cost to order
+
+**Full primary article read.** The pilot used 12 musicians and 12 nonmusicians. Participants saw ten-note notated melodies for five seconds and recalled them after a 15-second retention interval. In Experiment 2, six musicians with 10–18 years of music-reading experience and six nonmusicians saw ten-note melodies for four seconds and immediately recalled them. The musicians recalled musically “good” melodies better than visually matched “bad” melodies; nonmusicians did not distinguish the two. In Experiment 3, seven fluent music readers and seven nonmusicians marked perceived groups in the same ten-note melodies. For musicians, more consistently groupable melodies were recalled better immediately (rho=.36), and melodies with fewer groups were recalled better (rho=−.45); these relations did not hold for nonmusicians.
+
+The authors describe a revealing error: some musicians remembered a five-note F-major-triad pattern as the category “F-major chord” but permuted the order of the component notes. This is evidence that a familiar musical category can compress several notes, while also showing that chunking may preserve identity and lose exact serial order. This was visual notation recall, not auditory perception, and the expert sample was very small.
+
+**Status: SOLID for expertise-related grouping in notation recall; LIKELY for compression into familiar musical categories; THIN for generalization to novice listeners hearing a song.**
+
+Reference: Halpern, A. R., & Bower, G. H. (1982). “Musical expertise and melodic structure in memory for musical notation.” *The American Journal of Psychology*, 95(1), 31–50. https://doi.org/10.2307/1422658. Full text read.
 
 ## 3. How quickly does a new figure become one piece?
 ### 3.1 Thompson, Balkwill & Vernescu (2000): three exposures can change expectation, but do not prove chunk formation
@@ -266,7 +267,7 @@ The direct within-song motif-chunk acquisition curve remains unmeasured in the s
 - Loui, P., Wessel, D. L., & Hudson Kam, C. L. (2010). Humans rapidly learn grammatical structure in a new musical scale. *Music Perception*, 27(5), 377–388. https://doi.org/10.1525/mp.2010.27.5.377. **Full open-access article read.**
 
 
-### 9.4 Within-piece motif tracking and sparse implicit sequence learning
+### 9.5 Within-piece motif tracking and sparse implicit sequence learning
 
 Two additional studies sharpen the “within one song” question, but neither supplies a universal motif-learning threshold.
 
