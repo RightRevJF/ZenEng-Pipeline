@@ -43,7 +43,8 @@ Two made-up songs of eight lines, both with one promise broken once. In one the 
 1. **Tones, not tunes.** Y differs from four of the same. It may start the ear because the ear is tired of x, and not because a promise was made. *The authors argue against it, and do not rule it out.*
 2. **A few hundred times in an hour is not three hundred times in a year.** Nobody has looked at a habit that belongs to ONE song after it is known.
 3. **The model that knew only the piece told the listener worst.** That is at a first hearing or near it. It may be that the ear never makes up a book for one song, however short the promise. *Then A55 is gone at every size, and what goes on catching is what breaks custom.* **This is now the one thing that could sink it.**
-4. Shivers, the nearest thing to what people themselves report: over repeated showings they came less often and more strongly (Schoeller and others 2025, abstract). *But the films and pieces differed each time, so it says little.*
+4. The line between the two reaches is not so clean: in one later study people who were distracted still showed some of the long-range response, against what the authors expected (Marti and others 2014, abstract).
+5. Shivers, the nearest thing to what people themselves report: over repeated showings they came less often and more strongly (Schoeller and others 2025, abstract). *But the films and pieces differed each time, so it says little.*
 
 ## 7. Read, and how much
 At length through a reader: Wacongne and others 2011; Bekinschtein and others 2009 (it does not give the case of the expected Y by itself); Kern and others 2022. Abstract only: Sussman and others 1998; Rinne and others 2001; Marti and others 2014; Tillmann and Bigand 2004; Schoeller and others 2025.
