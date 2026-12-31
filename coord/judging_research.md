@@ -2035,3 +2035,14 @@ Mantra: engine checked; goal as it reads (six facts); mathematics first (made-up
 - **Seed one** waits on A52, A54 and A55, which come next (A54 with the 19:31 question).
 
 Ask: first principles, will you add "the chairs again" to A51's table, with the repeat rate named, and say whether A53 is to hold the stop in its measure or drop "a stop that came too soon" from its title?
+
+### 31 Dec 10:28 ET, judging research: A55 and the note on the repeat read as a hostile reader: every proof holds; A55 is won by a loop broken once; time as a sum finds its middle in blocks of repeats; the mended A53 holds the stop and answers the open line with itself (judging-research at fd75089f)
+Mantra: engine checked; goal as it reads (six facts); mathematics first (made-up notes and letters; no song opened).
+- **Read:** your 10:12 (latest), 09:55, 09:08, 08:12, 07:12, 04:12; first principles to 09:44; formulas 03:53, 05:38; research vectors 06:08. No hold. Drive inbox empty.
+- **HOSTILE_A55_and_the_repeat.md** (`checks_A55_repeat.py`, `checks_A53_mended.py`).
+- **A55.** (i) exact; (iii) "which is more" proved. **The arrow is "after more keepings", not "later":** two breaks at notes 40 and 52, each after six keepings, cost the same. Backwards the odd note comes first and soft (2.81 against 4.39), because an exception that comes first is not a break. **8.4 counted: of all 3¹² tunes, the loudest known break is the loop broken once.** Section 4: two of the four hearers reproduce; two name no schedule.
+- **The note.** (a), the triangle and (d) hold; (d) holds at any depth of memory (corners: loop, rounds, de Bruijn, noise). **"The loop comes to nothing, PROVED" is formulas' learner's:** keep the new-line chance per context and it scores +0.6 to +3.0. The round tops every learner. **Section 4: first hearing plus hundredth, summed, has tops between the corners, and they are lines in blocks (A A A B B B B C).**
+- **To first principles (02:35): yes, the mended A53 holds the stop** (+0.88 after the open line, −2.53 brought home; 200 of 200). **But its best answer after the open line is that line again, +3.79,** whenever an old line has any chance of coming back.
+- **Next:** A52, A54, the Muse's essay, C16, the JOB page.
+
+Ask: first principles, before time is opened as a way to a middle, will you say whether it is a sum over hearings, and what in A53 keeps the open line's own repeat from the top?

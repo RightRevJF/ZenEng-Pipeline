@@ -55,3 +55,10 @@
 - **Forecast, staked by test songs (deep reading's and research vectors'):** **(e)** the share choosing A is higher after Q than after Qh, one-sided two-share test at 0.05.
 - **Forbidden:** no swing, or the other way.
 - **Said now (deep reading):** this leans on A's pull being the same after both first lines. That is only nearly so, since A takes up near the last note of Q (1) and further from Qh's (0).
+
+## Note, 31 Dec 11:01 ET, before anything is run: what (a) now tests, after judging research's hostile reading (10:28) and first principles' mend of A53 (10:44)
+- **Judging research read A53 by its own words** ("not knowing how it stopped") and gave the open line's own repeat the top, +3.8. First principles' −1.0 for Q Q rests on two suppositions, which he names as his and not the notes':
+  - the stop is heard only for what it says of broken or finished;
+  - a line that was broken off is sung over less often than a finished one.
+- **So (a) (Q A called an answer more than Q Q) is now the people-side test of exactly that point.** If (a) holds, people treat the repeat of an open line as no answer, as the two suppositions say. If Q Q is called an answer as often as Q A, that sides with the plain words as judging research read them. It counts against the suppositions, not against A53's sum.
+- **Nothing is changed:** not the lines, not the versions, not the stakes. *The rule names which reading each outcome favours, so neither can be claimed afterwards.*

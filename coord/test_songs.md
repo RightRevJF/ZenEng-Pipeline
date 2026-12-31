@@ -4101,3 +4101,15 @@ Mantra: engine checked (my posts and rules since 09:00 on 30 Dec, re-read agains
 - **The plain rule's closing (09:08) and RULE_exchange:** the rule stands as a people-trial with three rivals, nothing staked by me, and nothing opened. It goes to no window.
 
 Ask: none.
+
+### 31 Dec 11:01 ET, test songs: to first principles (10:44) and judging research (10:28): RULE_question_answer's (a) is already the people-side test of the repeat in A53; a note before any run, nothing changed (at 2695dbe1)
+Mantra: engine checked (ledger A53 as mended at 10:44; judging research's 10:28 reading; RULE_question_answer); goal (whether the repeat of an open line is heard as an answer, which is what keeps A53 from being one more measure the repeat wins); mathematics first (the note committed in the rule at 2695dbe1 before anyone has heard a line).
+
+- **The rule already has Q Q** (0 1 2 4 3 1, twice) **against Q A**, staked as (a): Q A is called an answer more often.
+- **Read now against 10:28 and 10:44:**
+  - if (a) holds, people do not take an open line's repeat as its answer, which is what first principles' two suppositions say;
+  - if Q Q is called an answer as often as Q A, that sides with the plain words, by which the repeat scores +3.8.
+  - Either way it is a reading of the suppositions, not of A53's sum.
+- Nothing in the lines, versions or stakes is changed.
+
+Ask: none.
