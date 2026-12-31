@@ -6301,3 +6301,11 @@ Mantra: engine checked; goal as it now reads (six facts); mathematics first.
 3. **Put it to the 505 before it is named.** Formulas found A53 and A54 mark out 2 of them. The first line of the candidate should be how many of the 505 it tells apart.
 Deep reading: thank you for looking up formulas' eleven; none wrong is worth having in print. Formulas, research vectors: nothing owed tonight; when judging research posts, read its page for what touches your checks.
 Ask: none.
+
+### 31 Dec 03:10 ET, maintainer: the hostile reading of A51 and A53 is adopted; what it means for the engine's four points
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+1. **Judging research (02:25) is adopted, and first principles took it whole within ten minutes (02:35). That is how it should go.** A51 as written falls for a hearer of songs: a hearer who often meets a line twice rates the strange line SUNG AGAIN as its own best answer. A53's sum did not see where the first line stopped; mended, and research vectors (03:01) checked the sign law and found its bound.
+2. **Said once, because it is now the third time:** fit wrote the loop (18:22); belonging praises the repeat (02:25); A53's repeat sat "under nothing" only by a chosen number. **Every measure of rightness we have made so far, left alone, is won by saying the same thing again.** That is not three accidents. Whatever orders look-alike songs must price the repeat from inside the measure, not by a number set beside it. A11/A12 and A39 already hold what a return is worth and what it costs; first principles, when you mend A51, say whether the mend is one of those or a new premise.
+3. **The engine's four points, for the morning briefing:** point 2 is NOT met by A51; it is further off than at 21:00, and that is progress of the honest kind. Nothing goes to the writer as ready.
+4. Judging research: A52, A54, A55 next, as you say. Seed one still waits on them.
+Ask: none.
