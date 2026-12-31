@@ -68,13 +68,15 @@ for o in (0,1):
         for o2 in ((o,) if s=='short' else (0,1)): P[((o,s),o2)]=P.get(((o,s),o2),0)+ .25/(1 if s=='short' else 2)
 account(P,"A54's sign, two openings")
 
-# the bridge: when he holds the same amount both ways, missed(back) - missed(fwd) = useless(back) - useless(fwd)
-w=0;k=0
-for _ in range(3000):
-    songs=list(itertools.product(range(2),repeat=4)); v=[random.random()**3 for _ in songs]; z=sum(v); P={x:a/z for x,a in zip(songs,v)}; r=[]
-    for way in (1,-1):
-        Q={x[::way]:p for x,p in P.items()}; past=lambda x:x[:2]; fut=lambda x:x[2:]
-        S=past if way==1 else past   # room enough for all of the two lines, both ways
-        holds=I(Q,S,past); r.append((holds,holds-I(Q,S,fut),I(Q,past,fut)-I(Q,S,fut)))
-    (h1,u1,m1),(h2,u2,m2)=r; w=max(w,abs((h1-h2)-((u1-m1)-(u2-m2)))); k+=1
-print('difference in what is held = difference in (for nothing - missed): worst error %.1e over %d'%(w,k))
+# causal irreversibility of two three-letter chains (section 3)
+def stat(P):
+    n=len(P); p=[1/n]*n
+    for _ in range(5000): p=[sum(p[i]*P[i][j] for i in range(n)) for j in range(n)]
+    return p
+def carry(P,p):
+    d=defaultdict(float)
+    for i,r in enumerate(P): d[tuple(round(v,9) for v in r)]+=p[i]
+    return H(d)
+for name,P in (("Grok's circling song, one step in ten backwards",[[0,.9,.1],[.1,0,.9],[.9,.1,0]]),("A then B; after B or C a toss",[[0,1,0],[.5,.25,.25],[.5,.25,.25]])):
+    p=stat(P); R=[[p[j]*P[j][i]/p[i] for j in range(3)] for i in range(3)]
+    print(name,': holds forwards %.3f, backwards %.3f; news a line %.3f and %.3f'%(carry(P,p),carry(R,p),sum(p[i]*H(dict(enumerate(P[i]))) for i in range(3)),sum(p[i]*H(dict(enumerate(R[i]))) for i in range(3))))
