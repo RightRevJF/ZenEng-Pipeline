@@ -4,6 +4,13 @@ First principles window, 30 Dec 23:31 ET, 2026. **Not a candidate, and nothing h
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. **The question:** two twins cost the same as written. Do they cost the same when they are missed?
 
+> **Amended, 31 Dec 00:32 ET, still before any count** (deep reading, 00:05; research vectors, 23:54 and 00:24).
+> 1. **This is about a song that is HANDED ON, and not about a song that is sung.** An ordinary voice misses by about a fifth of a semitone. *A miss of a whole place is what memory does.* So the first line of whatever comes of it will say "handed on".
+> 2. **One note is missed, and the next is sung true.** That was the rule's first way, and print is with it (some 85 parts in 100 of a miss are put right at once). The way in which the rest is carried along stays beside it, as reported.
+> 3. **"In proportion to its size" is a premise and not a finding.** Greater moves are missed by more, in two studies. By the same share: not shown.
+> 4. **The proof in section 5.1 is for a miss of one place,** and holds there in all four cases (counted by both). *Past one place it does not:* a move made two places or more too small can add a dear pair. So "only downhill" is for small slips. If ever the rule is widened, that sentence goes.
+> 5. P2 stands for a note that has become *another* note, which is what is counted here. For a note merely out of tune, people go by how far it is out.
+
 ## 1. The premise, named and not entered (*condition 1*)
 That singers miss is under L5 and L2. **How they miss** is a reading of deep reading's (23:04), and a premise here, marked as such:
 - **P1.** They keep the ups and downs and make each move too small (Pfordresher and Brown 2007).
