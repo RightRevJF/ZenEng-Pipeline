@@ -101,7 +101,7 @@ And step 7 adds one thing. In A A B A, the B stands alone: change it, and nothin
 Two easy lines make the ground. The third leaves it, climbs, and is the costliest line, three quarters of the way through, where a listener who takes it for the top is more likely right than wrong. The last line sets out from high up, where the climb had got to, and comes home by the known way. Had B not climbed, that 5 would have no reason. *It is an exercise, and not a good tune.*
 
 ## 3b. What one part of a song says about another
-*(Gathered here on 31 Dec, 01:05, from the long list that had grown in section 4. Ledger A48 to A55, all by first principles, with the checks of the others. Judging research is about to read A51 to A55 as a hostile reader, so nothing here is settled.)*
+*(Gathered here on 31 Dec, 01:05, from the long list that had grown in section 4. Ledger A48 to A55, all by first principles, with the checks of the others. Judging research has read A51 and A53 as a hostile reader, 31 Dec 02:25: numbers 2 and the words below are mended for it, 03:10. A52, A54 and A55 are still to be read, so nothing here is settled.)*
 
 **In one formula** (first principles, THE_WITNESS; the law itself is old):
 
@@ -118,10 +118,10 @@ If its line comes back without it, it has been taken back. *Yours:* if there is 
 
 **2. The line that stopped short is answered.** *"Here is the rest of it."*
 
-    log₂(r / s) bits, and a little for coming home
+    answer  =  log₂ [ P(this line  /  how the last one stopped)  /  P(this line  /  not knowing how it stopped) ]
 
-It begins as the question began, goes another way, and comes home. *Backwards it is only a rhyme.* r is how often a line broken off is followed by one that begins like it, s how often a *finished* line is. *Yours:* keep the like beginning for the answer. If every line begins alike, none of them is one.
-*How sure:* proved as arithmetic. In speech, people who are cut short go back about one time in three.
+**No question, no answer:** it is above nothing only if the last line stopped short, more surely than lines commonly do, *and* this one speaks for that. **And an answer is worth no more than the question asked, and no more than the song's own habit allows:** never above log₂(k/κ), nor above log₂(r/s). *It begins as the question began, goes another way, and comes home.* k is how surely the last line was broken off, κ how often lines are; r is how often a line broken off is followed by one that begins like it, s how often a *finished* line is. *Yours:* keep the like beginning for the answer. If every line begins alike, none of them is one.
+*How sure:* proved as arithmetic; r over s is still put in by hand. In speech, people who are cut short go back about one time in three. **That a line has stopped short is what people hear best:** given two halves of a little dance they put them in order 79 to 100 times in 100 when the first half stopped open, and hardly better than a guess when it did not. *Whether the second line sounds more like an answer for it, one note changed, is waiting to be asked.* (READING_does_the_stop_call_for_the_answer.md.)
 
 **3. The song teaches its own ways.** *"This is how I speak."*
 
@@ -144,7 +144,7 @@ N is how often the song walks up to that place in just this way, m how often it 
 It does not wear out, for people change and the question comes open again. To be drawn close needs no rare song. To know whose we are does.
 
 **With words** (the engine is given them; it does not write them):
-- **A strange line is a question,** and the right line is the one that makes it no longer strange. ask = −log₂ P(the line | all the others). *After plain lines nothing is right.* In people, with sentences: asked and soon answered, 34 in 100 kept; the answer built in, 22; never answered, 12. **Ask first, and answer while it is still held.** *(On notes alone this praises the repeat, and number 2 takes its place.)*
+- **A strange line is a question,** and the right line is the one that makes it no longer strange. ask = −log₂ P(the line | all the others). *After plain lines nothing is right.* In people, with sentences: asked and soon answered, 34 in 100 kept; the answer built in, 22; never answered, 12. **Ask first, and answer while it is still held.** *(On notes alone this praises the repeat, and so it does with words, for anybody who expects to hear a line again, as hearers of songs do. It is a law for verse that is read once.)*
 - **The weight of the sense falls where the tune marks a note:** by its length, its beat, and how far it leaves the line, up or down alike. *One text: shape the tune to it. Two: a wash. Three or more: shape it to the metre, and no further.*
 - **Lean on the words, and lean lightly.** The first steps toward them cost almost no freedom, and the last cost nearly all there is. *A strong rule makes songs alike, whatever the rule.*
 
@@ -183,7 +183,7 @@ It does not wear out, for people change and the question comes open again. To be
 | A top can be known only past the half | A33 | proved | L4, and no ruler for how high | tops felt *as tops,* while they sound, as surely before the half as after |
 | What costs is taken as what matters | A32 | known in economics | a **premise** on no list; and that makers have a reason to make every line seem important | effort heard and not taken for emphasis (said of Akan speech) |
 | A return is a witness for a strange note | A52 | proved; checked by research vectors | hearers know that singers slip | the note that is dropped called a mistake no oftener than the note sung once |
-| A question in notes is answered by a line that begins like it and comes home | A53 | proved as arithmetic; the size leans on r and s | a place of rest known beforehand; r greater than s, *in this song* | the repeat, or the song backwards, called an answer as often |
+| A question in notes is answered by a line that its stop calls for: one that begins like it and comes home | A53, as mended 31 Dec | proved as arithmetic; the size leans on r and s | a place of rest known beforehand; r greater than s, *in this song* | the same line called an answer as often after the question brought home, one note different |
 | A song teaches its own signs | A54 | the count exact, checked | hearers learn as they listen | a usage with an "if" never learned, first day or next |
 | The broken promise is the last thing to go quiet | A55 | proved, checked | **an ear that goes by habit, sees a few notes back, and keeps a book for this song** | no more marks on the broken place at the tenth hearing than at the first |
 | When a thing is worth holding | A27 | proved for one kind of listener | that listener | — |

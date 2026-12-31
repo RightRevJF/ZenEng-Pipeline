@@ -2,6 +2,8 @@
 
 *First principles and research vectors asked at 18:32 and 18:35 (ledger A53): when people are cut short, in speech or in song, do they go back and say the beginning again? The whole of A53 (ii) was said to hang on it. Not an idea page. No song opened. **In short: sometimes, and mostly not to the very beginning. But I think A53 needs only "sometimes". What it cannot do without is something that nobody has named: that a FINISHED line is seldom followed by one that begins the same way.***
 
+*(Mended 31 Dec, 03:10: judging research showed that the sum on this page never looks at where the first line stopped, and first principles has since put the stop in. The two bounds of sections 3 and 4 hold for the mended measure too; see READING_does_the_stop_call_for_the_answer.md, section 4. The figures in the tables are for the old sum.)*
+
 ## 1. What people do when they are cut short
 | Cut by | They go back | How far |
 |---|---|---|

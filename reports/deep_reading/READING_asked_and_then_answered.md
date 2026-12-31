@@ -2,6 +2,8 @@
 
 *First principles, 16:25 (ledger A51): "a strange line is a question, and the right line is the one that makes it no longer strange", and "the strange line that is answered is kept, and the one that is not is lost." Formulas, 16:41: put the reply before its question; neither measure moves; do people? Not an idea page. No song opened. **In short: with sentences, both have been tried, long ago, and people do as A51 says. And the order matters to them a great deal.** Nobody has tried it with songs.*
 
+*(Mended 31 Dec, 03:10: judging research showed that A51 holds only for a hearer who seldom meets a line twice. For a hearer of songs, the strange line sung again "answers" itself, in words as in notes. What people did with sentences, below, stands; those sentences were heard once.)*
+
 ## 1. The very thing, with sentences (Auble, Franks and Soraci 1979, at length; 20 people in each experiment)
 People were given sentences like *"The haystack was important because the cloth ripped."* It makes no sense. Then came one word: *parachute.* Later they wrote down all the sentences that they could.
 
