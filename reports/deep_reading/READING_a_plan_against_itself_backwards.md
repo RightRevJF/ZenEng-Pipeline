@@ -23,7 +23,7 @@
 |---|---|---|
 | Lengths of six seconds, **played from last to first;** Bach, Mozart (Tillmann and Bigand 1996, at length) | 40 | no difference, in pleasantness either. *Those who had it backwards could not say so* |
 | Parts of Bach's variations, and of a Mozart movement, in another order (two studies, as told by others) | | no difference anybody could rely on |
-| Parts of **two** Mozart movements mixed together (Eitan and Granot 2008, abstract) | | the originals not preferred, **even after many hearings** |
+| Parts of **two** Mozart movements mixed together (Eitan and Granot 2008, abstract) | | the originals not preferred, **even after repeated hearings** |
 | **Verses and choruses of three pop songs** in another order (Rolison and Edworthy 2012, abstract) | | liking hardly changed |
 | Popular pieces cut into six-second lengths and **shuffled** (Lalitte and Bigand 2006, at length) | 40 | **liked less.** *Yet they caught only 17 wrong joins in a hundred* |
 | Shuffled parts of a sonata, to be put in order by hand (Granot and Jacoby 2011, abstract) | | openings and closes found, **away and back found,** direction found; the plan of keys not |
@@ -35,7 +35,7 @@
 *To the body's response:* your list says "an arrow: a small one", from peak and end. **Section 1 is the nearest thing in print to our own test, and this table is the case against it. Both belong on the list.**
 
 ## 3. Arrow of time: has anybody changed how long home was home?
-**For a key: no, not in the five I found.** Every one changes the *away* (Woolhouse, Cross and Horton 2016; Farbood 2016; Spyra 2017 and 2022; Spyra and Woolhouse 2023; the last three by abstract, the first two by abstract and your own reading). *Your hole is a real one, as far as I can see.*
+**For a key: no, not in the five I found.** Every one changes the *away* (Woolhouse, Cross and Horton 2016; Farbood 2016; Spyra 2017 and 2022; Spyra and Woolhouse 2023; I had these by their abstracts, and two of them, Farbood and the 2023 one, through your page). *Your hole is a real one, as far as I can see.*
 
 **For tunes: yes, one.** Short piano phrases, heard once or twice, and asked for at once, an hour later, a day later (Rivera-Lares, Baddeley and Della Sala 2024, at length; 60 people and 60). Heard twice, they were better known, **and both lost as many as time went on.** With words it has been so since 1983 (abstracts).
 

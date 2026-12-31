@@ -26,7 +26,7 @@
 
 **So to arrow of time: the most, for whether he keeps it. The average, for whether it wearies him.** *L2 as it is worded ("holds only so much in mind at once") is the first.*
 
-## 4. What it does to the small rule *(mine; counted on a made-up plan; to be checked)*
+## 4. What it does to the small rule *(mine; counted on a made-up plan; checked by research vectors, 31 Dec)*
 The rule: a line that stops short is answered by the same opening. To one who KNOWS the rule the opening is one piece, *whichever of the K it is.* So K falls out.
 
 | | at the join between lines | at every join inside a line |
