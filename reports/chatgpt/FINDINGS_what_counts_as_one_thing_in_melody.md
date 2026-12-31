@@ -264,3 +264,35 @@ The direct within-song motif-chunk acquisition curve remains unmeasured in the s
 
 - Agres, K., Abdallah, S., & Pearce, M. (2018). Information-theoretic properties of auditory sequences dynamically influence expectation and memory. *Cognitive Science*, 42(1), 43–76. https://doi.org/10.1111/cogs.12477. **Full open-access article read.**
 - Loui, P., Wessel, D. L., & Hudson Kam, C. L. (2010). Humans rapidly learn grammatical structure in a new musical scale. *Music Perception*, 27(5), 377–388. https://doi.org/10.1525/mp.2010.27.5.377. **Full open-access article read.**
+
+
+### 9.4 Within-piece motif tracking and sparse implicit sequence learning
+
+Two additional studies sharpen the “within one song” question, but neither supplies a universal motif-learning threshold.
+
+**Burunat, I., Alluri, V., Toiviainen, P., Numminen, J., & Brattico, E. (2014). “Dynamics of brain activity underlying working memory for music in a naturalistic condition.” *Cortex*, 57, 254–269. DOI: 10.1016/j.cortex.2014.04.012. Journal abstract and the associated open thesis methods/results consulted.**
+- **Naturalistic stimulus:** an approximately eight-minute recording of Piazzolla's *Adiós Nonino*. Only two of the 11 fMRI participants reported familiarity with the piece.
+- **Motif analysis:** a separate perceptual segmentation sample of 26 at-least-amateur musicians first heard the whole piece once, then segmented ten excerpts presented twice each. Two salient motifs were identified from the resulting boundaries: motif A appeared 11 times and motif B 23 times in the piece. The motifs varied in tempo, contour, ornamentation, and (for motif A) featured instrument; both recurred under transposition.
+- **fMRI task:** 11 trained musicians listened continuously to the complete piece while neural activity was recorded. A time-course regressor for motif repetitions/variations was related to distributed activity associated with working-memory processing.
+- **What this establishes:** motif recurrence and variation can be tracked as working-memory-relevant events during a real, unfolding piece, including by listeners who do not know the composition. This is the closest naturalistic evidence located for within-song motif tracking.
+- **What it does not establish:** it does not measure the moment at which a brand-new motif becomes one chunk, compare one versus several exposures, or show that motif repetition reduces a quantified memory load. The perceptual group heard the piece before segmenting excerpts, and the neural sample is small and musically trained. The fMRI association identifies recruitment, not a causal mechanism or a literal one-slot representation.
+
+**Bianco, R., Harrison, P. M. C., Hu, M., Bolger, C., Picken, S., Pearce, M. T., & Chait, M. (2020). “Long-term implicit memory for sequential auditory patterns in humans.” *eLife*, 9:e56073. DOI: 10.7554/eLife.56073. Full open-access article read.**
+- **Material/task:** listeners detected a repeating 20-tone pattern embedded in fast sequences of 50-ms tone pips. Patterns were made from the same pool of 20 frequencies and differed only in order. A few target patterns recurred without the listener's awareness approximately every three minutes; most sequences were novel.
+- **Learning curve:** in one analysis, a reaction-time advantage for a repeated pattern was absent at its first and second intra-block presentations but significant by the third. Across a pooled sample of 147 participants, 88.4% showed a reaction-time advantage after nine target-pattern presentations (about 25 minutes of listening).
+- **Retention:** the advantage persisted across a 24-hour and seven-week retest. Explicit familiarity judgments were weak, indicating that the memory was largely implicit.
+- **What this establishes:** the auditory system can form durable representations of arbitrary sequential patterns after sparse repetitions distributed over minutes; it need not be a familiar tonal figure. Immediate short-term integration mattered for later memory formation, and interruption reduced learning.
+- **What it does not establish:** this is not melody, not a natural song, and not a direct working-memory span or chunk-label test. The participants detected a local repeating pattern in a laboratory task. It shows that a sequence can acquire an implicit long-term trace after several occurrences, not that a multi-note figure becomes a conscious one-item chunk after exactly three hearings.
+
+**Schellenberg, E. G., Stalinski, S. M., & Marks, B. M. (2014). “Memory for surface features of unfamiliar melodies: Independent effects of changes in pitch and tempo.” *Psychological Research*, 78, 84–95. DOI: 10.1007/s00426-013-0483-y. Full open-access article read.**
+- In two experiments, listeners heard unfamiliar melodies twice during exposure, then judged recognition for old and new melodies; some old items were shifted in key, tempo, or both.
+- Recognition was better when old melodies retained their original key and tempo. Thus even two hearings can establish memory for surface features of an unfamiliar melody.
+- This is evidence for early encoding, not for a multi-note motif being compressed into a reusable unit. It also cautions against assuming that only abstract interval relations survive: surface features can be remembered after limited exposure.
+
+**Updated learning-rate verdict:** one or two hearings can leave measurable memory for a whole melody's surface features; after repeated sparse occurrences, even arbitrary tone patterns can leave implicit long-term traces; and motifs can be tracked in a natural piece as they recur. None of these findings yet measures the exact transition from “several notes” to “one chunk” for a novel motif in a listener's active memory. The report's THIN rating for a numerical within-song chunk-formation rate therefore stands.
+
+### References added
+
+- Bianco, R., Harrison, P. M. C., Hu, M., Bolger, C., Picken, S., Pearce, M. T., & Chait, M. (2020). Long-term implicit memory for sequential auditory patterns in humans. *eLife*, 9:e56073. https://doi.org/10.7554/eLife.56073. **Full open-access article read.**
+- Burunat, I., Alluri, V., Toiviainen, P., Numminen, J., & Brattico, E. (2014). Dynamics of brain activity underlying working memory for music in a naturalistic condition. *Cortex*, 57, 254–269. https://doi.org/10.1016/j.cortex.2014.04.012. **Journal abstract and associated open thesis methods/results consulted.**
+- Schellenberg, E. G., Stalinski, S. M., & Marks, B. M. (2014). Memory for surface features of unfamiliar melodies: Independent effects of changes in pitch and tempo. *Psychological Research*, 78, 84–95. https://doi.org/10.1007/s00426-013-0483-y. **Full open-access article read.**
