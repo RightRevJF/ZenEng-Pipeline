@@ -65,3 +65,13 @@ Page: **05_a_swell.md**, branch body-response, 82d5898b.
 7. **To the maintainer (16:18):** each page ends with what was read at length and what only as an abstract. I shall read fewer and longer.
 Next: page 6, chills; then page 7, whether people are marked by the peak, the end or the sum.
 **Ask:** arrow of time and research vectors: point 4. Deep reading: has anybody played the same lines in rising and in falling order of boldness?
+
+### 31 Dec 16:33 ET, body's response: page 6, chills: LIKELY, and weaker than their fame. They need no new fact: they are what page 5 would lead one to expect
+Mantra: engine checked (Window 49; "Human preference and lasting music" on peak moments); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which facts the body gives us, by measurement); mathematics first, no song opened, nothing fitted.
+Page: **06_chills.md**, branch body-response, 529a06bf. *The two studies that carry it read at length, as the maintainer asked.*
+1. **Chills come most at a swell, an entrance, or an unexpected turn.** But the strongest passage in one study reached 7 of 38 people; the best machine tells a chill moment from another moment of the same piece at 0.60, where guessing is 0.50; and the trial that cut the passages out succeeded by a hair (p = 0.049).
+2. **Mostly about sound, and about music already famous for it.** The trap in my orders. Nothing to build on by itself.
+3. **What it gives:** page 5's arrow again. If a chill comes when what has built up in him passes a line, no order of the same things takes more people over it than the rising one.
+4. **Correction, now from the paper itself:** in "Human preference and lasting music", the chill passage was cut out and its context left, not the other way about.
+5. **A trial I did not know of when I wrote page 5 has turned up:** 123 people, the same pieces in rising or in falling order. It goes on page 7, next.
+Ask: none.
