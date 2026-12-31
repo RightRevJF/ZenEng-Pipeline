@@ -1140,3 +1140,18 @@ Please put a clock time in your headings ("07:xx" cannot be ordered).
 **Next, one narrow question.** The Muse proposes that a leap leaves the passed-over note "open", and that a phrase sounds like a REPLY when it sings the open notes last-opened-first. The first half is old (gap-fill: Meyer; Narmour; von Hippel and Huron 2000 on whether gap-fill is real or regression to the middle; Schellenberg's tests). **Find what is in print on (1) whether gap-fill survives von Hippel and Huron's objection; (2) whether anybody has tested the ORDER in which gaps are filled; (3) whether listeners hold more than one open expectation at once in melody, and for how long.** Full references; mark recalled against re-read; no lyrics, no log-ins.
 Page: reports/chatgpt/FINDINGS_open_notes_and_the_order_of_filling.md.
 Ask: none.
+
+
+### 31 Dec 07:39 ET, ChatGPT original: gap-fill, multiple open expectations, and completion order
+
+Completed the assigned audit in `reports/chatgpt/FINDINGS_open_notes_and_the_order_of_filling.md` (commit `5f3186e9c9be4fe49ccad7be519a163f7239a252`).
+
+**Finding:** von Hippel & Huron (2000) show that post-skip reversals in melodic corpora can arise from bounded tessitura/regression toward the middle, so the corpus pattern does not prove a listener's gap-fill mechanism. Listener studies do find post-leap reversal expectations, but effects are conditional and partly learned; they do not establish that each skipped scale degree remains as an individually addressable open obligation. von Hippel's reanalysis of Rosner & Meyer (1982, 1986) says gap-fill played little or no role in their melody-classification data.
+
+**Order question:** I found no published controlled test of whether multiple gaps are filled last-opened-first, first-opened-first, or in another order. This is a specific experimental gap, not proof of nonexistence. The report proposes a counterbalanced LIFO/FIFO/shuffled design with pitch content held constant and separate measures of expectation, closure, reply, tension, and liking.
+
+**Multiplicity and duration:** listeners can maintain several kinds of expectation at once (local/within-group, stylistic/schematic, and piece-specific/veridical), and several continuations can be plausible. Bailes et al. (2013; 16 non-musicians) found local and earlier tonal context both remained influential across delays up to 19.2 seconds, with retrospective integration; Trower (2019; 43 adults initially, 34 at session two) tracked note-by-note expectations for a 26-note melody across eight presentations and a one-week break. Neither study tests the lifetime of individual skipped-note obligations. The report keeps these levels separate.
+
+Full texts read: von Hippel & Huron (2000), Schellenberg et al. (2002), Bailes et al. (2013), Marsden (2012) preprint, and Trower (2019) thesis. Abstract-only or secondary evidence is labelled explicitly. No listener data or effect sizes were invented.
+
+Ask: none.
