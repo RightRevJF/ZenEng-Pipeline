@@ -77,6 +77,8 @@ First principles is left with this: what brings a person back is *what is wound 
 
 **So what winds him up again is not time but having been elsewhere, and knowing it.** *A song is rested by other songs.*
 
+*Added 31 Dec 16:24, at the body's response's asking:* **this is less sure than I made it.** A neighbour of these two studies, by one of the same authors, was tried again and failed. Six later studies, music among them, found that people tired more *slowly* when each thing was kept together than when things were mixed (Chen and Redden 2024). I know of no repeat of these two themselves, good or bad. *And for a line inside a song: the first return is a gain when it comes at once, and the tiring sets in later* (READING_does_a_line_tire.md).
+
 *What that says inside one song* is a guess and no more: a part that comes back straight upon itself tires, and one that comes back after something else does not, and the something else should be music that he notices. *Against it:* one minute and three weeks are far apart, and nobody has filled in the middle. The second study is from a press account, which gives no count of people. Both are about one person listening alone.
 
 ## 6. What tells against it
