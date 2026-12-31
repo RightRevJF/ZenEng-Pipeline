@@ -32,7 +32,40 @@ FORECASTS (written 31 Dec 03:5x ET, before any run):
       corners and 1.00 at a chain on four lines in which each line is followed by one of two
       others, evenly (H = 2, U = 1).
 
-RESULT: (to be written after the one run)
+RESULT (one run, 31 Dec 03:46 to 03:50 ET, at bf141595c; F1, F3, F4, F6 held; F2 held in its
+first half; F5 FAILED AS RUN and is not re-formed):
+  F1 held: 0.000 and 0.000.
+  F2 first half held: A B C A B C A B is the top, 4.64 (A B A B A B A B 4.32; A B C D A B C D
+      4.22; A A B B A A B B -0.54; the lowest is A B A C A A A A, -3.72).  Second half FAILED
+      in the fourth place: A A B C B C B C (3.80) has two lines before its round, not one.
+  F3 held: A B C A B C A B C A, 7.18; then A B C D A B C D A B, 6.68.
+  F4 held: 0 of 20,000 outside the triangle; no chain beat the best corner for any of five
+      weightings (1.957 against 2; 3.704 against 4; 2.000 against 2; 1.8 against 2; 3.837
+      against 4).
+  F5 FAILED AS RUN: the worst difference was 0.52 bits, not 1e-9.  The cause is in my run and
+      not in the mathematics, and it is deep reading's condition of last night exactly: the
+      rule is for a chain that HAS SETTLED.  I settled each chain by 4,000 steps from an even
+      start, and some of the chains drawn (the peaked ones) had not settled by then, so the
+      "chain run backwards" I built from them was not a chain at all.  See the diagnosis
+      below, run afterwards and marked as such.
+  F6 held: H = 2.00, U = 1.00, product 1.00.
+What it says:
+  - (b) holds, and for any pair of learners for whom a new line costs the same: in a loop the
+    two have heard the same thing, and in a song with no return neither has anything to say.
+  - (c) holds in my learner as in first principles': the same top at eight lines and at ten,
+    the same order of the forms it names (its 5.7, 5.1, -0.7; mine 4.64, 4.32, -0.54).
+  - (d) holds, and it is a triangle: every settled chain has 0 <= U <= H <= log2 K.  The
+    corners are the loop, the round and noise, and a weighted sum is greatest at a corner.
+    With both weights above nothing the loop is never the corner, so: round or noise.
+  - The edge of (d): it shuts the door on SUMS.  A product is nothing at all three corners
+    and greatest in the middle (F6).
+
+DIAGNOSIS OF F5 (run once, 31 Dec 03:5x ET, after the result above; not a forecast; f5_exact()):
+  241 of the 20,000 chains had not settled after 4,000 steps.  With each chain settled
+  exactly (pi solved for, not stepped to), the worst difference forwards against backwards
+  is 4.4e-15.  So the statement stands for settled chains, which is all it was ever true of;
+  my forecast as written did not say "settled exactly", and failed.  (F4's count used the
+  same stepped states; for those 241 chains it checked a state that had not settled.)
 """
 import math, random
 
@@ -99,5 +132,39 @@ def main():
     H, U, _ = HU(T)
     print(f"F6 H = {H:.2f}, U = {U:.2f}, product {(H - U) * U:.2f}; corners 0, 0, 0")
 
+def exact_pi(T):
+    K = len(T)
+    A = [[T[j][i] - (1.0 if i == j else 0.0) for j in range(K)] for i in range(K)]
+    A[-1] = [1.0] * K; b = [0.0] * (K - 1) + [1.0]
+    for c in range(K):
+        r = max(range(c, K), key=lambda k: abs(A[k][c]))
+        A[c], A[r] = A[r], A[c]; b[c], b[r] = b[r], b[c]
+        for k in range(K):
+            if k != c:
+                f = A[k][c] / A[c][c]
+                A[k] = [x - f * y for x, y in zip(A[k], A[c])]; b[k] -= f * b[c]
+    return [b[i] / A[i][i] for i in range(K)]
+
+def f5_exact():
+    """The same 20,000 chains (same seed, same draws), settled exactly by solving for pi."""
+    rng = random.Random(20261231); K = 4; worst = 0.0; unsettled = 0
+    for _ in range(20000):
+        T = []
+        for i in range(K):
+            w = [rng.expovariate(1) ** rng.choice((1, 3, 6)) for _ in range(K)]
+            s = sum(w); T.append([x / s for x in w])
+        pi = exact_pi(T)
+        p = [1 / K] * K
+        for _ in range(4000):
+            p = [sum(p[i] * T[i][j] for i in range(K)) for j in range(K)]
+        unsettled += max(abs(a - b) for a, b in zip(p, pi)) > 1e-9
+        H = ent(pi); U = sum(pi[i] * ent(T[i]) for i in range(K))
+        Tb = [[pi[j] * T[j][i] / pi[i] for j in range(K)] for i in range(K)]
+        Ub = sum(pi[i] * ent(Tb[i]) for i in range(K))
+        worst = max(worst, abs(U - Ub))
+    print(f"F5 diagnosis: chains not settled after 4,000 steps: {unsettled} of 20000;"
+          f" with pi exact, worst difference forwards against backwards: {worst:.1e}")
+
 if __name__ == "__main__":
-    main()
+    import sys
+    f5_exact() if "--f5-exact" in sys.argv else main()
