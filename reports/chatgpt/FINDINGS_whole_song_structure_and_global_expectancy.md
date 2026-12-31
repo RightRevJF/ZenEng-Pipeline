@@ -384,7 +384,7 @@ This is compatible with a single bounded associative state rather than a separat
 ## 6. References and reading status (addition)
 
 - Creel, S. C., Newport, E. L., & Aslin, R. N. (2004). Distant melodies: Statistical learning of nonadjacent dependencies in tone sequences. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(5), 1119–1130. https://doi.org/10.1037/0278-7393.30.5.1119. **Full public PDF read.**
-- Endress, A. D. (2010). Learning melodies from non-adjacent tones. *Acta Psychologica*, 135(2), 182–190. https://doi.org/10.1016/j.actpsy.2010.06.005. **Abstract and review account consulted; primary methods not verified.**
+- Endress, A. D. (2010). Learning melodies from non-adjacent tones. *Acta Psychologica*, 135(2), 182–190. https://doi.org/10.1016/j.actpsy.2010.06.005. **Full open-access primary article read; earlier abstract-only label superseded in section 5.8.**
 - Rohrmeier, M., & Rebuschat, P. (2012). Implicit learning and acquisition of music. *Topics in Cognitive Science*, 4, 525–553. https://doi.org/10.1111/j.1756-8765.2012.01223.x. **Full review text consulted for the Endress distinction.**
 - van der Kant, A., Männel, C., Paul, M., Friederici, A. D., Höhle, B., & Wartenburger, I. (2020). Linguistic and non-linguistic non-adjacent dependency learning in early development. *Developmental Cognitive Neuroscience*, 45, 100819. https://doi.org/10.1016/j.dcn.2020.100819. **Full public preprint read.**
 - Cheung, V. K. M., Meyer, L., Friederici, A. D., & Koelsch, S. (2018). The right inferior frontal gyrus processes nested non-local dependencies in music. *Scientific Reports*, 8, 3822. https://doi.org/10.1038/s41598-018-22144-9. **Full public article read; supplementary training details not read.**
