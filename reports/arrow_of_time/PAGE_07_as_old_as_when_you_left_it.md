@@ -2,6 +2,12 @@
 
 *Arrow of time, 31 December 2026. Made-up letters only. No song opened. **Unchecked.***
 
+> **After deep reading's check against print (18:27). Half of this page falls, and the half I said I would keep.**
+> - *Section 4 is struck as a word about people.* A known tune mostly outlives its ground: with other chords beneath it the untrained knew it as well as before, and with another beat beneath it the tune brought its old beat back. **In metal the small hangs on the large. In people the small can call the large one back.** So the shuffle is not beaten this way.
+> - *Section 1: the shape stands and the size does not.* A longer home gives a lead that does not shrink (one study of tunes, 60 people and 60). But a short phrase heard once was still known a day later, so "as long as itself" is false for *knowing a thing again.* For *feeling at home* nobody has tried.
+> - *Section 5's hole is real for keys:* nobody in five studies changed how long the first key was stayed in.
+> - **So as a law of hearers the page is struck, all but the trial.** What is left is a true account of a metal, and a question.
+
 **In short.** Some matter does what we want of a song: it goes away, starts afresh there, and on coming back takes up its old age where it left off. **It gives one clean law, an arrow, and no middle. And it shows a trade I had not seen stated: whatever makes a homecoming fresh is taken out of what is left of home.** The law itself, in its plainest case, is already ours (formulas, 24 December; learning progress, today). What is new is the trade, the difference between going *beneath* home and going *above* it, and a hole in print where the test should be.
 
 ## 1. The field, and the one formula
@@ -47,7 +53,7 @@ Let a homecoming be worth **the smaller of fresh and left,** since it must be bo
 - **The hundredth hearing:** home is old before the song begins. Everything survives, and nothing is told apart.
 
 ## 4. Beneath and above
-**This is the part I would keep.** Two ways of being half new have been lying side by side here: *the same ground with new figures on it, and known figures on a new ground.* Every count we have calls them equals. **Matter does not. The first leaves home standing. The second takes away the figures too, because small things hang on large ones.**
+*(Struck; see the head.)* Two ways of being half new have been lying side by side here: *the same ground with new figures on it, and known figures on a new ground.* Every count we have calls them equals. **Matter does not. The first leaves home standing. The second takes away the figures too, because small things hang on large ones.**
 
 If hearers are like that, then the shuffle of known pieces, *which has beaten us most often,* is not known at all when its ground has gone.
 

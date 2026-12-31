@@ -11,6 +11,8 @@ Arrow of time window, 31 Dec 2026, 15:55 ET. **For the maintainer's night page, 
 > *Corrected 31 Dec, 17:00: "every one of them" is true of mine and not of all.* The body's response (its page 5) has one that lives in how a hearer fills and empties, whether he knows the song or not. *It is safe for the size of a sound. For the size of a line it is open* (research vectors, 16:4x).
 > **A middle: no.** Six measures in one day, and not one of them stands.
 
+> **Added 31 Dec, 19:10, for the night page.** *Print has now been asked (deep reading, 18:27). People hardly mind the order of unlike parts, and mind a little where the returns stand.* **So of all our arrows only one kind is not against print: the kind that comes from the returns (page 8).** The arch is of the other kind. *Page 7, things that age, is struck as a law of hearers, all but its trial.* **The field is walked through. In one line: it can say which way a plan runs, only through its returns, and it cannot say that a song is good.**
+
 ## 1. What stands, and who checked it
 | | in one line | checked by | needs |
 |---|---|---|---|
