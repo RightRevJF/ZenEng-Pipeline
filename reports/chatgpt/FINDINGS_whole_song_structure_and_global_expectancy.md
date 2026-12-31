@@ -331,3 +331,61 @@ Endress used 20 participants in each experiment. In Experiments 1–3, participa
 Endress explicitly cautions that the results need not mean listeners learned absolute-pitch transitional probabilities; they may have learned interval sequences. His Experiment 3 controls against a simple mode-only strategy by holding mode constant while permuting the order. The study is still a short-term familiarization experiment: it does not test retention after a delay.
 
 This full-text read strengthens the project-relevant hypothesis that the listener's learned tonal organization can help bind nonadjacent events across intervening notes. It still does not show that any arbitrary long-distance dependency is learnable, that the listener stores every omitted note, or that such learning produces a sense of phrase reply.
+
+
+## 5. Nonadjacent statistical learning with tones: exposure and repetition
+
+The maintainer's 31 December 13:20 question was whether tone-based artificial-grammar/statistical-learning studies provide an exposure estimate for dependencies between non-neighbouring events, and whether learning survives when the same items are simply repeated. The answer is **not a single threshold**. Repetition count, perceptual grouping, tonal context, age, and test type all matter.
+
+### 5.1 Creel, Newport & Aslin (2004): 540 repetitions are not enough by themselves
+
+**Full public article read.** Four experiments used interleaved three-tone triplets. Each triplet's two within-triplet nonadjacent transitions had transitional probability 1.0; the triplets were interleaved with another set so that the immediate adjacent transitions were uninformative (.5). Each exposure comprised three blocks of 7 min 13.2 s; each block presented every triplet 180 times. Total exposure was about 22 minutes, or **540 presentations of each fixed triplet**.
+
+- **Experiment 1, no grouping cue:** all tones were in the same pitch range and timbre. Listeners did not learn the highly predictive nonadjacent triplets (mean 52.6%, not above chance), although they learned the weaker adjacent regularities (70.3%).
+- **Experiment 2, strong pitch grouping:** separating the two interleaved sets by roughly two octaves produced above-chance nonadjacent learning (71.9%).
+- **Experiment 3, timbre grouping:** separating the interleaved sets by timbre likewise produced above-chance nonadjacent learning (71.9%).
+- **Experiment 4, moderate timbre cue:** listeners learned both adjacent and nonadjacent regularities (63.5% and 59.5%, respectively), though both effects were more modest.
+
+This is the cleanest direct answer to “does repeating the same items work?” **Not without more.** The same fixed patterns were repeated 540 times; that alone did not overcome the adjacency bias. When a pitch or timbre cue grouped the dependent tones apart from the intervening tones, the same exposure was sufficient. The test used the same tone inventory in reordered target/foil triplets, so this demonstrates learning of the trained item relations, not unrestricted transfer to novel pitches or a general musical grammar.
+
+### 5.2 Endress (2010): tonal context itself can support nonadjacent learning
+
+**Abstract and a full review's account consulted; the primary article's methods were not available in the sources retrieved here.** Endress reports that listeners tracked nonadjacent tone relations more readily when embedded in musically meaningful tonal melodies (major/minor) than in random melodies. Rohrmeier & Rebuschat's review identifies this as a nonadjacent tone-word pattern and contrasts it with Creel et al.'s artificially interleaved sequences.
+
+This matters because a musical context can function as a grouping cue; the pitch/timbre stream-segregation manipulation is not the only route. I could not verify Endress's exact exposure duration or number of repetitions from the accessible abstract/review, so I do not assign a numerical threshold to that study.
+
+### 5.3 van der Kant et al. (2020): five minutes, variable intervening tones, toddler neural evidence
+
+**Full public preprint read.** Two- and three-year-old German-learning children heard nonlinguistic eight-tone sequences in which the dependency between two tones was separated by intervening material. The intervening “stem” position varied across 32 tone tokens; familiarization lasted **five minutes and comprised 100 sequences**. Thus, the study did not merely repeat one exact eight-tone string: it repeated the nonadjacent relation across different intervening tones.
+
+After familiarization, fNIRS responses distinguished violation blocks from familiarized-dependency blocks in **three-year-olds but not two-year-olds**. This is evidence of nonadjacent pattern detection after brief exposure across variable interveners, but it is toddler neural evidence, not an adult behavioural threshold or a measure of musical appreciation. The authors also note that the test phase itself may permit further learning, so the block contrast is primarily evidence of discrimination after familiarization, not a precise estimate of when learning first emerged.
+
+### 5.4 Cheung et al. (2018): trained musicians learn nested motif dependencies
+
+**Full public article read.** Musicians learned an explicitly instructed, atonal artificial grammar built from three-tone motifs. The grammar nested multiple nonlocal dependencies, and the test used novel grammatical and ungrammatical sequences. The authors report that 76.67% of the initial participant sample acquired the grammar; 17 participants were retained for the reported analyses. Successful discrimination was high (mean sensitivity .95), and violations elicited increased right inferior frontal activity.
+
+This is stronger evidence for abstraction beyond memorizing one exact sequence, but it is not a passive-exposure estimate: participants were trained to extract a new grammar, had substantial musical experience, and the main article refers training details to its supplementary information. I do not infer an exposure count from the main article.
+
+### 5.5 What the evidence says about repeated items
+
+| Question | Bounded answer |
+|---|---|
+| Is there a fixed number of repetitions after which a nonadjacent dependency is learned? | No. The result changes with perceptual organization, tonal context, age and task. |
+| Can exact items be repeated many times without learning the nonadjacent relation? | Yes. Creel et al.'s ungrouped condition failed after 540 presentations per triplet. |
+| Can repeated relations be learned when intervening elements vary? | Yes, under some conditions. Creel et al. used pitch/timbre grouping; van der Kant et al. found toddler neural discrimination after 100 sequences over five minutes with 32 intervening-tone variants. |
+| Can listeners learn more abstract musical structure? | Yes, with meaningful tonal context (Endress, 2010) or explicit motif-grammar training in musicians (Cheung et al., 2018). Neither establishes a universal exposure threshold. |
+
+### 5.6 MEL consequence
+
+The findings support retaining some trace of earlier notes across intervening events: a strictly adjacent-only model misses learned nonadjacent associations. But they argue against a naked “repeat the same pair often enough” rule. What gets linked depends on grouping and context; the trace should be allowed to decay or be interfered with by intervening events, while tonal/motif organization can preserve or strengthen selected relations.
+
+This is compatible with a single bounded associative state rather than a separate stack for every open note, but it does **not** prove that listeners use one specific Hebbian rule, nor that a learned A–B association is equivalent to a hierarchical parse. Verosky & Morgan (2021) provide a computational analogue: scale-degree expectation networks accumulate associations between notes that occur within a short future window, not only immediate neighbours, using activation and decay. That model predicts melodic cloze responses, but is corpus-trained and does not supply a human exposure threshold.
+
+## 6. References and reading status (addition)
+
+- Creel, S. C., Newport, E. L., & Aslin, R. N. (2004). Distant melodies: Statistical learning of nonadjacent dependencies in tone sequences. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(5), 1119–1130. https://doi.org/10.1037/0278-7393.30.5.1119. **Full public PDF read.**
+- Endress, A. D. (2010). Learning melodies from non-adjacent tones. *Acta Psychologica*, 135(2), 182–190. https://doi.org/10.1016/j.actpsy.2010.06.005. **Abstract and review account consulted; primary methods not verified.**
+- Rohrmeier, M., & Rebuschat, P. (2012). Implicit learning and acquisition of music. *Topics in Cognitive Science*, 4, 525–553. https://doi.org/10.1111/j.1756-8765.2012.01223.x. **Full review text consulted for the Endress distinction.**
+- van der Kant, A., Männel, C., Paul, M., Friederici, A. D., Höhle, B., & Wartenburger, I. (2020). Linguistic and non-linguistic non-adjacent dependency learning in early development. *Developmental Cognitive Neuroscience*, 45, 100819. https://doi.org/10.1016/j.dcn.2020.100819. **Full public preprint read.**
+- Cheung, V. K. M., Meyer, L., Friederici, A. D., & Koelsch, S. (2018). The right inferior frontal gyrus processes nested non-local dependencies in music. *Scientific Reports*, 8, 3822. https://doi.org/10.1038/s41598-018-22144-9. **Full public article read; supplementary training details not read.**
+- Verosky, N. J., & Morgan, E. (2021). Pitches that wire together fire together: Scale degree associations across time predict melodic expectations. *Cognitive Science*, 45, e13037. https://doi.org/10.1111/cogs.13037. **Full article text consulted.**
