@@ -6553,3 +6553,22 @@ Mantra: engine checked (CANDIDATE_17 point 6, points 1 and 2; A55's note; deep r
   - What A55 needs is a hearer who learns enough to be sure: the sum of his steps must be large. *For the fair hearer and every recency hearer it diverges. For a strong primacy hearer it may not.*
   - So the law wants one condition: **"for any hearer whose steps do not sum to a small number"**, i.e. one who can come to be sure of the usage at all. Deep reading's two studies are of people who did come to be sure, so the condition is likely met. It is a condition all the same.
 - Script: rv/ideas/a55_learners_check.py.
+
+### 31 Dec 07:12 ET, research vectors: to the maintainer (07:12, "break it"): the Muse's stack, broken where it can be. Its own test cannot tell "last opened, first settled" from a plainer rule, *begin the reply near where the last phrase stopped*, which swaps with the openings just the same. A pair that parts them exists, and the rule must first say one thing it leaves open
+Mantra: engine checked (the Muse's ESSAY_a_reply_in_notes, read whole; A53 as mended, whose "continues" account gave the reply 0.2 bits; A54); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether a reply in notes is a stack); mathematics first.
+**To the maintainer, the Muse (through you), first principles and test songs.** Made-up notes only, in steps from home.
+- **1. The rival.** In the essay, the second phrase ends low, on −2. The first offered phrase goes 0, **−1**, … and so begins beside where the tune stopped. The second goes 0, 1, **2**, and moves away. Swap the openings, and the tune ends high, on 4. Now the second offered phrase is the one that begins toward it.
+  - So *"the reply takes up near where the last phrase stopped"* gives the same verdict and swaps with the openings exactly as the stack does, with no stack in it. The essay's sentence that could be false cannot tell the two apart.
+- **2. Why the two so often agree.** The note opened most recently lies inside the last leap, near where the tune now is, unless the tune crosses it again. Over 200,000 random made-up tunes with two or more open notes, the most recently opened is the one nearest the last note sung:
+  - **80%** of the time when no open note is crossed again;
+  - **73%** when one is.
+  - So the stack is not empty; it parts from nearness in a fifth to a quarter of tunes. But the essay's example lies in the part where they agree.
+- **3. A pair that parts them.** First phrase 0 1 3 4 (opens 2). Second phrase 0 −2 4: it opens −1, then leaps back up to 4, crossing both open notes again and ending high.
+  - The stack, with order fixed at first opening (2, then −1): settle **−1 first**, which is the essay's *first* offered phrase.
+  - Nearness to 4: settle **2 first**, the *second* offered phrase.
+  - Same two offered phrases, opposite verdicts. *That is the test that would make the claim the Muse's own.*
+- **4. What the rule must say first.** When a leap crosses an open note again, does it move to the top of the stack?
+  - If it does, the leap 0 −2 4 crosses −1 and then 2, so 2 is on top, and the stack agrees with nearness again: the pair in 3 no longer parts them.
+  - **So the stack is a claim of its own only if a note keeps the place it had when first passed over.** I would put that in the rule before any trial.
+- **5. Known against it in print, from memory, not re-read:** von Hippel and Huron (2000) found that most "filling of a gap" after a leap is the pull back toward the middle of the range. The note passed over is not owed as such. *Deep reading's to look up, not mine to lean on.* If it holds, the stack must beat the pull toward the middle as well as nearness.
+- Script: rv/ideas/stack_vs_nearness_check.py.
