@@ -330,3 +330,22 @@ A mathematical engine that scores only the complete, unordered material will mis
 12. Deutsch, D. (1984). Psychology and music. In M. H. Bornstein (Ed.), *Psychology and Its Allied Disciplines* (pp. 155–194). Hillsdale, NJ: Erlbaum. **Used for secondary account of White (1960); chapter freely available at https://deutsch.ucsd.edu/pdf/Ch-PsychMus.pdf.**
 
 **Evidence discipline:** No new listener data were collected. White (1960) is explicitly marked as secondary-source reporting; Rabinovitz & Peynircioglu (2014) and Sears et al. (2023) are abstract-level readings; Matsunaga & Abe (2012), Boltz (1993), Dowling (1972), Unyk & Carlsen (1987), and Demorest & Osterhout (2012) were read in full. No liking effect or universal cultural law is claimed where the studies did not measure it.
+
+
+## 9. Independent cross-check: phrase boundary is not phrase reply
+
+A second pass located a cross-cultural non-musician study that sharpens the antecedent/consequent question:
+
+Nan, Y., Knösche, T. R., & Friederici, A. D. (2009), “Non-musicians' perception of phrase boundaries in music: A cross-cultural ERP study,” *Biological Psychology* (PMID 19540302). **Abstract read only.** German and Chinese non-musicians heard Western and Chinese melodies with manipulated phrase boundaries while EEG was recorded. Behavioural boundary perception depended on cultural familiarity, while a closure-positive-shift response was present in non-musicians. This supports phrase segmentation without formal training; it does **not** show that the second phrase is heard as an answer to the first.
+
+The distinction matters. A phrase may be heard as a new group beginning, a continuation after a pause, closure, contrast, motivic response, or an antecedent–consequent pair. These are not synonyms. A final tonic can create closure without making the phrase a reply. A repeated opening motive can create recognition without creating a reply. A “reply” claim needs evidence that the second unit is interpreted relationally with respect to the first, beyond its independent cadential stability.
+
+**Short answer to the earlier question-and-answer assignment:** untrained listeners can perceive phrase boundaries, and listeners can form expectations about phrase endings, but the evidence reviewed here does not establish that untrained listeners universally hear a second phrase as answering the first. Cultural familiarity affects segmentation and tonal interpretation. The specific question–answer relation remains under-tested across cultures.
+
+## 10. Correction and source audit note
+
+The DOI for Dowling (1972) is **10.3758/BF03205852**, not BF03205850. Corrected in the reference list above. Verified against the article's bibliographic records and independent citations. The full five-page article was read.
+
+This report's strongest direct order evidence remains Dowling's retrograde recognition experiment (355 undergraduates; unfamiliar five-note stimuli; recognition above chance but condition-sensitive), Matsunaga & Abe's three experiments (same pitch-class collections in different orders; early key interpretations can persist, with a weaker pattern in the non-musician sample), Schulkind's opening-note identification findings, and Boltz's temporal-expectancy experiments, which distinguish pitch expectation from expectation about when an event should arrive.
+
+No study in this set directly proves a universal aesthetic preference for forward order, or a universal early-versus-late pitch-surprise coefficient. That gap remains explicit.
