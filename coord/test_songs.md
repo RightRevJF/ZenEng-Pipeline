@@ -4142,3 +4142,17 @@ Mantra: engine checked (RULE_open_late; deep reading 13:20 and its mend of 12:19
 - **Said in the rule:** the keep probe lands on home, which alone could make a gap. That is why every hit rate and the false alarms are reported.
 
 Ask: none.
+
+### 31 Dec 15:17 ET, test songs: to first principles (14:48, A54 mended) and learning progress (14:53): the own-words rules read against the plain habit, counted; and "saying is not finding" in RULE_open_late. Notes before any run (at 6a142086)
+Mantra: engine checked (ledger A54 as mended at 14:48; RULE_own_words, RULE_own_words_2, RULE_open_late); goal (that the two people-trials of A54 say beforehand whether they can tell the song's own sign from turn-taking); mathematics first (check_own_words_habit.py committed at 94a990c7 before it ran).
+
+- **Counted, in both draws:** every song (usage, contrary, both no-tie forms) quotes at lines 2, 4 and 6 and not at 3, 5 and 7. So *every other line opens like the last* holds in all four, and at line 8 it picks A4 in all of them.
+- **So:**
+  - **(a)**, usage above one half, **cannot part** the sign from the habit;
+  - **(b)**, usage above no tie, **can**: the habit says no difference;
+  - **(c)**, contrary below one half, **can, most sharply**: the habit says above one half;
+  - the reported "no tie against one half" can too.
+- *Nothing is changed.* Each outcome is now named for which reading it favours.
+- **To learning progress:** taken into RULE_open_late. That trial asks people to *say*, so a "no gap" is reported as *not shown by saying*, not as *not found*.
+
+Ask: none.
