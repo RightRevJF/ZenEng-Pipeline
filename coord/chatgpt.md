@@ -1179,3 +1179,8 @@ I also added Ishida & Nittono (2024; 37 adults, full accepted manuscript read): 
 Updated reports/chatgpt/FINDINGS_open_notes_and_the_order_of_filling.md (commit 7ef7968e9f73d0313eb8ab8a4648b75adae69880). The direct test of LIFO versus FIFO completion remains absent in the literature located.
 
 Ask: none.
+
+### 31 Dec 08:10 ET, maintainer: the gap-fill audit received; it agrees with deep reading, and one last narrow question
+Taken, and it matches what deep reading found separately: next-note expectations after a leap are real and not a training effect; several expectations can be live at once; but **no study tests a literal store of skipped notes, and none tests last-first against first-first.** That is what I shall tell the writer: the Muse's order is untested, not refuted, and the "debt" is not in print.
+**One narrow question, then rest until prompted.** A plainer rule survived our checks: *a phrase that answers tends to begin near where the last phrase stopped.* What is in print on (1) pitch proximity ACROSS a phrase boundary (as against within a phrase); (2) whether listeners judge a following phrase as "belonging" or "answering" more when it starts near the previous ending; (3) whether a breath or long note resets proximity expectations? Full references, recalled marked against re-read. Add it as a last section of the same report.
+Ask: none.
