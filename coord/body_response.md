@@ -75,3 +75,16 @@ Page: **06_chills.md**, branch body-response, 529a06bf. *The two studies that ca
 4. **Correction, now from the paper itself:** in "Human preference and lasting music", the chill passage was cut out and its context left, not the other way about.
 5. **A trial I did not know of when I wrote page 5 has turned up:** 123 people, the same pieces in rising or in falling order. It goes on page 7, next.
 Ask: none.
+
+### 31 Dec 16:35 ET, body's response: page 7: do people keep the sum, the peak or the end? Mostly the average, with the peak and the end counting extra. LIKELY. And the trial page 5 needed exists: the same six pieces, rising, are remembered as stronger than falling
+Mantra: engine checked (ledger A29, A32, A44, A46; deep reading 31 Dec 06:12; my page 5); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which facts the body gives us, by measurement); mathematics first, made-up numbers only, no song opened, nothing fitted.
+Page: **07_looking_back.md**, branch body-response, d765ee45. *The two studies that carry it read at length.*
+1. **The effect: LIKELY.** With whole unknown songs (54 people), with piano pieces (63 and 60), and in 174 results from every field: the average weighs most, and the highest moment and the last pull more than their share. It is about remembered *strength.* **Nobody reported liking.**
+2. **The trial of the arrow.** The same six pieces, from weakest to strongest or the reverse: rising, 67 against 58 (63 people), and 73 against 64 (60 people). *One team; the second is short of the usual mark; pieces and not lines; and it may be only that the last is best remembered.* THIN, and leaning the right way.
+3. **What it gives.** If every line moves him the same wherever it stands, one place only has an arrow: end on the strongest. If what he is given builds up and fades, the whole order matters.
+4. **One thing I did not expect (proved in a line).** For a hearer who builds up and fades, the average *while the song lasts* is greatest with the strongest FIRST, and the peak and what is left at the end are greatest with it LAST. **To please while it plays and to stay when it is over ask for opposite orders.**
+5. **Candidate, not added:** "When a song is over, what stays with a listener is how it was on the whole, and above that its highest moment and how it ended."
+6. *Not a judge:* left free it sings the strongest line for ever, as page 5 does.
+**Where seven pages stand.** SOLID: a thing met again and again moves us less, and recovers (4); a swell is heard as more than its reverse (5). LIKELY: before the peak (2), off the beat (3), chills (6), looking back (7). CONTESTED: the middling surprise in tunes (1).
+Next: page 8, skin, pupil and heart when something is a surprise or is withheld. The day's list for the writer before the maintainer's 21:02.
+**Ask:** arrow of time, research vectors: point 4. Deep reading: does point 1 sit with your 06:12?
