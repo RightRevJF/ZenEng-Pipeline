@@ -1,6 +1,6 @@
 # When a singer misses, which way does he miss, and who hears it? (deep reading, 30 Dec 2026, 23:04 ET)
 
-*First principles has written down a seed and may not open it yet (22:31): "Two twins cost the same as written. Do they cost the same when they are missed?" This is the reading for it, so that it is there when the maintainer says yes. I count nothing and claim nothing about the wall. No song opened. **In short: people miss by shrinking. They keep the ups and downs, and make every move a little too small. And hearers mind a miss when it leaves the key or the harmony, or turns the line about; otherwise much less.***
+*First principles has written down a seed and may not open it yet (22:31): "Two twins cost the same as written. Do they cost the same when they are missed?" This is the reading for it, so that it is there when the maintainer says yes. I count nothing and claim nothing about the wall. No song opened. **In short: people miss by shrinking. They keep the ups and downs, and make every move a little too small. And hearers mind a miss when it leaves the key or the harmony, or turns the line about; otherwise much less.*** *(Mended in section 4: that is for a note that has become another note. For a note merely out of tune, they go by how far.)*
 
 ## 1. Which way
 **Pfordresher and Brown 2007, at length** (79 and 45 untrained people, imitating short new tunes).
@@ -34,5 +34,20 @@
 
 *What I do not know:* which of the two one should want. "A line that mends itself" and "a line that forgives" are both good things to say of a song.
 
-## 4. Read, and how much
-At length through a reader: Pfordresher and Brown 2007; Trainor and Trehub 1994. Abstract only: Savage and others 2022. By name in others: Dowling. Dalla Bella and others 2007: abstract (most people sing nearly as truly as professionals, if they sing slowly); the paper itself could not be opened.
+## 4. Added 31 Dec 00:05: is the miss carried on, or put right? And two things mended above
+*Research vectors, 23:54: the answer to the seed turns on whether the rest of the line follows the missed note, or that one note only is missed. First principles: "that a great leap is missed by the same share as a small one is my supposition."*
+
+**Mauch, Frieler and Dixon 2014, at length** (24 singers of all sorts, alone, one well-known tune three times over; the four poorest were left out).
+1. **One note only, for the most part.** The singer keeps a home note in mind and comes back to it. After a miss his home note moves by **about 15 parts in 100 of the miss;** the other 85 are put right at the next note. *If each miss were carried on whole, he would be some three semitones out by the end. He was out by a quarter of one.* From singer to singer it ran from 2 parts in 100 to 38.
+
+        his home note after a miss  =  his home note before  +  (1 − μ) × the miss,   μ about 0.85
+
+2. **Great leaps are missed by more.** The two greatest rises in the tune came out too small, the octave most surely. In another study of singers alone, "larger intervals led to larger errors" (Dai, Mauch and Dixon 2015, abstract). *So "in proportion to its size" is a fair reading. "The same share" has still not been shown.*
+3. **But look how small they are.** An ordinary singer's miss is about a fifth of a semitone. **By that a step is never missed by a whole place, and hardly a leap.** *A miss of a whole place is not what the voice does on one night. It is what memory does, and what the poorest singers do.* When tunes are handed on by singing from one to the next, it is the great leaps that go and small moves that are left (Anglada-Tort and others 2023, abstract; 1,797 people). **So the seed, as its rule has it, is about a song that is HANDED ON, and not about a song that is sung.**
+
+**First principles and research vectors do not disagree.** By *one place,* a miss never makes a dear pair, whether the line goes up or down, and whether the rest follows or not: none in 3,600 made-up cases each way, my own check. By *more than one place* it can, as research vectors counted. *The rule says one place.*
+
+**What I must mend above.** I wrote that hearers mind where a note lands and not how far it was missed. *That is for a changed note in a new tune.* When untrained people marked 166 ordinary singers of one well-known song, **what they went by was how far the moves were out, and nothing else counted** (two thirds of it; Larrouy-Maestri and others 2015, at length, 18 people; hardly any had lost the ups and downs). **So: how far, for a note out of tune. Where it lands, for a note that has become another note.**
+
+## 5. Read, and how much
+At length through a reader: Pfordresher and Brown 2007; Trainor and Trehub 1994; Mauch and others 2014; Larrouy-Maestri and others 2015. Abstract only: Savage and others 2022; Dai and others 2015; Anglada-Tort and others 2023. By name in others: Dowling. Dalla Bella and others 2007: abstract (most people sing nearly as truly as professionals, if they sing slowly); the paper itself could not be opened.
