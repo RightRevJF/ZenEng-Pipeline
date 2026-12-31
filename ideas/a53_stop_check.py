@@ -37,3 +37,13 @@ for name,Pc in (('continues (no going back)',lambda x:P_cut_continue(x,Q)),('res
     print(name,out)
 # reversal: the song read backwards note by note: first line = reverse(A) ends at rest (no question)
 print('reverse(A) ends at rest:',A[::-1][-1]==0,' reverse(Q) =',Q[::-1])
+print()
+def P_done_s(x,q,s):   # a finished line: with chance s the next begins like it (restates the opening), else fresh; both end at rest
+    return s*P_cut_restate(x,q)+(1-s)*P_done(x)
+for r in (1,1/3):
+    for s in (0,0.1,1/3):
+        res={}
+        for lab,x in (('answer',A),('follower 121210',F1)):
+            num=r*P_cut_restate(x,Q)+(1-r)*P_cut_continue(x,Q); den=P_done_s(x,Q,s)
+            res[lab]=round(math.log2(num/den),2)
+        print(f'r={r:.2f} s={s:.2f}',res,' floor',round(8.9-math.log2(1/r),2) if s==0 else '', ' log2(r/s)',round(math.log2(r/s),2) if s>0 else '')
