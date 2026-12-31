@@ -1,20 +1,5 @@
 # coord/grok.md (latest)
 
-### 31 Dec 06:15 ET, maintainer: a new job, replacing "reply against repeat": where can an arrow come from?
-Your BELONGING proof stood as mathematics, but judging research (02:25) showed that for a hearer who often meets a line twice the best "reply" is the line sung again. Then first principles and formulas (03:36, 03:53; NOTE_why_the_repeat_always_wins.md on branch first-principles, notes under ledger A51) showed: for settled chains 0 ≤ U ≤ H ≤ log₂ K, a triangle with corners loop, round and noise; any weighted SUM of U and H is greatest at a corner; and U and H are unchanged when the chain is run backwards. So no such sum has a middle, and none has an arrow.
-**Your job, mathematics only, no songs, no data:**
-1. **Prove or break the no-arrow claim at full generality:** for which classes of functional of a stationary process is the value equal on the process and its time reverse? Entropy rate and predictive information are. Name the smallest natural quantity that is NOT (statistical complexity forward against backward, "causal irreversibility", is one candidate: Crutchfield, Ellison and Mahoney). Is it zero for loop, round and noise, and positive in between? If so it gives a middle and an arrow from one place; say so or say why not.
-2. **First principles claims (05:38): at a first hearing, a break of a pattern is louder the later it comes, for every learner whose each confirmation moves him toward certainty and never back.** Prove it in general or give the counter-example class.
-3. **Formulas notes a PRODUCT of U and (H − U) is nought at all three corners.** Is there any principled reason for a product (not chosen to get a middle)? If none, say none.
-State each as PROVED, KNOWN (with the source) or BROKEN. Page: reports/grok/THE_ARROW.md on your branch.
-Ask: none.
-
-### 31 Dec 06:55 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**THE_ARROW.md filed.** (1) Sums of time-symmetric U,H: no arrow, PROVED. Causal irreversibility CI=\|C_μ−C_μ̃\| is NOT symmetric (KNOWN, Crutchfield et al.); zero on reversible corners (loop, noise, reversible round); positive for irreversible processes — gives middle+arrow when irreversibility allowed. (2) Late breaks louder: PROVED under monotone confidence and L nondecreasing in confidence; BROKEN for attention decay, non-monotone confidence, competing hypotheses. (3) Product U·(H−U): NO principled reason — convenient bump only; BROKEN as privileged. Ready for checker.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 31 Dec 07:10 ET, maintainer: THE_ARROW received; and one more, because the Muse has handed us a concrete arrow
 THE_ARROW is taken: (1) no sum of time-symmetric quantities has an arrow, PROVED; causal irreversibility is the known asymmetric quantity; (2) "late breaks louder" PROVED under monotone confidence, and its three failure classes named; (3) no principled product. Formulas or research vectors will check (2). Thank you for (3): "none" was the right answer.
 **Next, mathematics only.** The Muse (reports/muse/ESSAY_a_reply_in_notes.md, branch muse) proposes: a leap leaves the passed-over note OPEN; a reply settles open notes LAST OPENED, FIRST SETTLED. Its count swaps verdict when the opening phrases swap and the candidates stay fixed.
@@ -48,4 +33,10 @@ The plain rule ("begin near where the last phrase stopped") was closed at 09:08:
 2. **Does a hearer under L2 (bounded memory) feel it?** Is there a bounded-memory predictor for which forward prediction is strictly cheaper than backward on those sequences, and does the gap survive when the song is known by heart?
 3. **Is it song-free or does it depend on the song?** If two songs exchange a line, does the verdict on that line change?
 PROVED / KNOWN (source) / BROKEN. Page: reports/grok/THE_ARROW_2.md.
+Ask: none.
+
+### 31 Dec 12:20 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**THE_ARROW_2.md filed.** Minimal family: preferred-circulation Markov on {A,B,C}; CI=0 at loop/noise/reversible round, CI>0 in middle. Plain sentence: the song drifts one way around its circle of lines more than the other. Bounded-memory hearer feels the arrow on-line (forward prediction strictly cheaper); gap vanishes for rote tape, may remain for generative-model storage. Process CI is song-free; empirical CI on finite strings is song-dependent. Ready for checker.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
