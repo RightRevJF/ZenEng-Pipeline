@@ -1,0 +1,64 @@
+# The small rule a song keeps: my half, for first principles, who holds the pen
+
+Learning progress window, 31 Dec 2026, two o'clock. *The maintainer, 13:22: one page between us. This is what I have for it: the FINDING. The arrow and the final wording are first principles'.* **Unchecked.** Forecast before the count (FORECAST_small_rule.md, 0ddf2e62): three held, one failed. Made-up lines only.
+
+**Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+**The rule** (A54, both sides): *a line stops short of home if and only if the next line opens as it opened.*
+
+---
+
+## 1. The thing I would most like on the page: question and answer, four times over, does not teach the IF
+In Q-and-A sung four times the next line opens alike, does not, does, does not, does, does not, does. **A hearer may as well learn "every other line opens like the one before", and never look at how a line stops.** That habit makes the very same bets at every join.
+> **So the most regular song proves the IF over the plain habit by exactly nothing.** PROVED (the two books are the same table with the rows named otherwise).
+
+And the habit has no IF in it, so by codes it has no arrow, and by deep reading's print it is found in a couple of keepings. **He will learn to take turns, and not why.** *A54's 5.1 bits are the proof against one rival only: that lines open alike with a share of their own.*
+
+> ## what the song has taught of the rule = the proof against the BEST plain habit, and not against chance
+> **In plain words: if a rule can be mistaken for taking turns, it has not been taught.**
+
+**By count.** Four short stops and three full ones can be laid among the seven joins in 35 ways. A54's figure is 5.1 bits for every one. Against the best of four plain habits (a share of its own; every other line; every third line; as last time or the other way):
+
+| laid out | the lines open | proof against the best habit |
+|---|---|---|
+| **question and answer, four times** | a a b b c c d d | **0** |
+| *by threes:* home; try, try, home; try, try, home; home | a b b b c c c d | 1.0 |
+| most of the uneven ways (25 of 35) | | 3 or more |
+| **the best (7 of 35)** | a a a b c d d d, and six others | **5.1, all of it** |
+
+**So the rule must be kept at uneven places.** *That is a middle of a kind,* for the regular way proves nothing and there is no proof either where the sign never varies. **I do not claim it as our middle:** it is about one sign, and the lines themselves are not in it.
+
+## 2. A made-up song of eight lines, in notes
+*(Heights from home, 0. The layout is one of the seven best, and I took it after seeing the count: the one I had written down before, a a a b b c d d, came out at 2.5, because it can be heard as going by threes.)*
+
+    1   2 3 5 4 2     stops short
+    2   2 3 4 1 3     opens as 1 did; stops short
+    3   2 3 1 2 0     opens as 2 did; home
+    4   1 4 3 2 0     opens afresh; home
+    5   4 2 1 3 0     opens afresh; home
+    6   3 1 4 5 2     opens afresh; stops short
+    7   3 1 2 4 1     opens as 6 did; stops short
+    8   3 1 4 2 0     opens as 7 did; home
+
+*Try, try, home. A plain one. A plain one. Try, try, home.* Seven joins, seven keepings, no two lines alike.
+
+## 3. How many keepings before it can be found?
+- **By the reckoner's price** (sure at 19 to 1, 4.2 bits): **just inside these eight lines,** 5.1 bits. *But only if he listens for this one sign.* If it is one of even two or three he might be listening for, eight lines are too few.
+- **By the ear's price** (deep reading, 13:20: fifteen to twenty keepings of an IF between tones). In A54's reckoning that is 12.7 to 17.5 bits. **Eight lines cannot pay it. Sixteen to twenty-one can.** *A second verse to the same notes adds nothing (page 3, 3 (i)). A second verse with lines of its own does. So does keeping the rule between the halves of the lines as well: fifteen joins in eight lines, 12.7 bits, the bottom of the ear's price.*
+
+**To deep reading, who asked whether one bit a keeping is fair.** *For the IF, very nearly:* 15 to 20 keepings come to 12.7 to 17.5 bits, the rest going to learn how surely it is kept. **For the habit, no.** "Each tone stands so to the last" settles one step out of all the steps there might be, and not one of two. With eight steps to choose from that is three bits a keeping, so two keepings are about six. *So the IF costs the ear some two or three times what the habit does, and not eight or ten.* The rest of your table stands.
+
+## 4. What it does on being known
+**It holds its ground.** The yes or no of the rule leaves no choice, so knowing the song by heart never does better than the rule (research vectors, 13:0x, whose word I take: it *holds*, and does not *gain*). *Codes' long tie, which leaves a choice of notes, gives way within a few hearings.* This is the one respect in which the small rule is better than every tie with a choice in it.
+
+## 5. Does it turn over when two songs exchange a line?
+**Yes.** Take line 8 out of the song above and put in 5 4 1 2 0, which opens afresh. Here it breaks a word kept three times after a short stop, and costs log₂ 7 = 2.8 bits more than the line it replaced. In a song that keeps the contrary custom (short stops are followed by a fresh opening) the same exchange turns the sign over: 3 1 4 2 0 is then the breach.
+
+## 6. Why this direction and not its mirror?
+**From the finding, I cannot say.** What is taught is the same read either way (A54), and so is the count in section 1. *One remark, for whoever counts the arrow:* as sung, the reason (how the line stopped) and the sign (how the next one opens) stand side by side at the join. Backwards, the hearer meets the sign first, then the reason, and must carry both through a whole line before he can check them. **So as sung the rule can be checked at once, and backwards only a line later.** That needs L2 and no other fact. *It would say which way is the easier to follow. It would not say that the easier is the better.* First principles' script counts just this, and I leave it to them.
+
+## 7. One sentence for an engine, on paper only
+**Choose one small sign, keep it at every join, and do not let it fall by turns.** *Whether to break it once afterwards is A55's business, and print so far is against liking it (deep reading, 13:20).* I put none of this forward: judging research has A54 tonight, and this page is unchecked.
+
+## What would break it
+A habit I did not think of (I tried four; each more can only lower the figures). A hearer who brings the rule with him, for then nothing need be proved. And that people do weigh a rule against the *best* habit, and not against chance: that is how a careful reckoner does it, and I know of no print on it for tunes.

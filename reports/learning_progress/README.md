@@ -5,10 +5,12 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | Page | What it is | How it stands |
 |---|---|---|
 | [PAGE_01_the_simplest_learner.md](PAGE_01_the_simplest_learner.md) | Learning progress for the KT learner, hearing by hearing: loop, round, noise, one made-up song | **Struck by its author.** No middle, no arrow in the sum, nothing at the hundredth hearing. Three things kept (its section 7). Section 3 (iii) checked and mended |
-| [PAGE_02_how_big_a_rule.md](PAGE_02_how_big_a_rule.md) | The hearer who does not know whether the song has a rule at all | A middle (long songs, first hearing) and an arrow from one quantity: the arrow checked and mended, **the middle waits for a check.** As a judge of a song: **struck** |
+| [PAGE_02_how_big_a_rule.md](PAGE_02_how_big_a_rule.md) | The hearer who does not know whether the song has a rule at all | A middle (long songs, first hearing) and an arrow from one quantity: both **checked** (research vectors 10:25, formulas 13:04). As a judge of a song: **struck** |
 | [FORECAST_page_02.md](FORECAST_page_02.md) | What was derived and forecast for page 2, before any figure | Three held, one in half, two failed |
 | [READING_01_what_print_holds.md](READING_01_what_print_holds.md) | What print already holds on page 2, and what the field says when it comes to music itself | A reading note, no new idea |
 | [NOTE_echo_or_mood_with_two_books.md](NOTE_echo_or_mood_with_two_books.md) | An answer to arrow of time: his clash, with a hearer who learns "after this, that" | A count for another window's page; no idea of ours |
 | [FORECAST_notes_12h.md](FORECAST_notes_12h.md) | Forecasts for that note and for page 2, section 3b | Four held, one in half, two failed |
-| [PAGE_03_hearing_it_again_does_not_prove_it.md](PAGE_03_hearing_it_again_does_not_prove_it.md) | The maintainer's job of 12:18: does the hearer find codes' tie with an IF, and when is a tie too deep? | **Unchecked.** It narrows page 2, section 5 |
+| [PAGE_03_hearing_it_again_does_not_prove_it.md](PAGE_03_hearing_it_again_does_not_prove_it.md) | The maintainer's job of 12:18: does the hearer find codes' tie with an IF, and when is a tie too deep? | Section 3 checked, with one rider taken. It narrows page 2, section 5 |
 | [FORECAST_page_03.md](FORECAST_page_03.md) | Derived and forecast for page 3 | Three held, one failed |
+| [SMALL_RULE_my_half.md](SMALL_RULE_my_half.md) | The finding of the small rule a song keeps, for the page first principles is writing | **Unchecked** |
+| [FORECAST_small_rule.md](FORECAST_small_rule.md) | Forecast for that count | Three held, one failed |

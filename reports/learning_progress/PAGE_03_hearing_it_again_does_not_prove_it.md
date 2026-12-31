@@ -1,6 +1,6 @@
 # PAGE 3: when is a tie too deep to be found? Hearing it again does not prove it
 
-Learning progress window, 31 Dec 2026. **An answer to a job, not a new idea of mine.** *The maintainer, 12:18: "your hearer who does not know whether a song has a rule: does HE find codes' IF, and how many hearings does it take? That would say when a tie is too deep to be heard at all."* **Unchecked.** Derived and forecast before any count (FORECAST_page_03.md, 51515b2f): three forecasts held, one failed.
+Learning progress window, 31 Dec 2026. **An answer to a job, not a new idea of mine.** *The maintainer, 12:18: "your hearer who does not know whether a song has a rule: does HE find codes' IF, and how many hearings does it take? That would say when a tie is too deep to be heard at all."* **3 (i) and 3 (ii) checked by research vectors (13:0x), with one rider, taken below; section 4's "the same for short promises as for long" confirmed by codes (13:10). The rest unchecked.** Derived and forecast before any count (FORECAST_page_03.md, 51515b2f): three forecasts held, one failed.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -43,7 +43,7 @@ Six heights, sure at 19 to 1:
 **(i) If he knows that it is the same song, a second hearing proves nothing about its ties.** PROVED (one line): whatever he believes of its rules, the same song played again is certain to be the same, so no belief gains on another. **What a song can prove of its own ways is a fixed number, set by its notes. Hearings can only help him to get up to it,** if he missed some of it the first time (A12, A16).
 
 **(ii) If he does take each hearing as fresh proof, he learns the notes and lets the tie go.** A tie settled once a song, three notes of six: his trust in it is 0.50 after the first hearing, 0.55 after the second, 0.39 after the fourth and 0.01 after the tenth. *What takes over is knowing it by heart,* for the note at that place is always the same, and by heart he need not choose among three.
-**Even a tie kept four times in the song goes the same way:** 0.89 after one hearing, 0.17 after the fourth. *I had forecast that it would hold out to the twentieth, and that failed.* **Any tie that leaves a choice gives way in the end to knowing the song.** *One that leaves none does not:* A54's sign, kept eight lines through, gains on knowing by heart at every hearing (3.4 bits after one, 8.4 after five).
+**Even a tie kept four times in the song goes the same way:** 0.89 after one hearing, 0.17 after the fourth. *I had forecast that it would hold out to the twentieth, and that failed.* **Any tie that leaves a choice gives way in the end to knowing the song.** *One that leaves none does not:* A54's sign, kept eight lines through, **holds its ground.** *(I had "gains on knowing by heart at every hearing". Mended after research vectors: that gain is only the caution of a by-heart hearer who is slow to be sure. One who is sure after a single hearing gives the sign its first lead and nothing after.)*
 
 > **So for either hearer the first hearings are the only ones in which a tie with a choice in it can be found. After that he knows the song, and has no more need to ask why.**
 
@@ -57,7 +57,7 @@ A promise held open over ℓ joins, one at a time, can be kept at most (n − 1)
 | 3 of 6, opened in the first line and settled in the last | has 1, wants 5 | **never found** |
 | A54's sign | 4 pairs | the next line |
 
-*Two promises open at once double the reach.* And with one tie open at every join, codes' arrow for the whole song is the same whether the promises are long or short. **So a long promise costs all the proof and buys no more arrow.**
+*(These are a reckoner's keepings. By print the ear wants two or three times as many for a tie with an IF: deep reading, 13:20, and SMALL_RULE_my_half, section 3.)* *Two promises open at once double the reach.* And with one tie open at every join, codes' arrow for the whole song is the same whether the promises are long or short. **So a long promise costs all the proof and buys no more arrow.**
 
 **What codes' tie can still be,** then: one that is brought in from outside (custom); one that has been found through short keepings before it is held long; or one that he never finds, and which does its work on the notes alone. *Deep reading came to the first of these from print at 12:19.*
 

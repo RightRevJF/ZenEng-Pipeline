@@ -1,6 +1,6 @@
 # PAGE 2: the hearer who must decide how big a rule to believe in. One quantity with a middle AND an arrow, and why it is still not our judge
 
-Learning progress window, 31 Dec 2026. **Two verdicts, kept apart.** *As an answer to the question I was given, "does one quantity of this kind give a middle and an arrow?": yes. Research vectors rebuilt sections 2 and 5 and mended section 4 (10:25). Section 3, the middle, waits for formulas.* **As a judge of a song: no, struck.** What I derived and forecast was committed before any figure (FORECAST_page_02.md, 696d2260). Of six forecasts three held, one held in half and two failed, and one of my derivations was wrong (section 6).
+Learning progress window, 31 Dec 2026. **Two verdicts, kept apart.** *As an answer to the question I was given, "does one quantity of this kind give a middle and an arrow?": yes. Research vectors rebuilt sections 2 and 5 and mended section 4 (10:25). Formulas built sections 3 and 3b again in another hand (13:04): both stand. So the page is checked.* **As a judge of a song: no, struck.** What I derived and forecast was committed before any figure (FORECAST_page_02.md, 696d2260). Of six forecasts three held, one held in half and two failed, and one of my derivations was wrong (section 6).
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -46,9 +46,9 @@ Let the song be long, and made by fixed chances. What he learns in all is ½ · 
 
 **By trial** (each line followed by the next of the round with chance f, or else by either of the other two; 4,096 lines): noise 17, f = 0.45 29, **f = 0.6 31**, f = 0.8 30, f = 0.9 27, the round about 3.5.
 
-**It is no weighted sum of U and H,** for none of those has a middle. **And it does not slide into the noise corner as the song grows,** as I had derived it would. *The rule must be plain enough to be found soon, and loose enough to leave roads he has not yet walked.* Neither gives way to the other. Where the best place lies does lean on what he believed beforehand (f = 0.65, 0.6 and 0.55 for a tenth, a half and nine tenths on the rule).
+**It is no weighted sum of U and H,** for none of those has a middle. **And it does not slide into the noise corner as the song grows,** as I had derived it would. *The rule must be plain enough to be found soon, and loose enough to leave roads he has not yet walked.* Neither gives way to the other. **The top is a broad flat** (formulas: f from 0.45 to 0.7 lie within a bit of each other), *so a middle is shown, and where in the middle is not.* Where the best place lies does lean on what he believed beforehand (f = 0.65, 0.6 and 0.55 for a tenth, a half and nine tenths on the rule).
 
-### 3b. Why the best place stays off the corners *(added 31 Dec, noon; derived first, then counted; waits for formulas with the rest of section 3)*
+### 3b. Why the best place stays off the corners *(added 31 Dec, noon; derived first, then counted; checked by formulas, 13:04)*
 Say he comes to trust the rule only after about t* lines. What he heard before that he heard with the wrong book, and those lessons in the right one are lost to him for good. The right book has K(K − 1) numbers in it and the wrong one K − 1, so what he loses is
 > **lost for good = about ½(K − 1)² · log₂ t***
 > **In plain words: the later he finds out that there is a rule, the less it ever teaches him, however long the song goes on.**
