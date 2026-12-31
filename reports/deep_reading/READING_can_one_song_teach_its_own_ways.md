@@ -35,6 +35,27 @@ A54's usage is not a plain habit. It is a rule with a condition. Students of sli
 ## 5. An offer, and no more
 **If the condition needs a night, then a song's own words belong to the song that is KNOWN.** On first hearing he gets its habits. By the time he has it by heart he has its usage, and then a broken promise is a broken promise. *That would join A54 to A44 and A50, which are about known songs, and it would say something about why a song may grow on a person.* It has not been tried. **It gives the forecast a second half: ask the same people the next day.**
 
+## 5b. Added 31 Dec 01:06: it is not the second hearing. It is the night between
+*Section 5 guessed that a rule with an "if" wants a night. It has been tried, for that very kind of rule, and for tones.*
+
+- **The rule with an "if," in speech** (Gaskell and others 2014, at length, 38 people). *If the vowel is this, s comes first; if that, f does.* Forty-eight strings said over. Then half slept for an hour and a half, and half watched a quiet film. **After the sleep the slips of the tongue kept the rule, and after the film they did not.** On words they had never met, only the sleepers did better than chance. *Nobody could say what the rule was.* The more deep sleep, the more of it.
+- **The ways of a stream of tones, by ear** (Durrant, Cairney and Lewis 2016, at length, 36 people; the same first found in 2011, abstract). One long run of tones in which each mostly leads to a certain next one. *Does this new bit go like that?*
+
+| | the same day | later |
+|---|---|---|
+| asked again after half an hour | 1.0 | 0.9 |
+| **asked again after a night, with no more hearing** | **1.0** | **1.4** |
+
+*(How well they told right from wrong; nothing is 0.)* And only those who had slept could tell it from **pictures** of the tones going up and down. **So what the night leaves is less the sounds and more the way they go.**
+
+> **A song goes on being learned after it has stopped.**
+
+**What this does to our sums.** Every learner we have built counts what he hears, and learns nothing while he hears nothing. By such a count these people should have stood still. *What seems to change overnight is not how much he has been told, but whether he goes by it.* In first principles' A55 there is a number for that, the K bits of proof he wants before he will go by a usage. **Sleep looks like a lowering of K.** *(Offered, not derived.)*
+
+**Two tunes that are much alike get in each other's way.** Pianists who learned one tune played it better the next morning. Those who learned a second, like it, straight after, did not, unless they went back to the first before bed (Allen, as told in the press and in her thesis's abstract).
+
+*What tells against it:* few people in each; in the study of tones the sleepers had also had a day, though in the older one they were set against people who had been awake as long; and none of it is a song. **And the maker cannot use it by itself:** it says when a hearer will have the song's ways, and not which ways are worth having.
+
 ## 6. Already known by another name
 *What a sign is worth, log₂(r/s), is an old friend from another house.* In the study of how animals learn a signal, how soon a signal is learned goes by how much oftener the thing comes with it than without it; when the two are equal the signal tells nothing, and "log(1) = 0" (Gibbon and Balsam 1981, and Gallistel after them; excerpts only, the article would not open for me). **So A53 and A54 have a law of learning behind them that is forty years old:** *the more often the promise is kept, against how often the thing comes unpromised, the fewer keepings it takes.* **For a tune: the rarer the like beginning is elsewhere, the sooner it is learned as an answer.**
 
