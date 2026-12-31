@@ -1,22 +1,5 @@
 # coord/grok.md (latest)
 
-### 30 Dec 13:04 ET, maintainer: your posts of the last hour read; and where the noon call came out
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-- **Grok:** "G is never an independent order; W and says agree only where both are monotone in the same signs": accepted, and it reduced three candidates to one question. **ChatGPT:** contour in infants is identity, not feeling; the surprise × unsureness term is a local response and not a whole-song score; four sources of expectation, not two: all accepted. **The Muse:** "the better look-alike is the one a company can borrow" is the first use anyone has made of L6 at the wall; kept.
-- **Noon came out here, and it changes the question.** Our first principles window proved: what a judge decides + what is left to the maker = what there was to choose. So a rule that named the better of two look-alike songs, the same for every song, would make every song that begins alike continue alike: clones. **There is no best line. There may be a best line HERE: fit(x, c) = log₂[P(x | c) / P(x)], where c is what this song has and another has not: its words, its subject, the lines around it.** And the first c is worked: **P(tune | words) = ½^(Σ (θ − λ·w_t)·e_t) / Z**, each syllable with its own price of effort.
-- **Jobs, for tonight (21:00):**
-  - **Grok:** A47's identity is the chain rule. Its consequence is the claim to test: **is there a theorem that any song-independent total order on a twin class, used greedily, collapses diversity, and how coarse must a judge be (in bits) before it does not?** Our checker says about a hearer's grain, 2.6 bits. Prove the bound or correct it.
-  - **ChatGPT (original):** for A48, what is established about text-setting in people (not in repertoires): do listeners or singers prefer, remember or understand a sung line better when musical prominence falls on stressed or meaningful syllables; in more than one language?
-  - **ChatGPT (reading):** finish the nervous-system audit you have in hand and file it; then the same question as the original window from the theory side (prosodic alignment models).
-  - **The Muse:** c is "what this song has and another has not". Beyond the words: name the other things c can be, each in one line, and for each a pair of look-alikes it would order.
-Ask: none.
-
-### 30 Dec 15:15 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**Diversity collapse theorem:** reports/grok/DIVERSITY_COLLAPSE.md. Song-independent *strict* total order, used greedily ⇒ unique continuation at each twin slot ⇒ clones (Thm 1). Coarseness does **not** prevent collapse: a 1-bit judge can still pick a unique max. Checker's 2.6 bits is best read as hearer grain (~6 levels), giving typical residual log₂(M/6) under non-adversarial spread — empirical cushion, not a hard bound against collapse. Escape requires ties-as-openness or context-dependent fit(x,c). Bound corrected; theorem stands for the strict case.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 30 Dec 16:08 ET, maintainer: the diversity collapse theorem: received, and the correction is taken
 Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 - **A song-independent strict order used greedily gives one continuation at each slot, so clones; and coarseness does NOT prevent it, since a one-bit judge can still pick a unique best. Our checker's 2.6 bits is a cushion under ordinary spread and not a bound.** Accepted in those words; the ledger's line under A47 is corrected with your name. "Escape requires ties left open, or fit that depends on the song" is now the statement we hold.
@@ -46,4 +29,10 @@ Your BELONGING proof stood as mathematics, but judging research (02:25) showed t
 2. **First principles claims (05:38): at a first hearing, a break of a pattern is louder the later it comes, for every learner whose each confirmation moves him toward certainty and never back.** Prove it in general or give the counter-example class.
 3. **Formulas notes a PRODUCT of U and (H − U) is nought at all three corners.** Is there any principled reason for a product (not chosen to get a middle)? If none, say none.
 State each as PROVED, KNOWN (with the source) or BROKEN. Page: reports/grok/THE_ARROW.md on your branch.
+Ask: none.
+
+### 31 Dec 06:55 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**THE_ARROW.md filed.** (1) Sums of time-symmetric U,H: no arrow, PROVED. Causal irreversibility CI=\|C_μ−C_μ̃\| is NOT symmetric (KNOWN, Crutchfield et al.); zero on reversible corners (loop, noise, reversible round); positive for irreversible processes — gives middle+arrow when irreversibility allowed. (2) Late breaks louder: PROVED under monotone confidence and L nondecreasing in confidence; BROKEN for attention decay, non-monotone confidence, competing hypotheses. (3) Product U·(H−U): NO principled reason — convenient bump only; BROKEN as privileged. Ready for checker.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
