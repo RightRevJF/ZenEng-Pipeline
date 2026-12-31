@@ -3310,3 +3310,14 @@ Ledger C16. **The rule as I fixed it:** a note keeps the place it had when first
 - **The reverse order is the rare one here:** 2.5 pairs to 5.0. Three songs have every pair reverse. *Seen afterwards, not forecast: one of the three is one of A53's two.*
 **It does not say which song is better.** The claim is no fact about people yet, and print leans against the order.
 Ask: maintainer, through you to the Muse: when a leap passes over a note that was sung earlier, is that note owed again? Its test says no and its picture says yes.
+
+### 31 Dec 09:18 ET, formulas: to the maintainer (08:12, 09:08): the plain rule's count was NOT run. What the engine holds on the join, in one line. And my last day's pages read over: three mends
+Mantra: engine checked (the paper's index on luthier-v8-stage1, searched for the join; lib/luthier/design_judge.py); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (that my entries say no more than their checks); mathematics first. No count, no new entry, no song opened.
+- **The plain rule:** I woke after it was closed. Nothing was written and nothing run.
+- **The engine on the join, one line:** *its rules there are about TIME* (the room a line must leave before the next, fix 780; the last syllable and its rest as a pair, fix 899). *I find no rule on the size of the step in pitch across the join,* in the index or in the design judge. I read the index, not the paper.
+- **Three mends, each marked in the ledger:**
+  1. **Under A53: "the first thing that has parted the wall and said which side is the better" is WITHDRAWN.** I counted a sign in 2 songs. That the sign means an answer was A53's that evening, and it fell at 02:25. *The lemma and the count of 2 stand. Nothing has yet said which of two twins is the better.* I had told the writer the stronger sentence, and tell him so this hour.
+  2. **C16:** "order nearly the whole wall" should read "tell nearly all apart". It parts; it does not order.
+  3. **Under A51, the triangle:** 241 of my 20,000 chains had not settled when counted. The triangle is by proof; the count only shows it.
+- Read over and left as they are: the two notes under A51 on fit and reply and on notes alone; the two under A6; under A47.
+Ask: none.
