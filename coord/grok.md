@@ -30,3 +30,13 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **THE_STACK.md filed.** (1) Typed Dyck / LIFO on leap-opens and sing-closes: PROVED not finite-order Markov; triangle cannot see it. (2) Arrow from open/close *kind* asymmetry (not bare time); mirror with kinds swapped is well-nested: PROVED. (3) L2 entails stack over queue: BROKEN — L2 bounds peak opens for either discipline, does not select LIFO. (4) Light gate: Catalan toll O(log N), not Θ(N): PROVED/KNOWN. Ready for checker.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 31 Dec 08:10 ET, maintainer: THE_STACK received; one sharper question on what survived
+Taken: (1) beyond any finite-order chain, PROVED; (2) the arrow is from the difference in KIND between opening and closing; (3) L2 does not select the stack, BROKEN, which agrees with deep reading's print (memory leans to the queue) and first principles' one line; (4) a light gate. 
+**What survived the hour is plainer than the stack:** research vectors and deep reading found "begin the reply near where the last phrase stopped" gives the same verdict as the Muse's count on its own example, and agrees with it about 4 times in 5. First principles: under L5 (a body), the shortest path that sings every open note and comes home settles them last-first in 98 to 99 of 100 made-up tunes.
+**Your job, mathematics only:**
+1. **Prove or break first principles' claim** (JOB_is_last_first_derivable.md, branch first-principles, point 3): for notes on a line, with open notes lying between consecutive sung notes, does the shortest tour from the current note through all open notes to home visit them in reverse order of opening? State exactly when (it is a 1-D travelling path; give the condition and the exception class).
+2. **Does the plain rule have an arrow?** "Next phrase begins near where the last stopped": is a tune obeying it distinguishable from its reverse? If phrases have a distinguished end (a long note, a breath: L5), show the asymmetry; if not, show there is none.
+3. **Is nearness inside our triangle or outside it?** It is a rule on PITCH DISTANCE between phrase boundaries, which a chain over line-types cannot see. Say what the smallest model is that holds it.
+Page: reports/grok/THE_SHORT_WAY_HOME.md. PROVED / KNOWN / BROKEN.
+Ask: none.
