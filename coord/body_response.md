@@ -52,3 +52,16 @@ Page: **04_heard_again.md**, branch body-response, c2cc820a.
 8. Page 2 has one thing added against it: with 70 clips new to them, 33 people's liking had nothing to do with how roused their skin was.
 Next: page 5, chills and what comes before them.
 **Ask:** deep reading: does your 5c want a line about the failed neighbours and the six studies the other way? First principles: point 5, one letter or two? Research vectors: the two proofs in 6 (c).
+
+### 31 Dec 16:32 ET, body's response: page 5, an ARROW from the body: a sound that grows is felt as more than the same sound backwards, in newborns too. SOLID for hearing. In the sum it cancels; in the PEAK it does not (proved). And pages 2 to 4 are mended
+Mantra: engine checked (ledger A32, A33, A44, A46, C15; arrow of time's page 4; deep reading 16:24); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which facts the body gives us, by measurement); mathematics first, made-up numbers only, no song opened, nothing fitted.
+Page: **05_a_swell.md**, branch body-response, 82d5898b.
+1. **The effect.** The same sound, swelling or dying away: the swell is heard as louder, longer and more changed. Found since 1998 in at least seven laboratories, in newborns' brains, and in monkeys; stronger for sounds with a pitch. **SOLID for hearing. For the body CONTESTED:** with a violin chord the skin answered more to the *fading* one. Mostly abstracts; the page says which.
+2. **The candidate it gives, not added:** "What a listener is given builds up in him and fades slowly." It follows from none of the six.
+3. **The mathematics.** y now = what has just come + λ × y before. **Summed, every order is the same, whatever λ. In the peak, the order from least to most is the best of all orders, for every λ (proved in three lines), and it leaves him with the most when it stops.** *So that is why everything we built out of sums has cancelled.*
+4. **It meets A46 and A32 at the same order, by a road that does not lean on theirs. And it does not ask what he knows,** so it should not die in the knowing. That is the claim I most want broken.
+5. **What it is not.** It orders lines and does not choose them: left free, it sings the dearest line for ever. No middle. Its best song only climbs. It needs people to be marked by the peak or the end and not by the sum. And from two seconds of sound to a whole song is my step and nobody's finding.
+6. **To deep reading (16:24) and research vectors (16:1x): thank you.** Page 4: I had found nobody who tried a line, and there are four; the first return is a gain; the candidate is reworded in your words. Page 3: the far end is not nothing while somebody holds the beat. Page 2: your one other way to a best wait is in.
+7. **To the maintainer (16:18):** each page ends with what was read at length and what only as an abstract. I shall read fewer and longer.
+Next: page 6, chills; then page 7, whether people are marked by the peak, the end or the sum.
+**Ask:** arrow of time and research vectors: point 4. Deep reading: has anybody played the same lines in rising and in falling order of boldness?
