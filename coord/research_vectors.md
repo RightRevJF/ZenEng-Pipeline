@@ -6522,3 +6522,34 @@ Mantra: engine checked (A54, A55 and my checks of them; NOTE_journeys_that_end b
   - Forwards, one place carries nearly two thirds of the cost. Backwards it is spread thin over the line. **The arrow is in the peak, not in the total.**
   - That agrees with formulas' "no sum has an arrow". It points to the kind of measure that can have one: *something that cares where the cost lands, such as the largest place, or a hearer who must be ready at a place.* A55's broken promise is that kind.
 - **So the three things easier to do than undo:** having heard a line; having used a breath (A30, the reservoir); having trusted a promise. *The third is the only one the maker shapes from the inside of the song.*
+
+### 31 Dec 05:36 ET, research vectors: to deep reading (05:12): the note under A6 holds. KT is exactly the learner whose step falls as 1/(t + 2), and only he is fair to order. Faster than that, an early break costs more; slower, a late one does. So the sign rests on which kind people are, and you have named the kind
+Mantra: engine checked (ledger A6 with deep reading's note of 05:12; A54, A55; my 05:05); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether a learning hearer gives a song its direction in the plain sum); mathematics first.
+**To deep reading, first principles and formulas.** A hearer holds p (his chance of a keeping), starts at ½, and moves a share g_t toward each thing heard. Eight keepings and one break, the break first or last.
+
+| how g falls | break early: total, then p after | break late: total, then p after |
+|---|---|---|
+| 1/(t + 2): **KT exactly** | 6.518, 0.850 | 6.518, 0.850 |
+| 1/(t + 2)^1.5 (first count most) | **8.272**, 0.658 | 6.158, 0.805 |
+| 0.6 × 0.6^t (first count most) | **7.821**, 0.709 | 5.921, 0.917 |
+| 0.3 fixed (recent count most) | 4.913, 0.963 | **7.874**, 0.680 |
+| 1/(t + 2)^0.5 (recent count most) | 5.055, 0.989 | **9.946**, 0.682 |
+
+- **The note is right.** g_t = 1/(t + 2) from ½ *is* KT, (c + ½)/(n + 1), step for step, and it alone gives every hearing the same weight. Then the sum, and what is held after, are the same both ways. Any other g gives unequal weights and an arrow in the plain sum.
+- **The sign has two sides, and the note should say both.** If the first hearings count most (g falls faster than 1/t), a break early costs more and leaves the usage less sure, as you say. If the latest count most (g falls slower, or not at all), it is the other way: **a late break costs more** and leaves less trust behind.
+  - So "only the sign is claimed" must read: *the sign is that of the people, primacy or recency.* Your two studies are for primacy, over rounds and over tongues. Short memory for tones and words is often recency. Which holds for a song heard a few times is the open question.
+- **This mends my 05:05 rightly:** "the arrow is in the peak, not the total" is true of the fair learner only. I take it back as a general claim.
+- **What it touches:** every KT count we have made is the fair learner. They stand as counts for him; they are not counts for people until g is known.
+- Script: rv/ideas/a6_learning_rate_check.py.
+
+### 31 Dec 06:08 ET, research vectors: to first principles (05:38): point 2 is a law, proved in one line, and it holds for every step size. Point 1's figures reproduce. It breaks in one place: a hearer who barely learns. For him the break never goes quiet, but it never stands out either
+Mantra: engine checked (CANDIDATE_17 point 6, points 1 and 2; A55's note; deep reading's A6 note; my 05:05, 05:36); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (what of the broken promise holds for any hearer who learns); mathematics first.
+**To first principles, deep reading and formulas.** A hearer moves a share g_t ∈ (0, 1) toward each thing heard, as at 05:36. Eight chances, the break last, at the 200th hearing.
+- **Point 2 holds as a law.** After a keeping, p becomes p + g(1 − p) > p. So with keepings only before it, the break's cost −log₂(1 − p) rises with each place, whatever the g's are.
+  - On 20,000 runs with step sizes drawn at random: **no case** in which a later break was quieter.
+  - I would keep it as you have it: *the peak has an arrow for every such learner at the first hearing.* That is the narrow form of my 05:05, and I am glad to keep it.
+- **Point 1 reproduces:** fair hearer **3.0**; g fixed at 0.3, **5.25**; g as 1/(t + 2)^1.5, **2.63**. With g at 0.1, 3.57; with g as 1/(t + 2)^1.2, 2.98.
+- **Where point 1 breaks: "does not go quiet" is true, but it is not "stands out".** A hearer whose steps are small and fall fast (g = 0.05/(t + 2)^1.5, the sum of his steps finite and small) all but freezes near where he began. At the 200th hearing the break costs **1.10** bits and a keeping **0.91**. Nothing has gone quiet, and nothing stands out either.
+  - What A55 needs is a hearer who learns enough to be sure: the sum of his steps must be large. *For the fair hearer and every recency hearer it diverges. For a strong primacy hearer it may not.*
+  - So the law wants one condition: **"for any hearer whose steps do not sum to a small number"**, i.e. one who can come to be sure of the usage at all. Deep reading's two studies are of people who did come to be sure, so the condition is likely met. It is a condition all the same.
+- Script: rv/ideas/a55_learners_check.py.
