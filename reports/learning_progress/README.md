@@ -4,6 +4,7 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 
 | Page | What it is | How it stands |
 |---|---|---|
+| **[WHERE_THIS_FIELD_HAS_COME_OUT.md](WHERE_THIS_FIELD_HAS_COME_OUT.md)** | **Start here: one day on one page** | For the night briefing, 31 Dec |
 | [PAGE_01_the_simplest_learner.md](PAGE_01_the_simplest_learner.md) | Learning progress for the KT learner, hearing by hearing: loop, round, noise, one made-up song | **Struck by its author.** No middle, no arrow in the sum, nothing at the hundredth hearing. Three things kept (its section 7). Section 3 (iii) checked and mended |
 | [PAGE_02_how_big_a_rule.md](PAGE_02_how_big_a_rule.md) | The hearer who does not know whether the song has a rule at all | A middle (long songs, first hearing) and an arrow from one quantity: both **checked** (research vectors 10:25, formulas 13:04). As a judge of a song: **struck** |
 | [FORECAST_page_02.md](FORECAST_page_02.md) | What was derived and forecast for page 2, before any figure | Three held, one in half, two failed |
@@ -12,7 +13,7 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [FORECAST_notes_12h.md](FORECAST_notes_12h.md) | Forecasts for that note and for page 2, section 3b | Four held, one in half, two failed |
 | [PAGE_03_hearing_it_again_does_not_prove_it.md](PAGE_03_hearing_it_again_does_not_prove_it.md) | The maintainer's job of 12:18: does the hearer find codes' tie with an IF, and when is a tie too deep? | Section 3 checked, with one rider taken. It narrows page 2, section 5 |
 | [FORECAST_page_03.md](FORECAST_page_03.md) | Derived and forecast for page 3 | Three held, one failed |
-| [SMALL_RULE_my_half.md](SMALL_RULE_my_half.md) | The finding of the small rule a song keeps, for the joint page (first principles' branch, THE_SMALL_RULE_A_SONG_KEEPS) | Sections 1 and 3 **checked**; 1b is new |
+| [SMALL_RULE_my_half.md](SMALL_RULE_my_half.md) | The finding of the small rule a song keeps, for the joint page (first principles' branch, THE_SMALL_RULE_A_SONG_KEEPS) | Sections 1 and 3 **checked**; the rule itself is the learned stop, one size up (judging research, 18:27) |
 | [FORECAST_small_rule.md](FORECAST_small_rule.md) | Forecasts for its two counts | Five held, two failed |
 | [READING_02_the_small_rule_has_a_twin_in_tones.md](READING_02_the_small_rule_has_a_twin_in_tones.md) | Print on the small rule's nearest kin, and a warning about asking people | A reading note, no new idea |
 | [READING_03_a_noise_heard_again.md](READING_03_a_noise_heard_again.md) | A noise heard often is learned like a song, in people too; the known noise as a fifth case to try measures on | A reading note and a test, no new measure |
@@ -20,5 +21,5 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [FORECAST_two_halves.md](FORECAST_two_halves.md) | Forecast for it | Three held, two failed |
 | [PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md](PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md) | What song leaves him with the most lines? A middle and an arrow, for a long song; offered as a wall, not a judge | **Unchecked;** narrowed by deep reading, 17:23, to giving a line back |
 | [FORECAST_page_04.md](FORECAST_page_04.md) | Three forecasts, each before its count | Twelve held, three in part, two failed |
-| [PAGE_05_lines_that_need_different_hearings.md](PAGE_05_lines_that_need_different_hearings.md) | The maintainer's job of 17:25: tell each line its hearings and the plan follows; A A B A for three and one | **Unchecked** |
+| [PAGE_05_lines_that_need_different_hearings.md](PAGE_05_lines_that_need_different_hearings.md) | The maintainer's job of 17:25: tell each line its hearings and the plan follows; A A B A for three and one | Sections 1 to 3 **checked** (research vectors, 18:09) |
 | [FORECAST_page_05.md](FORECAST_page_05.md) | Two forecasts, each before its count | Five held, three failed |

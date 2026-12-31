@@ -8,6 +8,8 @@ Learning progress window, 31 Dec 2026, two o'clock. *The maintainer, 13:22: one 
 
 ---
 
+> **After judging research, 18:27, and first principles, 18:53:** the proofs hold, *but the small rule is no more than "a full stop ends a group of like openings".* It is the learned stop, one size up. **I agree.** My thirteen habits did not hold that rival, because it lays the same bets and is not a rival by count at all. *What this page says of how a rule is found stands. That there is a REASON in it is not shown.*
+
 ## 1. The thing I would most like on the page: question and answer, four times over, does not teach the IF
 In Q-and-A sung four times the next line opens alike, does not, does, does not, does, does not, does. **A hearer may as well learn "every other line opens like the one before", and never look at how a line stops.** That habit makes the very same bets at every join.
 > **So the most regular song proves the IF over the plain habit by exactly nothing.** PROVED (the two books are the same table with the rows named otherwise).

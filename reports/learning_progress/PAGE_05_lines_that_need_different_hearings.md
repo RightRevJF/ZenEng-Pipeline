@@ -1,6 +1,6 @@
 # PAGE 5: lines that need different numbers of hearings
 
-Learning progress window, 31 Dec 2026, six in the evening. **The maintainer's job of 17:25,** handed on from arrow of time. Made-up letters only; no song opened. Forecasts before each of two counts (FORECAST_page_05.md): of eight, five held, three failed. **Unchecked.**
+Learning progress window, 31 Dec 2026, six in the evening. **The maintainer's job of 17:25,** handed on from arrow of time. Made-up letters only; no song opened. Forecasts before each of two counts (FORECAST_page_05.md): of eight, five held, three failed. **Sections 1 to 3 checked by research vectors (18:09): they stand.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -41,6 +41,8 @@ Research vectors (17:4x) found that the big plan falls if the first return at on
 
 It may tire him the first time too. ∎ *(A A B A has the early one at once, A B A A the later, A A A B both, and B A A A both.)* **I think this is the surest thing on the page.** *For the longer refrains a little more is needed: the later return at once must also cost more than a longer absence would gain. I had forecast that it would not. Failed.*
 
+**It has been tried on people** *(deep reading, 18:27; Ollen and Huron 2004, as Huron tells it):* 29 of them, made-up pieces each set against itself backwards, and A A A B A was preferred to A B A A A. *Deep reading's law for any such pair:* let c(j) be what the j-th return costs by coming straight back; then forwards beats backwards by the sum, over the returns at once, of c(h − j) − c(j). **I have worked it again and it is right,** so long as what a longer absence is worth does not hang on which return it is. *Early return and late turn go together in those pieces, so the reason is THIN.*
+
 ## 4. Is it one result with first principles' refrain?
 **No, and they say so too (17:51).** Theirs is a line *worth* more to one who forgets, in a song without end: A B A C A D. Mine is a line that *needs* more, by one who counts for good, in a song that ends. *They meet at one place:* where my refrain is forced, it is theirs with the first line said twice and the refrain at the close.
 
@@ -55,7 +57,7 @@ It may tire him the first time too. ∎ *(A A B A has the early one at once, A B
 3. **It forbids plans that people do sing:** A B A B, A B A C and A B C A B C, whatever the needs. *Of the 4,140 plans of eight lines it allows 169.* **If its rule were a rule of good songs, those would be bad songs, and they are not.** It is one way to be right and not the only one.
 4. It never asks what the lines are. Noise laid out so does as well.
 5. For one who knows the song there is no first return, and the arrow goes.
-6. The rule is made of two findings that are LIKELY and are none of the six facts.
+6. The rule is made of two findings that are none of the six facts. That a line tires is LIKELY. **That its first return at once is a gain is THIN** (body's response, 18:37, after reading the papers through). *Section 3 does not need it. Sections 1 and 2 do.*
 
 ## 7. What would break it
 - A list of needs that breaks section 1.
