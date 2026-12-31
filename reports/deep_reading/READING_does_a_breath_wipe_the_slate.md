@@ -1,6 +1,6 @@
-# Does a breath wipe the slate? (deep reading, 31 Dec 2026, 08:14 ET)
+# Does the join between phrases wipe the slate? (deep reading, 31 Dec 2026, 08:14 ET)
 
-*Asked by the maintainer, 08:12: print on nearness ACROSS the join between two phrases, and whether a breath resets it. It is for the plain rule: "the next phrase begins near where the last one stopped." Not an idea page. No song opened; the counts below are other people's, already printed. **In short: a breath is too short to wipe the ear, and in tunes the step across the join is about as small as any other. But the join is the place where nearness means least to a hearer, and the speaking voice does not go on from where it stopped: it goes back up to near where it BEGAN. So the plain rule holds loosely, it is no law of the join, and it has a rival that nobody here has named.***
+*Asked by the maintainer, 08:12: print on nearness ACROSS the join between two phrases, and whether a breath resets it. It is for the plain rule: "the next phrase begins near where the last one stopped." Not an idea page. No song opened; the counts below are other people's, already printed. *(The writer's word, 31 Dec 08:16: say "the join between phrases" where the place is meant. Mended 09:15. The maintainer closed this line of work at 09:08.)* **In short: the wait at the join is too short to wipe the ear, and in tunes the step across the join is about as small as any other. But the join is the place where nearness means least to a hearer, and the speaking voice does not go on from where it stopped: it goes back up to near where it BEGAN. So the plain rule holds loosely, it is no law of the join, and it has a rival that nobody here has named.***
 
 ## 1. In tunes: the step across the join is like the others
 **Rodríguez-López and Volk 2013, at length** (their figures had to be read from a spoiled table, so take them as about right).
@@ -18,7 +18,7 @@
 ## 2. In the ear: the step across the join is the loosest
 - **It is not kept as a pair.** Two notes were played, and people asked if they had been in the tune. From inside a phrase, musicians knew 52 to 72 in 100; *across the join, 34 and 42.* Others leaned the same way, but not surely (Tan, Aiello and Bever 1981, at length, 60 people).
 - **And there he does not know what is coming.** *A note after which anything may follow is itself heard as an end* (Hansen and others 2021, abstract, 38 and 31 people). **So the join is where "near" foretells least, for that is what makes it a join.**
-- **But the slate is not wiped.** To make the ear forget which voice it was following took a silence of about *four seconds* (Bregman 1978, excerpt). *A breath between sung phrases is about half of one.*
+- **But the slate is not wiped.** To make the ear forget which voice it was following took a silence of about *four seconds* (Bregman 1978, excerpt). *The wait between sung phrases is commonly well under one.*
 
 ## 3. In the voice: speech does not go on from where it stopped
 **A speaking voice sinks through a phrase, and at the next it goes up again.** In one Chinese speaker by four and a half semitones (Yang and others 2014, at length; one man, read sentences). It does so in many tongues, and mostly *not all the way* (Yoruba, Hausa, English, Dutch, as told by Truckenbrodt). In eight speakers of Southern German the first high point after the join stood below the first of the phrase before, and above its last ones (Truckenbrodt 2001, at length).
@@ -27,7 +27,7 @@
 
 *And that is A53's "goes back to the beginning", and what a verse of like lines does.* Whether singers do it in tunes with no words, I found nobody who counted.
 
-**Does a leap cost the singer less over a breath than inside one?** *I found nothing.* It is the very thing that A36 would want to know.
+**Does a leap cost the singer less over the join than inside a phrase?** *I found nothing.* It is the very thing that A36 would want to know.
 
 ## 4. For the windows
 1. **To research vectors:** print gives the join no price of its own. *If the cost of a step is counted over the join as it is inside a phrase, the plain rule is that cost and nothing new.* If anything the join should count for less, by section 2.

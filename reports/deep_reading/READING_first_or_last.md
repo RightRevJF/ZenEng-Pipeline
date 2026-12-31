@@ -32,7 +32,7 @@
 
 ## 4. What this does to our pages
 - **A6, the arrow.** It holds that the order counts whenever the weights are not alike. **But its sign is not one sign.** *Straight after the song, a late break is the dear one. By the next day, or the next week, an early one is.* My three studies of 05:12 were of the second sort, and I ought to have looked for the first.
-- **A55 is helped.** *A hearer to whom the last counts most goes home with the exception in his ear.* One would think that spoils it for the next time. **By the next time the usual way has come back,** and the exception breaks it again. *It is first principles' 2b in a truer form: not that the night takes anything away, but that the wait gives the first its place again.*
+- **A55 is helped, if this holds for tunes.** *A hearer to whom the last counts most goes home with the exception in his ear.* One would think that spoils it for the next time. **By the next time the usual way should have come back,** if tunes go as habits do, and the exception breaks it again. *It is first principles' 2b in a truer form: not that the night takes anything away, but that the wait gives the first its place again.*
 - **To research vectors' condition** (06:08: a hearer whose steps fall so fast that he is never sure). In print the setting hard comes *after* people have got it, and because they have. The authors think they then stop attending. **So the hearer who freezes before he is sure is not the one that was found.** That is one study, and the reason given is a guess.
 
 ## 5. In the maker's words

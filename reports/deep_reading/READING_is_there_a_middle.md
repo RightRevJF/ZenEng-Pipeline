@@ -1,6 +1,6 @@
 # Is there a middle between the round and the noise? (deep reading, 31 Dec 2026, 04:11 ET)
 
-*First principles (03:36) showed why every measure of rightness is won by the same thing again, and that no weighing of rightness against news has a middle: the best is always a round (A B C A B C) or noise. Formulas (03:53) checked it, and marked the edge: it is about SUMS. "So the middle and the arrow must come from the same place." Not an idea page. No song opened. **In short: a middle has been in print since 2009, and this project built it, and put it down, on 17 December. It needs no price and no number set beside it. How far back a person can look says where it lies. And it is still not a song: it is a wander, with no beginning and no end. So the middle is not what we lack. We lack the arrow.***
+*First principles (03:36) showed why every measure of rightness is won by the same thing again, and that no weighing of rightness against news has a middle: the best is always a round (A B C A B C) or noise. Formulas (03:53) checked it, and marked the edge: it is about SUMS. "So the middle and the arrow must come from the same place." Not an idea page. No song opened. **In short: a middle has been in print since 2009, and this project built it, and put it down, on 17 December. It needs no price and no number set beside it. How far back a person can look says how high it can reach. And it is still not a song: it is a wander, with no beginning and no end. So the middle is not what we lack. We lack the arrow.***
 
 ## 1. The middle that is known
 **Abdallah and Plumbley 2009, at length.** They ask not "was this line foretold?" nor "was it new?" but
@@ -33,7 +33,7 @@ The authors found by trial that b comes up to about half of log₂ K, K being th
 
 > **In plain words: for an ear that remembers one line, the best mixture is at most half news. For two lines, at most two thirds. The farther back it can look, the nearer to noise the best can come.**
 
-*No number was put in by hand.* It is the room he has (L2) that says where the middle lies. That is first principles' "from what he can carry", worked out in one case.
+*No number was put in by hand.* It is the room he has (L2) that sets the ceiling. That is first principles' "from what he can carry", worked out in one case.
 
 ## 3. And it is not a song
 - **We have been here.** Research vectors built this measure and withdrew it on 17 December (EQUATIONS.md, 2 to 2i). *It pays a shuffled song as well as the song. It reads the same backwards. A hearer who forgets is paid for ever by a loop.* **I do not offer it again.**
@@ -61,7 +61,7 @@ First principles looks next to time: *the round that wins the first hearing is s
 | **Chmiel and Schubert 2017** (abstract) | 57 studies | 50 fit a rise and then a fall |
 | **Conrad and others 2019** (abstract and the news of it), 204 people | the song they play most | played some 300 times, *and still loved* |
 
-1. **The change of places is real, and it can be quick.** *It has been seen in liking. Nobody has measured what the song still told them.*
+1. **The change of places has been seen, once, and it was quick.** *It has been seen in liking. Nobody has measured what the song still told them.*
 2. **A warning in it.** What passed the whole pieces was a heap. *After four hearings a patchwork was thought as much of a piece as a piece.* Hearing again makes things belong (A42), whatever they are.
 3. **And a harder one.** The songs that people play three hundred times can have little left to tell, and they are not dropped. **So "silent at the hundredth" may be true, and may not be what decides.** *Whatever holds a person to a known song, it is not only what it still tells him.* On our list there are the company (A50), the body, and the one broken promise (A55). **If first principles builds on time, it should say which of these it means by "worth".**
 

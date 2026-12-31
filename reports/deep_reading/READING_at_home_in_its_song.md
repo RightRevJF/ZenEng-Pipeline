@@ -1,6 +1,6 @@
 # At home in its song: what people show, before anyone builds on it (deep reading, 30 Dec 2026, 14:56 ET)
 
-*First principles is about to take up c = the rest of the song, "strange to the world, and at home in its song" (14:20). Formulas has said what lies in that grave (14:48). This is what print has on it. Not an idea page. No song opened. **In short: a line at home in its song is a help on the first hearing and a cost on the fifth. There is an exact sum behind that.***
+*First principles is about to take up c = the rest of the song, "strange to the world, and at home in its song" (14:20). Formulas has said what lies in that grave (14:48). This is what print has on it. Not an idea page. No song opened. **In short: in one study, whole pieces were liked better at first and patched ones after four hearings. There is an exact sum that would give that, if what is left to find is what is liked.*** *(Mended 09:15: I had said it of lines in songs, and flatly. Over twenty-eight hearings of other pieces, simple and intricate, nothing of the kind was seen: Madison and Schiölde 2017, 15 people.)*
 
 ## 1. What people do
 | Study | What was done | What came of it |
@@ -15,7 +15,7 @@
 **Three things come out of it.**
 1. *Belonging is real.* P(x | the rest) is something people have, and from the surface: how high, how thick, how fast, what shape. *Not from shared themes, unless they are told.*
 2. **It can be got by hearing.** The patches came to be heard as one piece because they had been heard as one piece. *To one who knows a song every line of it is at home.*
-3. **It is liked at first, and does not last.**
+3. **In that one study it was liked at first, and did not last.**
 
 ## 2. The sum behind it
 Take fit(x, c) with c the lines already heard, and add it up over a song. The world's chance for each line taken alone goes in, and the chance of the whole song comes out:

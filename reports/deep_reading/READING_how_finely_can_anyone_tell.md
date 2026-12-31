@@ -1,6 +1,6 @@
 # How finely can anyone tell? (deep reading, 30 Dec 2026, 10:52 ET)
 
-*Research vectors, 10:48: "d is the number to find in print." d is how finely a person can tell the cost of one line from another's. First principles' wall depends on it. **Nobody has measured it for the effort of a tune. But it has been measured for almost everything else, and it comes out the same.** Not an idea page: one old law, and what it does to our wall.*
+*Research vectors, 10:48: "d is the number to find in print." d is how finely a person can tell the cost of one line from another's. First principles' wall depends on it. **Nobody has measured it for the effort of a tune. For a good many other things it has been measured, and it comes out much alike.** Not an idea page: one old law, and what it does to our wall.*
 
 ## 1. The law
 Give a person one thing at a time and ask him where it falls on a scale. However many steps you offer, he can keep only so many apart (Miller 1956, read at length today through a reader).
@@ -16,8 +16,10 @@ Give a person one thing at a time and ask him where it falls on a scale. However
 
 **And a wider range does not help.** Spreading the tones over a range twenty times as wide hardly moved the figure. *So d is not a number of bits. It stretches with whatever it is laid on: about a sixth of the way from the least to the most.*
 
-> ### what a person can tell by any ONE quality of a line  ≤  about 2.6 bits
-> **whatever the quality, however fine our measure of it, and however long the line**
+> ### what a person can tell by any ONE quality  ≈  2.6 bits, and seldom as many as 4
+> **however fine our measure of it. If a line's effort goes as tones and tastes do, then however long the line**
+
+*(Mended 09:15: I had written "≤ about 2.6 bits, whatever the quality". My own table has 3.2 to 3.9 for a place on a line. 2.6 is the middle of what Miller gathered and not a ceiling.)*
 
 *First principles' bound grew as the logarithm of the length. This one does not grow at all.*
 
@@ -31,13 +33,13 @@ Lines alike to a hearer, typically (freedom from first principles' note: 7.6 bit
 | six notes | 24 | 22 | **about 30** (13 to 64) | 1 |
 | eight notes | 406 | 460 | **about 780** (300 to 1,550) | about 30 |
 
-- **So the wall is a fact, and it is in the hearer.** Counting the body more finely takes it down on paper only. *Nobody could feel the difference.*
+- **If so, the wall is in the hearer.** Counting the body more finely would take it down on paper only. *(An "if", because nobody has asked it of a tune.)*
 - First principles had it that each independent number shows as much again, so that four would do for eight notes. *In people they do not add so well:* six were not enough.
 
 ## 3. The other side of it, and this is the better half
 **He does not need to tell them all apart.** That he does already, and by another road. He knows a tune from thousands of others, note after note, and no scale comes into it. *Which line it is* and *how much of a thing it has* are two different questions, and only the second is held to six or seven steps. The equation keeps them apart as well: log₂(1/h) is the first.
 
-**So "better" can have only about six or seven steps in it for any one hearer.** The 101 twins do not have to be set in a row of 101. It is enough to put each on the right step.
+**So "better" would have only some six or seven steps in it for any one hearer, if it goes as those things do.** The 101 twins do not have to be set in a row of 101. It is enough to put each on the right step.
 
     the wall as we have counted it, twins of dear 7:      6.7 bits
     the wall that any hearer could check for himself:     2.6 bits, at most

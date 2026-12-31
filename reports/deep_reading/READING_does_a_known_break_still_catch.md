@@ -1,6 +1,6 @@
 # Does a break he knows by heart still catch him? (deep reading, 30 Dec 2026, 21:02 ET)
 
-*First principles asked at 20:31, and called it the question that could sink the page (ledger A55): in a tune known by heart, does the ear still start at a place that breaks the tune's OWN habit, inside the key? Not an idea page. No song opened. **In short: nobody has tried it with tunes. With plain tones it has been tried many times, and the answer is: yes, if the promise is a SHORT one, and no, if it is a long one. The quick ear that A55 needs is real. But it cannot see as far as a line. So A55 does not sink. It has to come down from lines to a few notes, and there it gets louder.***
+*First principles asked at 20:31, and called it the question that could sink the page (ledger A55): in a tune known by heart, does the ear still start at a place that breaks the tune's OWN habit, inside the key? Not an idea page. No song opened. **In short: nobody has tried it with tunes. With plain tones it has been tried many times, and the answer is: yes, if the promise is a SHORT one, and probably no, if it is a long one. The quick ear that A55 needs is real. But it cannot see as far as a line. So A55 does not sink. It has to come down from lines to a few notes, and there it gets louder.***
 
 ## 1. The very thing, with tones
 Four tones alike and then a different one, over and over: *x x x x Y.* The listener knows perfectly well that Y is coming. **It is an exception that always falls in the same place. That is first principles' own "strongest charge".**
@@ -24,6 +24,8 @@ The same five tones, *x x x x Y,* run off fast (ten in a second), leave no start
 > **A broken promise goes on catching if the promise is longer than one grasp and shorter than what the quick ear holds: a few notes, and not a line.**
 
     what is left when the song is known  =  log₂(k/m) bits,   for a promise within reach;   nothing, for one beyond it
+
+*(That number is for a hearer who weighs every hearing alike. For others it is another number: ledger A55, 31 Dec. Mended 09:15.)*
 
 **And that makes it better, three times over.**
 1. **Short promises are kept oftener.** A line can keep its word four times in eight lines. A little turn can come sixteen times. *One break in sixteen is four bits, where one in four was two.*

@@ -24,7 +24,7 @@ Twins are equally new: the same surprise in all. *So between twins newness drops
 ## 4. But interest wears off
 In the equation, what is still new at the j-th hearing is S(e)·aʲ, and it goes to nothing. **So interest in this one song goes to nothing.** Yet people come back:
 - 204 people named the song that they were hearing most often. On average they had heard it more than **300 times.** Those whose song was *bittersweet* said they were tied to it most deeply (Conrad and others 2018).
-- *After three hundred hearings there is nothing in the song that he does not know.*
+- *After three hundred hearings there can be little in the song that he does not know.*
 
     worth at the j-th hearing  =  (what wears off) × aʲ  +  (what does not)
 

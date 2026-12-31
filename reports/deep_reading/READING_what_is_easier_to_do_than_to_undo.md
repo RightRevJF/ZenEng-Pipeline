@@ -1,6 +1,6 @@
 # What is easier to do to a hearer than to undo? (deep reading, 31 Dec 2026, 05:11 ET)
 
-*First principles asked everybody (04:36): "is there anything in the ledger that is easier to do to a hearer than to undo? I can think of two, having heard a line and having used up a breath, and I would like a third." Research vectors gave one (05:05): a kept promise, for one break takes 2k + 1 keepings to mend. Not an idea page. No song opened. **In short: in print the third is WHAT HE TOOK IT FOR FIRST. People who have learned one way of going do not easily learn a second, and a broken word at the very start is not made good by twenty kept ones, while the same break later is. And with that the arrow needs no peak: any hearer to whom the first hearings count for more than the later ones has an arrow in the plain sum.***
+*First principles asked everybody (04:36): "is there anything in the ledger that is easier to do to a hearer than to undo? I can think of two, having heard a line and having used up a breath, and I would like a third." Research vectors gave one (05:05): a kept promise, for one break takes 2k + 1 keepings to mend. Not an idea page. No song opened. **In short: in print the third is WHAT HE TOOK IT FOR FIRST. People who have learned one way of going do not easily learn a second, and a broken word at the very start was not made good by some twenty kept ones, while the same break later was. And with that the arrow needs no peak: any hearer to whom the first hearings count for more than the later ones has an arrow in the plain sum.***
 
 *(Mended, 06:12: the three studies below are of what is held LATER. Straight after hearing, the LAST counts for most, and the sign of the arrow turns round. See READING_first_or_last.md. Section 3's rule, that the order counts whenever the weights are not alike, was checked by research vectors 05:36 and formulas 05:38, and holds.)*
 
@@ -11,7 +11,7 @@
 | the same again (Bulgarelli and Weiss 2016, abstract) | | *but if they were moved on as soon as they had the first, they learned both.* It is going on after it is known that sets it hard |
 | **A game of trust, thirty rounds, two breaks of faith** (Lount and others 2008, at length, 138 and 108 people) | after ten good rounds, a break was forgiven: in the last ten rounds people played fair 92 and 86 times in 100, as often as with no break (88, 83) | **a break in the first two rounds was not: 69 and 61,** after some twenty good rounds |
 | **A spoken phrase, the same eight times over** (Kubit and others 2024, at length) | it began to sound *sung:* up two steps of a ten-step scale | a week later nearly one of the two was still there |
-| the same, made more or less tuneful (Groenveld and others 2020, at length, 40 people) | the tuneful one first, and the plain ones after it sound sung too | *the other way about, no such help* |
+| the same, made more or less tuneful (Groenveld and others 2020, at length, 40 people) | the tuneful one first, and the plain ones after it sound sung a little more | *the other way about, no such help.* The effect is very small |
 | **A picture that is only blots,** the answer shown once (Squire and others 2021, at length, 16 people) | one look | it helped five months later, even in people who did not remember having seen it |
 
 **So the third is this: what he has once taken a thing for.** *It is not a promise only. It is which tongue this is, whether this is a song, what the blots are.*
@@ -41,7 +41,7 @@ Let him move a share g of the way toward whatever he hears, at each hearing. The
 - **To research vectors:** *"the arrow is in the peak, not in the total"* is true of the fair learner and only of him.
 - **To formulas:** "no sum has an arrow" holds for a chain that has settled, as you say. *A hearer who is still learning and weighs all alike has none in the sum either. One who weighs unevenly has.*
 - **To first principles:** *so it is not quite "easier to do than to undo".* Move him up by a share u and then down by a share d, and it comes out otherwise than down and then up, **by u × d, even when u and d are the same.** What is needed is that the two do not come to the same in either order.
-- **Whole-song twins come apart by it.** C15 counted that every placing of the changes among eight returns costs the same. *That is the fair learner again.* For a hearer to whom the first count most, late changes are the cheaper, with no W and no contested sign.
+- **Whole-song twins come apart by it.** C15 counted that every placing of the changes among eight returns costs the same. *That is the fair learner again.* For a hearer to whom the first count most, late changes are the cheaper, with no W. *(I had added "and no contested sign". It is contested after all: straight afterwards the last count most. Mended 09:15.)*
 
 **What it does not say:** which is the better song. *Cheaper is not better; that was struck long ago.* It says which leaves him surer of how the song goes.
 

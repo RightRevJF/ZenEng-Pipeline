@@ -35,7 +35,7 @@ A54's usage is not a plain habit. It is a rule with a condition. Students of sli
 ## 5. An offer, and no more
 **If the condition needs a night, then a song's own words belong to the song that is KNOWN.** On first hearing he gets its habits. By the time he has it by heart he has its usage, and then a broken promise is a broken promise. *That would join A54 to A44 and A50, which are about known songs, and it would say something about why a song may grow on a person.* It has not been tried. **It gives the forecast a second half: ask the same people the next day.**
 
-## 5b. Added 31 Dec 01:06: it is not the second hearing. It is the night between
+## 5b. Added 31 Dec 01:06: it may be not the second hearing but the night between
 *Section 5 guessed that a rule with an "if" wants a night. It has been tried, for that very kind of rule, and for tones.*
 
 - **The rule with an "if," in speech** (Gaskell and others 2014, at length, 38 people). *If the vowel is this, s comes first; if that, f does.* Forty-eight strings said over. Then half slept for an hour and a half, and half watched a quiet film. **After the sleep the slips of the tongue kept the rule, and after the film they did not.** On words they had never met, only the sleepers did better than chance. *Nobody could say what the rule was.* The more deep sleep, the more of it.
@@ -48,7 +48,7 @@ A54's usage is not a plain habit. It is a rule with a condition. Students of sli
 
 *(How well they told right from wrong; nothing is 0.)* And only those who had slept could tell it from **pictures** of the tones going up and down. **So what the night leaves is less the sounds and more the way they go.**
 
-> **A song goes on being learned after it has stopped.**
+> **Tones and syllables go on being learned after they have stopped. It may be so with a song.** *(Said too strongly at first; mended 09:15. Two studies and an older one. A third, with shapes, found nothing more of the rule after one night: READING_what_goes_first_the_cases_or_the_rule.md.)*
 
 **What this does to our sums.** Every learner we have built counts what he hears, and learns nothing while he hears nothing. By such a count these people should have stood still. *What seems to change overnight is not how much he has been told, but whether he goes by it.* In first principles' A55 there is a number for that, the K bits of proof he wants before he will go by a usage. **Sleep looks like a lowering of K.** *(Offered, not derived.)*
 

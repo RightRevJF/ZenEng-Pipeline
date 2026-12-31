@@ -1,6 +1,6 @@
 # Does a climb mark the word? (deep reading, 30 Dec 2026, 12:54 ET)
 
-*First principles, 12:20 (ledger A48): "does the effort code hold for tunes: are higher or climbed-to notes taken as the ones that matter, with the words left out?" Not an idea page. Made-up lines only. **In short: no, not the climb. What marks a note in a tune is how far it leaves the place where the line has been, up or down alike. The law of A48 can stand on that, and it comes out with other tunes.***
+*First principles, 12:20 (ledger A48): "does the effort code hold for tunes: are higher or climbed-to notes taken as the ones that matter, with the words left out?" Not an idea page. Made-up lines only. **In short: not the climb, by the one study that set up against down. What marked a note there was how far it leaves the place where the line has been, up or down alike. The law of A48 can stand on that, and it comes out with other tunes.***
 
 ## 1. In speech
 A higher peak is heard as more emphatic. But the author of the effort code is careful: it is about **how wide the movement is, and not how high the note** (Gussenhoven 2002, excerpt).

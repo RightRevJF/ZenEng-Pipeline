@@ -19,7 +19,7 @@ The same 116 people were asked two kinds of thing about the same 110 pieces: wha
     agreement / disagreement  =  steadiness / ( listeners × (1 − steadiness) )
     feeling against liking:  at least six to one, however many listeners there were
 
-**People agree about what a piece says at least six times as firmly as about whether they like it.** *(The last column is my arithmetic.)* That is the very thing A47 rests on. **P(s | x) is common property. Worth, by itself, is mostly not.** *Take the feeling as the c, and "which is the better for this?" has an answer that people share.*
+**With these pieces, people agreed about what a piece says at least six times as firmly as about whether they like it.** *(The last column is my arithmetic.)* That is the very thing A47 rests on. **P(s | x) is common property. Worth, by itself, is mostly not.** *Take the feeling as the c, and "which is the better for this?" has an answer that people share.*
 *Against it:* the pieces were picked because their feelings were plain. Nobody picked them to be well and ill liked. That alone would raise the first row.
 
 ## 3. Does a c change what is better?
