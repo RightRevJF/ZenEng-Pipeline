@@ -254,7 +254,7 @@ The study used four three-tone triplets, divided into two interleaved sets. A li
 
 **Endress, A. D. (2010). “Learning Melodies from Non-adjacent Tones.” *Acta Psychologica*, 135(2), 182–190. DOI: 10.1016/j.actpsy.2010.06.005.**
 
-**Read:** PubMed abstract and bibliographic record only; the full article was not available in the sources I could inspect.
+**Read:** full open-access article read on 31 Dec 2026 (Elsevier full text). The earlier abstract-only status in the first draft is superseded.
 
 The abstract reports that listeners tracked non-adjacent tone relations readily when those relations occurred in tonal melodies, but found them harder to track in random melodies. Endress explicitly presents this as a qualification of Creel et al. (2004): non-adjacent learning is not simply impossible for tones; its success depends on musical organization.
 
@@ -293,7 +293,7 @@ Fourteen participants (seven per group) heard 30 minutes of one of two artificia
 
 ### 5.6 Answer to the maintainer's two questions
 
-**How many exposures?** The published tone evidence does not support a single number. A useful direct benchmark is 22 minutes / 540 repetitions per triplet in Creel et al. (2004): sufficient when grouping cues supported the dependency, insufficient without them. A more relational inversion rule in Kuhn & Dienes (2006) required active rule search and feedback across 72 trials; passive memorization over a longer session did not teach that rule. Endress (2010) reports that tonal context helps but does not provide an exposure count in the accessible abstract. More complex artificial pitch hierarchies did not emerge after 30 minutes in Sauvé et al. (2023).
+**How many exposures?** The published tone evidence does not support a single number. A useful direct benchmark is 22 minutes / 540 repetitions per triplet in Creel et al. (2004): sufficient when grouping cues supported the dependency, insufficient without them. A more relational inversion rule in Kuhn & Dienes (2006) required active rule search and feedback across 72 trials; passive memorization over a longer session did not teach that rule. Endress (2010) provides a concrete dose: 70 repetitions of each six-tone word over about seven minutes. The successful effect is clearest with tonal passing-note ornaments; arbitrary ornaments weaken it. More complex artificial pitch hierarchies did not emerge after 30 minutes in Sauvé et al. (2023).
 
 **Does it survive when the same items are simply repeated?** The answer depends on what “survive” means:
 1. **Learning a relation among those same trained items:** yes, under suitable perceptual grouping. Creel et al. repeated the same triplets 540 times and listeners learned their non-adjacent statistics when pitch or timbre grouped the related tones.
@@ -309,7 +309,25 @@ For a notes-only phrase/section model, this rules out a simple “repeat it enou
 ### References added in this section
 
 - Creel, S. C., Newport, E. L., & Aslin, R. N. (2004). “Distant Melodies: Statistical Learning of Nonadjacent Dependencies in Tone Sequences.” *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 30(5), 1119–1130. https://doi.org/10.1037/0278-7393.30.5.1119. **Full text read.**
-- Endress, A. D. (2010). “Learning Melodies from Non-adjacent Tones.” *Acta Psychologica*, 135(2), 182–190. https://doi.org/10.1016/j.actpsy.2010.06.005. **Abstract only.**
+- Endress, A. D. (2010). “Learning Melodies from Non-adjacent Tones.” *Acta Psychologica*, 135(2), 182–190. https://doi.org/10.1016/j.actpsy.2010.06.005. **Full open-access article read.**
 - Kuhn, G., & Dienes, Z. (2006). “Differences in the Types of Musical Regularity Learnt in Incidental- and Intentional-learning Conditions.” *Quarterly Journal of Experimental Psychology*, 59(10), 1725–1744. https://doi.org/10.1080/17470210500438361. **Full text read.**
 - Loui, P., & Wessel, D. (2008). “Learning and Liking an Artificial Musical System: Effects of Set Size and Repeated Exposure.” *Musicae Scientiae*, 12(2). https://doi.org/10.1177/102986490801200202. **Abstract read; contextualized with Sauvé et al. (2023).**
 - Sauvé, S. A., Satkunarajah, P., & Zendel, B. R. (2023). “Tracking the Emergence of a Pitch Hierarchy Using an Artificial Grammar Requires Extended Exposure.” *Frontiers in Cognition*, 2. https://doi.org/10.3389/fcogn.2023.1027259. **Full open-access article read.**
+
+
+### 5.8 Full-text correction to Endress (2010): the dose is 70 repetitions, not unknown
+
+The Elsevier article is explicitly marked open access and its full text is available. I read the complete article after the first draft had conservatively labelled it abstract-only. This corrects that status and adds the missing exposure details.
+
+Endress used 20 participants in each experiment. In Experiments 1–3, participants heard three six-tone “words” concatenated without silence; each word embedded an underlying three-tone sequence at positions 1, 3 and 6, with three inserted notes. In the coherent conditions, the inserted notes were mostly diatonic passing tones that smoothed the line. Each of the three six-tone words was repeated 70 times, for about seven minutes of familiarization. The subsequent test asked participants to choose between the underlying three-note patterns and foils.
+
+- Experiment 1: 59.4% preference for the underlying triplets matching the heard major/minor mode, above chance (p=.002).
+- Experiment 2: the test was transposed by a semitone to prevent matching the specific pitch classes; performance remained above chance at 58.1% (p=.015).
+- Experiment 3: foils contained the same pitches in a different order and in the same mode; performance remained above chance at 61.4% (p<.002). This is the strongest control against success by mode recognition alone.
+- Experiment 4: the same underlying triplets were ornamented with arbitrary rather than smooth passing tones. Overall preference was 58.1% (p=.031), but the effect appeared only in the minor-mode group (65.0%, p=.008) and not in the major-mode group (51.1%, p=.808). The author treats this as weaker, less robust learning under arbitrary ornamentation.
+
+**Correction to the comparison:** Endress does not show merely that tonal context might help; the full article reports learning after 70 repetitions of the ornamented six-note patterns. Creel et al. (2004) found no learning of ungrouped nonadjacent triplets after 540 repetitions, but did find learning with pitch/timbre grouping. These are not a controlled head-to-head exposure comparison: the stimuli, statistical structures, tests, and grouping differ. The legitimate conclusion is not that tonal melodies need fewer repetitions by a known ratio. It is that 70 repetitions can be sufficient in a coherent tonal setting, while 540 repetitions can be insufficient in an ungrouped artificial stream. The organization of the intervening notes changes learnability.
+
+Endress explicitly cautions that the results need not mean listeners learned absolute-pitch transitional probabilities; they may have learned interval sequences. His Experiment 3 controls against a simple mode-only strategy by holding mode constant while permuting the order. The study is still a short-term familiarization experiment: it does not test retention after a delay.
+
+This full-text read strengthens the project-relevant hypothesis that the listener's learned tonal organization can help bind nonadjacent events across intervening notes. It still does not show that any arbitrary long-distance dependency is learnable, that the listener stores every omitted note, or that such learning produces a sense of phrase reply.
