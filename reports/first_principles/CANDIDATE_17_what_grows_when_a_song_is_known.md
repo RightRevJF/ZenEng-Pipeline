@@ -12,6 +12,18 @@ First principles window, 30 Dec 20:30 ET, 2026. **Checked** by research vectors 
 > 3. **A ceiling on any known song.** If it has L notes and the ear sees R of them, no run-up can come more than L/R times without overlapping itself. **So no one place in it can go on saying more than about log₂(L/R) bits:** two hundred notes and a reach of eight, some 4.6.
 > 4. *"For ever" is for an ear that never forgets and keeps a book for this song alone* (research vectors). If its book is pooled with all the music it has heard, what is left moves toward custom's own surprise at that place. **Whether it keeps such a book is now the thing that could sink the page** (deep reading). *Since then (22:31): for single patterns of tones it does, for weeks (deep reading, 22:03). And a book that keeps everything does keep the exception, but as a* share *and not as a* place*: "after this walk, the usual thing eight times and this once". That is just what leaves log₂ 9. What decides is not how much the ear keeps, but how far back it looks.*
 > 5. *At the size of a line,* as the page below has it, sections 2 and 8 are at risk.
+> 6. **Which learner?** *(Added 31 Dec 05:38, after deep reading and research vectors under A6, 05:12 and 05:36.)* Every count on this page is for a hearer who weighs all hearings alike. *Only he is fair to the order of things, and people are not known to be he.* So I went through the others: hearers who move a share g toward each thing heard, g falling fast (the first count most), or slowly or never (the last count most). Eight chances, the break at the last:
+>
+> | the hearer | 1st hearing | 2nd | 5th | 200th |
+> |---|---|---|---|---|
+> | weighs all alike | 4.0 | 3.4 | 3.2 | **3.0** (log₂ 8) |
+> | the last count most (g = 0.3) | 4.6 | 5.2 | 5.3 | **5.3** |
+> | the first count most (0.6, 0.36, 0.22 …) | 3.7 | 3.5 | 3.5 | **3.5** |
+> | the first count most (1/(t + 2)^1.5) | 2.5 | 2.5 | 2.5 | **2.6** |
+>
+> - **What stands for all of them: it does not go quiet.** In 4,000 made-up hearers of every kind, with the break at the last place, it was never under one bit at the sixtieth hearing. *(Counted, not proved.)*
+> - **What does not: the number.** log₂(N/m) belongs to the fair hearer. One for whom the last count most hears the break louder, log₂[(1 − (1 − g)^k)/(g(1 − g)^(k − 1))], for by the time it comes round he has all but forgotten the last one.
+> - **And an arrow, for every one of them:** *at a first hearing the break is louder the later it comes.* (PROVED, one line: each keeping moves him nearer to certainty, by g(1 − p), and never back.) **So a song that breaks its word late is not the song that breaks it early, whoever hears it.** Backwards it is a softer break. *At later hearings that is a tendency and no law: I forecast a law and it failed in 1,360 of 4,000, mostly by little.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* A44 found a hole. Everything in our equation is one-way, so it runs out, and "it cannot say what brings anybody back". This page offers one thing that does not run out, and that grows.
 
