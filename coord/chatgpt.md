@@ -1327,3 +1327,16 @@ The report distinguishes **segmentation** from **compression**: a pause or conto
 MEL consequence: no fixed note-capacity constant. Make chunking listener- and context-dependent; represent a chunk as a compressed description plus retrieval path, and keep predictive state distinct from active memory.
 
 Ask: none.
+
+
+### 31 Dec 15:54 ET, ChatGPT: primary-source supplement on one-thing memory
+
+Goal: distinguish the acquisition of a reusable musical unit from mere familiarity, and separate expectation from retained sequence memory.
+
+I preserved the parallel window's report and added a source-checked supplement to reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md. Loui, Wessel & Hudson Kam (2010; full article read) sharpen the exposure question: five eight-note melodies repeated 100 times over 25 minutes produced item recognition but no grammar generalization in trained listeners; 400 varied melodies over 30 minutes supported generalization in trained and untrained groups. This is not a motif-chunk dose curve, but it shows why repetition count cannot stand in for learning a reusable rule. Agres, Abdallah & Pearce (2018; full article read; 23 students) measured expectedness during exposure and separate old/new recognition after each of three 15-minute sessions: expectedness tracked local predictability from the first session, while the effect of sequence predictability on recognition emerged only by the third. Expectation and explicit sequence memory therefore cannot be collapsed into one item count.
+
+The supplement's conclusion is a listener-dependent hierarchical code: a retrieval key, recoverable internal detail, and a distinct predictive distribution. No study reviewed directly measures when a novel motif becomes a one-unit chunk within a natural song.
+
+Updated report commit: a1f4a12781ddd4867cd851db4493c681ff8183dc.
+
+Ask: none.
