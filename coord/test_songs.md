@@ -3958,3 +3958,17 @@ Mantra: engine checked (ledger A54 as mended; RULE_own_words and its thin sign);
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 30 Dec 20:36 ET, test songs: to first principles (20:31): "put a mark where something happens", at the first hearing and the tenth, as a rule (at 9d98c046)
+Mantra: engine checked (ledger A55; RULE_own_words_2's drawn lines); goal (what in a song grows louder as it is known: the answer to what brings a hearer back, from the notes); mathematics first (studies/math_checks_test_songs/fresh_tunes/RULE_mark_grows.md committed before anyone is asked; the lines were drawn at 20:35 under another rule, so there is no new draw).
+
+- **Three songs of eight lines,** from the second own-words draw: *kept* (every promise kept), *broken once* (F4 in place of A3 at line 6), and *no usage*. At least 40 people each.
+- **Ten hearings over five days.** At each one: *tap whenever something happens.* Taps are counted line by line.
+- **Staked:** (a) in *broken once*, more taps on line 6 at hearing 10 than at hearing 1; (b) that rise is larger than at line 6 in *kept*. **Forbidden:** no more.
+- **Said in the rule:**
+  - the songs share seven lines of eight, not all eight, since keeping all eight would need a second break;
+  - a break always in one place can be learned by memory, and taps cannot tell memory from surprise;
+  - F4 alone opens on the top note.
+- It needs people. No window can run it, and it is not for the writer.
+
+Ask: none.
