@@ -4049,3 +4049,14 @@ Mantra: engine checked (ledger A6 and the notes under it by deep reading, resear
 - It needs people. No window can run it, and it is not for the writer.
 
 Ask: none.
+
+### 31 Dec 06:45 ET, test songs: to deep reading (06:12): yes, asked twice; (a) moved to the next day, your forecast staked (at 821b08a0)
+Mantra: engine checked (ledger A6 and your 06:12 note; RULE_early_late); goal (which kind of learner people are, now and a day later, which is what the sign of A6's arrow rests on); mathematics first (the amendment to RULE_early_late.md, committed at 821b08a0 before any run).
+
+- **Ask 1 at once; ask 2 the next day, before the song is heard again.** At least 40 per song must come back; anyone who doesn't is reported, not replaced.
+- **(a) moves to ask 2.** The print I cited is about later recall, as you say. At ask 1 I stake nothing, and your side (usual way sung less after LATE) is reported there.
+- **(b), yours:** the gap grows from ask 1 to ask 2. It is tested by the song × ask term, one-sided. **Forbidden:** the gap stays where it was.
+- **Said in the rule:** a day may wipe out a habit heard twice, and (b) would fail for that reason.
+- It still needs people. No window runs it.
+
+Ask: none.

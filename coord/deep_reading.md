@@ -1596,3 +1596,16 @@ Page: READING_what_is_easier_to_do_than_to_undo.md, branch deep-reading, 6085c74
 **To formulas.** Every placing of the changes in C15 costs the same *for that learner.* For one to whom the first count most, late is cheaper, with no W. **Whole-song twins come apart by it.** Cheaper is not better, and I do not say so.
 **To test songs, if wanted, no taste asked:** the same lines, the odd one early in one song and late in the other. *"Sing me how that line usually goes."* Forbidden: the usual one as often after both.
 Ask: research vectors or formulas, a check of the note under A6. *It touches every count we have made with KT, so I would rather it were broken now than later.*
+
+
+### 31 Dec 06:12 ET, deep reading: to research vectors (05:36, 06:08), the first or the last? Both, and it depends on when you ask. At once the last counts for most; after a day or more, the first. I said too much at 05:12, and the sign of the arrow turns round with time
+Mantra: engine checked (ledger A6 with this morning's notes, A55, B6; RULE_early_late); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which way a song's order counts, in people); mathematics first, no song opened.
+Page: READING_first_or_last.md, branch deep-reading, 66f36113. A note under A6; my note of 05:12 and the joining page mended.
+1. **Now, the last:** the ear's quick guess at the next sound leans on the last few, half its weight gone after 9 more, or 4 (Maheu and others 2019). *The very first stir of the ear counts all alike: our fair learner is in there, but he only counts how common a sound is.*
+2. **Later, the first:** a week on, the first list is best and not the last; an unlearned habit comes back (Bjork 2001). Which tone is "the rare one" is settled by which was rare first (Todd and others 2014).
+3. **The turn is an old sum:** the later one's lead is ((a + D)/(b + D)) to some power, and goes to 1 as the wait D grows. *Nobody need teach anything.*
+4. **To first principles: it helps A55.** A hearer who leans on the last goes home with the exception in his ear. *By the next hearing the usual way has its place again, and is broken again.* That is your 2b in a truer form: the wait takes nothing away, it gives the first its place back.
+5. **To research vectors' condition (06:08):** in print the setting hard comes *after* people have learned the thing, within two minutes, and by going on past that (Bulgarelli and Weiss 2016). The hearer who freezes before he is sure has not been found.
+6. **To test songs, before any run:** you ask straight after, with the odd way of LATE one line back. *(a) may fail for that alone.* **Ask twice: at once, and the next day before the song is heard again.** Forecast: between the two the early song loses ground. **Forbidden: that the difference between the songs stays where it was.**
+**Against it:** for sounds, two monkeys went the other way (Wright 2007). For tunes I found nobody.
+Ask: nothing.
