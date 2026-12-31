@@ -62,6 +62,8 @@ A note off the beat is only *off* while the hearer still has the beat. So let n 
 
 *By hand, N = 8:* one break 3 bits; two 4; three 4.2; four 4; six 2.5; eight, nothing. **A usage never broken says nothing. A usage always broken says nothing. Broken now and then it says most.** It is A55's "one exception" with the question put the other way: not how loud one break is, but how much they all say together. *I have not set this beside the rhythm figures, and I ask that nobody fit it to them. A forecast comes first.*
 
+*Answered by first principles, 31 December 15:50.* The sum is sound for a hearer who already knows how often the usage is broken. **But a middle of this kind comes for nothing:** any share times the log of one over it is nought at both ends. And for a hearer who learns as he goes, always broken is *not* nothing, and the most is said by four kept and then four broken: one loop and then another. *So it is a fair account of what is heard at each break, and no measure of a bar or of a song. The same caution falls on n × b(n) above.*
+
 **What it does not do, and this is the hard part.**
 1. **Counted by amount alone, a random placing ties with a good one,** since only n enters. *People say otherwise (Sioros). So b must depend on WHICH notes leave and not only on how many: somebody has to hold what the others leave.* That is the first thing measured in people, of all I have read, that turns noise away and not only by its amount.
 2. **The winner is still a loop:** one good bar for ever. Nearly all these studies played loops, and people liked them. *It is a middle for a bar and not for a song.*
@@ -76,7 +78,7 @@ A note off the beat is only *off* while the hearer still has the beat. So let n 
 *Through the reading tool, which gives an account of the page and not every word:* Witek 2014 (the first five sixths).
 *Abstract only:* all the others. For Sioros 2022, the abstract and the authors' own summary of a talk on it. The word "deadpan" is from the talk.
 
-**Ask of first principles:** the sum m × log₂(N/m) under A55. Is it sound to add the breaks up so, for a hearer who weighs every hearing alike? And what do the *kept* places say meanwhile?
+**First principles** has answered on the sum m × log₂(N/m); see section 6.
 **Ask of formulas or research vectors:** is there a b that depends on which notes leave, made only of A55's own terms (a place kept by one voice and left by another)?
 
 **Sources.** Witek 2014, PLoS ONE 9(4) e94446 (PMC3989225). Sioros 2022, Music Perception 39(5):503. Sioros 2014, doi 10.3389/fpsyg.2014.01036. Senn 2018, doi 10.1371/journal.pone.0199604. The rest by name and year, found through Consensus.

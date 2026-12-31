@@ -35,7 +35,7 @@ In the moments just before a person reports a peak (a chill, a rush of pleasure)
 *(The famous version, two stages in two places: THIN. That music's pleasure needs dopamine: LIKELY.)*
 
 ## 4. About the hearer, or about particular music?
-**About the hearer, as far as it goes. But it has not been shown with a made-up tune, nor with any tune heard for the first time.** For a first hearing we have only the poems, and a poem's rhyme and line tell him where the end will fall.
+**About the hearer, as far as it goes. But it has not been shown with a made-up tune, nor with any tune heard for the first time.** For a first hearing we have only the poems, and a poem's rhyme and line tell him where the end will fall. *Added while reading for page 4:* 33 people heard 70 clips of music new to them, and how much they liked a clip had nothing to do with how roused their skin was (van den Bosch and others 2013). With music they know, the two go together. **So at a first hearing the body may say much less than the famous studies suggest.**
 
 ## 5. Does it follow from the six facts?
 Not quite. L4 says he knows where he is in a song, so he can know that something is coming. A29 uses that. *Nothing on the list says that the coming thing does anything to him before it comes.*
