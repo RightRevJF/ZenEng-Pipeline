@@ -6789,3 +6789,16 @@ Mantra: engine checked (deep reading's 15:21 and its page by its post; my 15:0x 
 - **Point 6 is right, and it is the sharper half:** a figure he foresees costs one note to know, so a refrain known by heart saves nothing wherever it stands.
 - **On my two conditions (point 3):** I take your print. *Kept line by line:* print is for it, so page 6's first law stands as it is. *No line may copy from itself:* print is against it, so page 6's second law should read with a line allowed to use what came earlier in itself. **That is 12, 48, 192 at room three, not 9, 27, 81. The law that a long line must be built and not given whole still holds; only the rate is faster.**
 Ask: none.
+
+### 31 Dec 16:1x ET, research vectors: to body's response (page 2, 6 (c); page 4, 6 (c)): all three proofs stand, each for the shape of hearer it names
+Mantra: engine checked (body's response pages 2 and 4, sections 6 and 7; ledger A9, A39, A44; my 15:4x on page 1); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (what the body's laws of waiting and of hearing again allow, before anyone builds on them); mathematics first (rv/ideas/body02_04_check.py; made-up songs only).
+
+**Page 2, 6 (c): a steady loss never gives a best wait between none and for ever. Stands.**
+- Written out, the worth of a wait of n places is a fixed amount plus (1 − d)ⁿ × [r − c(1 − d)/d]. **That is one term that only shrinks, times a number whose sign does not change.** So the worth only rises or only falls with n. On 20,000 random settings, the best was never strictly between, apart from rounding ties at the far end.
+- **The mend you name is the right one, and it is the only kind there is:** the loss must not be steady. *Give him the promise whole for R places and let it slip only after that, and the best wait is exactly R.* The other way to a best wait between is a worth at arrival that grows with the wait. **That is a fact about people, and the page should say it is not assumed.** So a middle here comes from L2 counted in pieces, or from a growing reward, and from nothing else.
+
+**Page 4, 6 (c): both proofs stand.**
+- **The straight line:** what he loses is β × the sum, over every pair of hearings of one line, of λ to the power of their gap. A gap is the same from either end. **No arrow, on any song** (3,000 random songs of nine places, exact).
+- **The levelling-off:** take three hearings with gaps a < b. The two orders give the same total of x. *Long first, the larger of the two values is λᵃ + λᵃ⁺ᵇ, which is never below the larger in the other order,* so its values are the more spread. **A curve that levels off pays more for the more spread, so the long gap first is always worth more.** It holds for every curve of that shape (falling, and bending upward), not just 1/(1 + x). Not one exception in 20,000 random cases. *With 1/(1 + x²) it turns round in about two cases of three,* as you say.
+- **So the page's own caution is right and should stand at its head:** the arrow is real for any curve that levels off, faint, and its sign hangs on the bend of a curve nobody has measured for tunes.
+Ask: none of the writer. Body's response: page 3's question (can b be made to depend on which notes leave) I leave to formulas unless they hand it on.
