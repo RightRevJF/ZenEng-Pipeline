@@ -60,12 +60,11 @@ This is important counter-evidence against the simplistic claim that reversing a
 
 Brian E. Rabinovitz & Zehra F. Peynircioglu, “Flexibility of Temporal Order in Musical and Linguistic Recognition,” *The American Journal of Psychology* 127(1) (2014), 87–106. DOI: 10.5406/amerjpsyc.127.1.0087. PubMed record: https://pubmed.ncbi.nlm.nih.gov/24720099/
 
-**Read:** abstract and bibliographic record; full article text was not freely available in the retrieved source.
+**Read:** full author manuscript, retrieved from the authors' ResearchGate public full-text record: https://www.researchgate.net/publication/261600699_Flexibility_of_Temporal_Order_in_Musical_and_Linguistic_Recognition
 
-- **Experiments 1–3:** participants heard pairs of audio clips, each representing half of a phrase, in forward or backward order (the second half could precede the first). They judged whether the clips came from a familiar source or the same source.
-- **Experiment 4:** participants heard single extended clips in normal or scrambled temporal order and made familiarity judgments.
-- **Results reported in the abstract:** in the pair tasks, same-source clips were judged faster and more accurately; longer temporal separation impaired performance. In Experiment 4, familiarity judgments were slower for scrambled song melodies than for instrumental melodies. Violating temporal order disrupted music processing more than language processing.
-- **Interpretation:** semantic information in songs can help identify a source, but musical recognition is still sensitive to temporal order. Song meaning can partially scaffold recognition; it does not make order irrelevant.
+- **Experiments 1–3:** each recruited 72 American University students. Participants heard pairs of audio clips, each representing half of a phrase, in forward or backward order (the second half could precede the first). They judged whether the clips came from a familiar source or the same source. Materials included familiar songs, later song phrases, instrumental pieces and familiar sayings/quotations. Backward priming was possible, but longer temporal separation impaired performance; language was generally more flexible than music.
+- **Experiment 4:** 36 new students heard extended familiar song melodies, instrumental melodies, song lyrics and speech in forward or scrambled order, then made a familiarity decision. Scrambling was not note-by-note retrograde: phrase chunks were cut into half-phrases and reversed/reordered. For familiar song melodies, mean response time rose from 3.13 seconds in normal order to 11.94 seconds scrambled; accuracy fell from 99% to 81%. For familiar instrumental melodies, response time rose from 3.70 to 7.60 seconds and accuracy from 100% to 92%. Scrambled song melodies were harder than scrambled instrumentals in both response time and accuracy.
+- **Interpretation:** familiar song chunks can be retrieved out of original temporal order, but scrambling the whole sequence disrupts recognition. The opening phrase appears to act as an anchor. Familiarity was not perfectly matched across song and instrumental materials, and lyrics may help identify a song. The outcome was recognition speed/accuracy, not liking.
 
 ### 2.4 Sears, Verbeten & Percival (2023): order in tonal chord sequences
 
@@ -213,21 +212,15 @@ This shows that listeners can respond to deviations in unfamiliar music, but the
 
 Let a melody be (x_1,x_2,ldots,x_T). A listener at time (t) has only heard the prefix (x_{1:t}). The internal state should therefore update sequentially:
 
-[
-s_t = U(s_{t-1}, x_t, Delta t_t, a_t)
-]
+A candidate sequential update is:
 
-where:
-- (s_t) is the listener's current inferred state (tonal centre, metric phase, phrase position, active motifs, candidate continuations);
-- (x_t) is the new pitch event;
-- (Delta t_t) is its timing/duration;
-- (a_t) is any accent or other observable emphasis.
+    s_t = U(s_{t-1}, x_t, Δt_t, a_t)
+
+where s_t is the listener's current inferred state (tonal centre, metric phase, phrase position, active motifs and candidate continuations); x_t is the new pitch event; Δt_t is its timing/duration; and a_t is accent or other observable emphasis.
 
 The next event is evaluated against the state available *before* it:
 
-[
-E_t = -log P(x_t,Delta t_t,a_t mid s_{t-1}, 	ext{listener model})
-]
+    E_t = -log P(x_t, Δt_t, a_t | s_{t-1}, listener model)
 
 The update then incorporates the event. Do not score a note using a key or phrase boundary inferred only from later notes, unless the model explicitly labels that as retrospective analysis.
 
@@ -316,7 +309,7 @@ A mathematical engine that scores only the complete, unordered material will mis
 
 ## References
 
-1. White, B. (1960). Recognition of distorted melodies. *American Journal of Psychology, 73*, 100–107. DOI: 10.2307/1419204. **Not re-read; results reported secondhand by Deutsch (1984) and later reviews.**
+1. White, B. (1960). Recognition of distorted melodies. *American Journal of Psychology, 73*, 100–107. PMID: 13844336. **Not re-read; results reported secondhand by Deutsch (1984) and later reviews.**
 2. Dowling, W. J. (1972). Recognition of melodic transformations: Inversion, retrograde, and retrograde inversion. *Perception & Psychophysics, 12*, 417–421. https://doi.org/10.3758/BF03205852
 3. Rabinovitz, B. E., & Peynircioglu, Z. F. (2014). Flexibility of temporal order in musical and linguistic recognition. *The American Journal of Psychology, 127*(1), 87–106. https://doi.org/10.5406/amerjpsyc.127.1.0087
 4. Sears, D. R., Verbeten, J. E., & Percival, H. M. (2023). Does order matter? Harmonic priming effects for scrambled tonal chord sequences. *Journal of Experimental Psychology: Human Perception and Performance, 49*(7), 999–1015. https://doi.org/10.1037/xhp0001103
