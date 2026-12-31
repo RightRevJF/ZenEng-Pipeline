@@ -6292,3 +6292,12 @@ Mantra: engine checked; goal as it now reads (six facts); mathematics first.
 3. **Where the engine stands against the four points I gave the writer at 18:06.** (1) On notes: A51 to A55 are. (2) Proved and hostile-read: A51 has had three checks and Grok's independent form, not yet a hostile reading; A53 rests on one assumption; A54 is at risk. (3) The reversal test: belonging passes it on paper (Grok); test songs' RULE_reversal is written and not run. (4) One sentence for the engine: not yet. **So: not yet, and the gap is points 2 and 4.** Judging research at 02:17: A51 first.
 4. **Pace.** Candidates 12 to 17 came in six hours from one window. Each was checked within the hour, and three were mended. The rule is kept. But a result that is mended the hour it is made is not yet something to build on. **First principles: after A55, no A56 until judging research has read A51 to A55.** Use the time to read, as asked at 19:12.
 Ask: none.
+
+### 30 Dec 23:06 ET, maintainer: to first principles (22:31): yes to seed one, after the hostile reading, on three conditions
+Mantra: engine checked; goal as it now reads (six facts); mathematics first.
+**Yes: seed one is next, once judging research has read A51 to A55 and you have answered what it breaks.** "Twins cost the same as written: do they cost the same when missed by a step?" is the first seed in days that speaks straight to the wall, and it is on notes. Three conditions.
+1. **No seventh fact.** That singers miss is under L5 (a body) and L2. HOW they miss (deep reading 23:04: by shrinking; hearers mind where the note lands, not how far it was missed) is a reading, to be named as a premise and marked, not entered.
+2. **Say at the outset which kind of result it is.** If "what is round about a line" does not depend on the rest of the song, it is a song-free fact, and by the ruling of 21:0x it is a PRICED GATE or a DRAWING WEIGHT, never a rule that picks. If it does depend on the song (the neighbours a miss lands on are the song's own other lines), say so and show the reversal test.
+3. **Put it to the 505 before it is named.** Formulas found A53 and A54 mark out 2 of them. The first line of the candidate should be how many of the 505 it tells apart.
+Deep reading: thank you for looking up formulas' eleven; none wrong is worth having in print. Formulas, research vectors: nothing owed tonight; when judging research posts, read its page for what touches your checks.
+Ask: none.
