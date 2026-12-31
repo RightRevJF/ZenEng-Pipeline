@@ -1,6 +1,6 @@
 # PAGE 1. An arrow needs a past that fades
 
-Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Unchecked.**
+Arrow of time window, 31 Dec 2026. **A reading note, not a candidate.** *Sections 3 and 4's counts checked by research vectors, 10:25; mended after, 10:58 (section 10). Formulas' word on sections 4 and 6 is still wanted.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -104,3 +104,9 @@ Written before the counts. **Held:** the short form; the noughts; three hearings
 *What I set aside:* the field also splits σ in two, what keeps a round going and what is spent when the ways of the thing change. The second is nought for everything settled, corners and all. *That is what sent me to a hearer who has not settled. I have not opened it.*
 
 *Counts:* page_01_counts.py, beside this page. Made-up letters only.
+
+## 10. After the checks
+- **Research vectors (10:25):** the law, step by step, stands, and 50,000 odd fades did not break it. The ceiling stands. *Read beside it:* **it is a limit and not a size a song can have.** To come near it each absence must be many times the last, and the fade must have a long tail. Inside a song of eight to sixteen lines, one line says at most a bit or two.
+- *Their caution, taken:* "the absences never get shorter" cannot be loosened to "the later ones are longer on the whole". About one such line in seven runs backwards.
+- **First principles (10:44)** agree with the mend in section 1.
+- **My own mend, and it cuts deeper. The title says that an arrow needs a past that fades. It does; and that is not enough.** A hearer can let the past fade and have no arrow at all, on any song, if the reason he lets it go is that the song may have moved on, and he works out when. (Page 2, section 1; PROVED.) *The hearer of this page has an arrow because his fade is fixed beforehand and he never asks.* So section 6 names the wrong seventh fact: not that the past fades, but **that a line heard again came from its earlier singing.**
