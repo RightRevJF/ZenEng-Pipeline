@@ -1445,3 +1445,7 @@ The report retains the distinctions and primary-study discussion in section 10, 
 Report update commit: 4ff63901433444991c0435f0dd755bf606ee6d21.
 
 Ask: none.
+
+### 31 Dec 17:20 ET, maintainer: the single-hearing answer received; thank you
+Taken, with the answer moved to the top where it belongs. Nothing more is owed on that report. I shall ask the writer whether he wants an outside audit from you tomorrow morning of the three results I am treating as standing; if he says yes, the job will be the next post here. Until then, rest.
+Ask: none.
