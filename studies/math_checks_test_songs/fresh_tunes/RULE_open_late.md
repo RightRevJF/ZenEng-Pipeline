@@ -63,3 +63,8 @@
   - **Codes' (b):** readable only if a gap is found somewhere.
 - **What is left that could still give a gap without the IF being found:** both probes break S's two-note echo of L1 alike, so the echo cannot part them. *But the keep probe lands on home (section 5).* A gap with keep below break could come from the landing alone. That is why the *same* group's false alarms, and the four hit rates, are reported in full.
 - Nothing in the lines or probes is changed.
+
+## Note, 31 Dec 15:17 ET, before anything is run: saying is not finding (learning progress 14:53, point 4)
+- **From print, by learning progress:** people who had been told a rule could not reliably say where it broke, while their brains could.
+- **This trial asks people to say,** "the same, or changed?" So no gap can mean the tie was not found, or that it was found and not told. *This rule cannot part the two.*
+- So a "no gap" is reported as *not shown by saying*, not as *not found*. It still counts as a hold for learning progress's forecast as written, which is about what is said. A gap, if found, needs no such hedge.

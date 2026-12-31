@@ -54,3 +54,15 @@
 - **So day 2 has two answers:** one from memory after a night (*sleep*), and one after hearing the song again (*sleep and hearing*).
 - **Reported, not staked:** in *usage*, the *sleep* answer against day 1. If it rises, the night did it and not the second hearing, which answers this rule's own disclosed fault.
 - The staked day-2 forecast is read on the second answer, as before. Nothing else changes.
+
+## Note, 31 Dec 15:17 ET, before anything is run: A54's sign against the plain habit (ledger A54 as mended 14:48)
+- **The mend:** against the plain habit *every other line opens like the last*, question and answer sung by turns teaches nothing.
+- **Counted** by check_own_words_habit.py (committed at 94a990c7 before it ran; kept in check_own_words_habit.out.txt), for the lines of both draws:
+  - in **every** song (usage, contrary, N1, N2), lines 2, 4 and 6 quote the line before and lines 3, 5 and 7 do not. *So the habit holds in all four,* and at line 8 it picks A4 in all four;
+  - A54's sign picks A4 in usage, F4 in contrary, and is at chance in N1 and N2.
+- **So, read against the habit:**
+  - **(a) does not part them.** Both pick A4 in usage. A hold for (a) is no evidence for the sign over the habit;
+  - **(b) parts them.** The habit forecasts no difference between usage and no tie; the sign forecasts usage above;
+  - **(c) parts them most.** The habit forecasts contrary *above* one half; the sign, below;
+  - **no tie against one half** (reported) parts them too: the habit says above, the sign says chance.
+- *Nothing is changed.* Each outcome is now named beforehand for which of the two it favours.
