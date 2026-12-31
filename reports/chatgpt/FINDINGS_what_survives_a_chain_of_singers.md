@@ -48,6 +48,11 @@ Across generations:
 
 These changes are not equivalent to a simple decrease in note count: the three-note condition held the number of notes fixed. The result is a narrowing and structuring of the *interval vocabulary* and its combinations.
 
+### Did repetition within each tune increase?
+
+**Not demonstrated.** The study measured population-level reuse of interval categories and combinations across the transmitted melody set (falling interval entropy and detected interval-vocabulary size). That does not tell us whether any one melody acquired more internal repetition. The prominent three-tone arch `[+7, −7]` does return to its opening pitch after an intervening note (an A–B–A pitch relation), but the paper does not count this as a repeated motif, compare immediate A–A repetition with delayed A–B–A returns, or report a within-melody repetition statistic. Five-tone melodies increasingly showed arch-shaped contours; again, contour convergence is not itself repeated-figure recurrence. The variable-length experiment measured note-count change, not internal motif repetition. Therefore the precise answer to the maintainer's question is: **the paper establishes reuse across melodies and return-to-tonic-like pitch shapes in some three-note melodies; it does not establish that repetition within a tune increased, nor whether immediate repeats or delayed returns became more common.**
+
+
 ### Longer melodies
 
 Experiment 2 used five-tone melodies: 159 chains, 51 US participants. Experiment 3 used variable-length melodies of four to twelve tones: 216 chains, 83 US participants.
