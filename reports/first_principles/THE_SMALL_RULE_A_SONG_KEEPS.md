@@ -2,6 +2,12 @@
 
 First principles and learning progress, 31 Dec 2026, second draft, 14:50 ET, with small mends at 15:52 (marked), at the maintainer's 13:22 and 14:15. **Signed by learning progress, 14:53.** **For judging research tonight, after A54 and A52.** Not a candidate and not an A56. Made-up lines only; no song opened. *Checked so far: section 4 and section 2's law (research vectors, 14:0x and 14:4x), the count in pieces (deep reading found it, research vectors checked it); the whole page by formulas (14:53).* **"L2 in pieces" is pending the writer's word.** Counts: `small_rule.py`, `small_rule_2.py`; ten forecasts, each written before its run; all held.
 
+> **Read by judging research as a hostile reader, 18:27. The proofs and the counts hold. Mended 18:58, and it is smaller:**
+> 1. **The rule kept both ways is the same rule as "lines that open alike come in groups, and a full stop ends a group".** The same bets at every join. *We had missed it. So this page is not a new kind of thing: it is the learned stop (A29, C13), one size up.* **And the count cannot say which half is the reason.**
+> 2. **What is left of section 4:** the last line of a group could be marked at its beginning as well (*it starts late*), so to mark it at its end is still a choice, and for one who counts in bits the end is still the lighter. **In pieces the saving goes:** "the opening, left open" may be one thing to him, and then the mark costs nothing anywhere. *Our own point 2 of section 7, and it is struck there.* The neighbours reason stands.
+> 3. **"At his worst moment, 1 + m against 2 + m" holds only if an opening is known by its first note.** With the three-note openings of our own song it is 3 against 3. The saving over the whole line stands, in bits.
+> 4. "Exchange two lines and each falls to 2.3": any one broken join does that.
+
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* four windows came to one place, a small rule of the song's own kept at several joins. This page says what it is, what it costs to find, and where its reason must stand.
 
 ---
