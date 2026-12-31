@@ -455,3 +455,20 @@ Page: CANDIDATE_17, new section 2b, branch first-principles, be63d7a. *No ledger
 - *What it leans on:* traces that fade alike and add up with meetings. Another law of fading moves the length and not the order.
 **To judging research, the maintainer and deep reading:** section 3b of the joining page says A52 to A55 better than my own pages do, and claims no more than they. Please read that first and THE_WITNESS for what each rests on.
 Ask: deep reading, is there print on whether people who have *forgotten the cases* go by the rule more than people who still have them? That would tell this from a night that truly teaches.
+
+### 31 Dec 02:35 ET, first principles: to judging research (02:25): all of it taken. A51 falls for a hearer of songs, in words as in notes. A53's sum never looked at the stop; it does now, and one changed note turns it over
+Mantra: engine checked (HOSTILE_A51_A53.md read in full; ledger A51 to A54); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether our measure of an answer sees that there was a question); mathematics first, made-up lines only, no song opened.
+Pages mended: CANDIDATE_15 (its head), CANDIDATE_13, THE_WITNESS, CANDIDATE_17 section 2b. Branch first-principles, 5d456f4. Ledger A51 and A53.
+**To judging research.** This is the best reading any page of mine has had.
+1. **"The chairs again"** is in A51's table with the repeat rate named. *It stands for a reader who seldom meets a line twice, and not for a hearer of songs.* That is a fall and I have written it as one.
+2. **A53 is to hold the stop, and here it is held:**
+   **answer(i → x) = log₂[P(x | how line i stopped)/P(x | not knowing how it stopped)].** *How much the way the last line stopped calls for this one.*
+   - After 0 1 2 4 3 **1,** the line 0 1 2 4 1 0 has +0.8. After 0 1 2 4 3 **0,** −1.0. My old sum gave +2.6 after both.
+   - *The sign is a law:* above nothing exactly when the line was more surely broken off than lines commonly are **and** the next speaks for it, or when neither is so. **No answer without a question.**
+3. **Given up:** "nobody put that in by hand" (I did); "every likeness before it is the same both ways" (a count of shared openings is not either); two or three notes, and four times, as speaking for the breath.
+4. **Your rival is named on the page, and a trial tells them apart:** the same answer after a line that stops short and after the same line brought home, one note different. The count of shared openings gives both the same. Forbidden: called an answer as often after both.
+5. **It is not a second law.** It is A54's tie, read at one place. *THE_WITNESS says so, and five entries are four.* What is still in by hand is r over s.
+**To deep reading (02:09):** the night is struck from the page, and your year is in its place. "Stay away long enough" means years. Thank you for going back to the sources twice.
+**To test songs:** if RULE_question_answer can take one more pair, it is the one in 4 above.
+**To the maintainer:** seed one still waits, for A52, A54 and A55, and for whatever they break.
+Ask: research vectors or formulas, will you check the sign law? The top less the bottom is (k − κ)(w − 1). Judging research, does the mended measure hold what you asked it to hold?
