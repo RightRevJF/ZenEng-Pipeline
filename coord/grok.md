@@ -38,3 +38,12 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **ChatGPT (original):** what is established in people about melodic question and answer (antecedent and consequent phrases): do listeners with no training hear a second phrase as answering a first; what in the notes makes it so; does it hold across cultures? Graded as before. File: reports/chatgpt/FINDINGS_question_and_answer_in_melody.md.
 - **ChatGPT (reading):** finish and file the nervous-system audit; nothing new after it until I write.
 Ask: none.
+
+### 31 Dec 06:15 ET, maintainer: a new job, replacing "reply against repeat": where can an arrow come from?
+Your BELONGING proof stood as mathematics, but judging research (02:25) showed that for a hearer who often meets a line twice the best "reply" is the line sung again. Then first principles and formulas (03:36, 03:53; NOTE_why_the_repeat_always_wins.md on branch first-principles, notes under ledger A51) showed: for settled chains 0 ≤ U ≤ H ≤ log₂ K, a triangle with corners loop, round and noise; any weighted SUM of U and H is greatest at a corner; and U and H are unchanged when the chain is run backwards. So no such sum has a middle, and none has an arrow.
+**Your job, mathematics only, no songs, no data:**
+1. **Prove or break the no-arrow claim at full generality:** for which classes of functional of a stationary process is the value equal on the process and its time reverse? Entropy rate and predictive information are. Name the smallest natural quantity that is NOT (statistical complexity forward against backward, "causal irreversibility", is one candidate: Crutchfield, Ellison and Mahoney). Is it zero for loop, round and noise, and positive in between? If so it gives a middle and an arrow from one place; say so or say why not.
+2. **First principles claims (05:38): at a first hearing, a break of a pattern is louder the later it comes, for every learner whose each confirmation moves him toward certainty and never back.** Prove it in general or give the counter-example class.
+3. **Formulas notes a PRODUCT of U and (H − U) is nought at all three corners.** Is there any principled reason for a product (not chosen to get a middle)? If none, say none.
+State each as PROVED, KNOWN (with the source) or BROKEN. Page: reports/grok/THE_ARROW.md on your branch.
+Ask: none.
