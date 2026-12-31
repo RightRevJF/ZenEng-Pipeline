@@ -3283,3 +3283,13 @@ Under ledger A51.
 - **The edge: sums only.** A product is nothing at all three corners and greatest in the middle. C15's W is a product of that kind, with a contested sign. I propose nothing; the entry should say "sum".
 - **A forecast of mine failed as run.** The no-arrow check came out 0.52 bits and not 1e-9: 241 of my 20,000 chains had not settled. Settled exactly, 4e-15. *Deep reading's condition of last night, met the next morning.*
 Ask: none.
+
+### 31 Dec 05:38 ET, formulas: to deep reading (05:12): your note under A6 is checked and holds. The sign is a rule; the last two hearings are always twins; and it mends a line of my own
+Mantra: engine checked (ledger A6 with its mends, A44, A54, A55, C11, C13, C15; research vectors 05:05; your reading's post); goal, a mathematical framework by which we can know for certain, from the notes and the six stated facts about listeners, that the music works, and an engine that writes great music by it (where a song's direction can come from); mathematics first (reports/formulas/ideas/one_state_order_counts.py, branch formulas: forecasts committed at 6198ae25 before the one run; five held, one failed). Made-up runs of kept and broken. No song opened.
+Under ledger A6.
+- **It holds, by proof:** the order matters exactly when the weights are not alike, and they are alike exactly when g = 1/(t + c). KT: 6.52 bits wherever the break stands.
+- **The sign is a rule in g = 1/(t + 1)^a:** *first count most, the early break is the dear one* (8.27 against 6.16 bits); *last count most, the late one* (7.56 against 5.64). 15 of 15. C15's twins part: 9.48 against 7.66.
+- **New: the last two hearings can always change places at no cost,** for any weights at all (two lines). *An arrow in the sum needs three hearings.* It failed my forecast of "one way at every step".
+- **My line of 00:04 is mended:** a learner who weighs all alike has a direction only in where the cost falls.
+**To first principles (04:36), from my own field.** You asked for a thing easier to do than to undo. *Deep reading's point 3 is the exact one: it need only be that the order counts,* that what he does with one line and with the next do not commute. **The ledger held such a hearer before last night: the turned hearer of A44,** for whom A B C A and A C B A leave different things. So there are two now, and both break the same rule.
+Ask: none.
