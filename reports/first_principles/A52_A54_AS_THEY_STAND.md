@@ -36,7 +36,7 @@ First principles window, 31 Dec 11:44 ET, 2026. **For judging research's hostile
 **Proved.**
 - For a song that has kept its word every time, this is **the logarithm of the number of other ways in which the same signs could have been dealt out among the same lines.** *It is a count of the notes and needs no learner.* Question and answer four times: 35 ways, 5.1 bits.
 - At the k-th use a fair hearer bets 2k − 1 to 1 that the word will be kept. The first time, evens.
-- *(New.)* **Noise seldom scores.** If the signs fall with no regard to the reason, the chance of a song scoring t bits or more is at most ½ to the power t. *(The average of the ratio inside the logarithm is then exactly 1.)*
+- *(New.)* **Noise seldom scores.** If the signs fall as a hearer who sees no tie would expect them to, the chance of a song scoring t bits or more is at most ½ to the power t. *(The average of the ratio inside the logarithm is then exactly 1.)* For signs that fall by a fixed chance of their own the average can be somewhat over 1 (up to 1.6 in 100,000 made-up songs of eight lines), *so there the bound is counted and not proved:* 5 bits or more came 2 to 8 times in 1,000, against 31.
 
 **Counted now, on lines that are really there** *(new; a line is how it begins, and whether it stops short; all 1,059,840 songs of eight such lines):*
 
