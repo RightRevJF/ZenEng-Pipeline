@@ -152,7 +152,7 @@ Three studies provide related evidence, but they measure different things. Keep 
 
 Penny Chiappe & Mark A. Schmuckler, “Phrasing Influences the Recognition of Melodies,” *Psychonomic Bulletin & Review* 4(2) (1997), 254–259. DOI: 10.3758/BF03209402. Open text preview: https://paperity.org/p/10445959/phrasing-influences-the-recognition-of-melodies
 
-**Read:** accessible full-text preview and methods/results excerpts.
+**Read:** full article PDF, including methods, results and discussion.
 
 - **People:** 18 University of Toronto students: nine trained listeners (minimum three years' instruction; mean 8.2 years) and nine untrained listeners (mean 0.2 years).
 - **Stimuli:** 34 unfamiliar Schumann songs, with piano-like synthesized timbre. Listeners heard a melody followed by a seven-note probe and judged whether the probe matched the melody's final seven notes.
@@ -174,7 +174,12 @@ Anna M. Unyk & James C. Carlsen, “The Influence of Expectancy on Melodic Perce
 
 ### 4.3 Boltz (1993): temporal position, periodicity and phrase endings
 
-Boltz's experiments show that listeners learn *when* a phrase-related event is likely to occur, not only which pitch is likely to occur. A deviant pitch change in a later variation is easier or harder to detect depending on whether it falls at a time and phrase-ending position that the initial context has made salient. This is evidence for temporal expectation, but it is not a simple early-note versus late-note surprise comparison.
+Marilyn G. Boltz, “The Generation of Temporal and Melodic Expectancies During Musical Listening,” *Perception & Psychophysics* 53(6) (1993), 585–600. DOI: 10.3758/BF03211736. **Full text read.**
+
+- **Experiment 1:** 32 Haverford undergraduates, all with at least four years of recent musical experience and currently playing an instrument. Six unfamiliar folk tunes were used. Each began with three phrases whose endings were prolonged tonic-triad notes; a final variation contained two isochronous phrases. The researchers manipulated whether the long accents recurred at an invariant or irregular beat periodicity, and whether they marked phrase-ending tonic-triad tones or non-tonic tones within a phrase. A pitch change could occur at two early control positions or at later positions in the final variation.
+- **Result:** deviations in the final variation were generally detected more accurately than early deviations, which Boltz attributes to recency. But there was an additional, specific benefit when the deviation fell at the temporally predictable phrase-ending point after an invariant accent pattern: mean accuracy at this TT locus was about 78%, compared with 60% at the NT locus and around chance at the early D1/D2 loci. The benefit did not occur merely because accents were periodic; the temporal accents also had to align with meaningful phrase-ending tonal relations.
+- **Experiment 2:** 24 musically sophisticated Haverford students heard eight folk tunes. The design dissociated temporal expectancy (a deviation at a predicted time) from melodic expectancy (a deviation at a phrase-ending tonal location). Deviations at the temporally predicted T locus were detected more accurately than at the melodic-only M locus; a location confirming both was also detected well. The locations of T and M were counterbalanced across tunes.
+- **Interpretation:** listeners learn not only what kind of event is likely, but when a structurally marked event should occur. The effect depends on the interaction of periodic timing and phrase-ending/tonal structure. However, this is still a change-detection/recognition experiment. It does not compare the same independently calibrated surprise early and late, nor measure subjective surprise or liking. The general recency effect and the extra benefit at an expected temporal/phrase locus are different mechanisms.
 
 ### Interim conclusion on surprise position
 
@@ -210,7 +215,7 @@ This shows that listeners can respond to deviations in unfamiliar music, but the
 
 ### 6.1 A score must be prefix-causal
 
-Let a melody be (x_1,x_2,ldots,x_T). A listener at time (t) has only heard the prefix (x_{1:t}). The internal state should therefore update sequentially:
+Let a melody be x₁, x₂, ..., x_T. A listener at time t has only heard the prefix x₁:t. The internal state should therefore update sequentially:
 
 A candidate sequential update is:
 
