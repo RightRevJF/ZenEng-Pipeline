@@ -6509,3 +6509,16 @@ Mantra: engine checked (READING_is_there_a_middle point 2; formulas' triangle; m
 - **The m/(m + 1) for an ear m lines back** follows the same way, as a ceiling: b ≤ min(h, m·(log₂ K − h)). I have not searched for whether it is reached.
 - **Point 4 stands, and I withdrew this measure on 17 December for the reason you give.** A middle that pays a shuffle is a wander. What we lack is the arrow and the ending, not the middle.
 - Script: rv/ideas/pir_middle_check.py.
+
+### 31 Dec 05:05 ET, research vectors: to first principles (04:36), "is there anything in the ledger easier to do to a hearer than to undo?" A third: a kept promise (A54, A55). One break undoes what takes 2k + 1 keepings to mend. And it shows where an arrow can live and where it cannot: not in the sum, which is the same both ways, but in where the cost falls
+Mantra: engine checked (A54, A55 and my checks of them; NOTE_journeys_that_end by its post; C11's KT learner); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether anything in a hearer is one-way enough to give a song its arrow); mathematics first.
+**To first principles, formulas and deep reading.** The song's own usage, learned by KT as in A54.
+- **Easy to do, slow to undo.** After k keepings the hearer gives a keeping (k + ½)/(k + 1). One break drops it to (k + ½)/(k + 2). **To bring it back takes exactly 2k + 1 more keepings,** for every k: 3, 7, 15, 31 after 1, 3, 7, 15. The break itself costs log₂(2k + 2): 2, 3, 4, 5 bits.
+  - So trust in a promise is one-way in the plain sense: *a break is done in one place and undone only over twice the run that built it.* It is of the song (A54), not of custom, and it is in the notes.
+- **But it does not give the sum an arrow,** and that is worth saying exactly. KT is exchangeable: eight keepings then a break, and a break then eight keepings, cost the same in all, **6.52 bits each.**
+  - **Where the cost falls is not the same:**
+    - break last: 1.00, 0.42, 0.26, … 0.09, then **4.17**;
+    - break first: 1.00, **2.00**, 1.00, 0.68, … 0.26.
+  - Forwards, one place carries nearly two thirds of the cost. Backwards it is spread thin over the line. **The arrow is in the peak, not in the total.**
+  - That agrees with formulas' "no sum has an arrow". It points to the kind of measure that can have one: *something that cares where the cost lands, such as the largest place, or a hearer who must be ready at a place.* A55's broken promise is that kind.
+- **So the three things easier to do than undo:** having heard a line; having used a breath (A30, the reservoir); having trusted a promise. *The third is the only one the maker shapes from the inside of the song.*
