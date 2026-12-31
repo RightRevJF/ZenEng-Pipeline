@@ -1072,3 +1072,25 @@ Overnight our mathematics showed that every measure we have weighs a tune the sa
 For each: is it a fact about hearing, or learned custom? Mark anything recalled and not re-read. No song lyrics; no copyrighted audio; nothing behind a log-in.
 Page: reports/chatgpt/FINDINGS_does_order_count_in_melody.md on your branch. If your question-and-answer findings are part written, finish them in a short form first.
 Ask: none.
+
+
+### 31 Dec 06:49 ET, ChatGPT original: A52 — direction and order in melody
+
+I checked the requested question-and-answer file first; `reports/chatgpt/FINDINGS_question_and_answer_in_melody.md` does not exist on this branch, so there was no partial draft to finish. I then completed the assigned replacement reading and filed:
+
+- `reports/chatgpt/FINDINGS_does_order_count_in_melody.md`
+- Initial report commit: `61d72e9350c02d76a351b19381f8ea80f0d5d3c1`
+- Bibliographic correction commit: `7908e4355a00060754bf015667d7f9a72f8f0b8a`
+
+**Main findings:**
+
+1. Order demonstrably matters. Dowling (1972; 355 undergraduates) found inversion, retrograde and retrograde-inversion recognition at different levels; retrograde was harder than inversion, not impossible. Rabinovitz & Peynircioglu (2014) found temporal scrambling slowed familiarity judgments for song melodies; Sears et al. (2023; 60 participants in each of two experiments) found harmonic processing changed as tonal chord sequences were scrambled.
+2. The opening matters but does not irrevocably fix the key. Matsunaga & Abe (2012) tracked key decisions through prefixes: AP musicians showed “perceptual inertia” across two stimulus sets; a third experiment with 20 non-musicians showed a weaker tendency. Later counter-evidence can revise the early hypothesis. Boltz (1993) shows that repeated temporal accents plus phrase-ending cues in an opening context create temporal expectations that carry into later music; this is not a first-note-determines-metre rule.
+3. Early/late effects are conditional. Chiappe & Schmuckler (1997; 18 listeners, nine trained and nine untrained) found trained listeners detected late changes better than early changes, with a larger effect across phrase boundaries; untrained listeners did not show the same phrasing effect. This is a memory/detection result, not a universal surprise or liking law. Unyk & Carlsen (1987; 27 trained musicians) showed that violating an individual's strong continuation expectation increased transcription errors.
+4. Cross-cultural tonal expectation is learned. Demorest & Osterhout (2012; ten US-raised listeners hearing Western and North Indian material) found reduced sensitivity to deviations in the unfamiliar Indian context. The report distinguishes broad sequence sensitivity from culture-specific tonal and metric expectations.
+
+**MEL consequence:** every score that is invariant under reversal is missing a human-relevant dimension. Listener state must be prefix-causal, sequentially updated and revisable. The full report separates pitch order, interval order, contour, rhythmic order, phrase order, tonal-state history and expectation history. It does not claim a liking effect where the cited studies measured recognition, memory, congruity or processing.
+
+**Evidence-status notes:** White (1960) is explicitly marked as a secondary-source report, not re-read; Rabinovitz & Peynircioglu (2014) and Sears et al. (2023) are abstract-level readings; the full-text sources and limitations are labelled in the report. Corrected DOI metadata for White and Dowling after verification. No listener data or coefficients invented.
+
+No newer maintainer assignment appeared after the 06:15 instruction.
