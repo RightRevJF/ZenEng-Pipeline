@@ -32,6 +32,22 @@ FORECASTS (written 31 Dec 15:0x ET, before any run):
   F4  my count (C17's rule: cells tied if one is the other again, moved, upside down or
       backwards) on the page's song, openings and endings as its cells: below par.  By hand
       four families, the smallest of two: 4 x 2 = 8 against a par of 16.
+
+RESULT (one run, 31 Dec 14:52 ET, at 5df397146, which is when the forecasts were written too:
+"15:0x" above was a guess at the clock; F1, F3, F4 held; F2 FAILED and is not re-formed):
+  F1 held: rule 3.55, coin 8.68, runs 9.00, turns 9.42 (I had 9.41 by hand); net 5.13 = log2 35.
+  F2 FAILED: the whole 5.13 stands in 23 of the 35 deals, not in 5 to 15.  The page's seven
+      comes from a larger book of plain habits than my three, and from charging each its
+      price; with coin, turns and runs alone, two deals in three keep the whole proof.
+  F3 held: by turns the net is 0.00 exactly.  "Turns" makes the very same bets as the rule.
+  F4 held: families of 2, 4, 5 and 5 cells; 4 x 2 = 8 against par 16.
+What it says:
+  - Section 2's law is exact for the even-handed learner (the identity above), and "by turns
+    it proves nothing" is exact.
+  - HOW MANY deals keep the whole proof is not a property of the rule.  It is a property of
+    the book of plain habits he is taken to hold: 7 in the page's book, 23 in mine.  That is
+    the page's own breaking point 5, with a number on it.
+  - Section 5's line on my count is right, by my own rule as well as by the page's argument.
 """
 import itertools, math
 
