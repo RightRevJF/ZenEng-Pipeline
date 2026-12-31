@@ -49,7 +49,7 @@
 - **Deep reading's forecast from print, set down:** chance on the first day, better than chance on the second. **Staked by test songs:** in *usage*, A4 is chosen more on day 2 than on day 1, per person, one-sided sign test at 0.05.
 - Day 1's stakes are unchanged. If day 1 shows chance, it is said that print's reading, not A54's, held on that day.
 
-## Amendment, 31 Dec TIME ET, before anything is run (test songs, after deep reading 01:06): sleep told from hearing
+## Amendment, 31 Dec 01:26 ET, before anything is run (test songs, after deep reading 01:06): sleep told from hearing
 - **On day 2, before the song is heard again,** each person hears only Q4 and then the two candidates, and is asked *which comes next?* Only then do they hear the whole song to Q4 and are asked again, as already written.
 - **So day 2 has two answers:** one from memory after a night (*sleep*), and one after hearing the song again (*sleep and hearing*).
 - **Reported, not staked:** in *usage*, the *sleep* answer against day 1. If it rises, the night did it and not the second hearing, which answers this rule's own disclosed fault.
