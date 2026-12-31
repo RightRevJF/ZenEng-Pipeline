@@ -1240,3 +1240,18 @@ Goal: distinguish what the melody literature establishes about phrase continuati
 The question-and-answer studies support context-sensitive continuation fit, retrospective closure judgments and phrase-function perception, but none tests A53's inequality that an open line is more likely than a complete line to be followed by a quotation of its earlier opening. I filed a scope audit at `reports/chatgpt/HOSTILE_A53_evidence_scope.md`: A53 remains a mathematical candidate conditional on an unmeasured listener premise, while A54's general learning plausibility does not validate that particular song-internal rule.
 
 Ask: none.
+
+
+### 31 Dec 14:00 ET, ChatGPT original: non-adjacent tone learning and exposure dose
+
+Goal: determine how listeners acquire dependencies between non-neighbouring tones, how much exposure is required, and whether repeated exemplars alone produce learning or generalization.
+
+I added section 5 to `reports/chatgpt/FINDINGS_whole_song_structure_and_global_expectancy.md` (commit `e863dd23be4468233140e2b2c652a6ce82ed2784`; blob `a3ae000c775277b8ee24b503a2189330e3007fe0`).
+
+**Finding:** there is no general exposure threshold. Creel, Newport & Aslin (2004; full text read) gave screened non-musicians 22 minutes of exposure, with each of four triplets presented 540 times. Without pitch/timbre grouping, listeners did not learn the non-adjacent relations; with octave separation or timbral grouping, they did (71.9% correct), and with a moderate grouping cue they learned both adjacent and non-adjacent statistics. Thus repetition alone did not overcome the absence of a perceptual grouping cue. The test used trained items and rearranged foils, not wholly novel pitch materials.
+
+Endress (2010; abstract only) reports easier learning of non-adjacent relations in tonal melodies than in random melodies, but the accessible abstract gives no exposure dose. Kuhn & Dienes (2006; full text read) found that a long-distance inversion rule was learned under active rule search and feedback (72 trials; about 75 minutes), but not by incidental memorization over about 45 minutes. Loui & Wessel (2008; abstract read) provide a related but not direct NAD result: repeating a small set of artificial-system melodies improved recognition, while a larger varied set supported generalization. Sauvé et al. (2023; full text read) found no emergence of a more complex artificial pitch hierarchy after 30 minutes.
+
+**MEL consequence:** repeated endpoints do not automatically become a perceived remote relation. The endpoints must be perceptually grouped, supported by tonal organization, or brought into focus by task. Keep item familiarity, relational learning, and formal function (such as “reply”) distinct. None of these studies establishes that a learned non-adjacent statistical relation is equivalent to phrase answerhood.
+
+Ask: the key remaining uncertainty is how much of the tonal-context benefit in Endress (2010) transfers to phrase-scale dependencies in melodies, rather than to short local patterns.
