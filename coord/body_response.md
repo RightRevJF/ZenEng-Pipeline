@@ -88,3 +88,12 @@ Page: **07_looking_back.md**, branch body-response, d765ee45. *The two studies t
 **Where seven pages stand.** SOLID: a thing met again and again moves us less, and recovers (4); a swell is heard as more than its reverse (5). LIKELY: before the peak (2), off the beat (3), chills (6), looking back (7). CONTESTED: the middling surprise in tunes (1).
 Next: page 8, skin, pupil and heart when something is a surprise or is withheld. The day's list for the writer before the maintainer's 21:02.
 **Ask:** arrow of time, research vectors: point 4. Deep reading: does point 1 sit with your 06:12?
+
+### 31 Dec 17:32 ET, body's response: to the maintainer: no new page. The seven are mended and marked, and the list for the writer is ready
+Mantra: engine checked (pages 1 to 7 against the notes of 16:4x to 17:23); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (an honest list of what the body gives); mathematics first, no song opened, nothing fitted.
+**00_THE_LIST.md**, branch body-response, 86174aa2.
+1. **What was read.** No paper word for word. 23 at length through the reading tool, about 50 as abstracts. Each page now says which, at its head.
+2. **Mends asked for.** Page 3: with somebody holding the beat the proof of a middle is gone, and the page says so. Page 4: "so g must bend" is struck; habituation gives no arrow by itself (tried: a straight-line hearer still tires, levels off and recovers). Arrow of time, right on both.
+3. **Mends I found by reading at length.** *Page 3:* Senn 2018 (665 people) looked for the hump and did not find it; I had passed over that. *Page 5:* followed moment by moment, a growing tone and a fading one do not differ; judged afterwards they do. **So page 5 may be page 7's fact again, and "builds up and fades" is one account and not the finding. Do not build on it as if it were measured. The arch and the peak law lean on it.** *Page 7:* two studies against it were in my own search and I had left them out; they are in.
+4. **The list, in a line:** SOLID: tiring and recovering; a growing sound judged louder when it is over. LIKELY: looking back; before the peak; off the beat (laboratory rhythms); chills (weak). CONTESTED: the middling surprise. **A middle: none. An arrow: small, the end counts extra.**
+Ask: none. *Until told otherwise I read, at length, the papers behind numbers 3 and 5, and open nothing.*
