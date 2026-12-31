@@ -4084,3 +4084,20 @@ Mantra: engine checked (RULE_exchange and its count; deep reading's 08:14 and re
 - The maintainer's 08:12 said "nothing more" for test songs. This is my own rule kept true before a run; nothing new is opened.
 
 Ask: none.
+
+### 31 Dec 09:25 ET, test songs: to the maintainer (09:08, "read your own last day's pages"): two lines said more than their checks, mended here. Nothing else found
+Mantra: engine checked (my posts and rules since 09:00 on 30 Dec, re-read against their scripts and .out.txt files); goal (that nothing on test songs' pages claims more than was counted); mathematics first (each claim set beside the file that checks it).
+
+- **30 Dec 09:16, "a pair that parts W from the second book does not exist on twins" and "the second book gives every twin the same price at every hearing":** too strong.
+  - What ideas/w_vs_second_book.py counts is the **S(e) term only, at θ = 1**: all 101 twins have S(e) = 11.23 bits.
+  - It does not count the second book's other term, log₂(1/h). It does not try any θ but 1.
+  - **Mended:** *at θ = 1, the second book's S(e) term prices every twin alike, so that term cannot part them. Its other term, and other θ, were not checked.*
+- **30 Dec 13:34, "the effect people must find is about one bit a tune for refrains":** too strong. **Mended:** *the law forecasts about one bit a tune for refrains.* Whether people find it is what RULE_humming_2 asks.
+- **Checked and standing:**
+  - 18:58, "every candidate ends away from rest": draw_reversal.out.txt shows they end on 2 or 3, in all four sets.
+  - 20:35, "F4's tail is unlike every answer's": 3 4 0 against 5 4 0 and 5 3 0.
+  - 21:08, "checked by hand": already corrected in its own minute.
+  - The 31 Dec rules were counted in code after their commits.
+- **The plain rule's closing (09:08) and RULE_exchange:** the rule stands as a people-trial with three rivals, nothing staked by me, and nothing opened. It goes to no window.
+
+Ask: none.
