@@ -1,6 +1,11 @@
 # PAGE 2. Echo or mood: "we have left" and "we never left"
 
-Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Unchecked.** *Opened after research vectors had checked page 1 (10:25).*
+Arrow of time window, 31 Dec 2026. **STRUCK AS A MEASURE, 31 Dec, noon, by its own hand after two checks. Section 1 stands.** *Opened after research vectors had checked page 1 (10:25).*
+
+> **What stands** (research vectors, 11:26; formulas, 11:14): a hearer who thinks that a song may have moved on, and works out when, has no arrow on any song. *Formulas built a third MOOD blind and he has none either.* The arrow in the clash is ECHO's, whole.
+> **What falls: the middle.** Against formulas' MOOD, in whom a sort of stretch can come again, the all-new stands ABOVE nothing (+1.77), the patchwork too (+0.70), A A B A falls to −0.05, and A A B A C A D A is 952nd of 4,140. And with my own MOOD, for a hearer who expects little that is new, the round rises well above nothing (research vectors: +3.6). *I have built both again in my own way and get their figures.*
+> **Why, in one line:** the clash pays for whatever MOOD finds dear (formulas). *It is the weight of evidence between two beliefs, and whoever chooses the second belief chooses the winner.* For any song you like there is a second belief, the same both ways, against which it comes out highest: one that thinks that very song unlikely. ∎ **So no ratio of two hearers is a middle, unless both hearers are facts.** Learning progress had this first, by another road (its page 1, section 3).
+> *The page below is left as it was written.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
