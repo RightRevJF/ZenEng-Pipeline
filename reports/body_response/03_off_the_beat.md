@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 4 papers (Witek 2014, Matthews 2019, Sioros 2014, Senn 2018; the last three read after the page was first posted, and two of them changed it). **Abstract only: 9.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 5 papers (Witek 2014, Matthews 2019, Sioros 2014, Senn 2018, Zalta 2024; the last four read after the page was first posted, and two of them changed it). **Abstract only: 9.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** the paper's Window 47 holds Witek 2014 as a band for the drums, taken from hit records. Ledger A24 gives the beat its reason (it is for the waits, when people sing together) and says plainly that it "does not say why a beat makes people want to move". A55 is the nearest law (a break tells only against what has been kept). **Not held anywhere:** that the *amount* off the beat does not settle it. The *placing* does.
 
@@ -19,7 +19,7 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 | Matthews and others 2019 | 201 | The same for rhythm. **Not for chords:** plain and middling chords came out alike |
 | Spiech and others 2022 | not in the abstract | The same. The pupil of the eye held up longer for the beats people rated higher |
 | Cameron and others 2023 | dancers, others, children of 3 to 6 | Dancers and people who do not dance put the top at **the same place** |
-| Zalta and others 2024 | not in the abstract | The same with **made-up tunes** |
+| Zalta and others 2024 | 66, then 29 | The same with **36 made-up tunes** over a steady drum. A clear hump in both groups |
 | Benson and others 2024 | 287 | The same, **even in the few who get no pleasure from music** (13 of them): lower marks all through, and the same hump |
 | Seeberg and others 2025 | 108 and 46 | The same when several drums share the work. **Nearly flat with a single drum** |
 | Klarlund and others 2026, not yet reviewed | Danish and Chinese listeners | The same in both, sharper in the Danes |
@@ -29,6 +29,7 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 - **The middling rhythms are often old favourites.** In Matthews 2019 (201 people) two of the three were well-known Cuban patterns. *Its authors say themselves that familiarity may have helped.*
 - Wöllner and others 2026: 192 people. The plain did as well as the middling; only the busy fell.
 - Céspedes-Guevara and others 2023: 76 people. Partly found.
+- **Senn and others 2024: two studies, asking how intricate a drum pattern *seemed*. No hump in either.** *(Added 31 December, 18:50; the abstract, not yet read at length. They hold that being off the beat and being intricate are two things.)*
 - A review now under way says the hump "has not been consistently observed" (Etani and others 2026).
 
 **The finding that matters most to us is about PLACING.** Sioros and others (2022) took short pieces with several players in them, took out all the pushed notes, and then had a machine push notes at random, in various amounts. The originals were liked better than the plain ones. **The random ones were "not as successful"** (the abstract; in a talk the authors went further and said no better than the plain). In the originals some players had held the beat (the back-beat never moved, the steady cymbal hardly) while others left it. The random pushing had spread the leaving over everybody. *An earlier study by the same group, with plain piano tunes, says the same: more than none is better, and there is "no simple relation" between how much and how good.*

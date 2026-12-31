@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up letters only.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 4 papers (Rankin 2009, which carries the law; van den Bosch 2013; the 2025 chills paper; Smart 2024). **Abstract only: 8,** all of them on liking. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 7 papers (Rankin 2009, which carries the law; van den Bosch 2013; the 2025 chills paper; Smart 2024; and, for a line, the spoken phrases of 2024, the loops of 2018 and the pieces heard twice of 2017). **Abstract only: 8,** Margulis 2013 among them, which is not open. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A44 (one-way things wear out; "what is wound up again between hearings"), A39 (aʲ, what he has still not got at the j-th hearing), A55; deep reading's READING_what_makes_him_come_back, 5 to 5c; "Human preference and lasting music" on wearing in and wearing out. The word *habituation* is nowhere in the ledger. **Not held:** the law by which a response tires and recovers, and that our equation has nothing in it that recovers.
 
@@ -57,9 +57,15 @@ The older marks "have been seen across all species studied". Later work finds th
 - **For a gain at first:** a spoken phrase, eight times running, came to sound *more* like song than with others between, and never fell off (2024). Difficult music made to repeat its own bits, at once or later, was liked better (2013).
 - **For tiring after that:** the ear let go of a short figure by its third time running, but not of one twice as long (2016). Left to stop a loop when they liked, people stopped from boredom in nearly half the trials, and a new instrument coming in kept them about twice as long (2018).
 
-> **So, for a line: the first return makes it more of a tune, and best at once. Then it tires, the short figure sooner. Something new coming in brings the ear back.** *(Deep reading's words.)*
+**Read again at length, 31 December, 18:50, at the maintainer's word. "The first return is a gain" says more than these papers do.**
+- **2024, the spoken phrases:** people were asked *only* how much a phrase sounded like song. **Nobody was asked whether they liked it.** At the second hearing it made no difference whether the phrase came straight back or after others. The two parted from the third on.
+- **2018, the loops** (98, 93 and 283 people; loops about the length of a line): tiring was *quick*. On average people chose to stop **during the second time round.** Boredom was the first reason, in nearly half the trials. New instruments coming in one by one kept them more than twice as long. The authors call tiring "the default". *Some stopped because they never liked it, so this is not tiring alone.*
+- **2013, the difficult music:** only the abstract is open to me. Its music was hard and strange to the hearers.
+- **2017, whole pieces heard twice** (26, 37 and 24 people): liked a little better the second time, all told; not the one that was liked already.
 
-**The law is SOLID. That it holds for a line in a song is LIKELY, and only after the first return.**
+> **So: a line that comes back again and again tires people, and soon. LIKELY. That its first return is LIKED better is shown for hard or strange music and not for a plain tune. THIN.**
+
+*What this touches:* any plan that needs a line sung twice running to cost nothing.
 
 ## 5. Does it follow from the six facts?
 **No.** L1 says when two things are the same to him. L2 says how much he can hold. Nothing says that the same thing at once is worth less to him. *That is one reason the loop wins everything we build.*
