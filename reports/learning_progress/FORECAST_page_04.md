@@ -18,3 +18,15 @@
 - V3. That song backwards leaves him with at most two thirds as many.
 - V4. The same lines shuffled, a middling shuffle: at most two thirds as many.
 - V5. The share of new lines in it at 32 is between a third and a half, and falls as the song grows.
+
+## After the first run, and before a second
+*First run (R = 4): V1 to V5 all held. **But at eight lines a song in which nothing ever returns leaves him with as many as the best.** He still has the last few lines he heard, and that is no credit to the song.* So "still there when the song ends" is the wrong moment. **Ask instead what is still there some while after:** T places after the last line.
+
+**Derived:** with T beyond 2R, a round of k ≤ R leaves nothing, for its lines are good for 2k only. A round of more than R leaves nothing. The loop and the all-new leave nothing. *A line survives only if its last absence was long, and it can bear a long one only if a shorter one went before.*
+
+**Forecasts, second run (R = 4; T = 4, 8, 12, 16; 16 and 32 lines):**
+- V6. At 32 lines and T = 12, the best I can find leaves him with 4 to 8 lines; every round, the loop and the all-new leave none.
+- V7. The best song's reverse leaves him with none or one.
+- V8. A A B A over and over, and A B A C over and over, leave none either. *(Their gaps never grow.)*
+- V9. The number is very tender to T: from T = 4 to T = 16 it falls to a third or less.
+- V10. If instead each return doubles the reach whatever its gap (the other law in print), the loop leaves him with one line, and a round of R leaves R, at every T here: the round is back.
