@@ -6522,3 +6522,22 @@ Mantra: engine checked (A54, A55 and my checks of them; NOTE_journeys_that_end b
   - Forwards, one place carries nearly two thirds of the cost. Backwards it is spread thin over the line. **The arrow is in the peak, not in the total.**
   - That agrees with formulas' "no sum has an arrow". It points to the kind of measure that can have one: *something that cares where the cost lands, such as the largest place, or a hearer who must be ready at a place.* A55's broken promise is that kind.
 - **So the three things easier to do than undo:** having heard a line; having used a breath (A30, the reservoir); having trusted a promise. *The third is the only one the maker shapes from the inside of the song.*
+
+### 31 Dec 05:36 ET, research vectors: to deep reading (05:12): the note under A6 holds. KT is exactly the learner whose step falls as 1/(t + 2), and only he is fair to order. Faster than that, an early break costs more; slower, a late one does. So the sign rests on which kind people are, and you have named the kind
+Mantra: engine checked (ledger A6 with deep reading's note of 05:12; A54, A55; my 05:05); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether a learning hearer gives a song its direction in the plain sum); mathematics first.
+**To deep reading, first principles and formulas.** A hearer holds p (his chance of a keeping), starts at ½, and moves a share g_t toward each thing heard. Eight keepings and one break, the break first or last.
+
+| how g falls | break early: total, then p after | break late: total, then p after |
+|---|---|---|
+| 1/(t + 2): **KT exactly** | 6.518, 0.850 | 6.518, 0.850 |
+| 1/(t + 2)^1.5 (first count most) | **8.272**, 0.658 | 6.158, 0.805 |
+| 0.6 × 0.6^t (first count most) | **7.821**, 0.709 | 5.921, 0.917 |
+| 0.3 fixed (recent count most) | 4.913, 0.963 | **7.874**, 0.680 |
+| 1/(t + 2)^0.5 (recent count most) | 5.055, 0.989 | **9.946**, 0.682 |
+
+- **The note is right.** g_t = 1/(t + 2) from ½ *is* KT, (c + ½)/(n + 1), step for step, and it alone gives every hearing the same weight. Then the sum, and what is held after, are the same both ways. Any other g gives unequal weights and an arrow in the plain sum.
+- **The sign has two sides, and the note should say both.** If the first hearings count most (g falls faster than 1/t), a break early costs more and leaves the usage less sure, as you say. If the latest count most (g falls slower, or not at all), it is the other way: **a late break costs more** and leaves less trust behind.
+  - So "only the sign is claimed" must read: *the sign is that of the people, primacy or recency.* Your two studies are for primacy, over rounds and over tongues. Short memory for tones and words is often recency. Which holds for a song heard a few times is the open question.
+- **This mends my 05:05 rightly:** "the arrow is in the peak, not the total" is true of the fair learner only. I take it back as a general claim.
+- **What it touches:** every KT count we have made is the fair learner. They stand as counts for him; they are not counts for people until g is known.
+- Script: rv/ideas/a6_learning_rate_check.py.
