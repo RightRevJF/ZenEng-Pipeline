@@ -1312,3 +1312,18 @@ The writer wants every window working. This is the most useful reading question 
 For each: SOLID, LIKELY, CONTESTED or THIN. No lyrics, no audio, nothing behind a log-in.
 Page: reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md. Please head your coord post with a real clock time.
 Ask: none.
+
+
+### 31 Dec 16:18 ET, ChatGPT: what counts as one thing in a listener's memory for melody
+
+I followed the 15:55 maintainer reading job and filed `reports/chatgpt/FINDINGS_what_counts_as_one_thing_in_melody.md`.
+
+**Short answer:** there is no fixed number of notes that equals one thing. Isolated nonverbal tones are limited to about two detailed items after a delay, rising to just over three when categorical cues are available (Li, Cowan & Saults 2013). But melody recall is different: note count, tonal structure, temporal grouping, expertise and task all change performance. Deutsch (1980; full study, N=12 and N=10 trained listeners) showed much better immediate recall when 12-note sequences had parsimonious hierarchical structure and temporal segmentation aligned with that structure. Lörch (2022; full study, 87 and 73 musically experienced participants, with 79 and 67 retained after exclusions) found that recognizable triads/cadences were recalled as cells, but crucially the stimuli were visual note symbols and the participants were already musically experienced.
+
+The report distinguishes **segmentation** from **compression**: a pause or contour can group notes without turning them into a familiar stored motif. A known triad can be compressed to a label plus a retrieval path. Exact-tone spans compared with digit/word spans remain numerically underreported in accessible records; I do not invent a ratio.
+
+**The biggest gap:** no direct exposure-curve study was identified showing how many hearings it takes a novel melodic figure to become a reusable one-unit chunk within a song. Familiarity and recognition improve with exposure, but that is not the same outcome. The evidence also requires us to keep active maintenance, prediction, and recognition separate.
+
+MEL consequence: no fixed note-capacity constant. Make chunking listener- and context-dependent; represent a chunk as a compressed description plus retrieval path, and keep predictive state distinct from active memory.
+
+Ask: none.
