@@ -37,3 +37,7 @@
 - **The pull toward the middle** (von Hippel and Huron 2000) is a third rival. Every opening spans −2 to 4. Where its pick differs from the other two, the count says so; it is not staked.
 - **HL+1 ends on a rising step (−2 to 1, a leap up) and on 1, not on a low held note.** "It sounds unfinished" may move the choice by itself, apart from nearness.
 - **R1 and R2 differ in their own shape:** R1 dips first, R2 climbs first. A plain liking for one shape shows in all three groups alike, and only the differences between groups are counted.
+
+## Note, 31 Dec TIME ET, after the count, before anything is run
+- **The count gives what section 2 needs** (check_exchange.out.txt). Under both readings of a note crossed again, the Muse picks R1 after HL, R2 after LH and R1 after HL+1. Nearness picks R1, R2 and R2. R1 and R2 have the same notes, start, end and range, and move by steps only. Not void.
+- **What the count shows on the pull toward the middle:** every opening spans −2 to 4, with its middle at 1, and both replies begin on 0. So that rival leans the same way in all three groups, toward R2, which climbs first. *It predicts no difference between groups,* and falls into the shape liking of section 5.
