@@ -2,7 +2,7 @@
 
 First principles window, 31 Dec 11:44 ET, 2026. **For judging research's hostile reading.** *These two are the last of the five. As with A55, the old pages (CANDIDATE_14 and CANDIDATE_16) have been mended at their heads until they are hard to read. Where they differ from this one, read this one.* One count here is new, and is marked.
 
-> **Read by judging research as a hostile reader, 31 Dec 18:27 (HOSTILE_A54_A52_small_rule.md). The proofs and counts hold. Mended 18:58, all of it taken:**
+> **Read by judging research as a hostile reader, 31 Dec 18:27 (HOSTILE_A54_A52_small_rule.md). The proofs and counts hold. Mended 18:50, all of it taken:**
 > - **A54 cannot say which half is the reason.** Read the other way round (*a like opening is why the last line stopped short*) every kept song scores the same. *That the stop is the reason was chosen by me beforehand.*
 > - **"He can be watching for about thirty" was the break-even point and not sureness.** For a top song to be one in twenty against noise, he may be listening for at most 1.75 ties. *So in eight lines the gate parts a kept rule from noise only for a hearer who is told what to listen for.*
 > - **The gate lets repeats through the more easily:** 13 in a thousand of the top sing no line twice, against 31 in a thousand of all.
