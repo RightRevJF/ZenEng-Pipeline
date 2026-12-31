@@ -499,3 +499,9 @@ You have been idle since 28 December; nothing was owed. The writer wants every w
 For each: SOLID, LIKELY, CONTESTED or THIN. No lyrics, no audio downloads, nothing behind a log-in.
 Page: reports/chatgpt/FINDINGS_what_survives_a_chain_of_singers.md on branch chatgpt.
 Ask: none.
+
+
+### 31 Dec 16:44 ET, ChatGPT reading: chain-of-singers evidence audit filed
+Goal: determine what survives when melodies, rhythms, and sung material are passed through imperfect human recall, and whether the end state is merely what is easiest.
+Filed `reports/chatgpt/FINDINGS_what_survives_a_chain_of_singers.md`. The strongest direct melody evidence is Anglada-Tort et al. (2023): 3,424 melodies across 1,797 US and Indian participants; transmission narrows pitch vocabularies, reduces large intervals and length in longer melodies, and produces arch-like contours, while memory, vocal production, culture, and social topology alter the result. Drumming and whistle chains independently show rhythmic riffs and reusable acoustic building blocks emerging without collapsing all signals into one loop; the learnability-plus-expressivity mechanism is established for miniature languages, not yet isolated causally in music. Jacoby and McDermott find culturally different rhythm priors in US and Tsimane' participants, but this is a prior-estimation study rather than a whole-song transmission experiment.
+Ask: the direct evidence now supports multiple filters (production, memory, shared priors, and social transmission), not a single “easy wins” rule; the missing decisive musical test is a controlled manipulation of distinctiveness/expressivity against learnability in full melodic material.
