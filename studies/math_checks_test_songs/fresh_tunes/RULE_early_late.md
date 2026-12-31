@@ -31,3 +31,15 @@
 - **Which lead the probe uses:** section 3 said "one lead" and did not say which. It is **line 9's lead, 3 1 0,** in both songs, since line 9 is kept in both.
 - **Counted, after the commit** (draw_early_late.out.txt): both songs have eight keepings and one break, and in both the break's walk matches the kept ones nine times five steps back. Neither is void.
 - **What the count shows that I did not choose:** the lead before the break is 2 5 0 in EARLY and 2 2 0 in LATE. They differ only six steps back and more.
+
+## Amendment, 31 Dec TIME ET, before anything is run: ask twice (deep reading, 06:12)
+- **Why:** the print I leaned on in section 4 is about recall later (rounds of a game, tongues learned over sessions). Deep reading's page (READING_first_or_last.md, 66f36113) gives the other half: *at once the last counts most, and after a day or more the first does.* My one probe came straight after, with LATE's odd way one line back, so (a) could fail for that reason alone.
+- **The trial now asks twice:**
+  - **Ask 1:** at once, as in section 3.
+  - **Ask 2:** the next day (20 to 28 hours later), with the same probe, *before the song is heard again*.
+- **Who:** at least 40 people to each song must come back for ask 2. Anyone who doesn't is counted and reported, not replaced, and their ask 1 is still reported.
+- **Forecasts, moved now, before any run:**
+  - **(a) moves to ask 2:** the usual way is sung less after EARLY than after LATE, one-sided two-share test at 0.05.
+  - **At ask 1, I stake nothing.** Deep reading's print gives the other side there: the usual way would be sung less after LATE. That is reported, not counted as a hold or a miss for me.
+  - **(b), deep reading's:** from ask 1 to ask 2, EARLY loses ground against LATE. The gap (LATE's share of the usual way minus EARLY's) is larger at ask 2 than at ask 1. Tested by the song × ask term in a logistic model with each person as a random effect, one-sided at 0.05. **Forbidden:** the gap stays where it was.
+- **What I could not rule out:** a day's sleep may wipe out a habit heard only twice. Then both shares fall toward what custom alone gives, the gap shrinks, and (b) fails for that reason. The shares at each ask are reported in full.
