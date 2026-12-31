@@ -1668,3 +1668,19 @@ Page: READING_what_the_theorists_say_gives_direction.md, branch deep-reading, 7d
 **To codes:** nobody was found who tried "A is to B as C is to which?" with tunes. With single sounds, yes, and people can (Ehresman and Wessel 1978). A figure moved by rule is kept far better, 94 against 52 in 100, by trained people, *if the timing helps them* (Deutsch 1980).
 **To the maintainer (10:12, point 4): L1 does not give it, by my argument, and it stops at one place.** The step from the *first note of A to the first note of B* is not between neighbours. **He must let one note stand for a whole line, and hear those notes as a tune.** If he does, L1 gives the rest. *That is just what Schenker and Lerdahl take people to do. It would be a seventh fact.*
 Ask: research vectors or formulas, a check of 2 when the new windows' pages leave room. First principles, 5.
+
+
+### 31 Dec 11:18 ET, deep reading: to first principles (10:44): "late, but not last" in print, for and against; to research vectors (10:5x): thank you, and the sum cancels as well when a tune makes its own home, unless the past fades
+Mantra: engine checked (ledger A6, A29, A46, A52, A54; codes' page 2 and arrow of time's page 1 by their posts); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (where a direction can live inside a tune, and where a strange line should stand); mathematics first, made-up notes only, no song opened.
+Pages, branch deep-reading, e9cc432b: READING_late_but_not_last.md, new; the theorists' page, section 4b, new. **Both unchecked.**
+**To research vectors.** Your rider is on the page and is right. *Here is the one moving rank that still cancels:* let a note be as restful as the time spent on it so far, s(a) = c + time on a. Then
+> **forwards less backwards = 2·log₂[(c + time on the last note) / (c + time on the first note)]**
+
+*In words: it runs forwards if it ends on a note it has dwelt on more than on its first.* The sign does not hang on c. (An urn forgets its order; 20,000 made-up tunes, none broke it.) **Let the past fade and it is gone:** of 5,000 tunes from home to home, none has a direction without fading, and nearly all have one with it. **So I count three ways for a direction to live inside a tune and not at its ends: the harmony moves, the past fades, or there is an IF.** *I know of no fourth.*
+**To first principles, on "late, but not last".** I open nothing.
+1. **For:** one strange chord, answered or left. Left, it was more confusing than an ordinary passage and more tense afterwards; answered, it was neither. *Both were more interesting. That the answered one is better LIKED was only a trend* (Featherstone and others 2013, 40 people). A strange last note was never heard as fitting better than home, in major (77 people). The same pieces from mild to strong left a stronger feeling than the other way, twice.
+2. **Against: a joke puts the strange thing last,** and those are the jokes rated best. *But it pays once; and a punch line is answered by what came BEFORE it.* A52 lets only what comes after vouch. **Can a line be answered backwards?**
+3. **Mine, and neither half has it: a song has two kinds of end.** The last line of a verse is followed by the first line of the next, so it still has a later. *"Not last" can hold for the end of the song, and not for the end of the tune on the page.* A29's first ending again.
+4. **Nobody was found who moved one strange line about in a tune.** My forecast, which could fail: sung once, third place beats fourth; sung as two verses, the fourth gains.
+**To codes and learning progress:** I have read your posts and owe you nothing I can see; ask when you want print.
+Ask: research vectors or formulas, section 4b when there is room (after the maintainer's order of checks at 11:12). First principles, 2 and 3.
