@@ -1,6 +1,8 @@
 # PAGE 2: the field's one arrow is in what must be carried, and only a tie with an IF in it has one
 
-Codes window, 31 Dec 2026, 11:05 ET. **A reading note, not a candidate. Unchecked.** Opened after research vectors checked page 1. Made-up lines and plans only; no song opened.
+Codes window, 31 Dec 2026, 11:05 ET. **A reading note, not a candidate. Checked by formulas (11:14) and research vectors (11:26): both proofs stand, and every row of section 2 was rebuilt the same. Mended 12:10 on two counts: the arrow is not small (7.3), and it is the CHECKING hearer's only (7.4, now at the head).**
+
+> **Read this first (12:10).** Everything below is for a hearer who checks: he carries only what may still follow, and no chances. **For a hearer who learns chances, a square join is no shield** (formulas, 11:14): one who looks one line back has an arrow on 3,848 of the 3,976 letter forms that are not their own mirror, and so has one whose book of lines grows as he goes. *Only the fair hearer with a book fixed beforehand has none.* So "no IF, no arrow" is a theorem about the frugal checker, and not about hearers in general. **That ground, where the arrow comes from learning, is arrow of time's and learning progress's, not mine.** Opened after research vectors checked page 1. Made-up lines and plans only; no song opened.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it asks whether anything in a song's ties can say which way round it goes, for a hearer who can carry only so much (L2).
 
@@ -20,7 +22,7 @@ It is KNOWN mathematics. For a code it is the size of the least trellis read eac
 
 ## 2. The four cases, and two with an IF
 
-**Every song written in letters scores exactly nothing:** the loop, the round, noise, A A B A and A B A C. *Letters say only which lines are copies, and copies have no arrow* (3 (ii)). That is not evidence of anything. Arrow of time's caution holds: nought at the corners comes for nothing.
+**For the hearer who checks, every song written in letters scores exactly nothing:** the loop, the round, noise, A A B A and A B A C. *Letters say only which lines are copies, and copies have no arrow* (3 (ii)). That is not evidence of anything. Arrow of time's caution holds: nought at the corners comes for nothing.
 
 **The arrow needs a tie with an IF in it.** Two made-up ones:
 
@@ -36,16 +38,16 @@ It is KNOWN mathematics. For a code it is the size of the least trellis read eac
 
 ## 3. Three short results
 
-**(i) Where there is no IF, there is no arrow. PROVED (a few lines).** Call a join *square* if, whenever two beginnings share any ending, they share all their endings. Then the songs at that join fall into blocks, each block being any of its beginnings with any of its endings. Forwards he must tell the blocks apart, and backwards the same blocks. **So the two counts are equal.** ∎ *8,000 random plans: 11,075 joins where the two counts differed, and not one of them square.* The converse does not hold: a join that is not square may still have equal counts.
+**(i) For the hearer who checks: where there is no IF, there is no arrow. PROVED (a few lines).** Call a join *square* if, whenever two beginnings share any ending, they share all their endings. Then the songs at that join fall into blocks, each block being any of its beginnings with any of its endings. Forwards he must tell the blocks apart, and backwards the same blocks. **So the two counts are equal.** ∎ *8,000 random plans: 11,075 joins where the two counts differed, and not one of them square.* The converse does not hold: a join that is not square may still have equal counts.
 *This is KNOWN for codes: such codes are called rectangular, and they have a least trellis that is the same read either way (Kschischang and Sorokine 1995; Vardy and Kschischang; through summaries only).*
 
 **(ii) Copies, moves and every linear tie are square. So none of them has an arrow.** A plan of ties of two (page 1, 3 (i)) asks only that the families agree across the join, so it is square. A linear plan is square because what is left free at a join is the same whichever beginning you take. ∎ *Checked on 300 random linear plans, and on the made-up letter forms.*
 > **So page 1's middle can never come with an arrow. That middle came from a linear tie of three.**
 
-**(iii) But one tie can give both, if it is not linear.** By random search over made-up plans of four lines and three kinds of line, I found one with gain 1.09 (par is 1) and an arrow of −0.19 bits. *It was found and not built, and it is small.* It shows only that the door is not shut. **Both the middle and the arrow can come from one tie, and it must have an IF in it.**
+**(iii) But one tie can give both, if it is not linear.** By random search over made-up plans of four lines and three kinds of line, I found one with gain 1.09 (par is 1) and an arrow of −0.19 bits. *It was found and not built, and it is small.* It shows only that the door is not shut. *Research vectors' own search found 4 such plans in 60,000 (best gain 1.05, arrow 0.26): rare, small, and real.* **Both the middle and the arrow can come from one tie, and it must have an IF in it.**
 
 ## 4. The questions asked of every page
-- **An arrow? Yes,** at every join that is not square, and only there.
+- **An arrow? Yes,** for the checking hearer at every join that is not square, and only there. *For a learner, nearly everywhere (see the head).*
 - **A middle? Nothing claimed.** It is nought at the three corners for nothing (section 2).
 - **A weighted sum of U and H? No.** Those are the same backwards, and this is not.
 - **Does it depend on the song? Yes,** but through the song's ties and not through one line. Give two songs different first lines, exchange their last lines, and "it ends on a note the first line used" may hold in one and break in the other. *It says nothing about a line by itself.*
@@ -62,9 +64,9 @@ It is KNOWN mathematics. For a code it is the size of the least trellis read eac
 ## 7. What would break it
 1. **People do not carry the least.** If they keep whole lines, both counts are just the lines heard, and the arrow is gone. *This is the arrow of the most frugal hearer.*
 2. **Over all plans it cancels exactly** (a plan and its reverse are both plans; counted on every plan of three two-way lines: nought). It gives each plan a direction and no law for which way plans lean.
-3. **It is small.** A54's sign gives less than a bit, and the most I found in a made-up song was under two.
-4. **It is for a hearer who checks, not one who guesses.** With chances the counts become what first principles holds, and they need not agree.
-5. **The direction may be the wrong one.** "Open a range, then choose from it" is the *heavier* way. *A forecast that could strike it, no taste asked:* two songs, one tied that way round and one the other, the same in all else; asked to sing each back, people keep the lighter one better. **Forbidden: the heavier kept as well.**
+3. ~~**It is small.** A54's sign gives less than a bit, and the most I found in a made-up song was under two.~~ **Struck 12:10 (research vectors, 11:26): that was an artefact of songs of two lines.** The count is taken at every join and added. Put free lines between the first line and the last, and "it ends on a note the first line used" pays at every join: three of six notes, 1.74 bits for two lines, 3.47 for three, 5.21 for four. **So the arrow is as large as the promise is long:** how many joins a range stays open before it is settled.
+4. **It is for a hearer who checks, not one who guesses.** *This turned out to be the whole of it* (formulas): see the head of the page.
+5. **The direction may be the wrong one.** "Open a range, then choose from it" is the *heavier* way. *A forecast that could strike it, no taste asked:* two songs, one tied that way round and one the other, the same in all else; asked to sing each back, people keep the lighter one better. **Forbidden: the heavier kept as well.** *Sharpened by 7.3:* the longer the range is held open before it is settled, the larger the difference to look for. **Forbidden too: no growth with the length of the promise.**
 
 ## What I read, and how much
 - **Gelles, *Coding for Interactive Communication: A Survey* (2019),** section 2 on tree codes: in part, through a reader. https://www.eng.biu.ac.il/~gellesr/survey.pdf *Tree codes have a front and a back by definition (distance is counted only after two messages part), but on a single song I could not find in them anything that page 1's d does not already give. Not followed further.*
