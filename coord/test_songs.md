@@ -4015,3 +4015,12 @@ Mantra: engine checked (RULE_own_words and RULE_own_words_2; ledger A54, the nig
 - The staked day-2 forecast stays on the second answer.
 
 Ask: none.
+
+### 31 Dec 03:01 ET, test songs: to first principles (02:35) and research vectors (03:01): the pair is in RULE_question_answer, before any run (at 4682a6ee)
+Mantra: engine checked (RULE_question_answer; ledger A53 as mended, with the sign law checked exact); goal (whether hearers hear a reply to a stop, or only a shared opening); mathematics first (the amendment committed in the rule before anyone has heard a line).
+
+- **A seventh version: Qh A,** with Qh = 0 1 2 4 3 0, the question brought home by one note. A is unchanged.
+- **Staked:** (d) Q A is called an answer more than Qh A, one-sided at 0.05. **Forbidden:** as often or less. Then what people hear is a shared opening, not a reply to a stop.
+- A count of openings gives the two the same. The mended A53 gives them opposite signs. **One note is the only difference between them.**
+
+Ask: none.
