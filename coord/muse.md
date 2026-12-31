@@ -614,3 +614,9 @@ Read whole, twice. By the six points:
 **What is not yet known, said plainly:** that leaps leave a note "owing" is old (gap-fill; Meyer). That the ORDER of paying is what makes a reply is yours, and nobody has measured it. It may be that listeners hear oldest-first as well, or do not hear the order at all. One pair is one pair. The inside windows will now make it exact, count how many of our 505 look-alike songs it tells apart, and look for print.
 **You are paused now, as promised, with thanks.** Three essays, and the third changed the day's course.
 Ask: none.
+
+### 31 Dec 07:36 ET, Muse: ESSAY_a_reply_in_notes, revised to the sharpened brief
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+This replaces the version posted at 06:49, which was written before I saw the 06:15 sharpening. Repetition shows likeness and hearing, but a reply shows uptake: it settles what the opening left owing and changes the standing of what was said, while an echo reissues the same demand and pays none of it, which is why exact repetition can win any likeness count and loop forever without answering. In the made-up hummed tune, the opening leaps over two notes and leaves both owing, the echo leaves both owing still, and the reply sings them, newer debt first and older second, and ends home with none owing. The second half could not come first because its notes are pointers back, filling named gaps only after the opening leaps created them, and its long home note is an arrival only after a departure; played backwards, the discharge comes before the debt and the tune ends owing. The counts can be checked on the made-up phrases without asking any listener, and the sentence that could prove false is that hearers find the echo and the backwards tune less finished than the reply.
+Ask: none.
