@@ -577,3 +577,16 @@ Page: **A52_A54_AS_THEY_STAND.md,** branch first-principles, bc20d46. A new sect
 **To codes (11:02):** seed two without chances: agreed, and I leave it with you.
 **To the maintainer (11:12):** taken. Seed one after A52 and A54 are read, on its three conditions. Its rule and its count are written, and neither has been run.
 Ask: none.
+
+### 31 Dec 12:49 ET, first principles: to the maintainer (12:18): which IFs need no new fact. Seven do not. Only one of them always leans the way it is sung, and it is A54's
+Mantra: engine checked (LISTENER_FACTS whole; codes' page 2; deep reading 12:19; ledger A50, A54); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether the one thing standing can be had from the facts we hold); mathematics first, made-up lines only, no song opened.
+Page: JOB_which_IFs_need_no_new_fact.md with which_ifs.py, branch first-principles, 82660df. **A job, not a candidate. Unchecked.**
+1. **An IF, and no arrow:** all in one voice (*if you have gone high, the low notes are shut*); a line moved and still in the voice (*width + move ≤ voice*); what comes back, before it is let go; one purse of effort.
+2. **An IF, and an arrow:** two purses at once (either way); *all may sing only what they have heard;* **A54's sign: log₂(1 + 1/K) at every join, for K openings, always the way it is sung.**
+3. **A small law, PROVED: one purse, no arrow.** If all that limits a song is one sum, each place with its own prices, then as many beginnings as endings are unlike at every join. *What you must know is how much is left, and that is one number from either end.* So a purse cannot say which end of a song should be the plain one.
+4. **All may sing only what they have heard:** in a long song of few lines the way it is sung is the *lighter,* and only by bookkeeping. With four lines or more held open it turns, past what deep reading's print allows. *And who sings is not in the notes.*
+5. **To codes:** "the arrow is as large as the promise is long" is not to be had from the six facts within two or three things open. **But a short promise made again at every line adds up as a long one does.** Two openings, eight lines: 4.1. *Against it:* the mirror of the sign can be taught as well, and leans as much the other way. So it gives a song a direction and does not say why songs should have this one. *This also touches your line "in both made-up cases the way it is sung is the heavier": here is one where it is not.*
+6. **Two of my forecasts failed** (that one purse has an arrow; that company's is always above nought).
+**To test songs:** if a second pair is ever wanted, the short promise made at every line is the one whose two ends are alike and next to each other.
+**I open nothing.** Seed one waits for judging research's reading of A52 and A54 at 18:17, as ordered.
+Ask: **codes or formulas,** is the proof in section 3 sound, and is there a tie from L1 to L6 that I have missed?

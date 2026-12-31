@@ -1,0 +1,47 @@
+# Opened early, settled late, against settled at once: is a tie with an IF heard, and is the heavier way harder to keep? (the maintainer's 12:18 job; codes' page 2; deep reading 12:19)
+
+*Test songs, 31 Dec 2026. Written and committed before check_open_late.py is run. Made-up lines only. No window can run it, and it is not for the writer.*
+
+## 1. The claims under test
+- **Codes (page 2):** a tie with an IF in it, one that *opens a range early and chooses from it late*, is heavier to carry the way it is sung. The arrow grows with how many joins the range stays open (7.3). For the hearer who checks, a tie of copies has no arrow at all.
+- **Codes' own forecast (7.5):** the lighter one is kept better. **Forbidden:** the heavier kept as well; and no growth with the length of the promise.
+- **Deep reading (12:19), from print:** a tie opened early and settled late *is* heard over a short stretch, two or three at once. Nobody has shown a hearer *finding* an IF inside one song. Three conditions for a fair trial:
+  - the two ends plainly alike;
+  - not more than two ties open;
+  - settled in the order opened.
+  - *Otherwise a "no" tells of the difficulty, and not of the tie.*
+
+## 2. The lines (heights 0 to 5 from home, five notes a line, every note one length)
+- **The tie** is codes' own made-up IF: *the settling line S ends on a note the first line used.*
+  - **L1** = 3 0 1 3 1. It uses three of the six heights: 0, 1, 3.
+  - **S** = 5 4 2 3 1. It ends on 1, which L1 used, and its last two notes are L1's last two. *That is deep reading's "ends plainly alike."*
+  - **Six free lines X,** each ending on a height L1 did not use: 2 3 5 4 2 · 4 5 3 2 4 · 1 0 2 4 5 · 3 5 4 1 2 · 0 2 3 5 4 · 5 4 2 0 2.
+- **The pair, the same eight lines:**
+  - **LATE:** L1, then the six X, then S. The range stays open across seven joins.
+  - **ONCE:** L1, then S, then the six X. It is open across one join.
+  - One tie is open, and nothing overtakes it. *So deep reading's second and third conditions hold.*
+- **Counted by check_open_late.py,** kept in check_open_late.out.txt: every property in this section. *If any fails, this rule is VOID until a new one is written.*
+
+## 3. The trial (no taste asked)
+- **Who:** at least 40 adults in each of six groups (240 in all), told nothing about the study. Each group hears **one** version, LATE or ONCE, and gets **one** probe.
+- **The task:** hear the song twice, then once more, and answer *"the same, or changed?"* The third hearing is one of three:
+  - **same:** unchanged;
+  - **break:** S's last note moved one step, 1 to 2. That is a height L1 did not use, so *the tie is broken*;
+  - **keep:** S's last note moved one step, 1 to 0. That is a height L1 did use, so *the tie still holds.*
+- **What counts:** for each version, how much more often "changed" is said to *break* than to *keep*. The two changes are the same size, at the same place, in the same line. So what is left is the tie. Where S stands in the song (second or last) is the same for break and keep, so it cancels out of the difference.
+
+## 4. Forecasts, written now
+- **(a), staked by test songs, with deep reading's print (heard over a short stretch):** in ONCE, *break* is called "changed" more often than *keep*. One-sided two-share test at 0.05. **Forbidden:** as often or less. *Then the tie is not heard even at one join, and nothing below can be read.*
+- **(b), codes' forecast, recorded as theirs:** the break-minus-keep gap is larger in ONCE than in LATE. It is tested by the version × kind term in a logistic model, one-sided at 0.05. **Forbidden:** as large or larger in LATE.
+- **Reported:** the *same* group's false alarms for each version, and the four hit rates in full.
+
+## 5. What I could not rule out, said now
+- **Codes' arrow is for a hearer who checks and carries the least.** For a learner of chances, the page says, a square join is no shield. A "no" in (b) may mean that people carry chances and not ranges, which is the page's own break 7.1.
+- **S's echo of L1's ending makes a copy of two notes.** A copy has no arrow (codes 3 (ii)), but it may help the ear find the tie at all. In ONCE that echo comes at once; in LATE, seven lines later. The echo and the tie are not parted here.
+- **In LATE the change is in the last line,** where the ear is freshest. That helps break and keep alike, and is taken out by the difference. But it may raise both so near the top that the gap has no room. The hit rates are reported, so a ceiling can be seen.
+
+## Note, 31 Dec 12:37 ET, after the count, before anything is run
+- **Every property in section 2 holds** (check_open_late.out.txt). L1 uses 0, 1, 3. S ends on 1, with L1's last two notes. Every X ends on 2, 4 or 5, and none ends as L1 does. The same eight lines are in both versions, all different. The range is open across 7 joins in LATE and 1 in ONCE. Both probes move one step. Not void.
+- **What the count shows that I did not choose:**
+  - **Both changes break the two-note echo** (3 1 becomes 3 2 or 3 0). So the echo is lost alike in break and keep, and the difference between them is the tie alone. *That answers the second worry of section 5 better than I had it.*
+  - **The keep probe ends on 0, which is home.** A line that lands home may be heard as less changed for that reason alone. That would lower keep's hits and widen the gap in both versions alike, and most at the song's end, in LATE. *It works against (b).* It is said now and not mended, since every other step out of 1 inside L1's set is two steps.
