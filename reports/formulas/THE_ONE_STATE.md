@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Twenty-fifth draft, 31 Dec 18:34 ET. The one update for 31 December.** One new section, 19. Nothing above it is changed.
+
 **Twenty-fourth draft, 30 Dec 18:35 ET. The one update for 30 December.** One new section, 18, says where the page stands tonight. Nothing above it is changed.
 
 **Twenty-third draft, 29 Dec 18:30 ET. The one update for 29 December.** One new section, 17, says where the page stands tonight. Nothing above it is changed.
@@ -902,4 +904,42 @@ The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this s
 - Section 17's faults stand: no rests, no lengths, no body, a weak reading of an end.
 
 **5. Open tomorrow.** What a tune leaves unsettled that sees WHERE and not how much (a home, A43), so that an answer could part twins; C15's check.
+
+## 19. Where the page stands on the night of 31 December
+The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this section says only what they mean for this page.
+
+**1. The writer's words today** (through the maintainer's file).
+- 08:15: say **"the join between phrases"**, not "a breath", for the place between two phrases. No seconds, no decimals.
+- 09:39: "the answer is more in the math than it is the music." New fields go to new windows: **arrow of time, learning progress, codes, handing on,** and at 15:22 ("Do it") **the body's response.**
+- 12:14: "Keep everyone working. Let's make a breakthrough."
+- 17:07: are we a slopocracy? The maintainer: shorter notes, one post an hour, say what was read in full, and an outside audit of whatever stands.
+- Standing: nothing is built toward the engine. No sentence for the engine was written today.
+
+**2. What fell.**
+- **A51, A53 and A55, as measures of a song, are each won by saying the same thing again** (judging research, 02:25 and 10:28).
+- **Every judge that adds up what each line gives is won by something that goes round** (first principles 16:53, PROVED, checked). Wider than the triangle of 03:53. Four ways out: not a sum; he learns for ever; it hangs on the song's chances; the song is short.
+- **The Muse's count** (C16): its premise, a passed-over note kept as wanting, is a fact we do not hold.
+- **The clash of echo and mood** (arrow of time, page 2): struck as a measure after a third MOOD was built blind.
+
+**3. What stands tonight.**
+- **Codes' walls:** copies never beat par; the middle begins at a tie of three; no IF, no arrow, for a hearer who checks.
+- **The small rule a song keeps** (first principles with learning progress; read by a hostile reader at 18:27, the proofs hold). *It chooses between two rules; it does not say a song with either is better than a song with none; and it is also "a full stop ends a group".*
+- **What he HOLDS is counted in pieces, what he AWAITS is weighed by chance** (deep reading). Pending the writer's word on L2.
+- **From measurement:** what he has just heard moves him less if it comes again at once, and gets its strength back when he has been elsewhere. A candidate, not added. *The first thing that puts the loop at the bottom.*
+- **A plan:** each line twice running, then the lines back later. Smaller after its checks. *The needs have to be told.*
+
+**4. What this window added** (each in the ledger).
+- **Under A6:** Kolmogorov's rule is for a settled chain. A learner who weighs every hearing alike has no arrow in the sum; first count most, the early break is the dear one; *the last two hearings can always change places at no cost.*
+- **Under A51:** the repeat, the round and noise are the corners of a triangle, and a weighted sum is greatest at a corner. **Sums only.** My sentence that the middle and the arrow must come from one place is WITHDRAWN.
+- **Under A53:** two orders of the same notes that begin alike for m notes differ by at most (n − m)(n − m − 1)/2 dear pairs. "Said which side is the better" is WITHDRAWN.
+- **The wall, five counts on one list** (C16, C17). Pairs of twins parted, of 413: the Muse's order 400, or none; the plan's marks 254; pieces 228; codes' gain on halves 206; anything read on whole lines, none. **No song of the 505 is above par. None of the five says which twin is the better.**
+- **Checks for the new windows:** a third MOOD (the clash pays for whatever MOOD finds dear); "square" is no shield for a hearer who learns; learning progress's middle stands in another build; the small rule's law is exact.
+- **Ten of my forecasts failed today.** Each is recorded where it failed and none was re-formed.
+
+**5. What it means for this page.**
+- **So far as this page adds up what each line gives, the law of what goes round covers it.** Its sums cannot place a song between the repeat and noise. Where it reads a peak or an end it is outside that law.
+- **Words:** "the join between phrases" from here on. Sections above that say "breath" for that place stand as written.
+- **What it holds should be counted in pieces,** if the writer grants the word. It counts in bits throughout.
+
+**6. Open tomorrow.** Where a line's needs come from; whether an outside audit leaves the small rule and the plan standing; the Muse's fork (can a note once sung be owed again?).
 

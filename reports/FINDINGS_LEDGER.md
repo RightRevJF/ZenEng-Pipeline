@@ -924,6 +924,11 @@ On made-up songs built to part them: C12's account (an end is heard where the op
 *Two more counts on the same list (formulas, 31 Dec 16:43 ET; reports/formulas/ideas/one_state_pieces_on_the_wall.py, branch formulas; four forecasts first, three held):*
 - **Which half is tied (deep reading's question):** B's first half in 56 of the 111 songs, its second half in 56, both in 1. *No favoured end.*
 - **Arrow of time's count of pieces (its page 6: a line weighs the fewest pieces it can be cut into, each one note or a stretch heard in an earlier line; "L2 in pieces, pending the writer's word"):** its figures come out in a second hand (2, 16, 57, 192, 238 songs at 10 to 14 pieces). **It parts 228 of the 413 pairs of twins** (I forecast 25 to 50 in 100; it is 55. FAILED). With the cost, 373 kinds and 275 songs alone. No arrow in any of the 505. *It says how much B is made of its A, and nothing of better.*
+*The plan put to the same list (formulas, 31 Dec 18:34 ET, at the maintainer's order of 17:25; reports/formulas/ideas/one_state_plan_on_the_wall.py, branch formulas; rule and four forecasts first; three held, one failed in half):*
+- **The plan** (arrow of time, smaller after its checks): each line twice running, then the lines back later.
+- **At the size of a line all 505 are alike:** A twice running and back, B once. *None parted.*
+- **At the size of a half, 12 songs have it,** every one with A = 5 4 2 3 1 0 (rows X X X X Y Y X X). The other 404 open X Y X Y, the plan's own second choice.
+- Its marks part 254 of the 413 pairs of twins (I forecast 60 to 200, and fewer than codes' gain. FAILED: more). *What parts them is only which halves happen to be kin. It does not say which twin is the better.*
 
 ---
 
