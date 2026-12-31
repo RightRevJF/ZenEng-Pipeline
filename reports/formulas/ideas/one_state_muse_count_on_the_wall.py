@@ -45,7 +45,32 @@ FORECASTS (written 31 Dec 07:4x ET, before any run):
   F6  reading W: "opened and then paid" alone makes fewer than half as many kinds as the
       count with the order in it.
 
-RESULT: (to be written after the one run)
+RESULT (one run, 31 Dec 07:28 ET, at 84a439b60; all six forecasts held; one expected figure was
+off by one: 413 pairs of twins, not 414):
+  F1 held.  Reading S: no pair in any of the 505; one kind; opened-and-paid gives 101 and 404.
+  F2 held.  Reading W: all 505 have a pair; the count takes 143 values (the largest kind 18).
+  F3 held.  413 pairs of twins under the cost, in 265 kinds; the count parts 400 of them (97
+      in 100).  Cost and count together: 492 kinds, and 479 of the 505 songs stand alone.
+  F4 held.  Every pair reverse: 3 songs.  No pair reverse: 30.
+  F5 held.  The song backwards has another count in 492 of 505 (97 in 100).
+  F6 held.  Opened-and-paid alone: 10 kinds against 143; it parts 279 of the 413 pairs.
+  Also: a song has 8.3 pairs on average: 2.5 reverse, 5.0 original, 0.7 left.  On these lines
+  the ORIGINAL order is twice as common as the reverse.
+LOOKED AT AFTERWARDS (not forecast):
+  The three songs with every pair reverse are  A = 4 5 3 2 1 0 with B = 4 5 0 1 2 3;
+  A = 5 4 3 2 0 1 with B = 4 2 3 0 1 5;  A = 5 4 3 2 0 1 with B = 4 5 0 1 2 3.
+  The first of them is one of the two songs A53 marked out last night (one_state_quote_and_cost.py).
+  A53's other song scores 3 reverse, 4 original.  Two songs and three among 505 would share
+  one by chance about once in 85 tries; it was not forecast, and it is one song.
+What it says:
+  - Everything turns on a thing the essay leaves unsaid: can a note that has been sung be owed
+    again?  If not (S, the words of its test), the count goes silent once every note has been
+    sung, which on the wall is after the first line: it tells no two of the 505 apart.  That
+    is so for any song: under S a song can open each of its notes once at most.
+  - If so (W, the essay's picture of the body), the count nearly takes the wall down: 479 of
+    505 stand alone.  And it has an arrow.
+  - The order and the debt are two things, as deep reading said: the debt alone parts two
+    thirds of the twins, the order the rest.
 """
 import itertools
 
