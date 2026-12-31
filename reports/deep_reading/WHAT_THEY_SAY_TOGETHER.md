@@ -128,7 +128,7 @@ It begins as the question began, goes another way, and comes home. *Backwards it
     log₂ C(2k − 1, k) bits after the k-th time:  0, 1.6, 3.3, 5.1
 
 The first time teaches nothing. A loop teaches nothing, and so does a song that never repeats: what never varies cannot be a sign. *Another line* does here what a mere return cannot. *Yours:* a few signs, each for one thing only, and such as custom has left free.
-*How sure:* the count is exact. People catch a plain habit in a moment. *A rule with an "if" in it they learned only on the second day, and it is the sleep that does it:* with tones too, people knew the ways of a run better after a night, though they had not heard it again. **A song goes on being learned after it has stopped.** So this may belong to the song that is known.
+*How sure:* the count is exact. People catch a plain habit in a moment. *A rule with an "if" in it they learned only on the second day, and it is the sleep that does it:* with tones too, people knew the ways of a run better after a night, though they had not heard it again. **A song goes on being learned after it has stopped.** So this may belong to the song that is known. *(And the tune itself stays: heard twice, it was known a week later as well as after ten minutes. Only its key and its pace had been let go. READING_what_goes_first_the_cases_or_the_rule.md.)*
 
 **4. Once, it breaks its word.** *"And here, not."*
 
