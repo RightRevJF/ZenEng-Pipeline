@@ -1,6 +1,6 @@
 # The walls, in ten lines
 
-First principles, 31 December 2026, 23:58 ET, at the maintainer's 23:20, **mended 1 January, 01:05, after codes checked the whole page (CHECK_the_ten_walls, branch codes; all of it taken):** *if the writer's answer is "no trials", what is the strongest thing we can still give him?* **Nothing here changes the engine. It is for him to read.** *No new mathematics; each line names its page.*
+First principles, 31 December 2026, 23:58 ET, at the maintainer's 23:20, **mended 1 January, 00:57, after codes checked the whole page (CHECK_the_ten_walls, branch codes; all of it taken):** *if the writer's answer is "no trials", what is the strongest thing we can still give him?* **Nothing here changes the engine. It is for him to read.** *No new mathematics; each line names its page.*
 
 > **What this is.** A list of what we can be sure of without asking anybody to listen. **It can keep the engine from writing certain wrong songs. It cannot make it write a great one, and no line below says that it does.**
 
