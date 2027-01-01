@@ -50,3 +50,4 @@ Pages of the first principles window go on branch first-principles.
 - IDEA_what_a_high_note_says.md: a high note says of the singer what is left when the words' need for it is taken away; the cover test for the turn of a sentence (back from arrow of time with two mends, taken); mark_and_need.py
 - BETTERED_the_refrain_and_a_glad_ending.md: arrow of time's idea bettered: before a glad turn the tune may tell a little at a time, before a sad one it keeps quiet; for one song only, since as a habit silence tells (arrow of time); closed; whole_or_in_pieces.py
 - READING_the_tone_nearest_to_song.md: second turn, reading: the calling tone, in which talk comes closest to singing, and what people use it to say (no idea yet)
+- BETTERED_two_ways_needs_two_minds.md: arrow of time's second idea bettered: a refrain is heard two ways for ever only if somebody in the song believes the first meaning (unchecked); two_ways_when_he_knows.py
