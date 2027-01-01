@@ -1,6 +1,6 @@
 # Reading notes: when the ending is known
 
-*Arrow of time, 1 January 2027, 14:19 ET. Notes for my second turn, which has begun and has no idea on paper yet. Read through a reader and not word for word. What I want to know: most songs are heard when their end is known already. What is left of a turn then?*
+*Arrow of time, 1 January 2027, 14:19 ET. Notes for my second turn; last added to 15:19. The idea that came of it is IDEA_two_ways_at_once.md. Read through a reader and not word for word. What I want to know: most songs are heard when their end is known already. What is left of a turn then?*
 
 | Read | What was done | What came out |
 |---|---|---|
@@ -9,7 +9,13 @@
 | Cabañas and others 2023, two thirds | 42 people; half saw the scene that tells what a character does not know | They spoke half as much again of what the characters *think* (31 words to 22), and not more of what they feel |
 | The Paradox of Suspense (Stanford encyclopedia), whole | a survey of four answers | none is safe. One scene is said to grip *more* the second time, when we know and she does not. It leaves music out |
 | Conrad and others 2018, at length | 204 people on the song they play most | **Songs that leave them bittersweet: 790 hearings on the average; happy ones 175.** Nearly nine in ten of the bittersweet feel a deep tie, against under six in ten. *Their own counts, from memory; most songs were happy ones* |
+| Leavitt and Christenfeld 2011, at length | 819 students, twelve stories by known writers, some told the end first | told beforehand, liked a little *more* (twists 6.2 to 5.8, mysteries 7.3 to 6.6, of ten). Told inside the story's own first paragraph: no difference |
+| Oad's thesis 2016, at length | 202 students, seven stories with a twist | told the end, liked neither more nor less; less suspense, and a long spoiler left them less moved. *It tells of two other studies that found spoilers harm* |
+| Hunter and others 2010, at length | 49 people, Bach re-made slow or quick, major or minor | slow and major, or quick and minor, is heard and felt as glad *and* sad; more in what they heard than in what they felt. *It was not liked the better for it* |
+| Dixon and others 1993, at length | 45 people, then 48, read a tale by Borges twice | better thought of the second time; a magazine story was not. Among frequent readers it hung on the teller's being unsure |
+| Kuijpers and Hakemulder 2018, at length | the same tale and two more, 97, 51 and 49 people | **It did not come again** for Borges, nor for a tale that turns at its very end. It did for a page of Rushdie, in both forms. What went with liking was feeling that one understood |
+| Russell and Levy 2012, nearly whole | long talks with 23 people who go back to books, films, places | they know what is coming and say so; they go for the layers, the details, and to see how they themselves have changed |
 
 **So far:** whether suspense outlives the knowing is CONTESTED. That liking does is likelier. *And the songs people go back to most are, by one study, the ones that feel two ways at once.*
 
-**Still to read:** the spoiler studies of 2011 and after; mixed feelings in music; one on what people hear in a song they know by heart.
+**And:** whether being told the end harms a story is CONTESTED, and the harm or good is small either way. *That answers my own strike on the first idea (ballads tell the ending first, and lose nothing).* Whether a second reading gives more is CONTESTED too.

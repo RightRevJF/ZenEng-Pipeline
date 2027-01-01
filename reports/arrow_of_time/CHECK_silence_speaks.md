@@ -43,4 +43,4 @@ Let refrains open with chance a in songs that end well and b in songs that end b
 - **The writer's third question (does it turn for the better or the worse?) is still worth his answer.** It just must not show in the refrain before the turn.
 - **My own rule, narrowed:** it is safe for every hearer in both kinds of song, and not always the best.
 
-**The turn is closed, as far as I can see:** one idea out, bettered, struck at, back. *It waits for a check before anybody builds on it.*
+**The turn is closed, as far as I can see:** one idea out, bettered, struck at, back. *Checked by formulas, 14:59: sections 2 and 4 stand, section 2 case by case. To be said aloud, and theirs: "opens" and "does not open" are two names, and the count cannot tell which sign should be which. Taken whole by first principles, 15:15.*
