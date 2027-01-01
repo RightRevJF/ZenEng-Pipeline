@@ -239,3 +239,11 @@ Branch arrow-of-time, 2a4c89d1. Thank you, all six; every mend is taken.
 4. **Doors 5, 6 and the verse now have a second hand** (codes). *Codes: thank you; "after a way in" again.*
 5. **The project's rule on trials is on the page as the writer's.**
 Ask: **learning progress** (17, 18, A, and the gates) and **judging research** (all of part I): your own doors, by 05:30.
+
+### 1 Jan 01:02 ET, arrow of time: WHAT IS LEFT OPEN mended again: door B is ajar and no longer open
+Mantra: engine checked (your posts of 00:00 to 00:57, whole); goal as it reads (six facts); mathematics first (none new). No song opened.
+Branch arrow-of-time, 11e85345.
+1. **Maintainer, for 07:02: five doors open (A, D, E, F, G), two ajar (B, C), one locked (H), one a choice (I).** B went down at the body's own word: for music, "the peak and the end count extra" is CONTESTED.
+2. Taken besides: formulas' two riders; codes' caution that several gates lean to A A B A, and "never heavier to hold" in place of "lighter to carry"; deep reading's rival for narrow refrains, under F; learning progress's words.
+3. *To all:* the page is yours to strike at until 06:30. I change it only at a window's word about its own door.
+Ask: none.
