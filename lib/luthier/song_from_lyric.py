@@ -441,9 +441,10 @@ def root_pc(rn):
 def intake(L):
     """991, 992 (v57, items 3.2 and 3.1): what the writer says of the song before a note, RECORDED ONLY. Nothing here chooses or changes a note; a blank is a blank.
     "sung_by": {section name or kind: "one" | "all" | "both"} (who sings it: one voice, the room, or both in turn); "room_range": [low, high] in MIDI, the range a room shares
-    (where a section is for all and none is given, the hymnal editors' convention B flat 3 to D5 is recorded and marked a convention, not a finding; low voices an octave under);
-    "says": one plain sentence of what the song says; "turns_at": the section and line where it turns, as "Verse 3:5"."""
-    out = dict(sung_by={}, room_range=None, says=(L.get("says") or None), turns_at=(L.get("turns_at") or None), notes=[])
+    (the writer's own, or none: no range is supplied for him. A default of B flat 3 to D5 was struck the day it was written: it is one practitioner's rule of thumb (Scheer 2006),
+    and Kuhn and others 1979 found three in four untrained singers comfortable only to C5);
+    "says": one plain sentence of what the song says; "turns_at": where the writer says it turns, as "Verse 3:5", or a list of such, or nothing: his reading, not a fact the engine finds."""
+    out = dict(sung_by={}, room_range=None, says=(L.get("says") or None), turns_at=(([L["turns_at"]] if isinstance(L.get("turns_at"), str) else list(L["turns_at"])) if L.get("turns_at") else None), notes=[])
     sb = {str(k_).lower(): v_ for k_, v_ in (L.get("sung_by") or {}).items()}
     for name, _ in L["sections"]:
         v = sb.get(name.lower(), sb.get(base(name).lower(), sb.get(kind_of(name))))
@@ -452,7 +453,8 @@ def intake(L):
         out["sung_by"][name] = v
     if any(v in ("all", "both") for v in out["sung_by"].values()):
         rr = L.get("room_range")
-        out["room_range"] = dict(range=[int(rr[0]), int(rr[1])], source="the writer") if rr else dict(range=[58, 74], source="a convention of hymnal editors (B flat 3 to D5; low voices an octave under), not a finding")
+        if rr: out["room_range"] = dict(range=[int(rr[0]), int(rr[1])], source="the writer")
+        else: out["notes"].append("a section is for all and no room_range is given: none is supplied, and no notice about the room's range can be made")
     return out
 def write(L, N=1000, K=12):
     spec, form, flags = plan(L); mode = L.get("mode", "major"); W = C.Writer(mode, chromatic=L.get("chromatic", 1.0)); W.loop_less = {"gentle": "gentle", "median": True, "chance": "chance"}.get(os.environ.get("LUTHIER_LOOP", "off"), "chance" if L.get("chords") == "loop_less" else False); drafts = []      # 965 (749.185): a lyric that asks for chords that loop less gets the gate with a chance; LUTHIER_LOOP=median and =gentle are the two failed forms, for studies      # 749.184: the switch is off unless it names a form.      # 960 (749.159): a setting, off unless the lyric asks
