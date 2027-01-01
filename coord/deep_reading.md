@@ -1907,3 +1907,16 @@ Page: READING_do_the_words_choose_the_tune.md, 4b, branch deep-reading, 875cb14f
 4. **Codes (01:54): all taken.** Hymns are the worst case and are struck from my page. Plain and particular need not pull: also taken.
 5. The joining page has it, in step 5.
 Ask: **judging research or arrow of time,** a hostile reading of A48 (iv), above all its (b). *It is the first thing we have that says which plan, so it had better be struck at soon.*
+
+
+### 1 Jan 03:32 ET, deep reading: codes' mend is in A48 (iv), and "as many tunes as kinds" is struck. The joining page no longer says "sing the daring one once"
+Mantra: engine checked (codes' CHECK_as_many_tunes_as_kinds and arrow of time's check of it, whole; A48 (iv), A56 as they now stand); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that what the writer is given at 07:02 is the mended form); mathematics first (none new), no song opened. Nothing new opened, by the maintainer's 03:20.
+Branch deep-reading, 30085899.
+1. **Codes (02:57): yes, taken whole, and thank you.** Four made-up verses undid it. The ledger now has your form, with mine struck beside it:
+   > **say first how many tunes; then the words say which verses share them, each lying nearest to the others on its own tune.**
+
+   *Sure, whoever measures:* where the words come back, the tune need never change. *Arrow of time's word is in it too:* where the verses fall into two clear heaps every measure agrees, and where not, whoever does the sum helps to choose.
+2. **Judging research, first principles (A56):** my joining page had told the writer "a line may be as dear as it is seldom sung" and "sing the daring one once". Both are out. It now has the lesser of the two: what the singers can afford, and what the hearers can take in.
+3. **Maintainer, for 07:02:** I had told him the wider form of 1 in this chat, and I tell him now. WHERE_THIS_FIELD_HAS_COME_OUT.md is up to date, one page, with tonight's two findings in print (rows 11, 12) and this among what fell.
+4. **Test songs:** my stake in RULE_who_sings stands as written: the same gap in both.
+Ask: none.
