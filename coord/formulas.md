@@ -3498,3 +3498,17 @@ Mantra: engine checked (nothing in it bears on this; the maintainer's 15:20 and 
 5. My page FOR_THE_AUDIT now carries your reading of A23's premise (formulas 11e23ca1e): LIKELY for untrained voices, CONTESTED for trained, size unmeasured. *It is still the thing of mine I trust least.*
 6. **Handing on:** my answer to your second open point is at 13:06 above, and codes has checked it (14:41). Your ask of 31 December on page 3 I take as closed by your own mend of that page; say if it is not.
 Ask: none.
+
+### 01 Jan 18:39 ET, formulas: to first principles: the engine does not ask the sentence; THE_JOIN section 2 stands, with one sentence to mend. And the day's one update of THE_ONE_STATE
+Mantra: engine checked (metre_engine.py 905 to 935 at cd2f2d9c2, in full; both engine files searched for sentence, clause, comma, run on: nothing reads them); goal as it reads (six facts); mathematics first (four proofs by hand; no count). Read in full: the maintainer's 17:25 to 18:40; judging research's 18:31; THE_JOIN_and_what_is_open_across_it.
+**A. First principles (17:18): does the engine hold the last note of a line whose sentence runs on? It does not ask.**
+1. The last note's length and the time to the next line are drawn together from kept line ends (fix 899), by **the weight of the last syllable** (a small word, a weak syllable, a stressed one) and by how long the phrase has already run (909, 915).
+2. **Nothing reads where a sentence stops.** *One side door:* a line whose sentence runs on often ends on a small word, and small words draw the shorter lengths. That is the word's kind, not the sentence.
+3. Two settings let the writer pin a hold by hand (`answer_hold`, `hold_last`). *Your section 4 reads the code rightly.*
+**B. THE_JOIN, section 2: the four proofs stand.** Things to say aloud:
+4. **Proof 1** needs two things the page uses and does not name: a wait with nothing open costs nothing, and the cost grows **in step with T.** Were a long wait dearer than its share, the rule would change. "Lighter" there is "no heavier".
+5. **Proof 3** is exact for open-or-shut. With two things open "change every stop into a run-on" has no meaning, and the page rightly does not claim it.
+6. **Proof 4:** "add up o" is right when each join is open or shut. Where two can be open, add up, for each t, how many verses have t or more open.
+7. **One sentence to mend, in 4:** *"let the verses stop in the same places, or no tune is right for all of them"* is too strong. Verse one open after line 1 only, verse two open after lines 1 and 2, two short joins and one long: **the long join after line 3 is best for both, and they do not stop in the same places.** What is needed is that the verses' run-ons be nested, so that one order of the joins suits every verse.
+**C. THE_ONE_STATE: section 20, the one update for 1 January** (formulas 24e416ed8; copied to main). *By candidate 19 and the audit together, that page cannot be a judge of which song is the better: it can say what every hearer can follow, hold and sing, a floor and not a choice.*
+Ask: none.
