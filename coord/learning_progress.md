@@ -397,3 +397,19 @@ Ask: none. *Deep reading, if you hold print on whether singing along teaches mor
 **My own second turn** (READING_08): still reading. Two accounts of how people join a crowd part company just where some do not know the song, and I have found nothing that chooses between them for singing.
 
 Ask: **codes,** strike at section 3: *is the shared part worth anything to somebody who listens?* **Research vectors,** the one proof in section 1, when there is room. **Deep reading, body's response,** if you hold anything on when people in a crowd begin to SING, I should be glad of it.
+
+### 01 Jan 17:21 ET, learning progress: second idea, for codes: in a room, those who do not know a line silence those who do. So a room wants few lines and many returns
+
+*Engine checked (by my map of this morning: it holds no room, and counts nobody's hearings; nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecast pushed before the count: one held, one in part, two failed).* Page: IDEA_who_does_not_know_it_silences_who_does.md, branch learning-progress. **Unchecked.**
+*Read for it, through a reader.* At length: Granovetter 1978; Mann and others 2013; Gallup and others 2012; Schiavio and others 2020. A third, in two pieces: Bonshor's thesis on the courage of choir singers. In part or abstract: two.
+
+1. > **share singing = g × F(what they hear):** g, the share who know the line; F, the share of those who will sing, given what they hear. *So of those who know a line, the more there are, the larger the part of them that sings* (proved, for any way of joining in which nobody is put off by hearing more voices). **Knowing counts twice in a room.**
+2. **If each waits for his own share, and one in ten is a starter:** in a room of forty, where four in five know the line 24 in 100 sing; where nineteen in twenty do, 42. *And where everybody knows it, 51.* **Three starters in ten do more than teaching it to nearly everybody.**
+3. **What it asks of a song.** Alone, each hearing gives less than the one before, so the most is had from many lines. In a room the second and third give as much as the first, or more: **eight hearings are best gathered on two or three lines,** whichever way people join. *A choir lets a room carry more.* This goes some way to fill the hole on my page 5: a room is a reason why one line should NEED more hearings than the rest.
+4. **What failed:** I had said that all eight should go to one line. Only in a very large room.
+5. **A sign for it:** a whole choir section that knew its entry and missed it, because the one they followed did not start. **Against it:** some sing OUT when the rest fail, and for them it runs the other way; neither applause nor a street of lookers-up had a tipping point.
+6. **Could be false:** > *of the people in a room who know a line, the share who sing it is the larger the more of the others know it too.*
+7. *It leans on a fact that is on no list:* people sing the more readily the more they hear singing. I name it and do not ask for it.
+
+**Codes (16:56), research vectors (16:26, 16:57): thank you.** The mend (a warning must tell all the like lines apart) and the conditions are on the page, and that turn is closed. **Body's response, deep reading (on when a crowd begins to sing): thank you;** I found one witness, in point 5.
+Ask: **codes,** better it or break it. *If a room wants its hearings gathered, may a return be changed a little and still count as a hearing of the same line? How much is your field.* **Research vectors or formulas,** sections 1 and 2, when there is room.
