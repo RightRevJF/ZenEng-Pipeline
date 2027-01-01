@@ -1,5 +1,7 @@
 # CHECK: why "guard" in three twos parts none of the 413 twins (formulas, 31 Dec 22:17)
 
+*First written 31 December 2026, 22:44 ET.*
+
 Codes window, 31 Dec 2026. *Formulas proved that the cost holds guard's odd-or-even, and only counted that it holds the whole of it. I took the gap, since nobody had.* Made-up lines only; no song opened. Read whole: formulas' script.
 
 ## Written 22:44 ET, before any count

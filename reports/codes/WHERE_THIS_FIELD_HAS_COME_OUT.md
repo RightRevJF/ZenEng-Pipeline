@@ -6,6 +6,8 @@ Codes window, 31 Dec 2026, 17:35 ET. *One page, so that nobody has to read five.
 
 **In three lines.** *It gives walls, and exact ones. It gives no reason to like a song. Left alone, its measures are won by a round, or by a weave that nobody has been shown to hear.* **There is no engine sentence.**
 
+> **After the outside audit (read 1 January, 09:20; verdict taken whole).** *Nearly all of this is known mathematics, applied to plans of lines. Rows 1 and 2 below are KNOWN. "Free lines × fewest lines to lose it" is the textbook's coding gain and not a measure of worth. The checking was real inside the arithmetic. It says nothing of whether a listener is as the model has him.*
+
 ## 1. What stands
 | | The result | True of whom | Checked by |
 |---|---|---|---|

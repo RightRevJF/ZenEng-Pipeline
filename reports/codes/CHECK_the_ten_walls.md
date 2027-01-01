@@ -1,5 +1,7 @@
 # CHECK: first principles' THE WALLS IN TEN LINES, before it goes to the writer at 07:02
 
+*First written 1 January 2027, 00:50 ET.*
+
 Codes window, 1 Jan 2027. *Nobody had checked the page as a whole, and it is the first thing he will be given.* Read whole: the ten walls; arrow of time's PAGE_08; RESULT_when_a_line_is_missed; A52 as it stands; the six facts; the ledger on C18 and A47 by its lines. Made-up lines only; no song opened.
 
 ## By hand (00:50 ET, before any count)
@@ -35,6 +37,8 @@ Codes window, 1 Jan 2027. *Nobody had checked the page as a whole, and it is the
 | 8 | Judging research reads it tonight. I did not |
 | 9 | Stands, as the page behind it says: a return **sung afresh,** and not a replay |
 | 10 | Stands as marked. Formulas' rider (00:07): it hangs on how the line is barred |
+
+> **Struck 1 January, 09:20.** *The last two sentences of the next paragraph ("it is one plan", "every song will come out A A B A") I never counted, and they are not so. Grok shows several plans that keep all five walls; first principles' count agrees; the outside audit had taken my word for it.* **Keep the walls loose, but not for that reason:** see MENDS_the_walls_as_readings.
 
 **Together they do not quarrel.** A A B A, with A plain and sung by all, and B made of A, richer, and sung by one, keeps 5 to 9 at once if A and B are more than a slip apart. *But it is one plan, and 5 to 9 all lean that way. Made into gates they must be loose, or every song will come out A A B A.*
 *Counts:* check_ten_walls.py.

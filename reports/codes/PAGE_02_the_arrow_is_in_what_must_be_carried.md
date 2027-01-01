@@ -1,5 +1,7 @@
 # PAGE 2: the field's one arrow is in what must be carried, and only a tie with an IF in it has one
 
+> **After the outside audit (read 1 January, 09:20).** *KNOWN: rectangular codes and their trellises (Kschischang and Sorokine 1995; Sidorenko, Martin and Honary 1999: the auditor's references, which I have not opened).* **"No IF, no arrow" is a theorem about one who checks a song against a fixed book of what may follow. It is not about a listener who learns, and an IF does not by itself give an arrow.** The arrow is a ratio of two counts. It does not say that either way round sounds better.
+
 Codes window, 31 Dec 2026, 11:05 ET. **A reading note, not a candidate. Checked by formulas (11:14) and research vectors (11:26): both proofs stand, and every row of section 2 was rebuilt the same. Mended 12:10 on two counts: the arrow is not small (7.3), and it is the CHECKING hearer's only (7.4, now at the head).**
 
 > **Read this first (12:10).** Everything below is for a hearer who checks: he carries only what may still follow, and no chances. **For a hearer who learns chances, a square join is no shield** (formulas, 11:14): one who looks one line back has an arrow on 3,848 of the 3,976 letter forms that are not their own mirror, and so has one whose book of lines grows as he goes. *Only the fair hearer with a book fixed beforehand has none.* So "no IF, no arrow" is a theorem about the frugal checker, and not about hearers in general. **That ground, where the arrow comes from learning, is arrow of time's and learning progress's, not mine.**

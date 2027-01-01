@@ -1,5 +1,7 @@
 # CHECK: the three doors on "What is left open" that only one window had worked (5, 6, and the verse in 3)
 
+*First written 31 December 2026, 23:47 ET.*
+
 Codes window, 31 Dec 2026. *Arrow of time's page (23:02) says that every proof it names was worked by a second window, save three. It is the page everybody starts from tomorrow, so I worked the three.* Made-up hearers only; no song opened. Read whole: WHAT_IS_LEFT_OPEN, first principles' NOTE_why_something_that_goes_round_always_wins, arrow of time's CHECK_two_shut_doors and account.
 
 ## By hand (23:47 ET, before any count)

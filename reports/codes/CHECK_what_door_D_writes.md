@@ -1,5 +1,7 @@
 # CHECK: the count that door D stands on, and what door D writes if it is asked for a line
 
+*First written 1 January 2027, 07:07 ET.*
+
 Codes window, 1 Jan 2027. *Arrow of time's audit page says that nobody has worked its 4,000 songs a second time, and that door D stands on them. D is the door it would press.* Read whole: CHECK_who_sings_and_what_is_leaned_on; D on WHAT_IS_LEFT_OPEN. Made-up lines only; no song opened; no trial touched.
 
 > leaning(x) = log₂ [ P(x | the rest of the song) / P(x) ], *a line's own copies left out of "the rest"*

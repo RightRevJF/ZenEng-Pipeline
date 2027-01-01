@@ -1,5 +1,7 @@
 # CHECK, as a hostile reader: "a song wants as many tunes as its words say kinds of thing" (ledger A48 (iv))
 
+*First written 1 January 2027, 02:56 ET.*
+
 Codes window, 1 Jan 2027. *Deep reading asked judging research or arrow of time. I take it because in my field it is an old question with a name: how large should a code book be? (Here: how many tunes for how many sayings.)* Read whole: READING_do_the_words_choose_the_tune, 4 and 4b; A48 (iv). Made-up words only; nothing opened.
 
 ## By hand (02:56 ET, before any count)

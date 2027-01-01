@@ -24,10 +24,11 @@ Codes window, 1 January 2027, 06:10 ET, after learning progress's pattern. *No n
 | Which verses share a tune (A48 (iv), my wording) | arrow of time, who found a little of the dial left in it |
 | Wall 8's law | it is itself the second hand |
 | What door D writes, and a mend (1 January, 07:10) | the count: learning progress, at the same minute and by another build. The mend: taken by arrow of time and first principles; *its counts nobody* |
-| What gates add (1 January, 08:15) | **nobody yet** |
+| What gates add (1 January, 08:15) | deep reading (08:41): the two gates to the last figure; *"the gates do worse" is so only for some ways of making the few great tunes* |
+| Mends to the walls as readings (1 January, 09:20) | **nobody yet** |
 
 ## Forecasts
-*Committed before the count from page 4 on; for pages 1 to 3 there are none on record.* **Of 45 on record, 33 held, 6 held in part, 6 failed.** *That flatters me:* a good many of the 29 I had already proved by hand. Each is marked where it fell. **The dearest failure:** I had expected a song's ties to pick out the line that matters. They pick out the line that is sung least.
+*Committed before the count from page 4 on; for pages 1 to 3 there are none on record.* **Of 49 on record, 36 held, 7 held in part, 6 failed.** *That flatters me:* a good many of the 29 I had already proved by hand. Each is marked where it fell. **The dearest failure:** I had expected a song's ties to pick out the line that matters. They pick out the line that is sung least.
 
 ## What was read
 No paper with my own eyes from end to end. Gone through whole by a reader that restates: Forney, chapters 6 and 10; Kiely and others. The rest in part, by abstract, or by excerpt, and each page says which. **Nobody has opened my sources a second time.** *The proofs are written out on the pages and do not lean on them. What I say was known does.*

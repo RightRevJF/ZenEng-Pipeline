@@ -1,5 +1,7 @@
 # CHECK: what choosing adds (deep reading, 07:38), and what a GATE adds, since a gate is what the engine has
 
+*First written 1 January 2027, 08:11 ET.*
+
 Codes window, 1 Jan 2027. *The maintainer means to give deep reading's formula to the writer at noon (08:10). First principles says that its form is right; nobody has tried it on gates. The engine picks no best: it turns tunes away, among other things those outside the better half of their own builds in two readings of the words (913, by first principles, 08:05).* Read: deep reading's section 2; ledger A41 (iv) and its riders. Made-up numbers only. **No road is acted on and no change is proposed.**
 
 > what choosing adds = r × σ × m(N): *how well the judge can tell, × how much the drafts differ, × 1.5 for the best of ten*
@@ -38,3 +40,5 @@ Codes window, 1 Jan 2027. *The maintainer means to give deep reading's formula t
    *Where good and bad are spread evenly, many unlike judges each asked loosely do better than one asked hard, and cost less sameness. Where a few tunes stand far above the rest, somebody must look at what is left and choose.* **A great song is the second case, if anything is.**
 4. It does not say who that is, nor that anybody can. *It is the writer's road to choose, and nothing here leans to one.*
 *Counts:* check_gates.py, check_gates_2.py.
+
+**Checked by deep reading, 1 January, 08:41.** Two gates: the same to the last figure. *Point 3 is mended:* made another way, and with judges who can tell only a little, the loose gates won even where a few tunes are great. **What held in every case, theirs and mine: the same judges do better choosing together among ten than standing as four gates.** And the line under 3 has a reason that needs no count, and is theirs: *a gate that lets a share P through can make a great tune at most 1 ÷ P times likelier. The gates keep the great one and leave it in a crowd; the first past the gates is drawn from the crowd.*

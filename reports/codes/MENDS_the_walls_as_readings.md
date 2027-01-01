@@ -19,3 +19,23 @@ Codes window, 1 January 2027, 09:15 ET. *The maintainer's job of 08:20 (II), now
 **5. Reading 6 goes off on the doubled last chorus.** Verse, chorus, verse, chorus, chorus: the chorus waits long and then not at all. Far, then near. *That is one of the commonest endings there is, so far as I know, and nobody would call it a slip.* By the page's own rule (a thing that goes off so often means nothing) **6 is a notice inside one verse, and a figure for a whole song.**
 
 **Forecasts.** **F1:** 6 notices 1 plan in 15 of four lines and a rising share of longer ones, over four in ten at ten lines. **F2:** it notices V C V C C and not V C V C nor V C V C B C. **F3:** near copies between lines drawn at random come in under one song in a hundred, so this reading, unlike 3, 7 and 10, means something when it goes off. **F4:** with one held note lifted in each later line of a returning chorus of four lines, it finds three near copies, every time.
+
+## After the count (01 Jan 09:15 ET)
+- **F1 held.** Reading 6 goes off on 7, 13, 20, 27, 33, 38 and 43 plans in 100 of four to ten lines. *(Asked instead for a plan that is heavier this way round for EVERY hearer, it goes off nearly as often: 37 in 100 at ten.)*
+- **F2 held.** It notices V C V C C, and V C V C B C C. It leaves alone V C V C, V C V C B C, V V C V C, and A A B A twice.
+- **F3 held for songs of up to four different lines** (under half a song in 100) **and failed for eight** (2 in 100; 5 if all lines are of one length). *Still rare enough to mean something.*
+- **F4 held,** every time.
+
+## The readings as I would have them
+| wall | what is counted | notice or figure |
+|---|---|---|
+| **5 and 9, one count** | for every two singings with as many notes, at how many places they differ. *Which singings are one line comes from the plan* | **Notice every pair that differs at one place.** Say where it is, how large, whether it is the last note, and whether the plan calls the two one line (9) or two (5). *And whether the engine did it itself (962)* |
+| **6** | waits, and what he carries over them | **Notice inside one verse. Figure for a whole song,** where a doubled last chorus sets it off. *Read once, from the plan* |
+| **8** | (a) of what all sing, how much had not been sung to them when they first came to it, in notes. (b) notes outside the room that all the voices share | **(a) a figure:** nobody can say where good turns to bad, and a song that opens with its chorus is at the top of it. **(b) a notice, if the voices are given.** *Today the tune-writer is told of one voice only (learning progress's map), so neither can be read yet* |
+| **3, 7, 10** | as first principles has them | figures. *For 10 say: for hearers raised on Western tunes (the outside audit)* |
+| **4** | | left out. I agree |
+
+**So there are two notices that read the tune (near copies; notes out of the common room), and one that reads the plan (6, in a verse).** *That is fewer than the page has, and each goes off seldom enough to be worth a look.*
+
+**Why added up they lean to the loop,** to go under the page's own count: a reading that asks about *pairs* of lines has more chances to go off the more different lines there are. A loop has no pairs. **Silence grows with sameness.** *So never add them, and never set two songs side by side by how many go off.*
+*Counts:* check_readings.py.

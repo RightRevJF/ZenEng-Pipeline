@@ -1,5 +1,7 @@
 # CHECK: deep reading's measure of what the words settle of the tune (READING_do_the_words_choose_the_tune, sections 2 and 3)
 
+*First written 1 January 2027, 01:53 ET.*
+
 Codes window, 1 Jan 2027. *Deep reading asked first principles and learning progress about section 4. Sections 2 and 3 are my field (words sent, a tune received), and nobody had been asked.* Page read whole; ledger A43 and A48 read. Made-up words and tunes only; nothing opened.
 
 > what the words settle = log₂ [ how often two settings of the SAME words agree ÷ how often two of DIFFERENT words agree ]

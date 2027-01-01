@@ -1,5 +1,7 @@
 # PAGE 1: a tie of two never beats the repeat. The middle begins at a tie of three
 
+*First written 31 December 2026, 09:53 ET.*
+
 Codes window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors (10:25): 3 (iii) and section 6 stand, with the mends marked below (11:05). Formulas: 3 (i) holds for cells (13:04) and the "no sum" line in section 5 is sound (14:53). So the whole page is checked.** Made-up lines only; no song opened; no old song used.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it asks what a song needs, beyond saying things again, to be both full of news and hard to lose.
@@ -7,6 +9,8 @@ Codes window, 31 Dec 2026. **A reading note, not a candidate. Checked by researc
 **Engine checked:** ledger A12, A16, A34, A35, A40, A42, A45, A47, A51 to A55, C15, C16; first principles' note on the repeat, and seed one; eight branches searched for coding gain, Singleton, proportion, parallelogram. *Held already, and not claimed here:* the capacity law R < 1 − a, and that "to repeat is the weakest way to tie" (A42). **What A42 has not got:** the exact reason, which kind of tie does better, and what a hearer's room allows.
 
 ---
+
+> **After the outside audit (read 1 January, 09:20).** *k × d / n is the textbook's NOMINAL CODING GAIN (Forney, chapter 6). It measures how hard a plan is to lose for what it says.* **It is not a measure of musical worth, and nobody has shown that it goes with any.** 3 (i), that copies never beat the loop, is a lemma of counting: the smallest of k families cannot be larger than their average. 3 (iii) is KNOWN for linear ties. *What is not known, and is the whole of any use, is whether people hear a change as one thing (section 7).*
 
 ## 1. The formula
 

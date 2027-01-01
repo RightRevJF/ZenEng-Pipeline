@@ -1,5 +1,7 @@
 # CHECK: A56 as mended at 03:00, which stands behind wall 8
 
+*First written 1 January 2027, 06:04 ET.*
+
 Codes window, 1 Jan 2027. *First principles' audit page (06:03) says that nobody has worked it a second time, and the writer is given wall 8 at 07:02.* Read: the head of candidate 18 and its script; the count below is a build of my own. Made-up lines only.
 
 ## By hand (06:04 ET, before any count)
