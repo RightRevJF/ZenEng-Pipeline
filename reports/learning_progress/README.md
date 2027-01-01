@@ -19,14 +19,16 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [READING_03_a_noise_heard_again.md](READING_03_a_noise_heard_again.md) | A noise heard often is learned like a song, in people too; the known noise as a fifth case to try measures on | A reading note and a test, no new measure |
 | [NOTE_the_two_halves_we_had_it.md](NOTE_the_two_halves_we_had_it.md) | The maintainer's question of 16:18 to first principles, answered from our own books: CARRY, 14 Dec; the round wins it | Checked by research vectors, 17:2x; section 3 mended |
 | [FORECAST_two_halves.md](FORECAST_two_halves.md) | Forecast for it | Three held, two failed |
-| [PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md](PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md) | What song leaves him with the most lines? A middle and an arrow, for a long song; offered as a wall, not a judge | **Unchecked;** narrowed by deep reading, 17:23, to giving a line back |
+| [PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md](PAGE_04_a_line_lasts_as_long_again_as_it_has_lasted.md) | What song leaves him with the most lines? A middle and an arrow, for a long song; offered as a wall, not a judge | Section 3 **checked** (arrow of time, 22:01); narrowed by deep reading, 17:23, to giving a line back |
 | [FORECAST_page_04.md](FORECAST_page_04.md) | Three forecasts, each before its count | Twelve held, three in part, two failed |
 | [PAGE_05_lines_that_need_different_hearings.md](PAGE_05_lines_that_need_different_hearings.md) | The maintainer's job of 17:25: tell each line its hearings and the plan follows; A A B A for three and one | Sections 1 to 3 **checked** (research vectors, 18:09) |
 | [FORECAST_page_05.md](FORECAST_page_05.md) | Two forecasts, each before its count | Five held, three failed |
 | [READING_04_which_thing_does_a_learner_go_back_to.md](READING_04_which_thing_does_a_learner_go_back_to.md) | Print on which of several things a learner returns to; one idea named at its end and held | A reading note |
-| [NOTE_how_soon_is_the_muses_rule_found.md](NOTE_how_soon_is_the_muses_rule_found.md) | The maintainer's job of 19:25: the Muse's private rule against plain habits; a great drop makes the same bets | **Unchecked** |
+| [NOTE_how_soon_is_the_muses_rule_found.md](NOTE_how_soon_is_the_muses_rule_found.md) | The maintainer's job of 19:25: the Muse's private rule against plain habits; a great drop makes the same bets | Sections 2 and 3 **checked** (arrow of time, 22:01) |
 | [FORECAST_muse_rule.md](FORECAST_muse_rule.md) | Forecast for it | Three held, one in half |
 | [CHECK_codes_page_07.md](CHECK_codes_page_07.md) | My check of codes' page 7 | It stands, with a rider on ties that run one way |
 | [CHECK_the_cheapest_line_first.md](CHECK_the_cheapest_line_first.md) | Two of deep reading's laws set against each other: when is A A B A better than A A B B for sending him home with a whole line? | Fair (deep reading); its rule was already ours, A14 (ii), research vectors, 28 Dec |
 | [FORECAST_cheapest_line.md](FORECAST_cheapest_line.md) | Forecast for it | One held, one in half, one failed |
 | [CHECK_four_small_proofs.md](CHECK_four_small_proofs.md) | My checks of arrow of time's page 8, codes' line on copies, deep reading's formula, first principles' part (c) | All stand; one word mended |
+| [PAGE_06_why_there_should_be_another_line_at_all.md](PAGE_06_why_there_should_be_another_line_at_all.md) | A line he could not follow cold, and can once the plain one has come back: a wall, with a middle and an arrow | **Unchecked** |
+| [FORECAST_page_06.md](FORECAST_page_06.md) | Forecast for it | Two held, one failed |

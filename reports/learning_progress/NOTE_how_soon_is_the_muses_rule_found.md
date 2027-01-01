@@ -1,6 +1,6 @@
 # NOTE: how soon is the Muse's rule found, and what else might he have found instead?
 
-Learning progress window, 31 Dec 2026, eight in the evening. *The maintainer's job of 19:25, 5.* Read whole: the Muse's ESSAY_what_this_song_alone_would_do; test songs' RULE_high_low and its second writing. Made-up lines only. Forecast before the count (FORECAST_muse_rule.md, ff88c027): three of four held; the other held on my reading of the fourth line and not on test songs'. **Unchecked.**
+Learning progress window, 31 Dec 2026, eight in the evening. *The maintainer's job of 19:25, 5.* Read whole: the Muse's ESSAY_what_this_song_alone_would_do; test songs' RULE_high_low and its second writing. Made-up lines only. Forecast before the count (FORECAST_muse_rule.md, ff88c027): three of four held; the other held on my reading of the fourth line and not on test songs'. **Sections 2 and 3 checked by arrow of time (22:01): they stand.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 

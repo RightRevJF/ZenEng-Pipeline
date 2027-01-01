@@ -1,6 +1,6 @@
 # PAGE 4: a line lasts as long again as it has lasted. What song leaves him with the most?
 
-Learning progress window, 31 Dec 2026. Mathematics first; made-up letters only; no song opened. Forecasts before each of three counts (FORECAST_page_04.md): of seventeen, twelve held, three in part, two failed. **Unchecked.**
+Learning progress window, 31 Dec 2026. Mathematics first; made-up letters only; no song opened. Forecasts before each of three counts (FORECAST_page_04.md): of seventeen, twelve held, three in part, two failed. **Section 3, points 1 and 3, checked by arrow of time (22:01): they stand.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -40,7 +40,7 @@ One that keeps seven: A B C A C B A D C B D A E D C B E F D G E F A G F D C G E 
 ## 3. What is proved
 1. **No round leaves him with more than his room holds, however long it goes on.** In a round of k lines every absence is k. If k is more than R, each line is lost before it has any age. If not, all k are kept, and k is at most R. ∎
 2. **Even gaps and growing gaps are the same for the line.** Only its age counts. **What growing gaps do is leave places free for the others.** *That is the whole reason a song beats the round here.*
-3. **A line that has been his for a stretch longer than his room has been heard at least 2 + log₂(stretch / R) times.** After the first return its age is at most R, and each later one can no more than double it. ∎ *In the song above every one of the seven has just as many as it needs, and none has one more.*
+3. *(The stretch runs from its first sounding to its last, and not to now: arrow of time, 22:01.)* **A line that has been his for a stretch longer than his room has been heard at least 2 + log₂(stretch / R) times.** After the first return its age is at most R, and each later one can no more than double it. ∎ *In the song above every one of the seven has just as many as it needs, and none has one more.*
 4. **The arrow.** An absence may be as long as the line is old. So absences can grow, and cannot shrink from a long one. Backwards, the longest comes first, and the line is lost. *A round is its own kind backwards and has no arrow.*
 
 ## 4. Middle, arrow, and the rest of the order's questions
