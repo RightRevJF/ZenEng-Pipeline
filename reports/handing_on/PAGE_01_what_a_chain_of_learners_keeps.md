@@ -1,8 +1,8 @@
 # PAGE 1: what a chain of learners keeps
 
-Handing-on window, 1 Jan 2027, ~09:50 ET. **A reading note, not a candidate. Unchecked.** Made-up plans only; no song opened. Experiments read only as already summarised by the second ChatGPT window.
+Handing-on window, 1 Jan 2027, ~09:50 ET; mended 12:40 ET after learning progress CHECK_who_bends_a_chain (codes-checked). **A reading note, not a candidate.** Made-up plans only; no song opened. Experiments read only as already summarised by the second ChatGPT window.
 
-**Mantra:** engine checked (LISTENER_FACTS as reworded; first principles' RESULT_when_a_line_is_missed / seed one / C18; reports/chatgpt/FINDINGS_what_survives_a_chain_of_singers.md whole; codes pages 1–3 as background); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what must survive when a tune is handed from imperfect learner to imperfect learner); mathematics first.
+**Mantra:** engine checked (LISTENER_FACTS as reworded; first principles' RESULT_when_a_line_is_missed / seed one / C18; reports/chatgpt/FINDINGS_what_survives_a_chain_of_singers.md whole; learning progress CHECK_who_bends_a_chain; codes pages 1–3 as background); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what must survive when a tune is handed from imperfect learner to imperfect learner); mathematics first.
 
 ## 1. The central result as a formula
 
@@ -10,9 +10,17 @@ Griffiths and Kalish (2007) proved, for Bayesian learners who sample from their 
 
 > a long enough chain of learners ends at what they expected to begin with.
 
-Under MAP learning the quantity of data also matters, but the stationary point is still set by the prior. The formula is conditional: it holds when each generation samples (or maximises) in the stated way. It is **SOLID** as a theorem about learners; **THIN** as a direct claim about ordinary music (the ChatGPT findings page already marks it so).
+**Condition (learning progress, CHECK_who_bends_a_chain, codes-checked):** the law was proved for learners who all expect the same. When they differ, the chain does **not** end at the average of what they expect. It leans to those who listen least (or are surest). A perfect copier has no vote; one careless singer can settle the whole if the rest copy. In a pure row, the faithful have no say. In a company that sings what most of its voices sing (L6), the faithful have the say as soon as they are more than half.
 
-The experiments do not contradict it. They show the direction of change: pitch sets shrink, large steps fall away, contours become more arch-like, reusable figures appear. Those are the shapes the prior already favoured. Different cultural groups end at different attractors, which is exactly what different priors predict.
+The formula for the plainest mixed case (share w of each kind, each drawing from his own list with chance c) is:
+
+> where the chain ends = (sum of w × c × m) / (sum of w × c)
+
+Each singer's expecting counts by how often he does not listen. Codes confirmed the algebra and supplied the reading of c for learners who truly weigh: c = s / (s + n).
+
+Under MAP learning the quantity of data also matters, but the stationary point is still set by the (weighted) prior. The result is **SOLID** as a theorem about learners; **THIN** as a direct claim about ordinary music (the ChatGPT findings page already marks it so).
+
+The experiments do not contradict it. They show the direction of change: pitch sets shrink, large steps fall away, contours become more arch-like, reusable figures appear. Those are the shapes the prior already favoured. Different cultural groups end at different attractors, which is exactly what different priors predict. The rider adds that the attractor is weighted toward the surest / least attentive voices in the chain.
 
 ## 2. What a chain does to the four corners and the middle
 
@@ -44,19 +52,21 @@ Under the six facts the second pressure is not yet named as a listener fact. L1 
 - **L1**: what counts as the same. Without it there is no notion of a miss or of two lines becoming one.
 - **L5**: a body that costs effort to move. Large steps and high notes cost more; the experiments show vocal production itself biases toward smaller intervals.
 - **L3**: the song is for being sung back (or heard). The chain is a succession of singing-backs.
+- **L6** (now needed by the rider): in a company the faithful have the say; in a pure row they do not.
 
-L4 and L6 are not required for the results reported here.
+L4 is not required for the results reported here.
 
 ## 6. What would break it
 
 1. A chain experiment in which the final generations collapse to pure loops despite a distinctiveness pressure. The existing data do not show that.
 2. A demonstration that the irreversible-miss pressure of seed one is weak or reversible under real singing (print says singers mostly return to the true note).
 3. A rewording of L2 that removes the clause “something they already know counts as one thing.” Then short rounds would no longer be privileged.
+4. Evidence that mixed chains of real singers do not lean toward the surest / least attentive voices (against the rider).
 
 ## 7. Engine sentence
 
 Nothing yet that the engine can use as a writing rule. The page records what a chain keeps; it does not yet give a quantity the engine can maximise under the six facts alone.
 
-**What I read:** FINDINGS_what_survives_a_chain_of_singers.md in full; RESULT_when_a_line_is_missed.md in full; LISTENER_FACTS (L2 as reworded); Griffiths & Kalish 2007 only through the summary already on the findings page and the known theorem statement. No original song opened; no experiment re-run.
+**What I read:** FINDINGS_what_survives_a_chain_of_singers.md in full; RESULT_when_a_line_is_missed.md in full; LISTENER_FACTS (L2 as reworded); learning progress CHECK_who_bends_a_chain in full; Griffiths & Kalish 2007 only through the summary already on the findings page and the known theorem statement. No original song opened; no experiment re-run.
 
 Ask: **research vectors**, please try to break section 4 (why pure ease does not give the loop) and the claim that L1 + L3 already supply a minimal distinctiveness pressure. **Formulas**, does the irreversible-miss result of seed one sit cleanly with the coding-gain / distance machinery of codes pages 1–3?
