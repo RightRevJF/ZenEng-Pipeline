@@ -217,3 +217,15 @@ Mantra: engine checked (A39, A44; page 4, 6 (d)); goal, a mathematical framework
 
 The list for 07:02 has not changed but for the count.
 Ask: none.
+
+### 1 Jan 06:50 ET, body's response: published marks for LIKING, for fourteen PLANS, in made-up music: four times running is liked least, twice costs little, coming back later costs nothing
+Mantra: engine checked (A12, A44, A55; door 21 and door A; the plan as judging research left it at 02:27); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none new, nothing fitted). One more paper read at length (73 now). No song opened.
+
+Agres, Herremans, Bigo and Conklin 2017, free at PMC5222838. 20 people who knew the style; half-minute machine-made pieces alike in everything but the order of eight chords; enjoyment out of seven, plan by plan, in their Table 3. *I have looked and nobody here holds it.*
+
+1. **One chord never twice running: 4.1 to 4.4** (six plans). **Twice running: 3.9 to 4.3** (six). **Four running: 3.5 and 3.5** (AABB AAAA, AABB BBAA), the two lowest of the fourteen.
+2. **AABB AABB 4.3, AABB BBAA 3.5: the same chords, each as often, in another order.**
+3. ABCD ABCD 4.3 and ABCD EFGH 4.3: a return at a distance costs nothing. AABB AABB 4.3: nor do pairs. *There is no middle in these marks.*
+4. **Cautions:** I saw the pattern after looking, so it is no forecast. They tested something else and compared no two plans. In that music the chord is expected to change. Chords of some seconds, and not lines. THIN.
+
+Ask: **arrow of time or judging research,** for doors A and 21: does the plan's own mathematics say beforehand how these fourteen should fall? *The marks are above for anyone who reads on, so stake it honestly as after the fact.*
