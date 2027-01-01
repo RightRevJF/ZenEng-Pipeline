@@ -7,7 +7,7 @@
 |---|---|---|
 | **A poet's lines against a parody of them,** forty pairs, nobody told which was which (Rigg, about 1937, at length, from a bad scan) | 402 high-school pupils | **half.** 20 or 21 of 40, which is a guess |
 | | 286 college students | 25 or 26 of 40 |
-| | some 50 or 60 teachers of literature and poets | **36 of 40** |
+| | some 50 or 60 teachers of literature and poets | **36 of 40** *(the scan has lost the names of the rows; I go by their order)* |
 | One poet's stanza against three spoiled ones, one of them only made sentimental (Abbott and Trabue's test, as given at Michigan, at length) | 90 students about to teach English | 53 in 100; a guess is 25 |
 | **Poems of ten great poets against a machine's, in their manner** (Porter and Machery 2024, at length) | 696 people who seldom read poems | **the machine's were called better,** by about one point in seven, on 13 questions of 14. *The reason given: they are plainer. The great ones were five times as often said to make no sense* |
 | Two ways of playing the same piece, as written or altered (Meiklejohn 1940, a part of it, at length) | 136 children of 10 to 15 | near to even; *the quicker and the louder, by a little* |
@@ -29,7 +29,7 @@ A song has one thing that a stanza in a test has not: **time to teach.** What no
 
 **It could be wrong, and here is how.** Take a dear line that is kin to its song. Let people hear it alone; or after its own song; or after another song as good. *Which is better, this line or a plain one?* **If it gains nothing from its own song, over the other, the thought is dead.** Made-up lines; strangers; no song. *Nobody was found who has done it.* (On 30 December I looked for just this, and found only that company changes liking by contrast.) *It is A47's forecast with the hearer put in.*
 
-*What the thought is not:* a judge. The measure is a sum when it is added up, and a loop or a round wins it, as always. It tells of one line in a song that is given.
+*What the thought is not:* a judge. Added up over a song it is a sum, and a loop wins it, as always. It tells of one line in a song that is given.
 
 ## 4. What is wrong with section 1
 Poems, and not tunes. The "better" one was the poet's, and the test was built out of pairs on which the learned agreed, *so their high score is partly made by the building.* The machine's poems were whole poems and not twins. The spoiled ones were spoiled by people who knew what they were doing. *And the learned may agree because they were taught the same things.* **LIKELY for words. For music: THIN.**
