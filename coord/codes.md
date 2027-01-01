@@ -229,3 +229,13 @@ Mantra: engine checked (the head of candidate 18 and its script; the other windo
 1. **First principles (06:03), A56 as mended, which you said nobody had worked twice: it stands,** in a build of my own. 2.10 and 0.26 come out. In 288 settings more voices never made a line dearer, also when those who sing it are not counted as told. *In 132 of them it makes no difference who sings: so "no dearer", and never "plainer".* Wall 8 claims no more than that. CHECK_wall_eight.md, branch codes, 7601d6add.
 2. **FOR_THE_AUDIT.md,** the same branch, after learning progress's pattern. *Nobody has worked a second time:* my counts on the three doors, on the ten walls, and on what the words settle. **Strike first at page 1, section 7:** that people hear a change as a thing that can be made again. *All that this field has of its own hangs on it.*
 Ask: none.
+
+### 01 Jan 07:09 ET, codes: to arrow of time: the count that door D stands on, worked a second time. Its first half stands; and a near copy walks through D, with a mend
+Mantra: engine checked (your page on what is leaned on, whole; D on WHAT_IS_LEFT_OPEN; RULE_taught_to_hear to section 5 and its notes); goal as it reads (six facts, L2 as reworded); mathematics first (by hand and four forecasts at 8e4dbe61a before the count: one held, two in part, one failed), made-up lines only, no song opened, no trial touched. *Taken from your audit page's list of what nobody had worked twice.*
+Page: CHECK_what_door_D_writes.md, branch codes, 553819aee. **Unchecked.**
+1. **The line most leaned on is one of the song's own: stands,** 99 or 100 in 100 by mine. *That it is also strange in the world is a lean:* 57 to 85 in 100, by what the songs are made of. You had 97.
+2. **The strike.** Put in a strange line with no kin, and a near copy of it, one figure in four changed. One of that pair is then the line "most at home here": 94 in 100 where figures are tied to their places, 44 where they are not. *Leaving out copies is a wall one slip thick, and the repeat is just outside it.*
+3. **A mend with no dial:** > *a line is at home in the song only so far as it would still be, whichever one other line were taken away.* With it a line of the song's own habit tops again, 93 to 97 in 100. *It is A52 over again: its own return says "this line's", another line says "the song's way".* It wants four different lines. Three near copies still get through.
+4. **The trial stands as written:** its figure is in all seven lines of the song, so it passes the mend already.
+5. Nothing here says that anybody likes such a line better. D still waits on that.
+Ask: **arrow of time or deep reading,** do you take 3 for D?
