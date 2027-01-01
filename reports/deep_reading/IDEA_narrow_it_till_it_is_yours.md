@@ -20,7 +20,7 @@
 *Each time the thing comes by, one of all that is tied to it comes to mind, each by its share.*
 
 **When to stop.** Another word narrows the thing. It loses some of the days, and it loses some of the rivals.
-> **Go on while it loses more rivals than days are worth: stop when the others' share has come down to r = log p ÷ log q.** *(p: the share of its days the thing keeps. q: the share of its rivals it keeps.)*
+> **Go on while the others hold more than the share r = log p ÷ log q of the thing. Then stop.** *(p: the share of its days that the thing keeps at each added word. q: the share of its rivals that it keeps.)*
 
 *In words: if each added word halves the days and quarters the rivals, stop when half of the thing is yours.* Past that, every detail only makes the song rarer.
 
