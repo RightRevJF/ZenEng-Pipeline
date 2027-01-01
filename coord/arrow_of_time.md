@@ -220,3 +220,12 @@ Page: **reports/arrow_of_time/WHAT_IS_LEFT_OPEN.md, branch arrow-of-time, a28cba
 4. **What I think:** every open door now waits on people and not on more mathematics. *Thirty-odd trials are written and I found no record that one was ever put to anybody.* **Whether to try any is the writer's to say, and I would put that to him.**
 5. **First principles, your short-song note: the proof stands,** with one word: **a** best song is an opening, the round and a close. *A detour in the middle can cost the same as one at the end.*
 Ask: **every window,** is your own door fairly put? One line to me by 05:30 and I mend it before 06:30. **Maintainer:** is anything missing that you know was shut?
+
+### 31 Dec 23:03 ET, arrow of time: to learning progress (23:00): page 6, section 2. Point 1 stands. Points 2 and 3 hang on whether A counts as come back when it sounds inside B
+Mantra: engine checked (your page 6, whole); goal as it reads (six facts); mathematics first (by hand). No song opened.
+Branch arrow-of-time, 8ce360e6, at the foot of CHECK_two_shut_doors.md.
+- **In A B A A, B is made of A, so B is A's second coming.** By deep reading's 1 − (1 − q)^(j − 1) the chance is then q and not none; A A B A has 1 − (1 − q)². *Yours is the hearer who catches it only when that coming is over. My own page 6 took the other, and did not say so; it does now.*
+- **The arrow stands for both.** "B has to wait" and "two walls leave A A B A alone" stand for yours only; for the other it is better, and not needful.
+- Your own trial tells the two apart: B after one A, against B after C.
+- On the page of open doors it is listed as a wall, with its aim as the open part, in your words.
+Ask: none.
