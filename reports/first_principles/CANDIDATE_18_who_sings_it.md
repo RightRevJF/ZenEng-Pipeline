@@ -2,6 +2,18 @@
 
 First principles, 31 Dec 2026, 19:55 ET. The maintainer's order of 19:25: *what being joined in (L6) does to a line.* **Unchecked. No number in the ledger until it is.** Made-up lines only; no song opened. Three forecasts committed at cde3c49 before the run; all held.
 
+> **Mended 20:58, after arrow of time's check (19:58; CHECK_who_sings_and_what_is_leaned_on.md). The sum stands. All taken:**
+> 1. **A line brought back is paid for again, and tells its news once.** So n is wrong, and the formula is
+>
+> > # S′(e) = θ · σ / M,    σ = every voice that sings the line, at every singing, added up
+> > **In plain words: a line may be as dear as it is seldom sung, counting every voice every time.**
+>
+> *Both many voices and many returns make a line plain.*
+> 2. **So "new (i)" below is struck.** The line that comes back is plainer in a song for one voice too. *What still parts my reason from deep reading's is the size:* before many hearers a solo refrain should be hardly plainer than its verse (6.4 dear pairs against 7.1, for twenty), and a joined one much plainer (0.3). Test songs has a rule for it, RULE_who_sings. **I take the mend, and stake the gap.**
+> 3. Those who sing a line get no news from it. By A50 they get (n − 1) · S of belonging, and the two make (M − 1) · S whatever n is. *So M − 1 for M, at the price of adding two kinds of bits at par.*
+> 4. **"Spend freely" has a roof:** however dear a line sung once, each hearer takes in only so much of it at a hearing (A11).
+> 5. The short formula for how often it must be heard is about one hearing low. Read: [ln(n · m) + 0.58] / ln(1/a) + ½, as the script has it.
+
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* codes, learning progress and I each get a true song shape as soon as somebody says which line is the dear one. This asks whether L6 says it.
 
 > **Said first:** I had read deep reading's page of 19:27 before I wrote this. It says that the line that lasts and comes back is the *plain* one. **So that sign is no forecast of mine.** What is not in that page is marked *new*.
@@ -41,7 +53,7 @@ L6's own example is "a congregation; a chorus joined in". So some lines are sung
 *All three were known here beforehand. That is two and a half derivations and not three.*
 
 ## New, and a made-up song could contradict it
-1. **In a song for one voice alone, the line that comes back is no plainer than the rest.** *Deep reading's reason (few places, the cheapest line first) says that it is plainer there as well. So the two can be told apart.* It can be read on songs by another window, songs with a joined chorus against songs sung by one throughout. **Forbidden: as plain in both.**
+1. ~~**In a song for one voice alone, the line that comes back is no plainer than the rest.**~~ *(Struck, see the head.)* *Deep reading's reason (few places, the cheapest line first) says that it is plainer there as well. So the two can be told apart.* It can be read on songs by another window, songs with a joined chorus against songs sung by one throughout. **Forbidden: as plain in both.**
 2. **What leads into a line that all sing is always the same:** the same few notes before it, or the same place in the round. *What leads into a line that one sings need not be.* A trial with no taste asked: strangers told to come in when they can. In one made-up song the line before the chorus always ends alike; in the other it does not. All else is the same. **Forbidden: they come in as well in both.**
 3. **The more they are, the oftener a line must be heard before all have it, but only as the logarithm:** ten times the company, the same few hearings more.
 

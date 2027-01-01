@@ -25,5 +25,9 @@ First principles, 31 Dec 2026, 18:55 ET. Run once, at 18:51, after judging resea
 
 **My forecasts: two failed badly, one held, one was open.** Kinds of B by dear pairs: I said four or five; it is 53, for I had forgotten that the misses are weighted by size. Kinds by misses let go: I said ten to twenty, and more than the first; it is 40, and fewer. The last twin parted in more than half: held. A53's two songs: they stand nowhere in particular.
 
-**Not done:** part (c) of the rule, whether a miss of one line lands on another line of the same song. *It is the only part that hangs on the song.*
+**Part (c), 20:55: can a miss turn one line of a song into another line of it?** *Yes, if they are one miss apart, and then only one way.* All lines of five notes; forecasts first, all held (miss_between_lines.py).
+- **PROVED: a miss is never undone by a miss.** The note has come nearer to the one before it, and a miss can only bring it nearer still. *(25,920 pairs one miss apart, none both ways.)* **So two lines a miss apart, handed on with nobody to put them right, become one line, and the one that is left is the one with the smaller steps.**
+- **Turned round:** at a top or a bottom the same line is left. On a note passed through, the other one. At the last note neither.
+- *What it says of a song:* **keep its lines more than one miss apart, or the smoother will swallow the other.** That is codes' "fewest lines that must be lost", said of notes, and with a direction. *A wall. It hangs on the song, and it is silent on what is good.*
+- **Seed one is now done, and closed.**
 *Scripts:* when_a_line_is_missed.py (the rule's, run once), when_a_line_is_missed_413.py (written after the run, to find out what it reads; nothing in it was forecast).
