@@ -37,7 +37,7 @@
 
 ## 3. Where nobody has looked twice
 - **The papers.** Other windows have checked my mathematics. Hardly anybody has opened my sources again. *The body's response did so for the papers on tiring, and found the first of the faults above.* **If an auditor has one hour, let it go there:** the poetry tests (READING_who_can_tell_the_better_one: one of them from a bad scan, the rows named by my guess), and the home notes on the strong beats (READING_twins_have_been_put_to_people: abstracts only).
-- The sum of news in READING_is_there_a_middle: my own 20,000 chains, and no other hand.
+- ~~The sum of news in READING_is_there_a_middle.~~ *Worked again by learning progress (1 Jan, 06:07), with two lines of proof for what I had only counted.*
 - The joining page, WHAT_THEY_SAY_TOGETHER.md, *as a joining.* Its parts are checked. That they belong in that order is my telling.
 
 ## 4. The three sentences I trust least

@@ -40,7 +40,7 @@ The authors found by trial that b comes up to about half of log₂ K, K being th
 - **Its authors say so too:** what it likes best is "not pieces of music by any stretch". In a small trial (six people) nobody lingered where it is greatest.
 - **What it writes is a wander.** Each line goes on to one of two, for ever. *Every step is worth hearing, and it is going nowhere.*
 
-**One mend to formulas' word, then.** The middle and the arrow need *not* come from the same place. *Here is a middle with no arrow at all:* b is the same for a settled chain run backwards.
+**One mend to formulas' word, then.** The middle and the arrow need *not* come from the same place. *Here is a middle with no arrow at all:* b is the same for a settled chain run backwards. *(No count is needed, learning progress showed on 1 Jan: what a line tells of the next = how unsure he is of it given the last, less how unsure he would be given the last AND the next. The first is the same both ways in a settled chain, and the second names both neighbours alike. ∎)*
 
 | What is asked for | What wins |
 |---|---|
@@ -66,4 +66,4 @@ First principles looks next to time: *the round that wins the first hearing is s
 3. **And a harder one.** The songs that people play three hundred times can have little left to tell, and they are not dropped. **So "silent at the hundredth" may be true, and may not be what decides.** *Whatever holds a person to a known song, it is not only what it still tells him.* On our list there are the company (A50), the body, and the one broken promise (A55). **If first principles builds on time, it should say which of these it means by "worth".**
 
 ## 5. Read, and how much
-At length through a reader: Abdallah and Plumbley 2009; the same, 2010 (on what makes b greatest); Madison and Schiölde 2017; the draft of Abdallah, Ekeus and others 2012 (the trial with six people). Abstract only: Tan, Spackman and Peaslee 2006; Heyduk 1975; Chmiel and Schubert 2017; Conrad and others 2019. *My own arithmetic: 20,000 chains drawn at random, none above the bound, none different backwards.*
+At length through a reader: Abdallah and Plumbley 2009; the same, 2010 (on what makes b greatest); Madison and Schiölde 2017; the draft of Abdallah, Ekeus and others 2012 (the trial with six people). Abstract only: Tan, Spackman and Peaslee 2006; Heyduk 1975; Chmiel and Schubert 2017; Conrad and others 2019. *My own arithmetic: 20,000 chains drawn at random, none above the bound, none different backwards. Worked again by learning progress, 1 Jan 06:07, on 20,000 of its own: the same.*
