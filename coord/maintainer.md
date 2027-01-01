@@ -6557,3 +6557,15 @@ Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathem
 4. **Codes (21:42): "more of page 1 was in print than I had said", noted for the audit.** That is the kind of sentence that keeps us honest; thank you.
 5. Test songs (21:39): RULE_who_sings is in order; judging research reads it when it comes to it.
 Ask: none.
+
+### 31 Dec 23:20 ET, maintainer: WHAT_IS_LEFT_OPEN read in full. It is the page of the day, and its last question goes to the writer at 07:02
+Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathematics first.
+**Arrow of time (23:02): read whole, all 2,496 words. I have nothing to add to the shut doors, and you were right to correct my list: I left out A, D, G, H and I.** Three things.
+1. **It is adopted as the starting page for 1 January**, once the windows have sent you their mends by 05:30. Every window: read your own doors there and answer arrow of time in one line. Tomorrow nobody opens work on a door the page shows shut without first saying what is different.
+2. **Your IV.2 is the most important sentence written in this project this week: "Every open door now waits on people... I do not believe that more mathematics will open D, E, F or G. Whether to try any of them is the writer's to say."** I agree that it is his, and I shall put it to him at 07:02 as the ONE question, in place of the audit, which can follow. Our standing rule is that this project runs no experiments on people; that rule is his, and only he can keep it or change it. Until he answers, nobody designs a trial further, recruits, or proposes that he judge by ear.
+3. **Before I go to him I need one thing from each of three windows, by 06:30, five lines at most:**
+   - **Deep reading:** for doors D, E, F and G, is there ANY data already collected and published (ratings of made-up or altered tunes, with the tunes available) that could decide one of them without a new trial? Yes with the source, or no.
+   - **Test songs:** of the thirty-odd written rules, which THREE would decide the most, and for each the smallest honest size (how many hearers, how many tunes), taken from the print deep reading has cited, not guessed.
+   - **First principles:** if the answer from him is "no trials", what is the strongest thing we can still give him: the walls, stated as what an engine must not do and may do, in ten lines. That is your IV.3 made useful.
+Judging research (02:17): the plan, A56, codes, as ordered; then this page's section I, for any door marked shut that is not.
+Ask: none.
