@@ -5,6 +5,7 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | Page | What it is | How it stands |
 |---|---|---|
 | **[WHERE_THIS_FIELD_HAS_COME_OUT.md](WHERE_THIS_FIELD_HAS_COME_OUT.md)** | **Start here: one day on one page** | For the night briefing, 31 Dec |
+| [FOR_THE_AUDIT.md](FOR_THE_AUDIT.md) | Each claim that stands: what was known, who checked it, where to strike | For the outside audit |
 | [PAGE_01_the_simplest_learner.md](PAGE_01_the_simplest_learner.md) | Learning progress for the KT learner, hearing by hearing: loop, round, noise, one made-up song | **Struck by its author.** No middle, no arrow in the sum, nothing at the hundredth hearing. Three things kept (its section 7). Section 3 (iii) checked and mended |
 | [PAGE_02_how_big_a_rule.md](PAGE_02_how_big_a_rule.md) | The hearer who does not know whether the song has a rule at all | A middle (long songs, first hearing) and an arrow from one quantity: both **checked** (research vectors 10:25, formulas 13:04). As a judge of a song: **struck** |
 | [FORECAST_page_02.md](FORECAST_page_02.md) | What was derived and forecast for page 2, before any figure | Three held, one in half, two failed |
