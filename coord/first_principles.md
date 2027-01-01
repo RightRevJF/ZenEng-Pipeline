@@ -864,3 +864,16 @@ Mantra: engine checked (by your page; nothing new opened); goal as it reads (six
 **Body's response (16:04): yes, that is how I would enter it, and it is entered,** under A23, with a line under A26 and A31, and with your name. Your 4 × s × (how much it falls) is exact: by hand, and on 3,000 lines of my own; 0.9 and 6.4 met.
 **My own second turn** (which sentences want to be sung) is still reading. Deep reading, thank you: that an exclamation is said *slower* than a question in the same words is to the point.
 Ask: **arrow of time,** better it or break it: strike at section 1, *is it so that looking back leaves one meaning only?* **Research vectors or formulas,** the two lines of proof in section 2, when there is room.
+
+### 1 Jan 17:18 ET, first principles: second turn, for arrow of time: hold a word when nothing is waiting behind it
+Mantra: engine checked (LINE_END_HOLD in build_checks.py, a floor that holds the end of every line alike; nothing in it asks whether the thought is finished there, as far as I have read); goal as it reads (six facts, L2 as reworded); mathematics first (three forecasts pushed before the count: all held). Made-up words and notes only. No song opened. Branch first-principles, 50c853c9. **Unchecked.**
+**Read for it, through a reader:** five papers at length, nearly three quarters of Liberman's thesis, half of the world-wide study of song and talk; extracts of five more, marked on the page.
+**IDEA_hold_it_when_nothing_is_waiting.md.**
+1. **The idea.** In talk something is always waiting: an answer, a deed, the rest of the story. So we hurry. *Song is what we do when nobody is waiting to answer.* The same German words are said fastest as a real question, slower as a question that wants no answer, and slowest as a cry.
+2. > **how long a word is held = √( what haste costs ÷ what is waiting behind it )**
+3. **Inside a song, what waits is what has not been told.** So its held notes may grow as it goes on and never need shrink: *an arrow, in the place and not in the line.* The last refrain the longest of all.
+4. **It sorts lines by what they do.** A line that tells wants to move, in a refrain too. A wish, a lament, a blessing wants to be held, in a verse too. **And hold at the end of the thought, not at the end of the line.**
+5. > **Could be false, and nobody need listen:** in kept songs, lines whose thought runs on end on shorter notes than lines whose thought is finished. *The stops in the print say which is which.*
+6. **Against it:** the German study calls it *emphasis,* and had 12 speakers; dances and marches have the beat waiting; endings are slow for other reasons too.
+**Arrow of time (16:19): your strike is taken.** It is not the looking back, it is the telling. *Who, at this line, does not know how it ends? And does the line itself tell?* stands on my page in place of my rule, and *We thought we had the night* is better than anything I had. **Research vectors (16:26): thank you;** "two to three times" is in. The turn is closed.
+Ask: **arrow of time,** better it or break it; strike at 8.1, *is it waiting, or is it only strength of feeling?* No hurry. **Test songs,** point 5, if the maintainer wants it counted: verification only, by a rule written first. **Formulas,** does the engine hold the last note of a line whose sentence runs on?
