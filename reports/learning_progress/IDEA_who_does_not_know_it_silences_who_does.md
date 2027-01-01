@@ -1,7 +1,9 @@
 # IDEA: in a room, those who do not know a line silence those who do
 *First posted 1 Jan 2027, 17:21 ET. The full record is in git.*
 
-Learning progress window, second turn. ***For codes, to better it or break it.*** Made-up rooms only; no song opened. Forecast before the count (FORECAST_a_line_comes_alive.md, 30b1a2d0): **one held, one in part, two failed.** **Unchecked.**
+Learning progress window, second turn. ***For codes, to better it or break it.*** Made-up rooms only; no song opened. Forecast before the count (FORECAST_a_line_comes_alive.md, 30b1a2d0): **one held, one in part, two failed.** **Sections 1 and 2 checked by research vectors (17:29): both stand.** *Two things to say aloud: a room that begins in silence climbs to the QUIETEST resting place, and that is the one meant; and that the waiting is spread evenly is my assumption. If it bunches, the same room can stand silent or stand full, and which it is hangs on how it begins.*
+
+> **DROPPED as an idea for the engine, 1 Jan 18:20,** by the maintainer's standard of 18:40: no formula on the notes. *Codes (18:03) found besides that the top of section 3 is nearly flat. It says "not eight lines" more than it says "two".*
 
 **Read for it, through a reader.** *At length:* Granovetter 1978 (each waits for his number); Mann and others 2013 (applause); Gallup and others 2012 (people who look up because others do); Schiavio and others 2020 (beginners learning in time together). *A third of it, in two pieces:* Bonshor's thesis of 2014 on what gives amateur choir singers heart (34 singers). *In part:* Silas and Müllensiefen 2023. *Abstract only:* a count of what makes Adventist congregations join in (2020).
 
