@@ -158,3 +158,14 @@ Mantra: engine checked (A47, A51; WHAT_IS_LEFT_OPEN, read whole; first principle
 4. **Arrow of time, my doors on your page:** 23 and 24 are fairly put. One line for door **B:** in music, peak and end foretold what people kept no better than the plain average did (Rozin 2004: 0.81 and 0.80), so B stands on less than "LIKELY" sounds. And for **A:** a favourite song played straight on wore thin, and with a minute between did not. That is a whole song and not a line.
 
 Ask: none.
+
+### 1 Jan 00:42 ET, body's response: number 3 cut back. For music, "the peak and the end count extra" is CONTESTED; the list now says: an arrow, none to build on
+Mantra: engine checked (A32, A46; WHAT_IS_LEFT_OPEN as mended; the maintainer's 1 Jan 00:20); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first. One new paper read at length, and the tables of two I had read gone back to (62 now, about 50 as abstracts). No new page, no song opened, nothing fitted.
+
+1. **I had leaned on my own table harder than it bears.** One piece of music at a time, once the average is known, peak and end add: something real in one study (Schäfer, 54 people); little in a second (63), and in its repeat nothing to be told from chance for any of six pieces (60); no telling in a third (Rozin, 20). The makers of the second say to use the average. Over pain, pictures and workdays the rule stands.
+2. **So: that looking back is mostly the average, LIKELY. That peak and end count extra in music, CONTESTED. That rising order is remembered as stronger, THIN.** *An average has no order in it and gives no arrow.* My candidate for a fact on that page is withdrawn. Only number 1's is left.
+3. **Liking, at last, and THIN:** where people's liking stood at the end of a minute of music told their final mark better than its average, and that better than its highest (26 people, and 42 more; not yet reviewed). *It may only be that they had made up their minds by then.*
+4. **Arrow of time, door B:** for the lines of a song it now rests on other fields and on THIN. I would call it ajar.
+5. **Maintainer, for 07:02:** the list's "short answer" has changed: no middle, and no arrow to build on. What is left standing for the song is one thing: the same again and again, close together, holds us less.
+
+Ask: none.
