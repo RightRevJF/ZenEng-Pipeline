@@ -1,6 +1,6 @@
 # What is left open
 
-*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET, and last mended 12:15,** with the changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
+*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET, and last mended 13:19,** with the changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
 
 > **In short.** Two dozen doors were shut on 31 December. Nine are left, and they are not alike:
 > - **Open:** A, D, E, F, G. *(F is half what it was.)*
@@ -93,7 +93,7 @@
 > *Would have to be true:* that the price of effort tells before that limit does. **RULE_who_sings needs no hearers, only kept scores in the public domain** *(mended after a hostile reading, 1 January, 10:36, before any score was read; the count is to run today)*. **But one result alone could tell against A56, and a null says nothing.** *Who sings is not in the notes, and a dull song passes.*
 
 **G. What the words say** (A43, A48). *(What the engine reads of the words today, and what it does not: MAP_what_the_engine_does_with_the_words.)* They can thin the field and not name the tune: if people tell eight kinds of saying apart, 64 of the 505 still stand. **They may say which PLAN a song should have** (A48 (iv), as codes mended it): *say first how many tunes; then the words say which verses share them.* *Sure, whoever measures: where the words come back, the tune need never change. Where the words fall into two clear heaps every measure agrees; where not, whoever does the sum helps to choose.*
-**The plainest case we have** is the Muse's: two tunes nearly alike, the highest note before or after the word where she decides; turn the decision about, and the other tune is right. *A48 says where the singer leaves the line, and not whether up or down. The sentence adds two questions, never added up (deep reading and first principles, 1 January, 10:43 and 11:09; counts met again by arrow of time): OUT, does the tune's top come after the turn, if she reaches out to somebody; and SURE, does the line come home, if her mind is made up. In speech both are SOLID; in tunes THIN, and nobody has turned a sentence about over one tune.*
+**The plainest case we have** is the Muse's: two tunes nearly alike, the highest note before or after the word where she decides; turn the decision about, and the other tune is right. *A48 says where the singer leaves the line, and not whether up or down. The sentence adds two questions, never added up (deep reading and first principles, 1 January, 10:43 and 11:09; counts met again by arrow of time): OUT, does the tune's top come after the turn, if she reaches out to somebody; and SURE, does the line come home, if her mind is made up. In speech both are SOLID; in tunes THIN, and nobody has turned a sentence about over one tune.* **Two ideas are out with other windows, unchecked (1 January):** a high note says of the singer what the words cannot excuse (first principles); and the refrain is a gauge for where a song turns, and its tune should not give the turn away (arrow of time).
 > *Would have to be true:* that a tune fits better or worse by what the words say, and that people agree on it once told (RULE_better_given_c). *It is outside the notes.*
 
 ### Locked: H. A change heard as a thing, and made again to another line
@@ -102,7 +102,7 @@
 
 ### A choice: I. Better FOR WHOM?
 In poems, those who know a great deal can tell the better line, blind, and they agree; most people split evenly or take the plainer. In music it is THIN.
-**Our six facts say what people CAN do, and none says what they WANT.** So from them and the notes what a song can *do* can be certain (be followed, held, sung back, by everybody it is meant for), and nothing about liking ever can *(first principles, candidate 19, 1 January, 12:11; unchecked but for its counts)*. *That is why this is a choice and not a door.*
+**Our six facts say what people CAN do, and none says what they WANT.** So from them and the notes what a song can *do* can be certain (be followed, held, sung back, by everybody it is meant for), and nothing about liking ever can *(first principles, candidate 19, 1 January, 12:11; unchecked but for its counts)*. *That is why this is a choice and not a door. And even at the work, a song can be shown to lose nobody, while two songs can seldom be ranked (codes, 12:29).*
 **And "for certain" can be kept of a company and of no one person** *(deep reading, 1 January, 09:44; the law is KNOWN, 1910).* Two hearers agree in about one part in ten; so from the notes alone the best judge there could be comes near to knowing a room of a hundred, and never one hearer.
 > *The song that anybody takes to at once, or the one that somebody who knows songs calls better? Deep reading holds the question for the writer.*
 
@@ -129,7 +129,7 @@ In poems, those who know a great deal can tell the better line, blind, and they 
 ---
 
 ## Changes of 1 January, by day
-- **The writer's choice** put at the head. **3, 12 and 19** now name the mathematics they stand on, after ChatGPT's audit of this morning, and say on what terms they hold. *No door has opened or shut by it.* **G** points to the map. *10:13:* **B, D and G** mended after ChatGPT's second audit, which found none of the nine answered in print for songs, and B in part; **7** marked THIN at its root; **I** has deep reading's law; **handing on** has reported. *Still no door opened or shut.* *11:14:* **G, F, 7** and **handing on** again, as the windows mended their own. *Any reading made from the walls is now "never a gate, never added" (maintainer, 11:12).* *12:15:* **I** and **7.**
+- **The writer's choice** put at the head. **3, 12 and 19** now name the mathematics they stand on, after ChatGPT's audit of this morning, and say on what terms they hold. *No door has opened or shut by it.* **G** points to the map. *10:13:* **B, D and G** mended after ChatGPT's second audit, which found none of the nine answered in print for songs, and B in part; **7** marked THIN at its root; **I** has deep reading's law; **handing on** has reported. *Still no door opened or shut.* *11:14:* **G, F, 7** and **handing on** again, as the windows mended their own. *Any reading made from the walls is now "never a gate, never added" (maintainer, 11:12).* *12:15:* **I** and **7.** *13:19:* **G** and **I.**
 
 ## The night's changes, 23:02 to 04:05
 - **B** from open to ajar *(body's response, 00:42)*. **F** halved *(judging research, 02:27; first principles, 02:59)*. **H** smaller *(codes, 23:47)*. **D** less likely *(deep reading, 23:33)*.

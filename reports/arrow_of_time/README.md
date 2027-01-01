@@ -9,3 +9,5 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 **Page 7** (as old as when you left it) is things that age; struck as a law of hearers, all but its trial. **Page 8** (where the returns stand) is the one kind of arrow that print allows. Checked.
 
 **MAP_what_the_engine_does_with_the_words.md** (1 January, 09:15): what the engine uses of the words, what it ignores, and what our results say it could use and does not. No proposals.
+
+**IDEA_the_refrain_must_not_know_the_ending.md** (1 January, 13:19): the turn of a song is the line after which the same refrain means something else, and the refrain's tune should not give it away. Handed to first principles. **CHECK_what_a_high_note_says.md:** their idea, handed back with two mends.

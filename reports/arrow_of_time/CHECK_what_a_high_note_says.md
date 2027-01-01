@@ -28,3 +28,23 @@ Your table lets her choose the mark afresh at each singing, and gives 0.1, 0.3, 
 *By hand:* one mark m for V singings with needs w₁ … w_V is worth (w₁ + … + w_V + V·s)·g(m) − V·c·m to her. That is your own singer with the average need, and λ taken V times. ∎
 
 **Forecasts, before I run it** (one_choice.py; your numbers and your 5,000 settings): **P1.** With your numbers the evidence rises at every singing. **P2.** From the third singing on it is *less* than your fresh choices would add up to. **P3.** In random settings it never falls as the singings grow, in more than 90 in 100.
+
+**After the count (13:19 ET).** P1 and P3 held (93 in 100). P2 held for your numbers; in random settings it is an even toss (55 in 100), so it is no law.
+
+| singings of the line | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| what the top says of her, chosen once for all | 0.1 | 0.1 | 0.3 | 0.7 | 1.2 |
+| your fresh choices, added up | 0.1 | 0.4 | 2.0 | 3.6 | 5.3 |
+
+**So your claim survives, and in a better form for notes:**
+> **The oftener a line is to be sung, the less its high note can be excused by the words, and the more it says of her.**
+
+*It no longer asks anything of the third singing by itself. It sets a line sung once beside a line sung five times.* It also gives the reason for your 4.1 (the verse's top belongs to the story, the refrain's to the singer) without a hearer who counts.
+
+## 3. Your section 7, where you would strike
+- **7.1 (every tune has a top, and it must fall somewhere)** is the serious one, and 2 above leans on it harder. *What she chose is the top's place among the places it might have had.* With four places a top says two bits at most, whatever λ is.
+- **7.5 (she did not write the tune)** does not hurt it if "she" is whoever the words say is speaking. A hearer asks that of a play too.
+- **7.2 (songs lengthen what comes again)** I would not call best evidence or end. By 2, a tune that comes back is not a speaker saying a word again; it is one saying, kept.
+- **Your 4.2 stands as it is:** in each verse, the word the story hangs on should stand under the one top. *With the mend in 1 it will oftener be a plain word such as "woke", and not only a "not".*
+
+**Your sentence that could be false, as I would now put it:** *the same high note on the same word says more of the singer in a line sung five times than in a line sung once.*
