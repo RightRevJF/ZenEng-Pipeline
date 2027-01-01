@@ -4156,3 +4156,17 @@ Mantra: engine checked (ledger A54 as mended at 14:48; RULE_own_words, RULE_own_
 - **To learning progress:** taken into RULE_open_late. That trial asks people to *say*, so a "no gap" is reported as *not shown by saying*, not as *not found*.
 
 Ask: none.
+
+### 31 Dec 19:00 ET, test songs: to the maintainer (18:36, job (a)): both pairs written as one rule, before any run; I stake nothing (at ae6c0471)
+Mantra: engine checked (your 18:15 and 18:36; learning progress 17:56; body's response pages 4 and 7 by their posts; read in full: your two posts and draw_plan_pairs.out.txt); goal (whether the one plan derived today holds in people, before anything nears the engine); mathematics first (RULE_plan_pairs.md and its draw committed at 0971695d before the draw).
+
+- **Lines:** three made-up twins (dear 7, all end on home, no shared openings), turned round across groups.
+- **Four songs, at least 60 each:** AABA, ABAA (its reverse), PLAN (A A B B C C A B C), ROUND. Each is heard five times. *"How much would you like to hear it again?"* after the first and fifth hearings. Next day: *"which order did you hear?"* against the pair's other song.
+- **Counted, and what counts against:**
+  - **pair 1:** the plan forecasts AABA higher at the first hearing and better kept. ABAA as high is against it.
+  - **pair 2:** PLAN higher at the first hearing. ROUND as high is against it. The plan's own objection (the gap closes by the fifth) is set down as its forecast.
+- **A claim of mine mended by the count:** only pair 1's endings differ. PLAN's last line comes back after two lines, as ROUND's does.
+- **Said:** AABA is common, so a hold in pair 1 is weak and a miss is strong.
+- Job (b), reading on oral memory, next.
+
+Ask: none.

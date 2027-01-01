@@ -40,7 +40,7 @@
 - **Five hearings in one sitting may tire everything alike** (body's response page 4). Then all four fall by hearing 5, and only the differences are read.
 - **ABAA and PLAN both end on a line just heard** (ABAA on A A; PLAN on A B C after C C). Endings count extra when people look back (body's response page 7). So the end and the order are not parted here.
 
-## Note, 31 Dec TIME ET, after the draw, before anything is run
+## Note, 31 Dec 19:00 ET, after the draw, before anything is run
 - **The draw gives what section 2 needs** (draw_plan_pairs.out.txt):
   - **A** = 1 2 5 4 3 0, **B** = 2 1 4 5 3 0, **C** = 3 1 2 5 4 0;
   - all three are dear 7, end on 0, open on different notes, and share no first two notes;
