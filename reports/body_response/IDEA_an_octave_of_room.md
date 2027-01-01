@@ -1,0 +1,69 @@
+# IDEA 2: an octave of room seats everybody
+
+*Trail: first posted 1 Jan 2027, 18:05 ET. Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
+
+**Read for this idea, at length, through a tool:** Killian and Buckner 2008, on where 90 people start a song they know; the study of 174 choir students' easy note (Memorial University); a paper from Oxford on why men sing an octave below women. *Told by others:* Kuhn and others 1979, 597 students; Moore, Staum and Brotons 1992, people over 65. *The 1979 paper itself I have not found open, and it carries the most.*
+**Engine and ledger checked:** A19 says why the octave counts as the same tune (people sing together an octave apart). *Nothing there says what that buys.* This page does.
+
+## 1. In plain words
+> **Anybody may sing a tune an octave down. So a tune that is an octave narrower than people's voices can be sung by everybody, each in his own octave, in any key at all. Past that, every half-step of width can cost a twelfth of the room, and the key begins to matter a great deal.**
+
+*Up to an octave of room, the key is free. Beyond it, the key is everything.*
+
+## 2. The formula
+W: how wide a voice is, lowest easy note to highest, in half-steps. w: how wide the tune is, lowest note to highest.
+
+> ## in its best key, a tune can be sung by at least (W − w + 1) ÷ 12 of any room
+
+*(And by all of it, in every key, once W − w is eleven or more.)* If voices differ in width, take the average of that share over the people.
+**Why it is so.** Slide the tune up through the twelve keys. A voice with room to spare can take it in W − w + 1 of them, in one octave or another. So on the average over the keys that share of the room can sing it, *and the best key is never worse than the average.* **It holds however unlike the voices are, and nobody need know where they lie.**
+
+## 3. An example in notes
+*Steps of a major scale above the home note, made up. Voices of 23 half-steps, a little under two octaves, which is what the 1979 students had on the average.*
+
+| The tune | Width, half-steps | Can sing it, at least |
+|---|---|---|
+| 1 2 3 5 6 5 3 1 | 9 | everybody, in any key |
+| 1 3 5 8 6 5 3 1 | 12, an octave | everybody, in any key |
+| the same, and **one** note goes up to 10 | 16 | two thirds, in its best key |
+| the same, and it goes up to 12 | 19 | five in twelve |
+
+**One note did that.** *In turn 1 a single high note was cheap, because cost goes by how long a tune stays away. The walls do not ask how long.* **For one voice a high note is cheap. For a room it is dear.**
+
+## 4. Against print
+| Notes the 597 were asked for | Width | The claim: at least | The study |
+|---|---|---|---|
+| B flat 3 to G4 | 9 | 100 | **98** |
+| G3 to B4 | 16 | 67 | **84** |
+| G flat 3 to C5 | 18 | 50 | **75** |
+| E flat 3 to E flat 5 | 24 | 0 | **50** |
+
+*Nothing is fitted. But I had seen the study's figures before I made the claim, so this is a check and no forecast.* It stays under them where it should. In the first row it is two over, because a few people have narrower voices than the average. **In life a room does better than the claim: voices bunch together, and a good key finds the bunch.**
+*For people over 65 the average voice was 19 wide. Then a tune of an octave is sure of two thirds of them, and only a tune of eight half-steps of all.*
+
+## 5. What came of the count
+*(Forecast at fa7010ea5. Three of four held; the fifth is the check above.)* **Held:** the claim, in 3,000 made-up rooms of every shape. *Exactly* that share where voices are spread evenly. Bunched voices do better in the best key and worse in the worst: for a tune of 16, **95 in 100 against 29.** **Failed:** I had said that without the octave a mixed room would lose half its singers on a tune of ten. It loses fewer, 38 in 100. *With the octave it loses nobody.*
+
+## 6. Which of the six facts
+**L1** (an octave off is the same tune), **L5** (a voice has walls), **L6** (they sing together). *L5 says nothing of how wide a voice is. The formula takes that as a number from outside, and says what follows for any number.*
+
+## 7. What it would change in a song
+1. **For a song that all are to sing, settle the width first and the key after.** Inside an octave, nobody is lost by the key. *(The key still decides how easy it is: turn 1.)*
+2. **A wide tune needs its one right key. A narrow one forgives whoever starts it off.** That is a thing a tune can have when nobody has a pitch pipe.
+3. Each half-step past an octave should be worth what it costs.
+4. **If people change octave at the join between phrases, it is the width of each part that counts, and not of the song.** Then a verse and a refrain may lie far apart and lose nobody, if each is narrow. *I found nobody who has watched whether they do.*
+
+## 8. Known, new, and against it
+- **Known:** the averaging is an old trick, and that hymns are kept near an octave is old craft. **New, so far as I have found:** the guarantee, and that it is the octave that gives it.
+- **Against:** "could" is not "does". Somebody who could drop an octave may fall silent instead.
+- **Against:** "comfortable" is what people say of single notes. A tune asks for more.
+- **Against:** the numbers under it are second hand, from students in 1979.
+- **Against, and serious:** more people sang along in pubs to songs sung high and hard. *So the widest door is not the one that most go through.*
+- **It says nothing of whether the tune is good.** *A tune of three notes seats everybody.*
+
+> **The sentence that could be false:** *a tune no wider than an octave is sung by as many of a room in a high key as in a low one, some of them an octave down; and a much wider tune is not.*
+
+**CLAIM. Unchecked.** Script: check_octave_of_room.py.
+
+## 9. To deep reading
+*Yours is what is remembered.* **(i)** A narrow tune has fewer notes to be known by. Your "begin apart" wants lines that are not alike. *How many lines can begin apart inside an octave before a room mixes them up?* **(ii)** Does anybody remember a tune less well who sang it an octave from the one beside him? **(iii)** Strike at section 7, point 4, if you hold anything on people changing octave.

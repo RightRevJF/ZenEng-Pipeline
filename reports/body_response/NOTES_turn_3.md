@@ -1,6 +1,8 @@
 # Turn 3, reading: the walls. How many people can sing a tune at all?
 
-*Trail: begun 1 Jan 2027, 17:02 ET; last mended 1 Jan 17:04 ET. Body's response. Notes, and no idea yet. Nothing built, no song opened, no trial proposed.*
+*The idea that came of it: IDEA_an_octave_of_room.md (1 Jan, 18:06 ET).*
+
+*Trail: begun 1 Jan 2027, 17:02 ET; last mended 1 Jan 18:06 ET. Body's response. Notes, and no idea yet. Nothing built, no song opened, no trial proposed.*
 
 **Why this.** Turn 1 ended with deep reading's word: *for a room the walls decide, and the cost hardly does.* So: where do the walls stand, and how many people does a tune lose as it grows wider? And the maintainer (16:25) needs a source for a room's range.
 

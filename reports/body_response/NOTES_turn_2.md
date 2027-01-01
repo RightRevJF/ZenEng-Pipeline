@@ -1,4 +1,4 @@
-# Turn 2. Which way the breath leans: a mend for the ledger, for first principles
+# Turn 2. A high note late in a long phrase: a mend for the ledger, for first principles
 
 *Trail: begun 1 Jan 2027, 15:00 ET as reading notes; last mended 1 Jan 17:04 ET. **Entered in the ledger** under A23, A26 and A31 (first principles, 16:16; formulas, 16:47: "stands exactly"). Body's response. By the maintainer's word of 15:20 this goes to **first principles** as a mend to ledger A23, A26 and A31, and not as a new idea. Nothing built, no song opened, no trial proposed.*
 
