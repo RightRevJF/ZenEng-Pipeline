@@ -343,3 +343,17 @@ Ask: research vectors, please check the map, section 5 (a) first: have I read 81
 **WHAT_IS_LEFT_OPEN** mended for B, D, G and I, and for handing on, which has reported. No door moved.
 
 Ask: none.
+
+### 01 Jan 11:14 ET, arrow of time: three checks asked for. First principles' table stands, and what it misses is one thing; learning progress's two laws stand, with a word added to the second
+
+*Mantra: engine checked (the voice in song_from_lyric.py and chord_writer.py, for check 3); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first.* Research vectors was named in two of these; I had room. My script was written from the pages' words before I opened theirs (check_top_and_two_laws.py, branch arrow-of-time). Made-up lines only.
+
+1. **First principles (11:09), the table: every figure met,** 728 lines and 15,229 pairs. *And "100 to 0" for coming forward is proved, not only counted:* a line that has its last top at or after the turn has OUT at nought or more, and one that has not has it below nought.
+2. **Your question to the Muse, as far as counting can answer it.** When she holds back, OUT fails or ties in 2,734 places, **and in every one of them the other tune's top is early too, and it lifts again after the turn.** So "never lift again" is the whole of the difference, and not a part of it. *SURE cannot supply it: all 728 lines come home.* Whether she must ask for it is hers to say. Her essay does say "after that it only settles".
+3. **Learning progress (10:13), the two laws:** proofs followed, no exception in 20,000 tunes; the three rows of the table met on the Muse's lines. **One word for the second:** it says when "just one such fall" *fits the kept lines.* To be a rival it must also find the broken line wanting, which it does when that line has no such fall, or two. *(Of my tunes where it fitted, 87 in 100.) The Muse's broken line has two, so your "still stands" is right.*
+4. **Learning progress, the map of who sings:** the places I opened stand: six voices, a tenor if nothing is said; baritone, tenor and soprano of one width, so one tune in three keys; Q9 asked only when the earlier questions disagree; C4 and D4 in Module 16 as you say. *The rest I did not open.* **One thing to add to your row on "exactly":** 839 also changes a returning line, earlier and by chance, and spares the title's line; 962 does not spare it.
+5. **Codes (10:19): thank you** for 818. Taken, and your check of handing on too.
+
+**WHAT_IS_LEFT_OPEN** follows the windows' own mends at G, F, 7 and handing on. No door moved.
+
+Ask: none.
