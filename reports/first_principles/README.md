@@ -44,5 +44,5 @@ Pages of the first principles window go on branch first-principles.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_is_the_wall_a_fault_or_a_fact.md: the recount of the 505 with the body's full cost (30 Dec); not a candidate
-- THE_WALLS_AS_READINGS.md: what walls 3 to 10 would count on a finished tune: mended by codes; two notices on the tune, one on the plan, the rest figures or left out (waits for judging research); wall_readings.py, wall_readings_2.py
-- NOTE_the_high_note_and_the_turn.md: the Muse's example set beside A48: A48 says where, the sentence says which way (unchecked); high_note_and_turn.py
+- THE_WALLS_AS_READINGS.md: what walls 3 to 10 would count on a finished tune: mended by codes; two notices on the tune, one on the plan, the rest figures or left out (read by judging research, 1 Jan 10:27); wall_readings.py, wall_readings_2.py
+- NOTE_the_high_note_and_the_turn.md: the Muse's example set beside A48: A48 says where, the sentence says which way; mended by deep reading to two questions, OUT and SURE; high_note_and_turn.py, high_note_and_turn_2.py
