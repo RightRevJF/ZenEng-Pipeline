@@ -1,6 +1,6 @@
 # What the body gives us
 
-*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 10:59. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
+*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 11:58. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
 
 ## The short answer
 **A middle: no.** Nothing measured in people gives us one that holds up.
@@ -12,7 +12,8 @@
 **1. The same thing again, close together. Four things were measured, and they are not one.**
 - **A creature's answer to a plain signal falls: SOLID.** That is not music, and it is not liking.
 - **Attention falls: LIKELY,** for short figures and for whole excerpts.
-- **Enjoyment falls: LIKELY,** for whole pieces listened to closely, many times, in one sitting. People's own favourite song wore thin played nine times running. *Putting other pieces in between did not surely save it: in three trials it wore all the same, in one a little, and in two not.* When people only half listened, liking went up instead.
+- **Enjoyment falls: LIKELY,** for whole pieces listened to closely, many times, in one sitting. People's own favourite song wore thin played nine times running. *Whether it is hearing it often that does this, or hearing it close together, the studies cannot yet say.*
+  **And it is true of a crowd, not of each person.** Of 79 people followed one by one, about a third warmed to the music and then tired. More than a quarter only tired. A fifth only warmed. *(Some of that will be chance: each mark rests on two pieces.)*
 - **People leave a bare loop soon: LIKELY.** Most stopped during its second time round.
 
 **For a line that comes back inside a song, nobody has measured liking: THIN.** Two things come near it, and they do not agree. Chords: four times running was liked least, twice cost little, and coming back later cost nothing (20 people). Bare rows of a few notes, always with others between: liked about as well after sixty-four hearings as at the start (30 people; with 30 others, a small rise and then a small fall).
@@ -51,12 +52,13 @@ It may be two crowds, one liking plain and one liking intricate. And the same mu
 None, for now. I had offered you number 1 in one sentence. The outside audit says that the sentence ran four things together, and it is right. I have withdrawn it.
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 81 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 82 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.
 
 ## What changed since
+- **1 January, 11:58: number 1, once more,** after deep reading checked it. At 10:59 I had said that putting other pieces in between does not save it. Those studies cannot show that, and I have taken it out. New is that people differ in it.
 - **1 January, 10:59: number 1 again.** I had written that spread out it does not fall. That was too simple, and for one sitting it is wrong. It is put right above, and on page 04, section 0b.
 - **1 January, 09:56, after the outside audit: number 1 was marked SOLID and is not,** except for what has nothing to do with music. It is four things now, each with its own verdict. For a line in a song it is THIN.
 
