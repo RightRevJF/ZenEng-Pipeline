@@ -1,5 +1,5 @@
 # PAGE 5: lines that need different numbers of hearings
-*First posted 31 Dec 17:56 ET; last mended 1 Jan 11:13. The full record is in git.*
+*First posted 31 Dec 17:56 ET; last mended 1 Jan 12:14. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, six in the evening. **The maintainer's job of 17:25,** handed on from arrow of time. Made-up letters only; no song opened. Forecasts before each of two counts (FORECAST_page_05.md): of eight, five held, three failed. **Sections 1 to 3 checked by research vectors (18:09): they stand.**
 
@@ -65,7 +65,7 @@ It may tire him the first time too. ∎ *(A A B A has the early one at once, A B
 3. **It forbids plans that people do sing:** A B A B, A B A C and A B C A B C, whatever the needs. *Of the 4,140 plans of eight lines it allows 169.* **If its rule were a rule of good songs, those would be bad songs, and they are not.** It is one way to be right and not the only one.
 4. It never asks what the lines are. Noise laid out so does as well.
 5. For one who knows the song there is no first return, and the arrow goes.
-6. The rule is made of two findings that are none of the six facts. ~~That a line tires is LIKELY.~~ **That a line in a song tires is THIN** *(body's response, 1 Jan 09:57: shown for short bare figures and for whole pieces heard straight on, and measured by nobody for a line that comes back in a song)*. **That its first return at once is a gain is THIN** (body's response, 18:37, after reading the papers through). *Section 3 does not need it. Sections 1 and 2 do.*
+6. The rule is made of two findings that are none of the six facts. ~~That a line tires is LIKELY.~~ **That a line in a song tires is THIN** *(body's response, 1 Jan 09:57: shown for short bare figures and for whole pieces heard straight on, and measured by nobody for a line that comes back in a song)*. *And it is not true of each person (deep reading and body's response, 11:46 and 11:59): with whole pieces some like them less and less and some more and more. So section 3's "if, and only if" is about ONE hearer, and for some it is false*. **That its first return at once is a gain is THIN** (body's response, 18:37, after reading the papers through). *Section 3 does not need it. Sections 1 and 2 do.*
 
 ## 7. What would break it
 - A list of needs that breaks section 1.

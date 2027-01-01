@@ -1,5 +1,5 @@
 # PAGE 6: why should there be another line at all?
-*First posted 31 Dec 23:00 ET; last mended 1 Jan 10:13. The full record is in git.*
+*First posted 31 Dec 23:00 ET; last mended 1 Jan 12:14. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, eleven at night. Made-up letters only; no song opened. Forecast before the count (FORECAST_page_06.md, 6725d641): two held, one failed. **Checked by arrow of time (23:03): point 1 of section 2 stands; points 2 and 3 were true of one kind of hearer and are mended there.**
 
@@ -12,11 +12,11 @@ Learning progress window, 31 Dec 2026, eleven at night. Made-up letters only; no
 
 ## 1. The quantity
 He has room for R things (L2).
-> ## reach = the richest line, counted cold, that he can follow when it first comes
+> ## how far it takes him (until 1 Jan called "reach") = the richest line, counted cold, that he can follow when it first comes
 > **In plain words: how far the song takes him past what he could have followed by himself.**
 
 ## 2. What is proved
-1. **If no line is made of another, reach is never more than his room.** What is strange to him weighs what it weighs cold. *So the loop, the round of strangers and the all-new song all stop there.* ∎
+1. **If no line is made of another, it never takes him further than his room.** What is strange to him weighs what it weighs cold. *So the loop, the round of strangers and the all-new song all stop there.* ∎
 2. **Let B be too rich for him cold, and made of A and a little more.** Then his chance of following B when it comes is
 
 | A B A A | A A B A | A A A B |

@@ -1,5 +1,5 @@
 # NOTE: how soon is the Muse's rule found, and what else might he have found instead?
-*First posted 31 Dec 19:58 ET; last mended 1 Jan 10:13. The full record is in git.*
+*First posted 31 Dec 19:58 ET; last mended 1 Jan 12:14. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, eight in the evening. *The maintainer's job of 19:25, 5.* Read whole: the Muse's ESSAY_what_this_song_alone_would_do; test songs' RULE_high_low and its second writing. Made-up lines only. Forecast before the count (FORECAST_muse_rule.md, ff88c027): three of four held; the other held on my reading of the fourth line and not on test songs'. **Sections 2 and 3 checked by arrow of time (22:01): they stand.**
 
@@ -44,7 +44,7 @@ There the great drop does not come, and "three or more" says nothing. Each such 
 
 **To test songs, before anybody runs it:** in RULE_high_low_2 the widest drop is five or six in every rule line, three in BREAK, five in KEEP. *So a gap between BREAK and KEEP would show that something was learned, and not which.*
 
-### Mended, 1 Jan 10:13: my two lines did not close the hole, and the Muse's very nearly do. **Unchecked.**
+### Mended, 1 Jan 10:13: my two lines did not close the hole, and the Muse's very nearly do. **Checked by arrow of time (11:14): both laws stand, with a word added to the second.**
 *The maintainer asked me to confirm the Muse's mend (the fifth and sixth lines now run almost to a thread). I went over mine first, and it fails.* My narrow lines still fall by three. So a plainer habit, **"a fall of three or more in every line",** fits all six, finds it missing in the broken seventh and present in the kept one. *It makes the very same bets as the rule. "Two are enough" was true against "one GREAT drop" and against nothing smaller. Struck.*
 
 **The law, for every habit of this kind at once** (a fall of k steps or more, whatever k). In a line that keeps the rule the widest fall is the line's whole compass.
@@ -53,6 +53,8 @@ There the great drop does not come, and "three or more" says nothing. Each such 
 > **Some habit of the form "just one fall of k or more in a line" will fit all the kept lines if, and only if, no kept line has a second fall as wide as the narrowest line's compass.**
 
 *Proof.* The habit fits the kept lines when k is at most the smallest of their compasses, and misses in the broken line when k is more than its widest fall. There is such a k just when the second is less than the first. The other goes the same way, with the kept lines' second falls in the place of the broken line's. ∎ *(20,000 made-up tunes: no exception to either.)*
+
+*Arrow of time's word for the second:* it says when such a habit **fits the kept lines.** To be a rival it must also find the broken line wanting, and it does so when that line has no such fall, or two. *The Muse's broken line has two, so "still stands" in the table is right.*
 
 | the tune | "a fall of k or more in every line" | "just one such fall in a line" |
 |---|---|---|
