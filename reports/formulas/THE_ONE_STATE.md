@@ -924,7 +924,7 @@ The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this s
 **3. What stands tonight.**
 - **Codes' walls:** copies never beat par; the middle begins at a tie of three; no IF, no arrow, for a hearer who checks.
 - **The small rule a song keeps** (first principles with learning progress; read by a hostile reader at 18:27, the proofs hold). *It chooses between two rules; it does not say a song with either is better than a song with none; and it is also "a full stop ends a group".*
-- **What he HOLDS is counted in pieces, what he AWAITS is weighed by chance** (deep reading). Pending the writer's word on L2.
+- **What he HOLDS is counted in pieces, what he AWAITS is weighed by chance** (deep reading). ~~Pending the writer's word on L2.~~ *(Mended 31 Dec 20:2x ET: the writer reworded L2 at 20:02: "People can hold only a few things in mind at once, and something they already know counts as one thing." With his caution: how fast a new thing becomes one piece is not known.)*
 - **From measurement:** what he has just heard moves him less if it comes again at once, and gets its strength back when he has been elsewhere. A candidate, not added. *The first thing that puts the loop at the bottom.*
 - **A plan:** each line twice running, then the lines back later. Smaller after its checks. *The needs have to be told.*
 
@@ -939,7 +939,7 @@ The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this s
 **5. What it means for this page.**
 - **So far as this page adds up what each line gives, the law of what goes round covers it.** Its sums cannot place a song between the repeat and noise. Where it reads a peak or an end it is outside that law.
 - **Words:** "the join between phrases" from here on. Sections above that say "breath" for that place stand as written.
-- **What it holds should be counted in pieces,** if the writer grants the word. It counts in bits throughout.
+- **What it holds should be counted in pieces** (L2 as reworded on 31 Dec 20:02). It counts in bits throughout.
 
 **6. Open tomorrow.** Where a line's needs come from; whether an outside audit leaves the small rule and the plan standing; the Muse's fork (can a note once sung be owed again?).
 

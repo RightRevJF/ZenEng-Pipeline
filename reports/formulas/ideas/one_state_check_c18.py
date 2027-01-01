@@ -20,6 +20,18 @@ FORECASTS (written 31 Dec 20:3x ET, before any run; C18's own figures in bracket
   F5  every line of the 101 that is not its own twin upside down and backwards is parted from
       that twin [96 of 96].
   F6  with the rest of the line carried along, 5 to 20 of the 413 [11].
+
+RESULT (one run, 31 Dec 20:26 ET, at a0dfe489f, which is when the forecasts were written too;
+all six held, and every figure of C18 comes out to the unit in a second hand):
+  F1  the four numbers part 413 of 413, and make 505 kinds of the 505 songs.
+  F2  dear pairs alone: 99.      F3  the two things: 406.
+  F4  0 of the 3,600 misses on the 720 lines add a dear pair.
+  F5  96 of the 96 lines that are not their own turned twin are parted from it (5 are their own).
+  F6  carried along: 11.
+What it says: C18 is CHECKED.  Its own reading of itself stands too: the cost reads the moves
+one at a time and a miss reads them in twos; and everything hangs on the singer coming back
+to the true note (11 of 413 if he does not).  It is of the line by itself, so a gate or a
+weight, and it does not say which twin is the better.
 """
 import itertools
 
