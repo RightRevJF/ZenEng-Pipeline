@@ -33,3 +33,14 @@
 - **JOINED and SOLO songs may differ in kind** (hymns with refrains against ballads, say), so a gap in G may be the kind and not who sings. Matching in section 3 is only as good as the source.
 - **"Recurs twice" picks refrains, but also a verse tune sung to every stanza.** In a strophic song every line recurs. *So a song counts only if its returning lines recur more often than the rest, within one telling of its tune.* Stanzas sung to the same tune are one telling.
 - **The dear share is a cost for one kind of hearer** (A40's custom). Another custom may price the lines otherwise.
+
+## Amendment, 31 Dec TIME ET, before any song is chosen or opened: who holds the songs, and how JOINED and SOLO are decided from the page (the maintainer's 21:18, point 1)
+- **Test songs chooses and holds the songs,** by this rule, as the maintainer has answered. **Judging research reads the rule before any run.** The unseen banked test songs are never used, and nobody opens them.
+- **The source:** PDMX (Zenodo 15571083), the pool the project already uses in studies/voices and studies/words. **Only scores marked public domain or CC0.** The raw files stay outside the repository, as they do there. No other corpus is sought.
+- **Decided from the printed file alone, by a script written and committed before it is run, and before any song's notes are read for this rule:**
+  - **JOINED:** the score marks some lines for all, and the others for one. Either a part, rehearsal mark, direction or lyric line names them ("Chorus", "Refrain", "All", "Tutti", "Full") while another is named for one ("Solo", "Verse", a single named voice); or the score has two or more voice parts sounding together on some lines and one voice alone on the others.
+  - **SOLO:** one voice part throughout, with no such marking anywhere.
+  - Scores that are neither are left out. *Nobody judges by ear or by liking.*
+- **Which songs:** every score that passes, in the order PDMX's own index lists them, up to 60 a set. The sets are matched on PDMX's genre field as studies/words/pdmx_words.py reads it: only genres with songs in both sets count, and each is weighted equally. *At least 30 a set, or VOID for want of songs (section 3).*
+- **Lines and returns** are cut from the file by the same committed script: at rests of a beat or more, or at lyric line ends where the file marks them. A line "comes back" if its pitches and rhythm recur exactly within one telling of the tune (section 5). The script writes the G of every song before any test is run.
+- **Nothing else in the rule changes.** The forecasts in section 4 stand as staked.
