@@ -10,7 +10,7 @@
 ## The list
 
 **1. SOLID. What comes again and again, close together, holds us less and less.**
-True of every species studied. *Spread out, it hardly tires:* people's own favourite song wore thin played nine times running, and did not with a minute between.
+True of every species studied. *Spread out, it hardly tires:* people's own favourite song wore thin played nine times running, and did not with a minute between. Made-up tunes, met up to sixteen times but never straight after one another, were liked more and more (nine studies, 1,185 people).
 For a line in a song: LIKELY, and soon. People left to stop a loop when they liked mostly stopped during its second time round. In made-up music, plans with one chord four times running were liked least; twice running cost little, and coming back later cost nothing (20 people, THIN).
 For a mood, and for LIKING: LIKELY, one paper, 94 people. New pieces all in one mood were felt less and liked less as they went on. Then one in the other mood was liked better. One or two alike did no harm; it took several.
 In company the same thing wears faster, unless there is variety in it: LIKELY in general, THIN for music (one study, people listening and not singing).
@@ -23,6 +23,7 @@ An arrow for loudness. Nobody has shown it for the lines of a song.
 **3. LIKELY. Looking back, people judge how strong a piece was mostly by its average.**
 That its highest moment and its end count extra is well shown for pain and workdays, and CONTESTED for music.
 *An average has no order in it, so no arrow. There is one way round that, and it is only a maybe: if each thing is heard as a little less for what came just before it, then even an average does best with the strongest last. For how things are judged that is LIKELY. For how they are liked it is THIN.*
+*The one study at the size of a line:* a step from plain to intricate was noticed, and the same step backwards hardly at all. But which phrase was enjoyed more did not hang on the order (35 people, THIN).
 
 **4. LIKELY. Before the moment that moves people most, something in them is already rising.**
 It is in the listener and not only in the music: people who did not care for the piece showed nothing at the same moment.
@@ -49,7 +50,7 @@ Only number 1 is worth your thought one day. I am not asking now. It would read:
 > "The same thing again and again, with little between, holds a listener less and less."
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 73 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 75 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.

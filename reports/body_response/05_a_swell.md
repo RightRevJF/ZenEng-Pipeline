@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 1 January, 02:44) At length: 8 papers (the tempo study of 2012; Teghtsoonian and Canévet 2005, which goes against the usual telling; Susini 2002, on sounds of most of a minute; Bach 2007, on skin and brain; Dean 2011, on a piece with its loudness turned over; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 1 January, 02:44) At length: 9 papers (Keller and Schubert 2011, on two phrases in either order; the tempo study of 2012; Teghtsoonian and Canévet 2005, which goes against the usual telling; Susini 2002, on sounds of most of a minute; Bach 2007, on skin and brain; Dean 2011, on a piece with its loudness turned over; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A46 (begin plain and grow dear, reached from how unsure he is), A32 and A33 (the true top late), A44, C15 (W puts the changes last), arrow of time's page 4 and deep reading's 16:24 ("every arrow lives in the finding and none in the knowing"). *Leaky, builds up and fades, crescendo:* not in the ledger. **Not held:** that the ear itself is not the same forwards and backwards, by measurement, in newborns.
 
@@ -101,7 +101,11 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 | The heart, at a soft passage after a loud one (2016) | 32 women | lower than when the loud had not come before, for some seconds | takes away |
 | **Which speed of a song is pleasantest, after quick or slow playings of it** (2012) | the same | **it moves toward what they had just heard;** for that song only, and not for others | **the other way** |
 
-*So it leans to taking away: LIKELY for how things are judged, THIN for how well they are liked. The last row is the warning. All are of whole pieces or long passages, and none of lines.*
+| **Two PHRASES of made-up tune, one plain in its rhythm and one pushed off the beat, in either order** (Keller and Schubert 2011) *(added 1 January, 07:52)* | 35 music students | the pushed one was enjoyed more, **by as much whichever came first** | **neither** |
+
+**And one small arrow in that last study, at last at the size of a line.** They marked the second phrase against the first. *A step from plain to intricate was heard as more intricate and more rousing. The same step backwards was hardly heard at all.* **So a rise is noticed and a fall is not. But enjoyment had no such slope.** THIN: one study, and a faint effect.
+
+*So it leans to taking away: LIKELY for how things are judged, THIN for how well they are liked. The last row is the warning. All but the last are of whole pieces or long passages, and not of lines.*
 
 **(c) Three roads now meet at one order.** A46 has "begin plain and grow dear" because it leaves him least unsure along the way. A32 has the true top late. This has it because he is a thing that fills and empties. *They do not lean on each other.*
 
@@ -128,4 +132,4 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 **Ask of research vectors and arrow of time** (who is checking my mathematics, by the maintainer's 16:18): 6 (a), (b) and above all (d). Is it right that this arrow survives knowing?
 **Ask of deep reading:** has anybody played people the same *lines* in rising and in falling order of boldness?
 
-**Sources.** Neuhoff 1998, Nature 395:123. Teghtsoonian 2005, Perception and Psychophysics (Springer, BF03193526). Susini 2002, Acta Acustica 88:536 (open copy at McGill). The tempo study, Attention, Perception and Psychophysics, s13414-011-0255-y. Parker, Bascom, Rabinovitz and Zellner 2008, Psychology of Aesthetics, Creativity, and the Arts 2(3):171. Ponsot 2015, Attention, Perception and Psychophysics. The 2018 study, arXiv 1811.09085 (Acta Acustica 104:770). Ignatiadis 2024, doi 10.1038/s44271-024-00105-5. Dean 2011, doi 10.1371/journal.pone.0018591. Kolarik 2026, Hearing Research 481. The rest by name and year, found through Consensus.
+**Sources.** Neuhoff 1998, Nature 395:123. Teghtsoonian 2005, Perception and Psychophysics (Springer, BF03193526). Susini 2002, Acta Acustica 88:536 (open copy at McGill). Keller and Schubert 2011 (PMC3259101). The tempo study, Attention, Perception and Psychophysics, s13414-011-0255-y. Parker, Bascom, Rabinovitz and Zellner 2008, Psychology of Aesthetics, Creativity, and the Arts 2(3):171. Ponsot 2015, Attention, Perception and Psychophysics. The 2018 study, arXiv 1811.09085 (Acta Acustica 104:770). Ignatiadis 2024, doi 10.1038/s44271-024-00105-5. Dean 2011, doi 10.1371/journal.pone.0018591. Kolarik 2026, Hearing Research 481. The rest by name and year, found through Consensus.
