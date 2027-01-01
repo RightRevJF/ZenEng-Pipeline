@@ -36,3 +36,6 @@ The Muse's count is this. Mark the place in the sentence where the decision turn
 - **Counted:** (a) how many pairs are chosen under Q; (b) of those, in how many the choice swaps under W, is tied under W, or stays the same; (c) the same from W to Q.
 - **Stake, written before the run:** I expect the swap to hold in every chosen pair **where the tune that fits Q has its H before T and the tune that misses Q has its H at T or after**. I expect it NOT to hold in pairs where the tune misses Q only because it rises after T below its highest note. Under W such a tune still has H before T, so it fails W too, and the pair goes **tied** under W. If the check finds such pairs, the count as closed in section 3 does **not** pass the reversal test by construction in every case. It passes it only for pairs that differ on the side of H, which is the Muse's own pair.
 - **The output is the count as printed.** It is committed as it comes, and nothing is mended after it.
+
+## Correction of the head's hour (after the run, no content changed)
+- The head says "written at 10:05 ET". The commit clock says 10:00 ET (81cf3dee), and the rule and script were committed then, before the run. The same slip is in the script's docstring. The committed clock stands.

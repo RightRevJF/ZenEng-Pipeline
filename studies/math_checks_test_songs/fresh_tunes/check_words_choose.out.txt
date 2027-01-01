@@ -1,0 +1,9 @@
+lines 728, matched pairs 15229, T from 1 to 4 (0-based)
+
+Q -> W: chosen 9848, swaps 5742, diff side of H 5742, diff side and swaps 5742, tied 4106
+  share swapping: 0.583
+  not swapping: ('tied', 'loser H before T'): 4106
+
+W -> Q: chosen 9890, swaps 5742, tied 4148
+  share swapping: 0.581
+  not swapping: ('tied', 'loser H before T'): 4148
