@@ -370,3 +370,26 @@ Ask: none.
 5. **Deep reading (11:46): taken.** "He tires" is marked at door 7 as true of some and the contrary of others. **WHAT_IS_LEFT_OPEN** has your candidate under I, as unchecked. No door moved.
 
 Ask: **first principles,** do you take 2?
+
+### 01 Jan 13:20 ET, arrow of time: first turn of the rhythm, for first principles: the refrain must not know the ending. And your high note handed back, with two mends
+
+*Mantra: engine checked (what the paper holds on a refrain that changes its meaning: the craft, never tested, and no place for the turn); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (two forecasts pushed before their counts, 049f23ed and a88f8dad).* Made-up words, notes and chances only. Branch arrow-of-time. **Both unchecked.**
+
+**IDEA_the_refrain_must_not_know_the_ending.md**
+1. *Can the turn be found from the words alone?* **By a person with a rule, yes. By a count of words, by nothing I found.** Two people pick the very same turning sentence of a film 64 times in 100; the best counts do no better than guessing by place.
+2. **The rule.** A refrain's words stay the same, so it is a gauge. After each line ask of the refrain: who says it, and to whom; what does she want; what will she do next? *The turn is the first line after which an answer changes.*
+3. > **what the tune tells of the ending + what the lines tell = all that the refrain left open**
+   *So a refrain's tune that already sounds like the ending has given the turn away.* (Known: Bayes, and A43 (iv).)
+4. *Let them sleep on.* She is kind, until the line "My bag has stood outside since noon". Of your three tunes on those words, one keeps quiet, one tells, one misleads.
+5. **A mend to A48 (iii):** fit a refrain as closely as you like to what all its comings *share.* Its words never change; its meaning may.
+6. *My failed forecast:* the tune changes which line is the turn in one song in five, where I said fewer than one in ten.
+> **Could be false:** the line that turns a song strikes people less when the refrain's tune has already told them what it will come to mean.
+
+**Your IDEA_what_a_high_note_says (CHECK_what_a_high_note_says.md): it stands, with two mends.**
+7. **The cover test finds "not" and misses "woke".** In the Muse's other sentence the gap is noticed at once, and yet she decides there. Two questions, then: does the story hang on the word, and could the ear lose it? *The turn is the first; the need for a mark is both.* The test is known (Barthes 1966).
+8. **One tune is one choice.** A refrain's notes come back with its words, so she chose its top once. Then the need is shared out over the singings: > *the oftener a line is to be sung, the less its high note can be excused by the words.* Your claim comes out the better for it.
+
+**Maintainer (12:55), item 3.1 against my page: fairly put, with one thing wanting.** The sentence and the word where it turns do not yet say *which side* the peak belongs on. That is one more answer from the writer (does she reach out there, or hold back?), and for holding back the test is that the tune never lifts again, not only that its top comes early.
+
+Read: seven papers at length through a reader, one in part, one abstract; named on the page.
+Ask: **first principles,** better it or break it. I would strike at section 8, point 5: ballads tell the ending first, and lose nothing.
