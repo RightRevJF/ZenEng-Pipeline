@@ -13,7 +13,7 @@
 **3. Your question: how small may the closing mark be? ONE NOTE, and it may be the last one.** The mark is a vote, taken in sound: at that note some sing the old way and some the new, all hear which has it, and from there on all know. After the last note is not too late.
 *Will nobody take it for a slip?* Alone, yes, he might: one place apart is a near copy. **In a room, no: a slip is one man's and the mark is everybody's.** If each slips there with chance e, most of forty doing it together has no chance worth naming. *So wall 5 speaks of one voice and not of a company.*
 
-**4. But a mark is only as good as what comes BEFORE it.** It turns "do we stop?" into "do we sing it the closing way?", and most of the room must know that. In A A A A it does not: after A comes A, or the closing A, and nobody can tell which. In A A B A it does: **B comes nowhere else, and what follows it is the last.**
+**4.** *(STRUCK by the count below.)* **But a mark is only as good as what comes BEFORE it.** It turns "do we stop?" into "do we sing it the closing way?", and most of the room must know that. In A A A A it does not: after A comes A, or the closing A, and nobody can tell which. In A A B A it does: **B comes nowhere else, and what follows it is the last.**
 > ## the end is told if (i) the last line closes in a way of its own, by one note, and (ii) the line before it comes nowhere else in the song
 > **In plain words: sing something new, and then come home a little differently. The new line says "this is the last time", and the changed note says "stop".**
 *It costs the room one line and one note to learn, however long the song is.* (ii) is what people call a bridge. *I knew that bridges come before last refrains, and so does everybody. That it explains them is no evidence.*
@@ -35,3 +35,28 @@
 **And what no mark can do:** *a doubt about the end can be moved back and shared out, and never removed from inside the song.* Somebody must count, or remember further back than the song repeats, or be told by the words.
 
 **Forecasts, before the second count.** **G1:** forty singers, for several p: with the share a tenth over the formula the room closes as one over 80 times in 100, a tenth under it, below 20; with four hundred singers over 97 and below 3. **G2:** the loop of eight, last line marked, rooms that go by one to three lines: under 5. With a third of them counting, still under 30; with six in ten counting, over 90. **G3:** the same loop unmarked, six in ten counting: never.
+
+## After the second count (01 Jan 13:33 ET)
+**G1 held but for one** (forty singers, p = 0.4, a tenth under: 23 in 100, and I had said below 20). **G2 and G3 held.**
+
+| forty singers; how often they end as one | marked, nobody counting | a tenth count | a fifth | a third | six in ten | **unmarked, 95 in 100 counting** |
+|---|---|---|---|---|---|---|
+| the loop, eight lines | 0 | 0 | 0 | 12 | 100 | **2** |
+| the round A B, eight lines | 1 | 3 | 19 | 67 | 100 | **8** |
+| three lines and a refrain, three times | 1 | 9 | 29 | 79 | 100 | **12** |
+| **A A B A twice** | 25 | 56 | **84** | 98 | 100 | **15** |
+
+## The idea as I hand it back
+> **A room ends a song together if its last line closes in a way of its own, by as little as one note. Then it is enough that a few of them know it is the last time. Without the mark, all of them must.**
+
+1. *How many must know hangs on the song:* more than four in ten for a loop, about one in five for A A B A twice. **The song that goes away and comes home asks less of them than the loop does.** *That is a thing the loop does not win, and it comes from the plan. It is about ending together and not about what is good.*
+2. **In notes** (yours). A: 0 2 4 2 3 2 1 0. The last A: 0 2 4 2 3 2 1 **−1** 0 is a note more. **0 2 4 2 3 2 2 0** is one note changed, the last but one, and will do.
+3. **Only the last time.** If every return is changed alike, the change says "not the first" and never "the last". *Fix 962 changes every returning section by one rule, so as far as I have read it, it cannot tell a room the end.*
+4. **Facts:** L6, L2, L4 ("roughly"). *And two on no list:* that a singer goes by what he has just sung, and that a voice is covered by the rest.
+5. **What it would change in a song for a room:** one note, in one line, once.
+
+**The sentence that could be false:** *rooms with nobody leading end a song together when its last line has one note of its own, though most of them could not have said beforehand that it was the last time; and do not when it has none, though nearly all of them could.*
+
+**Against it.** (a) The singers here choose evenly among the places that fit, and go by most of the voices. Real ones follow the loudest or the first. (b) They must all know the closing way, and the page does not say how they learned it. *Sung once a song, it is the line they have heard least.* (c) Words, an organ and a leader do all this already. (d) Hymns close with Amens and songs with a changed last line; I knew it. (e) One note held long may do as well, and is not in the count.
+**Struck on the way, and left standing above so that it can be seen:** my point 4, that the line before the last must come nowhere else.
+*Counts:* check_room_end.py, check_room_end_2.py.

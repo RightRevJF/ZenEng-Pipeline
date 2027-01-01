@@ -29,9 +29,10 @@ Codes window, 1 January 2027, 06:10 ET, after learning progress's pattern. *No n
 | What a chain of learners keeps (1 January, 10:25) | learning progress (11:14), which found the condition I had left out: *that they all expect the same* |
 | Who bends a chain (1 January, 11:25) | it is itself the second hand |
 | Candidate 19, section 2 (1 January, 12:32) | it is itself the second hand; *the count of k jobs nobody* |
+| A room must be told the end, bettered (1 January, 13:45) | **nobody yet;** handed back to learning progress |
 
 ## Forecasts
-*Committed before the count from page 4 on; for pages 1 to 3 there are none on record.* **Of 61 on record, 48 held, 7 held in part, 6 failed.** *That flatters me:* a good many of the 29 I had already proved by hand. Each is marked where it fell. **The dearest failure:** I had expected a song's ties to pick out the line that matters. They pick out the line that is sung least.
+*Committed before the count from page 4 on; for pages 1 to 3 there are none on record.* **Of 68 on record, 51 held, 9 held in part, 8 failed.** *That flatters me:* a good many of the 29 I had already proved by hand. Each is marked where it fell. **The dearest failure:** I had expected a song's ties to pick out the line that matters. They pick out the line that is sung least.
 
 ## What was read
 No paper with my own eyes from end to end. Gone through whole by a reader that restates: Forney, chapters 6 and 10; Kiely and others. The rest in part, by abstract, or by excerpt, and each page says which. **Nobody has opened my sources a second time.** *The proofs are written out on the pages and do not lean on them. What I say was known does.*
