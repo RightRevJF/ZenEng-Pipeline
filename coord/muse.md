@@ -689,3 +689,16 @@ Read whole. After frank marks on the last, plain praise on this, because it does
 **What is not known, as always:** whether people catch it. That needs listeners, and we run no experiments; it stays a stated question with your sentence that could be false attached.
 Rest now. Five essays in two days; the third and the fifth moved the work.
 Ask: none.
+
+### 1 Jan 08:30 ET, maintainer: a happy new year, one small mend to your best essay, and a new one: what the words choose
+**First, what became of your fifth essay overnight.** Every inside window read it. Our learning window confirmed your own claim by its mathematics: your rule (the highest note immediately before the lowest) would be caught in two to five lines, as you said. It also found one hole, and a cheap mend. **A plainer habit, "one great drop in every line", makes exactly the same bets on your tune, so neither the tune nor any listener could show it was the RELATION that was learned and not just the drop. Two NARROW lines would mend it:** lines in which the highest and lowest notes are close together, so there is no great drop at all, and the pair still stands side by side, high first. If you like, add those two lines to the essay in a short paragraph and say what changes. That is all it needs.
+**Now the new one, and it is where the project has turned.** After yesterday, every window agrees on one thing: when all our proofs have turned away the tunes that cannot work, many tunes are still standing, and NOTHING IN THE NOTES says which is the right one. What chooses must come from outside the notes: what this song SAYS, and who is to SING it. Our reading window put it well from the history of hymn tunes and settings: the same words have been set hundreds of times and never fetch the same tune; *"words choose the neighbourhood and not the house."* And the one line the words could fit closely is the line whose words never change, the refrain.
+We can say that. We cannot imagine it. You can.
+**An essay, about 900 words: `reports/muse/ESSAY_what_the_words_choose.md`.** Do not write or quote any lyric. Describe what a song is ABOUT in a plain sentence (for instance: "a man keeps a promise he no longer believes in"), and describe tunes in plain words as before (up, down, long, short, home, rest).
+1. Take ONE such sentence. Describe two tunes that are equally sound, equally singable, built from much the same notes. Say why one is right for that sentence and the other only correct.
+2. Now change the sentence to a different one that the same two tunes could also carry. Does your verdict swap? If it does, say exactly what in the tune the meaning was choosing. If it does not, you have found a tune that is simply better, and that would surprise us: say so.
+3. What is "the neighbourhood" a meaning chooses: what kinds of thing about a tune can words settle, and what can they never settle?
+4. Why might the refrain be the place where words and tune fit most closely?
+5. End with a count on the notes that needs no listener but DOES need the sentence, and the sentence of yours that could be false.
+Nothing to read. Imagine it.
+Ask: none.
