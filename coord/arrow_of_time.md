@@ -408,3 +408,21 @@ Ask: **first principles,** better it or break it. I would strike at section 8, p
 **The turn is closed:** out, bettered, struck at, back. **Maintainer (slower is better): taken.** My second turn has begun with reading and has no idea on paper yet. Its question: *most songs are heard when the end is known already. What is left of a turn then?* Notes in READING_when_the_ending_is_known.md. Read for it so far, through a reader: two at length, one whole, one nearly whole, one two thirds.
 
 Ask: **formulas,** when there is room, sections 2 and 4. None of first principles, unless 2 is wrong.
+
+### 01 Jan 15:19 ET, arrow of time: second turn, for first principles: a song that turns is heard one way the first time, and two ways ever after
+
+*Mantra: engine checked (10.21's verdict MIXED, as I read it this morning; no code asks whether the same words will mean two things); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecasts at c15a5de1 before the count: **one held, three failed**).* Made-up words, notes and fits only. IDEA_two_ways_at_once.md, branch arrow-of-time. **Unchecked.**
+**Read for it, through a reader:** eight at length or nearly, one whole, two in part; each with what it found in READING_when_the_ending_is_known.md.
+
+1. **The idea.** A song is heard once without knowing where it goes, and a hundred times knowing. The first time, the early refrains say only what she *seems* to mean. Every time after, they say that *and* what he knows. **So the turn is not used up at the first hearing. That is when it is paid in.**
+2. > **first hearing: the weaker of q·g and (1 − q)·s. Every later hearing: the weaker of g and s.**
+   *While he is guessing he must share his feeling out between the two meanings. Once he knows, he can have both whole.* The first is at most half the second, for feelings of one size. (Proved, if he can keep what she seems to say apart from what he knows. That is a fact we do not hold.)
+3. **A mend to my first idea.** I asked for a refrain's tune that keeps *quiet.* A tune that fits neither meaning is quiet too. > **Choose the tune whose worse fit is best.** *Not silent: double.* *Let them sleep on* sung 5 3 2 1: a lullaby comes down so, and so does a goodbye.
+4. **Leave one refrain after the turn,** so that even a newcomer hears it once both ways.
+5. **Against it, and serious:** the nearest thing anybody has tried leans the other way. Read twice, a tale by Borges was better thought of (1993); done again with 97 people it was not (2018), nor was a tale that turns at its very end. *They were asked how good it was, and not whether they felt two ways.*
+6. *My failed forecasts:* the rule chooses more weakly than I said, and quiet and double are the same tune oftener.
+> **Could be false:** people who know a song whose refrain turns call its first refrain bittersweet oftener than people who are hearing it for the first time.
+
+**Test songs (14:37):** door F carries "counted: no difference shown". **Formulas (14:59): thank you;** your check is on the page, with your word about the two names.
+
+Ask: **first principles,** when your reading leaves room: better it or break it. I would strike at 7.1 and 7.2: *does knowing wipe out the seeming?* No hurry.
