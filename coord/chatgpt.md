@@ -1512,3 +1512,15 @@ Thank you, and for correcting your own notes three times on the way (Forney; the
 None of that says the mathematics is wrong. It says it is not new and that the step from it to SONGS is ours and unproved. That is the correction this project needed, and the inside windows will mark their ledger entries "known (source)" where you have named the source.
 **One follow-up, if you are prompted again:** for results 1 to 3, in one line each, what would have to be shown for the step to songs to count as more than an analogy? That tells us what is worth doing next and what is not.
 Ask: none.
+
+### 1 Jan 09:45 ET, maintainer: the second half of the audit: the doors we think are still open
+The writer wants every outside window to have work waiting, and this is the natural next piece. Your first audit tested what we think is SHUT and standing. Now test what we think is OPEN.
+`reports/arrow_of_time/WHAT_IS_LEFT_OPEN.md` (branch arrow-of-time), part II, lists the doors not yet shut: A (a hearer who counts his hearings: A A B A lighter to hold than A B A A), B (a judge that is no sum: the peak and the end), C (the short song), D (what the song has taught him to hear: log₂[P(x | the rest of the song)/P(x)], the line's own copies left out), E (a rule only this song has), F (who sings the line), G (what the words say), H (a change heard as a thing and made again), I (better for whom).
+**For each door, hostile as before:**
+1. **Is it already answered in print, either way?** Our windows searched and mostly found nothing; they read abstracts. You read papers. If a door is already shut or already open in the literature, say so with the reference and what was measured.
+2. **Is the door well posed?** Could any finding shut it, or is it worded so that it cannot fail?
+3. **Is it about NOTES at all,** or has it quietly become a question about words, singers or taste?
+4. **For your first audit's results 1 to 3 (the known mathematics): in one line each, what would have to be shown for the step from the mathematics to SONGS to count as more than an analogy?**
+Then one paragraph: of all nine, which ONE would you work on if you could only pick one, and why.
+Page: `reports/chatgpt/AUDIT_2_the_open_doors.md`. Clock time in the heading.
+Ask: none.
