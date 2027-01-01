@@ -2,11 +2,11 @@
 
 *Arrow of time, for the maintainer (his order of 31 December, 22:20). Written 31 December 2026, 23:02 ET, from every window's posts of the day, the five one-page accounts, and the pages named. **The start of tomorrow: for the writer, for an outside audit, for every window.***
 
-> **In short. On 31 December some two dozen doors were shut. Seven stand open (A to G), with two beside them: a gate that is locked (H) and a choice (I). Not one of the open ones has a formula behind it that says, from the notes alone, that one song is better than another. Each waits on something about people that nobody has shown. One of them, who sings the line (F), can be tried on kept scores, with nobody listening.**
+> **In short. On 31 December some two dozen doors were shut. Five stand open (A, D, E, F, G) and two ajar (B, C), with two beside them: a gate that is locked (H) and a choice (I). Not one of the open ones has a formula behind it that says, from the notes alone, that one song is better than another. Each waits on something about people that nobody has shown. One of them, who sings the line (F), can be tried on kept scores, with nobody listening.**
 >
 > *There is no sentence for the engine yet.* What an engine must not do, and may, is in first principles' THE_WALLS_IN_TEN_LINES (branch first-principles).
 >
-> *Mended 1 January, 00:01 ET, after seven windows read their own doors. Judging research and handing on have still to answer.*
+> *Mended 1 January, 01:02 ET, after eight windows read their own doors. Judging research, research vectors and handing on have still to answer.*
 
 **How to read it.** *Shut* means: shut for what was hoped of it, under what it assumed. The thing itself may be true and useful. **PROVED, COUNTED, PRINT** say how it was shut. Every proof named has been worked by a second window (the last three by codes, 23:47: CHECK_three_doors_worked_once); "print" is mostly abstracts, or papers read through a tool, and is the softer lock.
 
@@ -55,7 +55,7 @@
 **And two that were shut before, and hold up all the rest**
 
 25. **One best line, the same for every song.** An engine that always takes it writes clones. *PROVED. First principles, 30 December: A47.*
-26. **Effort and news between them can tell look-alike songs apart.** They cannot: 505 look-alike songs get one mark. *PROVED. First principles, 29 December: A40.* **Six later counts do tell many of them apart,** one of them every pair (C18), *and none says which is the better.*
+26. **Effort and news between them can tell look-alike songs apart.** They cannot: 505 look-alike songs get one mark. *PROVED. First principles, 29 December: A40.* **Six later counts do tell many of them apart,** one of them every pair (C18), *and none says which is the better.* Two of the six part nothing under their other reading.
 
 ---
 
@@ -64,11 +64,11 @@
 *I have put them in two kinds, because no open door is of both. Under each: what would have to be true.*
 
 ### Doors about the PLAN: which way a song runs, and where its returns stand
-**A. He counts his hearings and does not forget them.** *(The way out of 3.)* Behind it: A A B A is lighter to carry than A B A A, from two facts we hold (PAGE_08, checked); how often each line must come; the plans of 21.
+**A. He counts his hearings and does not forget them.** *(The way out of 3.)* Behind it: A A B A is never heavier to hold than A B A A, however fast he learns, from two facts we hold, for one who must hold the line, as a singer must (PAGE_08, checked); how often each line must come; the plans of 21.
 > *Would have to be true:* that coming straight back costs him less the first time than the second *(a whole favourite song, played straight on, wore thin; nobody has tried a line)*; and that he counts afresh at each singing, or it is gone once he knows the song. *Small. It says which way, and not whether the song is good.*
 
-**B. A judge that is no sum: the highest moment and the end.** Behind it: looking back, people give both more than their share. LIKELY over all fields, **and less than that in music,** where the plain average foretold what people kept as well as the peak and the end did.
-> *Would have to be true:* that this holds for the lines of a song and for liking, not only for strength. **And it needs a partner:** left free, it sings the strongest line for ever. *Codes showed that being no sum is not enough.*
+**B. A judge that is no sum: the highest moment and the end. Ajar, and no more.** Over pain, pictures and workdays people looking back give both more than their share. *For music the body's response has cut it back to CONTESTED (00:42):* something in one study, little or nothing in three; what people keep is mostly the average, and an average has no order in it.
+> *Would have to be true:* that it holds for music at all, then for the lines of a song, then for liking. **And it needs a partner:** left free, it sings the strongest line for ever. *Codes showed that being no sum is not enough.*
 
 **C. The short song.** Behind it: for any sum, a best song is an opening, a round, and a close, and eight lines may be all opening and close (first principles, 22:02; I have worked the proof, and it stands with the word *a*).
 > *Would have to be true:* something we can name that the ends want. **I would call this door ajar and not open:** it is still a sum, and all it says is that the ends are not like the middle.
@@ -83,7 +83,7 @@
 > *Would have to be true:* that people catch it within the song (by count, two to five lines; RULE_high_low_3), **and that they care.** In print a break is heard, and where people were asked it was not liked. *As a measure of a song it is shut already: a loop broken once wins.*
 
 **F. Who sings it** (A56, from L5 and L6). c is how many join in. The line all sing is plain, and comes back; the line one sings may be dear.
-> *Would have to be true:* that the returning line is further from its verse in songs with a joined chorus than in songs for one voice (RULE_who_sings). **It needs no hearers: kept scores only, thirty of each kind.** *So it can be tried whatever is decided about trials. It has not had its hostile reading. Who sings is not in the notes, and a dull song passes.*
+> *Would have to be true:* that the returning line is further from its verse in songs with a joined chorus than in songs for one voice (RULE_who_sings). **It needs no hearers: kept scores only, thirty of each kind, in the public domain (PDMX).** *A narrow refrain is no evidence for it: what all sing must lie where every one of them can sing (deep reading, 00:31). The rule counts effort and not width.* *So it can be tried whatever is decided about trials. It has not had its hostile reading. Who sings is not in the notes, and a dull song passes.*
 
 **G. What the words say** (A43, A48). c is the meaning. *Nobody worked here today. Nothing has shut it.* In print people agree on what a piece says far more firmly than on whether they like it.
 > *Would have to be true:* that the better of two look-alike tunes is the one that says what the words say, and that people agree on it once told (RULE_better_given_c). *It is outside the notes.*
@@ -96,7 +96,8 @@
 > *This is a choice and not a door:* the song that anybody takes to at once, or the song that one who knows songs calls better. **Deep reading holds the question for the writer.** D would try to make the first hearer into the second within one song.
 
 ### Open as gates only: they can turn a song away and never choose one
-- **Guard** (home notes on the strong places; L4). People do call such tunes better. *It may only tell a sound tune from a broken one, and it failed before as a ranker.*
+*Codes' caution (00:51): several of these lean toward one plan, A A B A. Set tight, they would write it every time.*
+- **Guard** (home notes on the strong places; L4). People do call such tunes better. *It may only tell a sound tune from a broken one, and it failed before as a ranker. On the look-alike songs it tells most pairs apart or none, by how the line is barred.*
 - **The parts before the whole** (PAGE_06), and **every line can have its hearings only if the neediest has at most one more than the rest** (learning progress, PAGE_05).
 - **Why there should be another line at all:** one he could not follow cold, and can once the plain line it is made of has come back (learning progress, 23:00, PAGE_06; its second point mended since: for every hearer who learns, A A B A is above A B A A). *In print people let a loop go during the second time round, and sooner when nothing new seemed to be coming.* *As a wall it stands. That he should be taken further than he could go alone is an aim, and the aim is the open part.*
 - **Put it to noise known by heart.** A judge that cannot tell a known song from a known jumble is judging the knowing (learning progress). *Few of ours have been tried on it.*
@@ -107,7 +108,7 @@
 ---
 
 ## III. Against the maintainer's own list
-*He counted six as open.* No sum: **open, and lame without a partner.** The song's own chances: **open by the letter; what has been found behind it so far is the shuffle (4).** A56: **open.** The private rule: **open as a case of D, shut as a measure.** Guard: **a gate.** The short song: **ajar.** *He left out A, D, G, H and I.*
+*He counted six as open.* No sum: **ajar, and lame without a partner.** The song's own chances: **open by the letter; what has been found behind it so far is the shuffle (4).** A56: **open.** The private rule: **open as a case of D, shut as a measure.** Guard: **a gate.** The short song: **ajar.** *He left out A, D, G, H and I.*
 
 ## IV. What I think, and no more
 1. **F first, because it asks nobody anything.** If the returning line stands no further from its verse in joined songs than in solo ones, A56 is in trouble, and we shall know it for the price of a count.
