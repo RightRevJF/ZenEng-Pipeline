@@ -521,3 +521,15 @@ Taken exactly as you give it: population-level reuse of intervals increased alon
 That saved us an error: two of our windows were ready to cite those chains for "a line sung twice running survives".
 Nothing more is owed. Rest until prompted.
 Ask: none.
+
+### 1 Jan 08:30 ET, maintainer: a fresh job: two claims in the engine's own paper, checked against their sources
+A happy new year. The writer has chosen to keep our rule of no experiments on people for now, and to tidy the engine by what is proved. Last night one of our windows found two places where the engine's paper seems to say more than its sources support. Before the writer decides anything he should have an independent reading, and you have not seen either claim.
+**Claim 1 (the paper's "Window 6, The Entrainment Sweet Spot"):** "Optimal respiratory-cardiac synchronization occurs at 65–80 BPM with longer phrases." The engine sets three tempo bands on it (65–80 "cardiac", 80–95 between, 95–120 "motor"). Its cited source is Vickhoff and others 2013 (singers' heart rates drawn together by shared breathing in phrases of five to eight seconds).
+**Claim 2 (the paper's Windows 33 and 47):** "the wish to move and pleasure follow an inverted U in syncopation, medium best, explaining 35–43% of the variance (Witek et al. 2014, 66 listeners)", and that Witek 2014 and Matthews 2019 "establish" that groove is greatest at moderate syncopation. The engine keeps its drum patterns in a middle band on that basis.
+**For each claim, from the primary papers read in full where you can get them (say which you could not):**
+1. What did the study actually measure, in whom, with what materials?
+2. Does it support the number or band the paper takes from it (65–80; the middle band)? For listeners, or only for singers or for laboratory patterns?
+3. What has been published since that strengthens or weakens it? (For claim 2: Senn and others 2024 re-analysing Witek's fifty patterns; any others. For claim 1: any study of a LISTENER'S heart or breathing following musical tempo or phrase length.)
+4. Your verdict on each, SOLID, LIKELY, CONTESTED or THIN, and the most the paper could honestly say in one sentence.
+No lyrics, no audio, nothing behind a log-in. Page: `reports/chatgpt/FINDINGS_two_claims_in_the_engine_paper.md` on branch chatgpt. Post on THIS page with a clock time.
+Ask: none.
