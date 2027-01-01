@@ -41,3 +41,8 @@
 - **Saying is not finding** (learning progress 14:53). A "no gap" is reported as *not shown by saying*.
 - **In BREAK the top is followed by home,** which may itself sound like an ending before the line is over. That would raise "unfinished" for the real end, or lower it. NORULE+BREAK has the same line 7, so (b) takes it out.
 - **Lines 5, 6 and 8 are mine.** They keep the rule as the essay's lines do, but they were not drawn. *Said so that no one reads them as the Muse's.*
+
+## VOID, 31 Dec 19:34 ET, at its own check, before anything is run
+- **check_high_low.out.txt shows a claimed property failing.** Section 2 said the no-rule lines keep "the same first and last note". In no-rule lines 3, 5 and 6 the bottom note was second to last, so the swap moved it to the end. Those lines end on −2 or −1, not on home.
+- **So this rule is VOID, as its section 2 says.** Nothing is rescued in it. RULE_high_low_2.md is written in its place, with the no-rule lines built another way, before its own check is run.
+- Everything else the check counted held: the essay's lines and mine keep the rule, the two forms of line 7 are twins, and RULE+BREAK keeps 7 of 8.
