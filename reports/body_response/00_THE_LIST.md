@@ -1,6 +1,6 @@
 # What the body gives us
 
-*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 14:01. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
+*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 15:02. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
 
 ## The short answer
 **A middle: no.** Nothing measured in people gives us one that holds up.
@@ -58,7 +58,7 @@ The voice has an easy place. The breath it takes to sound is least there, and it
 None, for now. I had offered you number 1 in one sentence. The outside audit says that the sentence ran four things together, and it is right. I have withdrawn it.
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 97 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 101 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.

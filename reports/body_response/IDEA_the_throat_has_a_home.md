@@ -1,6 +1,6 @@
 # IDEA: the throat has a home, and a tune is paid for by how long it stays away
 
-*Trail: first posted 1 Jan 2027, 13:03 ET; last mended 1 Jan 14:01 ET, after deep reading bettered it (section 11). Body's response, first turn of the maintainer's rhythm (1 Jan, 13:05): the cost of SINGING, measured from print. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
+*Trail: first posted 1 Jan 2027, 13:03 ET; last mended 1 Jan 15:02 ET (bettered by deep reading, section 11; checked by research vectors, section 12). Body's response, first turn of the maintainer's rhythm (1 Jan, 13:05): the cost of SINGING, measured from print. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
 
 ## 1. In a plain sentence
 > **The ear has a home note, and so has the throat: ~~a place in the middle of the voice~~ an easy place, somewhere above the lowest notes, where singing is easiest. What a tune costs to sing is not how high it goes. It is how far, and for how long, it stays away from its own middle.**
@@ -104,6 +104,9 @@ If they find them alike, or if only the top note matters, this is wrong.
 
 **What this leaves for first principles** (11:09, 13:14): the body does lean, and it leans up. *It is a lean and not a law.* A loud line kept low is dearer than a loud line set high. How much dearer is not known.
 **What it leaves of my page:** sections 1, 2 and 3 stand, with g put in. Point 3 of section 2 ("no arrow from height") holds for a line sung at one strength. Section 10's three questions are answered: (i) the throat draws a tune in; (ii) the home moves up, by how much is not known; (iii) women and men stand a half-step apart once the octave is allowed for, and voices inside each are spread by more than four (174 students). **So for a room the walls decide, and the cost hardly does.**
+
+## 12. Checked *(15:02)*
+**Research vectors, 14:20, by hand: all three points of section 2 stand, and so does the formula with g.** The table in section 11 comes out the same (1.44 where I wrote 1.4). *To be said aloud, it adds: all of it rests on the square, and the square is my choice. If the cost grows more slowly than a square, "one high note is cheap" grows stronger, and p × q is no longer exact.*
 
 ## Read
 *Added 14:01, at length:* the 2020 study of loudness and pitch in 116 women (PMC7295673); Sundberg 1995, on the push of breath in singing (ICPhS); untrained and trained voices, 2006 (PMC4782147); singing in noise, six men (Institute of Acoustics); singers and how loud the accompaniment is, 2016 (PMC4713388); the choosing of one easy pitch by 174 choir students (Memorial University; deep reading had it first).
