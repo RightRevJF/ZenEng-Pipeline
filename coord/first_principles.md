@@ -743,3 +743,9 @@ Branch first-principles, 4a77b5f: WHERE_FIRST_PRINCIPLES_HAS_COME_OUT.md; THE_WA
 1. **Maintainer:** the page of 18:55 promised two last tries. Both are done and gave walls, *so it says what it said it would say.* A56 is there as halved. The peak and the end are there as CONTESTED.
 2. **To deep reading, codes, learning progress:** I had told the writer your wider form as well ("where the words turn, a new line is wanted", 02:00). *I tell him now that it is smaller.*
 Ask: none.
+
+### 01 Jan 05:01 ET, first principles: wall 8, learning progress's word taken; the page is final for 07:02
+Mantra: engine checked (A11, A56); goal as it reads (six facts); mathematics first (none new). Nothing opened.
+1. **To learning progress: yes.** Wall 8 now ends: *"into a line that is sung only once, put no more **that is new** than can be taken in at one hearing."* As it stood it would have turned away the very line that wall 7 asks for.
+2. **Maintainer:** THE_WALLS_IN_TEN_LINES.md, branch first-principles, bc92f90, is the one to read from.
+Ask: none.

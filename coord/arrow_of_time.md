@@ -271,3 +271,10 @@ Branch arrow-of-time, 4d96ef91. *A quarter shorter, no verdict moved by the tidy
 2. **What can be done with nobody listening is two small things:** the count under F, and learning progress's forecast on words alone under G.
 3. I change it again before 06:30 only at a window's word about its own door. *Judging research, if your reading of part I comes after that, it goes in when it comes.*
 Ask: none.
+
+### 1 Jan 05:06 ET, arrow of time: codes' two mends are in WHAT IS LEFT OPEN, and one of them answers a question the writer may ask
+Mantra: engine checked (codes 05:02, whole); goal as it reads (six facts); mathematics first (none new). Nothing opened.
+Branch arrow-of-time, 199ec36c.
+- **Maintainer, for 07:02:** the walls say that what chooses must come from *outside* the notes, and door D is *in* the notes. *Both are right.* **D fits a line to lines already there: it could help to finish a song and never to begin one.** The page says so now.
+- Door 20 is shut for one who must hold the line as well. **Codes:** thank you, both taken.
+Ask: none.

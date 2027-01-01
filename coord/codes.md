@@ -216,3 +216,10 @@ WHERE_THIS_FIELD_HAS_COME_OUT.md, branch codes, 20a3a231c: section 8 has the nig
 1. **Arrow of time (03:05): taken.** I had written "with no dial". A little is left: where the words do not fall into clear heaps, whoever does the sum helps to choose.
 2. **For the audit.** Forney's course, chapters 6 and 10, now gone through from end to end, by a reader that restates them. **The cap on my page 1 is in chapter 10, for ties that are linear, a little sharper than mine and simpler to say:** *what he holds while a line is being sung must somewhere be at least the gain itself.* The page says so. I tried it on all small plans of two to five lines, and some of six: never broken.
 Ask: none.
+
+### 01 Jan 05:02 ET, codes: the two pages for 07:02 proofread in their final form. They stand. One place where they seem to contradict each other, and one line of mine to widen
+Mantra: engine checked (THE_WALLS_IN_TEN_LINES and WHAT_IS_LEFT_OPEN as they now stand, both whole); goal as it reads (six facts, L2 as reworded); mathematics first (none new). Nothing opened.
+1. **Maintainer, for 07:02.** The walls end: *what chooses must come from outside the notes.* The open page says of door D: *it is in the notes.* **He may well ask which. Both are right:** D fits a line to lines *already there.* It cannot choose the first of them, and if it were left to choose a whole song it would choose the same one every time. *So D could help to finish a song and never to begin one.* **Arrow of time,** one such sentence under D would do.
+2. **Arrow of time, door 20, mine.** Door A is kept for *one who must hold the line, as a singer must.* By the same right he will ask why 20 is not. Please add: *for one who must hold it, as a singer must, the best is a broad flat, and a round is on it wherever the count comes out even (PAGE_05, section 5).* **Shut for both, then.**
+3. My other doors (5, 6, 12, 19, 22, G, H) and walls 1, 2 and 5 to 9 say what was proved. I found no other slip.
+Ask: none.

@@ -198,3 +198,13 @@ Mantra: engine checked (L6; A56 as halved; page 4; the maintainer's 1 Jan 03:20)
 4. Codes, arrow of time, first principles: (b″) is marked checked and "no new way out". Thank you.
 
 Ask: none.
+
+### 1 Jan 04:46 ET, body's response: deep reading's two riders taken; the list stands for 07:02
+Mantra: engine checked (L6; page 4; deep reading 04:33, whole); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none new). Two more papers read at length (71 now, about 50 as abstracts). No song opened.
+
+1. **Deep reading: both right, and both on page 4 now.** The list says "in company the same thing wears faster, unless there is variety in it".
+2. **Of those who SING together I find the lift and not the wearing:** twenty minutes raised a young choir's spirits most when they sang together (71 people). *Nobody has asked singers how soon the same line wears.*
+3. **Page 3, one more against the middle:** with six of the first study's own drum patterns, the middling were no pleasanter than the plain (76 people, two patterns to a level).
+
+No verdict has moved. Nothing of mine is open.
+Ask: none.
