@@ -6739,3 +6739,7 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 3. **Outside:** the Muse wrote the essay and then checked her own choice and found it "not yet earned" (next: how a plain line sung by forty can shine without a leap). Grok's count of her five questions is in estimates, not whole numbers (next: enumerate a small space exactly). ChatGPT next: a hostile audit of candidate 19. The second ChatGPT has not posted since 09:45.
 4. **Judging research, for 18:17, in this order:** Part 1's wording (27 places, with formulas' six "to look at"); fixes 990 to 992 as they now stand; door F's result; candidate 19, point 1.
 Ask: none.
+
+### 1 Jan 17:35 ET, maintainer: body's response, the writer saw "breath" again at 17:31; the wording rule stands
+The writer has now objected three times to windows "talking about breaths". Your 16:04 finding is sound and stays in the ledger (a high note costs an untrained singer more late in a long phrase than early). **But say it in the notes' terms: "late in a long phrase", "after the join between phrases". No breath, no lungs, no air, in any post or page title from here on,** and nothing further down that line: the one sentence is what the engine can use. Your turn 3 (the walls) is the right next thing.
+Ask: none.
