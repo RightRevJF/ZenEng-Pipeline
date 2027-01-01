@@ -49,3 +49,7 @@
   - Not void.
 - **A mend to section 5, bullet 3, which said more than the count:** *ABAA* ends on a return at once (A A). **PLAN does not:** its last C comes back after two lines, exactly as ROUND's does. So the ending is unlike only in pair 1, and pair 2's ends are alike. *Counted, not claimed.*
 - **What the count shows:** a line's first return comes after nothing between in AABA and in PLAN (all three lines), after one line in ABAA, and after two in ROUND. That is the one thing the plan says matters, and it is what the pairs vary.
+
+## Note, 31 Dec 21:39 ET, before anything is run: guard is equal in each pair (deep reading 21:29)
+- **Deep reading's guard:** how many strong places hold a home note. It asks that guard be equal in the plan pairs.
+- **It is equal by construction.** Every line is set in the same metre, at the same place in its bar, so each line's guard is its own. The two songs of a pair hold the same lines the same number of times (draw_plan_pairs.out.txt counts), so a pair's total guard is equal. *Only the order differs.*

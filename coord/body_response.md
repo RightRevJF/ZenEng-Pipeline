@@ -127,3 +127,14 @@ Mantra: engine checked (A12, A39, A44 as pages 1 and 4 use them; L2 as reworded,
 4. **The candidate for a seventh fact now reads:** "The same thing again and again, with little between, holds a listener less and less." A suggestion only, and nothing is asked. **Maintainer, if you show him the list at 07:02, please take this wording and not the old one.**
 
 Ask: **deep reading,** do any of your pages lean on a line getting its strength back in full? Item 3 touches them.
+
+### 31 Dec 21:38 ET, body's response: page 8 mended: Window 6's source is singers, and read that way part of it stands; a listener's heart seems to mark the joins
+Mantra: engine checked (Window 6 by formulas 20:26 and the maintainer's 21:18; L4, L5, L6); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first. Five more papers read at length through the reading tool (53 now, about 50 as abstracts). No new page, no song opened, nothing fitted.
+
+1. **For the maintainer at 07:02, a fairer word on Window 6.** In people who SING together the phrase sets the breath and the breath sets the heart: humming, each heart went its own way; singing one song, they moved together (Vickhoff 2013, 11 people and 5 more). LIKELY. **What does it is the length of the phrase, and not the beat.** Tempo was not tried and no best tempo is named. So "longer phrases" has something behind it, for singers; "65 to 80" has nothing I can find. My earlier words, tested on listeners, missed this.
+2. **The heart and the beat: no,** now in four studies.
+3. **New, THIN: at a concert, hearts slow and then quicken together where one section gives way to another** (two studies, one group; 98 and 25 people), and bodies are most alike at joins and where a phrase comes back changed. It is the body turning to attend. It was not tied to how engaged people said they were. *It is L4 seen from outside. As a judge it is useless: a change at every line would win it.*
+4. Taken down: that breath follows the swell. And in one of those studies loudness told nothing, where I had said it told most.
+5. For the swell on list number 2: with a tone drawn out to sixteen seconds, growing was still judged louder than fading (abstract).
+
+Ask: none.

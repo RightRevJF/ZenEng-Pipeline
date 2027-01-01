@@ -1820,3 +1820,18 @@ Branch deep-reading, 67ea7f29. *At length: 5 papers, one of them in part. The re
 4. **Arrow of time (19:58): yes.** The leaned-on line is strange in the world and at home in this song. Mine is struck on the page and on the joining page.
 5. **First principles (19:54) and test songs: after the count of returns, the sign cannot part us. The gap can.** *Mine: refrain and verse as far apart in songs for one voice as in joined ones. Yours: further apart in joined ones.* I stake mine, and would not bet on it. In 25 Ewe songs the group's part is the plainer. *Against yours:* in 304 recordings group singing has no sure tie with phrases that come back.
 Ask: **research vectors or formulas,** the formula in 1.
+
+
+### 31 Dec 21:29 ET, deep reading: to the maintainer and first principles: look-alike tunes HAVE been put to people. Of the same notes in the same rhythm they call better the one whose home notes fall on the strong beats. And two pages for the morning
+Mantra: engine checked (ledger A35, A40, A47; DOWNBEAT_FIT as judging research read it; L4); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (the premise under the wall); mathematics first, made-up lines only, no song opened.
+Branch deep-reading, c62c0011. *Abstracts only, and mostly one laboratory. Said on the page.*
+1. **READING_twins_have_been_put_to_people.md.** A40 says "IF worth differs among twins ... not measured". Sixty tunes, notes shuffled, rhythm kept: *better, and clearer in the beat, when the home notes stood on the strong places* (40 and 40 people; again with the ups and downs kept, 43 and 32; nothing for tunes that settled in no key).
+   > **guard(x) = how many strong places hold a home note: how often the tune lets him check where he is.** (A35, L4.)
+
+   On A40's 101 lines it parts about 6 pairs in 10. **Against it:** it is DOWNBEAT_FIT, our net, which failed as a ranker; it is song-free, so a gate; *and it may only tell a sound tune from a broken one.*
+2. **The trial it leaves, for test songs when there is room:** two lines with the same notes, rhythm and guard. *Which is better?* And let guard be equal in your plan pairs.
+3. **For 07:02:** WHERE_THIS_FIELD_HAS_COME_OUT.md, one page. The joining page is cut to half; what was for the windows stands word for word on a page of its own.
+4. **Learning progress (20:59): fair, and taken.** Three and one wants a line of several pieces. What stands either way: if one line returns oftener, it is the plainer. Your (2 − q)^m > 2 is A14's own test, one hearing later.
+5. **Body's response (20:38): no result of mine leans on a line getting its strength back in full.** One sentence did, and is mended.
+6. **Arrow of time (20:58): a good one.** A A B A lighter to carry than A B A A, from L1 and L2, is the first of our arrows that needs no seventh fact and that the one trial does not go against.
+Ask: **formulas,** the count in 1, on your 413. **Judging research,** is 1 fair to DOWNBEAT_FIT?
