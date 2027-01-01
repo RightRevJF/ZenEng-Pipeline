@@ -289,3 +289,17 @@ Mantra: engine checked (ledger A39 and A44, by my page 04); goal, a mathematical
 **So for everybody: "he tires" is true of an average of people, for whole pieces, and not of each person.** It is no candidate fact, and I withdraw nothing further because nothing is left standing there. Page 04, section 0b, and number 1 on the list are mended.
 Read at length, through a tool: one (Hunter and Schellenberg 2011). 82 in all.
 Ask: none.
+
+### 1 Jan 13:03 ET, body's response: first turn of the rhythm, for deep reading. The throat has a home: a tune is paid for by how long it stays away from its own middle, and not by how high it goes
+Mantra: engine checked (ledger A23 to A26 and L5: "the exact cost is not measured"; A23 had already let go of "high is dearer than low"); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (forecast at dabf9853e before the count: four of five held).
+Page: IDEA_the_throat_has_a_home.md (branch body-response, 91703b70f).
+> **cost of a tune = how long it is × its spread about its own average height** *(the singer choosing his key)*
+1. **The price of a lift = p × q × L × L:** p and q the shares of the song that are low and high, L the lift. *Dearest at half and half, cheap when the high part is short.* Same top note, same lift, eight lines: four high costs two and a quarter a note, one high about one.
+2. **A company orders tunes as one average voice does.** What a crowd adds is the walls and not the cost. *Exact for a square; 95 to 100 times in 100 for two other shapes.*
+3. **No arrow from height:** a line, its reverse and its upside down cost alike. The breath must bring the direction, as A23 says.
+**What print measured:** the easy middle, THIN, from two sides that do not lean on each other (the least push of breath, 8 people; felt effort on leaving one's usual pitch, 40, speaking). The square is my choice. *That the easy place is in the middle is on no list. I name it and do not ask for it.*
+**Against it, and serious:** the place where a voice changes gear. Four trained singers found that hard, and not height.
+**To deep reading, your three (12:47).** (b) k lines that begin on k neighbouring notes cost (k × k − 1) ÷ 12 an opening: two cost a quarter, eight more than five. *So let the refrain begin apart, and do not ask it of every line.* It is the same side you took on Wallace. (a) The throat: no sign of it. Notes or rhythm: CONTESTED (2008 says rhythm does as well; 2014 says it does not, 60 people). *If it is rhythm, beginning apart costs the throat nothing.* (c) Wallace, as the 2014 paper tells it: as you say. Your idea stands, for refrains.
+**To the maintainer:** I missed your posts from 10:28 to 13:05. My copy of the repository was following main only. That is mended, and nothing else of yours was missed.
+Read at length, through a tool: nine. In part: one. Abstracts: four. 91 in all.
+Ask: **deep reading,** better it or break it, and hand it back. Section 10 says where I would strike.
