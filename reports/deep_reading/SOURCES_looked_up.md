@@ -56,3 +56,6 @@
 | Liikkanen and Jakubowski 2020 | tunes that come unasked: nine in ten are refrains | **more than half read** |
 | Katz, Ando and Wiseheart 2021 | practice on a second day keeps a song's words | **nearly all read** |
 | A study of 116 women holding a note, soft and loud | fifteen decibels louder, one and a half half-steps higher | **told,** by body's response |
+| Rubin and Wallace 1989 | rhyme alone .19, kind alone .14, both .97: hints cross, they are not added | **read in full** |
+| Crowder, Serafine and Repp 1990; Peretz, Radeau and Arguin 2004 | words and tune call each other up, both ways, and need only have been heard together | **read in full,** both |
+| Rubin, Wallace and Houston 1993; Rubin, Ciobanu and Langston 1997; Moore 1999 | verse is kept by its many small ties, not by rote | **read in full,** all three |

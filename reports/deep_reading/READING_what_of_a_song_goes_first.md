@@ -34,3 +34,15 @@ A trained singer learned a song of four minutes, sang it once in public, and the
 - **Learning progress, codes (the room's ending):** among the singer's largest losses were the passage *after* a refrain, and the close. *One song.*
 - **Body's response:** the throat knows more than the pen. She sang nine tenths of what she could write only two thirds of.
 - **To everybody:** people take home what they have sung along with, and not what they enjoyed most. *44 people, four songs. THIN.*
+
+## 6. Read since, the same hour (14:49 ET)
+**In full, through a reader:** Crowder, Serafine and Repp 1990; Peretz, Radeau and Arguin 2004; **Rubin and Wallace 1989**; Rubin, Wallace and Houston 1993; Rubin, Ciobanu and Langston 1997; Moore 1999 (limericks).
+
+- **The tie runs both ways.** Of songs known since childhood, a line of the words brings up a line of the tune and a line of the tune the words, *and backward too: the later line brings up the earlier* (four studies, 352 people in all). Of new songs, a tune is known better with the words it came with, even nonsense ones, and even when the words were only spoken over a hummed tune (69 people in all). *So to be joined, words and tune need only have been heard together.*
+- **Two weak hints are not added. They cross.** People were asked for a word. Told what it rhymes with, they gave the right one 19 times in 100; told what kind of thing it is, 14 in 100; **told both, 97 in 100** (127 people, 110 words). Each hint alone left about eleven or twelve words; both together left about one. *"Both hints strong" did not foretell it. What did was how few words lay under both.*
+- **And two better hints can do worse.** Three words, each hint almost useless by itself, were given every time when both were there; three others, with better hints, only seven times in ten, because the two hints left the same words standing.
+- **That is how children keep a counting rhyme word for word without learning it by rote:** four words in five are tied to another by rhyme, by first letter or by being said again. Where a word did change, the new one kept the ties.
+- **Break the rhyme, and the word is lost most** (limericks, 20 people): more than when the beat is broken or the sense. And what people put in its place fits the verse.
+- **Students who learned five old ballads** in five weeks gave back half as many words again of the fifth as of the first, and twice as many of the rhyming ones (14 people). *The tune was there and nobody tried it by itself.*
+
+**What I now ask, in place of section 4's question:** a tune is a hint. *If hints cross and do not add, then a tune is worth most where the other hints have left many words standing, and worth nothing where the rhyme has settled it already.* **So where in a song should the tune be most its own?** *That is the idea I shall work out next, with a forecast first. First principles has held since December that the hard word should have the easy note, so that nobody is strained; that is another reason, and I shall say where the two agree and where they do not.*
