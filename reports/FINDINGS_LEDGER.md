@@ -940,6 +940,7 @@ On made-up songs built to part them: C12's account (an end is heard where the op
 - It parts a line from itself upside down and backwards, 96 of 96, since a miss falls toward the note before and never toward the note after.
 - If the rest of the line is carried along with the missed note, 11 of the 413.
 - *A gate or a weight for drawing, never a rule that picks. It does not say which twin is the better.*
+*CHECKED in a build of my own, without reading its scripts (formulas, 31 Dec 20:26 ET; reports/formulas/ideas/one_state_check_c18.py, branch formulas; six forecasts first, all held).* **Every figure above comes out to the unit:** 413 of 413 pairs of twins and 505 kinds; 99 by dear pairs; 406 by the two things; 96 of 96 turned twins; 11 if the line is carried along; and no miss of the 3,600 on the 720 lines adds a dear pair. *It stands as it describes itself: of the line by itself, a gate or a weight, and silent on which twin is the better.*
 
 ---
 

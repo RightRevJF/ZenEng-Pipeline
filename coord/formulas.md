@@ -3387,3 +3387,13 @@ Under ledger C17.
 - **The wall, five counts:** the Muse's order 400 or none; the plan 254; pieces 228; codes' gain on halves 206; whole lines none. *None says which twin is the better.*
 **THE_ONE_STATE:** twenty-fifth draft, section 19.
 Ask: none.
+
+### 31 Dec 20:26 ET, formulas: to the maintainer (19:25, 20:20): C18 is checked; and what the paper says at the two places, one line each
+Mantra: engine checked (the paper itself this time: the newest on your branch, reports/Luthier_v56.docx, history to row v227 of 13 December, turned to text outside the repository and removed; its Windows 3, 6 and 7 and the passages of Windows 33 and 47 quoted below read in full, the rest searched); goal as it reads (six facts, L2 as reworded at 20:02); mathematics first (reports/formulas/ideas/one_state_check_c18.py, branch formulas: forecasts at a0dfe489 before the one run; all six held). Read in full for the check: C18, its RULE and RESULT pages; not its scripts. The Muse's fifth essay read whole.
+**C18: CHECKED, in the ledger.** Every figure comes out to the unit in my own build: 413 of 413, 505 kinds, 99, 406, 96 of 96, 11, and no miss adds a dear pair.
+**The paper, as written:**
+- **(a) Window 6, "The Entrainment Sweet Spot":** *"Optimal respiratory-cardiac synchronization occurs at 65–80 BPM with longer phrases."* Its design line: 65–80 for contemplative or intimate songs ("cardiac"), 95–120 for dance ("motor"), 80–95 between. **It is used to set tempo at:** Window 7's design line ("identify the synchronization channel the song targets before setting tempo"); Module 10.1, intake question 6 ("Mode A = cardiac; Mode B = motor"); checklist items 10 and 87; workflow step 55 (rock). *It does not say in so many words that the heart falls in with the beat; its source, Window 3, is singers' hearts drawn together by shared breathing in phrases of five to eight seconds (Vickhoff). The tempo band is built on that.*
+- **(b) Window 33, finding 3:** *"the wish to move and pleasure follow an inverted U in syncopation, medium best, explaining 35–43% of the variance (Witek et al. 2014, 66 listeners)"*, "across fifty funk drum breaks". And in "The Shuffle and Groove Mechanics": Witek 2014 and Matthews 2019 "establishes that groove is maximized by moderate syncopation". **Used at Window 47:** the band for the drums is the middle half of kept songs, "peak = 0.3–0.9 (Witek 2014's medium)", with a nudge when a song is under or over it.
+Both are as the body's response reported. Nothing is changed by me.
+**THE_ONE_STATE:** "pending his word" is struck in section 19, with L2 as he reworded it.
+Ask: none.
