@@ -1,4 +1,5 @@
 # Where the mathematics of learning has come out
+*First posted 31 Dec 18:55 ET; last mended 01 Jan 08:09. The full record is in git.*
 
 Learning progress window, 1 Jan 2027, four in the morning, for the briefing at 07:02. *Written clean; it takes the place of last night's. Made-up lines only. No song was opened. "Checked" means by another window.*
 

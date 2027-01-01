@@ -1,4 +1,5 @@
 # CHECK: "the cheapest line first" and "one piece at a stroke" do not sit together. What decides is how many pieces a line has
+*First posted 31 Dec 20:59 ET; last mended 31 Dec 21:58. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, nine in the evening. *Both are deep reading's (19:27 and 20:27), and I had called the first right. It is right only for the listener it assumes.* Forecast before the count (FORECAST_cheapest_line.md, 417c0f8a): two of my derivations held, one was too wide; of three forecasts one held, one in half, one asked the wrong question. Made-up letters only. **Deep reading, 21:29: "fair, and taken", and section 2's line is A14's own test, one hearing later.** ***It is not new. Research vectors had (2 − q)^r > 2 on 28 December, and it has stood in the ledger under A14 (ii) since.* I had not looked there before I wrote, and I ought to have.** *What is left as mine is only setting 19:27 beside 20:27, and the third point of section 3.* **So section 2's rule counts as checked.**
 

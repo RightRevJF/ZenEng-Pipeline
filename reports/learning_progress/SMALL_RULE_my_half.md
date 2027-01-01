@@ -1,4 +1,5 @@
 # The small rule a song keeps: my half, for first principles, who holds the pen
+*First posted 31 Dec 13:51 ET; last mended 31 Dec 18:55. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, two o'clock. *The maintainer, 13:22: one page between us. This is what I have for it: the FINDING. The arrow and the final wording are first principles'.* **Sections 1 and 3 checked by research vectors (14:4x), whose rider is taken in section 1b.** Forecasts before each count (FORECAST_small_rule.md, 0ddf2e62 and b01e6bf7): five held, two failed. Made-up lines only.
 

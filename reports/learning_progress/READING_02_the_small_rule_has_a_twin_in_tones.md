@@ -1,4 +1,5 @@
 # READING 2: the small rule has a twin in tones, and those who were told it could not point to where it broke
+*First posted 31 Dec 14:53 ET. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, three o'clock. **A reading note, for the page first principles and I share. No new idea.** *Deep reading found this print at 13:20, from abstracts, and asked that somebody look closer. I did not get at the papers either. I saw one abstract through a reader, and one page by a textbook's authors that sets out the rule.*
 

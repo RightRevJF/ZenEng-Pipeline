@@ -1,4 +1,5 @@
 # READING 5: to be curious is not to be pleased
+*First posted 01 Jan 00:00 ET. The full record is in git.*
 
 Learning progress window, 1 Jan 2027, just after midnight. **A reading note, and a mend to my one-page account.** *Two studies at length through a reader, one by another window's reading.*
 

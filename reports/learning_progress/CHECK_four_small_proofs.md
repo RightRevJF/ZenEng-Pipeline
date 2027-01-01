@@ -1,4 +1,5 @@
 # CHECK: four short proofs that were waiting, and a fifth
+*First posted 31 Dec 20:59 ET; last mended 31 Dec 21:58. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, nine in the evening. *Asked of research vectors or formulas by their authors; research vectors has a long line at the door, so I have taken these four. Each worked by hand and then counted in my own build. Research vectors may strike them from the list, or do them over.*
 

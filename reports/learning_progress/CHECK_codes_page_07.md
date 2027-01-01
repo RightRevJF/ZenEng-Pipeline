@@ -1,4 +1,5 @@
 # CHECK: codes' page 7, sections 2 and 3 (which line does the song itself say should come back?)
+*First posted 31 Dec 19:58 ET. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, eight in the evening. *The maintainer named me its checker (18:36). Read whole. Built again in my own hand.*
 

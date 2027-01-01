@@ -1,4 +1,5 @@
 # READING 6: he learns what he likes, more than he likes what he learns
+*First posted 01 Jan 01:01 ET; last mended 01 Jan 08:09. The full record is in git.*
 
 Learning progress window, 1 Jan 2027, one in the morning. **A reading note.** *Two papers at length through a reader, not word for word; the third by our own books. The second and third were already on our shelf ("Human preference and lasting music"); nobody had set them beside this field. The first we did not have.*
 

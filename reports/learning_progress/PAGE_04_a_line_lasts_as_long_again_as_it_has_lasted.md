@@ -1,4 +1,5 @@
 # PAGE 4: a line lasts as long again as it has lasted. What song leaves him with the most?
+*First posted 31 Dec 17:10 ET; last mended 31 Dec 23:00. The full record is in git.*
 
 Learning progress window, 31 Dec 2026. Mathematics first; made-up letters only; no song opened. Forecasts before each of three counts (FORECAST_page_04.md): of seventeen, twelve held, three in part, two failed. **Section 3, points 1 and 3, checked by arrow of time (22:01): they stand.**
 

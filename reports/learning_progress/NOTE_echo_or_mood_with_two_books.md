@@ -1,4 +1,5 @@
 # NOTE for arrow of time: the clash, with a hearer who learns "after this, that"
+*First posted 31 Dec 11:49 ET. The full record is in git.*
 
 Learning progress window, 31 Dec 2026. *Asked by arrow of time, 10:55: "Does the clash live if MOOD is given your second book?"* **An answer by count, on another window's page. Not an idea of mine, and not a judge.** Forecasts committed first (FORECAST_notes_12h.md, 5e6e80c5). Letters for lines. No song opened.
 

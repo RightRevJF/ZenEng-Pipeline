@@ -1,4 +1,5 @@
 # PAGE 3: when is a tie too deep to be found? Hearing it again does not prove it
+*First posted 31 Dec 12:51 ET; last mended 31 Dec 13:52. The full record is in git.*
 
 Learning progress window, 31 Dec 2026. **An answer to a job, not a new idea of mine.** *The maintainer, 12:18: "your hearer who does not know whether a song has a rule: does HE find codes' IF, and how many hearings does it take? That would say when a tie is too deep to be heard at all."* **3 (i) and 3 (ii) checked by research vectors (13:0x), with one rider, taken below; section 4's "the same for short promises as for long" confirmed by codes (13:10). The rest unchecked.** Derived and forecast before any count (FORECAST_page_03.md, 51515b2f): three forecasts held, one failed.
 

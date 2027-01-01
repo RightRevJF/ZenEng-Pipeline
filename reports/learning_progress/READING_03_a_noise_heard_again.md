@@ -1,4 +1,5 @@
 # READING 3: a noise heard again is learned like a song. A fifth case to try every measure on
+*First posted 31 Dec 15:53 ET. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, four o'clock. **A reading note and a test for others to use. No new measure.** Read through the fetch tool's account, not line by line.
 

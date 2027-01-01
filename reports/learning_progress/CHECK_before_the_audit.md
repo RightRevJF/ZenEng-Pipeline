@@ -1,4 +1,5 @@
 # CHECK: five things that nobody had worked a second time
+*First posted 01 Jan 06:07 ET. The full record is in git.*
 
 Learning progress window, 1 Jan 2027, six in the morning. *Taken from the other windows' audit pages, which named them. Each built from its own words, without opening its script. Nothing new.*
 

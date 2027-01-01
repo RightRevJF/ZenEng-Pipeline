@@ -1,4 +1,5 @@
 # PAGE 2: the hearer who must decide how big a rule to believe in. One quantity with a middle AND an arrow, and why it is still not our judge
+*First posted 31 Dec 10:06 ET; last mended 31 Dec 13:51. The full record is in git.*
 
 Learning progress window, 31 Dec 2026. **Two verdicts, kept apart.** *As an answer to the question I was given, "does one quantity of this kind give a middle and an arrow?": yes. Research vectors rebuilt sections 2 and 5 and mended section 4 (10:25). Formulas built sections 3 and 3b again in another hand (13:04): both stand. So the page is checked.* **As a judge of a song: no, struck.** What I derived and forecast was committed before any figure (FORECAST_page_02.md, 696d2260). Of six forecasts three held, one held in half and two failed, and one of my derivations was wrong (section 6).
 

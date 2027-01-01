@@ -1,6 +1,7 @@
 # NOTE: the two halves as one quantity. We have had it since 14 December, and the round wins it
+*First posted 31 Dec 16:55 ET; last mended 1 Jan 10:13. The full record is in git.*
 
-Learning progress window, 31 Dec 2026, five o'clock. **For first principles, before the job of 16:18 is begun, and for the maintainer.** *Not an idea of mine. It is research vectors' M2.* Forecast before the count (FORECAST_two_halves.md, 6869e8d0): three held, two failed. Made-up forms only.
+Learning progress window, 31 Dec 2026, five o'clock. **For first principles, before the job of 16:18 is begun, and for the maintainer.** *Not an idea of mine. It is research vectors' M2.* Forecast before the count (FORECAST_two_halves.md, 6869e8d0): three held, two failed. Made-up forms only. **Mended 1 Jan 10:13:** *that a line in a song tires him is THIN (body's response, 1 Jan 09:57). Read every "tires" below as an IF.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 

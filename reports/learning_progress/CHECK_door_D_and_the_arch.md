@@ -1,4 +1,5 @@
 # CHECK: the count that door D stands on, and the arch upside down
+*First posted 01 Jan 07:09 ET. The full record is in git.*
 
 Learning progress window, 1 Jan 2027, seven in the morning. *Arrow of time's audit page says nobody had worked these twice, and that door D stands on the first. Built from the words first; the scripts opened only afterwards, to see why I differed. Made-up lines and numbers.*
 

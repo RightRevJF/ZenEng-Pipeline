@@ -1,4 +1,5 @@
 # PAGE 6: why should there be another line at all?
+*First posted 31 Dec 23:00 ET; last mended 1 Jan 10:13. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, eleven at night. Made-up letters only; no song opened. Forecast before the count (FORECAST_page_06.md, 6725d641): two held, one failed. **Checked by arrow of time (23:03): point 1 of section 2 stands; points 2 and 3 were true of one kind of hearer and are mended there.**
 
@@ -30,7 +31,7 @@ He has room for R things (L2).
 
 **For both of them A A B A is above A B A A, for every q between nothing and one.** *For the first B must wait. For the second it is better that it should.* Nobody knows which people are.
 
-3. ~~Two walls leave A A B A alone.~~ **For the first hearer only.** Of the four orders of three A's and a B: *B may not come before A has come back,* and *no line three times running* (body's response: close together it tires, LIKELY). A B A A and B A A A fall to the first, A A A B to the second. ∎ *For the second hearer A B A A is not shut out, only worse.*
+3. ~~Two walls leave A A B A alone.~~ **For the first hearer only.** Of the four orders of three A's and a B: *B may not come before A has come back,* and *no line three times running* (body's response: close together it tires; *LIKELY when I wrote, THIN for a line in a song since 1 Jan 09:57*). A B A A and B A A A fall to the first, A A A B to the second. ∎ *For the second hearer A B A A is not shut out, only worse.*
 
 ## 3. What it says of the other line
 **It should be made of the plain one, be richer than he could take in cold, and come after the plain one has come back.** *That sits with what the others found:* the line that returns is plain (deep reading), and a thing is never the heavier for having been heard before (arrow of time). ~~A line may be as dear as it is seldom sung (A56).~~ *(Struck with that half of A56, 1 Jan.)* **With first principles' wall 8 as it now reads, "into a line that is sung only once put no more than can be taken in at one hearing", this page agrees, if it is counted rightly:** *what must fit in one hearing is what is NEW in the line when it comes, and not how rich it is cold.* That is the whole of this page in one line.

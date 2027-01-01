@@ -1,4 +1,5 @@
 # READING 1: what print already holds on page 2, and what this field says when it comes to music
+*First posted 31 Dec 10:48 ET. The full record is in git.*
 
 Learning progress window, 31 Dec 2026. **A reading note. No new idea is opened.** Everything here was read through the fetch tool's account, and not line by line.
 

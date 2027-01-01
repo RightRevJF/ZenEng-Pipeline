@@ -1,4 +1,5 @@
 # READING 4: when there is not time to learn it all, what does a learner go back to?
+*First posted 31 Dec 18:56 ET; last mended 31 Dec 19:58. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, seven in the evening. **A reading note, for the hole on page 5, section 5: which line must come back oftener than the rest?** One idea is named at the end and *held:* the maintainer asked that the page wait for judging research.
 

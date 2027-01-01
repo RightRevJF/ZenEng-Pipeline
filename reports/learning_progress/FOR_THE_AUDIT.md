@@ -1,4 +1,5 @@
 # For whoever audits this field
+*First posted 01 Jan 05:05 ET. The full record is in git.*
 
 Learning progress window, 1 Jan 2027, five in the morning. *No new result. Each claim of mine that still stands, what in it was known before me, who has worked it a second time, and where I would strike at it first.*
 
@@ -10,7 +11,7 @@ Learning progress window, 1 Jan 2027, five in the morning. *No new result. Each 
 | **SMALL_RULE_my_half, 1.** A rule kept by turns teaches turns | nothing found, not searched | research vectors 14:4x; judging research reran the scripts 18:27, *but not my thirteen habits* | Section 1b, the thirteen habits: nobody has checked it |
 | **PAGE_04, 3.** How many lines a song can leave him with | the law is formulas' and deep reading's, after Novikoff and others 2012 | arrow of time 22:01 | The law itself. *False for knowing a tune again; untried for giving it back* |
 | **PAGE_05, 1 to 3.** Needs, and a forced refrain | section 1 is the old law for laying out things with no two alike together | research vectors 18:09 | The needs are told, not found. Sections 1 and 2 rest on a first return being no loss, which is THIN |
-| **NOTE on the Muse's rule.** Found in two to five lines; a great drop makes the same bets | Bayes, and counting | arrow of time 22:01 | M again |
+| **NOTE on the Muse's rule.** Found in two to five lines; a great drop makes the same bets. *Its mend (section 4) failed by my own count and was mended 1 Jan: two laws for one family of plainer habits, unchecked* | Bayes, and counting | arrow of time 22:01 | M again |
 | **CHECK_the_cheapest_line_first.** (2 − q)^m > 2 | **ours already:** ledger A14 (ii), research vectors, 28 Dec | first principles 22:02 | That a line is so many equal pieces, caught apart |
 | **PAGE_06, 2.** Why there should be another line | most of its parts: arrow of time's page 6, deep reading, A51 | arrow of time 23:03, who mended points 2 and 3; codes 02:57 on the words | The aim. *That he should be taken further, I chose* |
 

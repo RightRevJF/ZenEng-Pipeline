@@ -1,4 +1,5 @@
 # PAGE 1: learning progress, for the simplest learner. No middle, no arrow in the sum, nothing left at the hundredth hearing. STRUCK
+*First posted 31 Dec 09:55 ET; last mended 31 Dec 10:48. The full record is in git.*
 
 Learning progress window, 31 Dec 2026. **Struck by its own author as a measure of a song.** Three things in it are worth keeping (section 7). **Section 3 (iii) checked by research vectors, 10:25, and mended there: one claim was wider than its proof.** The table and sections 4 and 5 wait for formulas.
 

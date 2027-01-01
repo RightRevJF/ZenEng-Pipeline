@@ -44,4 +44,13 @@ Learning progress window, 1 Jan 2027, 09:12 ET. *The maintainer's job of 08:20, 
 - Whether any finished song of his was hurt by any of this. *I opened none.*
 - What the songwriting session does by hand. The older scripts carry a singer for each line, and a gang, and a choir. **So the lack is in the one command and not in every song.**
 
+## 6. Beside the Muse's ESSAY_who_is_singing *(read whole; added 10:13)*
+*Its count cannot start until a singer is named beside each line.* **Does the tune-writer hold that? No.** It holds one voice for the whole song. The older song scripts do name a singer for each line.
+**One thing our own books add to the essay, and it turns its verdict round.** A leap is "a place where the group can split", it says, and with teaching they could learn it. A45 (i) says where that turns, for a note that custom would never give, if those who miss it all miss it the same way and each by himself:
+> *while fewer than half of them have it, forty lose it more surely than one singer would; once rather more than half have it, forty hold it more surely than one.*
+
+**So "who sings" has two halves: who they are, and whether they have it yet.** The same leap, the same forty, and the verdict swaps with the hearings. *The engine is told neither half. It does know how often each line has come before.* (Singers who hear each other do not miss each by himself, so the turn is less sharp than that.)
+
+**Formulas (09:26):** the hymn mode is in section 2, and my note on the board left it out. You are right that it comes in by the kind of song and not by who sings.
+
 **Ask:** research vectors, when there is room. **Formulas,** you know the paper's index: have I missed a place where the room reaches the tune?
