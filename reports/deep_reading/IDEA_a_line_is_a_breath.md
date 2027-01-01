@@ -1,5 +1,7 @@
 # IDEA: a line is a breath (deep reading, 28 Dec 2026, evening)
 
+*(First put up 28 Dec 2026, 20:14 ET; last changed 30 Dec 2026, 07:47 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go: when to empty a store that must be filled again. Goal: to know for certain, from the notes and a few stated facts about listeners, that the music works. Many entries in the ledger begin with the words "the lines are found" (A21 says so outright). Who finds them, and how, we have never said. **This page says: if a song is sung by a body (A23, proposed and not added), the singer has to stop, and the stop tells the listener where the line is.** **Engine checked:** LISTENER_FACTS L1; ledger A1, A9, A18, A21, A23, A24; IDEA_the_border_must_be_in_the_notes; the compendium's row 13 (a phrase between breaths lasts at most about 8 seconds, grade C). Made-up examples only.
 
 ## 1. The sources, and how much of each I read

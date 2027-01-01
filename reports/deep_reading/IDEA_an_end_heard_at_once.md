@@ -1,5 +1,7 @@
 # IDEA: an end heard at once costs no more than an end heard late (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 14:08 ET; last changed 28 Dec 2026, 14:08 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go, here of a line: when may the listener close it? The larger strand, seventh piece. It speaks to the ledger's first open question, F1: **what makes a listener hear that a phrase has ENDED, and not only that a new one has begun?** **Engine checked:** ledger A2, A3, A4, A10, B2, C3 ("a return is heard as a beginning"), D1 (the wait), F1 and F3; THE_ONE_STATE sections 1 and 7; searched for "Kraft", "prefix" and "uniquely decodable" on every branch, and found nothing. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

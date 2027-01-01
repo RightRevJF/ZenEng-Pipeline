@@ -1,5 +1,7 @@
 # IDEA: half is not a choice, and a level has no name (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 22:53 ET; last changed 27 Dec 2026, 23:54 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go, here of readings. A listener that holds many readings must at some point settle something and drop the rest. **Engine checked:** THE_ONE_STATE section 1 ("a cut is settled when its chance passes one half") and section 7, which lists **"one half, for settling a cut: the simplest form; open under the limit"**; PROPOSAL_doubt_bounded; research vectors' lookback_K1_K4.txt, doubt_bounded_R4_seq.txt and certify_*.txt, read tonight. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

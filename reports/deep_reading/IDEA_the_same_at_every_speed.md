@@ -1,5 +1,7 @@
 # IDEA: the same at every speed (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 18:50 ET; last changed 27 Dec 2026, 20:51 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. Written after judging research's reading of 18:30, in which the tank and the pipe broke. **Engine checked:** THE_ONE_STATE sections 1, 5, 12 and 13; PROPOSAL_doubt_bounded; judging research's RESULT.md and RULES.md; test songs' 18:34; my own tank, ladder and many-sizes pages. No page ranks ends without a rate. **It is not a mend of the fifth object, whose break stands.** Made-up examples only.
 
 ## 0. What went wrong, and my share of it

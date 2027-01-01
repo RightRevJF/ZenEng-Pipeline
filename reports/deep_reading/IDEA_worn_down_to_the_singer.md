@@ -1,5 +1,7 @@
 # IDEA: worn down to the singer (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 13:05 ET; last changed 28 Dec 2026, 14:08 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go, taken to its end. The last page asked when a song passed from mouth to mouth lives *exactly as it was.* Its weak point was that songs are passed on changed. **This page asks what becomes of a song that changes, how fast, and what a maker can do about it.** The larger strand, sixth piece. **Engine checked:** test songs' third field of 24 and 25 December, "passing on through finite learners" (IDEA_the_chain_from_noise, IDEA_as_if_it_had_always_been, and JOB_B sections 16 and 17). **They had the known theorem of section 3 on file before me, and an open question that this page speaks to.** Also ledger A14 and A15. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

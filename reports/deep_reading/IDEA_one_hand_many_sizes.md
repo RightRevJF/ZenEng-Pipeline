@@ -1,5 +1,7 @@
 # IDEA: one hand, many sizes (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 17:47 ET; last changed 27 Dec 2026, 18:50 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It takes up a hole left open at 13:04: **one tank, or one for each level?** (The proposal's own words: "It does not say at which level an end is heard.") **Engine checked:** THE_ONE_STATE sections 1, 5 and 12; the fifth object's proposal, section 6; my pages on the tank, one hand, and one constant goes; formulas' IDEA_as_long_as_you_stayed. No page says in what order the listener puts away things of different sizes. **For after tonight's reading. It asks for no change to the fifth object.** Made-up examples only.
 
 ## 1. The sources, and how much of each I read

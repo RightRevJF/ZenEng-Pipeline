@@ -1,5 +1,7 @@
 # IDEA: how strange may a song be, and live? (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 12:05 ET; last changed 28 Dec 2026, 13:05 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go, at the size of a people: when does a people lose a song? The larger strand, fifth piece. **Engine checked:** FORMULAS.md section 0 ("a song is the most particular thing that can still be given back", with an unset allowance δ for what may be lost); research vectors' M2 of 14 December ("the share a listener carries away"; mended six times, never read on songs); ledger A12, A14. **What was missing in both is the size of the allowance. This page gets it from the arithmetic of a song passing from mouth to mouth.** Made-up examples only.
 
 ## 1. The sources, and how much of each I read

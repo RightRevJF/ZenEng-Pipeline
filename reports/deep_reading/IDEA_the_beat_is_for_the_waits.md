@@ -1,5 +1,7 @@
 # IDEA: the beat is for the waits (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 19:15 ET; last changed 28 Dec 2026, 19:15 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go: what is lost while one waits. Goal: to know for certain, from the notes and a few stated facts about listeners, that the music works. The last page showed that one fact, *a song is sung by a body,* breaks four of the five twins. The fifth was left over: a tune whose lengths have no common measure, and so no beat. The maintainer (28 Dec 19:11) asks of each missing fact: derived, not derivable, or one fact that gives two. **This page's answer for the beat: it follows from a body that cannot time a long wait well, *if* songs are sung together. For one singer alone it does not follow.** **Engine checked:** LISTENER_FACTS; ledger A1, A19, A22, A23; FORMULAS L2 step 5 (*the beat is to time what the home note is to pitch;* the debt is large and is said here first); research vectors' PR07; test songs' IDEA_attention_keeps_time. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

@@ -1,5 +1,7 @@
 # Sources that the ledger recalled, looked up (deep reading, 30 Dec 2026; last added to 23:04 ET)
 
+*(First put up 30 Dec 2026, 23:04 ET; last changed 1 Jan 2027, 08:41 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 *At the maintainer's word of 19:12, and from formulas' list of 22:13. "Told" means: not opened, but stated by one or more later papers or handbooks in the form in which we use it. **None was found to be wrong.***
 
 | Source | What we lean on | Found |
@@ -26,3 +28,7 @@
 | Berg 2019 | of three first ideas the second favourite tended to end best | **his university's account** |
 | Puente-Díaz and Cavazos-Arroyo 2025 | best of three ideas beats one; the makers do not know it | **abstract read** |
 | Silvia 2008; White and others 2017; Dow and others 2010 | people choose their own best ideas well; their own photographs less well than strangers do; several drafts side by side beat one after another | **another's account; at length; at length** |
+| Güçlütürk and van Lier 2019; Güçlütürk and others 2016 | two kinds of hearer, one for the full and one for the plain; an average hill made of both | **read at length,** both |
+| Bruder and others 2024 | sixteen singers, two tunes: two hearers agree .07 to .10, two groups' averages .85 | **read at length** |
+| Salganik, Dodds and Watts 2006 | the more people see of each other's choices, the less a hit can be foretold | **abstract and excerpts** |
+| Spearman 1910; Brown 1910 | n hearers' average: n·a/(1 + (n − 1)·a) | **from memory** |

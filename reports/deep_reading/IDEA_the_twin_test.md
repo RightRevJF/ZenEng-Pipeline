@@ -1,5 +1,7 @@
 # IDEA: the twin test: what the four facts cannot hear (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 18:12 ET; last changed 28 Dec 2026, 22:17 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go: a listener lets some differences go (A18). **This page asks which differences our four stated facts let go of without our having meant them to.** Goal: to know for certain, from the notes and a few stated facts about listeners, that the music works. Before anyone builds a listener on the four facts, we should know what it would be deaf to. **Engine checked:** reports/LISTENER_FACTS.md; WHAT_THE_FOUR_FACTS_DECIDE.md (the gate); ledger A1 to A21, C9; FORMULAS A3 and A8 (a change of pitch costs more the larger it is; breath runs down); the compendium's Check 3 (notes far apart and fast split into two streams). Made-up examples only.
 
 ## 1. The sources, and how much of each I read

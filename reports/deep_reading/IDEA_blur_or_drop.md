@@ -1,5 +1,7 @@
 # IDEA: blur or drop (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 12:06 ET; last changed 27 Dec 2026, 12:06 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. This page asks the order's own question, **what is the one limit a limit on?**, and finds that the manner of forgetting answers it. **Engine checked:** THE_ONE_STATE sections 6 and 13 (the fixed store B, "each unit can be held with B/n bits", and P1's forms of return); test songs' section on Sims; formulas' BUILD_5 (likeness in part). None says in what order a line loses its parts, or that a limit on work and a limit on room forget differently. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

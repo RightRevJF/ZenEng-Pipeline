@@ -1,5 +1,7 @@
 # IDEA: the mark left behind (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 14:44 ET; last changed 27 Dec 2026, 14:45 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. **Engine checked:** THE_ONE_STATE sections 1, 5 and 13 (the price of a line met before; need in place of count); test songs' DROPPING_RULE; formulas' IDEA_what_comes_back; my IDEA_the_wait_is_the_price and IDEA_what_no_listener_can_keep. Every dropping rule we hold is told to the listener. None is learned from the song. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

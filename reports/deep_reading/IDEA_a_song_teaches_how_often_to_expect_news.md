@@ -1,5 +1,7 @@
 # IDEA: a song teaches how often to expect news (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 01:55 ET; last changed 28 Dec 2026, 01:55 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It takes up the tension formulas named at 01:47: **the page says the more has been heard, the likelier a repeat, and my guard says the more has been heard, the more a repeat must prove.** **Engine checked:** THE_ONE_STATE sections 1, 7 ("count over N + 1 for a unit met before; 1 over N + 1 for a new one: a stated choice") and 12; test songs on the reuse rule (it is the Dirichlet process with concentration 1, and Goldwater and others use 20); my pages on the guard and on what is worth forgetting. Nobody has let the song itself set the chance of something new. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

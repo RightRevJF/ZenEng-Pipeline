@@ -1,5 +1,7 @@
 # IDEA: the price of a border (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 03:57 ET; last changed 28 Dec 2026, 08:05 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go, here by the one who writes the tune. "The border must be in the notes" said where a border can come from. "Adding and undoing" said a tune must not be got wrong. **This asks what it costs to make sure of that.** **Engine checked:** THE_ONE_STATE sections 1, 7 (the sign for long notes), 12 and 15; my pages on the mark, the border and the loop; formulas' length rule. No page counts what a maker gives up for a border to be heard. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

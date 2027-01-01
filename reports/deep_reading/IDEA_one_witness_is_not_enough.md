@@ -1,5 +1,7 @@
 # IDEA: one witness is not enough (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 04:59 ET; last changed 28 Dec 2026, 07:04 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. **It corrects "the price of a border",** and it comes before anyone builds a sign that is learned for any kept thing. **Engine checked:** THE_ONE_STATE section 7 (the sign for long notes); research vectors' count of 04:50 (the page is deaf to a kept pitch: true borders 33%, elsewhere 35%, as I forecast); formulas' length rule "both, kept"; my pages on the mark and the price; ENGINE_CHECK_line_ends. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

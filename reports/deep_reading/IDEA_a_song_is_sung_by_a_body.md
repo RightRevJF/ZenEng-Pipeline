@@ -1,5 +1,7 @@
 # IDEA: a song is sung by a body (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 19:12 ET; last changed 28 Dec 2026, 21:15 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go: a breath is a store that empties. Goal: to know for certain, from the notes and a few stated facts about listeners, that the music works. The twin test (A22) showed that the four stated facts let too much go. Within the hour there were five twins on the table: steps three times as large, upside down, backwards, eight times too fast or too slow, and no beat. That looked like four or five missing facts. **This page shows that one fact breaks four of the five: *a song is sung by a body, a voice on a breath.*** The fifth, the beat, it does not. **Engine checked:** LISTENER_FACTS; ledger A6, A19, A22 with formulas' three twins; research vectors 18:27 and 18:58 (the twins as a group; no single fact breaks upside down, backwards and both together); FORMULAS A3 and A8. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

@@ -1,5 +1,7 @@
 # IDEA: room and time, a first limit that holds for every listener (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 08:04 ET; last changed 28 Dec 2026, 09:04 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 The larger strand (the writer, 28 Dec 07:11: "something larger and more mathematical"; the maintainer 07:20: "is there a LIMIT, as there is for a channel?"). **Engine checked:** the ledger's section A; THE_ONE_STATE section 12 and "Foretold"; my pages "what no listener can keep" and "what is owed". Those bound what must be held **at one moment.** This page adds the moments up. **Short answer: yes, there is a limit, it is proved below, and there are tunes that stand exactly on it. Standing on it is not greatness, since a loop stands on it too.** Made-up examples only.
 
 ## 1. The sources, and how much of each I read

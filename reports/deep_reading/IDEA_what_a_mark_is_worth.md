@@ -1,5 +1,7 @@
 # IDEA: what a mark is worth, and which side of it the end falls (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 20:51 ET; last changed 27 Dec 2026, 20:51 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It follows "a loop has no end", which said an end needs a difference and did not say how much. A **mark** is any note that stands out: here, one held longer than the rest. **Engine checked:** THE_ONE_STATE sections 1, 7 and 9; research vectors' 01:01 to 02:36 on learned signs; formulas' 20:12. Section 7 still lists as told: "long notes and silences are what line ends look like". It also says that whether a unit ends on the long note or begins with it "is one more thing told, not a derivation". **This page offers the derivation.** Made-up examples only.
 
 ## 1. The sources, and how much of each I read

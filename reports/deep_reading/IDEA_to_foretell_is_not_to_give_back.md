@@ -1,5 +1,7 @@
 # IDEA: to foretell a line is not to give it back (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 10:03 ET; last changed 28 Dec 2026, 11:04 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 The larger strand, third piece. "How often must a line be heard" had a best point, and the best point rested on caring for lines known *whole.* I called that the exact gap. Formulas then put it better (09:10): **the best point belongs to what is counted as gained, and not to the limit.** This page closes the gap in one direction. **If the listener is only to foretell, there is no best share of returns between the two ends, and that is proved. If the listener is to give the song back, the best share follows with nothing assumed about wholeness.** Made-up examples only.
 
 **Engine checked:** FORMULAS.md. Its first principle, P, is already that a song is *given back,* with others, while it sounds. Its section 8 worked with a guessed curve for how much is given back, and was killed on real songs. What is new here is that the curve need not be guessed. Also ledger A9, A11, F4 and F6.

@@ -1,4 +1,4 @@
-# What choosing adds, in ten lines (deep reading, 1 Jan 2027, 08:45 ET)
+# What choosing adds, in ten lines (deep reading, 1 Jan 2027, 08:41 ET)
 
 *The maintainer's two questions of 08:20: the print behind the formula, in ten lines for the writer; and does anything in print say that a maker who chooses among a few SOUND drafts of his own song does better than one who takes the first? And codes' ask of 08:12, two points to be worked a second time. Not an idea page. No song opened, no rule for the engine, no road leaned to, nobody asked to listen. **In short: for songs nobody has looked, so far as I can find. For other things: making a few does give a better best one. The maker often does not know which it is.***
 
@@ -41,7 +41,7 @@ I said that a *fellow maker* is the best judge there is. That rests on circus ac
 | judges who tell well (0.6) | 4.7 | 7.1 | **9.4** |
 
   With poor judges the gates win over the one; with good ones they lose. **What held in every case, codes' and mine: the same judges do better choosing together among ten than standing as four gates.** *(Evenly spread worth too: 1.01 against 0.88.)*
-- **Why, and it can be said without a count.** A gate that lets a share P through can make a great tune at most 1 ÷ P times likelier. *Here it lets through about one in five, so five times is the most there is, and good judges get nearly all of it.* **The gates do not lose the great tune. They leave it in a crowd, and the first past the gates is drawn from the crowd.** So codes' line stands, with its reason beside it:
+- **Why, and it can be said without a count.** A gate that lets a share P through can make a great tune at most 1 ÷ P times likelier. *Here it lets through about one in five, so five times is the most there is, and good judges get nearly all of it.* **Gates that can tell hardly ever lose the great tune** *(mended 1 Jan, 09:44: those that tell only a little lost one in five, and in codes' own making of it they lost more)*. **They leave it in a crowd, and the first past the gates is drawn from the crowd.** So codes' line stands, with its reason beside it:
 
   > **Gates keep out the poor. They do not find the great.**
 

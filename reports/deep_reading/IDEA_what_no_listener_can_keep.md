@@ -1,5 +1,7 @@
 # IDEA: what no listener can keep (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 12:43 ET; last changed 27 Dec 2026, 13:44 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. **Engine checked:** THE_ONE_STATE sections 3 and 13 (identity 5, "a state made from the past cannot foretell more than it holds", true on averages); formulas' IDEA_the_nest and IDEA_nothing_in_vain; my four pages of today. Every page we hold describes **a** listener. None says anything that is true of **all** of them. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

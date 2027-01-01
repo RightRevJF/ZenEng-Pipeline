@@ -1,5 +1,7 @@
 # What Luthier already does at a line's end (deep reading, 28 Dec 2026, on the maintainer's word of 04:10)
 
+*(First put up 28 Dec 2026, 04:59 ET; last changed 28 Dec 2026, 04:59 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 **The question:** does the engine already keep one thing back for the borders, keep several, or keep none?
 
 **What I read,** on branch luthier-v8-stage1: `lib/luthier/README.md` (the sections on 844, 885–889, 899–912 and the line joins), `REVIEW_stage12.md`, `metre_engine.py` (searched for ends, rests, entries, joins and degrees, and read at those places, not whole), and the summary tables `kept_line_ends.json`, `kept_line_endings.json`, `kept_word_weight.json`, `kept_silences.json`. **I opened no song.** The tables are counts over many.

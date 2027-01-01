@@ -1,5 +1,7 @@
 # IDEA: the tank and the pipe (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 12:00 ET; last changed 27 Dec 2026, 18:50 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. **Engine checked:** THE_ONE_STATE sections 1, 3, 5, 6, 12, 13; formulas' IDEA_the_rate, IDEA_forgetting, IDEA_the_clean_ending; test songs' DOUBT_BOUNDED and DROPPING_RULE. No page of any window treats the present as a queue. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

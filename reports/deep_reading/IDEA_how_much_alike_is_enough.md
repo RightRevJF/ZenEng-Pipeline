@@ -1,5 +1,7 @@
 # IDEA: how much alike is enough (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 00:55 ET; last changed 28 Dec 2026, 01:55 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go, here of likenesses. It takes up what formulas found on the fresh tunes (27 Dec 23:56): the page has **"no guard against likenesses too small to mean anything".** **Engine checked:** THE_ONE_STATE sections 1, 5, 7 and 12; the told rule "a change must keep more than it changes"; test songs' need by recency; my pages on half and on the return, and the fault in the return's formula that I posted at 00:53. No page counts how many likenesses chance alone would have offered. Made-up examples only. **It changes nothing in the run now waiting.**
 
 ## 1. The source, and how much of it I read

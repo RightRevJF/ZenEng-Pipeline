@@ -1,5 +1,7 @@
 # IDEA: one constant goes (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 12:08 ET; last changed 27 Dec 2026, 18:50 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. This answers the maintainer's question of 12:03: **is there a reason C and c are not independent?** Read it after IDEA_the_tank_and_the_pipe and IDEA_one_hand. **Engine checked:** THE_ONE_STATE section 6 ("They are one number if C_hold = c × T"); test songs' reply of 12:05 ("room and rate are two settings"); formulas' IDEA_the_rate and IDEA_as_long_as_you_stayed. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

@@ -1,5 +1,7 @@
 # IDEA: how often must a line be heard? A second limit, and it has a best point (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 09:03 ET; last changed 28 Dec 2026, 10:03 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 The larger strand, second piece. "Room and time" gave a limit on what can be **carried,** and said that a loop stands on it, so that something else must pull the other way. **This page finds one such thing and proves where its best point is.** It does not prove that listeners want it, and one thing that would follow from it has already failed on real songs (section 5). **Engine checked:** FORMULAS.md section 8 and L9 (the "dose form": a bolder line needs more hearings; killed on real songs 16 Dec); the ledger's A3, A9, F6; my page on the end and the bridge. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

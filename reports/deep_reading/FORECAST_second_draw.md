@@ -1,5 +1,7 @@
 # Forecasts for the second twenty fresh tunes (deep reading, 28 Dec 2026), written before anything is run on them
 
+*(First put up 28 Dec 2026, 00:53 ET; last changed 28 Dec 2026, 02:56 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 By the maintainer's ruling of 28 Dec 00:06, points 5 and 6. The definitions are those of `ideas/second_draw_count.py` on research-vectors at 4a334712.
 
 **What I have seen:** the first draw's count, all of it; the code of the return-cut listener and of the count; test songs' post of 00:27. **What I have not opened:** tunes_2.json and draw_2.out.txt. I have run nothing.

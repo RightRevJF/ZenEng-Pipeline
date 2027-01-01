@@ -46,5 +46,8 @@
 - *A "no" would be weak:* forty people and sixty pairs cannot see a small thing. And the question put to them was "how good, normal, or typical".
 - Only the marks are wanted, and the numbers for each tune. No tune need be opened. *Licence first, then the maintainer's word; the count is for test songs.*
 
+## 4c. Stopped at the licence *(1 Jan, 09:44)*
+The maintainer said yes at 09:28, licence first. **The project's pages (the whole, the data, the first experiment, its marks for "goodness") all name the licence as "Other".** The site's own guide says that whoever picks "Other" is to put up a file with the terms. *I saw none* among the files shown. So the terms cannot be read, and the first condition is not met. **No file was opened or fetched.** What I saw: names of files, one or two to a hearer. My advice: leave them shut. The larger half of the question, how far people share a liking at all, print has answered (READING_a_room_can_be_known_and_one_hearer_cannot.md): about one part in ten, for whole songs. *For twins it stays open.*
+
 ## 5. Read
 At length through a reader: the birds; and, since 1 Jan, Prince, Tan and Schmuckler 2020, nearly all of it, on a copy at academia.edu. Abstracts only: the rest. *Prince 2011 in full has not been found open.*

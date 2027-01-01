@@ -1,5 +1,7 @@
 # IDEA: a loop has no end (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 19:49 ET; last changed 27 Dec 2026, 19:50 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It takes up open problem 1 (hearing an END), and the row on which two objects broke tonight: A B C A B C A. **Engine checked:** THE_ONE_STATE sections 1, 5, 12 and 13; judging research's RESULT.md; my pages on the door, the wait, and the same at every speed; and ChatGPT's FINDINGS_first_return_closure, which already says that A B C A B C A closes a cycle twice and that ending "requires a second cause". **This page says why, and lists what the second cause can be.** Written after the reading. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

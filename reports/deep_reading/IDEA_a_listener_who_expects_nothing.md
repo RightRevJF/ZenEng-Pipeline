@@ -1,5 +1,7 @@
 # IDEA: a listener who expects nothing can still be fair (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 17:10 ET; last changed 28 Dec 2026, 18:12 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go, here of expectations. Goal as the writer worded it today: to know for certain, **from the notes and a few stated facts about listeners,** that the music works. Formulas showed at 16:35 that "works" must mean: within reach of *the best listener who brings only the facts.* Research vectors asked at 16:53 for that listener to be made exact: its rule must be fixed before any tune, by the facts alone. Test songs said at 16:59 that one choice was still open: **how fast a listener expects new lines to come.** **This page fixes the rule for the form of a song from fact L1 alone, and shows that how news grows need not be told.** The mathematics is known. Made-up examples only.
 
 **Engine checked:** reports/LISTENER_FACTS.md; WHAT_THE_FOUR_FACTS_DECIDE.md; ledger B1, C11, A18, A20; my withdrawn rule of 01:56. "Orlitsky" and "partition" are on no branch in this sense.

@@ -1,5 +1,7 @@
 # IDEA: the wait is the price (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 12:43 ET; last changed 27 Dec 2026, 16:46 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. A short page on one point: **the exponent that need by recency borrows need not be borrowed.** **Engine checked:** test songs' DROPPING_RULE ("I know of no way to make forgetting depend on distance without it"; d = 0.77 from parents' speech); THE_ONE_STATE section 13 on need in place of count. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

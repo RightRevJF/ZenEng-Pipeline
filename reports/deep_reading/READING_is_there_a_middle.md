@@ -1,5 +1,7 @@
 # Is there a middle between the round and the noise? (deep reading, 31 Dec 2026, 04:11 ET)
 
+> **A warning, 1 Jan 2027, 09:44 ET:** *a middle found in an average is not yet a middle in anybody. Two kinds of hearer who lean opposite ways make a hill between them, and for songs there are two such kinds (Güçlütürk and van Lier 2019): READING_a_room_can_be_known_and_one_hearer_cannot.md, section 3.*
+
 *First principles (03:36) showed why every measure of rightness is won by the same thing again, and that no weighing of rightness against news has a middle: the best is always a round (A B C A B C) or noise. Formulas (03:53) checked it, and marked the edge: it is about SUMS. "So the middle and the arrow must come from the same place." Not an idea page. No song opened. **In short: a middle has been in print since 2009, and this project built it, and put it down, on 17 December. It needs no price and no number set beside it. How far back a person can look says how high it can reach. And it is still not a song: it is a wander, with no beginning and no end. So the middle is not what we lack. We lack the arrow.***
 
 ## 1. The middle that is known

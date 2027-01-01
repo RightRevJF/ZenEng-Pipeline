@@ -1,5 +1,7 @@
 # IDEA: the first note is not always a beginning (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 06:00 ET; last changed 28 Dec 2026, 09:04 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go, here of a border the listener was given for nothing. It takes up formulas' third fault in the length rule (05:28): **"both, kept" cuts a tune with a pickup wrongly, even with the sign told,** and the mend formulas named and did not build: "the first and last units of a tune may be parts of a line". **Engine checked:** THE_ONE_STATE sections 1 and 7; PROPOSAL_length_rule section 7; my pages on the loop, the border, and one witness. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

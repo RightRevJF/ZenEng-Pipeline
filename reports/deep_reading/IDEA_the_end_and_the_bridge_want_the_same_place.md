@@ -1,5 +1,7 @@
 # IDEA: the end and the bridge want the same place (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 07:03 ET; last changed 28 Dec 2026, 07:03 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It is about the end of a **whole song,** not the end of a line. **Engine checked:** THE_ONE_STATE sections 1, 6, 12 and 13 (closure is read from the load; "closure needs the load" and a store with distance in it; a new unit costs log₂(N + 1) whatever came before); my pages "a song teaches how often to expect news", "what is owed" and "half is not a choice". "What is owed" needs the whole tune, the part to come included. This page uses only what has been heard. Made-up examples only. Names of common forms (a bridge after two verses, and so on) are used to explain, and not as evidence.
 
 ## 1. The sources, and how much of each I read

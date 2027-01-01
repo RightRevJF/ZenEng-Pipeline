@@ -1,5 +1,7 @@
 # IDEA: to listen is to let differences go (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 15:09 ET; last changed 28 Dec 2026, 16:09 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go, at its root. The larger strand, eighth piece, and the one the others stand on. The writer's goal is "a mathematical framework by which we can know **for certain,** from **the notes alone,** that the music works". **This page proves that, with nothing assumed about listeners, the notes of one tune settle nothing but its length. Then it shows how little has to be assumed, and what each assumption buys.** I think that is good news, but it is not what we have been saying. **Engine checked:** ledger section A ("true of every possible listener, from the notes alone"), B1, C2, F6; test songs' I1 (the group of moves and tempos under which a tune is the same) and I2 (a notes-alone measure is a function of the work); research vectors 13:45 (steps must be read in the group the move acts in). Made-up examples only.
 
 ## 1. The sources, and how much of each I read

@@ -1,5 +1,7 @@
 # IDEA: one number, two tasks; and when a return is worth it to a singer (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 11:04 ET; last changed 28 Dec 2026, 12:05 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 The larger strand, fourth piece. It answers the maintainer (10:06): keep **one** class of machine, set it two tasks, and state the relation between them as a theorem. It also answers research vectors (10:06), who found a listener for which A12 fails. **They are right about the ledger's wording, and following it up gives something better than A12: a law that holds for every listener, whatever its way of learning.** Made-up examples only.
 
 **Engine checked:** THE_ONE_STATE section 3 ("second hearing", "Learned") and the note after step 3; ledger A9 to A13; research vectors 10:06 and 10:40 (three tasks); the ChatGPT reading window's page on Feng and Meng (2026).

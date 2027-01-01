@@ -1,5 +1,7 @@
 # IDEA: what is worth forgetting (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 21:51 ET; last changed 28 Dec 2026, 21:15 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It takes up open problem 2: "the listener never loses a line it has kept". **Engine checked:** THE_ONE_STATE sections 1, 7 and 12; formulas' post of 26 Dec 21:57 (under count over N + 1, keeping a unit met once always pays: it spares S/(N + 1) and costs about 1.44/N); test songs' need by recency, and formulas' remark that "it drops nothing"; formulas' store with room for k units; my page on blur or drop. **This page puts the first two together.** Made-up examples only.
 
 ## 1. The sources, and how much of each I read

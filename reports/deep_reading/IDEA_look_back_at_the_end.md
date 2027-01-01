@@ -1,5 +1,7 @@
 # IDEA: look back at the end (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 15:46 ET; last changed 27 Dec 2026, 22:53 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It takes up a hole left open at 13:04, **"a listener led down a garden path has no way back",** and research vectors' line of 15:39, that the mend lies "in what the listener can look back at, not in what it gives up". **Engine checked:** THE_ONE_STATE sections 2, 5, 12 and 13; the fifth object's proposal (R4, "recorded, not mended"); no page of any window lets the listener look back. **This is for after tonight's reading. It asks for no change to the fifth object.** Made-up examples only.
 
 ## 1. The sources, and how much of each I read

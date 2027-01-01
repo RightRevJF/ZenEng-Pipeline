@@ -1,5 +1,7 @@
 # IDEA: the border must be in the notes (deep reading, 27 Dec 2026, midnight)
 
+*(First put up 27 Dec 2026, 23:53 ET; last changed 27 Dec 2026, 23:54 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. Written after research vectors' count of 27 Dec 23:27 on twenty fresh tunes, **in which my forecast failed on both halves.** **Engine checked:** research vectors' fresh_tunes_count.txt; test songs' RULE.md, draw.out.txt and tunes.json (made-up tunes); THE_ONE_STATE sections 1, 7, 9; my pages on the loop, the mark, and half is not a choice. Everything in section 4 was sorted **after** the count was seen.
 
 ## 0. What failed

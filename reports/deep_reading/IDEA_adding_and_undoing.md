@@ -1,5 +1,7 @@
 # IDEA: adding and undoing (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 02:56 ET; last changed 28 Dec 2026, 04:59 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It answers the maintainer's question of 02:08: is the gap between what the notes hold and what one pass by a small listener gets **the measurement, and not a fault?** **Engine checked:** the second draw and its print-out (research vectors 02:03); research vectors 02:33 (report the pair, and the least room C\*); test songs 02:36 (S − B, bits banked and charged back); THE_ONE_STATE on the second hearing, Learned, Understood and Rote; my pages on half, on the mark left behind, and on the return. Made-up examples only. Nothing is built.
 
 ## 1. The sources, and how much of each I read

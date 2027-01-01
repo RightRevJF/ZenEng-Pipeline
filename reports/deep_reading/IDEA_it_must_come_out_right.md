@@ -1,5 +1,7 @@
 # IDEA: it must come out right (deep reading, 29 Dec 2026)
 
+*(First put up 29 Dec 2026, 11:32 ET; last changed 29 Dec 2026, 13:31 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. Large question: what holds a whole song together, and why it ends. **Engine checked:** ledger A1 (what is owed), A2 (a loop has no end), A15, A16 (what lives in the mouth), A22 (ending at home is *not* a sixth fact), A24 (the beat), A28, A29, F4; LISTENER_FACTS L1 to L4; the killed way *surprising at first and inevitable after*; the design rules B6 and P5 on planting. Made-up examples only. No song opened.
 
 ## 1. The sources, and how much of each I read

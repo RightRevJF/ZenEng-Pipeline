@@ -1,5 +1,7 @@
 # IDEA: room says how much, what varies says which (deep reading, 28 Dec 2026)
 
+*(First put up 28 Dec 2026, 16:09 ET; last changed 29 Dec 2026, 03:20 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go: how does a listener choose what to overlook? It takes up the ledger's F8, at the maintainer's word (16:07): **does a limit on room choose what is taken as the same? The octave is the first case.** **Answer: no. Room settles how much must be let go. Which things are let go is settled by what changes when the same song is sung again.** So "what people take as the same" is not a fact on its own. It follows from two others. **Engine checked:** ledger A18 with test songs' and research vectors' checks, C9 (the listener has no octave), B6, F8; test songs' I1 (a tune is the same under moves and tempos: taken there as an axiom); FORMULAS.md A5 (voices of men, women and children lie about an octave apart). Made-up examples only.
 
 ## 1. The sources, and how much of each I read

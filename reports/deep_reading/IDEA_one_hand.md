@@ -1,5 +1,7 @@
 # IDEA: one hand (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 12:04 ET; last changed 27 Dec 2026, 12:04 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It builds on IDEA_the_tank_and_the_pipe and mends what that page could not: a kept line that never fades. **Engine checked:** THE_ONE_STATE sections 5, 6, 12, 13 ("Can the page stay without a rule for dropping?", "Can the fall be derived from the limit?"); test songs' DROPPING_RULE; formulas' IDEA_as_long_as_you_stayed, whose law of time is used here. No page charges the listener for **keeping** a thing. Made-up examples only.
 
 ## 1. The sources, and how much of each I read

@@ -1,5 +1,7 @@
 # IDEA: the door (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 16:46 ET; last changed 27 Dec 2026, 16:46 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It starts from test songs' correction of 16:26: in a steady stream the count is enough, and **recency is a claim that the stream is not steady.** This page asks where a song stops being steady. **Engine checked:** THE_ONE_STATE sections 1, 5 and 13; test songs' RECENCY_three_rules; my pages on the tank, the wait and the mark. All our rules for a far line go by count, by lag or by rank. None knows whether an end came between. **For after tonight's reading, and it leans on heard ends.** Made-up examples only.
 
 ## 1. The sources, and how much of each I read

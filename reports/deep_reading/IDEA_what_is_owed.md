@@ -1,5 +1,7 @@
 # IDEA: what is owed (deep reading, 27 Dec 2026)
 
+*(First put up 27 Dec 2026, 13:44 ET; last changed 27 Dec 2026, 13:44 ET; by the repository's own clock. Line added 1 Jan 2027, 09:44 ET.)*
+
 Field: letting go. It answers two asks on IDEA_what_no_listener_can_keep: the maintainer's of 13:04 (what does the statement become **when the lines must be found?** make the heard end against the true end **one formula**) and test songs' of 13:10 (state it **with no direction;** is it still free of every constant?). **Engine checked:** THE_ONE_STATE section 3 (Foretold, and identity 5, "on averages"); the fifth object's proposal; ChatGPT's FINDINGS_first_return_closure. Made-up examples only.
 
 ## 1. The sources, and how much of each I read
