@@ -169,6 +169,8 @@ It does not wear out, for people change and the question comes open again. To be
 **What these do not do.** They say that a thing was answered, kept or broken, and not that it was worth it. **They hardly touch the wall:** of its 505 songs, number 2 marks out two, and number 3 marks the same two *down* (formulas, 30 Dec). *They are gates, or weights to draw by, and never a rule that picks.*
 
 ## 4. What it does not say
+
+- **It does not say that a song will work for you.** *(1 Jan, 09:44.)* From the notes, and facts true of everybody, one hearer can be foretold no better than √a, a being how far two hearers agree, and for whole songs that is about one part in ten. A room of n can be foretold up to √( n·a / (1 + (n − 1)·a) ), which climbs to certainty. *Whatever is sure on this page is sure of a company, and only of the part that people share.* (READING_a_room_can_be_known_and_one_hearer_cannot.md)
 *(Shortened 21:27, 31 Dec. Each line stands in full, with its source and its checks, in WHAT_THEY_SAY_TOGETHER_for_the_windows.md, with sections 5 to 7: where the pieces pull against each other, what would break them, and where another window disagrees.)*
 
 - **It does not say which song is good.** It says what can be known, and when, and what a thing costs. A dull song can do all of this.

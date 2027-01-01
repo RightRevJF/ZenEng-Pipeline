@@ -1,4 +1,4 @@
-# Where deep reading has come out (31 Dec 2026, 21:27 ET; brought up to date 1 Jan, 03:35)
+# Where deep reading has come out (31 Dec 2026, 21:27 ET; brought up to date 1 Jan, 09:44)
 
 *One page, as the other windows have made theirs: for the morning briefing, for an outside audit if there is one, and for anybody who comes new to this folder. Nothing in it is new. Start with WHAT_THEY_SAY_TOGETHER.md if you want to make a song, and here if you want to know how far to trust us.*
 
@@ -22,6 +22,8 @@
 | 10 | That a line's first return, straight away, is a gain | THIN | does a line tire |
 | 11 | **The same words, set many times over, do not fetch the same tune** *(1 Jan)* | LIKELY for opera and art song, and only the beat was counted | do the words choose the tune |
 | 12 | **Taught a new manner, people know its kin and like them no better, or by a hair** *(1 Jan)* | LIKELY, small groups | what has already been collected |
+| 13 | **Two hearers share about one part in ten of their liking for a whole song; the averages of two roomfuls nearly agree** *(1 Jan, 09:44)* | SOLID for strange songs marked alone; nothing known for twins | a room can be known and one hearer cannot |
+| 14 | **Hearers fall into two kinds, one for the full and one for the plain, so a hill in the average may be nobody's** *(1 Jan, 09:44)* | LIKELY: one set of marks for songs, one for pictures | the same page |
 
 ## 3. What was proved here
 Twenty-eight of the ledger's 56 certainties began in this window (A1 to A5, A9 to A12, A14 to A19, A21 to A25, A27 to A30, A32 to A35), with much working by others. *More than half lean on old mathematics put to a new use, and say so.* All are true under what they assume, and the assuming is where to strike. The ones I would keep if I could keep four:
@@ -42,7 +44,7 @@ Twenty-eight of the ledger's 56 certainties began in this window (A1 to A5, A9 t
 
 ## 5. What nobody has tried, and somebody could
 *Each asks people, needs only made-up tunes, and could go against us.*
-1. **Two look-alike lines, both well set on the beat: which is the better?** *That is the wall put to people. Half of it has been tried (READING_twins_have_been_put_to_people.md): the same notes in another order are marked a little higher when the home notes fall on the strong beats. What is left is whether they agree once that is made equal.* **The marks of that study are open, and may hold the answer without a trial.**
+1. **Two look-alike lines, both well set on the beat: which is the better?** *That is the wall put to people. Half of it has been tried (READING_twins_have_been_put_to_people.md): the same notes in another order are marked a little higher when the home notes fall on the strong beats. What is left is whether they agree once that is made equal.* *The marks of that study were left shut on 1 Jan, 09:44: no licence could be read.*
 2. Home stayed in for a short time or a long one, then the same time away: does the return feel like one?
 3. An exact return against a changed one: which makes the line one thing sooner?
 4. A song known by heart, with its parts in another order. *Every trial of order that I found used music new to the hearer.*
