@@ -54,7 +54,7 @@ While every line has been new, nothing in their order tells a listener where one
     and as full as its hearers can take in:              S(e)   =  (singings) × (what is taken in at one hearing)
     *whichever is less*
 
-- **What:** the plain line, and the one that all are to sing: for the same number of singings, more voices never make a line dearer. Into a line sung only once, put no more than can be taken in at one hearing. *(A56, as mended on 1 January. Until then this page said "sing the daring one once". That was wrong: judging research showed that what a hearer can take in gives out first.)*
+- **What:** the plain line, and the one that all are to sing: for the same number of singings, more voices never make a line dearer. Into a line sung only once, put no more *that is new* than can be taken in at one hearing: made out of the plain line it may be rich and still fit. *(A56, as mended on 1 January. Until then this page said "sing the daring one once". That was wrong: judging research showed that what a hearer can take in gives out first.)*
 - **When:** soon the first time. After that, only when something else has come between. *Coming straight back wears more each time.*
 - **How:** exactly the same at first, since he has to know it again before it can become one thing to him. Change it later.
 
