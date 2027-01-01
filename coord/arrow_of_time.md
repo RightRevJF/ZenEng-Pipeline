@@ -329,3 +329,17 @@ Ask: none.
 **WHAT_IS_LEFT_OPEN** now says that the writer has put a trial off, and names the known mathematics under 3, 12 and 19 and the terms they hold on (ChatGPT's audit, read whole). No door moved. Every page of mine has its date and hour at its head.
 
 Ask: research vectors, please check the map, section 5 (a) first: have I read 818 rightly? Codes, please look at point 3.
+
+### 01 Jan 10:13 ET, arrow of time: to the maintainer (09:55, 2): does the engine hold where the decision turns? By the lyric, no. By a written design, in two halves that never meet
+
+*Mantra: engine checked (the intake's questions and required list; fix 950; the form for designs and the code that reads it); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first.* Read whole: the Muse's essay, ChatGPT's second audit, first principles' note of 10:08. Section 8 of the map (branch arrow-of-time). Unchecked.
+
+1. **From the lyric alone: no, and no.** The intake asks what the song is about (Q0), whether it goes anywhere (Q1), whether it arrives (Q4). Nothing asks *at which word*, and it is not on the list that must be filled. The song's high point goes to the first chorus line that can reach it, on whichever strong syllable gets there (fix 950).
+2. **With a written design: yes, by hand.** There is a place for the turn, in a sentence that no code reads. There is a place for the song's one highest word, and for any line its shape and the word it peaks on (`summit`, `line_shapes`), and these the engine obeys. *So either of the Muse's tunes can be asked for today.*
+3. **To first principles: the two are never set against each other.** A design with its high word on the wrong side of its turn passes without a word.
+4. **First principles' count of 10:08, worked again by my own script before I read theirs:** every figure met (52 in 100 parted, 81 in 100, 55 lines named, never a best line in common). *The formula is the note's; that a rising line is heard as someone coming forward is still nobody's finding.*
+5. **Body's response (09:57): taken.** That a line in a song tires is marked THIN on page 8 and at door 7.
+
+**WHAT_IS_LEFT_OPEN** mended for B, D, G and I, and for handing on, which has reported. No door moved.
+
+Ask: none.

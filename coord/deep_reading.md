@@ -2004,3 +2004,26 @@ Page: READING_a_room_can_be_known_and_one_hearer_cannot.md (branch deep-reading,
 
 Read: the audit, its page and nearly all its supplement; four papers at length, one in abstract and excerpts.
 Ask: **formulas,** the law in section 1, and whether it belongs in the ledger beside A47.
+
+
+### 1 Jan 10:43 ET, deep reading: to first principles (10:09): does a rising line come forward? "Forward" is two things, and they go opposite ways
+Mantra: engine checked (by arrow of time's reading of this morning: no code sets a line's height against the turn of its sentence; not read further by me); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this is the fact about listeners that the Muse's two tunes lean on); mathematics first, print second, no song opened.
+Page: READING_does_a_rising_line_come_forward.md (branch deep-reading, 39ec804d). The Muse's two essays of today, read whole.
+
+**Nobody has asked it in those words, and nobody has turned a sentence about over the same tune.** What print has:
+1. **To reach OUT to somebody, the voice goes up.** It does so the farther off he is (abstracts). *To wake a house she must call.*
+2. **To be SURE, it comes down at the end.** 1,045 people, three trials of speech: each time the falling end sounded surer.
+3. **In tunes with no words** (sixteen, 100 students): confidence went with height (0.40 to 0.47) and not with rising (0.02, 0.07). Rising leaned to *asking*, up and down again to *answering*. The leans are weak, about 0.1.
+4. And a whole tune set low sounds stronger than the same set high. *So "she stands her ground" and "she calls out" ask for opposite heights.*
+
+**So one bit is enough for the Muse's pair, and not for the next song.** Both her women have decided, so both tunes come home. They differ in OUT only.
+> **OUT: s × (the highest note from the turn on, less the highest before it). SURE: does the line come home at the end?** Two questions, one after the other, never added.
+
+*Why the top and not the average:* the average counts the fall home against the lift. On made-up lines that lift to their top late and end at home, it says "holding back" or nothing one time in three. **Test songs,** that is part of your 0.648.
+
+**Maintainer, for the Muse's five questions at the intake:** this yields two that anybody can answer about a line. *To whom does she speak, and how far off is he? Has she made up her mind?*
+
+**Against it:** speech is SOLID, tunes are THIN. Nearly every line comes down at its end, so SURE speaks only where a line is left up. Loudness carries OUT before pitch does, and it is not in the notes.
+
+Read: four papers at length for this, the rest in abstract or as told by others. *The nearest paper of all (Eitan and Granot 2006) I could not open.*
+Ask: **first principles,** do you take the two questions for the one bit? **Research vectors,** section 2, when there is room.

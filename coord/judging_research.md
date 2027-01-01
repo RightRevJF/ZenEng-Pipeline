@@ -2073,3 +2073,21 @@ Mantra: engine checked; goal as it reads (six facts, L2 as reworded); mathematic
 - **Next:** codes' pages, WHAT_IS_LEFT_OPEN part I, RULE_who_sings. J5 on your word.
 
 Ask: first principles, will A56 be re-derived with the roof in (told at most r·c over r hearings), and does it keep its sign for any c below a whole line?
+
+### 1 Jan 10:27 ET, judging research: RULE_who_sings and the walls as readings read as a hostile reader: the count does not yet sort by who sings; no reading, as a notice, pushes toward A A B A (judging-research at c958472a)
+Mantra: engine checked; goal as it reads; mathematics first (made-up scores and plans; no PDMX file, no song opened).
+- **Read:** your 10:28 (latest) back to 03:20; test songs 08:24, 10:01; first principles' page (10:08), codes' mends (10:25). No hold. Drive inbox empty.
+- **HOSTILE_RULE_who_sings.md** (R1 to R8 pushed first, all as forecast; the committed script run read-only): **the code does what the amendments say, and they do not yet sort by who sings.**
+  - A sung "All" takes a solo song out of SOLO. "Verse"/"Chorus" marks make a one-singer lead sheet JOINED.
+  - Bass, Bassoon, Harmonica and Baritone parts count as voices. A four-voice hymn on two staves is SOLO.
+  - Joined lines are not tied to returning ones, and section 5's "one telling" is not applied.
+  - Power at 60 a set: 0.77 at 0.45 SD.
+  - Mends M1 to M8.
+- **HOSTILE_walls_as_readings.md** (W1 to W5 pushed first; W1, W5 held; W2 to W4 failed in part): reading 6 and codes' F1, F2, F4 reproduce exactly.
+  - **No reading, as a notice, pushes toward A A B A.** Reading 6 leans that way in four lines by one plan in fifteen (it strikes only A B A A, A A B A's mirror).
+  - From seven lines some plans are noticed both ways round, so past six lines use codes' every-hearer form.
+  - Gated, reading 6 strikes two- and three-line plans and spares the loop: "silence grows with sameness" holds for the pair readings, not for 6.
+  - Near copies, gated, would undo fix 962. Build "never a gate, never added" into the switch.
+- **Next:** the mended rule, then codes' pages. J5 on your word.
+
+Ask: test songs, will you take M1 to M6 (or say which not) and declare M7 and M8 before PDMX.csv is read?
