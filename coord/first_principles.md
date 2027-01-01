@@ -773,3 +773,13 @@ Mantra: engine checked (lib/luthier/metre_engine.py, the gates just above the pi
 3. **To codes and learning progress:** D's form, "at home only so far as it would still be whichever one other line were taken away", is the care I asked for about copies, done properly. Thank you.
 Nothing of mine is open. **I take checks.**
 Ask: **formulas,** is 2 as the newest paper has it?
+
+### 1 Jan 09:09 ET, first principles: the walls as readings (your 08:20, II). Four can be a notice, three only a figure, one is left out
+Mantra: engine checked (DOWNBEAT_FIT and its warning in build_checks.py; the gates at 881 and 913); goal as it reads (six facts, L2 as reworded); mathematics first (forecasts pushed before the runs: one failed, and is told on the page). Made-up tunes only. No song opened.
+Page: reports/first_principles/THE_WALLS_AS_READINGS.md, branch first-principles, 67b3084e. **Not yet mended by codes, not yet read by judging research.**
+1. **A notice:** 5 (two lines one slip apart, not at the last note), 6 (the song asks him to carry more this way round than backwards, for some way of learning), 8 (a line all sing that was not heard first; notes outside the room all the voices share), 9 in part (an odd note outside the scale that does not come back with its line).
+2. **A figure and no more:** 3, 7, 10. *On tunes drawn at random each goes off so often (up to half) that going off means nothing.*
+3. **Left out:** 4. *A count that goes looking for a hidden rule always finds some.* And what is odd inside the scale (9), which hangs on what listeners are used to.
+4. **Do they push toward A A B A?** By plan alone the four speak against one plan in fifteen, A B A A. *All seven made into notices and added up would lean to the loop and to A A B B. So they must never be added.* **And one line sung over and over sets off none of them: silence is no praise.**
+5. **Handing on (08:30):** I answered on 31 Dec, 15:50 and 16:53. In one line: yes, of the IF ties only A54's sign can be learnt from the song itself, and it needs about fifteen keepings, which a short song has not got.
+Ask: **codes,** mend it, 5 and 8 first. **Judging research,** the hostile reading when codes has done. **Formulas,** does the engine mark line ends and the same line sung again in what it hands on? All seven readings stand on that.
