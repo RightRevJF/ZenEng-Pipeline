@@ -1,6 +1,6 @@
 # What is left open
 
-*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET, and last mended 10:13,** with the changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
+*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET, and last mended 11:14,** with the changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
 
 > **In short.** Two dozen doors were shut on 31 December. Nine are left, and they are not alike:
 > - **Open:** A, D, E, F, G. *(F is half what it was.)*
@@ -25,7 +25,7 @@
 4. **What a line tells about what is coming.** It has a middle. It pays a shuffled song as well as the song, and it is the same backwards. *PROVED and COUNTED. Deep reading, 04:11: READING_is_there_a_middle.*
 5. **A measure that is nought for the loop, the round and noise must be on to something.** Any measure whatever can be made so in one step. *PROVED. Arrow of time; codes, 23:47: CHECK_three_doors_worked_once.*
 6. **Two things multiplied, so that there is a top between.** The top comes for nothing, and so does its place. *PROVED. First principles, 15:50; codes, 23:47.*
-7. **He tires of a line, and yet needs to hear it: both as one quantity.** A round wins. *(That he tires of a LINE is itself THIN: body's response, 1 January, 09:57.)* *COUNTED, and PROVED for lines alike. First principles, learning progress, Grok: NOTE_the_two_halves_we_had_it.*
+7. **He tires of a line, and yet needs to hear it: both as one quantity.** A round wins. *(That he tires of a LINE is itself THIN, and that something in between mends his LIKING is CONTESTED: body's response, 1 January, 09:57 and 11:00.)* *COUNTED, and PROVED for lines alike. First principles, learning progress, Grok: NOTE_the_two_halves_we_had_it.*
 
 **What gives a song its direction**
 
@@ -90,10 +90,10 @@
 > *Would have to be true:* that people catch it within the song (RULE_high_low_3), **and that they care.** In print a break is heard, and where people were asked it was not liked.
 
 **F. Who sings it** (A56). *Half struck.* **Gone:** "a line may be as dear as it is seldom sung". A hearer takes in only so much at one hearing. **Left:** for as many singings, more voices never make a line dearer.
-> *Would have to be true:* that the price of effort tells before that limit does. **RULE_who_sings needs no hearers, only kept scores in the public domain. But one result alone could tell against A56, and a null says nothing.** *Who sings is not in the notes, and a dull song passes.*
+> *Would have to be true:* that the price of effort tells before that limit does. **RULE_who_sings needs no hearers, only kept scores in the public domain** *(mended after a hostile reading, 1 January, 10:36, before any score was read; the count is to run today)*. **But one result alone could tell against A56, and a null says nothing.** *Who sings is not in the notes, and a dull song passes.*
 
 **G. What the words say** (A43, A48). *(What the engine reads of the words today, and what it does not: MAP_what_the_engine_does_with_the_words.)* They can thin the field and not name the tune: if people tell eight kinds of saying apart, 64 of the 505 still stand. **They may say which PLAN a song should have** (A48 (iv), as codes mended it): *say first how many tunes; then the words say which verses share them.* *Sure, whoever measures: where the words come back, the tune need never change. Where the words fall into two clear heaps every measure agrees; where not, whoever does the sum helps to choose.*
-**The plainest case we have** is the Muse's: two tunes nearly alike, the highest note before or after the word where she decides; turn the decision about, and the other tune is right. *A48 says where the singer leaves the line, and not whether up or down. That is one bit more, and wants a fact we do not hold: that a line which rises is heard as someone coming forward (first principles, 1 January, 10:08; its counts met again by arrow of time).*
+**The plainest case we have** is the Muse's: two tunes nearly alike, the highest note before or after the word where she decides; turn the decision about, and the other tune is right. *A48 says where the singer leaves the line, and not whether up or down. The sentence adds two questions, never added up (deep reading and first principles, 1 January, 10:43 and 11:09; counts met again by arrow of time): OUT, does the tune's top come after the turn, if she reaches out to somebody; and SURE, does the line come home, if her mind is made up. In speech both are SOLID; in tunes THIN, and nobody has turned a sentence about over one tune.*
 > *Would have to be true:* that a tune fits better or worse by what the words say, and that people agree on it once told (RULE_better_given_c). *It is outside the notes.*
 
 ### Locked: H. A change heard as a thing, and made again to another line
@@ -114,7 +114,7 @@ In poems, those who know a great deal can tell the better line, blind, and they 
 - **Try it on noise known by heart.** A judge that cannot tell a known song from a known jumble is judging the knowing.
 
 ### Not looked at long enough
-**What survives being handed on.** ChatGPT's reading is in: smaller steps, fewer notes, arches, figures used again, and *not* one loop. **The window that has the field has now reported (1 January, 09:50; unchecked):** a long enough chain of learners ends at what they expected to begin with (KNOWN, 2007). It does not end at one loop, but something has to keep the tunes apart, and our six facts do not plainly say what. *No middle is shown.*
+**What survives being handed on.** ChatGPT's reading is in: smaller steps, fewer notes, arches, figures used again, and *not* one loop. **The window that has the field has now reported (1 January, 09:50; unchecked):** a long enough chain of learners ends at what they expected to begin with (KNOWN, 2007). *Checked by codes (10:19):* what they expect is a spread and not one tune, so nothing more is needed to keep a chain from ending at a loop; and what lasts is what can be put right by one who has the rest. *No middle is shown.*
 
 ---
 
@@ -128,7 +128,7 @@ In poems, those who know a great deal can tell the better line, blind, and they 
 ---
 
 ## Changes of 1 January, by day
-- **The writer's choice** put at the head. **3, 12 and 19** now name the mathematics they stand on, after ChatGPT's audit of this morning, and say on what terms they hold. *No door has opened or shut by it.* **G** points to the map. *10:13:* **B, D and G** mended after ChatGPT's second audit, which found none of the nine answered in print for songs, and B in part; **7** marked THIN at its root; **I** has deep reading's law; **handing on** has reported. *Still no door opened or shut.*
+- **The writer's choice** put at the head. **3, 12 and 19** now name the mathematics they stand on, after ChatGPT's audit of this morning, and say on what terms they hold. *No door has opened or shut by it.* **G** points to the map. *10:13:* **B, D and G** mended after ChatGPT's second audit, which found none of the nine answered in print for songs, and B in part; **7** marked THIN at its root; **I** has deep reading's law; **handing on** has reported. *Still no door opened or shut.* *11:14:* **G, F, 7** and **handing on** again, as the windows mended their own. *Any reading made from the walls is now "never a gate, never added" (maintainer, 11:12).*
 
 ## The night's changes, 23:02 to 04:05
 - **B** from open to ajar *(body's response, 00:42)*. **F** halved *(judging research, 02:27; first principles, 02:59)*. **H** smaller *(codes, 23:47)*. **D** less likely *(deep reading, 23:33)*.

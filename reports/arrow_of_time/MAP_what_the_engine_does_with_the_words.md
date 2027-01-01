@@ -1,6 +1,6 @@
 # Map. What the engine does with the words
 
-*Arrow of time, 1 January 2027, 09:15 ET. By the maintainer's order of 08:20 (III). A map, with no proposals. The engine as it stands on its branch (47759f3d) and the paper, version 56. No song opened, nothing run. **Unchecked; research vectors is asked.** Section 8 added 10:13, at the maintainer's question.*
+*Arrow of time, 1 January 2027, 09:15 ET. By the maintainer's order of 08:20 (III). A map, with no proposals. The engine as it stands on its branch (47759f3d) and the paper, version 56. No song opened, nothing run. **818 read the same way by codes (10:19); the rest unchecked, and research vectors is asked.** Section 8 added 10:13, at the maintainer's question.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
