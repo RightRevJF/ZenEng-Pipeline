@@ -39,3 +39,10 @@
 | Hunter and Schellenberg 2011 | liking up to eight hearings and then down, as a crowd; by himself, fewer than half; the lovers of the new fall | **read at length** |
 | Szpunar and others 2004; Schellenberg and others 2008 | liking after many hearings, closely or half listened to | **read at length,** both |
 | Kail and Freeman 1973 | syllables seen straight on or scattered: liked more the oftener, interest less | **read at length** |
+| Crowder, Serafine and Repp 1990 | a tune is known better with its own words, nonsense too | **read at length** |
+| Peretz, Radeau and Arguin 2004 | tune quickens words and words tune, equally | **read at length** |
+| Rubin and Wallace 1989 | rhyme 19, kind 14, both 97 in 100 | **read at length** |
+| Schulkind 2004 | the first notes of a tune matter most for knowing it | **read at length** |
+| Racette and Peretz 2007 | singing a new song back loses words against speaking them | **read at length** |
+| Wallace 1994 | one tune for three verses beats three tunes, and beats speech | **told,** by three |
+| Anderson 1974; Anderson and Reder 1999 | the "fan": a hint is worth less, by a logarithm, the more hangs on it | **told,** by three |

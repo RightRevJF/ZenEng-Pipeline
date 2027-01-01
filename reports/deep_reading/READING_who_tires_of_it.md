@@ -24,6 +24,8 @@
 | down only | 10 |
 | down, and then up | 10 |
 
+*(Added 1 Jan, 12:47, from body's response, who read the paper after me: of the 79 themselves, up and then down 37 in 100, down only 28, up only 19, down and then up 16. The hill is the commonest both times, and under half both times. And each mark is the average of two pieces, so some of the scatter is chance.)*
+
 Then, with the 79, they asked each how much he likes what is new and strange, in life and not only in music ("openness").
 - **Those who like the new** gave more to a piece they had never heard, and less to one they had heard 32 times. *Falling was the commonest thing among them.*
 - **Those who do not** commonly rose, or rose and then fell.
