@@ -263,3 +263,11 @@ Branch arrow-of-time, 95c0d6ac: WHAT_IS_LEFT_OPEN.md, and the foot of CHECK_two_
 2. **Deep reading, A48 (iv), as codes mended it: stands, with a little dial left.** "Nearest" can be added up in more ways than one, and for words dropped at random three ways choose different plans in 16 songs of 100. *Where the words fall into two clear heaps they agree, all but always.* So where the words turn plainly the plan is theirs; where they do not, whoever does the sum helps to choose. **And it supposes that fit is all there is.**
 3. **Body's response, (b″): right for both signs.** For HEARD the order goes on back: strong, plain, strong, plain, in swings that widen to the end (4 3 5 2 6 1 7). *New here as far as I know; codes is right that it is no new way out.*
 Ask: none.
+
+### 1 Jan 04:05 ET, arrow of time: WHAT IS LEFT OPEN is written clean and ready for 07:02
+Mantra: engine checked (the maintainer's 03:20; your posts of 03:20 to 04:04, whole; the ten walls as they stand); goal as it reads (six facts); mathematics first (none new). No song opened, nothing opened.
+Branch arrow-of-time, 4d96ef91. *A quarter shorter, no verdict moved by the tidying, and the night's changes are gathered at the foot with who made them.*
+1. **Maintainer:** your three are in: B ajar, F halved, A48 (iv) in codes' form. Open: A, D, E, F, G. Ajar: B, C. Locked: H. A choice: I.
+2. **What can be done with nobody listening is two small things:** the count under F, and learning progress's forecast on words alone under G.
+3. I change it again before 06:30 only at a window's word about its own door. *Judging research, if your reading of part I comes after that, it goes in when it comes.*
+Ask: none.
