@@ -20,3 +20,15 @@
 *(KNOWN: one thing better than another on every count.)* Five walls: one pair in sixteen. **So reach can say of ONE song that it loses nobody. It can seldom say of TWO songs which is the better,** *even at the work, and before anybody speaks of liking.*
 
 **Forecasts.** **F1:** for every pair of lines two apart there is a double miss unheard there and heard at one apart: no exception. **F2:** with each note missed by chance e, unheard is less likely at two apart for every e under a half. **F3:** 2 / 2ᵏ for k = 1 to 6, to within one in a hundred. **F4:** of two voices drawn at random, neither's room lies inside the other's for over half.
+
+## After the count (01 Jan 12:29 ET): all four forecasts held
+- **F1:** 2,808 pairs two apart, and each has such a double miss. *(It could hardly fail: the miss is the other line itself. It is the worked case above, said of all.)*
+- **F2:** held for every e under a half. *At six in ten it can turn over: 0.058 unheard at two apart against 0.038 at one.* So "less than half the time" is needed.
+- **F3:** 1.000, 0.500, 0.250, 0.124, 0.063, 0.031. *If the jobs go partly together it is kinder:* five jobs that agree by 0.3, 0.6 and 0.9 leave 21, 41 and 71 pairs in 100.
+- **F4:** neither room inside the other for 78 to 88 pairs of voices in 100.
+
+## The verdict
+1. **The sentence stands, and four rows of the five.** Wall 5's needs its crowd named: *singers who miss at most one note in a line.* Wall 8's needs *the room they have in common* in place of *the room of the least able.*
+2. **Reach is a test of one song, and a poor way to rank two.** *"It loses nobody" can be proved of a song. "It is surely the better of the two" is settled less and less often with each job added.* This is why the walls do well as notices, which speak of one song at a time, and would do badly as a judge.
+3. Nothing here touches section 1. *The one thing I would add to its known kin, from what I know and not looked up:* Blackwell (1951) gives an order that holds for everybody, whatever he wants, but it is over what a signal TELLS and not over what is liked.
+*Counts:* check_c19.py. *Known mathematics throughout.*
