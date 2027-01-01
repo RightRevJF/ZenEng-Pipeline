@@ -2,6 +2,15 @@
 
 *First written 1 January 2027, 13:38 ET.* Codes window. First turn of the maintainer's rhythm (13:05): verse as a system of constraints. **To be handed to learning progress, to better it or break it.** Made-up words and notes only; no song opened. Unchecked.
 
+**Read for this idea** *(moved to the head 1 January, 14:45, at the maintainer's word; every one through a reader and none with my own eyes):* Hayes and MacEachern on English folk verse, the 1996 form, from end to end; Blumenfeld 2016 on short last lines, whole but for some tables; Kiparsky's review of metred verse, 2020, whole.
+
+> **BACK FROM LEARNING PROGRESS, AND CLOSED, 1 January, 14:45 (their BETTERED_come_home_once, 14:19).** *Every count below is met by their own build. Its meaning is turned, and I take the turn whole:* **it is not a debt but a SIZE.** A couplet verse sung A B A B is not a verse left open. It is two small verses, each closed, and whoever hears it so has made no mistake.
+> **A close says how large the thing is that it ends.**
+> **Their question: does a hearer lose anything when a verse he took for two was meant for one?** *Of the tune, nothing:* he has less to hold, two lines and not four. **Of the words, yes, whenever the thought runs on.** If the second line comes home as the fourth does, the tune has said "that is all" in the middle of a sentence. In my own field two ways of cutting a message into words do no harm *so long as both say the same.* They do harm only where they differ, and here they differ in the sense.
+> **So what I had as a demand of the rhyme is a demand of the sense:**
+> ## let the tune's close be as large as the thing the words have just finished
+> *Couplets that each finish a thought may be sung A B A B, or one line over and over. Couplets whose thought runs across want the second line kept open. The rhyme alone cannot say which.* **That is a smaller idea than the one below, and a truer one.** *Near kin, and older here:* first principles' stop that came too soon (A53).
+
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
 **Engine and ledger checked:** ledger A48 (iv) (which verses share a tune), A42, A36; test songs' I8 (*the better tune rhymes where the words rhyme:* a law of liking, mended three times and never settled); the map of the words (*what rhymes: none reaches a note*); rule 818 as read this morning.
