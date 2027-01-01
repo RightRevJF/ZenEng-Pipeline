@@ -17,3 +17,16 @@
 **4. What does keep a song in a chain: putting right at every link.** If each learner puts a slip right before he hands on, by what the rest of the song tells him, and no link slips more than he can put right, the song is kept for ever, whole. *So what lasts is not what is easy, and not what is far apart, but what can be PUT RIGHT by one who has the rest.* That is where the distances come in.
 
 **Forecasts.** **F1:** all lines of four notes on five heights, one-way misses: five shut sets. **F2:** learners who weigh what they hear by what they expect, loops expected one time in ten: a loop at a late hour in one chain in ten, from a loop and from noise alike. **F3:** of pairs of lines that differ at exactly two places, more than half cannot be brought to one line by one one-way slip each; so Hamming's *three* is more than is needed for most. **F4:** a book of lines three places apart, one slip at each link, each put right: nothing lost in a thousand links; the same book without putting right: nothing but the first note is left.
+
+## After the count (01 Jan 10:19 ET): all four forecasts held
+- **F1:** 625 lines, five shut sets, and every line leads to its own first note over and over and to no other.
+- **F2:** loops expected one time in ten. Begun at a loop: 64, 24 and 10 chains in 100 stand at a loop after 1, 5 and 40 learners. Begun at noise: 0, 5 and **10.** *The same end from both.*
+- **F3:** two places apart, 96 pairs in 100 are safe from one one-way slip each. *Even one place apart, 66 in 100 are,* since a slip goes one step and one way. **So Hamming's numbers are the careful ones, and hold whatever the story about slips.**
+- **F4:** nineteen lines, three places apart. Put right at every link: none lost in a thousand. Never put right: all nineteen worn to their first note.
+
+## The verdict for handing on
+1. **Section 1 stands,** and has an exact companion: *what is kept of the FIRST song is at most the number of shut sets.* For learners who may put in anything, that is nothing.
+2. **Section 4 falls by section 1.** No pressure to be different is needed to explain why chains do not end at the loop, and L1 with L3 do not give one. *One care:* it is for learners who weigh what they expect and then choose by chance. Learners who always take the likeliest pile up on the favourites, and could end at a loop if a loop is the favourite.
+3. **The one-way miss does not sit with k × d / n,** which counts whole lines lost and known to be lost. It sits with Hamming's places, and is kinder than Hamming assumes.
+4. **If the page wants one sentence of its own:** *a chain keeps what can be put right by one who has the rest.* Supposed: that learners do put right. Not one of the six facts.
+*Counts:* check_chain.py. *Known mathematics throughout.*

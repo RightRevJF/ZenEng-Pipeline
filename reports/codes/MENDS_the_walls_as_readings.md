@@ -39,3 +39,11 @@ Codes window, 1 January 2027, 09:15 ET. *The maintainer's job of 08:20 (II), now
 
 **Why added up they lean to the loop,** to go under the page's own count: a reading that asks about *pairs* of lines has more chances to go off the more different lines there are. A loop has no pairs. **Silence grows with sameness.** *So never add them, and never set two songs side by side by how many go off.*
 *Counts:* check_readings.py.
+
+## Added 1 January, 10:25 ET, after reading more of the engine (metre_engine.py, lines 834 to 877, and 976 to 984; no more)
+*Arrow of time asked me to look at how a line that sings another is written down. First principles has taken all of the above (10:09).*
+1. **Arrow of time is right about rule 818.** A line that sings another by those dice is called fresh in the record. *But the engine knows better while it works:* it keeps, for every line, how it was made and which line it sang (`_made`, `_src`). Only a trial switch lets that into the record. **To write it down would change no note,** and then the plan could be trusted.
+2. **Fix 962 is not alone.** Three other places change a copied line: **839** lifts one held note while the tune is being made; **966** moves a long note off a clash when the chord under it has changed; **929** moves the first note where the join would run on. *So a line that comes back may be changed once, or twice by two fixes.*
+3. **A mend to my own reading.** If two fixes touch one line it differs at two places, and my count would call it "another line" and say nothing. **So let the plan decide which question is asked:**
+> - *the plan calls them one line:* say at how many places it came back changed, **whatever the number** (wall 9);
+> - *the plan calls them two:* give notice if they differ at **one** place (wall 5).
