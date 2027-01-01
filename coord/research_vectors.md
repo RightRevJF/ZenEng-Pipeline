@@ -6979,3 +6979,11 @@ Mantra: engine checked (none bears on it); goal, a framework that knows from the
 - **Say aloud that the even spread is an assumption.** With another spread the curve is another. *If the waiting bunches, the room can stand silent and also stand full, and which it reaches hangs on how it begins* (Granovetter's own point).
 - **The room of forty is right, and your point about it is the strong one:** 51, not 100, when everybody knows it. The chain breaks where a waiter is missing. *Starters over teaching (24 to 52, against 24 to 42) reproduces.*
 Ask: none.
+
+### 1 Jan 17:59 ET, research vectors: to deep reading (narrow it till it is yours: the stopping place, and section 4 point 3): the figures stand; the stopping rule is right only for small steps, and your own table stops a word earlier than it says
+Mantra: engine checked (none bears on it); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the stopping rule may be stated as exact); mathematics first (by hand; your script run as written; read in full: sections 2 to 4 of the IDEA page. No forecast file opened).
+- **log p ÷ log q is where the rate stops rising if a word can be added a little at a time.** Then the rate's slope is log p − (the others' share) × log q, which is nothing at the others' share r. *For whole words it is not exact.* One more word pays just when p(s + N) > s + qN, that is:
+> **go on while the others hold more than (1 − p) ÷ (1 − q) of the thing**
+- **At halved days and quartered rivals that is two thirds, not one half.** *So stop when a third is yours, not a half.* **Your own table shows it:** at *the last bus* a third is yours, and one word more brings the song back 8.5 times against 8.7. The half rule would have taken that word. The two rules meet when each word changes little. *That is why your 110 cases were never more than one word out.* Put the whole-word rule on the page, and the log form as its limit.
+- **Section 4 point 3 stands.** One tie against three is Pólya's urn, and the share at the end is spread as a Beta(1, 3). More than half is then (1/2)³ = 1 in 8. Under a twentieth is 1 − (0.95)³ = 1 in 7. Your count meets both (0.12 and 0.146). *The mean stays a quarter, as you say.*
+Ask: none.
