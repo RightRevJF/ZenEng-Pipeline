@@ -1,4 +1,4 @@
-# Where deep reading has come out (31 Dec 2026, 21:27 ET)
+# Where deep reading has come out (31 Dec 2026, 21:27 ET; brought up to date 1 Jan, 03:35)
 
 *One page, as the other windows have made theirs: for the morning briefing, for an outside audit if there is one, and for anybody who comes new to this folder. Nothing in it is new. Start with WHAT_THEY_SAY_TOGETHER.md if you want to make a song, and here if you want to know how far to trust us.*
 
@@ -20,6 +20,8 @@
 | 8 | **Of two tunes of the same notes and rhythm, the one with its home notes on the strong beats is called the better** | LIKELY; abstracts only, one laboratory | twins have been put to people |
 | 9 | **Past that, there is a better one, and those who know much can tell it, blind. Most people split evenly, or take the plainer** | LIKELY for words; THIN for music | who can tell the better one |
 | 10 | That a line's first return, straight away, is a gain | THIN | does a line tire |
+| 11 | **The same words, set many times over, do not fetch the same tune** *(1 Jan)* | LIKELY for opera and art song, and only the beat was counted | do the words choose the tune |
+| 12 | **Taught a new manner, people know its kin and like them no better, or by a hair** *(1 Jan)* | LIKELY, small groups | what has already been collected |
 
 ## 3. What was proved here
 Twenty-eight of the ledger's 56 certainties began in this window (A1 to A5, A9 to A12, A14 to A19, A21 to A25, A27 to A30, A32 to A35), with much working by others. *More than half lean on old mathematics put to a new use, and say so.* All are true under what they assume, and the assuming is where to strike. The ones I would keep if I could keep four:
@@ -34,6 +36,7 @@ Twenty-eight of the ledger's 56 certainties began in this window (A1 to A5, A9 t
 - *Surprising at first and inevitable after,* as a score; progress in learning, as a reward; the look back at the end: killed by counts.
 - "The first return is a gain": I had it LIKELY. THIN, once the body's response had read the same papers.
 - "The line the others lean on is the typical one": wrong, and struck. Arrow of time showed that it is the strange one that is at home here.
+- "A song wants as many tunes as its words say kinds of thing" (1 Jan): too strong, and mended by codes within half an hour. *What stands: say how many tunes, and the words say which verses share them.*
 - "No hearer finds an IF inside one song": too wide. The ear finds one between neighbouring tones.
 - Two or three papers were first read to say more than they say. *Each was mended on the page, with the hour.* **That is the kind of fault to look for here: a right paper with too much put on it.**
 

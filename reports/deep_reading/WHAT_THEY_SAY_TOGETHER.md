@@ -50,13 +50,15 @@ While every line has been new, nothing in their order tells a listener where one
 
 **What, when and how** *(31 Dec; joined from six windows):*
 
-    a line may be as dear as it is seldom sung:      S'(e)  =  θ × (voices × singings) / (how many hear it)
+    a line may be as dear as its singers can afford:     S'(e)  =  θ × (voices × singings) / (how many hear it)
+    and as full as its hearers can take in:              S(e)   =  (singings) × (what is taken in at one hearing)
+    *whichever is less*
 
-- **What:** the plain line, and the one that all are to sing. Sing the daring one once. *(A56.)*
+- **What:** the plain line, and the one that all are to sing: for the same number of singings, more voices never make a line dearer. Into a line sung only once, put no more than can be taken in at one hearing. *(A56, as mended on 1 January. Until then this page said "sing the daring one once". That was wrong: judging research showed that what a hearer can take in gives out first.)*
 - **When:** soon the first time. After that, only when something else has come between. *Coming straight back wears more each time.*
 - **How:** exactly the same at first, since he has to know it again before it can become one thing to him. Change it later.
 
-*How sure:* the formula at the top is proved for a made-up listener. The rests were shown for strings of digits, never for tunes. **What:** in 147 families of tunes the phrases that lasted were the short, unsurprising, early and repeated ones; *all that together explains a twentieth.* **When:** one trial, 29 people, made-up pieces; the reason for it is thin. **How:** a forecast that nobody has tried. *None of the three says that the song is good.*
+*How sure:* the formulas at the top are proved for a made-up listener, and nobody has measured what is taken in of a tune at one hearing. The rests were shown for strings of digits, never for tunes. **What:** in 147 families of tunes the phrases that lasted were the short, unsurprising, early and repeated ones; *all that together explains a twentieth.* **When:** one trial, 29 people, made-up pieces; the reason for it is thin. **How:** a forecast that nobody has tried. *None of the three says that the song is good.*
 
 **5. Leave it.**
 
@@ -69,12 +71,12 @@ Only now can something new be heard as a *change.* The longer the ground has hel
 
 *And in what order?* (first principles, ledger A46; checked.) The surprise of all the lines together is the same in any order. What he is unsure of along the way is not. **It is least when the lines go from the easy to the costly.** *Easier to follow, that is, and at a first hearing. By ease alone a song would never come home.*
 
-**And with words, this is what says whether to leave, and whether to come back** *(1 Jan; deep reading with learning progress, under A48):*
+**And with words, this is what says where to leave, and where to come back** *(1 Jan; deep reading, learning progress and codes; A48 (iv)):*
 
-    two verses share a tune   if, and only if,   their words say the same kind of thing
+    say first how many tunes;  then each verse shares a tune with the verses that lie nearest to it in what they say
 
-**A song wants as many tunes as its words say kinds of thing. The first tune comes home because the words do.** *Yours:* read the words first, and mark where they turn.
-*How sure:* proved, if no one tune is among the best for two kinds of saying. *Against it stands the ballad,* where one tune carries everything; *and it has nothing to say of tunes without words.*
+**Where the words come back, the tune comes back.** Where they turn aside, the other tune goes. *With four verses and two tunes there are seven plans, and the words choose one.* *Yours:* how many tunes; and to read the words first, and mark where they turn.
+*How sure:* proved for words that come back the same. For new words, it is as sure as the turn is plain: where the verses fall into two clear heaps every way of measuring agrees, and where they do not, whoever measures helps to choose. *(At 02:33 I had it stronger, "as many tunes as there are kinds of saying". Codes showed within half an hour that whoever says what a kind is has then chosen the plan.)* *It supposes that a tune can fit its words better or worse. It has nothing to say of tunes without words.*
 
 **6. Reach the top.**
 

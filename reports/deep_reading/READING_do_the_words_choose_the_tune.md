@@ -1,6 +1,6 @@
 # Do the words choose the tune? (deep reading, 1 Jan 2027, 01:33 ET)
 
-*Door G is the one nobody has worked: "what chooses must be what this song says" (first principles' ten walls, at the foot). Before asking hearers, ask the makers. They have been given the same words over and over for three hundred years. Do they come out with the same tune? Not an idea page. No song opened and no data. **In short: no. The same words have been set a hundred times by one man, and some hundreds of times by many, and they do not agree even on two beats or three. Words lean on a tune, lightly. They choose the neighbourhood and not the house. And there is one line in a song that words could fit closely: the one whose words never change.***
+*Door G is the one nobody has worked: "what chooses must be what this song says" (first principles' ten walls, at the foot). Before asking hearers, ask the makers. They have been given the same words over and over for three hundred years. Do they come out with the same tune? Not an idea page. No song opened and no data. **In short: no. The same words have been set a hundred times by one man, and some hundreds of times by many, and they do not agree even on two beats or three. Words lean on a tune, lightly. They choose the neighbourhood and not the house. Given how many tunes a song is to have, they can say which verses share them (4b, as mended). And there is one line in a song that words could fit closely: the one whose words never change.***
 
 ## 1. What the makers did
 | The same words | Who set them | How far they agree |
@@ -48,6 +48,18 @@ A tune that carries several verses must serve all their words. Let fit(x, c) be 
 3. ~~It sits awkwardly with A56.~~ **Hardly** (first principles, 01:58). *A56 says how dear the refrain may be, and the words choose which of the lines that are equally dear.* With eight kinds of saying, a line with two climbing pairs is room enough.
 
 ## 4b. How many tunes does a song want? *(02:33; with learning progress, who changed my "turns" to "kinds" and saw the last step)*
+> **MENDED 03:35, after codes' hostile reading (CHECK_as_many_tunes_as_kinds) and arrow of time's check of it. The sentence just below is TOO STRONG, and is left standing so that the mend can be followed.**
+>
+> *I wait beside the gate. / I wait beside the shore. / You never wrote. / I wait beside the door.* By the feeling, one kind: A A A A. By who is spoken of, two: A A B A. By the place, four. **Whoever says what a kind is has chosen the plan.** My (c) hid the same thing: it gave a tune no price.
+>
+> ### What stands
+> **Say first how many tunes the song is to have. Then the words say which verses share them: each verse lies nearest to the others on its own tune.**
+> - *How many* is for L2 and for the writer. *Which* is for the words. With four verses and two tunes there are seven plans, and the words choose one.
+> - **Sure, whoever measures (PROVED):** *where the words come back, the tune need never change.* That is the refrain.
+> - For a last verse in new words it is as sure as the turn is plain. Where the verses fall into two clear heaps, three ways of measuring agree all but always; for words dropped at random they part in 16 songs of 100 (arrow of time).
+> - *It does not lean to A A B A. It gives what the words give.*
+> - **So "A comes home because the words do" holds where they do come home,** and "the loop is right for words that never turn" holds once somebody has said how plain a turn must be.
+
 > **As many tunes as its words say KINDS of thing. And A comes home because the words do.**
 >
 >     two verses share a tune   if, and only if,   their words are of one kind
