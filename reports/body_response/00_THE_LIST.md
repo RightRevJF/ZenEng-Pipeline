@@ -1,6 +1,6 @@
 # What the body gives us
 
-*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 16:04. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
+*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 17:04. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
 
 ## The short answer
 **A middle: no.** Nothing measured in people gives us one that holds up.
@@ -53,13 +53,14 @@ The voice has an easy place. The breath it takes to sound is least there, and it
 **LIKELY:** passed from voice to voice, big leaps die out of a tune. Passed on by hand, they grow (1,797 people). So it is the throat that draws a tune in, and not the ear.
 **LIKELY, and it leans one way:** when people sing out, the voice wants to go up. So a loud refrain set higher than the verse costs less than a soft one would. How much less is CONTESTED.
 **LIKELY for untrained voices:** a high note is dearer the lower the breath has run. So a line that falls with the breath costs less than the same line climbing. *This is the one arrow I have found in the body that leans on measurement: three people and twenty-four. For trained singers it is CONTESTED.*
+**And one that cuts the other way, LIKELY:** in pubs and clubs more people sang along when the singer sang high and hard (1,050 songs played). *So what costs the one who leads may be what the room joins.*
 *The first three stand on a page of their own, IDEA_the_throat_has_a_home. Deep reading bettered it and I struck at the bettering.*
 
 ## If a seventh fact is ever wanted
 None, for now. I had offered you number 1 in one sentence. The outside audit says that the sentence ran four things together, and it is right. I have withdrawn it.
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 104 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 104 at length through a tool that gives me an account of each, and about 60 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.
