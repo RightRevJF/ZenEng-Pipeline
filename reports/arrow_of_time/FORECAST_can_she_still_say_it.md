@@ -21,3 +21,5 @@ How much of that is my rule, and how much is the questions themselves? Set besid
 - **D1.** At one mistake in ten the best reader names the right line in at least 75 of 100 songs that turn (my rule 55), and two such readers agree in at least 72.
 - **D2.** With my own simple rule, when the turning line truly ends **five or more** of the twelve, two readers who are wrong in one of ten name the same line in at least 85 of 100.
 - **D3.** When it ends **two or fewer,** they name the same line (and do name one) in at most 20.
+
+**Came out:** D1 held: the best reader is right 85 times in 100 (my rule 55), and two such readers agree 80. D2 failed by a hair: 84.5. D3 held: 1.6. *Where it ends three or four lines they both name the same one 35 times in 100.*

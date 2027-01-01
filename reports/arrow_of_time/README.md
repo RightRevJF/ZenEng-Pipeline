@@ -17,3 +17,5 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 **CHECK_two_minds.md** (1 January, 16:19): first principles' bettering of the second idea, answered; the second turn is closed. **READING_where_a_song_turns.md** (1 January): what was read for the third. Reading only; no idea in it yet.
 
 **BETTERED_a_held_note_says_there_is_more.md** (1 January, 17:22): first principles' second idea, handed back: a held note says there is more, a silence says that is all.
+
+**IDEA_can_she_still_say_it.md** (1 January, 17:26): a song turns at the line that takes the most back; and that line should be sung to the tune of the line it takes back. Forecasts beside it, four of seven failed.
