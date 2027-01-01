@@ -27,7 +27,16 @@ WHAT I SAY BEFORE THE RUN:
      badly (so that sign is the bad news outright), and the other sign comes in every song that ends well and
      in some, not all, that end badly. 100 in 100 of such hearers.
 
-RESULT: (written after the one run)
+RESULT (one run, 1 January, after the forecasts were pushed at 55cf5e0b4; 6,000 hearers, 441 habits): ALL THREE HELD.
+ H1. No exception, in any of the three cases, for any hearer or any a.
+ H2. Quiet is best for 1, 31, 54, 81 and 96 in 100 (theirs: 2, 35, 56, 85, 95). Each within 8; none more than 4 above.
+     (296, 1,160, 911, 737 and 1,741 hearers in the five bands.)
+ H3. Some habit beats quiet for 2,377 hearers; the best habit is of the shape said in 2,377 = 100 in 100.
+SO: sections 2 and 4 of arrow of time's page STAND. The proof in 2 holds case by case. The table in 4 comes out
+again with another seed and a finer net, and the shape has no exception.
+WHAT THIS DOES NOT SAY: the figures hang on how the hearers are drawn (the page says so); mu is a fact about
+what people feel and is not one of the six; one sign before the turn only; and a refrain's opening is counted
+for what it tells and for nothing else.
 """
 import random
 
