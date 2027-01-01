@@ -27,3 +27,17 @@
 - **Point 1, no round leaves him with more than his room: stands.** Every first absence in a round of k is k, and nothing has any age before it. So if k is more than R each line is lost at each turn, and if not there are only k.
 - **Point 3, how often a line must be heard: stands.** After the first return its age is at most R; each later absence can no more than double it. *One word to pin:* the stretch runs from its first sounding to its **last,** and not to now. *(Counted to now, one hearing fewer may do, since he still has it while it is away.)*
 - **The song of 32 lines:** seven kept and none backwards, and every one of the seven has the fewest hearings it can have. As the page says.
+
+## Added 23:03: learning progress's page 6, section 2 (why there should be another line at all)
+*Page read whole. By hand; nothing counted.*
+- **Point 1 stands.** If no line is made of another, nothing strange ever weighs less than it does cold, so reach stops at his room.
+- **Point 2 hangs on one thing the page does not say: whether A is counted as come back when it sounds INSIDE B.** By deep reading's own formula, the chance that A is one thing by its j-th coming is 1 − (1 − q)^(j − 1). *In A B A A, B is made of A, so B is A's second coming.*
+
+| he catches it | A B A A | A A B A | A A A B |
+|---|---|---|---|
+| only after that coming is over (the page) | none | q | 1 − (1 − q)² |
+| in time to help him with B (my own page 6) | **q** | **1 − (1 − q)²** | **1 − (1 − q)³** |
+
+- **So "B has to wait for the second A" is true of the first hearer only.** For the second it is *better* if B waits, and not needful. **The arrow stands for both:** A A B A is above A B A A whenever q is more than nothing and less than one.
+- **Point 3 then loses its first wall,** for the second hearer: A B A A is not forbidden, only worse. *"Nothing is weighed against anything" is true of the first hearer only.*
+- *The same must be said of my page 6, which took the second hearer and did not say so.* Nobody knows which people are. **The page's own trial can tell:** B after A, against B after C. If A once helps at all, it is the second.

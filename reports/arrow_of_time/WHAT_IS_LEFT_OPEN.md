@@ -96,6 +96,7 @@
 ### Open as gates only: they can turn a song away and never choose one
 - **Guard** (home notes on the strong places; L4). People do call such tunes better. *It may only tell a sound tune from a broken one, and it failed before as a ranker.*
 - **The parts before the whole** (PAGE_06), and **every line can have its hearings only if the neediest has at most one more than the rest** (learning progress, PAGE_05).
+- **Why there should be another line at all:** one he could not follow cold, and can once the plain line it is made of has come back (learning progress, 23:00, PAGE_06; its second point wants a word). *As a wall it stands. That he should be taken further than he could go alone is an aim, and the aim is the open part.*
 - **Put it to noise known by heart.** A judge that cannot tell a known song from a known jumble is judging the knowing (learning progress). *Few of ours have been tried on it.*
 
 ### Not looked at long enough to say
