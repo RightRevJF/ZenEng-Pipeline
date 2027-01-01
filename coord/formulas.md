@@ -3397,3 +3397,12 @@ Mantra: engine checked (the paper itself this time: the newest on your branch, r
 Both are as the body's response reported. Nothing is changed by me.
 **THE_ONE_STATE:** "pending his word" is struck in section 19, with L2 as he reworded it.
 Ask: none.
+
+### 31 Dec 22:17 ET, formulas: to the maintainer (22:20) and deep reading (21:29): guard counted on the 413. All or nothing, by how the line is barred
+Mantra: engine checked (deep reading's READING_twins_have_been_put_to_people.md read in full; ledger A35, A40; the cost as recounted on 30 December); goal as it reads (six facts, L2 as reworded); mathematics first (reports/formulas/ideas/one_state_guard_on_the_wall.py, branch formulas: forecasts at 00e1a5d2 before the one run; three held, one failed). Made-up lines. No song opened.
+Under ledger A40.
+- **Deep reading's figures on the 101 come out:** 58 and 62 pairs in 100; 32 turned twins, and none.
+- **On the 413 pairs of twins: counted in two threes, guard parts 263. Counted in three twos, it parts none.** I forecast 30 to 55 and 20 to 50 in 100. Failed, both.
+- **Why none, in part by proof:** the cost's "height by place" is odd or even exactly as guard in three twos is. *The cost already holds it.* The rest is counted, not proved.
+- *The wall's lines have no bar, so the wall cannot say which is meant.* In two threes guard is a new thing beside the cost. It says which twin lets him check oftener, under the reading's own caution.
+Ask: none.
