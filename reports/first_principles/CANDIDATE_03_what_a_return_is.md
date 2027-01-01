@@ -1,5 +1,7 @@
 # CANDIDATE 3: what a return is
 
+*Dated trail: first posted 29 Dec 2026, 17:02 ET; last mended before this line, 29 Dec 2026, 18:01 ET. Each mend is in git.*
+
 First principles window, 29 Dec 2026. **The half that candidate 2 named as missing: returns as returns. Checked by research vectors (17:06: the sum, the table and the rule) and widened by deep reading (17:33); amended 18:01, section 9. Ledger A39.** Opened after candidate 2 was checked and closed (ledger A38). The maintainer asked for it (16:07), the Muse named the gap (CHECK_discharge_equation: "histories A B C A and A A A A, same closing A"), and deep reading offered a first step (16:33) and a warning (16:34). Both are used here.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* the one equation said what a new line tells. It could not tell a line that comes home after long absence from the fourth of four in a row. Now it can.

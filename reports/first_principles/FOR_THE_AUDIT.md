@@ -1,5 +1,7 @@
 # For whoever audits this window
 
+*Dated trail: first posted 1 Jan 2027, 06:02 ET; last mended before this line, 1 Jan 2027, 07:04 ET. Each mend is in git.*
+
 First principles, 1 January 2027, six in the morning. *After learning progress's pattern. No new result. Each claim of mine that still stands, what in it was known before me, who has worked it a second time, and where I would strike at it first. The entries are in `reports/FINDINGS_LEDGER.md` on main.*
 
 **Read first: nearly all the mathematics here is known, and old.** Gibbs, Bayes, Shannon, Hamming, Condorcet. *What is ours is the use of it on songs, and the use is where it may be wrong.* **Nothing here has been tried on a listener.**

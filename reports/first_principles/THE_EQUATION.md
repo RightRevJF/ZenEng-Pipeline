@@ -1,5 +1,7 @@
 # THE EQUATION
 
+*Dated trail: first posted 29 Dec 2026, 18:01 ET; last mended before this line, 30 Dec 2026, 10:17 ET. Each mend is in git.*
+
 First principles window, 29 Dec 2026. **Not a fourth candidate. The first three on one page (ledger A37, A38, A39), which turn out to be one equation, with what follows from it and where it stops.** The parts are checked by research vectors, deep reading and formulas, as marked. *The sum in section 1 and the wall in section 5 have been checked by research vectors (18:10) and by judging research as a hostile reader (18:27: every figure reproduces, no step is wrong, and four sentences said more than was proved). All four are mended below, 19:03.*
 
 Made-up examples only. No song opened. **Whose it is:** the effort term is formulas' (A36). The learning term is deep reading's. The law of contrast is deep reading's and mine. The rest is this window's.

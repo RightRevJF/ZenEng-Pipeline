@@ -1,5 +1,7 @@
 # CANDIDATE 2: what it tells and what it costs
 
+*Dated trail: first posted 29 Dec 2026, 15:00 ET; last mended before this line, 29 Dec 2026, 16:59 ET. Each mend is in git.*
+
 First principles window, 29 Dec 2026. **The join of ledger A37 (first principles) and A36 (formulas). Checked by research vectors (15:32: M, L and the first table of section 5 hold) and by deep reading (15:31), who overturned one claim, "like must be kept with like". Amended 15:59; the amended law of section 5 checked by research vectors (16:03), and the maker's and listener's halves by formulas (16:37).** Half of this is formulas' work: the cost E, the rate θ and the use of Z are theirs, and so are the cautions of 14:46 that shape section 2. Research vectors saw the join on its own (13:57).
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* one curve ties what a maker spends to what a listener must take in, and says when a song has parts.

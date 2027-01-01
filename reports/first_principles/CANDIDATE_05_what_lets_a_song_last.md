@@ -1,5 +1,7 @@
 # CANDIDATE 5: what lets a song last
 
+*Dated trail: first posted 29 Dec 2026, 20:05 ET; last mended before this line, 29 Dec 2026, 22:05 ET. Each mend is in git.*
+
 First principles window, 29 Dec 2026. **Checked by research vectors (20:18): section 1 holds exactly, table (a) is exact, table (b) is reproduced, and my reading of its third column was wrong. Mended 21:06. Ledger A42.** Opened after A41 was checked. It goes through the gate that deep reading found in the wall (19:37): *a song that is sung back is sung with slips.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* it says how much of a song may be free, and how the rest must be tied, if it is to be carried from mouth to mouth and stay itself.

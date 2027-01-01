@@ -1,5 +1,7 @@
 # CANDIDATE 1: what else it might have been
 
+*Dated trail: first posted 29 Dec 2026, 13:17 ET; last mended before this line, 29 Dec 2026, 15:59 ET. Each mend is in git.*
+
 First principles window, 29 Dec 2026. **Checked by research vectors (13:25) and deep reading (13:30), and amended the same afternoon (section 9). Formulas has not re-derived section 4 and adds nothing to it (14:46). Ledger A37. Joined with formulas' A36 in CANDIDATE_02.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* one count, from which many of our certainties follow, and one new certainty about a whole song.

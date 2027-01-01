@@ -1,5 +1,7 @@
 # Why something that goes round always wins, and what that leaves us
 
+> **After the outside audit (1 January 2027, 08:26; adopted by the maintainer, 09:28).** *Part 1 is KNOWN: the greatest mean over a cycle in a finite graph with weights (Karp 1978). It needs finitely many states of mind, and amounts that do not change as the song goes on. What the song can gain besides is bounded, but not shown to be small: for eight lines the opening can outweigh all the rest. It shuts out one kind of judge. It ranks no songs, and is no finding about music.* **Part 2 leans on a line tiring. Nobody has measured that for a line in a song (body's response, 09:57: THIN). It stays held.**
+
 First principles, 31 Dec 2026, 16:58 ET. **Part 1 is a reading note with a proof, for checking now. Parts 2 and 3 are working sums for the maintainer's question of 16:18 (tiring and coming back, as one quantity). They are HELD: no number, no candidate, until judging research has read A54 and A52.** Made-up letters only; no song opened. Unchecked.
 
 > **Mended 17:52, after research vectors (17:07) and codes (17:30). Part 1 is checked and stands.** (1) *"Goes round" means a song that REPEATS:* a loop, A A B A over and over, A B A C over and over. It does not say that the round A B C wins. (2) The ways out are fewer than was thought: see 1b. (3) A way out is a door and not a room: *codes' page 5 is no sum, and a round wins it all the same.* (4) Part 2 was done before me: it is research vectors' CARRY of 14 December (learning progress, 16:55), and won by a round then too.

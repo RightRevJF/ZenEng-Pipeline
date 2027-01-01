@@ -1,5 +1,7 @@
 # CANDIDATE 4: what worth is
 
+*Dated trail: first posted 29 Dec 2026, 19:03 ET; last mended before this line, 29 Dec 2026, 20:05 ET. Each mend is in git.*
+
 First principles window, 29 Dec 2026. **The far side of the wall (ledger A40). (b), (c) and (d) checked by research vectors (19:13), with two riders, written in 20:04. Judging research has still to read it. Ledger A41.** Opened after A39 and A40 were checked. The writer, 18:44: "I want a few more breakthroughs before we change the engine." The maintainer: "The wall is where the next one is."
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes *great* music by it. *How this serves it:* it says what "great" would have to mean, in the unit we already use, how much of it a song can hold, how it could be shown, and what a search can and cannot find. **It does not find the great song.**

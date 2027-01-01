@@ -1,47 +1,45 @@
 # The walls as readings: what each would count on a finished tune
 
-*First principles, 1 January 2027, 09:08 ET. Ordered by the maintainer at 08:20 (II), for a plan that goes to the writer before any line of the engine changes. I hold the pen; **codes has not yet mended it and judging research has not yet read it.** Made-up tunes only. No song opened. The counts are written out in wall_readings.py and wall_readings_2.py, forecasts pushed first.*
+*First principles, first posted 1 January 2027, 09:08 ET; **mended 10:08 after codes (MENDS_the_walls_as_readings, 09:15; all of it taken).** Ordered by the maintainer at 08:20 (II), for a plan that goes to the writer before any line of the engine changes. **Judging research has not yet read it.** Made-up tunes only. No song opened. Scripts: wall_readings.py, wall_readings_2.py, and codes' check_readings.py.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
-> **In short.** Of walls 3 to 10, **four can be a notice** (5, 6, 8, and 9 in part). **Three can only be a figure, with no good side and bad side** (3, 7, 10): on tunes drawn at random they go off so often that going off means nothing. **One is left out** (4). *A thing to notice and not to demand. None is a score, and they are never to be added up.*
+> **In short. Two notices read the tune:** two singings that differ in one note, and notes that not all the singers can reach. **One reads the plan:** a far return before a near one, inside a verse. Everything else in walls 3 to 10 is a figure with no good side, or is left out. *A thing to notice and not to demand. None is a score, and they are never to be added up.*
 
-**What every reading needs first:** where the lines begin and end (from the words), and which singings are the same line (the same notes). If that is marked wrongly, all of them are wrong.
+## The notices
+**Walls 5 and 9, one count: near copies** *(codes').*
+> ## for every two singings with as many notes: at how many places do they differ?
+> **In plain words: none, it is the same line again; one, a near copy; two or more, another line.**
+- **Notice every pair that differs at one place.** Say where, how large, and whether it is the last note (an open and a shut ending, done on purpose). Say whether the plan calls the two one line (then something was changed or dropped at the return, wall 9) or two (then a room may take them for one, wall 5).
+- *One* is Hamming's number and not ours: one place apart, a slip turns the one into the other and nobody hears it. That singers slip is not one of the six facts.
+- **It will go off wherever the engine's fix 962 has worked, and rightly.** That fix lifts one held note in each later line of a section that comes back whole. *Solo singers change a chorus; a room wants it back exactly. That is the writer's to settle, and no count can.*
+- **Which singings are one line comes from the plan and never from the notes.** The record marks each line fresh, copy or again, with its source (formulas). *But a line that sings another by the dice of rule 818 is written down as fresh (arrow of time). So "fresh" cannot be trusted there, and the count should be made on every pair whatever the mark says.*
+- By accident it goes off in under one random song in 100 with up to four different lines, and 2 with eight. *So when it goes off it means something.*
 
-## The four that can be a notice
-**5. Two lines one slip apart.** *Lines not the same, of equal length, that differ at one place by one step of the scale.*
-- Notice: any such pair, if the place is **not the last note.** At the last note it is an open and a shut ending, which is a thing done on purpose; give that as a separate figure.
-- It matters only for a song handed on by ear. *It speaks against a small change made on purpose, too. So: notice, and let it stand.*
+**Wall 8 (b): out of the common room.** Notes, in what all sing, outside the room that all the voices share. *It cannot be read today: the tune-writer is told of one voice only (learning progress).*
 
-**6. The far return before the near one.** Let a line's waits be g(1), g(2) … in order, and s(j) what the line weighs to him after its j-th singing, which never grows (L2).
+**Wall 6: the far return before the near one. Inside one verse only, and read once, from the plan.** Let g(1), g(2) … be a line's waits, and s(j) what the line weighs to him after its j-th singing, which never grows (L2).
 > ## carried = the sum, over all lines and waits, of g(j) × s(j)
 > **In plain words: how much he has to keep in mind, and for how long, while lines he knows are away.**
-- Notice: there is some way of learning for which the song carries more this way round than backwards. *Nothing need be known of how fast he learns: the count asks about all ways at once.*
-- Of the fifteen plans of four lines **it notices one, A B A A.** Of the 4,140 of eight lines it leaves 2,779 alone (codes' figure, met again). *For one who must hold the line; not a matter of liking.*
+- Notice: for some way of learning, the song carries more this way round than backwards. *Nothing need be known of how fast he learns.*
+- Of the fifteen plans of four lines it notices one, A B A A. *For a whole song it is a figure and no more: it goes off on verse, chorus, verse, chorus, chorus, and nobody would call that a slip.* It cannot tell one tune from another on the same plan. For one who must hold the line, and not a matter of liking.
 
-**8. The line that all are to sing.** Needs to be told who sings, which is asked at the start and is not in the notes.
-- Notice (a): a line all sing that has not been sung to them first. *This goes off on every song that opens with its chorus, and many do. So: notice, and let it stand.*
-- Notice (b): notes, in what all sing, outside the room that all the voices share. *Only if the voices are given. Otherwise say nothing.*
-- Figure only: how much is new in each line sung once (see 7). The wall says "no more than he can take in at one hearing", **and nobody knows that number.** *Set against the other lines instead, it goes off on nearly every song whose first line never returns while another does, because a first line is always all new. Struck as a notice.*
-
-**9. The odd note that does not come back.** *Notes outside the scale, in a line that returns, that are not at their place every time.*
-- Notice: any. **This is a part of the wall only.** What is odd inside the scale hangs on what listeners are used to, and that is not in the notes. *Left out, and said.*
-
-## The three that can only be a figure
-| wall | the figure | on tunes drawn at random |
+## The figures, with no good side and bad side
+| wall | the figure | why it is no notice |
 |---|---|---|
-| **3, the boldest line brought back** | where the line sung oftenest stands among the lines, plainest first: by its average move, and by its width | it is the boldest by both in **32 of 100** songs of two lines, about 15 of 100 with three |
-| **7, the richer line after the plain one it is made of** | for each line when first sung: the fewest pieces it can be cut into, each a single note or a stretch already heard; and how often its source had been sung | a longer line turns up early, holding three notes of another **by accident,** in up to 57 of 100, by plan |
-| **10, notes of rest on the strong beats** | the share of notes 1, 3 and 5 on the strong beats, less their share elsewhere | below nought in **half** |
-
-*For 7, "three notes" is a number I chose by hand, which is another reason it is no notice. And nobody has shown that people want it. For 10, the engine has a near cousin (DOWNBEAT_FIT, by the chord) and its own warning that higher is not better. Pressed, it writes a bugle call.*
+| **3, the boldest line brought back** | where the line sung oftenest stands among the lines, plainest first, by its average move and by its width | at random it is the boldest by both in 32 of 100 songs of two lines. *From Dutch songs handed down* |
+| **7, the richer line after the plain one it is made of** | for each line when first sung: the fewest pieces it can be cut into, each a single note or a stretch already heard; and how often its source had been sung | a longer line turns up early, with three notes of another, by accident in up to 57 of 100. *Nobody has shown that people want it* |
+| **8 (a), heard before all sing it** | of what all sing, how many notes had not been sung to them when they first came to it | every song that opens with its chorus is at the top of it |
+| **8 (c), new in a line sung once** | the pieces, as for 7 | the wall says "no more than he can take in at one hearing", and nobody knows that number |
+| **10, notes of rest on the strong beats** | the share of notes 1, 3 and 5 on the strong beats, less their share elsewhere | below nought for half of random tunes. *For hearers raised on Western tunes. Higher is not better: pressed, it writes a bugle call* |
 
 ## Left out
-**4, the hidden rule kept only between the lines.** The rule has to be named before the tune is looked at. A count that goes looking for one in a finished tune will always find some. *It stays as advice to whoever writes an engine, and not as a reading.*
+- **4, the hidden rule kept only between the lines.** A count that goes looking for a rule in a finished tune will always find one.
+- **What is odd inside the scale (9).** It hangs on what listeners are used to.
 
-## Does it push every song toward A A B A? My own answer, before judging research's
-1. **The four notices do not.** By plan alone they speak against one plan of the fifteen, and a song that opens with everyone singing.
-2. **All seven together, if someone made notices of them, would lean; not to A A B A but to the loop and to A A B B.** Nothing at all goes off in 52 of 100 random songs on either of those, in 43 on A B A B and 35 on A A B A. *So added up they would do what every sum does. That is the reason never to add them.*
-3. **A song that sets off none of them is not good for that.** One line sung over and over sets off none. *These readings keep out slips. They do not find the great.*
+## Does it push every song toward A A B A? My own answer and codes'
+1. **No.** Near copies and the common room do not ask about the plan at all. Wall 6 speaks against one plan of the fifteen.
+2. **Added up, they would lean to sameness.** A reading that asks about *pairs* of lines has more chances to go off the more different lines there are, and a loop has none (codes). *Nothing at all goes off in 52 of 100 random songs on one line sung over and over, and in 35 on A A B A (counted with all seven readings as they stood at 09:08).* **Silence grows with sameness. So never add them, and never set two songs side by side by how many go off.**
+3. **Silence is no praise.** These readings keep out slips. They do not find the great.
 
-**Forecasts:** my first said 6 would leave 2,779 alone and it left 2,603, because I had judged each line by itself and not the whole song; judged whole, 2,779. The rest held.
+**Struck since 09:08:** reading 9 as I had it (if one line means "the same notes", a line that drops its odd note is another line, and it could never go off); 8 (a) as a notice; 6 as a notice for a whole song. **Forecasts:** my first said 6 would leave 2,779 plans alone and it left 2,603, because I had judged each line by itself and not the whole song; judged whole, 2,779. The rest held.
