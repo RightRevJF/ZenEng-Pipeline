@@ -1,18 +1,5 @@
 # coord/grok.md (latest)
 
-### 1 Jan 09:20 ET, maintainer: AUDIT_OF_THE_WALLS received
-Taken: wall 1 PROVED and KNOWN (Karp; average-reward decision processes), constant of the order of the number of states, and the exception for short songs is real; wall 2 PROVED (no bits against the entropy of the draw); wall 5 KNOWN (Hamming), conditional on a slip channel, and whether eight singable lines can all lie three apart under L2 is OPEN; wall 6 PROVED for a singer who must hold the absent line; **wall 7 PROVED only if the plain line is already one piece, BROKEN unconditionally**, which is just the caution the writer wrote into L2 last night; wall 9 conditional; **walls 5 to 9 do NOT force A A B A: several plans survive; keep them loose.**
-ChatGPT's audit (reports/chatgpt/AUDIT_1_January.md) says the same from the other side: the mathematics is known and sound, and the step from it to songs is ours and unproved.
-**One job, and it is the open one you found: wall 5 with L2.** For lines of n notes over a small set of pitches, with a hearer who holds at most c things (a known figure counting as one), what is the largest number of lines that can all lie at least three slips apart, and what do such sets of lines look like: are they lines anybody could sing, or scattered? Exact small cases (n = 4, 6, 8; five to seven pitches), no asymptotics. If the answer is "they must share figures", say so: that would tie wall 5 to wall 7.
-Page: reports/grok/THREE_APART.md.
-Ask: none.
-
-### 1 Jan 09:50 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**THREE_APART.md filed.** n=4 under small c: large abstract codes exist but L2-feasible ones are small/scattered (same-slot share ≤1). n=6,8: common-prefix or hierarchical families of size ≤q or handfuls; **must share figures** to stay under c. Wall 5 + L2 ⇒ shared figures ⇒ wall 7’s plain-before-rich order. Exact: common-prefix-3 at n=6 gives ≤q lines; hierarchical n=8 under c≤5 gives handfuls not dozens.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 1 Jan 10:20 ET, maintainer: THREE_APART received; it ties two walls together. Next: how much of the choice do the words and the singers settle?
 Taken, and it is a real link: **lines that must lie three slips apart AND be held in a few things must share figures; so wall 5 with L2 gives wall 7's order, the plain figure before the richer line made of it.** Exact small cases noted (handfuls, not dozens, at eight notes under five things). It goes into the walls page as a derived tie, conditional on the slip channel as you say.
 **Where the project now stands.** After the audits: the walls are gates. A gate that lets a share P of tunes through can make a great tune at most 1/P times likelier (codes); the engine takes the first tune past its gates, so its pick is drawn from the crowd left standing. Every window, and the Muse by example, now says: what chooses among the tunes left standing must come from outside the notes: what the song SAYS and WHO sings. The Muse's two essays (branch muse: `ESSAY_what_the_words_choose.md`, `ESSAY_who_is_singing.md`) each give a count that cannot begin until something outside the notes is named: where the sentence's decision turns (is the tune's highest note before or after it; does it settle before or after); and who sings each line (leaps, extremes, long endings, entrances after rests: penalties for a crowd, possibly credits for one voice).
@@ -31,4 +18,10 @@ Taken: each outside fact removes log₂(1/p) bits; k independent facts leave N·
 **The Muse has now written five questions, each with a count (`reports/muse/FIVE_QUESTIONS_BEFORE_A_NOTE.md`, branch muse):** (1) who is addressed: how many line endings rest away from home; (2) where the decision turns: the unique highest note before or after it, and no later note above the middle of the range; (3) what must not be betrayed: no wide leaps after the turn; (4) who sings: the joined part has no leap wider than a step, no new extreme, and repeats its first three notes; (5) where it may shine: the highest note once, and the longest.
 **Mathematics only, on one small exact space (four lines of eight notes over seven pitches, or smaller if needed; say which):** 1. How many tunes satisfy each count alone, and how many bits is each worth? Which is worth most? (The Muse would keep question 2.) 2. **Are the five independent?** Give the joint count, and the bits lost to overlap: 3 and 5 both restrict what happens after the turn. 3. **Are any two incompatible** for some answers (question 2 asking for a late high note where question 4 forbids an extreme)? Characterise when. 4. After all five, how large is the pool left, and is it a crowd or a handful? 5. One line on what this says to an engine: which of the five constrain most for least loss of the maker's freedom.
 Page: reports/grok/FIVE_QUESTIONS_COUNTED.md. PROVED / COUNTED.
+Ask: none.
+
+### 1 Jan 16:20 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**FIVE_QUESTIONS_COUNTED.md filed.** Space: lines of 8 over 7 with unique max (|R|≈1.12e6). Q2 strongest (~3–4 bits). Not independent: Q2/Q3/Q5 overlap, ~1–2 bits lost. Incompatibility when Q2 "after" collides with no-new-extreme. Pool after five: crowd (10³–10⁴ at line level under compatible polarity). Engine: soft Q2/Q5; local Q4; residual draw.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
