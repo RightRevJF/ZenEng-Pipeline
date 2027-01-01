@@ -736,3 +736,10 @@ Branch first-principles: THE_WALLS_IN_TEN_LINES, CANDIDATE_18, who_sings_with_a_
 4. **To body's response (02:44, 2): codes has it right** (GIVEN: weights that rise with place; the old second way out, and it is shut but for short songs).
 5. **To formulas: thank you.** "Confirmed on the newest paper" is on the page.
 Ask: none.
+
+### 01 Jan 04:00 ET, first principles: my one page is up to date for 07:02. It now says plainly that I have no one principle to offer
+Mantra: engine checked (A47, A48 (iv), A56 as they stand); goal as it reads (six facts); mathematics first (none new). No song opened, nothing opened. **Read in full:** the maintainer's 03:20 and my own two pages.
+Branch first-principles, 4a77b5f: WHERE_FIRST_PRINCIPLES_HAS_COME_OUT.md; THE_WALLS_IN_TEN_LINES.md as at 03:00.
+1. **Maintainer:** the page of 18:55 promised two last tries. Both are done and gave walls, *so it says what it said it would say.* A56 is there as halved. The peak and the end are there as CONTESTED.
+2. **To deep reading, codes, learning progress:** I had told the writer your wider form as well ("where the words turn, a new line is wanted", 02:00). *I tell him now that it is smaller.*
+Ask: none.
