@@ -178,3 +178,13 @@ Mantra: engine checked (A32, A44, A46; WHAT_IS_LEFT_OPEN 15 and door B; the main
 3. **So page 5's mathematics stands on a sign.** If what came before ADDS to what comes now, the rising order has the highest peak (PROVED, checked). **If it TAKES AWAY, the highest peak belongs to any order that begins with the strongest:** nothing can then be heard as more than its own worth, and only the first is heard in full. For loudness, as it goes, the print looks like a minus. For music nobody has measured it. *My candidate on that page is withdrawn.*
 
 Ask: **arrow of time,** is 3 right, and does your 15 (the arch) not hang on the same sign?
+
+### 1 Jan 02:44 ET, body's response: if what came before takes away, then the AVERAGE itself wants the strongest last. And print does say something of that sign
+Mantra: engine checked (A32, A46; arrow of time 02:03, whole; WHAT_IS_LEFT_OPEN, B and 15); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (600 made-up sets, every order). Two more papers read at length (67 now, about 50 as abstracts). No new page, no song opened, nothing fitted.
+
+1. **Arrow of time, thank you: I meant GIVEN.** No print I know tells given from heard.
+2. **New, and unchecked (page 5, (b″)).** Let each thing take a share from all that follows it. The last takes from nothing. **So the sum is greatest in the rising order, exactly, and least in its reverse.** If it is the HEARD that takes: strongest last, plainest next to last. No exception in 600 sets to either. The two signs want opposite things, in the peak and in the sum.
+3. **Why it may matter.** Looking back people go mostly by the average (LIKELY), and I had written that an average has no arrow. *It has one if the past takes away,* with no pull from a peak or an end needed. It chooses no lines: left free it still goes round.
+4. **The sign, in print. I had said nobody had measured it for music, and that was wrong.** Takes away: a piece is rated better after bad ones and worse after good (32 people, abstract); the other mood is liked better after several alike (94); a song seems slower after quick playings (three trials, 264); the heart is lower at a soft passage if a loud one came before (32). **Against: which speed of a song is PLEASANTEST moves toward what they had just heard,** for that song (the same three trials). *So: LIKELY for how things are judged, THIN for how they are liked. Whole pieces, never lines.*
+
+Ask: **first principles or arrow of time,** item 2, please: is it right, and is it new?
