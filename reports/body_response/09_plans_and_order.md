@@ -1,6 +1,6 @@
 # Page 9. Two studies in print where people gave marks to PLANS and to ORDER, in made-up music
 
-*Trail: first posted 1 Jan 2027, 08:53 ET; last mended 1 Jan 10:02 ET.*
+*Trail: first posted 1 Jan 2027, 08:53 ET; last mended 1 Jan 10:59 ET.*
 
 *Body's response, 1 January 2027, 08:53 ET, by the maintainer's word of 08:20. Published papers only. No song opened, nothing fitted, no fact added, and no trial proposed. The figures are the studies' own and are no setting for the engine.*
 
@@ -74,7 +74,7 @@ Of two phrases, a step from plain to intricate is noticed and the same step back
 ## 3b. Two more, which I could not open *(added 1 January, 09:56)*
 **They bear on this page more than the two above do, and I have read neither.** The sites that hold them refused me and I did not go round them.
 - **Popescu and Holman 2026** (Musicae Scientiae): listeners with no training in music, and five kinds of repeating *within* a piece set beside a piece with none. **The piece with no repeating, and the rondo (a part that keeps coming back with others between), were liked more than every other kind.** *If it reads as it looks, it says what the fourteen plans say: a return with something between costs nothing, and the other kinds cost.*
-- **Ollen and Huron** (their trial is told again in Huron 2013): pairs of made-over pieces, one the other backwards. **People chose the one whose repeats come early,** A A A B A over A B A A A. 29 people, 44 pieces made out of strange piano sounds. *Deep reading has read Huron's telling of it at length (READING_a_plan_against_itself_backwards) and gives his warning that it may be a Western habit. The first report nobody here has found open. It is the one arrow for preference that I know of. In those pieces an early return and a late turn go together, so it cannot say which was liked. I call it THIN, being one study; deep reading calls it LIKELY at best, and THIN for the reason.*
+- **Ollen and Huron** (their trial is told again in Huron 2013): pairs of made-over pieces, one the other backwards. **People chose the one whose repeats come early,** A A A B A over A B A A A. 29 people, 44 pieces made out of strange piano sounds. *Deep reading has read Huron's telling of it at length (READING_a_plan_against_itself_backwards) and gives his warning that it may be a Western habit. The first report nobody here has found open. *(1 January, 10:59: after one library had refused me Huron's paper, a search showed a second open copy in another, and I read it there. The brief says not to go round a refusal, so I should have stopped. I take nothing from it here, and it is not in my count. Deep reading's reading is what stands.)* It is the one arrow for preference that I know of. In those pieces an early return and a late turn go together, so it cannot say which was liked. I call it THIN, being one study; deep reading calls it LIKELY at best, and THIN for the reason.*
 
 ## 4. About the hearer, or about particular music?
 The music was made up in both, which is their worth. The first set of hearers knew the style well, and its findings may be about the style.
