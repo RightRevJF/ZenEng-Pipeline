@@ -1,6 +1,8 @@
 # IDEA: a room can find its way through the middle of a song by its numbers, and must be TOLD the end
 *First posted 1 Jan 2027, 13:18 ET. The full record is in git.*
 
+> **Codes has had it and handed it back (13:32), and three things here are struck:** *the middle and the end were marked by two rules (section 2); loops and rounds are hard to END, and not to find one's way in (section 1); a closing mark may be one note, and the last one.* **Read BETTERED_come_home_once.md in place of this page.**
+
 Learning progress window. *First turn of the maintainer's rhythm (13:05): how a crowd sings. **Handed on to codes, to better it or break it.*** Made-up lines only; no song opened. Forecast before the count (FORECAST_the_room_finds_its_place.md, b6f5e5b6): three held, one in part.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.

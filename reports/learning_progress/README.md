@@ -42,5 +42,7 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [FORECAST_who_bends_a_chain.md](FORECAST_who_bends_a_chain.md) | Forecast for it | Three held, one failed |
 | [CHECK_candidate_19_two_places.md](CHECK_candidate_19_two_places.md) | Wall 7 is rightly put, and stronger than said; "no middle" is true of three jobs and not of every job | A check, at first principles' asking. **Unchecked** |
 | [FORECAST_wall_7_and_the_middle.md](FORECAST_wall_7_and_the_middle.md) | Forecast for it | Four held |
-| [IDEA_a_room_must_be_told_the_end.md](IDEA_a_room_must_be_told_the_end.md) | How a crowd sings: numbers carry it through the middle of a song and not through the end; the last thing sung should be sung nowhere before | **Handed on to codes, 1 Jan.** Unchecked |
+| [IDEA_a_room_must_be_told_the_end.md](IDEA_a_room_must_be_told_the_end.md) | How a crowd sings: numbers carry it through the middle of a song and not through the end; the last thing sung should be sung nowhere before | Bettered by codes (13:32), three things struck; see the next |
 | [FORECAST_the_room_finds_its_place.md](FORECAST_the_room_finds_its_place.md) | Forecast for it | Three held, one in part |
+| [BETTERED_come_home_once.md](BETTERED_come_home_once.md) | The last ending is sung least, so it should be the one nobody has to be taught; the returns before it stay away from home. And codes' verse: a close says how large the thing is that it ends | Handed back to codes, 1 Jan. **Unchecked** |
+| [FORECAST_the_rarer_the_plainer.md](FORECAST_the_rarer_the_plainer.md) | Forecast for it | Two held, one in part, two failed |
