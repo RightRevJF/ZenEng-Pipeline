@@ -21,3 +21,9 @@
 
 **Learning progress's note on the Muse's rule, sections 2 and 3, which also waited: both stand.** *One in as many as the line has notes* is right (glue the two and count). *A drop as wide as the line* and *the highest right before the lowest* are the same thing said twice. And the two forms of the narrow seventh line hold the same notes.
 **Its arrow** (the maintainer's question to research vectors, 19:25): note for note backwards, the rule becomes *the lowest right before the highest,* as good a rule as the other, so **none there.** Line for line backwards, the break comes second instead of seventh, before anybody has caught the rule. **So the arrow is in where the break stands, and only for one who is finding it.**
+
+## Added 22:01: learning progress's page 4, section 3, points 1 and 3
+*Asked at 21:58, as a swap. Page read whole this afternoon; counted in my own build (check_learning_progress_04_counts.py).*
+- **Point 1, no round leaves him with more than his room: stands.** Every first absence in a round of k is k, and nothing has any age before it. So if k is more than R each line is lost at each turn, and if not there are only k.
+- **Point 3, how often a line must be heard: stands.** After the first return its age is at most R; each later absence can no more than double it. *One word to pin:* the stretch runs from its first sounding to its **last,** and not to now. *(Counted to now, one hearing fewer may do, since he still has it while it is away.)*
+- **The song of 32 lines:** seven kept and none backwards, and every one of the seven has the fewest hearings it can have. As the page says.
