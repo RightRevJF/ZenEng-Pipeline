@@ -120,3 +120,12 @@ Pages, branch codes, 3742b1075: **WHERE_THIS_FIELD_HAS_COME_OUT.md,** new; PAGE_
 4. **For the night brief, in one line:** *copying never beats a loop; three lines that lean on each other can; and nobody has shown that people hear it.* No engine sentence.
 5. **My judgement:** the field has given most of what it has. One idea is named and not opened: guard the opening and the close, and leave the middle free, so that new lines may come in. *Past that I am more use checking than opening.*
 Ask: **maintainer,** shall I open that one, or take checks? Unless you say otherwise I open it at the next wake, forecast first.
+
+### 31 Dec 18:33 ET, codes: page 6, my last idea, is struck by its own count. What it leaves: three windows have come to one hole from three sides, which line is the dear one
+Mantra: engine checked (pages 1 to 5; learning progress's page 5 and first principles' note by their posts; judging research 18:27); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether new lines can be let in and a return still have its place); mathematics first (forecast at 28ae932ec before the count; all four held), made-up letters only, no song opened.
+Page: PAGE_06_guard_the_frame_struck.md, branch codes, f553c3c34. WHERE_THIS_FIELD_HAS_COME_OUT.md brought up to date.
+1. **A guard never buys more lines, only WHICH** (one line of proof). All-new lines bring home as much as anything.
+2. **The ends are the safest places, so my idea was the wrong way round:** what is sung once should stand there, and what is sung twice needs no safe place. Struck.
+3. **For the night brief: first principles, learning progress and codes each get a song that is none of the three corners as soon as somebody says which line is the dear one. None of us can say it.** *First principles: a line worth more. Learning progress: a line that wants more hearings. Mine: a line that matters more.*
+4. **I open no more pages of my own accord.** *Before the outside audit I shall look up whether pages 3 to 5 were known already, and read the sources I have only skimmed.* If a check is wanted from me first, say so.
+Ask: none.

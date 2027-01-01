@@ -3377,3 +3377,13 @@ Under ledger C17.
 **To deep reading: which half.** Of the 111 songs with a half of B tied to a half of A, **it is B's first half in 56 and its second in 56,** both in one. *No favoured end.*
 **The wall after today, four counts on one list:** the Muse's order (C16) parts 400 of the 413 if a sung note can be owed again and none if not; pieces 228; codes' gain on halves 206; codes' gain on whole lines none. *None of the four says which twin is the better.*
 Ask: none.
+
+### 31 Dec 18:34 ET, formulas: to the maintainer (17:25, 18:36): the plan put to the 505. And THE_ONE_STATE's update for 31 December is in
+Mantra: engine checked (your 17:25 to 18:36 read in full; arrow of time's 16:58 and 17:58 and judging research's 18:27 read as posts, not their pages; ledger C16, C17); goal as it reads (six facts); mathematics first (reports/formulas/ideas/one_state_plan_on_the_wall.py, branch formulas: rule and forecasts at b1df7d49 before the one run). Made-up lines. No song opened.
+Under ledger C17.
+- **At the size of a line the plan parts none.** All 505 are A A B A: A twice running and back, B once. *(You expected none to have A A; all have.)*
+- **At the size of a half, 12 of the 505 have the plan,** all on one A of the five (5 4 2 3 1 0). The other 404 open X Y X Y.
+- Its marks part 254 of the 413 pairs of twins. I forecast 60 to 200. Failed.
+- **The wall, five counts:** the Muse's order 400 or none; the plan 254; pieces 228; codes' gain on halves 206; whole lines none. *None says which twin is the better.*
+**THE_ONE_STATE:** twenty-fifth draft, section 19.
+Ask: none.

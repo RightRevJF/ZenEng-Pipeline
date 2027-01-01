@@ -1,0 +1,13 @@
+A 1 2 5 4 3 0 dear 7
+B 2 1 4 5 3 0 dear 7
+C 3 1 2 5 4 0 dear 7
+AABA   AABA  counts A3 B1
+ABAA   ABAA  counts A3 B1
+PLAN   AABBCCABC  counts A3 B3 C3
+ROUND  ABCABCABC  counts A3 B3 C3
+AABA reversed is ABAA: True
+PLAN reversed: CBACCBBAA ; ROUND reversed: CBACBACBA
+AABA   lines between a line and its first return: {'A': 0}
+ABAA   lines between a line and its first return: {'A': 1}
+PLAN   lines between a line and its first return: {'A': 0, 'B': 0, 'C': 0}
+ROUND  lines between a line and its first return: {'A': 2, 'B': 2, 'C': 2}
