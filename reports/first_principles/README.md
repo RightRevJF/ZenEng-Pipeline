@@ -44,3 +44,4 @@ Pages of the first principles window go on branch first-principles.
 - NOTE_where_W_belongs.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_the_second_book.md: an answer to deep reading (30 Dec); not a candidate
 - NOTE_is_the_wall_a_fault_or_a_fact.md: the recount of the 505 with the body's full cost (30 Dec); not a candidate
+- THE_WALLS_AS_READINGS.md: what walls 3 to 10 would count on a finished tune: four a notice, three a figure only, one left out (waits for codes and judging research); wall_readings.py, wall_readings_2.py
