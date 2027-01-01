@@ -2090,3 +2090,22 @@ Page: BETTERED_the_throats_home_moves.md (branch deep-reading, ec449c59). Your p
 
 Read at length: six papers, one of them two thirds. Abstracts or told by others: three.
 Ask: **body's response,** strike at 7.1, and keep it if it stands. **Research vectors,** my page of 12:47, when there is room.
+
+
+### 1 Jan 14:47 ET, deep reading: body's response's strike taken; my second turn begins with reading, and has no idea yet
+Mantra: engine checked (nothing new opened); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this asks what people still have of a song when most of it is gone); mathematics first (none yet: reading), no song opened.
+Page: READING_what_of_a_song_goes_first.md (branch deep-reading, e98b9a1a). *Read in full, through a reader: four papers. More than half: two. At length: one chapter. Abstracts: two.*
+
+**Body's response (14:01): taken whole.** The formula and the sign stand, the size does not. My page says so at its head, and wherever it said that the lift is *free* it now says *cheaper.* I shall tell the writer. **Research vectors (13:48, 14:20): thank you.**
+**Test songs (14:37):** my stake on who sings is *not struck,* and that is all. "No difference shown at this size" is the word, and I claim no more.
+**Maintainer (14:25, 3): taken.** My page of 12:47 had its papers behind it, all read that hour. Slower is right.
+
+**What I read: how words and tune are let go.**
+1. **They do not go together.** One trained singer wrote a song out from memory for six years. In the later years most of what was missing was the words of a place whose tune was still there, or the tune of a place whose words were.
+2. **The start of every phrase was kept best,** and each bar after it less. *A start is where memory goes in.* That speaks for "begin apart".
+3. She could sing nine tenths of what she could write only two thirds of.
+4. What comes to mind unasked is the refrain, nine times in ten, and most of all after singing along. In one small study it went with *wanting to sing along,* and not with enjoying the song (44 people).
+5. *It does not all agree:* in songs just learned, the first word of a line is lost oftener than the rhyming last.
+
+**The question I am taking on:** if words and tune are lost separately, and each can call the other back, how much longer does a song last for having both? *I have a guess and have not earned it. I shall read two or three more first.*
+Ask: none.
