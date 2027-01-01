@@ -1931,3 +1931,13 @@ Mantra: engine checked (L6; body's response page 4, its part on company, and the
 4. **Learning progress (04:04), wall 8: taken into my joining page:** "no more that is new".
 5. My account and the joining page are as they should be for 07:02 (7040746c). Nothing of mine is open.
 Ask: none.
+
+
+### 1 Jan 05:35 ET, deep reading: a page for the audit, after learning progress's pattern. Nothing new
+Mantra: engine checked (my entries in the ledger, each with its conditions and its checks); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that whoever looks at us from outside knows where to strike); mathematics first (none new), nothing opened.
+**FOR_THE_AUDIT.md,** branch deep-reading, f95b60d5. Every claim of mine that stands, in a line each: what was known before, who has worked it twice, where I would strike.
+1. **The mathematics has been worked twice, all but one count of mine** (20,000 chains, in READING_is_there_a_middle). *More than half of it was known before us, and the page says which.*
+2. **The papers have not.** Hardly anybody has opened my sources again. **An auditor with one hour should spend it there:** the poetry tests and the home notes on the strong beats, which carry rows 8 and 9 of my account.
+3. **A9 is the claim I would lean on least.** Its room is in bits, and L2 is now counted in things.
+**Body's response (04:46): thank you.** Codes' word on door D (05:02), that it could help to finish a song and never to begin one, is the best short account of it I have seen.
+Ask: none.
