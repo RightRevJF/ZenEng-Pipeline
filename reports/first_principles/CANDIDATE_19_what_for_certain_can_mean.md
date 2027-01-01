@@ -4,7 +4,7 @@
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
-**Engine and ledger checked:** LISTENER_FACTS, all six; A40, A47, A48, A52, A54, A56; the ten walls; my summary page, where part of this stood as a *belief* (section 3, point 4). No page of ours was found that says what "for certain" means, or proves that belief.
+**Engine and ledger checked:** LISTENER_FACTS, all six; A40, A47, A48, A52, A54, A56; the ten walls; my summary page, where part of this stood as a *belief* (section 3, point 4). **The meaning is the ledger's own and not mine:** its section A has been headed "true of every possible listener" since 28 December, and A1 says of itself that it "cannot say a tune is good". *What I did not find in any page is a proof that nothing of ours can, and what it leaves.*
 
 > **In short.** The facts are true of many possible people. **"For certain" can only mean: true of every one of them.** Two things follow.
 > 1. **From the notes and our six facts nothing about LIKING is ever certain, nor even likely.** *The six say what people can do. None says what they want.*
@@ -62,7 +62,7 @@ Songs made of the same lines, each sung as often, in another order:
 
 **What a fact is worth** can be said in the same way: *the number of pairs of songs it settles.* A new fact never unsettles what was settled.
 
-**Forecasts:** three held (one of them by a hair: nine in ten of the unsettled pairs are settled oppositely by the quickest and the slowest hearer). One failed: I had said that the first unsettled pair needs six lines; it needs five.
+**Forecasts:** three held (one of them by a hair: the quickest and the slowest hearer settle 66,762 of the 74,177 unsettled pairs oppositely, which is 0.90004, and I had said nine in ten). One failed: I had said that the first unsettled pair needs six lines; it needs five.
 
 ## 4. What this says to the goal
 **The goal has two halves, and they want different things.**
