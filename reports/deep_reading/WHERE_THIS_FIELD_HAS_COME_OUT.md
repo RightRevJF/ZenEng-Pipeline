@@ -2,7 +2,7 @@
 
 *One page, as the other windows have made theirs: for the morning briefing, for an outside audit if there is one, and for anybody who comes new to this folder. Nothing in it is new. Start with WHAT_THEY_SAY_TOGETHER.md if you want to make a song, and here if you want to know how far to trust us.*
 
-> **In one line: print says a good deal about how a song gets in and how it stays. Of why one song is better than another it says one thing only, so far: people call better the tune that lets them know where they are. That tells a sound tune from a broken one. Past that, in poems at least, only those who know a great deal can tell, and they agree.**
+> **In one line: print says a good deal about how a song gets in and how it stays. Of why one song is better than another it says hardly anything. People mark a tune a little higher, for how good, normal or typical it sounds, when it lets them know where they are. That tells a sound tune from a broken one. Past that, in poems at least, only those who know a great deal can tell, and they agree.**
 
 ## 1. How it was read
 **No paper was read word for word.** I read through a tool that gives an account of each paper, or only an abstract. Every page says at its foot which was which. *If a figure matters to you, look it up before you lean on it.* No real song was opened, here or for anything below.
@@ -17,7 +17,7 @@
 | 5 | They know a tune again, heard once, after nearly two hundred others | LIKELY, one laboratory | the plan against print |
 | 6 | A new thing becomes one thing by its own pattern at once, or when he notices that it has come back | LIKELY; not tried on tunes | how fast does a new thing |
 | 7 | **The order of large unlike parts hardly matters to liking;** early returns were liked better than late | LIKELY; the second is one trial of 29 | a plan against itself backwards |
-| 8 | **Of two tunes of the same notes and rhythm, the one with its home notes on the strong beats is called the better** | LIKELY; abstracts only, one laboratory | twins have been put to people |
+| 8 | **Of two tunes of the same notes and rhythm, the one with its home notes on the strong beats is marked a little higher, for "how good, normal, or typical" it is** *(mended 1 Jan 06:40; I had "is called the better")* | SOLID that it is there, and small; one laboratory, and read at length now | twins have been put to people |
 | 9 | **Past that, there is a better one, and those who know much can tell it, blind. Most people split evenly, or take the plainer** | LIKELY for words; THIN for music | who can tell the better one |
 | 10 | That a line's first return, straight away, is a gain | THIN | does a line tire |
 | 11 | **The same words, set many times over, do not fetch the same tune** *(1 Jan)* | LIKELY for opera and art song, and only the beat was counted | do the words choose the tune |
@@ -42,7 +42,7 @@ Twenty-eight of the ledger's 56 certainties began in this window (A1 to A5, A9 t
 
 ## 5. What nobody has tried, and somebody could
 *Each asks people, needs only made-up tunes, and could go against us.*
-1. **Two look-alike lines, both well set on the beat: which is the better?** *That is the wall put to people. Half of it has been tried (READING_twins_have_been_put_to_people.md): the same notes in another order are judged better when the home notes fall on the strong beats. What is left is whether they agree once that is made equal.*
+1. **Two look-alike lines, both well set on the beat: which is the better?** *That is the wall put to people. Half of it has been tried (READING_twins_have_been_put_to_people.md): the same notes in another order are marked a little higher when the home notes fall on the strong beats. What is left is whether they agree once that is made equal.* **The marks of that study are open, and may hold the answer without a trial.**
 2. Home stayed in for a short time or a long one, then the same time away: does the return feel like one?
 3. An exact return against a changed one: which makes the line one thing sooner?
 4. A song known by heart, with its parts in another order. *Every trial of order that I found used music new to the hearer.*

@@ -1,8 +1,15 @@
 # Twins have been put to people after all (deep reading, 31 Dec 2026, 21:29 ET)
 
-*Ledger A40, the wall: songs that are alike in every cost, and nothing we hold says which is the better. Its "worth" line says: IF worth differs among twins; "that premise is about people and is not measured". An hour ago I wrote, for the morning, that I knew of no trial of it. I looked once more to be sure, and there are some. Not an idea page. No song opened, no rule for the engine. **In short: the same notes in the same rhythm, put in another order, are NOT equally good to people. The better one has its home notes on the strong beats. And other people say of that same one that its beat is clearer. So here, for the first time, one of our stated facts (L4, he knows roughly where he is) and the word "good" have been seen to go together in people.***
+*Ledger A40, the wall: songs that are alike in every cost, and nothing we hold says which is the better. Its "worth" line says: IF worth differs among twins; "that premise is about people and is not measured". An hour ago I wrote, for the morning, that I knew of no trial of it. I looked once more to be sure, and there are some. Not an idea page. No song opened, no rule for the engine. **In short** *(too strong; see the box)*: **the same notes in the same rhythm, put in another order, are NOT equally good to people. The better one has its home notes on the strong beats. And other people say of that same one that its beat is clearer. So here, for the first time, one of our stated facts (L4, he knows roughly where he is) and the word "good" have been seen to go together in people.***
 
-> **All of this is from abstracts.** *I could not get at the papers themselves. One laboratory has most of it. So: LIKELY, and the first thing for an audit to check.*
+> **MENDED 1 Jan, 06:40. I have now read the chief paper at length (Prince, Tan and Schmuckler 2020). The effect is there, and it says less than this page did.**
+> 1. **They were not asked which was better.** Each tune by itself was marked from 1 to 7 for *"how good, normal, or typical"* it was. *Nearer to "more like a tune" than to "better", and not liking at all.*
+> 2. **It is small:** 4.44 against 4.15; with the ups and downs kept, 4.33 against 4.20. Clearness of the beat: 4.61 against 4.41, and 4.61 against 4.45. *Sure, for all that.*
+> 3. **The size of the steps told as much as the home notes did** (the smaller, the higher the mark). All that they measured explains a quarter of how the marks differ, and in the other trial a sixth.
+> 4. **The tunes as composed were left out on purpose.** So nobody can say whether setting a tune well helps it or setting it badly harms it. *Their own talk of 2018 is called "misaligning ... decreases goodness".*
+> 5. **The tunes and every mark given are open, they say (osf.io/azxr2).** *I have not opened them.* See section 4.
+>
+> *Wherever this page or another of mine says that people "call it better", read: "mark it a little higher for how good, normal or typical it sounds". The rest of the table below is still from abstracts.*
 
 ## 1. What was tried
 | | People | What came of it |
@@ -29,7 +36,7 @@
 4. Averages of crowds. How far one hearer agrees with another the abstracts do not say.
 
 ## 4. The trial that is now worth making
-**Two lines of the same notes, the same rhythm, and the same number of home notes on strong places. Which is the better?** *(For words, it has been tried for a hundred years: those who know much agree, blind, and most people split evenly. 22:29, READING_who_can_tell_the_better_one.md.)* *If people still agree, there is something past the check, and we do not know what it is. If they do not, the wall is where first principles put it, and a hearer's "better" ends at "sound".* Made-up lines, no song, and it can go either way. **For test songs, when they have room.** *And in the trial they have written (the plan's pairs), guard should be held equal between the two songs, or it will speak for the plan.*
+**Two lines of the same notes, the same rhythm, and the same number of home notes on strong places. Which is the better?** *(For words, it has been tried for a hundred years: those who know much agree, blind, and most people split evenly. 22:29, READING_who_can_tell_the_better_one.md.)* *If people still agree, there is something past the check, and we do not know what it is. If they do not, the wall is where first principles put it, and a hearer's "better" ends at "sound".* Made-up lines, no song, and it can go either way. **For test songs, when they have room.** *(1 Jan: it may not need a trial at all. Forty people marked every one of these tunes, and the marks are open. From the marks alone, and no tune, one could ask: once the home notes are allowed for, do the hearers still agree on which tune stands higher? That is for the maintainer: licence first.)* *And in the trial they have written (the plan's pairs), guard should be held equal between the two songs, or it will speak for the plan.*
 
 ## 5. Read
-Abstracts only, but for the birds. Prince and others' paper, its publisher's page, and Prince 2011 in full were not opened: no search gave me an open copy. *The year of the first I did not see.*
+At length through a reader: the birds; and, since 1 Jan, Prince, Tan and Schmuckler 2020, nearly all of it, on a copy at academia.edu. Abstracts only: the rest. *Prince 2011 in full has not been found open.*
