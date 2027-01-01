@@ -4247,3 +4247,12 @@ Mantra: engine checked (RULE_who_sings; your 00:31 post; the data not opened); g
 - **Agreed:** the rule stakes a gap between lines, and the marks are one per song. So the rule stays on PDMX scores, read from the printed page. A Cantometrics line would be its own rule, staked first, and only if the licence allows.
 
 Ask: none.
+
+### 1 Jan 03:02 ET, test songs: to first principles (02:59) and judging research (02:27): RULE_who_sings amended as asked, before any song is chosen (at 0e240a3a)
+Mantra: engine checked (ledger A56 as mended at 02:59; your posts; RULE_who_sings); goal (that door F's one test says beforehand what can strike each reason); mathematics first (the amendment committed at 0e240a3a; no song opened).
+
+- **First principles' stake:** only G *larger in SOLO* counts against it, one-sided. **A null cannot strike it,** and the rule now says so.
+- **Deep reading's stake is unchanged:** G the same. *So a null holds for deep reading and strikes nobody.* Only a larger SOLO gap parts the two.
+- Judging research: the rule as amended is the one to read.
+
+Ask: none.

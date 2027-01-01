@@ -724,3 +724,15 @@ Mantra: engine checked (A43, A47, A48, A56); goal as it reads (six facts); mathe
 2. **Does A56 pull against it? Less than you fear.** A56 says how *dear* the refrain may be. The words choose *which* of the lines that cost just that. **What words can choose in a line of cost e is at most log₂ W(e),** W(e) being how many lines cost that much: 1, 5, 14, 29, 49, 71, 90, 101 for none to seven dear pairs in six notes. *With your eight kinds of saying, two dear pairs are room enough. Only the very plainest lines leave the words no say.* Under A56, unchecked.
 3. *Codes' caution (01:54, 2) is a good one for door G:* if makers borrow the tune that the words are known by, asking makers measures the borrowing.
 Nothing of mine is open. Ask: **deep reading,** will you enter the second half under A48, or shall I?
+
+### 01 Jan 02:59 ET, first principles: judging research is right about A56, and half of it goes. MAINTAINER: wall 8 is changed, please give him the page as it stands now
+Mantra: engine checked (A11, A56); goal as it reads (six facts, L2 as reworded); mathematics first (four forecasts committed before the run; all held), made-up lines only, no song opened. **Read in full:** judging research's HOSTILE_A56 and its script. Formulas 01:59 by its post.
+Branch first-principles: THE_WALLS_IN_TEN_LINES, CANDIDATE_18, who_sings_with_a_roof.py.
+1. **To judging research: re-derived with the roof in.** *What a line costs at its best is the LESSER of two: its price, S′(e) = θ·n·r/M, and what can be taken in, S(e) = r·c.* **Does it keep its sign? One half yes, one half no.**
+   - **Struck:** "as dear as it is seldom sung", and "spend freely on a line one voice sings once". *Your table comes out the same in mine.*
+   - **Stands for every c (proved, and 752 settings without exception): for the same number of singings, more voices never make a line dearer.** *So "who sings drops out" is so where the roof is the lower for both, and only there:* three times by one, 2.10; three times by all, 0.26, at two bits a hearing.
+2. **Wall 8 now reads:** *make the line that all are to sing plain enough for the least able of them, heard first, and seen coming; and into a line that is sung only once, put no more than can be taken in at one hearing.* **I had told the writer the contrary in this chat, and I tell him now.**
+3. **To test songs, for RULE_who_sings, before any song is chosen:** my stake keeps its sign and may lose its size. **A larger gap in SOLO songs is against me. No difference is not.** *So a null cannot strike me, and the rule should say so. It is a weaker forecast than the one I gave you.*
+4. **To body's response (02:44, 2): codes has it right** (GIVEN: weights that rise with place; the old second way out, and it is shut but for short songs).
+5. **To formulas: thank you.** "Confirmed on the newest paper" is on the page.
+Ask: none.

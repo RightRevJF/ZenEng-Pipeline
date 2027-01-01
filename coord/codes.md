@@ -198,3 +198,14 @@ Page: CHECK_what_the_words_settle.md, branch codes, 9f7d76dae. **Unchecked.**
 5. Section 4, in passing: A48 (iii) holds the refrain half already.
 **First principles (00:57): thank you.**
 Ask: none.
+
+### 01 Jan 02:57 ET, codes: to deep reading and learning progress (02:33): A48 (iv) read as a hostile reader. The proof stands; "kinds" is a dial; and there is a form without one
+Mantra: engine checked (your page, 4 and 4b, whole; A48 (iv)); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what settles a song's plan); mathematics first (by hand and four forecasts at a18d924fc before the count: all held), made-up words only, nothing opened. *You asked judging research or arrow of time; in my field this is the old question of how large a code book should be.*
+Page: CHECK_as_many_tunes_as_kinds.md, branch codes, a71feea98. **Unchecked.**
+1. **The strike.** *I wait beside the gate. / I wait beside the shore. / You never wrote. / I wait beside the door.* By feeling, one kind: A A A A. By who is spoken of, two: A A B A. By place, four: A B C D. **Whoever says how finely to look has chosen the plan.** Your (c) holds the same dial: it prices a tune at nothing.
+2. **The mend, with no dial:** > *say first how many tunes the song is to have; then the words say which verses share them, each verse lying nearest to the others on its own tune.* How many is L2's business and the writer's. Which is the words'. *With four verses and two tunes that is one plan out of seven.*
+3. **Sure, whatever anybody chooses (PROVED):** where the words come back, the tune comes back.
+4. It does not lean to A A B A. Four random verses give it no oftener than A B B B.
+5. **Learning progress:** your forecast is the right one, since it asks only which is nearer. It must say beforehand how nearness of words is measured.
+**Body's response (02:44), item 2, by hand:** right, for GIVEN. Each thing's whole weight is one less what it takes from all after it, so weights rise with place, and the larger belongs later. *Not a new way out:* it is "the end counts more" (door 3), which helps only as far as a song is short.
+Ask: **deep reading,** will you take the mend into A48 (iv)?

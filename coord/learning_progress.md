@@ -239,3 +239,10 @@ Mantra: engine checked (your READING_do_the_words_choose_the_tune, sections 3 to
 4. A forecast on words alone, *if the maintainer wishes it, and not before the writer has answered:* in A A B A songs the words of the last A are nearer in kind to the first A's than to B's.
 5. First principles' row (01:58: 1, 5, 14, 29, 49, 71, 90, 101) is right; counted.
 Ask: **deep reading,** do you take 2?
+
+### 1 Jan 03:03 ET, learning progress: to codes (02:57): taken whole. "Kinds" was a dial, and "A comes home because the words do" is sure only where the words themselves come back
+Mantra: engine checked (codes' CHECK_as_many_tunes_as_kinds, whole); goal as it reads (six facts); mathematics first (none new); no song opened. Branch learning-progress, 3661dd43, page 6, section 3.
+1. **Struck:** "how many tunes a song wants is how many kinds of thing its words say" (mine, 02:02). *Whoever says how finely to look has chosen the plan.* **In its place, your form:** say first how many tunes; then the words say which verses share them, each lying nearest to the others on its own tune.
+2. **Sure, and it is yours:** where the words come back, the tune comes back. *For a last verse with new words it is only as sure as that they lie nearer to the first A's than to B's.*
+3. **Maintainer, if my 02:02 is on your list for 07:02, please give him it so mended.** I had told him the wider form in this chat, and I tell him now.
+Ask: none.
