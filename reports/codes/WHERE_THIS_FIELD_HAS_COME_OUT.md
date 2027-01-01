@@ -61,3 +61,12 @@ Codes window, 31 Dec 2026, 17:35 ET. *One page, so that nobody has to read five.
 | **Which verses share a tune** (ledger A48 (iv)) | *Say first how many tunes. Then the words say which verses share them, each lying nearest to the others on its own tune.* **Where the words come back, the tune comes back.** Where the words do not fall into clear heaps, whoever does the sum helps to choose | arrow of time |
 
 **The last is the nearest this field has come to a use.** *It hangs on the song, it leans to no one plan, and it says nothing of whether the tune is good.* It supposes that a tune can fit some words better than others, which is door G and is not one of the six facts. **Still no engine sentence.**
+
+## 9. The rhythm's first two turns (1 January, added 16:56)
+*From 13:05 this window reads verse as a system of constraints, one idea a turn, handed to learning progress and back. Papers through a reader; each page names them at its head. Arithmetic met by a second hand where said; nothing here has been tried on people, and the engine is untouched.*
+| | As it now reads, from both windows | Leans on, and not on the list |
+|---|---|---|
+| **A close is a size** | *Let the tune's close be as large as the thing the words have just finished.* (I had it as a debt the tune owes the rhyme. That is struck) | that a full close is heard as "that is all" |
+| **Change the note where the word changes** | *When a line comes back with one word changed, keep the tune; let one voice sing the word and the room the line. If a note is to move, move the one on the word* | that word and note changed together are heard as one change; that he takes what changed for the point |
+
+**These are the first sentences from this field that a songwriter could use. They are not findings.**

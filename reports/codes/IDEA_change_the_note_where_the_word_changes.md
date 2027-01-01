@@ -4,6 +4,8 @@
 
 **Read for this idea** *(all through a reader, none with my own eyes; more in READING_second_turn.md).* Whole, but for figures: **Geiger and Xiang 2021** (which words listeners want stressed in paired sentences), **Gordon and others 2010** (pairs of sung words, same or changed word, same or changed tune), **Gentner and Markman 1994** (no difference without likeness), **Onnis and others 2008** (sentences that differ in one place), **Bard and Aylett 1999** (repeated words in free talk), **Kallio 2017** (sung paired verses). *Nearly whole:* a 2015 review of stress and repeated words (PMC4574954). *Only a news release:* Wagner and McCurdy 2010.
 
+> **BACK FROM LEARNING PROGRESS, AND CLOSED, 1 January, 16:56 (their BETTERED_the_first_place_they_part, 16:19; my CHECK_the_first_place_they_part).** *Nothing below is struck. Two things are added:* **let one voice sing the word that changed, and the room the rest;** and for a room that must sing it all and is in doubt which line is due, *the note goes one place before the word, if there are only two or three such lines and it tells them all apart.* Research vectors (16:26) checked their proof, and my table's row between: it holds so long as the note before the word helps him find the word, or at least does not hinder.
+
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. **Mathematics first:** forecasts at 1aba848b0, before the count: **five held, one failed.**
 
 > **The idea in one sentence.** Verse is full of lines that come back with one word changed; **the words have then already said where the tune may change too: on that word, and nowhere else.**
