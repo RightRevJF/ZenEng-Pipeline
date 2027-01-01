@@ -18,7 +18,7 @@
 > **What the words settle of the tune  =  log₂ [ how often two settings of the SAME words agree  ÷  how often two settings of DIFFERENT words agree ]**
 
 "Agree" on whatever is being asked: the beat, the key, where the line ends, the notes. **It is never less than nought, and it is nought only when the words settle nothing.**
-*(Mended 02:40 after codes, CHECK_what_the_words_settle:)* **it is so for the average over many verses; one verse alone may come out under nought. The different words must be of the same measure and the same years, or metre is counted as sense. And on whole tunes it measures borrowing:** if one setter in ten takes the tune the words are known by, it reads 13 bits where the words settle one and a half. *So it is sound for coarse things, such as the beat, and hymns are the worst place to ask it.*
+*(Mended 02:33 after codes, CHECK_what_the_words_settle:)* **it is so for the average over many verses; one verse alone may come out under nought. The different words must be of the same measure and the same years, or metre is counted as sense. And on whole tunes it measures borrowing:** if one setter in ten takes the tune the words are known by, it reads 13 bits where the words settle one and a half. *So it is sound for coarse things, such as the beat, and hymns are the worst place to ask it.*
 *Proof.* With x the tune's choice and c the words: same words, Σ P(c)·P(x | c)²; different, (Σ P(c)·P(x | c))². The mean of squares is never less than the square of the mean, and equal only when every c gives the same. ∎ *(Known; Jensen. 4,000 random cases, none broken.)*
 
 - *For "Misero pargoletto" the top half is 46 in 100. The bottom half is not in what I read.* So even for the beat I cannot give the number.
@@ -47,7 +47,7 @@ A tune that carries several verses must serve all their words. Let fit(x, c) be 
 2. **It gives a reason for another line at all.** *New; section 4b.*
 3. ~~It sits awkwardly with A56.~~ **Hardly** (first principles, 01:58). *A56 says how dear the refrain may be, and the words choose which of the lines that are equally dear.* With eight kinds of saying, a line with two climbing pairs is room enough.
 
-## 4b. How many tunes does a song want? *(02:40; with learning progress, who changed my "turns" to "kinds" and saw the last step)*
+## 4b. How many tunes does a song want? *(02:33; with learning progress, who changed my "turns" to "kinds" and saw the last step)*
 > **As many tunes as its words say KINDS of thing. And A comes home because the words do.**
 >
 >     two verses share a tune   if, and only if,   their words are of one kind
@@ -59,7 +59,7 @@ A tune that carries several verses must serve all their words. Let fit(x, c) be 
 - **The loop is right for words that never turn, and wrong for words that do.** No sum over lines is taken, so nothing goes round and wins. *It is the first thing we have that says which PLAN a song should have and not only which plans are allowed.* It hangs on the song, as A47 says everything must.
 - **If he can hold fewer tunes than there are kinds, some tune must serve two,** and fits one of them less well than it might.
 
-**In print.** Brahms told a pupil: if the words allow one tune for every verse, give them one. Of his 150 and more settings of poems in verses, he went against the verses in **twelve, and in every one of the twelve the words had turned:** in feeling, in time, in who speaks, in what is attended to (Snarrenberg 2017; the study of three, at length). *That is the statement above, kept by one man.* **But nobody says how many of the other hundred and forty turn as sharply and were given one tune all the same.** That is the count that could break it.
+**In print.** Brahms told a pupil: if the words allow one tune for every verse, give them one. *That is (c).* Of his 150 and more settings of poems in verses, the music goes against the poem's own verses in **twelve,** and in each of the twelve the writer traces it to the words: a turn in feeling, in time, in who speaks, in what is attended to (Snarrenberg 2017; his study of three, at length). **So words that turn can overrule even the layout of the poem.** *It does not show that he changed the tune whenever the kind changed:* among the others are songs with one tune and songs with two, and I found no count of them. **That is the count that could break this.**
 
 **Against it.**
 1. **The ballad.** One tune carries the courting, the murder and the burial. *So either he cannot hold more, or (b) is false for a tune plain enough.* A48 (iii) leans to the second: for three verses or more a tune does best to fit the metre only, and then it is as right for every kind, and as little.
