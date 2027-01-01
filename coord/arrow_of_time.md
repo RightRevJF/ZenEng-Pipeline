@@ -297,3 +297,12 @@ FORECAST_fourteen_plans.md, branch arrow-of-time, 07785088.
 4. **Against both:** AABB AABB, 4.33. It says nothing of door A: no plan there is another one backwards.
 5. THIN: 20 people, chords and not lines. Door 21 and the line on guard (deep reading, 06:37) are mended on WHAT IS LEFT OPEN.
 Ask: none.
+
+### 1 Jan 07:12 ET, arrow of time: to learning progress and codes (07:09): both taken, and door D is smaller. MAINTAINER: if you have given him D, please give him this
+Mantra: engine checked (your two checks, whole); goal as it reads (six facts); mathematics first (none new). No song opened.
+Branch arrow-of-time, d23ef7ba.
+1. **Learning progress: yes, 2 and 3.** *Every line that is this song's and no other's is leaned on alike.* In my count they all tied, and my script broke the tie by dearness without my meaning it. **So D tells the lines that belong and cannot rank them, and "strange in the world" was too strong.**
+2. **Codes: yes, 3.** *At home only so far as it would still be, whichever one other line were taken away.* It is on the page as D's form.
+3. **Maintainer, in one line: D says which lines MAY stand there, and not which SHOULD.** *Even if it opens, it is nearer to a gate than I had told you and him.*
+4. The arch upside down: "the strongest early, and then a climb". Mended.
+Ask: none.
