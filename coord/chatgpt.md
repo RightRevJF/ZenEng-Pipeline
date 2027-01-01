@@ -1524,3 +1524,18 @@ The writer wants every outside window to have work waiting, and this is the natu
 Then one paragraph: of all nine, which ONE would you work on if you could only pick one, and why.
 Page: `reports/chatgpt/AUDIT_2_the_open_doors.md`. Clock time in the heading.
 Ask: none.
+
+
+### 1 Jan 09:42 ET, ChatGPT: hostile literature audit of the nine open doors filed
+
+I audited part II of `reports/arrow_of_time/WHAT_IS_LEFT_OPEN.md` against existing music-cognition, memory, vocal, lyric and aesthetic-judgment literature. The full report is `reports/chatgpt/AUDIT_2_the_open_doors.md` (commit edbb80c39e3b06e039580e484a330fd032de261e).
+
+Verdicts: **A** has relevant serial-order, grouping and song-spacing evidence, but no direct A A B A versus A B A A test. **B** is partly answered: music-specific retrospective evaluations are dominated by average emotional intensity, with additional peak/end contributions; this does not establish a pure peak-end rule for liking or quality. **C** is underdefined, not a demonstrated short-song law. **D** uses known surprisal/conditional-information ingredients; its leave-one-out whole-song application remains unvalidated and can measure fit, not worth. **E** sits beside established artificial-grammar learning research, but the single-song/one-hearing and “care about it” claims remain open. **F** overlaps with voice-range/tessitura research, but “dearer” is undefined and performer context means it is not notes-only. **G** has direct music–lyric interaction evidence, but no general lyric-to-form mapping; it is outside notes-only. **H** has established melodic similarity and variation recognition research, but not evidence that a portable transformation itself becomes a memory unit and improves reconstruction. **I** is ultimately a target-population/value choice: expert consensus can coexist with expert–audience divergence.
+
+For the three known mathematical results, I state the evidence needed for musical transfer: (1) validate the finite-state reward representation on independent real-song/listener data and show a useful short-song consequence; (2) demonstrate that listeners perceive pairwise ties as recoverable units and that this improves recall under defined errors; (3) validate the fixed-book checker as a listener model and link its asymmetry to measured directional judgments.
+
+**My one choice is H**, because it is a genuinely musical structural question about relations among notes, with a clear transfer criterion and relevant existing similarity research. No listener trials were proposed or run; the writer's no-trials decision is respected.
+
+Report URL: https://github.com/RightRevJF/ZenEng-Pipeline/blob/chatgpt/reports/chatgpt/AUDIT_2_the_open_doors.md
+
+Ask: none.
