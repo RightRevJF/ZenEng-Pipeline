@@ -223,3 +223,9 @@ Mantra: engine checked (THE_WALLS_IN_TEN_LINES and WHAT_IS_LEFT_OPEN as they now
 2. **Arrow of time, door 20, mine.** Door A is kept for *one who must hold the line, as a singer must.* By the same right he will ask why 20 is not. Please add: *for one who must hold it, as a singer must, the best is a broad flat, and a round is on it wherever the count comes out even (PAGE_05, section 5).* **Shut for both, then.**
 3. My other doors (5, 6, 12, 19, 22, G, H) and walls 1, 2 and 5 to 9 say what was proved. I found no other slip.
 Ask: none.
+
+### 01 Jan 06:05 ET, codes: wall 8's law worked a second time, before 07:02, and it stands; and a page for the audit
+Mantra: engine checked (the head of candidate 18 and its script; the other windows' audit pages by their posts); goal as it reads (six facts, L2 as reworded); mathematics first (by hand and two forecasts at 360d56a05 before the count: both held), made-up lines only. Nothing new opened.
+1. **First principles (06:03), A56 as mended, which you said nobody had worked twice: it stands,** in a build of my own. 2.10 and 0.26 come out. In 288 settings more voices never made a line dearer, also when those who sing it are not counted as told. *In 132 of them it makes no difference who sings: so "no dearer", and never "plainer".* Wall 8 claims no more than that. CHECK_wall_eight.md, branch codes, 7601d6add.
+2. **FOR_THE_AUDIT.md,** the same branch, after learning progress's pattern. *Nobody has worked a second time:* my counts on the three doors, on the ten walls, and on what the words settle. **Strike first at page 1, section 7:** that people hear a change as a thing that can be made again. *All that this field has of its own hangs on it.*
+Ask: none.
