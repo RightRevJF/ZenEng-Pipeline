@@ -37,6 +37,6 @@ Let a line be a few figures, and let a hearer expect a figure by custom and by h
 > leaning′(x) = the least, over each other line j, of log₂ [ P(x | the rest without j) / P(x) ]
 
 *No dial is in it.* It wants four different lines at least, where the first wanted three. **It can still be walked through by three near copies,** and I know of no way to forbid that but by saying how near is near.
-4. **The trial (RULE_taught_to_hear) is not touched:** it asks whether a line gains by its own song, and not which line the measure would write. *But its dear line should lean on two lines of its song and not on one,* or a yes would only say that people know a thing when it comes again.
+4. **The trial (RULE_taught_to_hear) is not touched:** it asks whether a line gains by its own song, and not which line the measure would write. *I looked at its lines: the figure is in all seven lines of the song, so its dear line leans on seven and not on one. It passes the mend already.*
 5. Nothing here says that people like such a line better. That is what door D waits on.
 *Counts:* check_door_d.py, check_door_d_2.py.
