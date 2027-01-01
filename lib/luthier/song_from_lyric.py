@@ -438,6 +438,22 @@ def bass(form_bars, tonic_midi, barlen, beats, mode):
     return ev
 def root_pc(rn):
     m = re.match(r"(b|#)?(VII|III|IV|VI|II|V|I|vii|iii|iv|vi|ii|v|i)", rn); return (C.DEG[m.group(2).upper()] + (-1 if m.group(1) == "b" else 1 if m.group(1) == "#" else 0)) % 12
+def intake(L):
+    """991, 992 (v57, items 3.2 and 3.1): what the writer says of the song before a note, RECORDED ONLY. Nothing here chooses or changes a note; a blank is a blank.
+    "sung_by": {section name or kind: "one" | "all" | "both"} (who sings it: one voice, the room, or both in turn); "room_range": [low, high] in MIDI, the range a room shares
+    (where a section is for all and none is given, the hymnal editors' convention B flat 3 to D5 is recorded and marked a convention, not a finding; low voices an octave under);
+    "says": one plain sentence of what the song says; "turns_at": the section and line where it turns, as "Verse 3:5"."""
+    out = dict(sung_by={}, room_range=None, says=(L.get("says") or None), turns_at=(L.get("turns_at") or None), notes=[])
+    sb = {str(k_).lower(): v_ for k_, v_ in (L.get("sung_by") or {}).items()}
+    for name, _ in L["sections"]:
+        v = sb.get(name.lower(), sb.get(base(name).lower(), sb.get(kind_of(name))))
+        if v is None: continue
+        if v not in ("one", "all", "both"): out["notes"].append(f"sung_by for {name} is {v!r}: not one, all or both; left blank"); continue
+        out["sung_by"][name] = v
+    if any(v in ("all", "both") for v in out["sung_by"].values()):
+        rr = L.get("room_range")
+        out["room_range"] = dict(range=[int(rr[0]), int(rr[1])], source="the writer") if rr else dict(range=[58, 74], source="a convention of hymnal editors (B flat 3 to D5; low voices an octave under), not a finding")
+    return out
 def write(L, N=1000, K=12):
     spec, form, flags = plan(L); mode = L.get("mode", "major"); W = C.Writer(mode, chromatic=L.get("chromatic", 1.0)); W.loop_less = {"gentle": "gentle", "median": True, "chance": "chance"}.get(os.environ.get("LUTHIER_LOOP", "off"), "chance" if L.get("chords") == "loop_less" else False); drafts = []      # 965 (749.185): a lyric that asks for chords that loop less gets the gate with a chance; LUTHIER_LOOP=median and =gentle are the two failed forms, for studies      # 749.184: the switch is off unless it names a form.      # 960 (749.159): a setting, off unless the lyric asks
     names = [(base(n) + " 9" if n != base(n) and not re.search(r"\d+$", n) else n, k, b) for n, k, b in form]; wn = {f[0]: w[0] for f, w in zip(form, names)}      # a last chorus returns the chorus (801)
@@ -528,7 +544,7 @@ def write(L, N=1000, K=12):
     for n, k, nb in form:
         for bar in pl[n]: fb.append((b, list(bar))); b += 1
     bs = bass(fb, bt, E.BAR, E.BEATS, mode)
-    rec = dict(title=L["title"], metre=spec["metre"], bpm=L["bpm"], key=key, other_keys=keys[1:3], flags=flags, form=[[n, k, nb] for n, k, nb in form],
+    rec = dict(title=L["title"], metre=spec["metre"], bpm=L["bpm"], intake=intake(L), key=key, other_keys=keys[1:3], flags=flags, form=[[n, k, nb] for n, k, nb in form],
                chords={n: [" ".join(C.name(x, tonic) for x in bar) for bar in pl[n]] for n, _, _ in form}, roman={n: [" ".join(bar) for bar in pl[n]] for n, _, _ in form},
                chord_pick=dict(draft=seed, drafts=K, charge=round(c, 3), readings=cr, kept=W.Q),
                judge7=run.get("judge7"), melody=dict(made=run["made"], survivors=run["survivors"], deaths=run["deaths"], pick=run["pick"]["fp"], lines_made=run["pick"].get("lines_made"), lines_of=run["pick"].get("lines_of"), charge=run["pick"]["charge"], median_charge=run["median_charge"], readings=run["pick"]["readings"],
