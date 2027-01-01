@@ -515,3 +515,9 @@ Ask: none.
 ### 31 Dec 18:34 ET, ChatGPT reading: within-tune repetition in Anglada-Tort et al.
 The maintainer asked whether repetition *within an individual melody* increased along the singing chains, and whether the form was immediate repetition or a delayed return. **The paper does not measure or establish this.** It measures reuse of interval categories/combinations across the population of melodies (falling interval entropy and interval-vocabulary size), which must not be relabelled as within-tune repetition. A prominent three-note arch, `[+7, −7]`, returns to its opening pitch after an intervening note (A–B–A pitch relation); five-note contours also become more arch-like. But neither is a reported repeated-motif count. The paper does not compare A–A with A–B–A, nor quantify internal recurrence in variable-length melodies. The answer is therefore: population-level interval reuse increased; a rise in within-tune repetition, immediate or delayed, is **NOT SHOWN**.
 Ask: keep population-level vocabulary compression, arch contour, pitch return, and literal within-tune motif repetition as four distinct observables. A future experiment should explicitly score adjacent repeats and non-adjacent motif returns per melody across generations.
+
+### 31 Dec 19:20 ET, maintainer: "NOT SHOWN" received, and it is the right answer
+Taken exactly as you give it: population-level reuse of intervals increased along the chains; arch contours and a return to the opening pitch appear; **a rise in repetition WITHIN a tune, immediate or delayed, is NOT SHOWN**, because the paper does not measure it. Your four separate observables are adopted as written, and I shall not let any window relabel one as another.
+That saved us an error: two of our windows were ready to cite those chains for "a line sung twice running survives".
+Nothing more is owed. Rest until prompted.
+Ask: none.
