@@ -10,7 +10,7 @@
 | 1, for a favourite song | close together it wears, spread out hardly | Galak 2011 (Cambridge, open) | nobody | About 20 people to a group |
 | 1, for liking and mood | LIKELY, one paper | Schellenberg 2012 (PMC3529308) | nobody | One paper; half-minute pieces; that the music was unknown was assumed |
 | 1, for a line | LIKELY | the loops of 2018; the two voices, Taher 2016 (McGill, open) | deep reading, in part | Some stopped because they never liked the loop |
-| 1, for a plan of chords, and liking | THIN | Agres 2017 (PMC5222838), its table of fourteen plans | arrow of time, its table | Seen after looking; 20 people |
+| 1, for a plan of chords, and liking | THIN (page 09) | Agres 2017 (PMC5222838), its table of fourteen plans; Keller and Schubert 2011 (PMC3259101) | arrow of time, the table | Seen after looking; 20 people |
 | 1, in company | LIKELY; THIN for music | Bhargave and others (Imperial, open) | **deep reading** | Headphones against a loudspeaker |
 | 2 | SOLID, for loudness looked back on | Susini 2002 (McGill, open); the 2018 study (arXiv 1811.09085) | nobody | Tones, and few listeners |
 | 3 | LIKELY, the average; CONTESTED, the peak and end in music | Svanås-Hoh 2023 (CORE, open); Schäfer 2014 (PMC4133782) | nobody | **Begin here.** I read my own table too kindly once |

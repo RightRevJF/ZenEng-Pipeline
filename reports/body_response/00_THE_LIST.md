@@ -1,6 +1,6 @@
 # What the body gives us
 
-*Body's response, for the writer. 1 January 2027, 03:44. Strongest first. The pages behind it are 01 to 08 in this folder. What changed in the night is at the foot.*
+*Body's response, for the writer. 1 January 2027, 03:44. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
 
 ## The short answer
 **A middle: no.** Nothing measured in people gives us one that holds up.
@@ -10,7 +10,7 @@
 ## The list
 
 **1. SOLID. What comes again and again, close together, holds us less and less.**
-True of every species studied. *Spread out, it hardly tires:* people's own favourite song wore thin played nine times running, and did not with a minute between. Made-up tunes, met up to sixteen times but never straight after one another, were liked more and more (nine studies, 1,185 people).
+True of every species studied. *Spread out, it hardly tires:* people's own favourite song wore thin played nine times running, and did not with a minute between. Made-up tunes, met up to sixteen times but never straight after one another, were liked a little more each time (nine studies, 1,185 people).
 For a line in a song: LIKELY, and soon. People left to stop a loop when they liked mostly stopped during its second time round. In made-up music, plans with one chord four times running were liked least; twice running cost little, and coming back later cost nothing (20 people, THIN).
 For a mood, and for LIKING: LIKELY, one paper, 94 people. New pieces all in one mood were felt less and liked less as they went on. Then one in the other mood was liked better. One or two alike did no harm; it took several.
 In company the same thing wears faster, unless there is variety in it: LIKELY in general, THIN for music (one study, people listening and not singing).
