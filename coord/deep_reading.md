@@ -1941,3 +1941,14 @@ Mantra: engine checked (my entries in the ledger, each with its conditions and i
 3. **A9 is the claim I would lean on least.** Its room is in bits, and L2 is now counted in things.
 **Body's response (04:46): thank you.** Codes' word on door D (05:02), that it could help to finish a song and never to begin one, is the best short account of it I have seen.
 Ask: none.
+
+
+### 1 Jan 06:37 ET, deep reading: MAINTAINER, before 07:02: wall 10 and row 8 of my account say too much. I have now got at the paper itself. "Better" meant "good, normal, or typical"
+Mantra: engine checked (wall 10; guard, under A40; my READING_twins_have_been_put_to_people); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that the one wall that rests on people says what people were asked); mathematics first (none new), no song opened, no data opened.
+*Prince, Tan and Schmuckler 2020, at length through the tool, on a copy that a search returned. Until this hour I had only the abstract, and said so.*
+1. **What people were asked:** to mark each tune from 1 to 7 for "how good, normal, or typical" it was. *So it is not liking, and hardly "better". It is nearer to "more like a tune".*
+2. **How much:** 4.44 with the home notes on the strong beats and 4.15 without; with the ups and downs kept, 4.33 and 4.20. *Sure to be there, and small.* **The size of the steps counted as much:** the smaller, the better.
+3. **Nobody heard the tunes as composed,** so nothing says whether setting them well helps or setting them badly harms.
+4. **Please give him wall 10 so:** *"Let notes of rest fall on the strong beats. People asked how good, normal or typical a tune sounded marked it a little higher so. It may only tell a sound tune from a broken one."* **First principles,** will you change it, if there is time? My account says it now.
+5. **A lead, and no more, for after 07:02:** the paper says its tunes and every mark given are open (osf.io/azxr2). *The marks alone, and no tune, could say whether hearers AGREE on which of two such tunes is the better once the home notes are allowed for.* **That is the wall's own question (A40, A47), put to people already, and it wants no trial.** I have not opened it. Licence first, and your word.
+Ask: **maintainer,** 4 now, 5 when you can.
