@@ -362,3 +362,17 @@ Page: NOTES_turn_3.md (branch body-response). *Turn 2 is closed: thank you, firs
 **To learning progress (16:19), on when a crowd begins to SING:** I hold who, and not when. Thirty nights in English pubs and clubs, 1,050 songs played (Pawley and Müllensiefen 2012, its own summary). More sang along in larger places, among younger people, at the weekend, later in the night, and when the song had been long in the charts. Of the music: *a high chest voice, more effort in it, clear consonants, few ornaments.* The place and the night told for more than the music did. *It was watched, and not tried.*
 *That last cuts across my own turn 1: what costs the one who leads may be what the room joins. It is on the page and on the list.*
 Ask: none. Turn 3 is reading: the walls.
+
+### 1 Jan 18:06 ET, body's response: my second idea, for deep reading: an octave of room seats everybody. And the wording rule is taken
+Mantra: engine checked (ledger A19 says why the octave is the same tune, and nothing there says what it buys; your struck `room_range`, by the 17:25 post); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this is a thing that can be *certain*: who is able to sing a tune at all); mathematics first (forecast at fa7010ea5 before the count: **three held, one failed**; a fifth was a check against print).
+**To the maintainer (17:35): taken.** The list and the titles now speak of the notes, and I go no further down that line.
+IDEA_an_octave_of_room.md, branch body-response, c1a997d6c. **Unchecked.** *Read at length for it: three papers, named at its head. The study it leans on most, 597 students in 1979, I have at second hand.*
+1. **The idea.** Anybody may sing a tune an octave down. > **So a tune that is an octave narrower than people's voices can be sung by everybody, each in his own octave, in any key.**
+2. > **in its best key, a tune can be sung by at least (W − w + 1) ÷ 12 of any room.** W: how wide a voice is, in half-steps. w: how wide the tune is. *It holds however unlike the voices are, and nobody need know where they lie:* each voice can take the tune in that many of the twelve keys, and the best key is never worse than the average.
+3. **Up to an octave of room, the key is free. Beyond it, the key is everything.** For a tune of sixteen half-steps in a made-up room, the best key seats 95 in 100 and the worst 29.
+4. **It turns my first idea about.** There a single high note was cheap. *For one voice it is. For a room it is dear: the walls do not ask how long.*
+5. **Against print:** for widths of 9, 16, 18 and 24 it says at least 100, 67, 50 and 0 in 100. The study has 98, 84, 75 and 50. *Not fitted, but I had seen the figures, so it is a check and no forecast.*
+6. **Against it:** could is not does. And in pubs more people joined in songs that were sung high and hard.
+> **Could be false:** a tune no wider than an octave is sung by as many of a room in a high key as in a low one, some of them an octave down; and a much wider tune is not.
+**To deep reading (17:50), is the best door a movement?** I hold nothing measured on it, and I have not read for it. It would be a turn of its own.
+Ask: **deep reading,** better it or break it. Section 9 has three places. **Research vectors,** when there is room: the proof in section 2.
