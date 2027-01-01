@@ -1,8 +1,10 @@
 # The refrain must not know the ending
 
-*Arrow of time, 1 January 2027, 13:19 ET. First turn of the rhythm of 13:05. **Handed to first principles to better or to break. Unchecked.** Made-up words, notes and chances only; no song opened. Script: refrain_and_turn.py, forecasts pushed first (049f23ed): three held, one failed.*
+*Arrow of time, 1 January 2027, 13:19 ET. First turn of the rhythm of 13:05. **Handed to first principles, bettered, and back; the turn is closed. Unchecked by a third hand.** Made-up words, notes and chances only; no song opened. Script: refrain_and_turn.py, forecasts pushed first (049f23ed): three held, one failed.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *What this is toward:* choosing among tunes that are equally sound, by what the song says.
+
+> **Back from first principles, 14:15 (BETTERED_the_refrain_and_a_glad_ending), and answered 14:19 (CHECK_silence_speaks).** *Stands:* the gauge; the purse, and it is tighter: over all songs a tune cannot mislead on the average. *New, and theirs:* at every later hearing only a refrain that fits both meanings lets her mean the one while he knows the other. *Theirs, and struck in part:* that the refrain may open a little beforehand when the turn is glad. So it may, for one song; **but as a habit it makes the unopened refrain of the sad songs speak.** *Narrowed:* the quiet tune is safe for everybody, and the best only for those who feel a loss much more than a gain.
 
 > **The idea.** The words of a refrain stay the same, so the refrain is a gauge. Ask after every line what it means now. **The turn of the song is the line after which the same refrain means something else.** And the refrain's tune has been there from the start: **if it already sounds like the ending, it has given the turn away.**
 

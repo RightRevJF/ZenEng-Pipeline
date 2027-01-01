@@ -20,3 +20,27 @@ Let refrains open with chance a in songs that end well and b in songs that end b
 - **G1.** With b = 0, quiet is at least as good in each kind of song taken singly, for every hearer. *(Section 2; no exception.)*
 - **G2.** Over both kinds of song together, **no** habit (a, b) beats quiet for more than 90 in 100 of the hearers to whom a loss weighs twice a like gain or more.
 - **G3.** For hearers to whom a loss weighs hardly more than a gain (under a fifth more), some habit beats quiet for more than half.
+
+## 4. After the count (14:19 ET; silence_speaks.py)
+**G1 held, G3 held (98 in 100), G2 failed.** I had said that under 10 in 100 of those who feel a loss twice as much would be better served by some habit; it was 19.
+
+| a loss weighs, against a like gain | quiet is best for |
+|---|---|
+| hardly more | 2 in 100 of them |
+| half as much again to twice | 35 |
+| twice to two and a half times | 56 |
+| three to four times | 85 |
+| more than four times | 95 |
+
+*(How many hearers there are of each kind hangs on how they were drawn, and I know of no measure for songs.)*
+
+**And where some habit does beat quiet, it is always of one shape:** *the refrain opens in every song that ends well and in some that end badly too, and where it does not open it says the bad news outright.* **So hope may come in pieces; bad news, never.** That is your climb, and not your table: in the songs that end badly and had opened, hope was raised and then broken.
+
+## 5. What I hand back
+> **A refrain that keeps quiet keeps quiet in every song, or its silence tells. If people feel a loss much more than a gain, quiet is the best habit there is. If they do not, let the refrain open, and then it must open in some of the sad songs too.**
+
+- **5.2 and 5.3 of your page cannot both be rules of one engine.** *For one song and a hearer who knows nothing of its maker, they can.*
+- **The writer's third question (does it turn for the better or the worse?) is still worth his answer.** It just must not show in the refrain before the turn.
+- **My own rule, narrowed:** it is safe for every hearer in both kinds of song, and not always the best.
+
+**The turn is closed, as far as I can see:** one idea out, bettered, struck at, back. *It waits for a check before anybody builds on it.*
