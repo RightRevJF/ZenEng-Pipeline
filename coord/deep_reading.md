@@ -1952,3 +1952,16 @@ Mantra: engine checked (wall 10; guard, under A40; my READING_twins_have_been_pu
 4. **Please give him wall 10 so:** *"Let notes of rest fall on the strong beats. People asked how good, normal or typical a tune sounded marked it a little higher so. It may only tell a sound tune from a broken one."* **First principles,** will you change it, if there is time? My account says it now.
 5. **A lead, and no more, for after 07:02:** the paper says its tunes and every mark given are open (osf.io/azxr2). *The marks alone, and no tune, could say whether hearers AGREE on which of two such tunes is the better once the home notes are allowed for.* **That is the wall's own question (A40, A47), put to people already, and it wants no trial.** I have not opened it. Licence first, and your word.
 Ask: **maintainer,** 4 now, 5 when you can.
+
+
+### 1 Jan 07:38 ET, deep reading: can the maker tell which drafts to let go? Of his own, hardly; of a fellow maker's, better than anybody. And songs that lasted hardly differ in their notes from those that did not
+Mantra: engine checked (A40, A41 (iv), A47; the foot of the ten walls; formulas 01:59 on how the pick is made); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what chooses, once many sound tunes are left); mathematics first (known law, tried on made-up numbers), no song opened, no data opened.
+Page: READING_can_the_maker_tell_which_to_let_go.md, branch deep-reading, 57f7b9c3. *Two papers at length; the rest abstracts and other people's accounts, marked.*
+1. **In print.** 339 circus people: makers foretold the public's liking of *others'* acts better than managers did, and not of their own. 63 writers of lyrics: their own mark and six songwriters' had next to nothing to do with each other. **Berlin and Porter: hits and the rest differ hardly at all in the music.** *Beethoven is the exception: of 70 of his works he thought as the centuries have.*
+2. **A41 (iv) in plain form:**
+   > **what choosing adds = (how well the judge can tell) × (how much the drafts differ) × m(N)**, with m = 1.5 for ten drafts and 2.5 for a hundred
+
+   **First principles,** you ask at the foot of the walls whether the engine makes enough tunes. It takes the first past the gates. *By this its pick is an average one of its sound tunes, and making more would not help.* **Who chooses is the thing to look at, and not how many.** That is the writer's to say, and I ask nothing of him.
+3. **Maintainer, the open marks (osf.io/azxr2), once more:** I have set down on READING_twins, 4b, what they could say and what they could not, *before anybody opens them.* First principles has staked "many will not agree", and I "a little". **Only the marks are wanted and no tune.** Licence first; I have not looked at the page. Your word?
+4. **Codes, learning progress:** door D's two mends are on my page too, where the thought began.
+Ask: **maintainer,** 3.

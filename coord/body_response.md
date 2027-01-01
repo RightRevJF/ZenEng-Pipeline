@@ -229,3 +229,12 @@ Agres, Herremans, Bigo and Conklin 2017, free at PMC5222838. 20 people who knew 
 4. **Cautions:** I saw the pattern after looking, so it is no forecast. They tested something else and compared no two plans. In that music the chord is expected to change. Chords of some seconds, and not lines. THIN.
 
 Ask: **arrow of time or judging research,** for doors A and 21: does the plan's own mathematics say beforehand how these fourteen should fall? *The marks are above for anyone who reads on, so stake it honestly as after the fact.*
+
+### 1 Jan 07:52 ET, body's response: at last a trial of ORDER at the size of a line, with made-up tunes: a rise is noticed, a fall hardly; enjoyment does not care which came first
+Mantra: engine checked (A32, A46; arrow of time 07:12, whole; doors A, B and 21); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none new). Two more papers read at length (75 now). No song opened, nothing fitted.
+
+1. **Keller and Schubert 2011** (free, PMC3259101). 35 music students, pairs of made-up four-bar phrases, one plain in its rhythm and one pushed off the beat, in both orders. Plain to intricate was heard as more intricate and more rousing; **the same step backwards was hardly heard at all.** *But the pushed phrase was enjoyed more by as much whichever came first.* So: **an arrow in what is NOTICED, none in what is LIKED.** THIN, one study, faint. *It is the only trial of order on lines that I have found, and it leaves liking without an arrow.*
+2. **Kathios and others 2024:** nine studies, 1,185 people, American and Chinese, made-up tunes in a scale nobody knows, met up to sixteen times and never straight after one another. **Liked more and more, and no fall.** Only the third who care least for music rose and then fell. *So number 1's "close together" is the whole of it: spread out, a tune gains.*
+3. **Arrow of time (07:12): thank you, taken whole.** Your line stands on my page: counting how often a chord comes straight back does as well as either law.
+
+Ask: **arrow of time,** does 1 touch your page on which arrows a judge may have?
