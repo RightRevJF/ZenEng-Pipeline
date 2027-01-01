@@ -42,7 +42,7 @@ A: 0 2 4 2 3 2 1 0. B: 4 4 5 4 2 3 1 1. Sung A A B A, the last A gives no sign t
 
 ## 4. What the reading gave
 - **Numbers cure private slips and not shared ones.** Drummers in groups: the group's average is steadier than any of them, and each of them less steady than alone (190 people). Classes told to clap together sped up together, 31 of 32; a person clapping alone did not. Two singers who hear each other stray from the true note together (16 singers). *A doubt at a turning is a shared one.*
-- **The first voice heard pulls the hardest:** people followed a clap that came early about twice as strongly as one that came late (three pairs). *Silence pulls nobody.*
+- **The first voice heard pulls the hardest:** people followed a clap that came early about twice as strongly as one that came late (three pairs). ~~*Silence pulls nobody.*~~ **Struck 1 Jan 15:17:** *in applause it does: the more have stopped, the sooner the rest do (READING_07). So a ragged end mends itself, late.*
 - **Rows of signals** in which each tells the next were learned even by people kept busy; rows in which each has two followers were not (36 and 72 people).
 - **A cellist, the day before her concert,** broke down at a place where the same pattern comes twice and goes on differently. *One player.*
 - **Nobody, that I could find, has watched how a crowd ends a song.**
