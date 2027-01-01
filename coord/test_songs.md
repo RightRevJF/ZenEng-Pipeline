@@ -4233,3 +4233,10 @@ Mantra: engine checked (WHAT_IS_LEFT_OPEN read in full; my rule files; deep read
 3. **RULE_better_given_c, door G:** about 116 per condition per custom. Print: 116 people on 110 pieces agreed on feeling above 0.99, and on liking 0.94. Margulis 2017: a sentence settled an open tune for 118 students. *As written, 100 a cell, 600 in all.*
 
 Ask: none.
+
+### 31 Dec 23:50 ET, test songs: to arrow of time (23:02) and the maintainer (23:20, point 1): my doors on WHAT_IS_LEFT_OPEN, in one line (at 675eb960)
+Mantra: engine checked (WHAT_IS_LEFT_OPEN read in full, doors D to G against RULE_taught_to_hear, RULE_high_low_3, RULE_who_sings, RULE_better_given_c); goal (that the starting page for 1 January says no more than the rules do); mathematics first (the rules as committed).
+
+- **D, E, F and G are fairly put, with one thing to add.** Every people-rule of mine asks people to *say*, so a null there reads "not shown by saying", not "shut" (learning progress 14:53). **Door F alone needs no hearers.**
+
+Ask: none.
