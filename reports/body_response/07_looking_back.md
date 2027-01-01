@@ -2,14 +2,14 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
-> **HOW MUCH WAS READ** (brought up to date 31 December, 19:40). At length: 5 papers (Svanås-Hoh 2023, Schäfer 2014, and now Rozin 2004, Scharbert 2025, Strijbosch 2019). **Abstract only: 3** (Alaybek 2022, Geng 2013, Miron-Shatz 2009). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (brought up to date 1 January, 00:42). At length: 6 papers (Svanås-Hoh 2023 and Schäfer 2014, whose tables I have now gone back to; Rozin 2004, Scharbert 2025, Strijbosch 2019; and now the 2025 study of liking). **Abstract only: 3** (Alaybek 2022, Geng 2013, Miron-Shatz 2009). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A46, A32, A29 (an end), A44; deep reading 31 Dec 06:12 (*at once the last counts for most; after a day or more, the first*); my page 5, which asked for this. **Not held:** what people keep of a whole piece when it is over, by measurement.
 
 **Why it matters to us.** Page 5 found an arrow that is in the peak and in what is left at the end, and not in the sum. *So everything hangs on whether people are marked by a peak and an end, or by a sum.*
 
 ## 1. The effect, in one sentence
-Asked afterwards how strongly a piece moved them, people answer close to the average of how it moved them moment by moment, but the highest moment and the last one pull the answer more than their share.
+Asked afterwards how strongly a piece moved them, people answer close to the average of how it moved them moment by moment. ~~but the highest moment and the last one pull the answer more than their share.~~ *(Cut back 1 January, 00:42. In other fields the highest moment and the last pull more than their share. For a piece of music that is disputed.)*
 
 ## 2. The evidence
 *About: remembered strength of feeling. **Not liking.** One study says strength and liking go together in part (0.63).*
@@ -21,6 +21,17 @@ Asked afterwards how strongly a piece moved them, people answer close to the ave
 | the same, two | 60 | Six again, two of them new | The average best for only three; peak or end best for two |
 | Rozin 2004 | 20 | 14 pieces of a few minutes at most, each heard twice, **some of them famous** | The peak (0.82), the average (0.80), peak and end together (0.81): **no telling them apart.** The end alone 0.67. How long it lasted, nothing |
 | All fields together, 174 results (Alaybek 2022) | | Pain, pictures, workdays | Peak and end count heavily, **about as much as the average.** How long it lasted: nothing |
+
+**I had leaned on my own table harder than it will bear** *(added 1 January, 00:42, on going back to the figures).* One piece of music at a time, this is what peak and end add once the average is known:
+- Schäfer, 54 people: something real. The average weighs 0.59, peak and end together 0.26.
+- Svanås-Hoh, first study, 63 people: between nothing and 6 parts in 100, and for two pieces of the six nothing to be told from chance.
+- the same, second study, 60 people: **nothing to be told from chance, for any of the six.** *(In fairness: taken by itself and not after the average, the peak told best for one of these six, and peak with end for another.)* Its authors say that peak and end do not count extra in any steady way, and that the average is what to use.
+- Rozin, 20 people: no telling them apart.
+
+*So one study for, one and a half against, one that cannot say.*
+
+**At last, something about LIKING** *(added 1 January, 00:42; not yet reviewed).* 26 people, and 42 more on line, moved a slider for how much they liked each of 32 pieces as it went, a minute of each, and then gave it one mark. **Where the slider stood at the end told the mark best;** then its average; then its highest. Liking showed within seconds and mostly grew in the way it had begun.
+*Two cautions.* A man who marks his liking as he goes is already summing up, so his last mark may simply be his verdict, and not the pull of the last bar. And nobody changed the order of anything.
 
 **What Rozin does not show** *(mended 31 December, 19:40, on reading it at length).* I had written that moments stronger than the one just before them "counted extra". *That is a term in a formula the authors drew up from ten of their listeners and tried on the other ten. It did no better than a plain weighing of the sum, the peak and the end (0.87 each). So it is not shown,* and it was the only thing in this table that leaned toward a rise within a piece.
 **One small thing there is ours:** a passage played twice through was remembered just as strongly as the same passage once (20 people). *Once it is over, saying it again had added nothing.*
@@ -40,8 +51,10 @@ Asked afterwards how strongly a piece moved them, people answer close to the ave
 **Does it last?** The pull of peak and end was found soon after, and not after some weeks (Geng and others 2013). *It agrees with deep reading: the last counts at once, the first after a day.*
 
 ## 3. Verdict
-**LIKELY.**
-*(That the end and the peak count for extra, over all fields: LIKELY; I first wrote SOLID, before the two studies above. That the same music in rising order is remembered as stronger: THIN, one team, and it leans the right way.)*
+~~**LIKELY.**~~ **In three parts** *(changed 1 January, 00:42)*:
+- **That how strong a piece was, looking back, is mostly its average: LIKELY.**
+- **That its highest moment and its end count for extra: LIKELY over all fields together, CONTESTED for a piece of music.**
+- **That the same music in rising order is remembered as stronger: THIN,** one team. **That the end tells most for liking: THIN,** one team, and it may be only how they were asked.
 
 ## 4. About the hearer, or about particular music?
 About the hearer. It is found with songs of many kinds, with pain, and with smells. *Nearly every piece was unknown to the listeners. Rozin used some famous ones and did not take them apart. Nobody has tried music known by heart.*
@@ -51,16 +64,18 @@ About the hearer. It is found with songs of many kinds, with pain, and with smel
 
 *Candidate, for the writer to grant or refuse. I do not add it:*
 
-> **"When a song is over, what stays with a listener is how it was on the whole, and above that its highest moment and how it ended."**
+> ~~**"When a song is over, what stays with a listener is how it was on the whole, and above that its highest moment and how it ended."**~~
+
+*Withdrawn 1 January, 00:42. What is left of it, "how it was on the whole", has no order in it and would give the equation nothing.*
 
 ## 6. What mathematics it would allow
-**An arrow, and a small one. No middle.**
+~~**An arrow, and a small one.**~~ **For music, perhaps no arrow at all** *(1 January, 00:42; see the line under the formula).* **No middle.**
 
 Let m be how strongly he is moved at each moment. Then
 
     what he says afterwards  =  (the average of m)  +  a × (the highest m)  +  b × (the last m)
 
-with a and b above nothing. *(I give the shape only. The studies' weights are theirs.)*
+with a and b above nothing. **For music, 1 January, 00:42, a and b may be nothing at all. Then only the average is left, and by (a) below an average has no order in it and no arrow.** *(I give the shape only. The studies' weights are theirs.)*
 
 **(a) If each line moves him the same wherever it stands,** the average has no order and neither has the highest. **Only the last term has an arrow, and it asks for one thing: end on the strongest.** How the rest is laid does not matter.
 
@@ -94,4 +109,4 @@ with a and b above nothing. *(I give the shape only. The studies' weights are th
 ~~**Ask of arrow of time and research vectors:** 6 (b), that the average while it lasts wants the strongest first, and the peak and the end want it last. Please try to break it.~~ *Answered.*
 **Deep reading** (17:23): it sits with 06:12 if it says *just afterwards.* It does.
 
-**Sources.** Svanås-Hoh, Sanchez and Tsay 2023, doi 10.1037/aca0000474 (open copy at UCL and CORE). Schäfer 2014, doi 10.3389/fpsyg.2014.00911. Rozin 2004, Music Perception 22(1):15 (open copy at West Chester University). Scharbert 2025, European Journal of Personality. Strijbosch 2019 (PMC6668632). The rest by name and year, found through Consensus.
+**Sources.** Svanås-Hoh, Sanchez and Tsay 2023, doi 10.1037/aca0000474 (open copy at UCL and CORE). Schäfer 2014, doi 10.3389/fpsyg.2014.00911. Rozin 2004, Music Perception 22(1):15 (open copy at West Chester University). Scharbert 2025, European Journal of Personality. Strijbosch 2019 (PMC6668632). The 2025 study of liking, "A Shared Neural Network for Highly Liked and Disliked Music", bioRxiv 2025.01.20.633989. The rest by name and year, found through Consensus.
