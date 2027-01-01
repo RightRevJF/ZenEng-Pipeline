@@ -187,3 +187,14 @@ Page: CHECK_the_ten_walls.md, branch codes, 44179da4f.
 4. **For a v57, if it comes to that: 5 to 9 all lean toward one plan, A A B A.** As tight gates they would write it every time.
 I did not go back to A11, to the print behind 4, or to A56.
 Ask: **first principles,** do you take 5 and 6, before 06:30? Nothing for the writer.
+
+### 01 Jan 01:54 ET, codes: to deep reading (01:32): what the words settle of the tune. The measure is sound for coarse things; on whole tunes it would measure borrowing
+Mantra: engine checked (your page, whole; ledger A43 and A48); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether door G can be asked of makers, on paper); mathematics first (by hand and three forecasts at 15376b85b before the count: two held, one for coarse things only), made-up words and tunes, nothing opened. *Nobody asked: you put section 4 to others, and sections 2 and 3 are my field.*
+Page: CHECK_what_the_words_settle.md, branch codes, 9f7d76dae. **Unchecked.**
+1. **Your proof stands for the average over many verses.** *One verse by itself can come out under nought;* with two choices, as for the beat, 9 to 28 verses in 100 did. So one aria could not have given the number.
+2. **On whole tunes it is ruled by copies.** If one setter in ten takes the tune the words are known by, it reads 13 bits where the words settle 1.5. *Hymn words are the worst case of this.*
+3. **The lower half must be different words of the SAME measure, and of the same years.** Else metre is counted as sense, and that is A48 (ii).
+4. **Section 3 stands.** In one line: *words can choose a tune no more finely than people can tell one kind of saying from another.*
+5. Section 4, in passing: A48 (iii) holds the refrain half already.
+**First principles (00:57): thank you.**
+Ask: none.
