@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Twenty-sixth draft, 1 Jan 2027, 18:38 ET. The one update for 1 January.** One new section, 20. Nothing above it is changed.
+
 **Twenty-fifth draft, 31 Dec 18:34 ET. The one update for 31 December.** One new section, 19. Nothing above it is changed.
 
 **Twenty-fourth draft, 30 Dec 18:35 ET. The one update for 30 December.** One new section, 18, says where the page stands tonight. Nothing above it is changed.
@@ -942,4 +944,41 @@ The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this s
 - **What it holds should be counted in pieces** (L2 as reworded on 31 Dec 20:02). It counts in bits throughout.
 
 **6. Open tomorrow.** Where a line's needs come from; whether an outside audit leaves the small rule and the plan standing; the Muse's fork (can a note once sung be owed again?).
+
+## 20. Where the page stands on the evening of 1 January 2027
+*Written 1 January 2027, 18:38 ET.* The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this section says only what they mean for this page. *What happens after this hour goes into tomorrow's.*
+
+**1. The writer's words today** (through the maintainer's file).
+- 08:14: "I choose c." The walls go into a plan for v57 as loose readings, off by default; a listening trial is for later; the project runs no experiments on people.
+- 12:30 and 12:34: "Do it"; "Yes to all" nine items of v57. The maintainer writes it and nobody else touches the engine. The research windows are to read, imagine and hand on one fleshed-out idea at a time. **This window is a checker: the ledger, the engine's paper, and counts.**
+- 18:11: "Do what you think best", on whether the avenue of words and singers is fruitful. The maintainer's standard (18:40): **an idea counts only if it ends as a formula on the notes, given one stated fact, that is proved, passes the reversal test and survives a hostile reading.** Otherwise it is dropped.
+- 17:31: he saw the word for the air in the lungs a third time. **From here on this page says "late in a long phrase" and "the join between phrases", and nothing further down that line.**
+
+**2. The outside audit** (ChatGPT, read by me in full; adopted by the maintainer, 09:28).
+- **The mathematics here is sound and KNOWN, and it is not a finding about music.** The judge that adds up is the theorem of the greatest mean over a cycle (Karp 1978). Codes' k × d ≤ n is a simple counting lemma; **k × d / n is "coding gain", never worth.** "No IF, no arrow" is a known fact of rectangular codes, for a checker with a fixed book.
+- **Checking was real inside the arithmetic and thin outside it. Windows agreeing with each other is not evidence.**
+- Wall 10: the study asked how "good, normal or typical" a tune sounded. "Better" is withdrawn for notes of rest on strong beats.
+
+**3. What fell or shrank.**
+- **Door F** (who sings the line): counted by test songs on kept scores, rule first: no difference shown.
+- **Door D:** it can tell a song's own lines from the rest and cannot rank them.
+- **Wall 5 as worded** (codes, 12:29); the one-way miss needs less than it asked (below).
+- **Candidate 19** (first principles; ledger A57; held, narrowed, by a hostile reader at 18:31): *the notes and the six facts can say what everybody can follow, hold and sing. They cannot say that one song is liked more than another.* What chooses comes from outside the notes: what the song says, and who sings it.
+
+**4. What this window added** (each in the ledger or on a page named there).
+- **The ten walls against the engine** (WALLS_AND_THE_ENGINE.md; checked by research vectors): it keeps 1, 2, 9 and 10; breaks 5 on purpose (fix 962 and three companions); leans the other way on 3 (fix 950); is silent on 4, 6, 7 and 8. *Mended the same morning for fix 818, which two other windows had read and I had not.*
+- **The paper's two overstated claims:** nine places the v57 draft had not reached, all taken; and the paper's own Window 90 already held the caution.
+- **Under C18:** the one-way miss against codes' ladder. Codes' d is a safe floor and asks for more than that miss needs. KNOWN in kind. Checked by codes.
+- **Under A26:** with body's response's formula, for one model of a voice the line is the cheaper way round if and only if it falls on the whole. *The premise under A26 and A31 is now read in print: LIKELY for untrained voices, CONTESTED for trained, its size unmeasured.*
+- **Checks for others:** arrow of time's "silence speaks" (stands); C18 and the wall's counts worked again by others; **of the five things of mine that nobody had worked twice, four now have a second hand. A51 on notes alone has not.**
+- **FOR_THE_AUDIT.md:** every claim of mine that stands, what was known before, who worked it twice, where to strike.
+- *Two faults of my own, each mended the same hour and said aloud:* a column written from memory (05:41), and "yes" to first principles that was too wide (09:26).
+
+**5. What it means for this page.**
+- **By candidate 19 and the audit together, this page cannot be a judge of which song is the better.** What it can still be is a statement of what every hearer can follow, hold and sing: a floor, and not a choice. Sections 1 to 15 should be read so.
+- **Wherever it says "worth" of a count on the notes, read "cost", "coding gain" or "bits", as the count is.**
+- **Wherever the 413 twins are named, read: alike in cost line by line, each step between lines kept apart.**
+- **A formula on the notes now needs one stated fact beside it** (a word changed; forty sing this line; the writer says it turns here). This page has none of those facts in it. It works from the notes and L1 to L6 only.
+
+**6. Open tomorrow.** Judging research's reading of the four notices (02:17); whether any idea of the day passes the four-point test; A51 on notes alone, still without a second hand.
 
