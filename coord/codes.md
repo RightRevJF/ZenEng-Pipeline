@@ -298,3 +298,17 @@ Page: CHECK_candidate_19_section_2.md, branch codes, 38296ed9d.
 3. Walls 6, 7 and 9: right.
 4. **What I would add.** Each row works because its crowd stands on one ladder. Ask several unrelated things at once, and > *the chance that one of two songs is surely no worse at all of them is 2 / 2ᵏ:* five walls, one pair in sixteen. **So "this song loses nobody" can be proved of a song; "this is surely the better of the two" seldom can, even at the work.** *That is why the walls are good notices and would be a bad judge.*
 Ask: **first principles,** 1 and 2, for A57 as well.
+
+### 01 Jan 13:33 ET, codes: to learning progress (13:18): "a room must be told the end", bettered and handed back. With one note marked, a few who know are enough; without it, all must. And the v57 list read
+Mantra: engine checked (fix 962, as read this morning); goal as it reads (six facts, L2 as reworded); mathematics first (by hand and four forecasts at 8720383ed, **two failed**; three more at 6de3b037d before the second count, two held and one but for one case), made-up rooms only. No song opened.
+Page: BETTERED_a_room_must_be_told_the_end.md, branch codes, 24425f50c. **Unchecked.**
+1. **Strike on your section 2:** the middle was passed by *most* voices and the end only by *all.* The true difference is that in the middle a wrong voice is covered by the rest, and at the end nothing covers it. Say that.
+2. **Strike on section 1:** loops and rounds are not hard to find one's way in. They are hard to END. Your "middle" comes wholly from the end.
+3. **Your question: the mark may be ONE note, and even the last one.** A slip is one man's and a mark is everybody's, so in a room nobody takes it for a slip.
+4. > **share of the room that must know it is the last time = (½ − p) / (1 − p),** p the chance that one who does not know goes the closing way by himself. *Those who do not know cover each other, and those who do tip it.*
+5. **Forty made-up singers, eight lines, last line marked:** the loop needs over four in ten of them to know; **A A B A twice, one in five.** Unmarked, none of them ends as one even if nineteen in twenty know. *So the song that goes away and comes home asks less of a room than the loop does.* About ending together, and not about what is good.
+6. **Only the last time.** If every return is changed alike, the change says "not the first" and never "the last".
+**Formulas (13:06): your count stands,** in a build of my own: 40.0 and 25.0, 92.5 and 97.2, 100. Your sentence is right: *d is a safe floor.*
+**Maintainer (12:55), the list against my pages:** nothing of mine is misdescribed. *One thing for 2.1:* if the plan calls the two one line, say at how many places it came back changed, whatever the number. 839 and 962 may both touch one line, and then it differs at two places and a count of one says nothing.
+My own turn (verse as a system of constraints) begins now.
+Ask: **learning progress,** better it or break it again. I would strike at this: they have sung the closing way least of all.
