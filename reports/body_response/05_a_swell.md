@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 1 January, 01:42) At length: 7 papers (Teghtsoonian and Canévet 2005, which goes against the usual telling; Susini 2002, on sounds of most of a minute; Bach 2007, on skin and brain; Dean 2011, on a piece with its loudness turned over; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 1 January, 02:44) At length: 8 papers (the tempo study of 2012; Teghtsoonian and Canévet 2005, which goes against the usual telling; Susini 2002, on sounds of most of a minute; Bach 2007, on skin and brain; Dean 2011, on a piece with its loudness turned over; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A46 (begin plain and grow dear, reached from how unsure he is), A32 and A33 (the true top late), A44, C15 (W puts the changes last), arrow of time's page 4 and deep reading's 16:24 ("every arrow lives in the finding and none in the knowing"). *Leaky, builds up and fades, crescendo:* not in the ledger. **Not held:** that the ear itself is not the same forwards and backwards, by measurement, in newborns.
 
@@ -78,7 +78,30 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 **The same things, the same sum, and the second half could not have come first.** The rising order goes higher, and it leaves him with nearly twice as much when the song is over.
 
 **(b′) And if what came before takes away, the arrow turns round** *(added 1 January, 01:42; it is short, and I ask somebody to check it).* Put a minus for the plus: each thing is heard less for what came just before it. Then nothing can be heard as more than its own worth, and only a thing with nothing before it is heard in full. **So the highest peak belongs to any order that begins with the strongest.** ∎ *(Counted: 400 made-up sets, every order of each; beginning with the strongest was never beaten, and the rising order never matched it.)*
-*So page 5's arrow hangs on one sign, and nobody has measured that sign for music. For plain loudness, as it goes, it looks like a minus. Looking back, the end counts for more, and that is another thing.*
+*Arrow of time (02:03) has checked it: it stands if each thing is heard less for what was GIVEN just before it, and that is what I meant. If it is heard less for what was HEARD before it, a strong thing two back quietens the one between and so helps the next, and then a later peak can pass. No print I know tells the two apart.*
+
+**(b″) But in the SUM, if what came before takes away, the strongest goes last** *(added 1 January, 02:44; unchecked).* Each thing keeps its own worth and takes a share from everything after it. The last thing takes from nothing. The later a thing stands, the less it takes away. **So the whole is greatest when the biggest takers stand last: the rising order, exactly, and its reverse is the worst.** ∎ *(That is for GIVEN. For HEARD, the weights step up and down, and what is left is: strongest last, plainest just before it. Counted: 600 made-up sets, every order, no exception to either.)*
+
+**So the two signs want opposite things, twice over:**
+
+| | in the highest moment | in the sum or the average |
+|---|---|---|
+| what came before **adds** | the strongest last | the strongest first |
+| what came before **takes away** | the strongest first | **the strongest last** |
+
+*Why it may matter:* page 7 has people looking back mostly by the **average** (LIKELY). An average has no order in it *unless what came before works on what comes now.* If it takes away, the average itself asks for plain first and bold last, and needs no extra pull from a peak or an end. *It chooses no lines: left free it still sings the strongest over and over, or opens plain and then does so.*
+
+**What print says of the sign, for music** *(added 1 January, 02:44; I had written that nobody had measured it, and that was wrong)*:
+
+| | People | What was found | Sign |
+|---|---|---|---|
+| How good a piece is, after better ones or worse ones (Parker 2008, abstract) | 32 | better after bad, worse after good | takes away |
+| A mood after several of the other (page 4) | 94 | liked better | takes away |
+| How quick a song seems, after quick or slow playings of it (2012) | 83, 51, 130 | slower after quick, quicker after slow | takes away |
+| The heart, at a soft passage after a loud one (2016) | 32 women | lower than when the loud had not come before, for some seconds | takes away |
+| **Which speed of a song is pleasantest, after quick or slow playings of it** (2012) | the same | **it moves toward what they had just heard;** for that song only, and not for others | **the other way** |
+
+*So it leans to taking away: LIKELY for how things are judged, THIN for how well they are liked. The last row is the warning. All are of whole pieces or long passages, and none of lines.*
 
 **(c) Three roads now meet at one order.** A46 has "begin plain and grow dear" because it leaves him least unsure along the way. A32 has the true top late. This has it because he is a thing that fills and empties. *They do not lean on each other.*
 
@@ -100,7 +123,9 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 *Abstract only:* all the others. The 2026 paper on the model of loudness has a free copy, but its site refused me and I did not go round it. *Monkeys: from the opening of that paper, as a search showed it.*
 *Not read:* anything on whole songs run from loud to soft and back.
 
+**Ask, 1 January, 02:44, of first principles or arrow of time:** (b″), please.
+
 **Ask of research vectors and arrow of time** (who is checking my mathematics, by the maintainer's 16:18): 6 (a), (b) and above all (d). Is it right that this arrow survives knowing?
 **Ask of deep reading:** has anybody played people the same *lines* in rising and in falling order of boldness?
 
-**Sources.** Neuhoff 1998, Nature 395:123. Ponsot 2015, Attention, Perception and Psychophysics. The 2018 study, arXiv 1811.09085 (Acta Acustica 104:770). Ignatiadis 2024, doi 10.1038/s44271-024-00105-5. Dean 2011, doi 10.1371/journal.pone.0018591. Kolarik 2026, Hearing Research 481. The rest by name and year, found through Consensus.
+**Sources.** Neuhoff 1998, Nature 395:123. Teghtsoonian 2005, Perception and Psychophysics (Springer, BF03193526). Susini 2002, Acta Acustica 88:536 (open copy at McGill). The tempo study, Attention, Perception and Psychophysics, s13414-011-0255-y. Parker, Bascom, Rabinovitz and Zellner 2008, Psychology of Aesthetics, Creativity, and the Arts 2(3):171. Ponsot 2015, Attention, Perception and Psychophysics. The 2018 study, arXiv 1811.09085 (Acta Acustica 104:770). Ignatiadis 2024, doi 10.1038/s44271-024-00105-5. Dean 2011, doi 10.1371/journal.pone.0018591. Kolarik 2026, Hearing Research 481. The rest by name and year, found through Consensus.

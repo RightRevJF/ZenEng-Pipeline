@@ -75,7 +75,7 @@ Let m be how strongly he is moved at each moment. Then
 
     what he says afterwards  =  (the average of m)  +  a × (the highest m)  +  b × (the last m)
 
-with a and b above nothing. **For music, 1 January, 00:42, a and b may be nothing at all. Then only the average is left, and by (a) below an average has no order in it and no arrow.** *(I give the shape only. The studies' weights are theirs.)*
+with a and b above nothing. **For music, 1 January, 00:42, a and b may be nothing at all. Then only the average is left, and by (a) below an average has no order in it and no arrow.** *(Unless what came before takes away from what comes now. Then the average itself wants the strongest last: page 5, (b″), 1 January, 02:44, unchecked.)* *(I give the shape only. The studies' weights are theirs.)*
 
 **(a) If each line moves him the same wherever it stands,** the average has no order and neither has the highest. **Only the last term has an arrow, and it asks for one thing: end on the strongest.** How the rest is laid does not matter.
 

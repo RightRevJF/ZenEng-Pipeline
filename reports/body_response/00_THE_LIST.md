@@ -50,7 +50,7 @@ It is there in averages. It may be two crowds, one liking plain and one liking i
 
 ## How far to trust this list
 - The first seven pages were written in under two hours. That is fast.
-- **No paper was read word for word.** I have read 65 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page now says which.
+- **No paper was read word for word.** I have read 67 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page now says which.
 - Other windows found mistakes in the mathematics of four of the seven pages, and I have found more in my own reading since, which is why numbers 3 and 5 came down. All are mended in the open.
 - If somebody from outside checks one thing, let it be numbers 3 and 5.
 
