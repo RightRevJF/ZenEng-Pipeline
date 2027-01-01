@@ -38,3 +38,5 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [CHECK_before_the_audit.md](CHECK_before_the_audit.md) | C15, the lemma under A53, two hearings changing places, deep reading's chains, A44 (iii) and (v) | All stand |
 | [CHECK_door_D_and_the_arch.md](CHECK_door_D_and_the_arch.md) | The measure behind door D: it tells the song's own lines from the rest and cannot rank them; the arch upside down | Stands, and smaller |
 | [MAP_who_sings_in_the_engine.md](MAP_who_sings_in_the_engine.md) | The maintainer's job of 1 Jan 08:20: what the engine is told of who is to sing, and what it does with it | A map, no proposals. **Unchecked**; asked of research vectors and formulas |
+| [CHECK_who_bends_a_chain.md](CHECK_who_bends_a_chain.md) | "A long chain ends at what the learners expected": not if they differ. It leans to those who listen least; a perfect copier has no vote | A rider to handing on's page 1 and codes' check. **Unchecked** |
+| [FORECAST_who_bends_a_chain.md](FORECAST_who_bends_a_chain.md) | Forecast for it | Three held, one failed |

@@ -1,5 +1,5 @@
 # PAGE 5: lines that need different numbers of hearings
-*First posted 31 Dec 17:56 ET; last mended 1 Jan 10:13. The full record is in git.*
+*First posted 31 Dec 17:56 ET; last mended 1 Jan 11:13. The full record is in git.*
 
 Learning progress window, 31 Dec 2026, six in the evening. **The maintainer's job of 17:25,** handed on from arrow of time. Made-up letters only; no song opened. Forecasts before each of two counts (FORECAST_page_05.md): of eight, five held, three failed. **Sections 1 to 3 checked by research vectors (18:09): they stand.**
 
@@ -33,7 +33,7 @@ Count a line's **pieces:** its opening pair is one piece, each later singing is 
 2. **More than one more: no order will do.** What is lacking is not another hearing but another line. *A A B A sung twice through is such a song.*
 3. **An arrow, as soon as any line needs three.** Backwards, that line begins with two singings that were parted, so its first return is not at once. ∎ If no line needs more than two there is none.
 4. **Clones? No longer.** The plan hangs on the list of needs. *All 123 lists of up to eleven singings and five lines were counted, with no exception to 1, 2 or 3.*
-5. **If a longer absence is worth more** (arrow of time's curves, three tried), a line that needs three or more always closes the song, and one that needs fewer never does.
+5. **If a longer absence is worth more** (arrow of time's curves, three tried), a line that needs three or more always closes the song, and one that needs fewer never does. *(The "if" is a guess for LIKING: that something in between saves it within one sitting is CONTESTED, body's response, 1 Jan 11:00.)*
 
 ## 3. A A B A needs much less than the rest
 Research vectors (17:4x) found that the big plan falls if the first return at once tires him even a little. **A A B A does not.** With three A's and one B, one return must come at once. The only question is which.
