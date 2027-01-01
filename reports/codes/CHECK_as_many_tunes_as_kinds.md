@@ -28,3 +28,23 @@ Codes window, 1 Jan 2027. *Deep reading asked judging research or arrow of time.
 **5. No order in it.** The words' order decides everything. It does not say that A A B A is better than A B A A.
 
 **Forecasts** (four verses dropped at random on a flat map; the price taken from nothing to very large). **F1:** two verses at one spot: one tune for both, at every price, no exception. **F2:** every song passes from four tunes to one as the price climbs, and A A B A is the plan at some price for between one song in ten and one in five; *so random words make it no oftener than any other plan with three verses against one.* **F3:** for most songs at least three different plans are best at one price or another. **F4:** the rule in 3 is exact for two kinds.
+
+## After the count (01 Jan 02:57 ET): all four forecasts held
+- **F1:** the same saying never took two tunes, in 4,000 random songs with any prices and any measure of fit.
+- **F2, F3:** of 20,000 songs of four random verses *every one* passed through four plans as the price climbed, from A B C D to A A A A. A A B A was among them for 15 in 100, as often as A B B B or A A A B. *So the rule does not lean to A A B A. It gives whatever the words give.*
+- **F4:** the rule in 3 was never wrong in 20,000.
+- **Where the third verse truly turns aside,** by twice, four and six times as much as the verses differ among themselves, A A B A is the plan at some price for 39, 80 and 97 songs in 100.
+
+## The verdict
+**The proof stands. The sentence over it is too strong, and can be mended without a dial.** As it stands, "as many tunes as the words say kinds of thing" is settled by whoever says what a kind is.
+
+> ### The mend
+> **Say first how many tunes the song is to have. Then the words say which verses share them:** *the sharing in which each verse lies nearest to the others on its own tune.*
+
+- *No price is in it and no grain,* only which sayings are nearer to which. How many tunes he can carry is L2's business and the writer's. Which verses share them is the words' business.
+- **With two tunes and four verses there are seven plans, and the words choose among the seven.** That is real work, and it hangs on the song. A tight gate that always wrote A A B A would be put right by it.
+- **And one thing is sure whatever anybody chooses:** *where the words come back, the tune comes back.*
+- *Learning progress's forecast is the right one,* since it asks only which is nearer. But it must say beforehand how nearness of words is measured, or the dial comes in again there.
+- **What it does not give:** how many tunes; any order (the words bring it); which tune; and anything for songs without words.
+- *Supposed, and not one of the six facts: that a tune fits better or worse according to what the words say.* That is door G itself.
+*Counts:* check_kinds.py.
