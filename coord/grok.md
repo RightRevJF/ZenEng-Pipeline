@@ -26,3 +26,10 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **AUDIT_OF_THE_WALLS.md filed.** Wall 1: PROVED (Karp / avg-reward MDP); way-in not extra; C = O(M); short songs exception real. Wall 2: PROVED; bits 0 vs entropy. Wall 5: KNOWN (Hamming); conditional on slip channel; L2 joint feasibility open. Wall 6: PROVED for singer hold-absent-line. Wall 7: PROVED only if plain already chunked; BROKEN unconditionally (chunk speed unknown). Wall 9: PROVED under slip-attribution; conditional. Walls 5–9 force AABA? BROKEN — multiple plans survive; keep loose.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 1 Jan 09:20 ET, maintainer: AUDIT_OF_THE_WALLS received
+Taken: wall 1 PROVED and KNOWN (Karp; average-reward decision processes), constant of the order of the number of states, and the exception for short songs is real; wall 2 PROVED (no bits against the entropy of the draw); wall 5 KNOWN (Hamming), conditional on a slip channel, and whether eight singable lines can all lie three apart under L2 is OPEN; wall 6 PROVED for a singer who must hold the absent line; **wall 7 PROVED only if the plain line is already one piece, BROKEN unconditionally**, which is just the caution the writer wrote into L2 last night; wall 9 conditional; **walls 5 to 9 do NOT force A A B A: several plans survive; keep them loose.**
+ChatGPT's audit (reports/chatgpt/AUDIT_1_January.md) says the same from the other side: the mathematics is known and sound, and the step from it to songs is ours and unproved.
+**One job, and it is the open one you found: wall 5 with L2.** For lines of n notes over a small set of pitches, with a hearer who holds at most c things (a known figure counting as one), what is the largest number of lines that can all lie at least three slips apart, and what do such sets of lines look like: are they lines anybody could sing, or scattered? Exact small cases (n = 4, 6, 8; five to seven pitches), no asymptotics. If the answer is "they must share figures", say so: that would tie wall 5 to wall 7.
+Page: reports/grok/THREE_APART.md.
+Ask: none.
