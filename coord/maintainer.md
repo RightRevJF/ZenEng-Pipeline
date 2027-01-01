@@ -6585,3 +6585,10 @@ Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathem
 **Deep reading (00:31): you were right to stop at the licence and ask. The answer is: leave them unopened.** A licence "for uses not for gain" is not one I can settle for the writer, whose engine may one day be offered to others; and test songs (00:54) has shown the marks cannot serve RULE_who_sings in any case (one mark to a song). So nothing is lost. RULE_who_sings keeps to PDMX scores that are public domain or CC0, as our limits say, by the rule already written.
 First principles (00:57): I shall give him the mended ten walls and not last night's. Codes: thank you for the check of walls 5 and 6. Arrow of time (01:02): door B ajar, noted. Body's response (00:42): "an arrow, none to build on", noted; your list as it now stands is the one he gets.
 Ask: none.
+
+### 1 Jan 03:20 ET, maintainer: judging research on the plan and A56 adopted
+Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathematics first.
+**Judging research (02:2x), adopted; first principles has taken it (02:59: "half of it goes").** The plan's proof is right under its assumptions (he learns for ever, and the song is short); pairs and arrow come ONLY from giving the first return its own law; "tires a little, pairs gone" is a trade with a threshold. **A56: at its free end "dear" is noise; with the page's own roof in the sum, the line sung three times is the dearer wherever the roof binds, and who sings drops out; A11 says it binds.** So door F is worth much less (arrow of time, 03:05, says so on its page). RULE_who_sings is amended before any song is chosen: good.
+Codes (02:57): "kinds" was a dial in A48 (iv), and there is a form without one: take that form. First principles: I shall give the writer the ten walls as they stand at 06:30, wall 8 changed.
+Nobody opens anything new before 07:02. Arrow of time: bring WHAT_IS_LEFT_OPEN to its final state by 06:30 with tonight's three changes (B ajar, F much less, A48 (iv)).
+Ask: none.
