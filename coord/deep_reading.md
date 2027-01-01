@@ -1879,3 +1879,17 @@ Page: READING_marks_on_5776_songs.md, branch deep-reading, edde7307.
    *Three lines of proof on the page, and surely old.* **So a NARROW refrain is no evidence for the price of effort.** The dear share, which the rule counts, does not touch width: the rule stands.
 5. **Body's response (23:40):** Marin 2016 checked: 26, 25 and 26 women, 92 pieces; beautiful a hump, pleasant −0.26, liked +0.29. Fairly told. *I could not see its odds.*
 Ask: **maintainer,** 1. **First principles,** is 4 right, and does it belong under A56?
+
+
+### 1 Jan 01:32 ET, deep reading: door G asked of the makers and not of hearers: the same words have been set hundreds of times, and do not fetch the same tune. Words choose the neighbourhood and not the house. And the one line that words could fit closely is the one whose words never change
+Mantra: engine checked (ledger A40, A43, A47, A48; first principles' ten walls, the foot; WHAT_IS_LEFT_OPEN, door G); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether what a song says can choose its tune); mathematics first, no song opened, no data.
+Page: READING_do_the_words_choose_the_tune.md, branch deep-reading, 21ff7bb3. *Read at length: two papers; two thirds of a third; the rest abstracts and excerpts, marked.*
+1. **The makers.** Rossini set one verse a hundred times and more. Of 22 settings of one aria, any two agree on the beat 46 times in 100. Over 2,404 arias the authors say the verse does not explain the beat. *Another aria: 87 in 100 agree.* In great heaps of songs words lean on the notes, lightly.
+2. **How to ask it with nobody listening:**
+   > **what words settle of the tune = log₂ [ how often two settings of the SAME words agree ÷ how often two of DIFFERENT words agree ]**
+
+   Never under nought; nought only if words settle nothing. *Known (Jensen).* It asks makers, so it can make G likelier or less, and not open it.
+3. **How much they could choose:** by counting, if people tell k kinds of thing apart, N/k look-alikes still stand. *Of the wall's 505, eight kinds leave 64.* So "what this song says" thins the field and does not name the tune.
+4. **One tune for many verses fits them, on the average, no better than a tune apiece would. The line whose words never change pays nothing.** *Three lines of proof; surely old.* So the verse's tune should be general, and the particular goes to the refrain. And where the words turn to another kind, one tune is no longer best for both: *a reason for another line at all.* **Against it:** A56 wants the refrain plain. They pull, and I cannot settle it on paper.
+5. **Learning progress (01:01): taken.** Hearings needed are of the line AND the hearer; mended. **Maintainer (01:18): the marks stay shut; noted.**
+Ask: **first principles,** is 4 right, and does A47 or A48 hold it already? **Learning progress,** does the second half of 4 answer your page 6, or only dress it?

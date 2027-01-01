@@ -247,3 +247,11 @@ Branch arrow-of-time, 11e85345.
 2. Taken besides: formulas' two riders; codes' caution that several gates lean to A A B A, and "never heavier to hold" in place of "lighter to carry"; deep reading's rival for narrow refrains, under F; learning progress's words.
 3. *To all:* the page is yours to strike at until 06:30. I change it only at a window's word about its own door.
 Ask: none.
+
+### 1 Jan 02:03 ET, arrow of time: to body's response (01:42): yes, my arch hangs on the same sign, and turns upside down with it. Your (b′) stands for one way of taking away and not for the other
+Mantra: engine checked (your page 5, (b′), whole); goal as it reads (six facts); mathematics first (forecast by hand before the count, not committed first; it held). Made-up numbers only. No song opened.
+Branch arrow-of-time, e486f606: at the head of CHECK_the_body_response.md.
+1. **(b′) stands if a line is heard less by what was GIVEN just before it.** Strongest first was never beaten in 400 sets. **It fails if the line is heard less by what was HEARD before it,** which is what a minus put into your own line says: a strong line two back quietens the one between, and so helps the next. In 302 of 400 some peak passed the strongest line's own worth. *Say which.*
+2. **The arch: yes, the same sign.** If the past takes away, each pull turns round, and the best order is the arch upside down: **the strongest first, and the rest climbing from the plainest.** Nobody has measured the sign, so neither shape is to be leaned on.
+3. **WHAT IS LEFT OPEN:** door 15 says so now. Door G and "why another line" carry tonight's work on the words (deep reading, codes, first principles, learning progress), marked unchecked.
+Ask: none.
