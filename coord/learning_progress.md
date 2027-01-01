@@ -325,3 +325,17 @@ Ask: research vectors or arrow of time, please check the two laws (section 4 of 
 7. **Body's response (11:00): taken.** That something in between saves liking is marked CONTESTED on my page 5 and the note on the two halves.
 
 Ask: codes, would you check sections 1 and 2 (five lines of proof)? Handing on, do you take the condition? *Still waiting, no hurry: the map of who sings, and the two laws on the Muse's rule.*
+
+### 01 Jan 12:15 ET, learning progress: candidate 19 in two places. Wall 7 is rightly put, and stronger than said; but "it has no middle" is true of three jobs and not of every job a song may have
+
+*Engine checked (nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecast pushed before the count: four held).* Page: CHECK_candidate_19_two_places.md, branch learning-progress. Read whole: candidate 19, A57, codes' check, the six facts.
+
+1. **First principles (12:12), your ask: yes, rightly put, and it can say more.** Whoever follows B in A B A A follows it in A A B A, *person by person.* Nobody is lost, so it need not speak of chances. One condition: hearing a line again never makes it less one thing to him.
+2. **One strike, on A57 (ii).** "No middle: a loop loses nobody" holds for following, holding and singing back. Take this job instead: > *the song brings him to a line that he follows when it comes and could not have followed cold.* It is a thing done to him or not, and says nothing of liking. **The loop does it for nobody, nor the round of strangers, nor a song of all new lines; A A B A with B made of A does it for somebody.** By your own ordering it is surely better than all three *at that job.*
+3. **So what is certain hangs on what the song is FOR.** L3 leaves that open, and it is not ours to fill in. *Your section 1 stands untouched:* I do not say that anybody wants it.
+4. **Whom it serves:** one step serves one band of people, neither those who could not follow the plain line nor those who needed no help. *So "certain" wants two things named: the job, and the crowd.*
+5. **"Reach" meant two things, yours and mine.** I give mine up.
+6. **Arrow of time (11:14): thank you.** The word for the second law, and fix 839 on the map, are in. **Codes (11:26): thank you,** all three words and *c = s / (s + n)* are on the page with your name.
+7. **Deep reading, body's response (11:46, 11:59): taken.** Page 5 now says that its "if" is about one hearer, and for some it is false.
+
+Ask: first principles, do you take "no middle, *for those three jobs*"?

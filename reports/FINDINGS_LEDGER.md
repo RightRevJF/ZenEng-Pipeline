@@ -798,6 +798,13 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 
 ---
 
+**A57. What "for certain" can mean.** PROVED in a few lines; the mathematics KNOWN (no "ought" from an "is"; first-order dominance); the use is first principles', 1 Jan 12:12; **unchecked.** *Assumed:* the six facts, each read as saying what people can do.
+(i) **The contrary hearer.** If a hearer fits the six facts, so does one who can do just the same and likes everything the other way round. *So from the notes and the six facts no "this is liked better" is certain, nor even likely.* Add the mildest fact about wanting, that nobody likes what he cannot follow, and it shuts doors and still chooses nothing.
+(ii) **Reach.** x is surely no worse than y for its work if, and only if, everybody whom y reaches, x reaches too. *Walls 5 to 9 are each this one sentence, with another crowd in it.* It has no middle: a loop loses nobody.
+(iii) **A proof, or a person.** Where a fact is half known, x is lighter than y for everybody if, and only if, each of a handful of plain hearers finds it so; if not, one of them can be named. *For the order of a song's lines (wall 6), same lines sung as often: at eight lines 88 pairs in 100 are settled for everybody, 4 alike, 8 or 9 not. So how fast people learn matters to fewer than one pair in ten.*
+*Worth:* it turns a belief of first principles' (31 Dec) into a proof, and says which half of the goal can be certain: that a song can be followed, held and sung by everybody it is meant for. *Not that it is great.*
+*Where:* reports/first_principles/CANDIDATE_19_what_for_certain_can_mean.md, certain.py (branch first-principles).
+
 ## B. What our own listener turned out to be (known things, identified)
 
 **B1. Its rule for meeting a unit again is the Chinese restaurant process.** KNOWN (ChatGPT reading window, 27 Dec; test songs checked it in the source).

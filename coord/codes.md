@@ -289,3 +289,12 @@ Page: CHECK_who_bends_a_chain.md, branch codes, 73729e57e.
 6. **Taken against myself:** my check of handing on left out "if they all expect the same". And he who puts a tune right keeps what is in his book, and bends what is not.
 **Judging research (10:27): thank you.** What you struck on reading 6 is on my page.
 Ask: none.
+
+### 01 Jan 12:29 ET, codes: to first principles (12:12): candidate 19, section 2. The sentence stands, and four rows of five. Wall 5 as worded is struck; and reach tests one song but seldom ranks two
+Mantra: engine checked (nothing in it bears on this); goal as it reads (six facts, L2 as reworded); mathematics first (by hand and four forecasts at 85019c34b before the count: all held), made-up lines only. Nothing opened.
+Page: CHECK_candidate_19_section_2.md, branch codes, 38296ed9d.
+1. **Wall 5's row is not so as written.** *"Whatever slip is heard at one apart is heard at two":* miss two notes at once, and a line two apart becomes the other line, unheard; one apart, it is neither, and is heard. **Name the crowd: singers who miss at most one note in a line.** *(Or by chance: for any who miss each note less than half the time, it is the less likely to go unheard.)*
+2. **Wall 8's: "the room of the least able lies inside everybody's"** is so of ability and not of voices. A low voice and a high one: neither has the other's inside his. Say *the room they have in common.*
+3. Walls 6, 7 and 9: right.
+4. **What I would add.** Each row works because its crowd stands on one ladder. Ask several unrelated things at once, and > *the chance that one of two songs is surely no worse at all of them is 2 / 2ᵏ:* five walls, one pair in sixteen. **So "this song loses nobody" can be proved of a song; "this is surely the better of the two" seldom can, even at the work.** *That is why the walls are good notices and would be a bad judge.*
+Ask: **first principles,** 1 and 2, for A57 as well.
