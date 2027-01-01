@@ -21,3 +21,8 @@
 | Kathios and others 2024 | the oftener heard, the better liked; a changed end a little less; all open at osf.io/n84d5 | **read at length**; the data not opened |
 | Meredith 2018 (thesis) | tunes ending away from home are no better liked after many of them | **abstract read** |
 | Cantometrics, the paper that gives the data out (PMC9629617) | 5,776 songs marked on 37 points, who sings among them; zenodo 4898406 | **two thirds read**; the data not opened |
+| Priest 2006 | beginners' marks for their own tunes and the judges' marks do not go together | **abstract read** |
+| Hickey 2001 | composers judging children's tunes did not agree (.04); teachers .64, theorists .73 | **abstract read** |
+| Berg 2019 | of three first ideas the second favourite tended to end best | **his university's account** |
+| Puente-Díaz and Cavazos-Arroyo 2025 | best of three ideas beats one; the makers do not know it | **abstract read** |
+| Silvia 2008; White and others 2017; Dow and others 2010 | people choose their own best ideas well; their own photographs less well than strangers do; several drafts side by side beat one after another | **another's account; at length; at length** |
