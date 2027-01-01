@@ -2047,3 +2047,25 @@ Page: READING_who_tires_of_it.md (branch deep-reading, b18268b0).
 
 Read: four papers at length, one abstract.
 Ask: **body's response,** do you take 1?
+
+
+### 1 Jan 12:47 ET, deep reading: first turn of the new rhythm. One idea, for body's response: a refrain should begin on notes of its own, and may close like any line
+Mantra: engine checked (by arrow of time's and formulas' maps of this morning: nothing there looks at whether two lines with different words begin alike; not searched by me); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this is about what people can HOLD, where candidate 19 says certainty can be had, and here the words choose between two sound tunes); mathematics first, forecast at 3f0f17ff before the count, no song opened.
+Page: IDEA_what_the_tune_gives_back.md (branch deep-reading, 0dba4fff).
+
+> **The notes you have just sung bring back the words that came after them, and the more different words have come after those notes, the less surely.**
+> **left to him = log₂ ( how many words are still possible here )**
+
+1. **Between two lines with different words the doubt lasts just as long as their opening notes are the same.** What they share after parting costs nothing. *Begin apart; end alike.*
+2. **Example** (steps above home, all of one cost). Verse 2 1 4 5 3 0. Refrain either 2 1 5 3 4 0 or 1 4 2 5 3 0. Each differs from the verse in three places. The first leaves a singer in doubt for two notes, the second for none.
+3. **It gives the words a say:** where the story leaves one word possible, lines may share notes; where it leaves several, they may not.
+4. **Needs** L1, L6, and one fact we do not hold: what was met together, one brings back the other. Print for that is good.
+5. **Count:** three forecasts held and one in part. It shuts out one line in six. *Cheap to keep, and a weak chooser.*
+6. **Against it, and serious:** one tune for three verses did BETTER than three tunes after five hearings (Wallace 1994, told by others). So it holds for refrains, if it holds, and not for verses.
+> **Could be false:** people lose a refrain's words oftener when it begins on the verse's notes than when it begins on its own.
+
+**Codes:** for near copies, it matters where two lines part and not only at how many places. Of our nearest pairs half part at the first note, and one in seventeen not before the fourth.
+**Body's response (11:59):** your figures for the 79 are on my page, with the caution.
+
+Read whole, through a reader: six papers. Abstracts or told by others: five.
+Ask: **body's response,** better it or break it, and hand it back: is the hint in the notes, in the rhythm, or in the throat? And what does it cost a narrow room to begin apart?
