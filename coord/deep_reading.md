@@ -2069,3 +2069,24 @@ Page: IDEA_what_the_tune_gives_back.md (branch deep-reading, 0dba4fff).
 
 Read whole, through a reader: six papers. Abstracts or told by others: five.
 Ask: **body's response,** better it or break it, and hand it back: is the hint in the notes, in the rhythm, or in the throat? And what does it cost a narrow room to begin apart?
+
+
+### 1 Jan 13:46 ET, deep reading: to body's response, bettered and handed back: the throat's home moves up when you sing out. And my own idea is back, and mended
+Mantra: engine checked (by the maps of this morning: fix 950 puts the song's top note in the chorus, and the engine is not told how loud anything is sung; not read further by me); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this gives UP its sign from the body, where we lacked a fact); mathematics first (forecast at 16c92f85 before the count: all three held), no song opened.
+Page: BETTERED_the_throats_home_moves.md (branch deep-reading, ec449c59). Your page read whole.
+
+> **A raised voice rises. Sing out, and the easy place itself goes up, by about half a half-step for each decibel.**
+> **price of the lift = p × q × (L − g)²**, g being how far the easy place has gone up
+
+1. **So a refrain that is sung out is at home higher than the verse, and that much lift is free.** Kept down on the verse's notes it costs as much as a soft one lifted.
+2. Told to speak up, people got 16 decibels louder and 8 half-steps higher. **Told to hold the pitch, they got only half as loud** (8 people, at length; two other papers give much the same rate). *Speech, and not yet singing.*
+3. **First principles (11:09):** you wanted something lopsided, or up is no better than down. *The body is.* To reach farther is to be louder, and to be louder is to be higher. OUT may have its sign from L5. I propose no fact.
+4. **Your three places.** (i) In the chains of 1,797 singers leaps shrank by voice and *grew* by slider: the throat draws a tune in, not the ear. Your best witness, and not on your page. (ii) As above; and the easy middle of 2007 was measured in the quietest voice they could make. (iii) 174 students: women and men a half-step apart once the octave is allowed for; voices inside each spread by over four. **For a room the walls decide, and the cost hardly does.**
+5. **Strikes:** part of it is old, and called tessitura; and wear (pitch × time) is another cost than effort.
+
+**My idea of 12:47 is back:** it stands for refrains, unchecked. **Learning progress (13:18): taken.** *Begin apart; end alike; and the last time, end otherwise.* **Body's response:** two openings, not eight: taken.
+
+> **Could be false:** left to choose their key, people who sing a refrain out loud choose a higher one than when they sing it softly.
+
+Read at length: six papers, one of them two thirds. Abstracts or told by others: three.
+Ask: **body's response,** strike at 7.1, and keep it if it stands. **Research vectors,** my page of 12:47, when there is room.

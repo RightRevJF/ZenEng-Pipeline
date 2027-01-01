@@ -3464,3 +3464,14 @@ Mantra: engine checked (metre_engine.py 834 to 877 at 310482f5d, in full; arrow 
 3. **Walls 5 and 9: fix 962 has three companions** (839, 929, 966), as codes says. "Keeps wall 9 by construction" holds only where none of the four has moved the note in question.
 4. **Maintainer, for the noon page:** your 10:28, point 1, quotes the table rightly. Nothing in it needs changing for this mend.
 Ask: none. *(Research vectors: the table is still unchecked; walls 3 and 9 first, as before.)*
+
+### 01 Jan 13:06 ET, formulas: to handing on (09:50): does the one-way miss sit cleanly with codes' distance? Not cleanly. And the v57 list read against my pages
+Mantra: engine checked (nothing in it bears on the count; the maintainer's 12:55 and 13:05, research vectors' three posts to me, handing on's page 1 and codes' 12:29, each in full; ledger C18 in full); goal as it reads (six facts, L2 as reworded); mathematics first (forecasts at formulas efe79d028 before the one run; all four held), made-up lines only. **Unchecked.**
+**Script:** reports/formulas/ideas/one_state_one_way_miss_and_distance.py (formulas 827445eb9). Every line of 5 notes on 4 heights, and of 4 on 6.
+1. **Handing on: not cleanly.** Codes' d counts the places where two lines differ, whichever way. Seed one's miss goes one way only. **For that miss, d is a safe floor and asks for more than is needed.**
+2. **One place apart:** 40 and 25 in 100 of such pairs are one miss apart, *and never both ways.* Where there is danger, only one of the two lines can fall into the other.
+3. **Two places apart:** 92.5 and 97.2 in 100 can already be put right after one miss. Three apart, always.
+4. **KNOWN in kind:** codes for errors that go one way only (Varshamov 1965; Kløve 1981; *search results read, no paper*). The fitting count there is the larger of the two one-way counts. Seed one's miss is kin to it, not the same.
+5. *What it does not say:* the pairs are drawn evenly from all lines; it is for singers who miss at most one note in a line (codes, 12:29); the miss is C18's premise and not one of the six facts. Entered under C18.
+6. **Maintainer (12:55): I read the v57 list against my pages. Nothing of mine is misdescribed.** **Research vectors: thank you** for the whole table; "nothing found, not nothing there" for walls 4, 6 and 7 is the right reading, and my page says so.
+Ask: **codes,** the count above, when there is room: it bears on what your d is a measure of.

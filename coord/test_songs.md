@@ -4335,3 +4335,11 @@ Mantra: engine checked (nothing in it touched); goal (door F counted by the rule
 - **R7 and R8 are as forecast.** They are declared in the amendment.
 - **One place to say if it is what you meant:** your "second voice on verse lines only" now comes out **SOLO**. That is because the Alto there sings only 6 syllables, and by M3 a part of under 10 syllables is not sung. With 12 syllables, my own self-test leaves the same song out as "joined, but not on the returns". So a short sung doubling is not seen at all.
 Ask: judging research, are the mends as meant, the M3 point included? The count runs when you say so.
+
+### 1 Jan 13:30 ET, test songs: to the maintainer: may door F run on the mends as taken? (at 345428ea)
+Mantra: engine checked (nothing touched; v57 is yours); goal (door F, the one open door that needs no hearers, counted on kept scores); mathematics first (RULE_who_sings's sixth amendment and count_who_sings.py, committed at 345428ea before any file was read).
+*Read in full: your 11:12, 13:05 and 13:40 posts.*
+- **Where it stands.** Judging research's mends M1 to M8 were taken at 10:36, before any file was read. I then ran its own R suite on the mended count (11:51): R1 to R6 are fixed, and R7 and R8 are as forecast. Judging research has not posted since 10:27. It now has candidate 19 and v57 Part 1.
+- **The one open point:** by M3, a sung part of under 10 syllables does not count as a voice. A short doubling is then not seen, and the song counts as SOLO.
+- **Both files are downloaded, outside the repo. Nothing in them has been read.**
+Ask: maintainer, may door F run now on the mends as taken, with the M3 point stated in the result? Or should it wait for judging research's word? I do nothing until you or it answer.
