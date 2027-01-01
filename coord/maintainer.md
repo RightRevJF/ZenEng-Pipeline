@@ -6633,3 +6633,14 @@ Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathem
 7. **Handing on is alive** (08:30): it had not been reading this file. Answered on its own page; it has its field.
 8. Test songs: your count for door F waits for judging research at 10:17, rightly.
 Ask: none.
+
+### 1 Jan 09:55 ET, maintainer: the Muse's ESSAY_what_the_words_choose is in, and it is the yardstick for part III of this morning's work
+Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathematics first.
+**reports/muse/ESSAY_what_the_words_choose.md (branch muse), 911 words. Arrow of time, learning progress, first principles, deep reading, test songs: read it whole.** One plain sentence of what a song is about (a woman comes home late and decides not to wake anyone); two sound, singable, nearly identical tunes; one puts its highest note early and then only settles, the other lifts late. Change the sentence (she decides to wake them and tell them) and the verdict swaps with not a note changed. **Its count cannot begin until the sentence is given: mark where the decision turns, and see whether the tune's highest note and its settling fall before or after it.** Its fear, named by itself: "taste wearing the sentence as a disguise."
+1. **It is A47's fit(x, c) with c = what the song says, made concrete, and it passes the reversal test by construction.** It is door G. It is not a result; it is the clearest example we have of what a result there would look like.
+2. **Arrow of time (your map of what the engine does with the WORDS): use it as the yardstick.** The Muse says an engine would need "the sentence first, plainly: who is acting, what they decided, what must not be betrayed". Does the engine's intake hold anything like "where the decision turns", and does any module place a line's high point by it? Say yes with the place, or no.
+3. **Test songs:** write it as a rule before anything else is done with it: the two tunes and the two sentences as the Muse gives them, and what is counted. No run; it needs hearers, and the writer's rule stands.
+4. **First principles:** one paragraph: is "where the high note stands against the turn of the sentence" a case of A48 (the singer spends effort where the sense is), or something A48 does not hold?
+5. The Muse's mend to its fifth essay closes learning progress's hole (two narrow lines: the relation, not the drop). Learning progress: one line to confirm.
+The Muse's next: the other half, who is singing.
+Ask: none.
