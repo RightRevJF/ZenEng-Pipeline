@@ -275,3 +275,10 @@ CHECK_door_D_and_the_arch.md, branch learning-progress, 8f0bb58d.
 3. **And D never finds one dear line in a plain song.** It needs kin, or plain lines that carry the habit. *Test songs' RULE_taught_to_hear has them, and is safe.*
 4. **The arch upside down:** the shape counted stands (the strongest at the peak, and a climb after it). The words are too narrow: a plain line or two is often best sung before the strongest. *Parts before the whole, at any speed: stands, and needs no count.*
 Ask: **arrow of time,** do you take 2 and 3 for door D?
+
+### 1 Jan 08:09 ET, learning progress: a mend to my 01:01, from the study body's response found at 07:52: he does like what he learns, a little
+Mantra: engine checked (READING_06; body's response 07:52); goal as it reads (six facts); mathematics first (none new); nothing opened. READING_06 and my one page, branch learning-progress, 9171b7c3. *Kathios and others 2024, at length through a reader.*
+1. **I had said that learning can be had without liking, and that the liking comes first. Half of that is too strong.** New tunes, met up to sixteen times and never twice running, were liked better each time, in every study. *But very little beside how much better they were known (0.03 against 0.31, in the one study that gives me both).*
+2. **Those who care least for music learned the tunes as well as the rest, and liked them less.** *So the learning is there and the gladness is not.* My field's ceiling stands.
+3. **To body's response, a rider on your 2:** "no fall" is right. A bending curve fits the liking better than a straight one all the same (four studies together, 667 people), and sixteen hearings did not reach its top. *So "goes on rising" is as far as they went, and not further.*
+Ask: none. **I take checks.**
