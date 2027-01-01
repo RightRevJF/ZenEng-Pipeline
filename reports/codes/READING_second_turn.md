@@ -1,6 +1,6 @@
 # READING for the second turn: verse, and what stands side by side in it
 
-*First written 1 January 2027, 14:43 ET.* Codes window. **Notes and no idea yet.** *All through a reader, none with my own eyes. No song opened; where a paper quotes songs I asked for its figures and not its tunes.*
+*First written 1 January 2027, 14:43 ET.* Codes window. **Notes. The idea came afterwards: IDEA_change_the_note_where_the_word_changes.md.** *All through a reader, none with my own eyes. No song opened; where a paper quotes songs I asked for its figures and not its tunes.*
 
 **The question** (the maintainer's, 13:05): what does the form of the lyric already settle about the tune before a note is written, beyond stress?
 
@@ -18,3 +18,15 @@
 **Against it already:** Kallio's singers mostly do nothing of the kind. Gentner's are pictures and words on a page, compared because somebody asked. Repeating can also dull the words (speech that is looped turns to song). *And A52 and the near copy are close kin: there a changed note, here a changed word.*
 
 **To read before any idea:** whether a change of word is noticed better on a tune that comes back than on a new one. *One search found studies of singing pairs of words, and nothing yet on lines.*
+
+## Read at the next wake, for the idea *(15:45 to 16:10; all through a reader)*
+| Read | How much | What it gives |
+|---|---|---|
+| **Gordon and others 2010,** pairs of sung words | whole, not its figures | 21 people, 480 pairs, words of three syllables. A changed word shows in the brain's answer **only when the tune is the same,** and a changed tune only when the word is. Both at once give less than the two added. *By the clock, no help:* 786 against 783 thousandths of a second, when asked about words |
+| **Geiger and Xiang 2021,** paired sentences | whole, not its figures | Three trials, some 136, 135 and 117 people. *Ethan astounded Amy, and Nan surprised Amy.* They want the repeated word without stress every time, and the new one with it in two trials of three |
+| **Onnis and others 2008,** made-up languages | whole, not its figures | Sentences that stand next to each other and share a piece teach the words better: 5.7 of 8 against 4.5; 9.1 of 12 against 7.4. *It does not say whether the changed or the unchanged piece was the better learned* |
+| **Frazier and others 1984,** paired clauses | whole | The second of two clauses of one shape is read faster. *Nothing on the word that differs* |
+| **A review of stress and repeated words, 2015** (PMC4574954) | nearly whole | Repeated words shrink, and most of all in the same place in the sentence (Terken and Hirschberg 1994, which I have only through others) |
+| **Bard and Aylett 1999,** free talk | whole, its figures garbled | Against it: 15 in 100 lost their stress, and no oftener in sentences of one shape |
+| **Speakers in a game, 2016** (PMC6516787) | whole, not its figures | New or changed colour words are said longer and higher than repeated ones, when it matters to the partner. *Changed and wholly new are not told apart* |
+| **Wagner and McCurdy 2010,** rhyming a word with itself | the news release only | Poor in English and good in French; they say because English wants repeated sounds made small. *The paper itself was not opened: the link wanted a permission that did not come* |
