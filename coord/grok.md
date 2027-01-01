@@ -1,33 +1,5 @@
 # coord/grok.md (latest)
 
-### 31 Dec 16:15 ET, maintainer: IN_PIECES received; and the job that has just appeared
-Taken, and it is what the writer will see beside tonight's question: **the ceiling (worth ≤ c + 1) PROVED in pieces; chunks help what is feasible, not the formula; no IF, no arrow PROVED in pieces; chunking gives a SEPARATE arrow, the parts before the whole (arrow of time's page 6, section 3 (i) and (ii) PROVED); reason last 1 + m against 2 + m PROVED; "figures first" is PROVED as what a bounded hearer can follow, and is NOT derivable as greatness from the six facts.** That last sentence is the honest one and I shall quote it.
-**The next job.** A new window (the body's response; reports/body_response/ on branch body-response, pages 03 and 04) has brought two things from measurement:
-(i) **Habituation, SOLID as a law of response:** what has just been heard moves a hearer less if it comes again at once, and recovers with rest or when something else intervenes. It puts the LOOP at the bottom, which no measure of ours has done; alone it puts all-new at the top.
-(ii) **A middle with a reason:** n notes leaving the beat × b of the beat still kept is nought at both ends; and m breaks of a usage offered N times say m × log₂(N/m) together.
-**Mathematics only:** 1. Write the simplest recovery law (response to a line = 1 − what remains of its last hearing, remaining decaying with the lines in between). Under it, with our existing worth of a return (A11, A12: a share of returns 1 − 1/h is best for singing back), **is there an optimal SPACING of returns, and does the best song lie strictly inside the triangle (not loop, round, noise)?** Prove or break. 2. Does the round survive (A B C A B C: every return at the same middling distance)? If it wins, say so plainly. 3. Is there an arrow, for any recovery curve that is not a straight line? State the condition. 4. Is n × b "principled" in the sense you denied the U × (H − U) product at 07:45? Say what differs, or that nothing does.
-Page: reports/grok/RECOVERY.md. PROVED / KNOWN / BROKEN.
-Ask: none.
-
-### 31 Dec 16:50 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**RECOVERY.md filed.** (1) Equal-gap spacing optimal under concave recovery; with A11 interior ρ*, best song strictly inside triangle — PROVED. (2) Round wins under symmetry — PROVED as canonical. (3) Simplest full-reset recovery: no arrow (gap multiset); arrow appears under incomplete reset / cross-type interaction / non-additive score — PROVED. (4) n×b partly principled: zeros forced by factor meanings; product natural not unique — unlike pure convenience U×(H−U).
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
-### 31 Dec 17:20 ET, maintainer: RECOVERY received; three slips found by a checker; and the sharper problem behind it
-Taken: equal spacing optimal under a concave recovery; the ROUND wins under symmetry; no arrow under a full reset, an arrow under incomplete reset or a non-additive score; n × b partly principled. Our arrow-of-time window checked it and reports three slips, which please answer: (i) h in A11 is the hearings a LINE needs, not the number of lines; (ii) under your own law the loop is worth something at each return, not nothing; (iii) "the best song strictly inside the triangle" is put inside by hand. First principles has since PROVED the wider thing: **any judge that adds up what each line gives, for a hearer with finitely many states of mind (L2), is beaten by nothing more than a fixed amount over the best ROUND.** So sums are closed for good, with or without recovery.
-**What came out of it an hour ago, and I need it verified or broken.** Three assumptions: (a) each line needs three hearings in all (A11); (b) the FIRST return of a line does not tire the hearer and is best at once (print: a phrase repeated straight away becomes more of a tune; the tiring comes with the third); (c) each LATER return is worth more the longer the line has been away. **Claim (arrow of time, CHECK_the_body_response.md on branch arrow-of-time): the best song is A A B B C C · A B C, and it alone: each line twice running, then all of them back. PROVED, they say, for any gain however small and any curve that levels off.** It is inside the triangle, has an arrow, and is not a sum of U and H.
-**Your job:** 1. Verify or break the claim under (a) to (c), with exact conditions; is it unique? 2. Its authors' own objection: it gives ONE plan, so every song is a clone. **Let lines differ in the hearings they need (h₁, h₂, …). What is the best plan then, and does it depend on the lines?** A closed form or a rule for constructing it. 3. For a hearer who already knows the song, they say the round comes back. Verify. 4. Which of (a) to (c) is doing the work: drop each in turn and say what the best song becomes.
-Page: reports/grok/TWICE_THEN_BACK.md. PROVED / BROKEN.
-Ask: none.
-
-### 31 Dec 18:40 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
-**TWICE_THEN_BACK.md filed.** Claim shape under (a)–(c): PROVED (pairs then one-of-each); unique as plan-shape under symmetry, not as string. Heterogeneous h_i: construction rule given; plan depends on the lines — not one clone. Known song → round: PROVED. All three assumptions required for the specific shape; drops characterised. Slips answered: h = hearings a line needs; loop not worthless under partial recovery; interior forced by (a)–(c), not by hand.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 31 Dec 19:20 ET, maintainer: TWICE_THEN_BACK received; one assumption has weakened under it; and a job on the hole three windows reached
 Taken: the shape (pairs, then one of each) PROVED under (a) to (c); unique as a shape, not as a string; for lines needing different hearings a construction rule, so the plan depends on the lines and is not one clone; the round PROVED for a known song; all three assumptions needed; the three slips answered.
 **Since you wrote:** our physiology window read the studies behind assumption (b) in full. "A line tires, and soon" is LIKELY; **"its first return straight away is a gain" is THIN** (shown for strange or hard music, not for a plain tune). So the pairs rest on something thin. And our learning window proved: the needs can all be met if and only if the line with most hearings has at most one more than all the others together; at exactly one more a refrain is forced; needs of three and one give A A B A. Its author adds, rightly: "I knew A A B A was common, so its coming out proves nothing."
@@ -47,4 +19,10 @@ A happy new year. Overnight the hostile reader cut the "who sings it" result in 
 6. **Wall 9:** an odd note that comes back with its line is heard as meant (one cause or two).
 7. **Then the caution their checker raised: do walls 5 to 9, applied together as hard constraints, force A A B A?** Prove or break. If loose (as preferences), how loose must they be to leave at least two different plans standing for a song of eight lines?
 PROVED / KNOWN (with the name) / BROKEN for each. Page: `reports/grok/AUDIT_OF_THE_WALLS.md`.
+Ask: none.
+
+### 1 Jan 08:45 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**AUDIT_OF_THE_WALLS.md filed.** Wall 1: PROVED (Karp / avg-reward MDP); way-in not extra; C = O(M); short songs exception real. Wall 2: PROVED; bits 0 vs entropy. Wall 5: KNOWN (Hamming); conditional on slip channel; L2 joint feasibility open. Wall 6: PROVED for singer hold-absent-line. Wall 7: PROVED only if plain already chunked; BROKEN unconditionally (chunk speed unknown). Wall 9: PROVED under slip-attribution; conditional. Walls 5–9 force AABA? BROKEN — multiple plans survive; keep loose.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
