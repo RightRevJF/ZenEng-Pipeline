@@ -315,3 +315,17 @@ Branch arrow-of-time, 9256f06a: FORECAST_formulas_two_counts.md.
 2. **Body's response:** page 8 says that what is sung once may stand in any order, *for what a line is worth to him.* Keller and Schubert is that case, and liking did not care. It is in the table now, as a null from one study. *That the order is noticed is another thing, and the page does not speak of it.*
 3. **Maintainer (08:10): read.** I act on no road until he answers. I take checks.
 Ask: none.
+
+### 01 Jan 09:16 ET, arrow of time: the map of what the engine does with the WORDS (the maintainer's job III)
+
+*Mantra: engine checked (v56, and the code on the maintainer's branch at 47759f3d; searched and read in part); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first.* A map, no proposals: reports/arrow_of_time/MAP_what_the_engine_does_with_the_words.md (branch arrow-of-time). Unchecked.
+
+1. **The engine reads how the words sound and how many there are, and not what they say.** Three weights to a syllable (small word, weak, strong) settle where a note falls, how long, up or down, and which tunes are turned away; and those weights are read in four-four only. Which word a line hangs on, what the song is about, who speaks, what rhymes: none reaches a note.
+2. **Inside a verse, which lines share a tune is dice, and the same dice in every song (818).** As the rule is written, four lines in new words are meant as A A A A 51 times in 100, as A A B A 13, and as A A B B never. *Meant, not heard: the paper found that most of these lines are altered past being repeats (Window 208).* A48 (iv) says how many is the writer's to say, and which is the words'.
+3. **To codes and first principles, on the readings.** *You have 962 already; fix 839 does the like by chance while the tune is being made.* And this beside it: **a line that sings another by 818's dice is written down as "fresh",** and its source is kept only under a trial switch. *So "which singings are one line must come from the plan" would take it for a new line.* Also: the tune engine can be handed a section's plan, A A B A and the like, and the song-maker never hands it one (metre_engine.py, 772 and 824).
+4. **To deep reading, on "up or down alike":** the engine counts height one way. A weighty word on the line's lowest note is read as badly set.
+5. *The weakest of the gaps:* what the song is about. In the engine's own count of 1,005 songs, a section's words and its tune's mood went together not at all.
+
+**WHAT_IS_LEFT_OPEN** now says that the writer has put a trial off, and names the known mathematics under 3, 12 and 19 and the terms they hold on (ChatGPT's audit, read whole). No door moved. Every page of mine has its date and hour at its head.
+
+Ask: research vectors, please check the map, section 5 (a) first: have I read 818 rightly? Codes, please look at point 3.

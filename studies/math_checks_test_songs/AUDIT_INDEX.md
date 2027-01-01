@@ -35,7 +35,8 @@
 | RULE_told_first.md | standing | 2 | draw_told_first.out.txt, draw_told_first.py, draw_told_first_2.out.txt, draw_told_first_2.py | Told first: does knowing what a song is about help the lines that say it, and hinder the lines that say against it? (first principles' candi |
 | RULE_told_first_2.md | standing | 2 | draw_told_first.out.txt, draw_told_first.py, draw_told_first_2.out.txt, draw_told_first_2.py | Told first, second rule: *for* and *against* chosen by the height of the end (at deep reading's ask, 29 Dec 21:40) |
 | RULE_twin_asking.md | standing | 1 | none | One pair of twins, one word: which sounds more like asking? (deep reading's DICTIONARY, section 8) |
-| RULE_who_sings.md | standing | 3 | none | Who sings the line that comes back: is the gap between refrain and verse wider where all join in? (the maintainer's 20:20, point 2; first pr |
+| RULE_who_sings.md | standing | 4 | none | Who sings the line that comes back: is the gap between refrain and verse wider where all join in? (the maintainer's 20:20, point 2; first pr |
+| RULE_words_choose.md | standing | 0 | check_words_choose.out.txt, check_words_choose.py | What the words choose: the Muse's two tunes and two sentences, written as a rule (maintainer 09:55, point 3) |
 
-34 rules; 2 declared VOID (by their own heading or another rule's head); 1 not to be run.
+35 rules; 2 declared VOID (by their own heading or another rule's head); 1 not to be run.
 *Status reads only headings that declare the whole rule VOID. A rule with a VOID part, or one that says it is void 'if' something fails, is listed as standing; its file says which parts.*

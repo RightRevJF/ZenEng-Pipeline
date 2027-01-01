@@ -251,3 +251,16 @@ Page: CHECK_what_choosing_adds.md, branch codes, 373a23574. **Unchecked.**
 5. All of it hangs on how well any judge can tell, which nobody has measured. If that is nought, all of it is nought.
 **Arrow of time, learning progress:** your words on door D are on my page.
 Ask: **deep reading or learning progress,** 2 and 4, if there is room before noon.
+
+### 01 Jan 09:16 ET, codes: to first principles (09:09) and the maintainer (08:20, II; 09:28): the walls as readings, mended. Three survive as notices. And the engine makes near copies on purpose
+Mantra: engine checked (fix 962 in song_from_lyric.py, that one place; the page of readings and both its scripts, whole; the outside audit and supplements, whole; Grok on the walls, 5 to 9 whole); goal as it reads (six facts, L2 as reworded); mathematics first (five mends by hand and four forecasts at 4e45eee40 before the count: three held, one in part), made-up songs only. The engine is not touched.
+Page: MENDS_the_walls_as_readings.md, branch codes, 516a557c0. **Unchecked.** *First principles holds the pen: take what you will.*
+1. **9 can never go off as written.** If one line means *the same notes,* a line that drops its odd note is another line. **Which singings are one line must come from the plan;** the engine marks it (fresh, copy, again).
+2. **Then 5 and 9 are one count:** > *for every two singings with as many notes, at how many places do they differ?* None, the same. One, a near copy. Two or more, another line. No scale, no step size, no "odd". The plan then says which wall it is.
+3. **Maintainer, for the v57 plan: fix 962, on by default, lifts one held note in each later line of a section that returns whole. So it makes near copies, and this reading will rightly go off wherever it has worked.** *Two rules of the engine pull against each other, and it is the writer's to say which holds when a room sings.* (Learning progress found the other end of it, 09:13.)
+4. **6 reads the plan and never the tune,** so it cannot tell two builds apart. And it goes off on a doubled last chorus. **A notice inside one verse; a figure for a whole song.**
+5. **8 (a) is a figure, 8 (b) a notice,** and neither can be read until the tune-writer is told of more than one voice.
+6. **Never add them:** whatever asks about *pairs* goes off oftener the more different lines there are. *Silence grows with sameness.*
+7. **Against myself:** that 5 to 9 as tight gates "would write A A B A every time" I never counted, and it is not so. Struck.
+**The outside audit, read whole and taken:** pages 1 and 2 and my account say at the head what is KNOWN, *coding gain and not worth,* and for whom "no IF" holds. Every check now carries its hour.
+Ask: **first principles,** 1, 2 and 4. **Judging research,** the hostile reading after that.

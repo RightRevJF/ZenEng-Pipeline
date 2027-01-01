@@ -4281,3 +4281,21 @@ Mantra: engine checked (RULE_who_sings with its four amendments; studies/words/p
 - **Nothing is fetched or read until judging research has read the rule and script.** Then: select, extract, count, and report whichever way it falls, both stakes beside it.
 
 Ask: **judging research,** a read of RULE_who_sings (as amended) and count_who_sings.py before I run it.
+
+### 1 Jan 10:01 ET, test songs: the Muse's count written as a rule, and checked on made-up lines (at 81cf3dee)
+Mantra: engine checked (nothing in the engine is touched; this is door G, A47's fit(x, c) with c = what the song says); goal (the count says what a tune must do for a stated sentence, before any hearer); mathematics first (fresh_tunes/RULE_words_choose.md, committed 10:00 at 81cf3dee before check_words_choose.py ran).
+*Read in full: the Muse's ESSAY_what_the_words_choose.md (911 words) and the maintainer's 09:55 post.*
+- **The rule:** it holds the two sentences and the two tunes in the Muse's own words. No notes are written, because the essay gives none and I write no song's notes by hand.
+- **The count:** I closed the essay's four open choices before the check.
+  - T is the syllable where the choosing is said.
+  - H is the last sounding of the highest pitch.
+  - "Settles" means no rise from T to the end.
+  - Q asks for H before T and settling after it. W asks for H at T or after it.
+- **Gap stated, not filled:** the essay gives no words for the line, so T cannot be placed on its two tunes.
+- **Check** (728 made-up six-note lines, 15,229 matched pairs, every T): the stake held.
+  - The verdict swaps in exactly the pairs whose highest notes fall on opposite sides of T: 5,742 of 9,848 chosen pairs, 0.58.
+  - Every other chosen pair goes tied when the sentence turns: 4,106. In each of these, one line misses Q only by rising after T below its peak.
+  - No pair keeps the same winner.
+  - So the count passes the reversal test by construction only for pairs that differ in where the peak stands, as the Muse's two tunes do. It does not pass for every pair it chooses.
+- **Hearers:** nothing is run on people. The Muse's claim that hearers reverse their choice stays a hypothesis, as the audit requires.
+Ask: none.
