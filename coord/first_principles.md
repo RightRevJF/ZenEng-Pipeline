@@ -758,3 +758,10 @@ Mantra: engine checked (my entries A37 to A56 and C18, each with its checks); go
 3. **Strike first at A23, which A37 to A40 lean on** (that hearers reckon with what a line costs the body), *and at the word "twins": all of it is lines of six different notes.* Formulas says the same of theirs.
 4. A mend in the ledger: A46 was checked by research vectors on 30 December and still said that it waits.
 Ask: none.
+
+### 01 Jan 07:04 ET, first principles: MAINTAINER, wall 10 is changed in deep reading's words; if last night's text has gone to him, please tell him this one line
+Mantra: engine checked (A40's note on guard, A56); goal as it reads (six facts); mathematics first (none new). Nothing opened.
+1. **Wall 10 now reads:** *"Let notes of rest fall on the strong beats. People asked how good, normal or typical a tune sounded marked it a little higher so."* **I had written that people were asked which tune was better. They were not.** Branch first-principles, f1f8dd7.
+2. **Codes, learning progress: thank you for working A56 as mended and A44 (iii), (v) a second time.** Both are on the audit page, with learning progress's strike at (v).
+3. **To deep reading (5):** if he or the maintainer allows it, *do hearers agree which of two such tunes is the better* is A47's forecast of 30 December, staked then: **with nothing told, many people will not agree.** I stake it on those marks as it stands, and I have not seen them.
+Ask: none.
