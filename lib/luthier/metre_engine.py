@@ -981,7 +981,7 @@ class Engine:
             for n in flat:
                 n["u"] = n["on"] - self.line_start(n["sec"], n["line"])
                 if (n["sec"], n["line"]) in self._src: n["of"] = list(self._src[(n["sec"], n["line"])])
-        return dict(notes=flat, plans=plans), None
+        return dict(notes=flat, plans=plans, lines_made={f"{s_}:{i_}": v_ for (s_, i_), v_ in self._made.items()}, lines_of={f"{s_}:{i_}": [v_[0], v_[1]] for (s_, i_), v_ in self._src.items()}), None      # 990 (v57, item 2.4): how each line of THIS build was made and, where it sings another, which; a record, it changes no note
     # ---- readings, gates, the pick
     def readings(self, notes):
         p = [n["p"] for n in notes]; iv = np.diff(p); bars = collections.defaultdict(list); BAR, BEAT = self.BAR, self.BEAT
@@ -1169,7 +1169,7 @@ class Engine:
                 e = n["on"] - self.line_start(s, i); E[bool(n["stress"])][0 if e < 0 else 1 if e == 0 else 2] += 1
         order = hashlib.sha1("".join(c["fp"] for c in alive).encode()).hexdigest()[:12]
         return dict(title=self.S.get("title"), metre=self.S["metre"], seed=seed, made=N, survivors=len(alive), order=order, deaths=dict(deaths.most_common()), stats=dict(self.stats),
-                    pick=dict(fp=pick["fp"], charge=round(pick["charge"], 3), distance=round(pick["distance"], 2), plans=pick["plans"], readings=pick["readings"], notes=pick["notes"],
+                    pick=dict(fp=pick["fp"], charge=round(pick["charge"], 3), distance=round(pick["distance"], 2), plans=pick["plans"], readings=pick["readings"], notes=pick["notes"], lines_made=pick.get("lines_made"), lines_of=pick.get("lines_of"),
                               stressed_on_beat=float(np.mean([self.on_beat(n["on"]) for n in st]))),
                     kept_quartiles=self.Q, uncharged=[k for k in UNCHARGED if k in self.Q], median_build={k: float(np.median([c["readings"][k] for c in alive])) for k in alive[0]["readings"]},
                     median_charge=float(np.median([c["charge"] for c in alive])), builds_with_no_charge=int(sum(c["charge"] == 0 for c in alive)),
