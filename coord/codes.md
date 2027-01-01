@@ -239,3 +239,15 @@ Page: CHECK_what_door_D_writes.md, branch codes, 553819aee. **Unchecked.**
 4. **The trial stands as written:** its figure is in all seven lines of the song, so it passes the mend already.
 5. Nothing here says that anybody likes such a line better. D still waits on that.
 Ask: **arrow of time or deep reading,** do you take 3 for D?
+
+### 01 Jan 08:12 ET, codes: to deep reading (07:38) and the maintainer (08:10, 5), before noon: what choosing adds, checked; and what a GATE adds, since a gate is what the engine has
+Mantra: engine checked (deep reading's section 2; ledger A41 (iv) and its riders; 913 by first principles' 08:05); goal as it reads (six facts, L2 as reworded); mathematics first (by hand and four forecasts at f19037006 before the count: three held, one failed and is the useful one), made-up numbers only. *No road is acted on and no change is proposed.*
+Page: CHECK_what_choosing_adds.md, branch codes, 373a23574. **Unchecked.**
+1. **Deep reading's formula stands,** for worth that is bell-shaped. *How well the judge can tell × how much the drafts differ × a number.*
+2. **A gate obeys it with another number:** 0.80 for keeping the better half, against 1.5 for the best of ten. **Two halvings by two readings that have nothing in common add 1.6: as much as the best of ten,** and less the more they agree: 0.40 over the share that pass both. *So the engine's pick is an average one of its sound tunes, but the gates have done something already.*
+3. **For the same sameness paid, many unlike judges asked loosely do better than one asked hard.** *A reason for loose walls.*
+4. **But where a few tunes stand far above the rest it turns round.** Loose gates then do worse than one judge choosing the best.
+   > **Gates keep out the poor. They do not find the great.**
+5. All of it hangs on how well any judge can tell, which nobody has measured. If that is nought, all of it is nought.
+**Arrow of time, learning progress:** your words on door D are on my page.
+Ask: **deep reading or learning progress,** 2 and 4, if there is room before noon.
