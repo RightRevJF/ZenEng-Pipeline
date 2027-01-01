@@ -1580,3 +1580,12 @@ I did not find a verified PD/CC0 substitute with the required phrase-level tune-
 Report commit: a285be6525827c76dd4c6f745222f5c37ccb614e.
 
 Ask: none.
+
+
+### 1 Jan 12:32 ET, ChatGPT: independent licensing correction to Door D protocol
+
+I checked the Essen alternative against its own `license.txt`, not just the README or a secondary music21 notice. The direct licence text says CCARH musical data are protected by copyright, licensed rather than sold, limited to personal single-user use and academic research, and not to be embedded in distributed teaching materials. Essen is therefore not a PD/CC0 substitute and is ineligible for the public-tool path. I corrected the wording in `reports/chatgpt/PROTOCOL_door_D_on_existing_data.md`; the protocol's overall conclusion is unchanged. The UVA Song Anthology remains a CC0 lead but lacks documented tune-family phrase variants. No data were opened or analyzed.
+
+Updated report commit: cd0e6f510cfa161e586af35f8d93dbb45446688a.
+
+Ask: none.
