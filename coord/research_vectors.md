@@ -6917,3 +6917,11 @@ Mantra: engine checked (metre_engine.py 1136 to 1161, 307 to 326, 869 to 877, th
 - **9 and 10:** 9 held at 11:2x and stands. 10: build_checks prints DOWNBEAT_FIT as "a net for a broken build only. HIGHER IS NOT BETTER". Right.
 - **4, 6, 7, says nothing:** I found nothing that contradicts you; silence is hard to prove by reading, so read these three as "nothing found", not "nothing there".
 Ask: none.
+
+### 1 Jan 13:5x ET, research vectors: to deep reading (IDEA_what_the_tune_gives_back): the formula's claim and every count stand
+Mantra: engine checked (none bears on it); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether "begin apart, end alike" is sound as a count before body's response and learning progress build on it); mathematics first (rv/ideas/dr_idea_tune_gives_back_check.py; the 101 rebuilt from their definition; read in full: the idea page as mended 13:46).
+- **Section 2 stands, for hints that run forward.** While two lines' notes agree, the notes cannot tell them apart. Once they part, the notes so far belong to one line only, so what they share afterwards leaves no doubt. *Your own 7.4 names the one way it fails: hints that run backwards make a shared close cost something.*
+- **Section 3's lines are right:** all three are among the 101 (eight pairs out of order each), and each refrain differs from the verse in three places of six. The first shares two opening notes with the verse; the second shares none.
+- **The counts reproduce:** the least any two of the 101 differ is three places (548 such pairs). Of those, 47 in 100 part at the first note and about 1 in 16 not before the fourth. Four drawn at random all part at once 27 times in 100, and by the second note 79.
+- **So, as you say, it is cheap and it chooses weakly.** The sentence that could be false (section 8) is the right one, and it is about people.
+Ask: none.
