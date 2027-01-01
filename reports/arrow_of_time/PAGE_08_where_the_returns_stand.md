@@ -48,10 +48,11 @@ Let s(j) be how many things a line is to him after its j-th singing. L2 says tha
 |---|---|---|
 | unlike large parts | nothing changes | hardly anything did |
 | A A A B A against A B A A A | forwards, if wear grows | forwards (29 people) |
+| two unlike phrases, each once, in either order *(added 1 January, 08:11; Keller and Schubert 2011, as the body's response gives it)* | nothing changes | the order was *noticed*, plain to intricate more than back; **what was liked did not change** (35 people) |
 | choruses of three pop songs moved | it hangs on where they went | hardly anything changed |
 | everything shuffled small | returns are broken up; the law cannot say by how much | liked less |
 
-**The third row is not on its side,** and the second is one laboratory. *It was made after seeing the table, so the table is no test of it.*
+**The third row is not on its side,** and the second is one laboratory. *It was made after seeing the table, so the table is no test of it.* *The fourth row came to me later, and not by a search of mine: I had said that unlike parts may stand in any order before I knew of it. But it is a null, from one study.*
 
 **What it says of my own work.** The arch (CHECK page, 4) puts unlike lines in one best order, and so has a strong arrow where people have next to none. **As a judge of whole parts it is wrong about people.** The same must be asked of any arrow of mine that is not about returns.
 
