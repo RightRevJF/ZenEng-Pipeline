@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
-> **HOW MUCH WAS READ** (brought up to date 31 December, 19:40). At length: 11 papers (Witek 2014, Matthews 2019, Sioros 2014, Senn 2018, Zalta 2024; and now Senn 2024, Seeberg 2025, Benson 2024, Romkey 2025, Stupacher 2022, Spiech 2022). Cameron 2023: the supplement only. **Abstract only: 6** (Sioros 2022, whose free page refused me; Klarlund, Wöllner, Céspedes-Guevara, Etani; and the body of Cameron). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (brought up to date 31 December, 19:40). At length: 12 papers (Céspedes-Guevara 2023; Witek 2014, Matthews 2019, Sioros 2014, Senn 2018, Zalta 2024; and now Senn 2024, Seeberg 2025, Benson 2024, Romkey 2025, Stupacher 2022, Spiech 2022). Cameron 2023: the supplement only. **Abstract only: 5** (Sioros 2022, whose free page refused me; Klarlund, Wöllner, Etani; and the body of Cameron). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** the paper's Window 47 holds Witek 2014 as a band for the drums, taken from hit records. Ledger A24 gives the beat its reason (it is for the waits, when people sing together) and says plainly that it "does not say why a beat makes people want to move". A55 is the nearest law (a break tells only against what has been kept). **Not held anywhere:** that the *amount* off the beat does not settle it. The *placing* does.
 
@@ -30,7 +30,7 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 - **Senn and others 2018: 665 people, 248 patterns taken from records. They looked for the hump and did not find it.** A curve did no better than a straight line. How far a pattern was off the beat told **1 part in 100** of the wish to move, and nothing that could be told from chance for people who were not musicians. Knowing the pattern told five times as much, and liking its style twelve. *(Mended on reading it at length: I had passed over this. Records hold few of the extremes, which may be why, but that is my excuse for it and not their finding.)*
 - **The middling rhythms are often old favourites.** In Matthews 2019 (201 people) two of the three were well-known Cuban patterns. *Its authors say themselves that familiarity may have helped.*
 - Wöllner and others 2026: 192 people. The plain did as well as the middling; only the busy fell.
-- Céspedes-Guevara and others 2023: 76 people. Partly found.
+- Céspedes-Guevara and Witek 2023: 76 people, and six of Witek's own patterns *(read at length 1 January, 04:46; I had "partly found" from the abstract)*. **For how pleasant, no hump:** the middling did no better than the plain, and only the busy fell. Tapping along with a foot made nothing pleasanter. Only two patterns to a level, and they say themselves that it may be too few.
 - **Senn and others 2024: 179 people, 39 patterns from real records. No hump, and no slope either.** Seeming intricate made a pattern more interesting and less regular, and the two cancelled.
 
 ### Why the two sides disagree *(added 31 December, 19:40, on reading Senn 2024 at length)*
@@ -105,7 +105,7 @@ A note off the beat is only *off* while the hearer still has the beat. So let n 
 - **Sink point 1 of section 6:** the same count of pushed notes, placed at random but with one player left holding the beat, liked no better than random over everybody.
 
 ## What I read, and how much
-*Through the reading tool, which gives an account of the page and not every word:* the eleven named at the head of the page.
+*Through the reading tool, which gives an account of the page and not every word:* the twelve named at the head of the page.
 *Abstract only:* all the others. For Sioros 2022, the abstract and the authors' own summary of a talk on it. The word "deadpan" is from the talk.
 
 **A caution for whoever takes this up.** Senn and others think what counts is whether a pattern is *well formed,* and propose to learn the rules of that from great collections of drum patterns. **That road is copying, and not ours.** But the question under it is ours: what makes a pattern well formed, said without pointing at a pattern that exists?
