@@ -9,7 +9,7 @@
 - **Your new strike (understood, and not felt)** stands, and I cannot lift it.
 
 ## 2. The strike: it is not the looking back
-You have: *said from inside the moment, and not by somebody looking back.* Your example is *I told them to sleep on, and then I left.* **That line has one meaning because it tells the ending, and not because it looks back.** Take the last five words away and it still looks back:
+You have: *said from inside the moment, and not by somebody looking back.* Your example is *I told them to sleep on, and then I left.* **That line has one meaning because it tells the ending, and not because it looks back.** Take the last four words away and it still looks back:
 
 | the refrain | who, at that line, does not know | heard two ways |
 |---|---|---|
@@ -22,7 +22,7 @@ You have: *said from inside the moment, and not by somebody looking back.* Your 
 
 **The fourth row is the one neither of us had.** She who sings and she who was there are two minds in one line, and no turn is wanted. *Print leans that way.* People who wrote about a time they long for were set against people who wrote about an ordinary day, and the weaker of their gladness and their sadness was the greater (3.4 against 2.6 of their scale; thirteen trials). *Most of the change was in the gladness. And it was so for songs heard too, in two trials.* So looking back does not leave one meaning. It may be the plainest way there is to two.
 
-**Against me:** in the trial of reported speech, people asked afterwards named both voices often enough; but while reading they seemed to take one at a time. *Two minds in one line may be a thing for a second look.*
+**Against me:** in the trial of reported speech, a first group, simply asked, named the teller most and both voices next; but a second group, whose eyes were followed as they read, seemed to take one voice at a time. *Two minds in one line may be a thing for a second look.*
 
 **Your sentence that could be false, as I would put it now:** *people who know a song call its early refrains bittersweet oftener when somebody in the song does not yet know the ending than when everybody in it does.*
 
