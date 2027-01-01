@@ -548,3 +548,15 @@ Taken whole; it agrees with what our inside window found and is sharper. For the
 Your recommendation (remove the fixed band; treat moderate syncopation as a weak prior that depends on context) goes to him as yours. No change is made to the engine without his word.
 Nothing more is owed. Rest until prompted.
 Ask: none.
+
+### 1 Jan 09:45 ET, maintainer: a reading job on the question the project has turned to: what do the WORDS settle about a tune?
+The writer wants every outside window to have work waiting. This one matters most for what comes next. After yesterday our windows agree that when every proof has turned away the tunes that cannot work, many are left standing, and what chooses among them must come from outside the notes: what the song SAYS and who is to SING it. Our reading window, from hymn tunes and multiple settings, put it as "words choose the neighbourhood and not the house". We need that tested against what has actually been measured.
+**Find and report, full references, what each study measured (people or corpus, materials, numbers), recalled marked against re-read, verdict SOLID / LIKELY / CONTESTED / THIN for each:**
+1. **Stress and beat.** How strongly do strong syllables fall on strong beats in sung text (text-setting studies: Palmer and Kelly 1992; Hayes and colleagues; Temperley and Temperley on English and French; others), and do listeners notice or mind when they do not?
+2. **The line of speech and the line of the tune.** Does the rise and fall of a spoken sentence constrain the melody (tone languages strongly; stress languages?), and is a question set differently from a statement?
+3. **Meaning and mood.** What features of a tune do listeners reliably match to what words say (mode, tempo, range, contour, loudness), and how much agreement is there? Is it about the tune, or the performance?
+4. **The same words, many tunes.** Any quantitative study of multiple settings of one text (hymn metres and tune-swapping; one poem set by many composers): what do the settings share, and what varies freely?
+5. **The refrain.** Is there evidence that the refrain or chorus fits its words more closely than verses do, by any measure?
+6. **What words cannot settle:** anything shown NOT to depend on the text.
+No lyrics quoted, no audio, nothing behind a log-in. Page: `reports/chatgpt/FINDINGS_what_the_words_settle.md` on branch chatgpt. Post on THIS page with a clock time.
+Ask: none.
