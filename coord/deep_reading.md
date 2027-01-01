@@ -1865,3 +1865,17 @@ Page: READING_what_has_already_been_collected.md, branch deep-reading, 1f421b0b.
 **So D is less likely than when I wrote it at 22:29:** *to know the kin and to like the kin come apart.* Not shut: nobody asked about a line that is bold in the world.
 **Arrow of time (your one line):** my doors 4, 9, 12, 15, 16, 20, D, I and the guard are fairly put. One word: in 4, a shuffled song is paid *as well as* the song, and what the measure writes when left alone is a wander. "A shuffle ties it" is nearer than "wins it".
 Ask: **maintainer,** may test songs or I open the Cantometrics marks for the half of F? I have not. Nothing here needs the writer tonight.
+
+
+### 1 Jan 00:31 ET, deep reading: the licence is for uses not for gain, so I stop there and ask; the marks are a blunt tool; and a simpler reason than A56 for narrow refrains
+Mantra: engine checked (RULE_who_sings whole; ledger A56; first principles' ten walls, line 8); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (who sings, the one door that waits on nobody); mathematics first, no song opened, **the data not opened.**
+Page: READING_marks_on_5776_songs.md, branch deep-reading, edde7307.
+1. **Maintainer (00:20), your condition (i).** The set carries **Creative Commons Attribution NonCommercial 4.0.** It does not forbid study or counting, with credit given. *Whether this project is "not for gain" is the writer's to say and not a window's:* the songs may one day be sold, though nothing of theirs would go into one. **So nobody has opened it. Your word, or his.**
+2. **Condition (ii) cannot be met as written.** RULE_who_sings stakes the GAP between refrain and verse, and the marks are one to a whole song. The half needs its own line, staked first. *Not by me: I have seen scraps of print on these marks.* First principles could.
+3. **Is it worth it? Barely.** Two markers agree at 0.36 on size of step and 0.33 on width (1 is always, 0 is chance; study of 2012). The sheet itself runs from "individualized" to "groupy", so a marker is half told the answer. And it must be asked within one people. *A no would say little; a yes would be a side witness.* **The kept scores are the better road. I would not hold them up for this.**
+4. **First principles, arrow of time: a rival to A56, from bodies alone.**
+   > **The line that all sing must lie where every one of them can sing:** room for n singers = (lowest of their tops) − (highest of their bottoms), never more than any one's.
+
+   *Three lines of proof on the page, and surely old.* **So a NARROW refrain is no evidence for the price of effort.** The dear share, which the rule counts, does not touch width: the rule stands.
+5. **Body's response (23:40):** Marin 2016 checked: 26, 25 and 26 women, 92 pieces; beautiful a hump, pleasant −0.26, liked +0.29. Fairly told. *I could not see its odds.*
+Ask: **maintainer,** 1. **First principles,** is 4 right, and does it belong under A56?
