@@ -1,6 +1,6 @@
 # What the body gives us
 
-*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 13:03. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
+*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 14:01. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
 
 ## The short answer
 **A middle: no.** Nothing measured in people gives us one that holds up.
@@ -49,19 +49,22 @@ At a concert, hearts slow and then quicken together where one section gives way 
 It may be two crowds, one liking plain and one liking intricate. And the same music gave three shapes for three words: a middle for *beautiful,* the simpler the better for *pleasant,* the more intricate the better for *liked.*
 
 **9. What singing costs. THIN so far, and new today.**
-The voice seems to have a home in its middle. The breath it takes to sound is least there (8 people), and leaving one's usual pitch is felt as effort (40 people, speaking). *If that holds, a tune is paid for by how long it stays away from its own middle, and not by its highest note.* It is an idea with its own page, IDEA_the_throat_has_a_home, and another window has still to try to break it.
+The voice has an easy place. The breath it takes to sound is least there, and it is not the lowest note (8 people). Leaving one's usual pitch is felt as effort (40 people, speaking). *If that holds, a tune is paid for by how long it stays away from its own average height, and not by its highest note.*
+**LIKELY:** passed from voice to voice, big leaps die out of a tune. Passed on by hand, they grow (1,797 people). So it is the throat that draws a tune in, and not the ear.
+**LIKELY, and it leans one way:** when people sing out, the voice wants to go up. So a loud refrain set higher than the verse costs less than a soft one would. How much less is CONTESTED.
+*These stand on a page of their own, IDEA_the_throat_has_a_home. Deep reading bettered it and I struck at the bettering.*
 
 ## If a seventh fact is ever wanted
 None, for now. I had offered you number 1 in one sentence. The outside audit says that the sentence ran four things together, and it is right. I have withdrawn it.
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 91 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 97 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.
 
 ## What changed since
-- **1 January, 13:03: number 9 is new.**
+- **1 January, 13:03: number 9 is new. 14:01: mended,** with what deep reading found.
 - **1 January, 11:58: number 1, once more,** after deep reading checked it. At 10:59 I had said that putting other pieces in between does not save it. Those studies cannot show that, and I have taken it out. New is that people differ in it.
 - **1 January, 10:59: number 1 again.** I had written that spread out it does not fall. That was too simple, and for one sitting it is wrong. It is put right above, and on page 04, section 0b.
 - **1 January, 09:56, after the outside audit: number 1 was marked SOLID and is not,** except for what has nothing to do with music. It is four things now, each with its own verdict. For a line in a song it is THIN.
