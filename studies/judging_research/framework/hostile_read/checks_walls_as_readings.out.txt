@@ -1,0 +1,51 @@
+W1  reproduce
+  four lines: 15 plans; noticed: ['A B A A']
+   4 lines:      1 of     15 noticed (7 in 100); left alone 14
+   5 lines:      7 of     52 noticed (13 in 100); left alone 45
+   6 lines:     40 of    203 noticed (20 in 100); left alone 163
+   7 lines:    236 of    877 noticed (27 in 100); left alone 641
+   8 lines:   1361 of   4140 noticed (33 in 100); left alone 2779
+   9 lines:   8050 of  21147 noticed (38 in 100); left alone 13097
+  10 lines:  49645 of 115975 noticed (43 in 100); left alone 66330
+  VCVCC      noticed: True (page: True)
+  VCVCBCC    noticed: True (page: True)
+  VCVC       noticed: False (page: False)
+  VCVCBC     noticed: False (page: False)
+  VVCVC      noticed: False (page: False)
+  AABAAABA   noticed: False (page: False)
+W2  one-sided
+  A A A B: noticed False
+  A A B A: noticed False
+  A B A A: noticed True
+  A B B B: noticed False
+   4 lines: noticed both ways round: 0
+   5 lines: noticed both ways round: 0
+   6 lines: noticed both ways round: 0
+   7 lines: noticed both ways round: 6  e.g. A B A A B B A
+   8 lines: noticed both ways round: 72  e.g. A A A B A A B B
+   9 lines: noticed both ways round: 686  e.g. A A A A B A A B B
+  10 lines: noticed both ways round: 6384  e.g. A A A A A B A A B B
+W3  gated, at eight lines: share noticed by number of different lines
+  1 different lines:     0 of     1 noticed (0 in 100)
+  2 different lines:    59 of   127 noticed (46 in 100)
+  3 different lines:   423 of   966 noticed (44 in 100)
+  4 different lines:   613 of  1701 noticed (36 in 100)
+  5 different lines:   244 of  1050 noticed (23 in 100)
+  6 different lines:    22 of   266 noticed (8 in 100)
+  7 different lines:     0 of    28 noticed (0 in 100)
+  8 different lines:     0 of     1 noticed (0 in 100)
+W4  gated, evenly drawn plans: sameness
+   4 lines: mean different lines drawn 2.467, kept 2.500
+   6 lines: mean different lines drawn 3.320, kept 3.405
+   8 lines: mean different lines drawn 4.108, kept 4.252
+  10 lines: mean different lines drawn 4.851, kept 5.025
+  A A B A among four-line plans: 1/15 drawn, 1/14 kept
+W5  near copies
+  exact A A B A: 0 near pairs; fix-962 A A B A: 2; a return changed at two places: 0; fix-962 chorus A A A A: 3
+  (codes' 10:25 mend asks, where the plan calls them one line, at how many places it came back changed, whatever the number: that one is not silent)
+
+W1: as forecast
+W2: FORECAST FAILED
+W3: FORECAST FAILED
+W4: FORECAST FAILED
+W5: as forecast

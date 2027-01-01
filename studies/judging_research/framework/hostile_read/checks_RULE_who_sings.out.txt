@@ -1,0 +1,46 @@
+R1  a lyric word read as a marking
+  one_voice_lyric_All                    -> {'kind': None, 'why': 'neither'}
+  one_voice_lyric_All_plus_Verse2        -> {'kind': 'JOINED', 'why': 'marks', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+  one_voice_plain (control)              -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+R2  section names read as who sings
+  one_voice_Verse_Chorus_marks           -> {'kind': 'JOINED', 'why': 'marks', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+R3  instruments pass as voices (no lyric; notes only)
+  Electric Bass        passes voice_parts: True
+  Bassoon              passes voice_parts: True
+  Harmonica            passes voice_parts: True
+  Baritone Horn        passes voice_parts: True
+  Tenor Trombone       passes voice_parts: True
+  Contrabass           passes voice_parts: True
+  Alto Recorder        passes voice_parts: True
+  Piano (control)      passes voice_parts: False
+  Violin (control)     passes voice_parts: False
+  solo_voice_plus_Electric_Bass          -> {'kind': 'JOINED', 'why': 'voices', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+R4  harmony inside one part
+  SATB_short_score_chords                -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+  SATB_short_score_voice2                -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+R5  the joined lines need not be the returning lines
+  second_voice_on_verse_lines_only       -> {'kind': 'JOINED', 'why': 'voices', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+  Solo_verses_Choir_refrain              -> {'kind': 'JOINED', 'why': 'marks', 'G': None, 'n_lines': 8}
+  lead taken: 'Solo'; its lines: 8; the choir's refrain among them: False
+R6  one telling is not found
+  tune_written_out_twice                 -> {'kind': 'SOLO', 'why': 'one voice', 'G': None, 'n_lines': 8}
+  tune_twice_with_refrain_and_coda       -> {'kind': 'SOLO', 'why': 'one voice', 'G': -0.533, 'n_R': 5, 'n_V': 1, 'n_lines': 13}
+  (in the second, R holds the verse lines as well as the refrain: n_R = 5, n_V = 1)
+R7  van Elteren weight by genre size
+  T - E from a genre of 50+50: 12.38; of 5+5: 1.14; ratio 10.9
+R8  power of the rule's test, made-up normal G, one genre, one-sided .05
+  n = 30 a set, shift 0.2 SD: power 0.19
+  n = 30 a set, shift 0.45 SD: power 0.53
+  n = 30 a set, shift 0.65 SD: power 0.79
+  n = 60 a set, shift 0.2 SD: power 0.28
+  n = 60 a set, shift 0.45 SD: power 0.77
+  n = 60 a set, shift 0.65 SD: power 0.97
+
+R1: as forecast
+R2: as forecast
+R3: as forecast
+R4: as forecast
+R5: as forecast
+R6: as forecast
+R7: as forecast
+R8: as forecast
