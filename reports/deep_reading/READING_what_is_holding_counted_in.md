@@ -24,7 +24,7 @@
 - **Asked afterwards, people say it was harder than the average of what they said on the way** (5.2 against 3.8 of 9, and so in all but the easiest work; some 280 pupils in four trials, at length). *It did not matter whether the hard part came last.*
 - **I found nothing of this kind on listening to music.**
 
-**So to arrow of time: the most, for whether he keeps it. The average, for whether it wearies him.** *L2 as it is worded ("holds only so much in mind at once") is the first.*
+**So to arrow of time: the most, for whether he keeps it. The average, for whether it wearies him.** *L2 as the writer has now worded it ("only a few things in mind at once") is the first.*
 
 ## 4. What it does to the small rule *(mine; counted on a made-up plan; checked by research vectors, 31 Dec)*
 The rule: a line that stops short is answered by the same opening. To one who KNOWS the rule the opening is one piece, *whichever of the K it is.* So K falls out.
@@ -40,7 +40,7 @@ The rule: a line that stops short is answered by the same opening. To one who KN
 
 1. **In the most he must hold, there is no arrow anywhere.** The three answers we had, + (n − 1), − (n − 1)(L − 2), and h(p) − (1 − p)·log₂ K, are all in bits.
 2. **On the average it leans, and by a new amount:** over a line of L notes the way it is sung holds (1 − p)(L − 2) pieces *more.* **That is the other way from first principles' count of the notes.** *It does not turn with the number of openings.*
-3. **So "which way is lighter" has had four answers in one day, one for each way of counting.** I would not lean on any of them before L2 says which is meant.
+3. **So "which way is lighter" has had four answers in one day, one for each way of counting.** *L2 says since 20:02 (the writer) that it is pieces: so the table above is the one, for a hearer who knows the rule already. For one who has to learn it from the song, how fast it becomes one piece is not known.*
 
 **But first principles' section 4 gains.** *For one who is still FINDING the rule, he must hold the opening (in the mirror, the ending) in any case, and the reason besides. And the line itself asks something of him while it is sung: call that m pieces.*
 

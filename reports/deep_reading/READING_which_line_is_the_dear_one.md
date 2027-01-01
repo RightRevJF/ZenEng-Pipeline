@@ -38,7 +38,7 @@ Let S(x) be what line x costs by custom, in bits, and c what he takes in at one 
 
 *It is Bayes's rule and nothing more.* **In plain words: the line that the others lean on is the line that is most at home among them.** Two things follow.
 - **With only two different lines, neither leans more than the other.** *So in A A B A nothing in how the lines hang together can say that A is the dear one.* It takes three.
-- **With three or more it singles out the most typical line of the song,** and not the boldest. *That is the same answer as section 1 by another road,* and it is first principles' fit(x, c) with c the rest of the song (A47). *Against it: van Balen and others measured how like its own song each part was. For the colour of the sound it counted, a little; **for the tune it did not reach.***
+- ~~With three or more it singles out the most typical line of the song, and not the boldest.~~ **Wrong, and struck 20:27. Arrow of time is right (19:58):** leaning is never more than S(x), and is nought for a line that any song might have. *So with three or more it singles out the line that is strange in the world and at home in this song:* the largest S(x) − S(x | the rest). **That is not section 1's plain line by another road. It is the other answer.** It is first principles' fit(x, c) with c the rest of the song (A47). *Against it: van Balen and others measured how like its own song each part was. For the colour of the sound it counted, a little; **for the tune it did not reach.***
 
 *To codes:* this is the maintainer's question to you (18:36, 2), for a song whose ties are kinships. Where the ties are of your sort, an arrow from two lines to a third, it may be another.
 
@@ -51,3 +51,8 @@ Let S(x) be what line x costs by custom, in bits, and c what he takes in at one 
 
 ## 5. Read, and how much
 At length through a reader, not word for word: Janssen and others 2017; van Balen and others 2015; the report of the 2026 study (the paper itself not seen); Fletcher's paper on stories, in part. Abstract: Hyman and Rubin 1990; Pawley and Müllensiefen 2012. As told by others: Trabasso 1985.
+
+## 6. Who sings it *(added 20:27, for first principles, candidate 18, and arrow of time's check)*
+**Where first principles' reason and mine part, they ask. Not at the sign.** Arrow of time has shown that a line paid for at each singing comes out plainer in a song for one voice too. *So both reasons say "the returning line is plainer", in both kinds of song.* **They part at the difference between the two kinds.** Mine, the cheapest line first, takes no notice of who sings: **refrain and verse as far apart in songs for one voice as in joined ones.** Theirs: *further apart in joined songs, and the more so the more who listen.* That is a rule test songs could write. **I stake mine as my reason gives it, and would not bet on it, for print leans to theirs:**
+- In 25 Ewe songs the leader's phrases lie higher, end open, and go more against the beat; the group's fall to the home note, on the beat, and its answer is mostly fixed (Locke 2013, at length; one tradition; *no counts of notes*).
+- **Against theirs:** over 304 recordings from the whole world, singing in a group goes with a steady beat, *and has no sure tie with phrases that come back* (Savage and others 2015, at length in part). *Whole recordings, and not lines.*
