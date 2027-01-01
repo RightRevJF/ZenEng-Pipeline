@@ -14,7 +14,7 @@
 - **If the plan calls them two lines** (wall 5): notice at **one** place. A room may take them for one.
 - Say where, how large, and whether it is the last note (an open and a shut ending, done on purpose).
 - *One* is Hamming's number and not ours: one place apart, a slip turns the one into the other and nobody hears it. That singers slip is not one of the six facts.
-- **It will go off wherever the engine's fix 962 has worked, and rightly** *(839, 929 and 966 also change a copied line, so one may be changed twice)***.** That fix lifts one held note in each later line of a section that comes back whole. *Solo singers change a chorus; a room wants it back exactly. That is the writer's to settle, and no count can.*
+- **It will go off wherever the engine's fix 962 has worked, and rightly.** *(839, 929 and 966 also change a copied line, so one may be changed twice.)* That fix lifts one held note in each later line of a section that comes back whole. *Solo singers change a chorus; a room wants it back exactly. That is the writer's to settle, and no count can.*
 - **Which singings are one line comes from the plan and never from the notes.** The record marks each line fresh, copy or again, with its source (formulas). *But a line that sings another by the dice of rule 818 is written down as fresh (arrow of time). So "fresh" cannot be trusted there. The engine knows the source while it works and does not write it down; to write it down would change no note (codes). Until then, make the count on every pair.*
 - By accident it goes off in under one random song in 100 with up to four different lines, and 2 with eight. *So when it goes off it means something.*
 
