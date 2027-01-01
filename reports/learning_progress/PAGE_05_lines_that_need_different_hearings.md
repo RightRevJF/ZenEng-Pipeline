@@ -51,6 +51,13 @@ It may tire him the first time too. ∎ *(A A B A has the early one at once, A B
 - **From its length?** Likely (deep reading, 31 people). *But lines of one song are mostly of a length.*
 - **From what he is to do with it.** A12 has it already: *decide which lines are to be sung back and give those all their hearings; for the rest, once is enough.* That is L3, and where all sing it is L6. **Then A A B A is the plan for one line to be sung back and one only to be heard.** *It fits, and it is not proved. And then the plan comes from what the song is for, and not from the notes.*
 
+**Three answers, the same evening** *(added at eight)*:
+- **Deep reading, 19:27: from the notes, and from how short the song is.** A line costs so many bits by custom, he takes in so many at a hearing, and there are not places enough for every line. *Then the most lines are known whole if the cheapest has its hearings first and the rest are sung once.* **That gives A A B A its three and one with nobody telling it, and it gives the line that print says comes back, the plain one.** *But the one is not a need. He is let go without that line.* I had the same thought an hour before for lines all alike (READING_04, section 4), and theirs is the better: mine left the choice open. **I have gone over their proof: it is right.**
+- **Codes, 19:37: not from how the lines hang together.** Checked by me (CHECK_codes_page_07.md).
+- **First principles, 19:54: from who sings.** A line that all sing is paid for by each of them, so it is the plain one, and is the one that needs its hearings.
+
+**So the hole is smaller than I said, and it has moved.** *We now have two reasons why the line that returns should be the plain one. We have none why the song is good.*
+
 ## 6. Against it
 1. **The needs are told and not found.** Without them the page says nothing.
 2. **I knew before I began that A A B A is a common plan.** So that it comes out is no evidence at all.

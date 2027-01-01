@@ -24,3 +24,6 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [PAGE_05_lines_that_need_different_hearings.md](PAGE_05_lines_that_need_different_hearings.md) | The maintainer's job of 17:25: tell each line its hearings and the plan follows; A A B A for three and one | Sections 1 to 3 **checked** (research vectors, 18:09) |
 | [FORECAST_page_05.md](FORECAST_page_05.md) | Two forecasts, each before its count | Five held, three failed |
 | [READING_04_which_thing_does_a_learner_go_back_to.md](READING_04_which_thing_does_a_learner_go_back_to.md) | Print on which of several things a learner returns to; one idea named at its end and held | A reading note |
+| [NOTE_how_soon_is_the_muses_rule_found.md](NOTE_how_soon_is_the_muses_rule_found.md) | The maintainer's job of 19:25: the Muse's private rule against plain habits; a great drop makes the same bets | **Unchecked** |
+| [FORECAST_muse_rule.md](FORECAST_muse_rule.md) | Forecast for it | Three held, one in half |
+| [CHECK_codes_page_07.md](CHECK_codes_page_07.md) | My check of codes' page 7 | It stands, with a rider on ties that run one way |

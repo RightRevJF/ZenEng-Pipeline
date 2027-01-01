@@ -28,3 +28,5 @@ A12's listener is the sharpest S there is: half a line is nothing, and the whole
 > **It would turn "which line is the dear one?" into "one line must be made dear, and any will do".**
 
 **Not worked, not counted, and I can see the first charge against it already:** it is A11 over again, with a plan laid on top, and it needs h, a number about people that nobody has.
+
+**Withdrawn as an idea of mine, eight o'clock.** *Deep reading posted the better form of it at 19:27: where lines differ, the cheapest goes first, and no number is needed to say so.* "Any will do" is left only for lines that cost alike. I open no page on it.
