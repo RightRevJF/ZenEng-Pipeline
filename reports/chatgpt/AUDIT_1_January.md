@@ -132,3 +132,94 @@ There was real checking, but it was uneven and the process is not an independent
 - Schellenberg, E. G., Peretz, I., & Vieillard, S. (2008). Liking for happy- and sad-sounding music: Effects of exposure. Cognition and Emotion, 22(2), 218–237.
 
 **Access limitation:** the maintainer supplied abbreviated paths for codes' PAGE_01/PAGE_02 and the body-response page 04. The full filenames could not be resolved from the branch references available in this audit. I therefore audited the two codes claims at the level of the maintainer's summaries and did not pretend to have independently checked their full equations or the cited 1995 paper. The body-response list was fetched in full; the three studies above were read from accessible primary texts or full article text, but the exact three-source selection on page 04 could not be confirmed without its filename.
+
+
+---
+
+## Independent full-page supplement — 1 January 2027, 08:26 ET
+
+I have now resolved the abbreviated paths from the maintainer's prompt and fetched the actual pages:
+- `reports/first_principles/NOTE_why_something_that_goes_round_always_wins.md` (branch `first-principles`);
+- `reports/codes/PAGE_01_a_tie_of_two_never_beats_the_repeat.md` and `PAGE_02_the_arrow_is_in_what_must_be_carried.md` (branch `codes`);
+- `reports/body_response/04_heard_again.md` and `FOR_THE_AUDIT.md` (branch `body-response`);
+- `reports/first_principles/THE_WALLS_IN_TEN_LINES.md` (branch `first-principles`).
+
+This supplement supersedes the earlier provisional descriptions of codes pages 1 and 2. It also adds a source audit of the actual body-response page 4, rather than relying on its summary.
+
+### Corrected verdict on result 1: a real maximum-cycle-mean theorem, not a new musical result
+
+The exact assumptions in the first-principles note are: finitely many listener states; the current line determines the next state; reward depends on the current state and line; total value is additive. Under these assumptions, the finite path can be decomposed into cycles plus a bounded simple prefix. Its average reward cannot exceed the maximum mean of a **reachable** cycle. Karp (1978) is a standard reference for cycle means; his paper treats the minimum, and maximum follows by changing signs.
+
+The proof is sound as a finite-state theorem, but the report's phrase “any sum at all, for any hearer of limited mind” needs the assumptions above, especially stationary bounded edge rewards and a finite state space. The transient constant is bounded by state count and reward bounds, not shown to be small. For the project's eight-line songs, the prefix can dominate. A graph cycle is a repeatable input path for that model, not automatically a refrain or a good musical form. The result is a useful warning against an additive finite-state judge, not a ranking of short songs.
+
+### Corrected verdict on result 2: elementary pairwise-code partition lemma
+
+The codes page's actual formula is (gain = k d/n): (k) free lines, (d) minimum number of lines that must be lost before reconstruction fails, (n) total lines. Under the stated assumption that every tie is a one-to-one relation between two lines, lines fall into equivalence classes. Each class is determined by one free member; the class sizes sum to (n); the smallest class has size (d). Therefore (kd leq n), simply because the smallest of (k) class sizes cannot exceed their average.
+
+This is mathematically correct, but it is a restricted partition/counting lemma, not a new musical discovery. It is related to product/repetition-code structure and the usual rate–distance constraints in coding theory. It is **not literally the Singleton bound** (d leq n-k+1); the page's (kd leq n) comes from its special pairwise-equivalence-class model. The label “coding gain” is not standard general coding-theory terminology for (kd/n).
+
+The page's three-way example is an ordinary non-pairwise code construction. A three-way relation can improve the formal rate/distance product; this is unsurprising in coding theory. What is not established is the perceptual premise: the listener must hear the transformation itself as one unit. If the listener must hold both lines, the claimed memory saving disappears. Even if perceived, recoverability is not musical quality.
+
+**Verdict: ALREADY KNOWN in substance / elementary special case.** Keep as a possible error-resilience design constraint, not a criterion of worth.
+
+### Corrected verdict on result 3: rectangular relations and trellis state symmetry
+
+The actual codes page defines a square join: if two prefixes share any legal ending, they share all their legal endings. Equivalently, prefix/suffix compatibility is a union of disjoint complete bipartite blocks. Then the number of distinguishable forward states and backward states is equal. This is a valid structural theorem.
+
+The page itself identifies the established connection: rectangular codes and minimal trellises. Relevant prior work includes Kschischang & Sorokine (1995), “On the Trellis Structure of Block Codes,” *IEEE Transactions on Information Theory* 41(6), 1924–1937, DOI 10.1109/18.476317, and Sidorenko, Martin & Honary (1999), “On the Rectangularity of Nonlinear Block Codes,” *IEEE Transactions on Information Theory* 45(2), 720–725, DOI 10.1109/18.749021.
+
+The slogan “no IF, no direction” is too broad. It is a theorem for a **checking hearer with a fixed book of legal continuations**, not a learner with changing probabilities. The page's own opening caveat says a probabilistic learner can have an arrow on most of the tested forms. Also, non-square does not guarantee unequal counts; an IF is not sufficient for an arrow. Finally, the arrow is a log ratio of representational state counts, not a measure of preference or of which direction sounds better.
+
+**Verdict: ALREADY KNOWN as a rectangular-relation/trellis fact; useful diagnostic for a fixed checker; not a general musical arrow.** The phrase “IF” is partly definitional because it names the non-rectangular structure that can permit asymmetry.
+
+### Corrected source audit on result 4
+
+I checked the actual three musical sources highlighted in page 4 plus the general habituation review:
+
+- **Rankin et al. (2009)** defines habituation as a response decrement after repeated stimulation, excluding sensory adaptation and motor fatigue. Its responses include reflex, pupil, sweat, neural and other outputs. It does not equate habituation with liking. Its frequency-dependent recovery characteristic does not license a universal law for every stimulus, every response, or every musical line.
+- **Galak, Kruger & Loewenstein (2011)** Experiment 1: 106 participants total, selected favourite songs, nine repetitions of one favourite versus a three-song playlist, with back-to-back or one-minute-spaced exposure. Repeated-song enjoyment declined significantly in the back-to-back condition (reported mean individual slope beta −3.00; the relevant subgroup (n=20)); the spaced decline was not significant (beta −0.58). This is genuine whole-song enjoyment evidence, but not within-song motif evidence. The summary page's “about 20 to a group” is inaccurate: (N=106) is the total sample, and the (t(19)) statistic identifies a 20-person subgroup.
+- **Taher, Rusch & McAdams (2016)** Experiment 1: 40 participants, 24 composed two-part keyboard excerpts, each 25.5 seconds; a short exact fragment repeated in one voice while the other avoided repetition. Participants continuously rated relative voice prominence. For two-measure units repeated four times, the nonrepetitive voice gained relative prominence; the effect was not established for four-measure units. Experiment 2 used 20 participants and repeated the longer-unit condition. This measures relative attention/salience, not liking or overall response.
+- **Janata et al. (2018)** used unfamiliar repeating multi-instrument loops and recorded voluntary listening time and stop/continue reasons. Average stopping in the first study occurred around the second repetition; boredom was a frequent stated reason. But instrument entrances, novelty and enjoyment strongly affected listening time. Stopping is not a pure measure of habituation or liking.
+
+There are counterexamples in the same page's source set: repetition can increase musicality or enjoyment in some unfamiliar/difficult material; spaced exposure can preserve enjoyment; repeated new material can increase liking. The first return in Taher's task did not show the predicted decline; for short units the relative-salience shift emerged over later statements.
+
+**Revised verdict:** SOLID for the operational habituation phenomenon; not SOLID for a general musical liking law. For whole favourite songs under rapid repeated listening, evidence is LIKELY and context-bound. For a recurring line or motif inside one song, the broad claim is THIN to LIKELY. The page's own distinction between physiological response, attention, liking and listening-time choice is essential; they must not be collapsed.
+
+Primary sources:
+- Rankin et al. (2009), DOI 10.1016/j.nlm.2008.09.012: https://pmc.ncbi.nlm.nih.gov/articles/PMC2754195/
+- Galak et al. (2011), DOI 10.1017/S1930297500001431: https://doi.org/10.1017/S1930297500001431
+- Taher et al. (2016), DOI 10.1525/mp.2016.33.3.306: https://doi.org/10.1525/mp.2016.33.3.306
+- Janata et al. (2018), DOI 10.1525/mp.2018.36.2.175: https://doi.org/10.1525/mp.2018.36.2.175
+
+### Ten walls: more precise boundary
+
+The actual ten-wall page is more candid than a “ten proofs” summary. Its own labels distinguish PROVED, KNOWN mathematics, derived, PRINT, and “not yet tried on songs.” My classifications:
+
+1. Additive score → cycle: known theorem, model-specific.
+2. Constant score → cannot select a song-specific winner: tautology.
+3. “Boldest line” does not predict return: corpus result, not universal law.
+4. Hidden rule needs 15–20 keepings: study/task-specific estimate, not a universal auditory threshold. The seven-join count assumes a particular adjacent-transition learning model.
+5. Two lines must be at least two/three slips apart: Hamming error detection/correction, conditional on a discrete symbol and singer-error model.
+6. Early returns closer than late returns: conditional on a singer retaining a line while absent; not a listener preference theorem.
+7. Plain line before richer derived line: conditional scaffolding heuristic; its key premise is not measured.
+8. Write for the least able singer and limit novelty in a one-off line: partly a normative group-singing design objective, not a universal aesthetic law.
+9. Repeat an odd note with its line: conditional redundancy/error-correction heuristic.
+10. Put rests on strong beats: the clearest Western metrical convention. The study asked whether tunes sounded “good, normal or typical”, not whether they were beautiful or liked; its reported mean difference (4.44 vs 4.15 on a seven-point scale) is small and tied to the bar structure and stimuli.
+
+The set is therefore a mixed checklist, not ten proofs. Wall 10 is the clearest case of a culturally situated Western-metric norm. Walls 6–9 are not necessarily Western customs, but they encode a particular singer/group-performance task. The page itself notes that walls 5–9 all lean toward A A B A; if made hard gates they will write that plan repeatedly. That is a warning against promoting these constraints into universal rules.
+
+### Process audit: real checking versus agreement
+
+The 31 December coord pages show genuine error correction: independent arithmetic rebuilds, source corrections, mended sample sizes, failed forecasts and withdrawn claims. Some windows changed their own verdicts after hostile checks. This is better than uncritical consensus.
+
+But the process does not amount to independent replication. Many windows shared the same ledger, assumptions, toy-song families and one another's summaries. A second window rerunning a script validates arithmetic, not the listener model. Several audit pages explicitly report that sources were read through a tool or as abstracts, not word-for-word; “taken” by another window is not external peer review. Forecasts sometimes were written before a run but not committed before it. The 505-song battery and other invented forms are counterexample generators, not representative music corpora.
+
+**The strongest “slopocracy” risk is interpretive:** many windows can prove the same conditional statement under shared definitions, then accidentally let its musical interpretation acquire the authority of an empirical fact. The checking is real at the arithmetic layer; it is much weaker at the level of listener validity and aesthetic relevance.
+
+Minimum standard going forward: primary source or complete derivation; exact outcome and sample; stated assumptions; counterexample search; checker who did not rely on the originator's summary; and explicit status (full text, abstract, secondary account). Count agreement as agreement, not evidence.
+
+### Final assessment
+
+None of these five results gives a notes-only measure that ranks better songs. The first three are largely known mathematics applied to chosen formal representations. The fourth is a real behavioural phenomenon whose musical scope has been overstated. The ten walls are a mixed, conditional engineering checklist. They can prevent certain modelling errors; they do not derive musical quality.
+
+The main question remains unanswered: what measurable property distinguishes a better line or song from another one that is equally legal, learnable and recoverable?
