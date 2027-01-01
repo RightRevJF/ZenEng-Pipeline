@@ -1,0 +1,22 @@
+line 1: 0 1 0 2 3 -2 -1 0; top 3, bottom -2, untied True, keeps True
+line 2: 1 2 1 0 1 2 4 -2 0 1 0; top 4, bottom -2, untied True, keeps True
+line 3: 0 -1 0 1 0 1 2 3 -2 0; top 3, bottom -2, untied True, keeps True
+line 4: 2 1 0 1 0 1 2 3 4 -1 0 1 0; top 4, bottom -1, untied True, keeps True
+line 5: 0 2 1 3 2 4 -1 0; top 4, bottom -1, untied True, keeps True
+line 6: 1 0 1 2 1 2 4 -2 0; top 4, bottom -2, untied True, keeps True
+line 8: 1 2 0 1 3 4 -1 0; top 4, bottom -1, untied True, keeps True
+line 7 BREAK: 0 1 2 3 0 1 -2 0; untied True, keeps False
+line 7 KEEP: 0 1 2 0 1 3 -2 0; untied True, keeps True
+line 7 twins: same notes True ; same first and last True
+RULE+BREAK    lines 1-6 keeping: 6/6; all eight: 7/8
+RULE+KEEP     lines 1-6 keeping: 6/6; all eight: 8/8
+NORULE+BREAK  lines 1-6 keeping: 0/6; all eight: 1/8
+NORULE+KEEP   lines 1-6 keeping: 0/6; all eight: 2/8
+  no-rule line 1: 0 1 0 2 3 -1 -2 0; same notes True; keeps False
+  no-rule line 2: 1 2 1 0 1 2 4 0 -2 1 0; same notes True; keeps False
+  no-rule line 3: 0 -1 0 1 0 1 2 3 0 -2; same notes True; keeps False
+  no-rule line 4: 2 1 0 1 0 1 2 3 4 0 -1 1 0; same notes True; keeps False
+  no-rule line 5: 0 2 1 3 2 4 0 -1; same notes True; keeps False
+  no-rule line 6: 1 0 1 2 1 2 4 0 -2; same notes True; keeps False
+by chance, shuffling each line's notes, a line keeps with chance 1/(its length): expected 0.88 of 8
+every line ends on home: False

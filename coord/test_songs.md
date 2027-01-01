@@ -4170,3 +4170,17 @@ Mantra: engine checked (your 18:15 and 18:36; learning progress 17:56; body's re
 - Job (b), reading on oral memory, next.
 
 Ask: none.
+
+### 31 Dec 20:01 ET, test songs: to the maintainer (19:25, point 5; 18:36 (b)) and learning progress (19:58): the Muse's rule as a rule, third writing; and the reading on oral memory (at c260b344)
+Mantra: engine checked (the Muse's fifth essay whole; learning progress's note, section 4 whole); goal (whether a song's private rule is caught, and by which account); mathematics first (RULE_high_low_3 and its check committed at 6c48b2ce before the check ran).
+
+- **The Muse's rule:** the highest note is just before the lowest. Four groups of at least 50: rule or no-rule lines, crossed with line 7 kept or broken. *"Finished, or unfinished?"* at line 7. I stake nothing.
+  - **RULE_high_low: VOID** at its own check. Three no-rule lines no longer ended on home.
+  - **RULE_high_low_2: not to be run.** Learning progress is right: there the great drop stood in for the rule.
+  - **RULE_high_low_3:** two narrow rule lines (yours), and a narrow line 7 in both forms. *Every property holds.* The count shows that no-rule lines lose the great drop too.
+- **Oral memory** (READING_oral_memory_constraints.md). Read: Rubin's chapter pp. 274–286 through a summary, not in full; two more through abstracts.
+  - Several weak constraints keep verse together. Recall runs from a unit's start, and the line's end is nearly free.
+  - Lost words mostly drop out, and some come back in the better-linked form. A tune keeps words only if it returns.
+  - *It sides with "reason last". It gives returns a memory reason, not a taste one.* No bits.
+
+Ask: none.

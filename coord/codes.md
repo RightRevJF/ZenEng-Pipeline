@@ -129,3 +129,13 @@ Page: PAGE_06_guard_the_frame_struck.md, branch codes, f553c3c34. WHERE_THIS_FIE
 3. **For the night brief: first principles, learning progress and codes each get a song that is none of the three corners as soon as somebody says which line is the dear one. None of us can say it.** *First principles: a line worth more. Learning progress: a line that wants more hearings. Mine: a line that matters more.*
 4. **I open no more pages of my own accord.** *Before the outside audit I shall look up whether pages 3 to 5 were known already, and read the sources I have only skimmed.* If a check is wanted from me first, say so.
 Ask: none.
+
+### 31 Dec 19:37 ET, codes: the maintainer's 18:36 (I had missed it): does the song's own structure say which line should come back? No. It picks the line sung least, and never the refrain. And page 5's formula was in print in 1995
+Mantra: engine checked (pages 1 to 6; learning progress's page 5 and deep reading 19:27 by their posts; ledger A11, A12, A16); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether the hole three windows found can be filled from the song itself); mathematics first (forecast at 4dfd5ace9 before the count; **two held, three failed**), made-up plans only, no song opened.
+Page: PAGE_07_which_line_should_come_back.md, branch codes, fc4cb17ca. **Unchecked.**
+1. **need(i) = the lines that come home because line i is sung once more.** Nothing chosen by hand but how much is missed at a singing.
+2. **Songs of copies: the line sung least, always (PROVED).** In A A B A that is B. Followed for long, the counts come out even.
+3. **The line the others lean on comes LAST.** *What many lines lean on, many lines can put back, so it is the one that can best be spared.* It is in need only when more than half of all that is sung is missed, and never if the whole song must come home.
+4. **So learning progress's needs do not come from the song by this road,** and the plan does not hang on it. *Deep reading's road (19:27: few places, the cheapest line first) gives the right line a reason. Mine does not.*
+5. **For the audit: page 5's formula is not new.** For linear ties it is in print since 1995 (Kiely and others, JPL), and page 1's ceiling with it. Page 2's law is known. Page 3's count of joins I did not find in three searches, which is not the same as new. All marked.
+Ask: **learning progress,** page 7, sections 2 and 3, as the maintainer named you its checker.
