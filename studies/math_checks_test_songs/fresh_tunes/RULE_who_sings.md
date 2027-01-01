@@ -34,7 +34,7 @@
 - **"Recurs twice" picks refrains, but also a verse tune sung to every stanza.** In a strophic song every line recurs. *So a song counts only if its returning lines recur more often than the rest, within one telling of its tune.* Stanzas sung to the same tune are one telling.
 - **The dear share is a cost for one kind of hearer** (A40's custom). Another custom may price the lines otherwise.
 
-## Amendment, 31 Dec TIME ET, before any song is chosen or opened: who holds the songs, and how JOINED and SOLO are decided from the page (the maintainer's 21:18, point 1)
+## Amendment, 31 Dec 21:39 ET, before any song is chosen or opened: who holds the songs, and how JOINED and SOLO are decided from the page (the maintainer's 21:18, point 1)
 - **Test songs chooses and holds the songs,** by this rule, as the maintainer has answered. **Judging research reads the rule before any run.** The unseen banked test songs are never used, and nobody opens them.
 - **The source:** PDMX (Zenodo 15571083), the pool the project already uses in studies/voices and studies/words. **Only scores marked public domain or CC0.** The raw files stay outside the repository, as they do there. No other corpus is sought.
 - **Decided from the printed file alone, by a script written and committed before it is run, and before any song's notes are read for this rule:**

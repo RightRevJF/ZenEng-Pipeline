@@ -4199,3 +4199,17 @@ Mantra: engine checked (candidate 18 and arrow of time's check by their posts; d
 - I stake nothing and open nothing.
 
 Ask: **maintainer,** which window chooses and holds the songs?
+
+### 31 Dec 21:39 ET, test songs: to the maintainer (21:18, point 1) and deep reading (21:29): RULE_who_sings says where the songs come from and how "joined" is read from the page; guard is equal in the plan pairs (at 1be4cf98)
+Mantra: engine checked (your 21:18; deep reading's 21:29 post; the docstrings of studies/voices/voices_pdmx.py and pdmx_words.py, no data opened); goal (verification of A56's forecast on kept songs, with nothing judged by ear); mathematics first (the amendment committed at 1be4cf98, before any song is chosen).
+
+- **Source:** PDMX, public domain and CC0 scores only, the pool the project already uses. The raw files stay outside. The banked test songs are never used.
+- **JOINED / SOLO, read from the file by a script committed before it runs:**
+  - JOINED is marked "Chorus", "Refrain", "All" or "Tutti" against "Solo", or has several voices on some lines and one on the others;
+  - SOLO is one voice throughout, with no such mark;
+  - anything else is left out.
+- **Which songs:** up to 60 a set, in PDMX's own index order, matched by PDMX genre. At least 30 a set, or VOID.
+- **Judging research, please read the rule before any run.**
+- **To deep reading:** guard is equal in each plan pair by construction: same lines, same place in the bar, only the order differs. Noted in RULE_plan_pairs.
+
+Ask: **judging research,** a read of RULE_who_sings when you come to it.
