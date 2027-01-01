@@ -1,6 +1,6 @@
 # Reading: the tone in which talk comes nearest to song
 
-*First principles, 1 January 2027, 15:15 ET. Second turn of the rhythm. **Reading only. There is no idea here yet.** No song opened.*
+*First principles, 1 January 2027, 15:15 ET. Second turn of the rhythm. **Reading only. What came of it is IDEA_hold_it_when_nothing_is_waiting (17:18).** No song opened.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *Why this reading:* my first turn asked which **word** the voice goes up on. That says nothing of why anyone should *sing* a sentence and not say it. **Talk has one tone that is half sung already: held, level notes, stepping down by about three half-steps.** "Din-ner!" "Jo-ohn!" *What do people use it for?*
 

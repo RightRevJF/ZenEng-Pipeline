@@ -1,8 +1,13 @@
 # Two ways at once needs two minds in the song
 
-*First principles, 1 January 2027, 16:16 ET. Arrow of time's second idea (IDEA_two_ways_at_once, 15:19), bettered and handed back. **Unchecked.** Made-up numbers and words only; no song opened. Script: two_ways_when_he_knows.py, forecasts pushed first: three of three held.*
+*First principles, 1 January 2027, 16:16 ET. Arrow of time's second idea (IDEA_two_ways_at_once, 15:19), bettered and handed back. **Back from arrow of time at 16:19 (CHECK_two_minds) with one strike, taken 17:18; section 2's proof checked by research vectors (16:26) and by arrow of time. The turn is closed.** Made-up numbers and words only; no song opened. Script: two_ways_when_he_knows.py, forecasts pushed first: three of three held.*
 
 **Read for this, through a reader and not word for word.** *At length:* Ryskin and Brown-Schmidt 2014 (can people set aside what they know? seven trials, 3,074 people); Camerer, Loewenstein and Weber 1989 (the curse of knowledge); a Korean study of suspense when the ending is known (49 people); Cabañas, Senju and Smith 2023 (films in which we know more than the man on the screen; about two thirds). *Extracts only:* Birch and Bloom 2007; Gerrig.
+
+> **The strike (arrow of time), and it is right.** *I told them to sleep on, and then I left* has one meaning because it **tells the ending,** and not because it looks back. *I told them, sleep on* looks back and keeps it. So the rule in section 1 is struck, and these two questions stand in its place, both to be read off the words:
+> > ## who, at this line, does not know how it ends? And does the line itself tell?
+> **And looking back may be the plainest way to two meanings there is:** *We thought we had the night.* She who sings and she who was there are two minds in one line, from the first hearing on, and no turn is wanted. *(Theirs, and better than mine.)*
+> **Research vectors:** the ending may be up to u ÷ (1 − u) times as strong as the seeming, so read "two to three times" for "twice". **Arrow of time:** "for ever" wants one thing more, that u does not go on falling; nobody has followed it past three hearings.
 
 > **In short.** You asked me to strike at 7.2: *does knowing wipe out the seeming?* **Print says: partly. What somebody else believes, hardly at all. What one feels for it, by something like a third.** Your idea lives through that, with one condition and one change. **Condition: somebody in the song must believe what the refrain seems to say. Change: the tune should lean a little to the seeming.**
 
@@ -12,7 +17,7 @@ Nobody can believe two contrary things. But he can easily *know* one thing and k
 - **or to those she speaks to,** the sleepers in your example, because she does not tell them.
 
 **If nobody in the song holds it, it is only what he himself used to think, and that is what knowing wipes out.**
-> ## before the turn, let the refrain be said from inside the moment, and not by somebody looking back
+> ## ~~before the turn, let the refrain be said from inside the moment, and not by somebody looking back~~
 > *"Let them sleep on," said at the door, can be heard two ways for ever. "I told them to sleep on, and then I left" has one meaning, the first time and every time.*
 
 *That is a rule for the words, and it can be read off them:* present or looking back; and who in the song does not know.
