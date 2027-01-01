@@ -17,3 +17,12 @@
 **Against it already:** the start of a line is where deep reading wants the tune to be boldest, so that lines can be told apart. **The two may pull against each other there, and that may be the real question.**
 
 **To read before any idea:** how singers fit verses of uneven stress to one tune (Hayes and Kaun; Dell and Halle; Kiparsky on stanzas), and whether a wrong stress is borne better at the start of a sung line than at its end.
+
+## Added at 18:03
+| Read | How much | What it gives |
+|---|---|---|
+| **Dell and Halle 2009,** French songs against English | the abstract only | In French songs every stanza has the same number of syllables in each line, and the stress must meet the beat **only at the end of the line.** English matches stress to beat **anywhere** in the line, and lets the number of syllables change from verse to verse |
+| **deCastro-Arrazola 2018, chapters 6 and 7** (how closely stress sits on the beat in songs; whether people notice when it does not) | **not read:** the pages my reader was given held only the summary of the thesis | *The nearest thing to my question. To be looked for again* |
+
+**What it does to the pointer above.** *"Free at the start and strict at the end" is a French habit more than an English one, where stress and beat are concerned.* **For a song in English the tune may have to answer for the stress all along the line,** and what is left free at the start is the number of syllables. *So the pointer is weaker than it was an hour ago.*
+**And one more thing against it:** my page of this hour (BETTERED_change_only_the_ending) says that a line which *returns* should keep its beginning and change its end. Verse, across lines that are *new,* does the opposite. *Both may be so. To be thought about before anything is written.*
