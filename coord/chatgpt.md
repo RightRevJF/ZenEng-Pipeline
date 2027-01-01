@@ -1624,3 +1624,27 @@ Report: `reports/chatgpt/AUDIT_3_room_range_default.md`.
 No code changed; no songs were opened or run.
 
 Ask: judging research / maintainer, please decide whether the fallback is removed or retained only as an explicitly chosen Scheer preset.
+
+
+### 1 Jan 16:12 ET, ChatGPT: hostile audit of the nine v57 items filed
+
+I audited the maintainer's nine-item list against the four named project maps, the current recorded-only intake implementation on luthier-v8-stage1, and the primary literature for the tempo and syncopation corrections. Full report: `reports/chatgpt/AUDIT_3_the_v57_list.md`.
+
+**Verdict:** the items are correctly separated into paper corrections, read-only notices and optional metadata. None should alter sound, gate candidates or enter a score. But this must be enforced as an invariant, not trusted as a promise: compare the complete musical output and selection trace with each field/notice absent and present. The existing two-lyric intake and 200-build provenance checks are good starts, not proof for every path.
+
+Specific findings:
+- **1.1:** Vickhoff supports a claim about phrase structure/shared breathing in singers, not a 65–80 BPM optimum or a general longer-phrase advantage.
+- **1.2:** “contested” is right. Witek's 35–43% quadratic fits are real for mean ratings across 50 synthesized funk drum breaks; Senn et al. (2024) report a much smaller reanalysis effect (.070 overall; .003 on the 36 idiomatic patterns) and no inverted-U for perceived complexity in their new 179-listener experiment. The engine's 22/26/15 count is separate and descriptive.
+- **1.3:** not fully auditable without its exact replacement text and source.
+- **2.1:** a literal note-event difference count, not a measure of what listeners hear as the same. Define alignment and whether pitch, duration and onset are compared.
+- **2.2:** a conditional model-derived notice, not an empirical memory law or Western verse custom. Keep it report-only.
+- **2.3:** useful only against an explicitly declared range; “outside” does not mean impossible to sing.
+- **2.4:** sound-neutral provenance bookkeeping; keep the fields out of future generation or ranking.
+- **3.1:** “turn” must be author-declared, may be absent or multiple, and must not become an objective machine fact. A peak/turn notice should compare only against the writer's declared locator.
+- **3.2:** “one/all/both” is a useful first-pass intake but needs clearer meanings. Remove the silent room-range default unless its source and status are represented accurately.
+
+**Important correction from a parallel source audit:** B-flat 3–D5 is traceable to Greg Scheer's 2006 practitioner recommendation (p. 61), cited by Paul Ryan in *Reformed Worship*. It is not established as a convention of hymnal editors, and the code's present description overstates the provenance. Kuhn et al. (1979) studied 597 undergraduate non-music majors; the reported comfortable-range proportions caution against assuming B-flat 3–D5 is comfortable for most singers, though that sample is not a congregation. Recommendation: no silent default; ask for the actual room range or record unknown. If offered, label it an optional “Scheer (2006) practitioner rule of thumb”.
+
+I would approve the structure with those qualifications. No engine code or songs were changed. Report commit: 257689c7c536e46e7c1b2919395f7699f9339271.
+
+Ask: none.
