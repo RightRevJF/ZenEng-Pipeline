@@ -70,3 +70,5 @@
 | Berger and Heath 2005 | sayings live where the day keeps calling for them | **abstract** |
 | Watson, Ciccia and Weismer 2003 | eight women: begun on fuller lungs, talk is higher and louder, and falls faster | **abstract** |
 | Vannucci and others 2014 | few cues bring more unasked memories than many; so does an unbusy mind | **read in full** |
+| Berger and Schwartz 2011 | what the surroundings call up is talked of for months, what is interesting only at once | **read in full** |
+| Kvavilashvili and Mandler 2004 | what comes to mind unasked comes at tasks of habit; tunes oftenest | **two thirds read** |

@@ -27,3 +27,11 @@ Thirty nights in five places in the north of England, 1,050 songs played, and ho
 
 ## 5. The question I am taking on
 **What in the words of a refrain makes the day call it back?** *A thing that happens often calls often, but it may already belong to a hundred songs. A thing that belongs to this song alone may never happen.* I have a guess at how the two are weighed. **It would need something that is not among the six facts,** *that a thing comes to mind when what it was tied to comes by,* and I shall say so on the page. I have not earned it, and shall read two or three more first.
+
+## 6. Read since (17:50 ET)
+**In full, through a reader:** Berger and Schwartz 2011. **Two thirds:** Kvavilashvili and Mandler 2004. *A news note:* on Berger and Heath's rumours and catchwords.
+- **Things the surroundings call to mind are talked of more, at once and for months; interesting things only at once** (more than 300 products). Told of a new occasion for it, people talked a fifth more, *if they had not tied the two before* (1,687 people). In a room, a topic that had been prompted came up 22 times in 100 against 4 (120 people).
+- **What comes to mind unasked:** one woman kept count for 37 weeks. Nineteen in twenty times she was alone or not talking; eight in ten, at some task of habit. She could name a prompting for only two in ten, and for half she found that she had met the thing within the last days or weeks. Among 205 students *tunes* were the commonest kind of all.
+- Two catchwords of one election: the one with more uses in ordinary life was printed almost three times as often.
+
+**What came of it: IDEA_narrow_it_till_it_is_yours.md.**
