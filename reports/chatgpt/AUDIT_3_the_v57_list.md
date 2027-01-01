@@ -109,3 +109,22 @@ The map confirms the live command previously selected one of six solo voices and
 I would approve 1.1, 1.2, 2.1, 2.2, and 2.4 with the wording/scope above; approve 2.3 only as a range-dependent notice with no generic range; approve 3.1 only as optional writer-declared metadata with none/multiple/uncertain choices and a literal non-normative peak comparison; approve 3.2 only after removing the unsupported default range and defining “both”. **I cannot sign off item 1.3 without seeing its actual before/after text.**
 
 No item should change how a song sounds. The safest proof is not another assurance in prose but an automated invariance test that compares the full musical output and selection path with each feature toggled.
+
+
+## Source-check supplement (16:12 ET): syncopation and room-range corrections
+
+This supplement tightens two points in the audit above after checking the other window's primary-source report and the dedicated room-range source audit.
+
+### Item 1.2: the later groove evidence is specific, not merely a vague near-null
+
+The original Witek et al. (2014) quadratic fits are R²=.3474 for wanting to move and R²=.4267 for pleasure, calculated over mean ratings for 50 synthesized two-bar funk drum breaks. Senn et al. (2024) reanalysed those same data and report R²=.070 for urge-to-move ratings overall; when the 14 experimenter-composed extremes are excluded, the fit is R²=.003 for the 36 idiomatic/repertoire-derived patterns. Their separate new experiment involved 179 listeners and 39 analyzable popular-music drum patterns; the predicted inverted-U for perceived complexity and urge to move was not significant (p=.834). This is why “contested as a universal rule” is the correct verdict. Do not collapse the reanalysis and the new experiment into one result, and do not imply the original Witek result was fabricated.
+
+### Items 1.3 / 2.3 / 3.2: the range has a traceable source, but not the provenance claimed in code
+
+The exact B-flat 3–D5 interval is traceable to Greg Scheer's The Art of Worship: A Musician's Guide to Leading Modern Worship (Baker, 2006), p. 61, cited by Paul Ryan in “Highs and Lows of Singing,” Reformed Worship. It is a **practitioner recommendation**, not an established “convention of hymnal editors”. Ryan's observation that it corresponds to keys in most recent hymnals has no stated sample, hymnal list, count or editor survey. Therefore the code comment's source attribution is inaccurate even though a traceable recommendation exists.
+
+Kuhn, Wachhaus, Moore and Pantle (1979), “Undergraduate Nonmusic Major Vocal Ranges,” Journal of Research in Music Education 27(2), 68–75, DOI 10.2307/3344893, surveyed 597 undergraduate non-music majors. The comfortable-range proportions reported in Ryan's account caution against treating B-flat 3–D5 as a comfortable shared range for most singers in that sample. This is not a representative congregation, so it does not establish a universal replacement range either.
+
+**Correction to the recommendation:** remove the silent default. Ask for the actual group's shared range or record it as unknown. If a preset is useful, expose it as an optional, explicitly named “Scheer (2006) practitioner rule of thumb”, with no implication that it is an empirical norm. The phrase “low voices an octave under” also needs its own source and should not be generalized to an actual mixed congregation without checking the singers.
+
+Dedicated source audit: reports/chatgpt/AUDIT_3_room_range_default.md. No song or code was changed.
