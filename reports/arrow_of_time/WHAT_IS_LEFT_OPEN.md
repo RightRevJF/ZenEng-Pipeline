@@ -6,7 +6,7 @@
 >
 > *There is no sentence for the engine yet.* What an engine must not do, and may, is in first principles' THE_WALLS_IN_TEN_LINES (branch first-principles).
 >
-> *Mended 1 January, 01:02 ET, after eight windows read their own doors. Judging research, research vectors and handing on have still to answer.*
+> *Mended 1 January, 02:03 ET, after eight windows read their own doors. Judging research, research vectors and handing on have still to answer.*
 
 **How to read it.** *Shut* means: shut for what was hoped of it, under what it assumed. The thing itself may be true and useful. **PROVED, COUNTED, PRINT** say how it was shut. Every proof named has been worked by a second window (the last three by codes, 23:47: CHECK_three_doors_worked_once); "print" is mostly abstracts, or papers read through a tool, and is the softer lock.
 
@@ -32,7 +32,7 @@
 12. **A rule with an IF gives the direction.** It does, in what must be held, for one who knows the rule already and only checks. But print says such a rule takes fifteen to twenty keepings to find, and eight lines have seven joins. *PROVED, then PRINT. Codes, deep reading, 13:20: codes' PAGE_02.*
 13. **The small rule a song keeps.** It is the full stop we had already, one size up, and it does not say that a song is better for having one. *Shown by argument: the two make the same bets. Judging research, 18:27: HOSTILE_A54_A52_small_rule.*
 14. **Tiring gives an arrow.** Not by itself. It wants a bend in the curve, and nobody has shown one. *PROVED. Arrow of time, 16:58: CHECK_the_body_response.*
-15. **One best order for unlike parts, an arch.** True of a hearer who fills and empties. People hardly mind the order of unlike parts. *PRINT. Deep reading, 18:27: READING_a_plan_against_itself_backwards.*
+15. **One best order for unlike parts, an arch.** True of a hearer in whom what came before adds to what comes now; if it takes away, the best order is the arch upside down, and nobody has measured which. And people hardly mind the order of unlike parts. *PRINT. Deep reading, 18:27: READING_a_plan_against_itself_backwards.*
 16. **Home lasts as long as he was at home.** False for knowing a tune again. *For feeling at home nobody has tried.* *PRINT. Deep reading, 18:27: PAGE_07.*
 
 **Learning**
@@ -85,7 +85,7 @@
 **F. Who sings it** (A56, from L5 and L6). c is how many join in. The line all sing is plain, and comes back; the line one sings may be dear.
 > *Would have to be true:* that the returning line is further from its verse in songs with a joined chorus than in songs for one voice (RULE_who_sings). **It needs no hearers: kept scores only, thirty of each kind, in the public domain (PDMX).** *A narrow refrain is no evidence for it: what all sing must lie where every one of them can sing (deep reading, 00:31). The rule counts effort and not width.* *So it can be tried whatever is decided about trials. It has not had its hostile reading. Who sings is not in the notes, and a dull song passes.*
 
-**G. What the words say** (A43, A48). c is the meaning. *Nobody worked here today. Nothing has shut it.* In print people agree on what a piece says far more firmly than on whether they like it.
+**G. What the words say** (A43, A48). c is the meaning. *Opened a little on 1 January, 01:32 to 02:02 (deep reading, codes, first principles, learning progress).* **It can thin the field and not name the tune:** if people tell eight kinds of saying apart, 64 of the 505 look-alikes still stand. The same verse set over and over by one maker did not fetch the same tune. The refrain, whose words never change, is the line that words can fit most closely. In print people agree on what a piece says far more firmly than on whether they like it.
 > *Would have to be true:* that the better of two look-alike tunes is the one that says what the words say, and that people agree on it once told (RULE_better_given_c). *It is outside the notes.*
 
 ### Two more: a gate that is locked, and a choice
@@ -99,7 +99,7 @@
 *Codes' caution (00:51): several of these lean toward one plan, A A B A. Set tight, they would write it every time.*
 - **Guard** (home notes on the strong places; L4). People do call such tunes better. *It may only tell a sound tune from a broken one, and it failed before as a ranker. On the look-alike songs it tells most pairs apart or none, by how the line is barred.*
 - **The parts before the whole** (PAGE_06), and **every line can have its hearings only if the neediest has at most one more than the rest** (learning progress, PAGE_05).
-- **Why there should be another line at all:** one he could not follow cold, and can once the plain line it is made of has come back (learning progress, 23:00, PAGE_06; its second point mended since: for every hearer who learns, A A B A is above A B A A). *In print people let a loop go during the second time round, and sooner when nothing new seemed to be coming.* *As a wall it stands. That he should be taken further than he could go alone is an aim, and the aim is the open part.*
+- **Why there should be another line at all:** one he could not follow cold, and can once the plain line it is made of has come back (learning progress, 23:00, PAGE_06; its second point mended since: for every hearer who learns, A A B A is above A B A A). *In print people let a loop go during the second time round, and sooner when nothing new seemed to be coming.* **And a plainer reason, where there are words (deep reading, learning progress, 1 January):** when the words turn to another kind of thing, one tune can no longer be best for both; and A comes home because the words do. *Unchecked, and silent on tunes that never had words.* *As a wall it stands. That he should be taken further than he could go alone is an aim, and the aim is the open part.*
 - **Put it to noise known by heart.** A judge that cannot tell a known song from a known jumble is judging the knowing (learning progress). *Few of ours have been tried on it.*
 
 ### Not looked at long enough to say
