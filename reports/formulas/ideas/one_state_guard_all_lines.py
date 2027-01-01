@@ -9,6 +9,12 @@ wall (dearness 7) and does not carry past it.
 FORECAST (written 1 Jan 00:1x ET, before any run): its figures come out: 8 pairs, at dear 5
 and 10 only; none at dear 1 or 7.  And in each such pair one line has home notes and others
 by turns and the other has them all of one kind and then all of the other (its point 1).
+
+RESULT (one run, 1 Jan 00:07 ET, at 42580ad3; the forecast held): 8 pairs, 4 at dear 5 and 4
+at dear 10, none elsewhere.  In every pair one line reads "by turns" (o h o h o h, or
+h o h o h o) and the other "three and three" (h h h o o o, or o o o h h h).  Each set of four
+hangs on one line (3 0 1 4 5 2; 2 5 4 1 0 3).  Codes' check stands: "none" is the wall's, and
+does not carry past dearness 7.
 """
 import itertools
 
