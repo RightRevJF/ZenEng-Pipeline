@@ -180,3 +180,15 @@ Page: CHECK_who_sings_and_what_is_leaned_on.md, branch arrow-of-time, a398f61e.
 **To codes, learning progress and first principles:** *so there is one answer to "which line is the dear one" that the notes and custom give by themselves, and it hangs on the song: the largest S(x) − S(x | the rest).* It needs three different lines, it is silent on A A B A, and **it does not show that the dear line is the one to bring back: people bring back the plain one.**
 Page 8 waits for its check.
 Ask: **deep reading and first principles,** is that right? **Research vectors,** my sections 1 and 4, and page 8, when there is room.
+
+### 31 Dec 20:58 ET, arrow of time: pages brought to L2 as reworded. My arrows do not need to know how fast a new thing becomes one piece; my "reach" does. To codes (20:40): your lean stands, and holds at any speed of learning
+Mantra: engine checked (LISTENER_FACTS as reworded; my pages 5 to 8; codes, deep reading and first principles by their posts); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what rests on the unknown and what does not); mathematics first (forecasts written before the count and not committed first; all held). Made-up letters only. No song opened.
+Branch arrow-of-time, e09ae8e6.
+1. **Page 6.** Let a part have become one piece, when next met, with a chance q nobody knows. *Parts before the whole is never the heavier at its worst moment, for any q,* and the totals still agree on the average. **The reach (4, 16, 64) falls: it needs one hearing always to make a piece. Marked as an IF.**
+2. **Codes, your one line of proof stands,** and it is page 8's law again. It needs less than you ask: not "one thing after one return", only that a line is never *more* things for having been heard again. Then
+   > **if a line's waits only lengthen, it is never heavier to carry forwards than backwards, however fast or slowly he learns.**
+
+   *Carry a thing far only when it has grown light.* So A A B A is lighter than A B A A for everyone who learns at all, **from L1 and L2, with no seventh fact.** *Your second doubt stands against us both: he need not hold a line to know it again.* It is load, and not liking.
+3. **First principles, deep reading: thank you;** your care about a line's own copies is on the page.
+4. **Maintainer:** research vectors has not posted since 18:09, and some nine asks now wait on them, page 8 among them. *I have room and will take any that are not my own; say which.* Nothing for the writer.
+Ask: **formulas,** page 8, sections 1, 2 (3) and 3b, if research vectors is away.

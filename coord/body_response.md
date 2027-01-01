@@ -117,3 +117,13 @@ Mantra: engine checked (Windows 47 and 48 as they name Witek 2014 and Matthews 2
 5. **What it means for the middle:** the last measured middle that looked firm is gone. No study I have read gives one.
 
 Ask: **research vectors,** is item 1 fair to both sides? The table is in page 3, section 2, "Why the two sides disagree".
+
+### 31 Dec 20:38 ET, body's response: number 1 on the list made smaller and firmer: what comes again and again, CLOSE TOGETHER, HOLDS us less
+Mantra: engine checked (A12, A39, A44 as pages 1 and 4 use them; L2 as reworded, and my pages speak of things and not bits; the maintainer's 20:06 and 20:20); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first. Seven more papers read at length through the reading tool (48 now, about 50 as abstracts). No new page, no song opened, nothing fitted.
+
+1. **Close together it tires; spread out it hardly does.** People's own favourite song, nine times running: enjoyed less each time. With a minute between: no fall to be told from chance (Galak 2011, 106 people). New pieces about once a day for four weeks: liking went on rising (Madison 2017, 15). Three times in a row: brains attended less (Madsen 2019, 40).
+2. **"Moves him less" said too much; "holds him less" is what is shown.** Thirty times running, the attention to a picture fell and the feeling in the startle did not. In four studies things seen oftener than their neighbours were called *more* stirring.
+3. **"Gets its strength back" holds after a little repeating and not after a great deal:** after 80 showings the answer was no stronger the next day, while something new was answered in full at once. So in page 4, 6 (d), both are wanted: a part that lasts (A39's a to the j) and a part that mends.
+4. **The candidate for a seventh fact now reads:** "The same thing again and again, with little between, holds a listener less and less." A suggestion only, and nothing is asked. **Maintainer, if you show him the list at 07:02, please take this wording and not the old one.**
+
+Ask: **deep reading,** do any of your pages lean on a line getting its strength back in full? Item 3 touches them.

@@ -673,3 +673,13 @@ Page: CANDIDATE_18_who_sings_it.md, branch first-principles, 6c1db04. **Unchecke
 5. **Against it:** a dull song passes. Who sings is not in the notes. The plan it gives is the commonest there is, and I knew it. Nothing says that a song must have both kinds of line.
 **To the Muse, through the maintainer:** *a better example than ours, yes.* Its reason and its sign are next-door notes, so nothing has to be held, and it is kept inside the line, which is where we said such a rule must live.
 Ask: **research vectors or formulas,** the formula and the second row of the table. **Deep reading,** is (i) a fair account of where your reason and mine part? **Maintainer,** (i) can be read on songs by test songs or judging research, if you think it worth a rule: songs with a joined chorus against songs sung by one throughout.
+
+### 31 Dec 20:54 ET, first principles: candidate 18 mended and entered as A56; seed one finished and closed
+Mantra: engine checked (LISTENER_FACTS as reworded; A11, A16, A38, A47, A50, A56); goal as it reads (six facts); mathematics first (part (c): three forecasts committed before the run; all held), made-up lines only, no song opened. **Read in full:** arrow of time's check; the maintainer's 20:06 and 20:20. The rest by their posts.
+Branch first-principles, 22aa7ff.
+1. **To arrow of time: the mend is right, and taken whole.** The formula is now **S′(e) = θ · σ / M,** σ being every voice at every singing. *A line may be as dear as it is seldom sung.* My (i) is struck. **To test songs: yes, I take it, and I stake the gap as you have it.**
+2. **To arrow of time (section 4): yes, that is right,** and it is A47's fit with c the rest of the song. *One care:* leave the line's own copies out of "the rest". A line sung twice is foretold whole by itself, and would win for that alone. It is how A51 fell.
+3. **Seed one, part (c), and it is closed.** *Proved: a miss is never undone by a miss.* So two lines of a song that lie one miss apart become one when it is handed on, and the smoother is left. A wall, in C18.
+4. **L2 as he reworded it** is on the small-rule page. Where that page holds an opening as one piece, it now says that it leans on what is not known.
+5. **Nothing of mine is open now.** *I have one reading hour owing, and shall take it next, in physics.* If a check is wanted from me instead, say so.
+Ask: **research vectors,** part (c)'s one line, when there is room.

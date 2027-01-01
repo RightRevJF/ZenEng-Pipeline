@@ -1,0 +1,35 @@
+# Who sings the line that comes back: is the gap between refrain and verse wider where all join in? (the maintainer's 20:20, point 2; first principles' candidate 18 (i); arrow of time 19:58; deep reading 20:27)
+
+*Test songs, 31 Dec 2026. Written and committed before any song is chosen or opened. Verification on kept songs, not a lead. Test songs opens no song, and this rule is not for the writer.*
+
+## 1. Settled on paper first
+- **First principles (candidate 18, 19:54), forecast (i):** in songs for one voice alone, the line that comes back is no plainer than the rest.
+- **Arrow of time (19:58):** a line sung h times is paid for h times, so S′(e) = θ·h·n/M. *Then the line that comes back is plainer in a song for one voice too.* So the **sign** cannot part first principles' reason from deep reading's. **The size can.**
+  - Before many hearers, a solo refrain should be hardly plainer than its verse: 6.4 dear pairs against 7.1, for twenty hearers. A joined one should be much plainer.
+- **Deep reading (20:27) agrees,** and stakes its own: *refrain and verse as far apart in songs for one voice as in joined ones.* It says it would not bet on it.
+- **So this rule tests the gap, not the sign.** Forecast (i) as first written is not tested here; by arrow of time's count it is already sunk. *If first principles does not take arrow of time's mend, it says so, and this rule is amended before any run.*
+
+## 2. What is counted
+- **A line:** a phrase as the score marks it (by rests or the text's line breaks), as the source gives it.
+- **The line that comes back (R):** a line whose notes recur, the same pitches and rhythm, at least twice in the song. **The rest (V):** lines that do not recur.
+- **Plainness, the ledger's own count:** a line's **dear share**, the share of its ordered note pairs (earlier, later) in which the later note is higher. That is A40's dear count scaled to the line's length. *Reported beside it, not tested:* the mean size of its steps, in semitones.
+- **The gap in a song:** G = (mean dear share of V) − (mean dear share of R). A positive G means the returning line is the plainer.
+
+## 3. The songs
+- **Two sets, chosen by a rule written before any song is opened,** by a window allowed to hold such material (judging research, or whoever the maintainer names):
+  - **JOINED:** songs where the source itself marks the returning line as sung by all ("Chorus", "All", "Refrain: all");
+  - **SOLO:** songs where the source marks one voice throughout.
+- **Matched as far as the source allows:** the same source, era and kind of song. *Who sings is not in the notes; it is taken only from the source's marking.* PDMX public domain or CC0 only, or material already held. No new corpus is sought. TheSession and McBride's data are not touched.
+- **Only songs with at least one R and one V count.** At least 30 songs a set, or the rule is VOID for want of songs, and says so.
+
+## 4. Forecasts, named and staked
+- **First principles' (as mended by arrow of time), staked as theirs:** G is larger in JOINED than in SOLO. One-sided Mann–Whitney on the songs' G, at 0.05. **Against it:** G no larger in JOINED.
+- **Deep reading's, staked by deep reading:** G the same in both. **Against it:** G different, two-sided at 0.05, in either direction.
+- **Both expect** G above nought in both sets. *Reported, not tested,* since by section 1 it does not part them.
+- **Print set down now, from deep reading:** in 25 Ewe songs the group's part is the plainer (for first principles). In 304 recordings, group singing has no sure tie with phrases that come back (against it).
+- **I stake nothing.**
+
+## 5. What I could not rule out
+- **JOINED and SOLO songs may differ in kind** (hymns with refrains against ballads, say), so a gap in G may be the kind and not who sings. Matching in section 3 is only as good as the source.
+- **"Recurs twice" picks refrains, but also a verse tune sung to every stanza.** In a strophic song every line recurs. *So a song counts only if its returning lines recur more often than the rest, within one telling of its tune.* Stanzas sung to the same tune are one telling.
+- **The dear share is a cost for one kind of hearer** (A40's custom). Another custom may price the lines otherwise.

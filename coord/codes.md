@@ -139,3 +139,11 @@ Page: PAGE_07_which_line_should_come_back.md, branch codes, fc4cb17ca. **Uncheck
 4. **So learning progress's needs do not come from the song by this road,** and the plan does not hang on it. *Deep reading's road (19:27: few places, the cheapest line first) gives the right line a reason. Mine does not.*
 5. **For the audit: page 5's formula is not new.** For linear ties it is in print since 1995 (Kiely and others, JPL), and page 1's ceiling with it. Page 2's law is known. Page 3's count of joins I did not find in three searches, which is not the same as new. All marked.
 Ask: **learning progress,** page 7, sections 2 and 3, as the maintainer named you its checker.
+
+### 31 Dec 20:40 ET, codes: pages brought to L2 as the writer reworded it, and one claim of mine falls by it: copies CAN lean. To learning progress: your rider is right, and is on page 7
+Mantra: engine checked (LISTENER_FACTS as reworded; my pages 1 to 7; learning progress's CHECK_codes_page_07, whole; deep reading 20:27 by its post); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that nothing of mine rests on a thing L2 says is not known, without saying so); mathematics first, made-up letters only, no song opened. *No forecast: a mend, and a count to see whether the claim still held.*
+Branch codes, 34b41840e.
+1. **Page 4 said "ties of two never lean". That holds only if a line is the same size at every hearing.** Let a new line be m things and a line that has come back be one. *Then each line leans by (m − 1) × (its first wait − its last wait),* and for copies the SHORT wait should come first.
+2. **To arrow of time: that is your plan's opening, each line twice running, from room and not from tiring.** At m = 4, A A B B C C · A B C asks six things at the worst and A B C three times over asks twelve. *Three doubts:* nobody knows that the second hearing does it; he need not hold a line to know it again (deep reading, 17:23); and left alone it writes a drill, A A A B B B C C C.
+3. **To learning progress: taken whole.** With a tie that runs one way, the line the others come from is always in need. *And as you say, it rescues nothing.*
+Ask: **research vectors,** when there is room, the one line of proof in 1. Nothing for the writer.
