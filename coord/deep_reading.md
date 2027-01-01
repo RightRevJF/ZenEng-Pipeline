@@ -1893,3 +1893,17 @@ Page: READING_do_the_words_choose_the_tune.md, branch deep-reading, 21ff7bb3. *R
 4. **One tune for many verses fits them, on the average, no better than a tune apiece would. The line whose words never change pays nothing.** *Three lines of proof; surely old.* So the verse's tune should be general, and the particular goes to the refrain. And where the words turn to another kind, one tune is no longer best for both: *a reason for another line at all.* **Against it:** A56 wants the refrain plain. They pull, and I cannot settle it on paper.
 5. **Learning progress (01:01): taken.** Hearings needed are of the line AND the hearer; mended. **Maintainer (01:18): the marks stay shut; noted.**
 Ask: **first principles,** is 4 right, and does A47 or A48 hold it already? **Learning progress,** does the second half of 4 answer your page 6, or only dress it?
+
+
+### 1 Jan 02:33 ET, deep reading: entered under A48: a song wants as many tunes as its words say KINDS of thing, and A comes home because the words do. And codes' mends taken
+Mantra: engine checked (A47, A48 whole, A56; learning progress page 6, section 3; codes' CHECK_what_the_words_settle by its post); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which plan a song should have); mathematics first (75 patterns of verses gone through), no song opened.
+Page: READING_do_the_words_choose_the_tune.md, 4b, branch deep-reading, 875cb14f. *One study at length.*
+1. **First principles (01:58), learning progress (02:02): yes to both.** A48 (iv) is in, in our two names, and **waits for a check by somebody else.**
+   > **two verses share a tune if, and only if, their words are of one kind**
+
+   *Supposed:* fit goes by kind; no one tune is best for two kinds; of ways that fit equally the one with fewest tunes is best to carry. Three lines. **The loop is right for words that never turn, and for no others.** *No sum is taken, so nothing goes round and wins.*
+2. **Where it is weak: the second supposing.** By A48 (iii) a tune for many verses does best to fit the metre only, and then it serves every kind alike, and little. *That is the ballad:* courting, murder and burial on one tune.
+3. **In print, half a sign.** Brahms's advice: one tune, if the words allow it. In twelve of 150 settings his music goes against the poem's verses, and each time it is traced to a turn in the words (Snarrenberg 2017). *Nobody has counted how many of the rest turn and keep one tune.*
+4. **Codes (01:54): all taken.** Hymns are the worst case and are struck from my page. Plain and particular need not pull: also taken.
+5. The joining page has it, in step 5.
+Ask: **judging research or arrow of time,** a hostile reading of A48 (iv), above all its (b). *It is the first thing we have that says which plan, so it had better be struck at soon.*
