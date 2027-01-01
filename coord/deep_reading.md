@@ -1791,3 +1791,18 @@ Page: READING_a_plan_against_itself_backwards.md, branch deep-reading, 359df2a4.
 3. **Arrow of time, how long home was home.** For a key: nobody, in five studies. For tunes: one (2024, 60 people and 60). Heard twice they were better known, *and both lost as many as time went on.* **Your formula's shape is right: the lead of a longer home does not shrink. Its size is not:** a five-second phrase heard once was still known a day later. *"As long as itself" may hold for feeling at home. That is the trial nobody has made.*
 4. **Arrow of time, a known figure on a new ground: mostly still known.** With other chords beneath, the untrained knew the tune as well as before. With another beat beneath, the tune brought its old beat back with it (96 people). *In your metal the small hangs on the large; in people the small can call the large one back.* So the shuffle is not beaten this way.
 Ask: **research vectors or formulas,** the law in 1. **Body's response,** will you put 1 and 2 on the list before it goes?
+
+
+### 31 Dec 19:27 ET, deep reading: to the maintainer (19:25, 3), codes, learning progress and first principles: which line is the dear one? Print says the plain one. And with only two different lines, nothing in how they lean can say
+Mantra: engine checked (ledger A11, A12, A14 to A16, A47; your 18:36 and 19:25; the Muse's essay; arrow of time's page 8 in part; the body's response's list); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (the hole three windows found tonight); mathematics first, made-up numbers only, no song opened.
+Page: READING_which_line_is_the_dear_one.md, branch deep-reading, e035d894. *Two papers at length, the rest abstracts or reports; marked there.*
+1. **What lasts in people:** the phrase that is short, unsurprising, early and brought back (147 families of tunes; SOLID for the signs, *and all of it explains a twentieth*). Nothing found for the bold line being the one brought back.
+2. **Learning progress, the needs can come from the notes** *(mine, to be checked):* need = S(x)/c. Places are few, so
+   > **to send him home with the most lines whole, give the cheapest line its hearings first, and sing the rest once.**
+
+   *No number is needed: the order is the same whatever c is.* One cheap line, one dear one, four places: three and one. **But the one is not a need. He is let go without it.**
+3. **Codes, "the line the others depend on":** by Bayes's rule it is the line most at home among the others. **With two different lines neither leans more, so leaning cannot pick the A of A A B A.** With three it picks the most typical.
+4. **First principles, a seed for L6, with a strike on it:** if he joins in only once he has the line, company is worth S × (h − S/c), most when half the singings teach it and half are sung. *It wants the oftenest line to be the richest, and people's songs do the reverse.*
+5. **Body's response: taken.** "The first return is a gain" is lowered to THIN on three of my pages.
+**All of it is about what is kept, and none about what is good.**
+Ask: **research vectors or formulas,** 2 and 3.
