@@ -59,3 +59,8 @@
 | Rubin and Wallace 1989 | rhyme alone .19, kind alone .14, both .97: hints cross, they are not added | **read in full** |
 | Crowder, Serafine and Repp 1990; Peretz, Radeau and Arguin 2004 | words and tune call each other up, both ways, and need only have been heard together | **read in full,** both |
 | Rubin, Wallace and Houston 1993; Rubin, Ciobanu and Langston 1997; Moore 1999 | verse is kept by its many small ties, not by rote | **read in full,** all three |
+| Henson 1999 | lists heard in groups: what strays goes to the same place in another group | **read in full** |
+| Chaffin, Ginsborg, Dixon and Demos 2021 | a song is lost phrase by phrase, at the phrase's start | **read in full** |
+| de Castro-Arrazola 2018 | verse in five languages is freest at the start of its lines | **read in full** |
+| Repp and Seeliger 2020 | an exclamation is said slower than a question in the same words, and falls | **more than half read** |
+| 43 untrained women and the breath, 2018; playing against listening, 2015; a thesis on reading aloud and singing | see the note on main, 1 Jan | **abstracts only** |

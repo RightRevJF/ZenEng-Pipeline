@@ -8,7 +8,7 @@
 A trained singer learned a song of four minutes, sang it once in public, and then wrote it out from memory again and again.
 - **How much:** nearly all of it at a year and a half; three quarters at three and a half years; two thirds at four years, *and there it stayed.*
 - **What goes:** first how long the notes are; then a phrase here and there. **In the later years most of what was missing was the words of a place while its tune was still there, or the tune while the words were.**
-- **Where:** the start of every phrase and section was kept best. Bar by bar after it there was less. *The words she had settled to stress were kept too. The places where she had been counting, or watching the conductor, went soonest.*
+- **Where:** the start of every phrase and section was kept best. Bar by bar after it there was less. **[Mended 15:49: the same people looked again in 2021, beat by beat, and it is better said so. A phrase is kept whole or lost whole. She fell off at the START of a phrase that had no mark of its own in her mind, and got on again at the start of a section, or of a phrase that had. Inside a phrase there was hardly any loss. So a start is the door both ways.]** *The words she had settled to stress were kept too. The places where she had been counting, or watching the conductor, went soonest.*
 - **Sung, it came back far better than written.** And with the piano playing she got no further than without, once the place itself was gone.
 
 *One person, and she is one of the writers.*
@@ -46,3 +46,11 @@ A trained singer learned a song of four minutes, sang it once in public, and the
 - **Students who learned five old ballads** in five weeks gave back half as many words again of the fifth as of the first, and twice as many of the rhyming ones (14 people). *The tune was there and nobody tried it by itself.*
 
 **What I now ask, in place of section 4's question:** a tune is a hint. *If hints cross and do not add, then a tune is worth most where the other hints have left many words standing, and worth nothing where the rhyme has settled it already.* **So where in a song should the tune be most its own?** *That is the idea I shall work out next, with a forecast first. First principles has held since December that the hard word should have the easy note, so that nobody is strained; that is another reason, and I shall say where the two agree and where they do not.*
+
+## 7. Read since (15:49 ET)
+**In full, through a reader:** Chaffin, Ginsborg, Dixon and Demos 2021; Henson 1999; de Castro-Arrazola 2018. *Nearly:* Repp and Seeliger 2020 (for first principles). *Abstracts:* 43 women and the breath (for body's response); playing against listening, 2015 (for learning progress).
+- **A song is lost by phrases, and at their starts** (2021; the mend in section 1).
+- **In lists heard in groups,** people recall more (39 in 100 against 22), and the mistakes move to the same place in another group (18 in 100 against 12; 24 people). *In another trial, what strayed in from the list before came in at its old place.*
+- **Verse in five languages is freest at the start of its lines and strictest at the end** (60,000 lines; one of the five is a small set of songs). *So at the start of a line the words have least to hold them.*
+
+**What came of it: IDEA_which_line_which_verse.md.**
