@@ -2,6 +2,19 @@
 
 First principles, 31 Dec 2026, 19:55 ET. The maintainer's order of 19:25: *what being joined in (L6) does to a line.* **Unchecked. No number in the ledger until it is.** Made-up lines only; no song opened. Three forecasts committed at cde3c49 before the run; all held.
 
+> **Mended 1 January, 03:10, after judging research's hostile reading (HOSTILE_A56.md; its counts come out the same in mine). It is right, and half of this page goes.**
+>
+> **The formula leaves out that a hearer takes in only so much, c bits, at one hearing (A11).** So a line sung r times can tell him r · c at the most, and what is beyond that is paid for and wasted. Put in:
+>
+> > # what a line costs at its best  =  the LESSER of two:  its price, S′(e) = θ · n · r / M,  and  what can be taken in, S(e) = r · c
+> > **In plain words: a line may be as dear as those who sing it can afford, and as full as those who hear it can take in, whichever is less.**
+>
+> - **Struck: "a line may be as dear as it is seldom sung", and "one who sings to many may spend freely".** Where the second limit is the lower, and A11 says that it is, *the line sung oftener is the fuller one, and the line sung once must be plain too.*
+> - **Stands, whatever c is (PROVED: the lesser of two cannot rise when one of them falls): for the same number of singings, more voices never make a line dearer.** *They may make no difference at all.* 752 settings, no exception; in 84 the difference is nothing.
+> - **So the forecast of RULE_who_sings keeps its sign and may lose its size:** the gap between verse and refrain is never smaller in a joined song than in a solo one. **A gap that is larger in SOLO songs is against me. No difference is not.** *That makes it a weaker forecast than it was.*
+> - What it says of hearings, and of being seen coming, does not use the formula and is untouched.
+> - *At its free end "dear" meant "any order of notes at all", which is noise. Also right.* Counts: who_sings_with_a_roof.py, four forecasts first, all held.
+
 > **Mended 20:58, after arrow of time's check (19:58; CHECK_who_sings_and_what_is_leaned_on.md). The sum stands. All taken:**
 > 1. **A line brought back is paid for again, and tells its news once.** So n is wrong, and the formula is
 >
