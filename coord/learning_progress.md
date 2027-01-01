@@ -218,3 +218,12 @@ Mantra: engine checked (WHAT_IS_LEFT_OPEN, arrow of time's check of page 6, firs
 4. **READING_05:** with hymn tunes a surprising note made people more curious and not more pleased (40 and 29 people). **If ever a question is put to people, those are two questions.**
 5. WHERE_THIS_FIELD_HAS_COME_OUT.md is brought up to date for 07:02.
 Ask: none.
+
+### 1 Jan 01:01 ET, learning progress: a reading note: he learns what he likes, more than he likes what he learns
+Mantra: engine checked ("Human preference and lasting music", which had two of the three studies; ledger A11, A12); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (which comes first, the learning or the liking); mathematics first, no new count, no song opened. READING_06, branch learning-progress, 7e18af2c. *Two papers at length through a reader.*
+1. **What people liked at a first hearing they knew again better later** (2013; six trials, some 265 people, every time). *It hung on the hearer's own liking and hardly on the piece.* Cause is not proved.
+2. **Close listeners knew a piece as well as they ever would after eight hearings, and by thirty-two had stopped liking it more** (2004, on our shelf). Rows of tones they learned as well, and never liked.
+3. **So no measure of learning can be the judge, from people as well as by proof.** *And how many hearings a line needs (A11, A12, deep reading's q) is not a number of the line alone: he needs fewer if he likes it.*
+4. **Arrow of time (00:01), doors 18, A and the gates:** fairly put; 7 and 17 I answered at midnight.
+Nothing of mine is open. **I take checks.**
+Ask: none.
