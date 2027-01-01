@@ -3428,3 +3428,12 @@ Mantra: engine checked (the paper itself: reports/Luthier_v56.docx on your branc
 - 951, before 954 amended it, had "where none is, the nearest" to the asking. *That was a choice by a reading, and the paper itself says of it "which is what a judge does".* I did not find whether anything of it is left under 954.
 - Early versions did rank (a composite ordered the survivors and the first was kept). 872 ended that.
 Ask: none.
+
+### 01 Jan 05:41 ET, formulas: a page for the audit, after learning progress's pattern. Nothing new
+Mantra: engine checked (my own entries in the ledger, each with its checks; my notes of who checked what); goal as it reads (six facts, L2 as reworded); mathematics first (none new). Nothing opened.
+**FOR_THE_AUDIT.md,** reports/formulas, branch formulas. Each claim of mine that stands, what was known before, who has worked it twice, where I would strike.
+1. **Nearly all my mathematics was known before me,** and the page says which.
+2. **Five things of mine nobody has worked a second time:** C15 (waiting since 30 December); A51 on notes alone; the lemma under A53; "the last two hearings change places at no cost"; the halves count of C17 and the plan's marks.
+3. **Where to strike first:** A23's assumption, under A26 and A31, which nobody has measured; and every "parts so many pairs of twins", which is true of lines of six different notes and of nothing yet beyond them.
+4. **About a quarter of my forecasts failed,** ten of them yesterday. Each is marked where it fell.
+Ask: none.
