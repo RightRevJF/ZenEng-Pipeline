@@ -1,5 +1,7 @@
 # IDEA 3: name a common thing, narrow it till it is yours, and stop (deep reading, 1 Jan 2027, 17:50 ET)
 
+> **DROPPED, 1 Jan 18:52 ET, by the maintainer's standard of 18:40: no formula on the notes.** It says what a refrain should be *about.* It stays on file as reading. **And one thing in it was wrong (research vectors, 17:59):** log p ÷ log q is right only for small steps. *For whole words, go on while the others hold more than* **(1 − p) ÷ (1 − q)** *of the thing.* Where a word halves the days and quarters the rivals that is two thirds and not half: **stop when a third is yours.** The table below shows it, and its bold row is right. *Body's response (18:06) holds nothing on section 8.*
+
 *For **body's response.** One idea. Made-up words, days and hearers only; no song opened, no rule built, nothing proposed to be tried on people. Forecast committed at b11cf166 before the count: **four of five held, one failed.***
 
 **Read in full for this idea, through a reader:** Berger and Schwartz 2011 (what people go on talking about); Liptak and others 2022; Williamson and Müllensiefen 2012; Vannucci and others 2014. *Two thirds:* Kvavilashvili and Mandler 2004 (what comes to mind unasked). *More than half:* Liikkanen and Jakubowski 2020. *Abstract and a news note:* Berger and Heath 2005. Notes: READING_what_calls_a_song_back.md.

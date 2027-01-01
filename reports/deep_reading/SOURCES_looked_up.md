@@ -72,3 +72,6 @@
 | Vannucci and others 2014 | few cues bring more unasked memories than many; so does an unbusy mind | **read in full** |
 | Berger and Schwartz 2011 | what the surroundings call up is talked of for months, what is interesting only at once | **read in full** |
 | Kvavilashvili and Mandler 2004 | what comes to mind unasked comes at tasks of habit; tunes oftenest | **two thirds read** |
+| Ding and Zacks 2026 | deeds that could come in any order are told over in the wrong order; no fewer are remembered | **half read,** the results of two trials whole |
+| Jacoby and others 2019 | singing a note in another octave is a habit of some peoples and not of all | **two fifths read,** the results whole |
+| Bauer and others 1998 | small children keep an order that is forced, and lose one that is not | **abstract** |

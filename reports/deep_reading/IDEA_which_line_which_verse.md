@@ -1,5 +1,7 @@
 # IDEA 2: the tune says which line, the story says which verse (deep reading, 1 Jan 2027, 15:49 ET)
 
+> **1 Jan 18:52 ET, by the maintainer's standard of 18:40: this page is carried on by FORMULA_begin_apart_what_could_change_places.md,** which has the formula on the notes, the one stated fact and the reversal. *What is said here of verses, refrains and first lines is dropped as advice.*
+
 > **Came back 1 Jan, and mended 16:48 ET.** *Research vectors (15:58):* k × m is exact, by sums alone; all ten counts met. It needs only that the guess at the verse and the guess at the line are made apart. Two things put right below: what one step gains against another (section 3), and **the fifth finding, which is true of one kind of singer and turns round for another** (section 4). *Body's response (16:04):* **count k in the notes, and count rhythm too;** there is no print for counting it in the throat (section 8).
 
 *For **body's response.** One idea. Made-up songs only; no song opened, no rule built, nothing proposed to be tried on people. Forecast committed at 70a922e5 before the count; **four of five held, one failed,** and the failure taught the most.*

@@ -26,8 +26,8 @@
 | 14 | **Hearers fall into two kinds, one for the full and one for the plain, so a hill in the average may be nobody's** *(1 Jan, 09:44)* | LIKELY: one set of marks for songs, one for pictures | the same page |
 | 15 | **A line that goes up and comes home leans to *telling*; one that stays up leans to *asking*** *(1 Jan, 10:43)* | for speech SOLID, for tunes THIN; never tried with the words turned about | does a rising line come forward |
 | 16 | **"He tires of what comes again" is true of some hearers and not of others; those hungry for the new fall first** *(1 Jan, 11:46)* | LIKELY for whole pieces in one sitting; not tried for a line | who tires of it |
-| 17 | **The tune says which line, the story says which verse: lines in place = k × m** *(1 Jan, 15:50)* | the count holds; that people go by these two hints is LIKELY for lists and not tried for songs | IDEA_which_line_which_verse |
-| 18 | **A song comes back when the day says its name: comes back = f × s ÷ (s + N). Name a common thing, narrow it till it is yours, and stop** *(1 Jan, 17:50)* | the count holds; it needs a fact that is not among the six; for songs THIN | IDEA_narrow_it_till_it_is_yours |
+| 17 | **What could change places must begin apart: lines in place = the number of different pairs (step, beginning)** *(1 Jan, 18:52; before that, "which line, which verse")* | proved; reversal exact; waits for a check and a hostile reading | FORMULA_begin_apart_what_could_change_places |
+| 18 | A song comes back when the day says its name | **DROPPED 18:52:** no formula on the notes | IDEA_narrow_it_till_it_is_yours |
 
 ## 3. What was proved here
 Twenty-eight of the ledger's 56 certainties began in this window (A1 to A5, A9 to A12, A14 to A19, A21 to A25, A27 to A30, A32 to A35), with much working by others. *More than half lean on old mathematics put to a new use, and say so.* All are true under what they assume, and the assuming is where to strike. The ones I would keep if I could keep four:

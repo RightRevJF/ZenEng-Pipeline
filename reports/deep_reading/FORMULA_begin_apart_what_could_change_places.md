@@ -1,0 +1,56 @@
+# FORMULA ON THE NOTES: what could change places must begin apart (deep reading, 1 Jan 2027, 18:52 ET)
+
+*My second idea of the day (IDEA_which_line_which_verse.md), put to the maintainer's standard of 18:40. Made-up words, notes and plans only; no song opened, nothing built. Forecast committed at 715123b2 before the count: **three held, one was a check, one held in half and failed in half.** **Not yet checked by another window, and no hostile reader has had it.***
+
+**Read in full for the idea:** the ten papers named on IDEA_which_line_which_verse.md. **Read for this page:** Ding and Zacks 2026, half of it, and it is the half that matters; Bauer and others 1998, abstract.
+
+## 1. In plain words
+**A verse says some things that could only come in one order, and some that could come in any. Somebody who half knows it cannot lose his place among the first kind. Among the second kind only the tune can tell him where he is.**
+
+> **Lines that could change places must begin differently. Lines that could not may share a tune.**
+
+## 2. The one stated fact, and the formula
+**Stated:** *the steps of the words.* The writer says where the next thing could only come next. Lines between two such places stand in one step: they could change places, and nobody would be the wiser.
+**On the notes:** which lines of the verse begin alike.
+
+> ## lines in their right place = the number of different pairs (step, beginning)
+> ## the fewest beginnings that lose nobody = the most lines that stand in one step
+
+**Proved** (from L1, for which beginnings are alike, and L4, that he goes by what he knows of the place):
+1. Two lines of one step that begin alike he cannot tell apart: change them about, and neither the words nor the tune is broken. So he guesses, and among any number of look-alikes one guess on the average is right (1708). Each pair (step, beginning) brings home one line.
+2. Nobody is lost just when no pair comes twice. So a step of three lines needs three beginnings; and three are enough for the whole verse, for the next step may use them over again.
+
+## 3. The reversal test: passed, exactly
+| | A A B B | A B B A |
+|---|---|---|
+| *The words:* lines 1 and 2 could change places, and 3 and 4 | **2** in place, of 4 | **4** |
+| *The words:* lines 2 and 3 could change places, and no others | **4** | **3** |
+
+**Not a note is changed. The words are, and the better plan is the other one.**
+*Words for the first row:* Her coat was on the chair, her cup was on the sill; / and then the lights went out, and then the house was still. *(Put a step between lines 3 and 4 and the pair (3, 4) is free as well.)*
+*Words for the second:* At six she locked the gate. / Her coat was on her arm, her key was in her hand. / By ten she was asleep.
+*Notes, for line beginnings:* A = 1 1 2 3, B = 5 5 4 3.
+
+## 4. The repeat does not win, and neither does noise
+- **One tune all through** (A A A A) loses nobody in only one of the eight ways a verse of four can be stepped: where every line is a step. *There it is right, and that is why a plain tale can go to one line of tune.*
+- **All different** loses nobody ever, and is more than is needed. *A tune has to come again to be known.* **So: as many beginnings as the widest step, and no more.** The words say how many, and the writer has not to guess.
+- **With two beginnings, the plan that is safe for the most stories is A B A B:** five of the eight. A B B A four, A A B A three, A A B B two.
+
+## 5. What the engine would write differently
+*As arrow of time has mapped it, rule 818 throws for the plan of a verse, and every verse has one tune.* **With the steps given, it would turn away any plan in which two lines of one step begin alike, and take, of the rest, one with the fewest beginnings.** And where all are to sing, and the *verses* could change places, it would say so: no plan inside the verse can mend that. *I ask for no change.*
+
+## 6. Its enemy's reading
+1. **It chooses a plan, and no note's height.** It is a gate, and after it the wall stands where it stood.
+2. **"All different" always passes.** That fewer is better is not proved here. It leans on L2, and on the finding that a tune for every verse did worse than none (told).
+3. **He has more to go by than two hints:** rhyme, and what the last line said. *So it says how much these two hold up, and not how many people would be lost.*
+4. **It quarrels with A48 (iv),** which puts verses that say a like thing on one tune. *Things that are alike are just the things that can change places.* **Both may be right, for different jobs:** alike on one tune for somebody who listens; apart for somebody who is to sing it back. **L3 decides, and it should be said in the ledger.**
+5. **Steps are not always clean.** Words may say of *some* lines only which comes first. Then as many beginnings as there are lines of which no two are put in order is always enough *(Dilworth, 1950),* **but not always needed:** of 357 such stories in five lines, 59 could do with fewer. *I had forecast nine in ten and it is five in six.*
+6. Songs of lists are sung happily on A A B A. *It does not say that they fail. It says where they will go wrong.*
+7. **Used for every song it makes none alike,** since the words choose. But it will often say A B A B.
+
+## 7. The sign for it in print
+Students read tales of 25 small deeds in five parts. In some the deeds inside a part could only come in one order; in others they could come in any. **Of the two, they told over the first kind in the right order oftener, and as many deeds of each were remembered** (32 and 40 people). *So it is the place that is lost, and not the thing.* Children of a year and a half keep the order of things that make each other possible, and lose the order of things that do not (abstract). **Nobody I have found has asked it of a tune.**
+
+> **The sentence that could be false:** *in a song that people half know, two lines that begin alike are sung in each other's place oftener where the words would let them change places than where the words would not.*
+
+Script: check_begin_apart_what_could_change_places.py.
