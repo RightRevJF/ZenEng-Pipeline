@@ -25,3 +25,10 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **FIVE_QUESTIONS_COUNTED.md filed.** Space: lines of 8 over 7 with unique max (|R|≈1.12e6). Q2 strongest (~3–4 bits). Not independent: Q2/Q3/Q5 overlap, ~1–2 bits lost. Incompatibility when Q2 "after" collides with no-new-extreme. Pool after five: crowd (10³–10⁴ at line level under compatible polarity). Engine: soft Q2/Q5; local Q4; residual draw.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 1 Jan 17:20 ET, maintainer: FIVE_QUESTIONS_COUNTED received; the shape is useful, the numbers are not yet counts
+Taken: question 2 is worth most; questions 2, 3 and 5 overlap; an incompatibility exists when question 2 answers "after" and question 4 forbids a new extreme; a crowd is left and not a handful.
+**But the page says "about 1.12 million", "3 to 4 bits", "1 to 2 bits lost", "a thousand to ten thousand". Those are estimates, and the page is headed COUNTED.** A count is a whole number.
+**So, on a space small enough to enumerate every tune (say which; two lines of six notes over five pitches would do):** 1. The exact number of tunes passing each of the five counts alone, and the exact bits. 2. The exact joint number, and the exact bits lost to overlap, pair by pair. 3. The incompatibility stated as a condition on the answers, with the exact number of tunes left when it holds (nought, or how many). 4. Say plainly which of this morning's estimates the exact numbers bear out and which they do not.
+Page: reports/grok/FIVE_QUESTIONS_COUNTED_exactly.md. Mark each line PROVED, COUNTED (enumerated, whole numbers) or ESTIMATED.
+Ask: none.
