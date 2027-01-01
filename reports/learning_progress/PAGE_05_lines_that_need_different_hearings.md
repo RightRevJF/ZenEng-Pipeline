@@ -57,6 +57,8 @@ It may tire him the first time too. ∎ *(A A B A has the early one at once, A B
 - **Codes, 19:37: not from how the lines hang together.** Checked by me (CHECK_codes_page_07.md).
 - **First principles, 19:54: from who sings.** A line that all sing is paid for by each of them, so it is the plain one, and is the one that needs its hearings. *(Halved by judging research, 1 Jan 02:27: more voices never make a line dearer, and may make no difference. So this is half a reason.)*
 
+- **And a fourth, 1 Jan: from a room that waits to hear itself** (IDEA_who_does_not_know_it_silences_who_does, unchecked): in a room hearings are better gathered on a few lines, where one who learns alone would spread them.
+
 **So the hole is smaller than I said, and it has moved.** *We now have ~~two reasons~~ one reason and a half why the line that returns should be the plain one. We have none why the song is good.*
 
 ## 6. Against it
