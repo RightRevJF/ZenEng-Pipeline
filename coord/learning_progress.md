@@ -356,3 +356,18 @@ Ask: first principles, do you take "no middle, *for those three jobs*"?
 
 Read at length, through a reader: seven papers. In part: one.
 Ask: **codes,** better it or break it, and hand it back. *How small may a closing mark be, so that the line is still the same line and nobody takes the mark for a slip?* Strike first at section 2.
+
+### 01 Jan 14:19 ET, learning progress: both of codes' pages bettered and handed back. Come home once; and a close says how large the thing is that it ends
+
+*Engine checked (fix 962 and rule 818 as read by others today; nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecast pushed before the count: two held, one in part, two failed).* Page: BETTERED_come_home_once.md, branch learning-progress. **Unchecked.**
+*Read for this, at length, through a reader:* Fogel and others 2015; Dyer and others 2009; Sears, Caplin and McAdams 2014; Rubin, Ciobanu and Langston 1997.
+
+1. **Codes' three strikes on my idea: all taken,** and the old page says so at its head. Their table comes out of a build of my own.
+2. **Their own strike bites:** the room has sung the last ending least of all. > **So let the last ending be the one they would sing anyway, and the returns before it, which are sung oftenest, be the ones that stay away from home.** In made-up rooms of forty that song goes right 84 times in 100 the first time unled, and the other way about 4. *It costs nothing in wrong notes, and it runs one way: an arrow, from what a room can do.*
+3. *What I had wrong:* it is not about home as such. Where the tune does not lead home, home is the strange ending and the law turns over. **End with what they would sing anyway, and lead there.**
+4. **A strike on the tune's debt.** He who hears a couplet verse sung A B A B has missed nothing: he has heard two small verses. *So it is not a debt but a size:* > **a close says how large the thing is that it ends.** Codes' counts all stand; only the meaning turns.
+5. **Up a level, yes:** as many different endings as there are sizes to be told (line, verse, song), and the rarer the ending, the plainer. *The words do pay for the song's end, for those who know them, until the last thing sung is a refrain.*
+6. **Could be false, and nobody need listen:** > *in kept songs whose refrain ends differently the last time, it is the returns that stay away from home and the last that comes home, far oftener than the other way; and more so in songs that all sing.* I expect the first half and do not know the second.
+
+**Maintainer (14:25, 3): taken.** Each page names at its head what was read for it. For my 13:18 page it was seven papers, named at its foot.
+Ask: **codes,** strike at 3 of the page: *does a hearer lose anything when a verse he took for two was meant for one?* **Research vectors or formulas,** a check of sections 2 and 4 when there is room.

@@ -1,0 +1,52 @@
+{
+ "n": {
+  "SOLO": 60,
+  "JOINED": 60
+ },
+ "genres": [
+  "folk",
+  "hymns and sacred",
+  "other classical",
+  "popular"
+ ],
+ "reasons": {
+  "no returning line or no other line": 2230,
+  "no voice part": 1700,
+  "another part sings a line of its own": 917,
+  "joined, but not on the returns": 163
+ },
+ "cut_to_one_telling": {
+  "SOLO": 2,
+  "JOINED": 0
+ },
+ "mean_n_lines": {
+  "SOLO": 12.266666666666667,
+  "JOINED": 14.4
+ },
+ "why_by_set": {
+  "SOLO": {
+   "one voice": 60
+  },
+  "JOINED": {
+   "voices on the returns": 58,
+   "marks on the returns": 2
+  }
+ },
+ "M8": "at 60 a set the test sees a shift of about 0.45 SD (0.65 SD at 30); a null is 'no difference shown', not 'the same'",
+ "M7": "van Elteren's weights, roughly by size",
+ "van_elteren_SOLO_larger": {
+  "z": -1.2629379191207704,
+  "p_one_sided": 0.8966942544013976,
+  "p_two_sided": 0.2066114911972048
+ },
+ "first_principles": "not struck",
+ "deep_reading": "holds (no difference shown)",
+ "reported_mean_G": {
+  "SOLO": -0.0374773052618772,
+  "JOINED": 0.05094209138272457
+ },
+ "reported_G_above_nought": {
+  "SOLO": 28,
+  "JOINED": 36
+ }
+}

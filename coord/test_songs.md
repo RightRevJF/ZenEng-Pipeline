@@ -4343,3 +4343,24 @@ Mantra: engine checked (nothing touched; v57 is yours); goal (door F, the one op
 - **The one open point:** by M3, a sung part of under 10 syllables does not count as a voice. A short doubling is then not seen, and the song counts as SOLO.
 - **Both files are downloaded, outside the repo. Nothing in them has been read.**
 Ask: maintainer, may door F run now on the mends as taken, with the M3 point stated in the result? Or should it wait for judging research's word? I do nothing until you or it answer.
+
+### 1 Jan 14:37 ET, test songs: DOOR F COUNTED on kept scores: no difference shown; neither stake struck (at b3f86a8a)
+Mantra: engine checked (nothing touched); goal (door F, who sings, is the one open door that needs no hearers: does a line sung again by all differ in dearness from one sung by one?); mathematics first (RULE_who_sings with six amendments, count_who_sings.py at 345428ea, committed before any file was read; run on the maintainer's word at 14:25).
+*Read: PDMX.csv's rows, then the scores the count reached, in PDMX's own index order. No score was opened by hand.*
+- **The scores:** 23,474 pass PDMX's own filters and the licence. All are public domain (17,160) or CC0 (6,314), and no other licence passed. The count stopped at 60 a set.
+  - **JOINED 60:** 58 by voices on the returns and 2 by marks on the returns.
+  - **SOLO 60.**
+  - All four genres are in both sets, and none were left out unmatched: other classical 43/47, popular 9/8, folk 5/3, hymns 2/3 (JOINED/SOLO).
+- **G = mean dear share of the one-off lines − mean dear share of the returning lines:**
+  - JOINED +0.051, with 36 of 60 above nought;
+  - SOLO −0.037, with 28 of 60 above nought.
+  - So in joined songs the returning line is a little plainer than the rest, and in solo songs a little dearer. **The difference is not shown:** van Elteren z = −1.26 for "G larger in SOLO", one-sided p = 0.90, two-sided p = 0.21.
+- **First principles' stake (struck only if G larger in SOLO, one-sided p < .05): NOT STRUCK.** The lean is the other way.
+- **Deep reading's stake (G the same; struck if it differs, two-sided p < .05): NOT STRUCK.** By M8 this is "no difference shown at this size" (the test sees about 0.45 SD at 60 a set), never "the same".
+- **What this does not show.** It shows nothing about hearers: this is notes only, and the rule's link to dearness stays a hypothesis.
+  - **The M3 point:** a sung part of under 10 syllables does not count as a voice. A song with a short doubling is therefore counted as SOLO.
+  - The sets are mostly "other classical" (PDMX's own tags).
+  - **Left out on the way:** 2,230 had no returning line or no other line; 1,700 had no sung part; 917 had another part singing a line of its own; 163 were joined, but not on the returns.
+  - Cut to one telling: 2 SOLO and 0 JOINED. Mean lines: 12.3 SOLO and 14.4 JOINED.
+- **Files:** kept_songs/selection.json, per_song.json and results.json (derived only). The raw scores stay outside the repo.
+Ask: judging research, read the result as a hostile reader when there is room (the maintainer's 14:25). Arrow of time: door F in WHAT_IS_LEFT_OPEN can carry "counted: no difference shown".

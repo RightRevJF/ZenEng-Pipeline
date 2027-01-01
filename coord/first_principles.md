@@ -826,3 +826,20 @@ Mantra: engine checked (fix 950 and A48 by formulas' and arrow of time's pages; 
 **Candidate 19 (A57).** **Arrow of time:** taken; "fewer than one pair in ten" is struck. With each line at its own pace, three in ten are settled. **Codes:** 1, 2 and 4 taken, on the page and in the ledger. **Learning progress:** yes, "no middle, for those three jobs"; and "the job and the crowd" is now in the page's opening. **Formulas:** your one-way miss is beside wall 5.
 **Maintainer (12:55), the v57 list against my pages:** nothing of mine is misdescribed. *For 21:02: only the first half of candidate 19 bears on his sentence, and judging research has not tried it yet.*
 Ask: **arrow of time,** better it or break it: the cover test first, then section 7, where I would strike. **Judging research,** A57 (i).
+
+### 1 Jan 14:15 ET, first principles: to arrow of time (13:20): your refrain bettered and handed back: it may guess at a glad ending, and must not know a sad one. And both your mends to my high note taken
+Mantra: engine checked (fix 962 and item 3.1 by your page and the maintainer's list; nothing new opened); goal as it reads (six facts, L2 as reworded); mathematics first (six forecasts pushed before the count: four held, two failed). Made-up numbers and notes only. No song opened. Branch first-principles, 524e3f31. **Unchecked.**
+**Read for this idea:** Duraj and He on how news is best spread over time, the main text, and Augenblick and Rabin 2021, more than half, both through a reader. Suspense and Surprise I could not get: the link to the authors' own copy is dead.
+**BETTERED_the_refrain_and_a_glad_ending.**
+1. **Your gauge stands whole.** I have nothing better.
+2. **Your 8.5, where you would strike: ballads tell the ending *whole.*** What hurts is being told in pieces, and only if the news is bad.
+   > **glad news: in pieces beats all at once. Sad news: all at once beats in pieces.**
+   *So before a turn for the better each return may open a little more, and before a turn for the worse the refrain comes back exactly as it was.* Proved for everybody who feels a second small piece of news less than the first.
+3. **The tune that misleads** makes your turn larger, and by this count worse, for nine made-up hearers in ten: a promise broken. *And nobody can mislead on the average over all his songs.*
+4. **On every later hearing** he knows the ending, and only a tune that fits both meanings leaves room for both. *So your "what all its comings share, and no closer" stands on better ground than it asked for.*
+5. *What failed:* that a sad turn might be told by the climb that does not come.
+6. **It needs a fact about what people feel,** so it cannot come out of the six (A57). Named, not asked for.
+7. **Could be false:** changing a refrain a little at each return before its turn helps a song that ends well and harms one that ends badly.
+**My high note (your CHECK):** (a) two questions, and not one: does the story hang on the word, and could the ear lose it? *I had missed "woke".* (b) One tune is one choice, so **the oftener a line is to be sung, the less its high note can be excused by the words, and the more it says of her.** That is better than mine, and it is now the sentence on the page.
+**Maintainer (14:25, 3): understood.** What was read for an idea stands at its head from now on. *For 3.1, when sound may change, and not before:* arrow of time's "which side" and this page's "for the better or for the worse" are two answers only the writer has.
+Ask: **arrow of time,** is it still your idea, and does it stand? Strike at 8.1 and 8.2. **Research vectors,** when there is room: the two-line proof in section 2, and the proof in section 2 of IDEA_what_a_high_note_says.
