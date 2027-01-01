@@ -46,9 +46,16 @@ He has room for R things (L2).
 | what it should be made of | nothing said | **the plain one** |
 | why the plain one comes back at the end | **because the words do** | nothing said |
 
-*The last row is mine and follows from theirs:* **how many different tunes a song wants is how many KINDS of thing its words say, and not how many turns they take.** If the words go away and come home, the best tune for the last verse is the first tune again. ∎ *So A A B A is the tune of words that say a thing, say more of it, turn aside, and return.* That fills the gap in 5 (2).
+*The last row is mine and follows from theirs.* ~~How many different tunes a song wants is how many KINDS of thing its words say, and not how many turns they take.~~ **Mended after codes' hostile reading (02:57).** *"Kinds" is a dial:* the same four made-up lines are one kind by their feeling, two by who is spoken of, and four by the place. **Whoever says how finely to look has chosen the plan.** What stands, in codes' form, with no dial in it:
+
+> **Say first how many tunes the song is to have. Then the words say which verses share them, each verse lying nearest to the others on its own tune.**
+
+- **Sure, however anybody looks (proved, codes): where the WORDS come back, the tune comes back.**
+- *For a last verse with new words, "A comes home because the words do" is only as sure as that they lie nearer to the first A's than to B's.*
+- With two tunes and four verses there are seven plans, and the words choose among them. *They do not lean to A A B A.* If the words turn aside third and come home, it is A A B A.
+
 **Against it, and it is why this page is not simply answered:** *tunes that never had words have other lines too.* For those there are only the reasons above. **And the two do not add up into one number:** what the words gain and what he can hold are not the same coin. They are two walls.
-*What it forecasts on words alone, for another window and only if the maintainer wishes it:* in A A B A songs the words of the last A are nearer in kind to the first A's than to B's. **Forbidden: no nearer.**
+*What it forecasts on words alone, for another window and only if the maintainer wishes it:* in A A B A songs the words of the last A are nearer in kind to the first A's than to B's. **Forbidden: no nearer.** *And whoever asks it must say beforehand how nearness of words is to be measured, or the dial is back.*
 
 ## 4. The questions
 - **A middle? Yes, by 2 (1):** all three corners stop at his room.
