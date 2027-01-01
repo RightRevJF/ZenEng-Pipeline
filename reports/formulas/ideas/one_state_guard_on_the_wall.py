@@ -20,6 +20,26 @@ FORECASTS (written 31 Dec 22:2x ET, before any run; deep reading's figures in br
       100, and fewer than two threes (many twins are turned twins, which three twos cannot part).
   F4  no song of the 505 has every strong place on a home note in both its lines, in either
       reading, more than 40 times.
+
+RESULT (one run, 31 Dec 22:16 ET, at 00e1a5d27, which is when the forecasts were written too;
+F1, F2, F4 held; F3 FAILED in both its bands and is not re-formed):
+  F1 held: 58 and 62 in 100 of the pairs among the 101.  Deep reading's figures, by a second hand.
+  F2 held: 32 lines parted from their turned twin in two threes, none in three twos.
+  F3 FAILED: in two threes guard parts 263 of the 413 pairs of twins, 64 in 100 (I said 30 to
+      55).  IN THREE TWOS IT PARTS NONE OF THE 413 (I said 20 to 50 in 100).
+  F4 held: every strong place at home in both lines in 23 songs (two threes), in none (three twos).
+  Also: only 25 of the 413 pairs are the same A with B turned.  guard of the five A: 2, 1, 0,
+  0, 1 in two threes; 1 in all five in three twos.
+What it says:
+  - Whether guard sees the wall's twins at all is settled by HOW THE LINE IS BARRED, and the
+    wall's lines have no bar.  Two threes: two pairs in three.  Three twos: nothing.
+  - Why nothing, in part, by proof: with three odd places and three odd notes, the count of
+    even notes on even places equals the count of odd notes on odd places, and the cost's
+    "height by place" is odd or even as that count is.  So the cost already holds guard's
+    odd-or-even.  That it holds the whole of it on these 413 is counted, not proved.
+  - So on this wall guard in three twos is not a new thing beside the cost, and guard in two
+    threes is.  It says which twin lets him check oftener.  Whether that is "better" rests on
+    the reading's own caution (abstracts; sound against broken).
 """
 import itertools
 
