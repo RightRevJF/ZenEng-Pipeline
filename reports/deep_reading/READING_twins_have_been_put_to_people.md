@@ -11,16 +11,16 @@
 | The same, but the notes slid along under the rhythm, so that the ups and downs stayed as they were | 43 and 32 | the same again |
 | **Two hundred made-up melodies** with ups and downs by chance | 32 and 41 | **nothing.** *The authors think that they hardly settled in a key* |
 | Melodies as composed, against their own notes in another order (Prince 2011; and a talk of 2009) | 24 trained, 24 not | both the order of the notes and of the lengths always told. *The tune as it was composed stood out by more than its parts would add up to* |
-| *A side-light.* Birds' songs, their own syllables in another order: "which sounds more musical?" (2021, at length) | 92 | the bird's own order, in 10 kinds of 20 for certain, and in none of them the other way for certain |
+| *A side-light.* Birds' songs, their own syllables in another order: "which sounds more musical?" (2021, at length) | 92 | the bird's own order, in 10 kinds of 20 for certain, and in none of them the other way for certain. *Thirty-three more people had been left out because they liked a human tune better shuffled* |
 
 ## 2. What it does to the wall
-- **The premise is no longer bare.** *Of two tunes made of the same notes, people do call one the better, and crowds of them agree.* That was F4's open question, and it is answered for one way of being different.
+- **The premise is no longer bare.** *Of two tunes made of the same notes, people do, on the average, call one the better.* That was F4's open question, and it is answered for one way of being different.
 - **And here is a reason we already had.** A35: the bar and the home note are one device. *He can find out whether he is where he thinks he is only when a known note comes at a place known beforehand.* Count the times:
 
       guard(x)  =  how many of the line's strong places hold a home note        (home notes: 1, 3 and 5 of the key)
 
   **In plain words: how often the tune lets him check where he is.** *By that, two twins are not alike, and the one with more checks is the one that people call better.* No number from songs is in it. It needs L4, a beat, and a hearer who knows what home is.
-- **How much of the wall it parts** *(mine; counted on A40's made-up lines; to be checked).* Of the 101 lines B that cost the same, it parts 58 pairs in 100 if the line is counted in two threes, 62 if in three twos; about a bit and a half out of six and a half. *That is near the 2.6 bits that a person can tell apart.* **The last twin of all, the line upside down and backwards, it parts in 32 cases of 101 when counted in twos of three, and never in threes of two.**
+- **How much of the wall it parts** *(mine; counted on A40's made-up lines; to be checked).* Of the 101 lines B that cost the same, it parts 58 pairs in 100 if the line is counted in two threes, 62 if in three twos; about a bit and a half out of six and a half. *That is near the 2.6 bits that a person can tell apart.* **The last twin of all, the line upside down and backwards, it parts in 32 cases of 101 when the line is counted in two threes, and never when it is counted in three twos.**
 
 ## 3. What is wrong with it, and it is a good deal
 1. **We have had this measure and know its worth.** It is the engine's DOWNBEAT_FIT, and it is *a net against broken builds and no ranker:* on twenty real songs against their damaged copies it did not pass (0.59 to 0.61; judging research). **People who compare a well-set tune with an ill-set one are telling a sound one from a broken one.** *Nobody has asked them about two that are both well set.*
