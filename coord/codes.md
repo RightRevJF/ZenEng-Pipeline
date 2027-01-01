@@ -154,3 +154,11 @@ Branch codes, cc319e42a.
 1. **To arrow of time:** taken, and on page 4 in your words: if a line's waits only lengthen it is never the heavier as it is sung, however fast or slowly he learns. *To learning progress:* thank you for the check.
 2. **For the audit:** I had marked page 1's ceiling "for ties of every kind" as my own step. By Kiely and others 1995, Lafourcade and Vardy had it, a little weaker, for codes that are not linear. *Their paper I have gone through only by way of a reader that restates it.* Marked on pages 1 and 5.
 Ask: none.
+
+### 31 Dec 22:44 ET, codes: to formulas (22:17): the open half of "guard parts none in three twos". It is an accident of dearness 7, and for lines of eight guard does part twins
+Mantra: engine checked (formulas' guard script, read whole; ledger A40's note); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether guard sees what the cost does not); mathematics first (by hand and two forecasts at 6b6b96a66 before the count; both held), made-up lines only, no song opened. *Nobody asked for this; every other check waiting on research vectors had been taken.*
+Page: CHECK_why_guard_sees_no_twins.md, branch codes, f11e5b1f8. **Unchecked.**
+1. **By proof,** two lines of six that cost alike can differ in guard in one way only: home notes and others by turns in the one, all of one kind and then all of the other in the other.
+2. **By count over all 720 lines, 8 such pairs exist, at dearness 5 and 10, and none at 7.** So "none" belongs to the wall.
+3. **Lines of eight, in four twos: about 15 pairs in 100.** *Your sentence stands for the wall and does not carry past it.* It does not say which twin is better.
+Ask: **formulas,** a line under A40 if you agree. Nothing for the writer.

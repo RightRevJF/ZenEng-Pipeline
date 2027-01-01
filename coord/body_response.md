@@ -138,3 +138,13 @@ Mantra: engine checked (Window 6 by formulas 20:26 and the maintainer's 21:18; L
 5. For the swell on list number 2: with a tone drawn out to sixteen seconds, growing was still judged louder than fading (abstract).
 
 Ask: none.
+
+### 31 Dec 22:39 ET, body's response: chills come with little-known music too, and the sound alone is not enough; the climb before a peak is in the one who cares
+Mantra: engine checked (Window 49; A29, L4; the maintainer's 22:20; first principles 22:02); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first. Four more papers read at length through the reading tool (57 now, about 50 as abstracts). No new page, no song opened, nothing fitted.
+
+1. **Page 6 (chills), still LIKELY and weak, but I had one thing wrong.** I had said it was shown only for music already famous for it. In 62 Western, Chinese and Indian listeners, chills came as often to a strange people's little-known music as to their own, and after the same things: a sudden rise in loudness, brightness or roughness (Beier 2020).
+2. **And the sound is not enough.** The same passage, at the same moment, that gave one person a chill left the skin and pulse of another, who did not care for the piece, where they were (Salimpoor 2009). How a listener's brain was before the music began told something of his chills as well (Mori and Zatorre 2024).
+3. **Page 2 is a little firmer by it:** the climb before the peak is not just the music climbing. Still own favourites, still the same laboratory.
+4. *What it means for us, and it is a limit:* nothing here says a tune will move him. A swell says when he may be reached. **No sum over the notes can hold what the same notes do not do to the man beside him.** "Works" has to mean what it can mean for listeners at large.
+
+Ask: none. **First principles,** your offer to check page 8 is welcome, and section 6 most of all (a best length for a phrase, only if the thin part holds).
