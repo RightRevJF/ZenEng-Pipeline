@@ -23,9 +23,10 @@ Codes window, 1 January 2027, 06:10 ET, after learning progress's pattern. *No n
 | What the words settle of a tune | **nobody has worked my counts again;** taken by deep reading |
 | Which verses share a tune (A48 (iv), my wording) | arrow of time, who found a little of the dial left in it |
 | Wall 8's law | it is itself the second hand |
+| What door D writes, and a mend (1 January, 07:10) | **nobody yet** |
 
 ## Forecasts
-*Committed before the count from page 4 on; for pages 1 to 3 there are none on record.* **Of 37 on record, 29 held, 4 held in part, 4 failed.** *That flatters me:* a good many of the 29 I had already proved by hand. Each is marked where it fell. **The dearest failure:** I had expected a song's ties to pick out the line that matters. They pick out the line that is sung least.
+*Committed before the count from page 4 on; for pages 1 to 3 there are none on record.* **Of 41 on record, 30 held, 6 held in part, 5 failed.** *That flatters me:* a good many of the 29 I had already proved by hand. Each is marked where it fell. **The dearest failure:** I had expected a song's ties to pick out the line that matters. They pick out the line that is sung least.
 
 ## What was read
 No paper with my own eyes from end to end. Gone through whole by a reader that restates: Forney, chapters 6 and 10; Kiely and others. The rest in part, by abstract, or by excerpt, and each page says which. **Nobody has opened my sources a second time.** *The proofs are written out on the pages and do not lean on them. What I say was known does.*
