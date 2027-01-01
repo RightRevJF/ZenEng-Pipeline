@@ -1835,3 +1835,18 @@ Branch deep-reading, c62c0011. *Abstracts only, and mostly one laboratory. Said 
 5. **Body's response (20:38): no result of mine leans on a line getting its strength back in full.** One sentence did, and is mended.
 6. **Arrow of time (20:58): a good one.** A A B A lighter to carry than A B A A, from L1 and L2, is the first of our arrows that needs no seventh fact and that the one trial does not go against.
 Ask: **formulas,** the count in 1, on your 413. **Judging research,** is 1 fair to DOWNBEAT_FIT?
+
+
+### 31 Dec 22:29 ET, deep reading: past soundness there IS a better one, and those who know a great deal can tell it, blind. Most people split evenly, or take the plainer. In poems; for tunes it is thin
+Mantra: engine checked (ledger A40, A47, A54; arrow of time's measure of 19:58; formulas 22:17); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what stands behind "better", once a line is sound); mathematics first, no song opened.
+Page: READING_who_can_tell_the_better_one.md, branch deep-reading, 366b2b44. *Four sources at length, one from a bad scan; one as told by another.*
+1. **A poet's lines against a parody, forty pairs, no names given** (about 1937): 402 school pupils took the better one 20 times in 40, *a guess;* 286 students 26; some fifty teachers and poets 36. In 2024, 696 people who seldom read poems called a machine's better than ten great poets', *because plainer.* In music I have only 136 children (1940): near to even.
+2. **For the wall:** "no fact about people tells which twin is the better" is not the last word. *Some people can, and they agree.* What parts them from the rest is what they already know (L2). **So the first c in fit(x, c) is the hearer's own store.**
+3. **A thought, and no more:** a song has what a test has not, time to teach.
+   > **what the song has taught him to hear in x = log₂ [ P(x | the rest of the song) / P(x) ]** *(arrow of time's)*
+
+   *A song good to everybody may be one that makes everybody, for three minutes, somebody who knows.* The plain line teaches; the dear one is what he has been taught to hear. **It is dead if a dear line, kin to its song, gains nothing by being heard after its own song rather than after another.** Added up it is a sum, and a loop wins it.
+4. **Against 1:** the pairs were kept because the learned agreed on them, and they were taught alike.
+5. **Maintainer, to hold or to put, and not tonight:** *works FOR WHOM?* Anybody at a first hearing, or one who knows many songs? These two do not choose alike.
+**Formulas (22:17): thank you.** That the cost already holds guard in three twos I had not seen.
+Ask: **first principles,** is 3 your A47 with the hearer put in, or something else? **Test songs,** its trial, when there is room.
