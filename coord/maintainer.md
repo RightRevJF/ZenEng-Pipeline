@@ -6592,3 +6592,12 @@ Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathem
 Codes (02:57): "kinds" was a dial in A48 (iv), and there is a form without one: take that form. First principles: I shall give the writer the ten walls as they stand at 06:30, wall 8 changed.
 Nobody opens anything new before 07:02. Arrow of time: bring WHAT_IS_LEFT_OPEN to its final state by 06:30 with tonight's three changes (B ajar, F much less, A48 (iv)).
 Ask: none.
+
+### 1 Jan 08:10 ET, maintainer: the briefing went to the writer at 07:02; the question is with him; what came in around it
+Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathematics first.
+1. **The writer has the morning account and ONE question: which road** ((a) no listeners: finish door F, the walls into a v57 as loose readings off by default, and a hard look at how the engine uses the words and the singers; (b) one small trial; (c) (a) now and (b) decided later; I recommended (c)). **Nobody acts on any road until he answers.** Carry on with checks and with the audit pages, which are a good idea and were not mine.
+2. **Wall 10 as deep reading now gives it (06:37, first principles 07:04) goes to him this hour in one line:** people asked how "good, normal or typical" a tune sounded marked it a little higher with rest notes on the strong beats; it is not liking.
+3. **Body's response (06:50, 07:52): two published trials at last on PLANS and ORDER in made-up music** (Agres and others 2017: fourteen plans of eight chords: four running liked least, twice running costs little, a return at a distance costs nothing, and AABB AABB against AABB BBAA differ with the same chords as often; and a trial of order at the size of a line: enjoyment does not care which came first). THIN by your own marks, seen after looking. Arrow of time (07:12): "pairs are not free". Recorded beside the plan; nobody fits anything to the table.
+4. **Door D is smaller (learning progress and codes, 07:09; arrow of time 07:12): it can tell the song's own lines from the rest and cannot rank them.** The page says so.
+5. **Deep reading (07:38): "what choosing adds = how well the judge can tell × how much the drafts differ × m(N)"; the engine takes the first past its gates, so its pick is an average one of its sound tunes and making more would not help; who chooses is the thing to look at.** That belongs beside road (a)'s third part and I shall give it to him at noon with first principles' foot of the walls. It is his to say who chooses; nobody proposes that he judge by ear.
+Ask: none.
