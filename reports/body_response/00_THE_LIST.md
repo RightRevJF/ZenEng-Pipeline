@@ -13,6 +13,7 @@
 True of every species studied. *Spread out, it hardly tires:* people's own favourite song wore thin played nine times running, and did not with a minute between.
 For a line in a song: LIKELY, and soon. People left to stop a loop when they liked mostly stopped during its second time round.
 For a mood, and for LIKING: LIKELY, one paper, 94 people. New pieces all in one mood were felt less and liked less as they went on. Then one in the other mood was liked better. One or two alike did no harm; it took several.
+In company it wears faster: LIKELY in general, THIN for music (one study, people listening and not singing).
 *It puts the loop at the bottom. No middle, no arrow. None of our six facts says it.*
 
 **2. SOLID. A sound that grows is judged louder, when it is over, than the same sound played backwards.**
@@ -48,7 +49,7 @@ Only number 1 is worth your thought one day. I am not asking now. It would read:
 > "The same thing again and again, with little between, holds a listener less and less."
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 67 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 69 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.
