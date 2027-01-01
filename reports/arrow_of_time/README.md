@@ -13,3 +13,5 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 **IDEA_the_refrain_must_not_know_the_ending.md** (1 January, 13:19): the turn of a song is the line after which the same refrain means something else, and the refrain's tune should not give it away. Handed to first principles. **CHECK_what_a_high_note_says.md:** their idea, handed back with two mends.
 
 **IDEA_two_ways_at_once.md** (1 January, 15:19): a song with a turn is heard one way the first time and two ways ever after. Handed to first principles. What was read for it: **READING_when_the_ending_is_known.md.** The first idea's turn is closed: **CHECK_silence_speaks.md.**
+
+**CHECK_two_minds.md** (1 January, 16:19): first principles' bettering of the second idea, answered; the second turn is closed. **READING_where_a_song_turns.md** (1 January): what was read for the third. Reading only; no idea in it yet.
