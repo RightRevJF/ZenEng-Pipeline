@@ -952,7 +952,7 @@ The one update for the day. Findings are in `reports/FINDINGS_LEDGER.md`; this s
 - 08:14: "I choose c." The walls go into a plan for v57 as loose readings, off by default; a listening trial is for later; the project runs no experiments on people.
 - 12:30 and 12:34: "Do it"; "Yes to all" nine items of v57. The maintainer writes it and nobody else touches the engine. The research windows are to read, imagine and hand on one fleshed-out idea at a time. **This window is a checker: the ledger, the engine's paper, and counts.**
 - 18:11: "Do what you think best", on whether the avenue of words and singers is fruitful. The maintainer's standard (18:40): **an idea counts only if it ends as a formula on the notes, given one stated fact, that is proved, passes the reversal test and survives a hostile reading.** Otherwise it is dropped.
-- 17:31: he saw the word for the air in the lungs a third time. **From here on this page says "late in a long phrase" and "the join between phrases", and nothing further down that line.**
+- 17:31: he objected a third time to windows talking of what goes on inside the singer. **From here on this page says "late in a long phrase" and "the join between phrases", and nothing further down that line.**
 
 **2. The outside audit** (ChatGPT, read by me in full; adopted by the maintainer, 09:28).
 - **The mathematics here is sound and KNOWN, and it is not a finding about music.** The judge that adds up is the theorem of the greatest mean over a cycle (Karp 1978). Codes' k × d ≤ n is a simple counting lemma; **k × d / n is "coding gain", never worth.** "No IF, no arrow" is a known fact of rectangular codes, for a checker with a fixed book.
