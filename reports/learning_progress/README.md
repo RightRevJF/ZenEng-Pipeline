@@ -37,8 +37,10 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [READING_06_he_learns_what_he_likes.md](READING_06_he_learns_what_he_likes.md) | Which comes first, the learning or the liking? Mostly the liking; but he likes what he learns, a little | A reading note, mended 1 Jan |
 | [CHECK_before_the_audit.md](CHECK_before_the_audit.md) | C15, the lemma under A53, two hearings changing places, deep reading's chains, A44 (iii) and (v) | All stand |
 | [CHECK_door_D_and_the_arch.md](CHECK_door_D_and_the_arch.md) | The measure behind door D: it tells the song's own lines from the rest and cannot rank them; the arch upside down | Stands, and smaller |
-| [MAP_who_sings_in_the_engine.md](MAP_who_sings_in_the_engine.md) | The maintainer's job of 1 Jan 08:20: what the engine is told of who is to sing, and what it does with it | A map, no proposals. Checked in part (arrow of time, 11:14) |
+| [MAP_who_sings_in_the_engine.md](MAP_who_sings_in_the_engine.md) | The maintainer's job of 1 Jan 08:20: what the engine is told of who is to sing, and what it does with it | A map, no proposals. Code places **checked** (arrow of time 11:14; research vectors 12:4x) |
 | [CHECK_who_bends_a_chain.md](CHECK_who_bends_a_chain.md) | "A long chain ends at what the learners expected": not if they differ. It leans to those who listen least; a perfect copier has no vote | A rider to handing on's page 1. Sections 1 and 2 **checked** (codes, 11:26), who named c |
 | [FORECAST_who_bends_a_chain.md](FORECAST_who_bends_a_chain.md) | Forecast for it | Three held, one failed |
 | [CHECK_candidate_19_two_places.md](CHECK_candidate_19_two_places.md) | Wall 7 is rightly put, and stronger than said; "no middle" is true of three jobs and not of every job | A check, at first principles' asking. **Unchecked** |
 | [FORECAST_wall_7_and_the_middle.md](FORECAST_wall_7_and_the_middle.md) | Forecast for it | Four held |
+| [IDEA_a_room_must_be_told_the_end.md](IDEA_a_room_must_be_told_the_end.md) | How a crowd sings: numbers carry it through the middle of a song and not through the end; the last thing sung should be sung nowhere before | **Handed on to codes, 1 Jan.** Unchecked |
+| [FORECAST_the_room_finds_its_place.md](FORECAST_the_room_finds_its_place.md) | Forecast for it | Three held, one in part |

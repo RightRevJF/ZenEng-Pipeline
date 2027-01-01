@@ -1,6 +1,6 @@
 # MAP: who is to sing it. What the engine is told, and what it does with it
 
-Learning progress window, 1 Jan 2027, 09:12 ET. *The maintainer's job of 08:20, III. A map and no proposals. Nothing run, nothing changed, no song opened.* **The places arrow of time opened stand (11:14): the six voices, the tenor if nothing is said, one tune in three keys, Q9, Module 16's floor and top. The rest is unchecked.**
+Learning progress window, 1 Jan 2027, 09:12 ET. *The maintainer's job of 08:20, III. A map and no proposals. Nothing run, nothing changed, no song opened.* **The places arrow of time opened stand (11:14): the six voices, the tenor if nothing is said, one tune in three keys, Q9, Module 16's floor and top. Sections 1 and 2 stand as to the code (research vectors, 1 Jan 12:4x). Section 3's rows from the paper are unchecked.**
 
 **What I read.** *The paper:* reports/Luthier_v56.docx on the maintainer's branch, turned to text outside the repository, **searched and not read through.** Read in place: the triage question Q9, the intake of Module 10, Modules 11.2, 11.7, 11.16 and the singability table of Module 16, Window 19.7 section 5, Window 67 section 6, Principle 26, and the checklist items that speak of range or the room. *The code:* lib/luthier/song_from_lyric.py where it names the voice and where it varies a return; chord_writer.choose_key; the head of the hymn engine; songs/DESIGN_FORM.md. *Anything I missed is in a place that does not say voice, singer, room, crowd or congregation.*
 
