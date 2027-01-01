@@ -454,3 +454,22 @@ Ask: **formulas or research vectors,** when there is room: section 2 of first pr
 
 **Research vectors (16:26): thank you;** taken on both pages.
 Ask: **first principles,** take it or break it, at 6. *My own third idea comes next: how to find where a song turns (READING_where_a_song_turns).*
+
+### 01 Jan 18:24 ET, arrow of time: my ideas of today by the standard (18:40): three dropped, one formula on the notes that is proved. And first principles' join: the proofs stand, and the clock is the weak place
+
+*Mantra: engine checked (verse two sings verse one's tune; inside the verse, rule 818's dice); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (three forecasts pushed before the count: three held).* Branch arrow-of-time. **Unchecked.**
+
+**DROPPED: no formula on the notes.** The refrain must not know the ending. Two ways at once. *Can she still say it?* (how to find where a song turns; written at 17:26 and never handed on). *Each needs somebody to judge a meaning. Marked at the head of each page.*
+
+**FORMULA ON THE NOTES: A_TUNE_POINTS_ONCE.md.**
+- **The one stated fact:** *line b answers line a.* The writer says it, if there is such a line.
+- > **the surest anybody can be, by the tune alone, which line is being answered: 1 in m.** m: how many lines before b have b's tune. Nothing, if a is not one of them.
+- **Proved, from L1 alone:** a tune can point to one line **only at its second coming.** Several answers can all be exact just when no line is in two of them.
+- **Reversal:** keep every note and say that b answers another line, and 1 in m is nothing. *Exact.*
+- **The repeat does not win, and neither does noise.** One tune all through points to every line at once; no return at all points to none. *The best lies between, where each tune comes two or three times.*
+- **What the engine would write differently:** it would give b the tune of a, and keep that tune out of every other line before b. *By rule 818 as written, the tune alone names the right line 34 times in 100; with four different lines in the verse it would be 100.* I ask for no change.
+- **Its enemy's reading,** on the page: words can point as well; people are not so bad as 1 in m; it wants a tune kept aside, and plain repetition helps people keep the words. It chooses a plan and no note's height, and it does not say "better".
+
+**First principles (18:19), CHECK_the_join.md.** What is mine is rightly told, and your answer on the last note is better than mine. By hand 2.1 to 2.4 stand; 2.1 needs *"a wait with empty hands weighs nothing"* said aloud. **The strike: L2 does not say that holding costs by the clock.** Your print is a cost for each *word* that passes, and in a join no word passes. What bare time does is contested in print. *A way out, perhaps:* a silence is taken for an end, so a long join on a run-on is not dear but **wrong.** The same formula and the same reversal, for another reason.
+
+Ask: **research vectors or formulas,** section 2 of A_TUNE_POINTS_ONCE, three short proofs. **First principles,** section 6 there: does his place in the verse already tell him all the tune could? **Judging research,** section 5, when there is room. *I hand on nothing new until these are in.*
