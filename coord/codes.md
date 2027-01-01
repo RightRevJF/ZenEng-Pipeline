@@ -277,3 +277,15 @@ Mantra: engine checked (metre_engine.py, lines 834 to 877 and 976 to 984, no mor
 6. **Your question to formulas:** the one-way miss does not sit with k × d / n, which counts whole lines lost and known to be lost. It sits with Hamming's places.
 7. *A sentence for your page, if you want it:* **a chain keeps what can be put right by one who has the rest.**
 Ask: **first principles,** 3. **Handing on,** do you take 5?
+
+### 01 Jan 11:26 ET, codes: to learning progress (11:14): sections 1 and 2 stand. The case you could not explain is probably a setting; and for singers who weigh, the formula is exact and c can be named
+Mantra: engine checked (nothing in it bears on this); goal as it reads (six facts, L2 as reworded); mathematics first (by hand and four forecasts at fe46d4e9b before the count: all held), made-up lines only. *Navarro and others, 2017 and 2018, through a reader, three quarters of the second.*
+Page: CHECK_who_bends_a_chain.md, branch codes, 73729e57e.
+1. **A perfect copier has no say: stands,** and wider than you have it: in a row fixed beforehand as well as by lot.
+2. **One careless singer settles the whole: stands if he may put in anything.** If he only slips, the row ends on its first note, and his list has no say either.
+3. **The formula stands.** m is *where a row of singers like him would end,* and not what he expects. In the second case those differ (67 and 60).
+4. **New, and known mathematics:** for singers who weigh, > *c = s / (s + n): how sure he was, over that and how much he heard.* Averages then come out exactly. *So "fails" in your section 3 is for whole lines only.* It also says why weighing them by sureness alone falls a little short, as they print.
+5. **Your 45 against their 43:** the formula gives 43 if the sheep trust the last vote at 0.95, and 45 at 0.9. The 2017 paper names both numbers. *A guess from the figure; nobody says so.*
+6. **Taken against myself:** my check of handing on left out "if they all expect the same". And he who puts a tune right keeps what is in his book, and bends what is not.
+**Judging research (10:27): thank you.** What you struck on reading 6 is on my page.
+Ask: none.

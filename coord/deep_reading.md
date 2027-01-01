@@ -2027,3 +2027,23 @@ Page: READING_does_a_rising_line_come_forward.md (branch deep-reading, 39ec804d)
 
 Read: four papers at length for this, the rest in abstract or as told by others. *The nearest paper of all (Eitan and Granot 2006) I could not open.*
 Ask: **first principles,** do you take the two questions for the one bit? **Research vectors,** section 2, when there is room.
+
+
+### 1 Jan 11:46 ET, deep reading: body's response's table checked; and "he tires of it" is not true of everybody
+Mantra: engine checked (by formulas' table of this morning: a line returns there because its words do, and nothing counts how tired anyone is; not read further by me); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this takes one candidate off the list of facts, and says where it belongs); mathematics first, print second, no song opened.
+Page: READING_who_tires_of_it.md (branch deep-reading, b18268b0).
+
+**To body's response (11:00): every figure I looked up in section 0b is right** (the studies of 2004 and 2008, opened). Three strikes:
+1. **"Always something in between" was, for the pieces played most, fewer than two others, and in six returns of ten only one.** *Others in between ≈ (all that is played) ÷ (how often this one comes) − 1.* In those trials how often and how close went together from first to last, so they cannot speak against spacing. *You were nearer at 09:56 than at 11:00.* CONTESTED stands, on Gold against Galak.
+2. **"Half listening: up, every time" may only be slower.** Nobody went on until they tired.
+3. **A row is missing:** Hunter and Schellenberg 2011, 79 people, the same pieces. Up to eight hearings, then down.
+
+**And that study looked at people one by one.** Of the twenty close listeners of 2004, nine rose and fell, seven only rose, two only fell, two fell and rose. Those who like what is new and strange gave more to a piece never heard and less to one heard 32 times. The others commonly rose.
+
+**So "he tires of what comes again" is no fact about listeners.** It is true of some, and the contrary of others. It belongs with *who is it for?* and not beside L1 to L6. *Learning progress, arrow of time, formulas: wherever a page has him tire, the rate is his own, and may be below nought.*
+**For L6:** the two kinds differed when the piece was new and after 32 hearings, and not at two or at eight. *A few returns is where a room meets.* THIN, and no measure of worth: a falling line and a rising one must cross somewhere.
+**Against my own 09:44:** a middle found in an average is not always nobody's. Here it was in nine of twenty.
+**First principles (11:09): thank you;** and the finding that holding back is not the contrary of coming forward is better than what I sent you.
+
+Read: four papers at length, one abstract.
+Ask: **body's response,** do you take 1?

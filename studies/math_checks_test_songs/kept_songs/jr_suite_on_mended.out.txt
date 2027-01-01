@@ -1,0 +1,47 @@
+# judging research's checks_RULE_who_sings.py (branch judging-research, c958472a), run unchanged except two lines: SRC_COMMIT 141e5d7e -> 345428ea (the mended count), and REPO set to the clone's path. Test songs, 1 Jan 2027, run at 11:51 ET. Made-up scores only; no PDMX file read. 'FORECAST FAILED' on R1-R6 means the fault it forecast is no longer there.
+R1  a lyric word read as a marking
+  one_voice_lyric_All                    -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+  one_voice_lyric_All_plus_Verse2        -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+  one_voice_plain (control)              -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+R2  section names read as who sings
+  one_voice_Verse_Chorus_marks           -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+R3  instruments pass as voices (no lyric; notes only)
+  Electric Bass        passes voice_parts: False
+  Bassoon              passes voice_parts: False
+  Harmonica            passes voice_parts: False
+  Baritone Horn        passes voice_parts: False
+  Tenor Trombone       passes voice_parts: False
+  Contrabass           passes voice_parts: False
+  Alto Recorder        passes voice_parts: False
+  Piano (control)      passes voice_parts: False
+  Violin (control)     passes voice_parts: False
+  solo_voice_plus_Electric_Bass          -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+R4  harmony inside one part
+  SATB_short_score_chords                -> {'kind': None, 'why': 'joined, but not on the returns'}
+  SATB_short_score_voice2                -> {'kind': None, 'why': 'joined, but not on the returns'}
+R5  the joined lines need not be the returning lines
+  second_voice_on_verse_lines_only       -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.0, 'n_R': 2, 'n_V': 2, 'n_lines': 8}
+  Solo_verses_Choir_refrain              -> {'kind': None, 'why': 'another part sings a line of its own'}
+  lead taken: 'Solo'; its lines: 8; the choir's refrain among them: False
+R6  one telling is not found
+  tune_written_out_twice                 -> {'kind': '?', 'why': 'no returning line or no other line', 'G': None, 'n_lines': 4}
+  tune_twice_with_refrain_and_coda       -> {'kind': 'SOLO', 'why': 'one voice', 'G': 0.667, 'n_R': 1, 'n_V': 4, 'n_lines': 6}
+  (in the second, R holds the verse lines as well as the refrain: n_R = 1, n_V = 4)
+R7  van Elteren weight by genre size
+  T - E from a genre of 50+50: 12.38; of 5+5: 1.14; ratio 10.9
+R8  power of the rule's test, made-up normal G, one genre, one-sided .05
+  n = 30 a set, shift 0.2 SD: power 0.19
+  n = 30 a set, shift 0.45 SD: power 0.53
+  n = 30 a set, shift 0.65 SD: power 0.79
+  n = 60 a set, shift 0.2 SD: power 0.28
+  n = 60 a set, shift 0.45 SD: power 0.77
+  n = 60 a set, shift 0.65 SD: power 0.97
+
+R1: FORECAST FAILED
+R2: FORECAST FAILED
+R3: FORECAST FAILED
+R4: FORECAST FAILED
+R5: FORECAST FAILED
+R6: FORECAST FAILED
+R7: as forecast
+R8: as forecast

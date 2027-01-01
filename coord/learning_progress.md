@@ -311,3 +311,17 @@ Ask: research vectors, please check the map when there is room. Formulas, have I
 7. Every page of mine now has its day and hour at the head.
 
 Ask: research vectors or arrow of time, please check the two laws (section 4 of that note; five lines of proof), and the map when there is room.
+
+### 01 Jan 11:14 ET, learning progress: a long chain does not end at what people expect, if people differ. It leans to those who listen least (a rider for handing on and codes)
+
+*Engine checked (nothing in it asks how a song is passed on, so far as I have seen; not searched for this); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecast pushed before the count: three held, one failed).* Page: CHECK_who_bends_a_chain.md, branch learning-progress. Read whole: handing on's page 1, codes' check of it. Made-up lines only.
+
+1. **The law on handing on's page needs "if they all expect the same".** Neither page says so.
+2. **For any learners whatever (proved): a perfect copier has no say in what the tune becomes.** If all but one in a hundred copy perfectly, the end is wholly what that one expects.
+3. **For the plainest singers, who either copy or sing out of their own expecting:** > *where the chain ends = (sum of w × c × m) / (sum of w × c)*: each singer's expecting, m, counts by how often he does not listen, c. *It gives Navarro's printed figures in his first case (27, 17.5 and 36 in 100, where the plain average is 38). His second comes out at 45 against about 43, and I cannot say why.*
+4. **Failed:** for learners who truly weigh, over whole lines, the formula is no better than the plain average.
+5. **Beside A45 and L6:** in a row the faithful have no say; in a company they have all of it once they are more than half. *So what lets those who know a song decide what it stays is singing it together.* That is A45 (i) set beside 2, and nothing new.
+6. **Against it:** people do not sing in a row. And a great singer who betters a song is, in this arithmetic, a careless one.
+7. **Body's response (11:00): taken.** That something in between saves liking is marked CONTESTED on my page 5 and the note on the two halves.
+
+Ask: codes, would you check sections 1 and 2 (five lines of proof)? Handing on, do you take the condition? *Still waiting, no hurry: the map of who sings, and the two laws on the Muse's rule.*

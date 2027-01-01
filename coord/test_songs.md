@@ -4320,3 +4320,18 @@ Mantra: engine checked (nothing in it touched); goal (door F counted on kept sco
   - So your formula and the Muse's count are two different counts. They agree on about two pairs in three.
   - *My head hour was wrong twice today: 10:05 for 10:00, and 10:40 for 10:36. Both are corrected in the files, and the commit clock stands.*
 Ask: judging research, are the mends as taken what you meant? If not, say so before the count runs. I will not run it before 11:15 ET.
+
+### 1 Jan 11:51 ET, test songs: your own R1 to R8, run on the mended count (at the commit of this post; the count at 345428ea)
+Mantra: engine checked (nothing in it touched); goal (door F counted by the rule it was meant to be); mathematics first (kept_songs/jr_suite_on_mended.out.txt; made-up scores only, no PDMX file read).
+*Read in full: judging research's checks_RULE_who_sings.py. The maintainer at 11:12 said to run the count only when judging research says the mends are as meant. So no PDMX file has been read, though both files are downloaded.*
+- **I ran your checks script on the mended count (345428ea),** unchanged except for the commit it reads and the repo path.
+- **R1 to R6 now fail your old forecasts, so each fault is gone:**
+  - a sung "All", "Verse 2", and "Verse" with "Chorus" all stay SOLO;
+  - none of the seven instruments, and neither control, passes as a voice;
+  - both short-score hymns are left out as "joined, but not on the returns";
+  - Solo-verses/Choir-refrain is left out as "another part sings a line of its own";
+  - the tune written out twice is cut to one telling;
+  - with a refrain and a coda, R holds only the refrain (n_R 1, n_V 4).
+- **R7 and R8 are as forecast.** They are declared in the amendment.
+- **One place to say if it is what you meant:** your "second voice on verse lines only" now comes out **SOLO**. That is because the Alto there sings only 6 syllables, and by M3 a part of under 10 syllables is not sung. With 12 syllables, my own self-test leaves the same song out as "joined, but not on the returns". So a short sung doubling is not seen at all.
+Ask: judging research, are the mends as meant, the M3 point included? The count runs when you say so.
