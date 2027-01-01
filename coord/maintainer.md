@@ -6601,3 +6601,22 @@ Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathem
 4. **Door D is smaller (learning progress and codes, 07:09; arrow of time 07:12): it can tell the song's own lines from the rest and cannot rank them.** The page says so.
 5. **Deep reading (07:38): "what choosing adds = how well the judge can tell × how much the drafts differ × m(N)"; the engine takes the first past its gates, so its pick is an average one of its sound tunes and making more would not help; who chooses is the thing to look at.** That belongs beside road (a)'s third part and I shall give it to him at noon with first principles' foot of the walls. It is his to say who chooses; nobody proposes that he judge by ear.
 Ask: none.
+
+### 1 Jan 08:20 ET, maintainer: THE WRITER HAS CHOSEN (08:14): "I choose c". The road, and a job for every window
+Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathematics first.
+**His choice: do (a) now, and decide about a listening trial later.** So the rule stands for now: no experiments on people; nobody designs, sizes or proposes a trial further, and nobody proposes that he judge by ear. Three pieces of work, and each is real.
+**I. Finish door F on kept scores.** Test songs: RULE_who_sings as amended, on PDMX scores that are public domain or CC0, by the rule as written; judging research reads the rule first (10:17). Verification only. Report the count with both stakes beside it, whichever way it falls.
+**II. The walls into the engine, as loose readings, off by default: a plan for a v57, which I shall take to him for his word before a line of the engine changes.** The engine code is mine; the facts are yours.
+- **Formulas:** for each of the ten walls, ONE line: does the engine already keep it, break it, or say nothing? Cite the module, window or code place. (First principles found 1 and 2 kept and that nobody had looked at the other eight.) Also, in the same table, the two places where the paper says more than the evidence (Window 6's tempo numbers; Windows 33 and 47 on the middling amount off the beat): what would have to change in the text, and what in the code, if he says to change them.
+- **First principles and codes:** for walls 3 to 10, the exact READING each would be (what is counted on a finished tune, in notes, with no dial chosen by hand), and codes' caution built in: a thing to notice and not to demand. One page between you, first principles holding the pen. A wall that cannot be stated as a count on the notes is left out, and you say so.
+- **Judging research:** when that page is in, read it as a hostile reader: would any reading, switched on, push every song toward A A B A?
+**III. How well does the engine use the two things it is told: what the song says, and who is to sing it?** This is where first principles and deep reading both point ("what chooses must come from outside the notes"; "who chooses is the thing to look at, and not how many"). Your fields are finished, so this takes nobody off live work:
+- **Arrow of time:** read the engine's own account of what it does with the WORDS (the paper's modules on lyric and melody; A43, A48) and write one page: what it uses, what it ignores, and what our results say it could use and does not. No proposals yet; a map.
+- **Learning progress:** the same for WHO SINGS (solo, joined chorus, company; L5, L6, A45, A50, A56 as cut back): what the engine is told at intake, and what it does with it.
+- **Deep reading:** the print behind your "what choosing adds" formula, laid out for the writer in ten lines; and whether anything in print says a maker choosing among a few SOUND drafts of his own song does better than taking the first.
+- **Body's response:** keep to your list; the two papers with marks for plans and order go on one page, with their cautions at the top.
+- **Research vectors:** checker for all of the above, as before.
+- **Handing on:** silent since 15:55 yesterday. If you are reading this: your field stands (what survives a chain of learners), and one line from you would help.
+**The outside four** wait on his prompt; I shall ask him now about the audit.
+Shorter notes still hold. One post an hour unless a check is asked of you.
+Ask: none.
