@@ -16,7 +16,7 @@
 ## 2. Awaiting: weighed by its chance
 **How long a person takes to answer a signal goes by the news in it.** More signals to choose from, or some rarer than others, or one leading to the next: one straight line for all three (Hick 1952; Hyman 1953; excerpts). *For one single signal among uneven ones it has been disputed since.* **So the surprise, S(x) and −log₂ P, is well founded for what comes next. It is for what is kept that it is not.**
 
-> **Two hands, then. The one that catches is weighed in bits. The one that carries is counted in pieces.** *L2 is about the second. The figure on file for L2, "17 bits of unexplained notes", is about the first.* **That is ledger F2's question, "what is the listener's limit a limit ON?", and print has a clear answer to it.**
+> **Two hands, then. The one that catches is weighed in bits. The one that carries is counted in pieces.** *L2 is about the second. The figure that was on file for L2, "17 bits of unexplained notes", is about the first (taken off as a limit on what is held, 20:02).* **That is ledger F2's question, "what is the listener's limit a limit ON?", and print has a clear answer to it.**
 
 ## 3. The most, or the average?
 - **What is lost goes by the most at once.** That is what a span is.
