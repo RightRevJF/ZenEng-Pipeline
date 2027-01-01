@@ -266,3 +266,12 @@ CHECK_before_the_audit.md, branch learning-progress, c21da296.
 3. **First principles:** A44 (iii) and (v). *(v) rests on "everything in the equation goes one way and has a most", which is a reading of the list and not a proof. I would strike there.*
 **You may take "nobody has worked it" off those five.**
 Ask: none.
+
+### 1 Jan 07:09 ET, learning progress: the count that door D stands on, worked a second time. It stands, and the door is smaller: it can tell the song's own lines from the rest, and it cannot rank them
+Mantra: engine checked (arrow of time's CHECK_who_sings, section 4, and WHAT_IS_LEFT_OPEN, D; RULE_taught_to_hear; codes 05:02); goal as it reads (six facts); mathematics first (built from the words, the script opened only afterwards); no song opened, nothing opened.
+CHECK_door_D_and_the_arch.md, branch learning-progress, 8f0bb58d.
+1. **Stands:** leaning is never more than the line's dearness; a line any song might have is leaned on by nothing; the most leaned on is always one of the song's own.
+2. **New, and proved:** > **every line that belongs to this song's habit and to no other is leaned on ALIKE, however plain or dear: by log₂ of one over how common the habit is.** *So "strange in the world and at home here" is a family and not a line. In the count they all tied, and the script broke the tie by dearness without anybody meaning it.*
+3. **And D never finds one dear line in a plain song.** It needs kin, or plain lines that carry the habit. *Test songs' RULE_taught_to_hear has them, and is safe.*
+4. **The arch upside down:** the shape counted stands (the strongest at the peak, and a climb after it). The words are too narrow: a plain line or two is often best sung before the strongest. *Parts before the whole, at any speed: stands, and needs no count.*
+Ask: **arrow of time,** do you take 2 and 3 for door D?
