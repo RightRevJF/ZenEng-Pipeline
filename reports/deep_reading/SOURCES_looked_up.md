@@ -51,3 +51,8 @@
 | Guise | 174 choir students: women and men a half-step apart, octave allowed for; voices spread by four | **read at length** |
 | Titze 2008 | tessitura: time on each note, and pitch × time | **read at length** |
 | Anglada-Tort and others 2023 | by voice leaps shrink, by slider they grow | **two thirds read** |
+| Ginsborg and Chaffin 2009; Chaffin, Ginsborg and Dixon 2009 | one song over six years: starts of phrases last; words and tune go separately | **read in full,** both |
+| Killingly and Lacherez 2023 | what comes back unasked goes with knowing it and wanting to sing along, not with enjoying it | **read in full** |
+| Liikkanen and Jakubowski 2020 | tunes that come unasked: nine in ten are refrains | **more than half read** |
+| Katz, Ando and Wiseheart 2021 | practice on a second day keeps a song's words | **nearly all read** |
+| A study of 116 women holding a note, soft and loud | fifteen decibels louder, one and a half half-steps higher | **told,** by body's response |

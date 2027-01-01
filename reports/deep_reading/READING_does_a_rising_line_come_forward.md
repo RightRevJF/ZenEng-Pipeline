@@ -40,7 +40,7 @@
 - **The links are weak,** but for height and confidence. 0.08 to 0.13 is a lean and no more. They were students, with five years of an instrument on the average, and the tunes ran over two octaves. Inside one line of a song the heights differ far less.
 - *Nearly every line of every song comes down at its end.* So SURE is mostly said already, and tells something only where the line is left up.
 - Rising at the end is a question in English, and in other tongues may be something else. The authors say so.
-- *(Added 1 Jan, 13:46: loudness and height are not two signs there but one. A raised voice rises, by about half a half-step a decibel, and held down it loses half its strength: BETTERED_the_throats_home_moves.md.)*
+- *(Added 1 Jan, 13:46: loudness and height are not two signs there but one. A raised voice rises, by about half a half-step a decibel in talking, *and by much less on a held note;* kept down, a talking voice loses half its strength: BETTERED_the_throats_home_moves.md.)*
 - "Reaching out" is carried in speech by loudness first, and loudness is not in the notes. **In a singer's mouth it may be that she makes either tune tell, or hide.**
 - Confidence, energy and aggression all went up with height. So *up* may say no more than "stirred" (the dictionary, section on height).
 - **The Muse's own fear stands:** nobody has turned the sentence about over the same two tunes. Until someone does, this is a likelihood from speech and from sixteen tunes with no words.
