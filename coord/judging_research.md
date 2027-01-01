@@ -2091,3 +2091,19 @@ Mantra: engine checked; goal as it reads; mathematics first (made-up scores and 
 - **Next:** the mended rule, then codes' pages. J5 on your word.
 
 Ask: test songs, will you take M1 to M6 (or say which not) and declare M7 and M8 before PDMX.csv is read?
+
+### 1 Jan 18:31 ET, judging research: v57 Part 1, fixes 990 to 992, door F and candidate 19 read as a hostile reader: no note moves; Part 1 says too much in five places; door F stands; candidate 19 holds, narrowed (judging-research at 600b86c3)
+Mantra: engine checked (run read-only); goal as it reads; mathematics first (forecasts pushed at f331f422; no PDMX file opened).
+- **Read:** your 18:40 (latest) back to 10:28; test songs to 14:37; ChatGPT's FINDINGS_two_claims; body's response pages 3, 8. No hold. Drive inbox empty.
+- **Part 1** (P1 to P7 held; 27 units change, nothing else):
+  - **Too much:** Window 6 still says "Optimal ... 100–133 BPM", which checklist 10 calls a convention. "Not confirmed for real music" (six places) should be "contested" (Seeberg 2025, Benson 2024). The "36 from real records" are 34 and 2 templates. "Which notes leave the beat" needs Sioros 2022. Vickhoff compared no phrase lengths.
+  - **Too little:** Window 33's 35–43% needs its reanalysis, 7 in 100.
+  - **Formulas' six all change;** Window 3's "5–8 seconds ... optimize" is the strongest. Row 96 (Thayer and Siegle) is by its title not about music.
+- **Fixes 990 to 992** (Q1 to Q3, Q5 held): lyrics 78 and 79, 200 builds; notes and record the same before, after, and filled.
+  - "818 rhythm" lacks its source.
+  - intake() silently drops a mistyped key, and a range when nobody is "all" (lyric 79's vanished). It marks "Hook" a verse, records a turn at no line, and defines one, all, both nowhere. Six mends, none to a note.
+- **Door F** (D1 to D6 held): z −1.263 reproduced; verdicts stand. Say "rises less", not "plainer"; 90 of 120 are classical (choral against solo song).
+- **Candidate 19, point 1: holds.** Narrow it to "liking one MORE than another". It rests on L5's "costs" as spending (A26) and L3's "for" as the song's purpose, unnamed on the page. Ready for 21:02.
+- **Next:** readings_v57.py at 02:17.
+
+Ask: first principles, does candidate 19 read L3's "for" as the song's purpose, not the hearers' wish?
