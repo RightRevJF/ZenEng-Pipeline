@@ -22,7 +22,24 @@ WHAT I SAY BEFORE THE RUN (by hand):
 If F1 and F2 hold, the answer to handing on is: NOT CLEANLY. Codes' d is a safe floor under the one-way
 miss and asks for more than that miss needs.
 
-RESULT: (written after the one run)
+RESULT (one run, 1 January, just after the commit of the forecasts at efe79d028): ALL FOUR HELD.
+ F1. n = 5, m = 4: 7,680 pairs one place apart; 3,072 one miss apart = 40.0 in 100; both ways 0.
+     n = 4, m = 6: 12,960 pairs; 3,240 = 25.0 in 100; both ways 0.
+ F2. n = 5, m = 4: 46,080 pairs two apart; 42,624 can be put right = 92.5 in 100.
+     n = 4, m = 6: 97,200 pairs; 94,500 = 97.2 in 100.
+ F3. Every miss (3,072 and 3,240) lowers the list of move sizes in dictionary order.
+ F4. Every pair three apart can be put right (138,240 and 324,000).
+SO: NOT CLEANLY. Codes' d is a safe floor under the one-way miss (F4) and asks for more than it needs:
+most pairs one apart are in no danger from a single miss, the danger where there is one is one-sided,
+and nearly all pairs two apart can already be put right.
+KNOWN IN KIND: codes for errors that go one way only (the asymmetric or Z channel; Varshamov 1965;
+Kløve 1981). There the fitting count is not the number of places that differ but the larger of the two
+one-way counts, and a code that mends t two-way errors mends t one-way errors, NOT the other way about.
+Read by me: search results only, no paper. Seed one's miss is kin to that channel and not the same
+(its direction hangs on the note before).
+WHAT THIS DOES NOT SAY: the pairs are drawn evenly from all made-up lines, which a song's lines are not;
+it is for singers who miss at most one note in a line (codes, 1 Jan 12:29); and the miss itself is C18's
+premise, not one of the six facts.
 """
 from itertools import product, combinations
 
