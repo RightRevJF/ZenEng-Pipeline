@@ -26,3 +26,9 @@
 
 ## 4. What I could not rule out
 - **As RULE_high_low section 5,** with one more thing: KEEP's drop at line 7 is three, against BREAK's two. *That is a difference in the widest drop, though neither is great.* Any hearer tuned to drops of any size could part them by that. NORULE has the same line 7, so (b) takes it out.
+
+## Note, 31 Dec TIME ET, after the check, before anything is run
+- **Every claimed property holds** (check_high_low_3.out.txt). Lines 5 and 6 keep the rule with a widest drop of three. Line 7's forms are twins, with widest drops of two (BREAK) and three (KEEP), neither five. RULE+BREAK keeps 7 of 8. Every line of all four songs ends on home. Not void.
+- **What the count shows that I did not choose:** the no-rule lines lose the great drop as well. In NORULE, only line 8 has a drop of five or more; in RULE, lines 1 to 4 and 8 do.
+  - *So NORULE takes away both the relation and the great drop.* (b) then tests "relation and great drop together" against neither.
+  - It is still the relation alone that can part BREAK from KEEP in line 7, since neither form has a great drop. That part of section 3 stands.
