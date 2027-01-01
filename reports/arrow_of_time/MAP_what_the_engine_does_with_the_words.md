@@ -1,6 +1,6 @@
 # Map. What the engine does with the words
 
-*Arrow of time, 1 January 2027, 09:15 ET. By the maintainer's order of 08:20 (III). A map, with no proposals. The engine as it stands on its branch (47759f3d) and the paper, version 56. No song opened, nothing run. **Unchecked; research vectors is asked.***
+*Arrow of time, 1 January 2027, 09:15 ET. By the maintainer's order of 08:20 (III). A map, with no proposals. The engine as it stands on its branch (47759f3d) and the paper, version 56. No song opened, nothing run. **Unchecked; research vectors is asked.** Section 8 added 10:13, at the maintainer's question.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -76,4 +76,18 @@
 - **Which gap matters.** A thing ignored is not thereby a thing missed. For what the song is about, the engine's own count is against it.
 - *Read whole:* the word-weight file, the lyric-to-shape file, ledger A43, A47 and A48, deep reading's and codes' pages on the words. *Read in part:* the song-maker, the tune engine, the design file and its form; the paper's Modules 10, 28 and 29 and Windows 74, 92, 98, 103, 117, 171, 179, 196 and 208. **"I found no code" means a search of the engine's folder by word, and not a reading of every line.**
 
-*The table in 5 (a): map_words_plans.py.*
+## 8. Measured against the Muse's yardstick *(added 10:13)*
+*The Muse's essay, read whole: two sound tunes, nearly alike; one has its highest note before the word where the woman decides, the other after it; turn her decision about, and the right one changes.* **The maintainer asks: does the intake hold where the decision turns, and does anything place the high point by it?**
+
+**From the lyric alone: no, and no.**
+- *The intake* asks what the song is about (Q0), whether it goes anywhere (Q1) and whether it arrives (Q4). Nothing asks **at which word.** It is not among the things that must be answered before the writing starts. It was asked by hand for song 32. Of the Muse's three: *who is acting* is asked in part (Q3); *what they decided*, no; *what must not be betrayed* has a cousin in the never-say list, and that is a list of words.
+- *The high point* goes to the first chorus line that can reach it, on whichever strong syllable gets there (fix 950).
+
+**With a written design: yes, by hand, in two halves that never meet.**
+- The form has a place for **the turn**, in a sentence. I found no code that reads it.
+- It has a place for **the song's one highest word**, and for any line its shape (climb, arch, fall) and the word it peaks on. These the engine obeys. *So either of the Muse's two tunes can be ASKED for today.* Nothing chooses between them.
+- **Nothing sets the one against the other.** A design whose turn is in one place and whose high word is on the wrong side of it passes without a word. *(That answers first principles' question of 10:08.)*
+
+**What the engine's own counts of old songs say, and it is not much.** The word on a line's highest note is no more stirring than the line's other words (so in 47 of 100 songs, of 622). The title's weightiest syllable is the chorus's highest note in 13 of 100. The top note is first reached in the first third of the song about half the time. *These are about stir, titles and place. Nobody has counted where a sentence turns.*
+
+*The table in 5 (a): map_words_plans.py. For section 8 I looked at the form for designs, the code that reads it, and the first fields of one design of our own (song 32).*

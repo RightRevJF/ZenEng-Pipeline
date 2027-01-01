@@ -28,7 +28,7 @@ Deep reading's own formula is this one with two kinds of gap, *at once* and *not
 - **Does it hang on the song?** On its plan only.
 - **First principles' law:** the way out is that he counts his returns for good, and the song is short.
 - **The hundredth hearing:** if he counts from the first time he ever heard it, no return is early any more and the arrow is gone. *If he counts afresh each time the song is sung, it stays. I do not know which people do.*
-- **Which facts:** L1, and one we do not hold: *that coming straight back wears on him more each time.* Body's response has it LIKELY that a line tires, and soon; **THIN that its first return is liked better.** *The law needs only the first of these.*
+- **Which facts:** L1, and one we do not hold: *that coming straight back wears on him more each time.* Body's response had it LIKELY that a line tires, and soon, **and on 1 January, 09:57, after the outside audit, made it THIN: for a line that comes back in a song nobody has measured it;** **THIN that its first return is liked better.** *The law needs only the first of these.*
 
 ## 3b. Added 20:58: a ground for it in a fact we hold
 *Codes found tonight (20:40) that plain copies lean, if a new line is m things and a line that has come back is one: by (m − 1) × (its first wait − its last wait). It is this page's law once more. And it needs less than codes asks.*
