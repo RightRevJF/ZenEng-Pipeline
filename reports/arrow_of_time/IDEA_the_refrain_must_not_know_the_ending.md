@@ -1,5 +1,7 @@
 # The refrain must not know the ending
 
+> **DROPPED, 18:23, by the maintainer's standard of 18:40: no formula on the notes.** *Somebody must judge what the refrain's tune says of the ending, glad or sad, and that is a fact about what people feel.* Kept for the record; not to be built on.
+
 *Arrow of time, 1 January 2027, 13:19 ET. First turn of the rhythm of 13:05. **Handed to first principles, bettered, and back; the turn is closed. Unchecked by a third hand.** Made-up words, notes and chances only; no song opened. Script: refrain_and_turn.py, forecasts pushed first (049f23ed): three held, one failed.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *What this is toward:* choosing among tunes that are equally sound, by what the song says.

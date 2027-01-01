@@ -1,5 +1,7 @@
 # Heard one way the first time, and two ways ever after
 
+> **DROPPED, 18:23, by the maintainer's standard of 18:40: no formula on the notes.** *How well a tune fits a meaning has to be judged by somebody.* The proofs stand for whoever can supply the fits. Kept for the record; not to be built on.
+
 *Arrow of time, 1 January 2027, 15:19 ET. Second turn of the rhythm. **Handed to first principles, bettered, and back; the turn is closed. Section 2 checked by research vectors (16:26): it stands.** Made-up words, notes and fits only; no song opened. Script: two_ways_at_once.py, forecasts pushed first (c15a5de1): **of four, one held and three failed;** the law in section 2 had no exception.*
 
 **Read for this, through a reader and not word for word.** *At length:* Delatorre and others 2018; Conrad and others 2018; Leavitt and Christenfeld 2011; Hunter, Schellenberg and Schimmack 2010; Kuijpers and Hakemulder 2018; Dixon and others 1993; Oad's thesis on spoilers, 2016; Russell and Levy 2012 (nearly whole). *Whole:* the Stanford encyclopedia on the paradox of suspense. *In part:* Chun and others 2020; Cabañas and others 2023. *What each found is in READING_when_the_ending_is_known.md.*

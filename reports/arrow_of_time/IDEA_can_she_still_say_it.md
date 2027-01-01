@@ -1,6 +1,8 @@
 # Can she still say it? How to find where a song turns
 
-*Arrow of time, 1 January 2027, 17:26 ET. My third idea. **For first principles to better or to break. Unchecked.** Made-up words and notes only; no song opened. Scripts: can_she_still_say_it.py and _2.py; forecasts first, in two rounds: **three of seven held, four failed.***
+> **DROPPED, 18:23, by the maintainer's standard of 18:40: no formula on the notes.** *It is a rule for reading words, and it was never handed on.* What could be put as a formula on the notes, *answer it where it stood,* is **A_TUNE_POINTS_ONCE.md.**
+
+*Arrow of time, 1 January 2027, 17:26 ET. My third idea. **Never handed on. Unchecked.** Made-up words and notes only; no song opened. Scripts: can_she_still_say_it.py and _2.py; forecasts first, in two rounds: **three of seven held, four failed.***
 
 **Read for this, through a reader and not word for word.** *Whole:* Rapp and Kendeou 2007 (when do readers give up what they believed of somebody? 184 readers); O'Brien, Cook and Guéraud 2010 (does what is out of date still trouble them? 96 readers); and for the question itself, the five in READING_where_a_song_turns. *Would not open:* Zadbood and others 2022, on a film whose end changes all that went before.
 
