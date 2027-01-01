@@ -33,6 +33,7 @@ Pages of the first principles window go on branch first-principles.
 - **WHERE_FIRST_PRINCIPLES_HAS_COME_OUT.md: three days on one page, 31 Dec; read this first**
 - RESULT_when_a_line_is_missed.md: seed one, run once, 31 Dec; it parts all the twins, and what it reads is plain
 - **NOTE_why_something_that_goes_round_always_wins.md: 31 Dec; a law about every judge that adds up line by line, PROVED; and held working sums on tiring and refrains (tiring_*.py)**
+- NOTE_a_short_song_is_opening_and_close.md: reading note, 31 Dec; the turnpike; what the law of what goes round says of short songs (short_songs.py)
 - NOTE_how_long_he_is_lost.md: reading note, 31 Dec; what parts one round from another; no arrow; seed five, not opened
 - breaks_added_up.py: may A55's breaks be added up (for body's response, 31 Dec)
 - JOB_which_IFs_need_no_new_fact.md: to the maintainer, 31 Dec; seven ties, one of them with an arrow that always leans the way it is sung; and one purse has no arrow

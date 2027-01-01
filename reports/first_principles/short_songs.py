@@ -23,6 +23,10 @@ def tirer(S,lam,a=None,cap=7):
         full,j=s; w=S[x]*math.exp(-full[x])*(1 if a is None else 1-a**(j[x]+1))
         return w,(tuple(lam*(f+(i==x)) for i,f in enumerate(full)),tuple(min(cap,c+(i==x)) if a is not None else 0 for i,c in enumerate(j)))
     return step,((0.0,)*K,(0,)*K),K
+def sum_(st,s,p):
+    v=0
+    for x in p: w,s=st(s,x); v+=w
+    return v
 key=lambda s:(tuple(round(f,2) for f in s[0]),s[1])
 if __name__=='__main__':
     random.seed(8); off={}
@@ -40,7 +44,14 @@ if __name__=='__main__':
     print('1. lines off the round that stands in the middle, 60 random hearers:',{n:(sum(v)/len(v),max(v)) for n,v in off.items()})
     for S,lam in (((2,1,1,1),.3),((2,1,1,1),.5),((2,1.5,1),.5)):
         st,s0,K=tirer(S,lam); print('2. sizes',S,'lam',lam)
-        for n in (8,12,18,19,24,30): v,_,p=best(st,s0,K,n,key); print('    ',n,nm(p),round(v,3))
+        for n in (8,12,18): v,_,p=best(st,s0,K,n,key); print('    ',n,nm(p),round(v,3),'| turned round',round(sum_(st,s0,p[::-1]),3))
+    # the first run of part 3 took too much memory after its first line (AABABABA) and was stopped; this is the same question, every song tried, at ten lines and under
     for S,lam,a in (((2,1,1,1),.5,.5),((1,1,1,1),.5,.5),((1,1,1,1),.3,.7)):
         st,s0,K=tirer(S,lam,a); print('3. and learning: sizes',S,'lam',lam,'missed',a)
-        for n in (8,16,24): v,_,p=best(st,s0,K,n,key); print('    ',n,nm(p),round(v,3))
+        for n in (6,8,9):
+            top=(-1,None)
+            for p in itertools.product(range(K),repeat=n):
+                s=s0;v=0
+                for x in p: w,s=st(s,x); v+=w
+                if v>top[0]+1e-12: top=(v,p)
+            print('    ',n,nm(top[1]),round(top[0],3),'| turned round',round(sum_(st,s0,top[1][::-1]),3))
