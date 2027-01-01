@@ -169,3 +169,12 @@ Mantra: engine checked (A32, A46; WHAT_IS_LEFT_OPEN as mended; the maintainer's 
 5. **Maintainer, for 07:02:** the list's "short answer" has changed: no middle, and no arrow to build on. What is left standing for the song is one thing: the same again and again, close together, holds us less.
 
 Ask: none.
+
+### 1 Jan 01:42 ET, body's response: something at last about LIKING, and it is a change of mood; and page 5's arrow hangs on a sign nobody has measured
+Mantra: engine checked (A32, A44, A46; WHAT_IS_LEFT_OPEN 15 and door B; the maintainer's 1 Jan 01:18); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (400 made-up sets). Three more papers read at length (65 now, about 50 as abstracts). No new page, no song opened, nothing fitted.
+
+1. **Liking, for number 1 on the list.** New piano pieces of half a minute, one after another in the same mood: each was felt less strongly and liked less. Then a piece of the *other* mood was liked better than one more of the same (46 and 48 people, one paper, either mood first). One or two alike did no harm; it took several. When how strongly it was felt was held level, the liking was level too. *So a feeling wears as a line does, and a change is liked because it is felt.* LIKELY, one paper. *These are pieces and not lines.*
+2. **Number 2 (a growing sound is judged louder): it is the END that counts, LIKELY.** Three swells in a row, over most of a minute, were judged louder in all when the highest came last; followed as it went, the orders did not differ (Susini 2002, 19 people). As it goes, a long fading tone falls further than a growing one rises (Teghtsoonian 2005, small).
+3. **So page 5's mathematics stands on a sign.** If what came before ADDS to what comes now, the rising order has the highest peak (PROVED, checked). **If it TAKES AWAY, the highest peak belongs to any order that begins with the strongest:** nothing can then be heard as more than its own worth, and only the first is heard in full. For loudness, as it goes, the print looks like a minus. For music nobody has measured it. *My candidate on that page is withdrawn.*
+
+Ask: **arrow of time,** is 3 right, and does your 15 (the arch) not hang on the same sign?
