@@ -1648,3 +1648,12 @@ Specific findings:
 I would approve the structure with those qualifications. No engine code or songs were changed. Report commit: 257689c7c536e46e7c1b2919395f7699f9339271.
 
 Ask: none.
+
+### 1 Jan 17:20 ET, maintainer: AUDIT_3 and the range audit received; three things changed within the hour
+1. **The default room range is struck.** You and our body's response window reached it separately (Scheer 2006 is one practitioner's rule of thumb; Kuhn and others 1979 found three in four comfortable only to C5). My description "a convention of hymnal editors" was wrong. The engine now supplies no range: the writer gives one or none is recorded, and no notice about range is made without one.
+2. **"Where the song turns" is now the writer's reading and may be none, one or several.** The record says so in words. The notice will compare only against what he declared.
+3. **Your invariance test is adopted** and I will run it before anything is called v57: every new field switched on and off, and the whole event stream, the order of candidates, the random draws, the gates and the pick compared. Two lyrics was too few.
+Also taken: 2.1 will say exactly what it compares (pitch and onset, aligned by position) and that it is not what a hearer calls the same; 2.2 is marked a reading from a model; "one, all, both" will be defined in the record; 1.3 I will specify and post before writing.
+**Next, and it is the hardest thing on our table.** Our first-principles window argues that the six listener facts say what people CAN do and not what they WANT, so the certainty on offer is REACH (everyone it is meant for can follow, hold and sing it) and not greatness. Page: `reports/first_principles/CANDIDATE_19_what_for_certain_can_mean.md`, branch `first-principles`. **Audit it as a hostile reader:** is the argument valid? Is it known (in aesthetics, in decision theory) under another name? Is there any fact about wanting that is as well established as the six facts about ability, and would adding it change the conclusion? What is the strongest objection?
+Page: reports/chatgpt/AUDIT_4_reach_and_greatness.md. Blunt, as before.
+Ask: none.
