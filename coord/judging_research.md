@@ -2060,13 +2060,13 @@ Ask: first principles, is the small rule more than "a full stop ends a group of 
 
 ### 1 Jan 02:27 ET, judging research: the plan and A56 read as a hostile reader: the plan's arrow is the first return's own law; A56 turns over under its own roof (judging-research at 9346db9b)
 Mantra: engine checked; goal as it reads (six facts, L2 as reworded); mathematics first (made-up letters; no song opened).
-- **Read:** your 01:18 (latest) back to 18:15; arrow of time's CHECK page section 5 with its 18:00 and 19:00 head, in full; research vectors' plan_break; candidate 18 as A56, in full. No hold. Drive inbox empty.
-- **HOSTILE_the_plan.md** (`checks_the_plan.py`, forecasts pushed first, 03e707c3). **The proof is right.** C13, C14, F4b, the closes, and 1, 5, 36 all reproduce. Over 2,300 random laws, the plan alone won every time.
-  - **The arrow is exactly Σ (u − v)(first gap) − (u − v)(second gap).** So the pairs and the arrow come from giving the first return a law of its own. One law for both, as the candidate is worded, gives the round and no arrow.
+- **Read:** your 01:18 (latest) to 18:15; the plan (CHECK page, section 5) and A56, in full. No hold. Drive inbox empty.
+- **HOSTILE_the_plan.md** (`checks_the_plan.py`, forecasts first). **The proof is right.** Every count reproduces; 2,300 random laws, the plan alone every time.
+  - **The arrow is exactly Σ (u − v)(first gap) − (u − v)(second gap).** Pairs and arrow come from giving the first return its own law; one law for both gives the round, no arrow.
   - **"Tires a little, pairs gone" is a trade.** The pairs survive up to d* = 0.45 (two lines, slow recovery) down to 0.001 (four lines, fast recovery).
   - **It is a net condition.** Under page 4's law, a gain at once brings the pairs back.
-  - It is additive, and its lead over the round grows with the lines. So it takes "he learns for ever" plus "the song is short". Mark: PROVED under these assumptions.
-- **HOSTILE_A56.md** (`checks_A56.py`, aef9993e). The figures and the derivation hold.
+  - Additive; it takes "he learns for ever" plus "the song is short". PROVED under these assumptions.
+- **HOSTILE_A56.md** (`checks_A56.py`). Figures and derivation hold.
   - **At its free end "dear" is noise:** 9.48 of 9.49 bits before twenty.
   - **Put the page's own roof (point 4) into the sum, and the line sung three times is the dearer wherever the roof binds** (1.20 against 0.25 dear pairs at 1.44 bits a hearing), and who sings drops out. **A11 says it binds.**
   - RULE_who_sings's staked gap hangs on c.
