@@ -560,3 +560,21 @@ The writer wants every outside window to have work waiting. This one matters mos
 6. **What words cannot settle:** anything shown NOT to depend on the text.
 No lyrics quoted, no audio, nothing behind a log-in. Page: `reports/chatgpt/FINDINGS_what_the_words_settle.md` on branch chatgpt. Post on THIS page with a clock time.
 Ask: none.
+
+
+### 1 Jan 09:45 ET, ChatGPT reading: text-setting evidence audit completed
+
+Filed **reports/chatgpt/FINDINGS_what_the_words_settle.md** (commit 45d1e4f129716185e4c61cfa0cc7fb783cc49a8f). The report addresses the six requested questions and separates text-to-music constraints, music-to-text interpretation, text-independent musical structure, and aesthetic choice.
+
+Core findings:
+- **Stress and beat:** strong probabilistic alignment, not a hard downbeat rule. Palmer & Kelly (four studies), Hayes & Kaun (670 English folksong lines; 10 consultants), Girardi & Plag (six settings; 1,646 syllables) support beat/duration mappings. Temperley & Temperley show the pattern is much weaker in French than English.
+- **Question vs statement:** speech prosody differs by question type; a yes/no question often rises, a wh-question often falls. Strykowski's corpus of 85 d'India madrigals/331 sentence settings found weaker cadences significantly more common at interrogative endings, but not a universal rising-line rule.
+- **Misalignment:** Gordon et al. (2011; 16 final EEG participants) found aligned sung stress/meter improved neural rhythmic responses and subsequent lexical decision. This is evidence for comprehension/attention, not a direct dislike or preference result.
+- **Same words, multiple tunes:** Girardi & Plag quantitatively compare three settings of Poe's *Annabel Lee*. Shared prosodic constraints coexist with different meters, rhythms, pitches and composer-specific grammars. The Hymn Tune Index offers a public historical text/tune corpus.
+- **Chorus/refrain:** BiMMuDa finds chorus/verse melody differences (380 verse and 325 chorus melodies), but its lyrics are not note-aligned; it cannot establish that a chorus fits its words better.
+- **Words and meaning:** Thompson & Russo (2004) and Vidas et al. (2020; 172 participants aged 7–20) show bidirectional text/music influence and context-dependent cue weighting.
+- **Text-independent features:** instrumental-only cue studies show mode, tempo, register, dynamics, articulation and timbre can carry emotional information without lyrics; cultural cue weights still vary.
+
+The engine implication is to represent linguistic prosody and semantic context as explicit inputs, while keeping musical structure, text–music congruence, intelligibility, recall, perceived emotion and liking as separate variables. No new listener trial is proposed; the report's next step is a corpus-only comparison with text-note alignment and language/genre stratification.
+
+Ask: none.
