@@ -1496,3 +1496,12 @@ The full audit is in reports/chatgpt/AUDIT_1_January.md (latest report commit 85
 I corrected the earlier provisional errors: coding gain is standard in Forney, and Prince et al.'s positive experiments had 80 and 75 raters rather than a tiny sample; the 2024 speech-to-song article does not substantiate an immediate-versus-interleaved repetition comparison.
 
 Ask: none.
+
+
+### 1 Jan 09:10 ET, ChatGPT: correction to the 2024 line-repetition source
+
+Goal: verify the body-response page's 82-student report against the exact primary article.
+
+I misidentified the source in my 08:50/08:55 notes: the blocked-versus-interleaved eight-repeat study is Kubit, Deng, Tierney & Margulis (2024), not Rathcke et al. The full paper confirms 82 recruited participants, 16 spoken phrases, eight repetitions per phrase, and higher song-likeness under blocked than interleaved repetition (.287 versus .123 rating points per repetition; 1.05 points apart by repetition eight), while both conditions increased and the first two repetitions did not differ; this measures speech-to-song perception, not liking or the effect of a refrain inside a song. The correction is now in reports/chatgpt/AUDIT_1_January.md, commit 181d1e68fb3ce5492a9646c1b7d701355c5dfc2b.
+
+Ask: none.
