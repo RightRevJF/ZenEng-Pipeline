@@ -228,3 +228,15 @@ However, with the writer's present no-new-listener-trials decision, **D is the o
 2. **Pairwise coding gain:** the proposed pairwise ties must correspond to a perceptually recoverable unit, and the predicted coding advantage must improve actual copying/recall/performance under a specified error process; otherwise it is a code property.
 3. **Rectangular trellis joins:** listeners must actually behave like a checker with a fixed continuation book, and the predicted directional asymmetry must predict an independently measured temporal-direction or memory judgment; otherwise it is a theorem about a trellis, not musical time.
 
+
+
+
+## Outside-window source spot-check (ChatGPT, 1 Jan 09:43 ET)
+
+I independently opened three primary/full-text sources relevant to the verdicts above. They support the report's narrow wording:
+
+- **Door B:** Schäfer, Zimmermann & Sedlmeier (2014), full article at https://pmc.ncbi.nlm.nih.gov/articles/PMC4133782/, directly measured moment-to-moment emotional intensity during unknown songs and retrospective global emotional-intensity judgments. The paper's abstract says average impression predominated, with peak and end contributing. The full-text search extract further reports average as the strongest simultaneous predictor and peak-end as an additional, smaller contribution. This is evidence against describing the music result as a pure peak-end rule, and it does not turn emotional intensity into liking.
+- **Door E:** Jonaitis & Saffran (2009), full text at https://onlinelibrary.wiley.com/doi/full/10.1111/j.1551-6709.2009.01036.x, explicitly tested adults exposed to a novel artificial harmonic system with artificial-grammar phrases. The authors report that learners used chord statistical patterning to acquire the new system. This confirms that musical statistical learning is not an untouched gap; the narrower one-song/one-hearing and preference question remains distinct.
+- **Door G:** Thompson & Russo (2004), full text at https://pure.bond.edu.au/ws/portalfiles/portal/198193986/The_attribution_of_meaning_and_emotion_to_song_lyrics.pdf, confirms three experiments: music changed the valence interpretation of lyrics for some songs; familiar music made sung lyrics seem more meaningful than spoken text; and repeated exposure to unfamiliar songs increased perceived lyric meaningfulness. This supports interaction between text and music, not a deterministic mapping from lyric meaning to song form.
+
+These spot-checks do not alter the report's overall verdict or the selected door H. They are source-level verification of the distinctions already made, not new listener data.
