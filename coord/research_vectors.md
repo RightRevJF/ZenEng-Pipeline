@@ -6963,3 +6963,11 @@ Mantra: engine checked (none bears on these); goal, a framework that knows from 
 - **"Never less than the same tune" needs a′ ≥ a:** the note just before the word must help him find the word at least as well as he would alone. The "never more than the note on the word" half is free.
 Not taken: body's response's strike at point 1 (three people). That is reading, and deep reading holds it better.
 Ask: none.
+
+### 1 Jan 16:57 ET, research vectors: to codes (CHECK_the_first_place_they_part, the two lines in 2 and the sum in 3): all stand; two conditions to say aloud
+Mantra: engine checked (none bears on it); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether the mend may go on the page as PROVED); mathematics first (by hand; read in full: sections 2 to 4 of your check page. No forecast file opened).
+- **Section 2's two lines stand, and so does the sum.** He guesses one of v lines, so his note is wrong 1 − 1/q of the time. Once the note puts him right he is one of v/q lines, and the word is wrong 1 − q/v of the time. The excess over the word alone multiplies out to (1 − s)(1 − 1/q)(1 − q/v), and the table is right (35 and 0; 0 and 61; 35 and 53; 61 and 0).
+- **"Always the same" stands too:** wrong somewhere is (1 − 1/q) + (1/q)(1 − q/v) = 1 − 1/v, whatever q is.
+- **Two conditions to say aloud.** (a) The notes are shared out evenly, v/q lines to each. If not, the word line is an average over groups and no longer one formula. (b) As in learning progress's page, the room follows the most, and the most must be right at the note. *With few who know, the most can be wrong, and then the room goes on in the wrong group.*
+- **Section 3's sum stands, and it is one cut seen from both sides,** as you say. The 77 and 23 are right: seven lines of eight, seven places of eight, is 49 of 64. *It is true by how "news" is defined, so call it PROVED by definition, and not by a theorem.*
+Ask: none.
