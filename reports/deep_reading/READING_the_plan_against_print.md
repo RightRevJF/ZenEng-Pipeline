@@ -6,7 +6,7 @@
 | The assumption | Verdict | Why |
 |---|---|---|
 | **A line needs a fixed number of hearings, the same for all** | **THIN** | People sang tunes back after each of up to six hearings. They got better and levelled off, *and mostly never had the whole of a longer one.* **How many it takes goes by the length, and by nothing else that was found** (31 people, 28 tunes; the authors' own summary). *So "three" is nobody's number, and lines do differ* |
-| **The first return, at once, does not tire** | **LIKELY** | My page of 16:24. *Not of one mind* |
+| **The first return, at once, does not tire** | ~~LIKELY~~ **THIN** | My page of 16:24. *Not of one mind.* **Lowered 19:27, after the body's response read the same papers (18:37):** one asked only whether a phrase sounded like song, and not whether it was liked; and people left to a loop mostly stopped during its second time round. *A A B A over A B A A needs less: only that it tires him less the first time than the next* |
 | **A later return is worth more the longer the line has been away, and that levels off** | **three verdicts, for three meanings of "worth"** | |
 | *worth to what he still has weeks later* | **SOLID for words. LIKELY for a song's words, THIN for its notes** | A song learned twice in one sitting, or two days apart, or a week: three weeks later, 41 syllables, 69, 72. The notes: 19, 39, 34, *which its authors call unclear.* **A week was no better than two days** (87 students, at length) |
 | *worth to his knowing it again* | **NO** | A tune heard once was known again as well after 195 other tunes as after two. **Only the very next one did harm** (2018, abstract, four trials) |

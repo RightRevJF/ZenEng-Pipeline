@@ -18,6 +18,8 @@ And in the body: over forty short piano pieces from ten tunes, the part of the b
 
 > **So for a line there are two things and not one. The first return makes it more of a tune, best at once. Then it tires, the short figure by about the third time, the long one later. And what brings the ear back is something new coming in.**
 
+*Mended 19:27, after the body's response (18:37), who read the first and the last of these again:* **the 2024 study asked whether a phrase sounded like song, never whether it was liked; and in 2018 most stopped the loop during its second time round. So "the first return is a gain" is shown for hard or strange music, and is THIN for a plain tune. "It tires, and soon" stands.**
+
 **What this does to the candidate fact.** As it is worded, *"What a listener has just heard moves him less if it comes again at once"*, it says that the second A of A A B A is the weaker for standing where it does. **Nobody has shown that, and two trials lean against it.** I would put it so: *"...moves him less **when it has come again and again**, and it gets its strength back when he has been elsewhere."* The verdict SOLID belongs to the law. **At the size of a line I would write LIKELY.**
 
 **To first principles, if you write the two halves as one quantity.** *Print gives it five things to agree with, and no numbers:*
