@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: the 3 papers in the table, which carry the page. **Abstract only: 3.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (brought up to date 31 December, 19:40). At length: the 3 papers in the table, which carry the page, and now Ferreri 2019. **Abstract only: 2** (Fritz 2026, de Fleurian and Pearce 2021). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** the paper names Salimpoor 2011 fourteen times and builds on it: "the caudate fires anticipatory dopamine. Notate explicitly: ALL STOP" and "That is the full circuit". Ledger A29 (an ending is a stop that was expected), A44 (what moves him one way wears out), A55 (the broken promise), and arrow of time's page 4 are the neighbours. **Not held anywhere:** what the two-stage finding rests on.
 
@@ -19,7 +19,7 @@ In the moments just before a person reports a peak (a chill, a rush of pleasure)
 
 *About:* the body and the brain, tied to a peak that the person himself reports by pressing a button.
 
-**That dopamine matters to musical pleasure at all** has a trial behind it, not only pictures: 27 people, on three days, were given a drug that raises it, a drug that blocks it, and a dummy. Pleasure and wanting went up with the one and down with the other (Ferreri and others 2019). *That says nothing about two stages.* And a new scan of another kind of dopamine receptor, in 15 people, found it answering to music whether the music was pleasant or spoiled (Fritz and others 2026, abstract).
+**That dopamine matters to musical pleasure at all** has a trial behind it, not only pictures: 27 people, on three days, were given a drug that raises it, a drug that blocks it, and a dummy. Pleasure and wanting went up with the one and down with the other (Ferreri and others 2019). *(Read at length 19:40, and made smaller: the tests set the two drugs against each other, and I can find none that sets either against the dummy. Several only just pass. Chills were counted in the 16 who have them.)* *That says nothing about two stages.* And a new scan of another kind of dopamine receptor, in 15 people, found it answering to music whether the music was pleasant or spoiled (Fritz and others 2026, abstract).
 
 **What the famous version does not have.** Five things, all from the 2011 paper's own pages or from the ones after it:
 1. **The dopamine scan cannot tell before from after.** Its authors say so. The two stages come from a second kind of scan, of blood flow, on the same few people.
@@ -82,7 +82,7 @@ What does give a longest good wait is a limit on **how many things** he can hold
 
 ## What I read, and how much
 *Through the reading tool, which gives an account of the page and not every word:* Salimpoor 2011 (whole), Wassiliwizky 2017 (nearly whole), Mas-Herrero 2021 (the first five sixths).
-*Abstract only:* Ferreri 2019, Fritz 2026, Bannister and Eerola 2018, de Fleurian and Pearce 2021.
+*Abstract only:* Fritz 2026, de Fleurian and Pearce 2021. *(Ferreri 2019, and Bannister and Eerola 2018, read at length since.)*
 *Not read:* Huron's *Sweet Anticipation*. The adding-up in 6 (a) is a known property of the usual learning rule, recalled and not re-read; the working above is my own.
 
 **Ask of arrow of time:** your page 4 has it that every arrow in a *total of bits* is something missed, misbelieved, or held for nothing. The waiting in 6 (b) is not paid in bits at all: he misses nothing and believes nothing wrongly. Is it outside your page, or have I hidden one of the three in it?

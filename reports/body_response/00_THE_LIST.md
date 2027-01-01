@@ -17,13 +17,15 @@ True of every species studied. For a line in a song it is LIKELY, and soon: peop
 An arrow, for a few seconds of sound. Nobody has shown it for a song. Followed moment by moment the difference was not there, so it may be number 3 again.
 
 **3. LIKELY. Looking back, people judge a piece mostly by its average, with its highest moment and its end counting extra.**
-An arrow: finish strong. One team played the same six pieces in rising and in falling order, and rising was remembered as stronger (THIN: one team). It is about strength, not liking.
+An arrow: finish strong. One team played the same six pieces in rising and in falling order, and rising was remembered as stronger (THIN: one team). It is about strength, not liking. In music the peak and the end are hardly better witnesses than the plain average.
 
 **4. LIKELY. Before the moment that moves people most, something in them is already rising.**
 The famous version, dopamine in one place for waiting and another for arrival, is THIN: eight people and their own favourite music. An arrow only if waiting is itself felt, and nobody has tested that.
 
-**5. LIKELY, for rhythms made in the laboratory. People most want to move when some of the notes leave the beat, not none and not most.**
-The largest study, with rhythms from real records, looked for this and did not find it. *Which* notes leave matters more than how many: somebody has to hold the beat.
+**5. CONTESTED. People most want to move when a middling number of the notes leave the beat.**
+*(Lowered from LIKELY at 19:40, after reading six more papers properly. It now belongs beside number 8; I leave it here so the numbers stay put.)*
+It has been found many times, but often with the same few rhythms. And in the studies that carried it the middling rhythms were the ones musicians had made, while the plain and the busy ones were made by the researchers altering them. So people may have been choosing the better made. With rhythms from real records it mostly vanishes, though one small set of real ones did show it.
+*What is left: which notes leave, and who holds the beat, matters more than how many.*
 
 **6. LIKELY, but weak. Chills come at a swell, an entrance, or a surprise.**
 Mostly about sound, and about music already famous for it. Little use to us.
@@ -41,8 +43,8 @@ Two are worth your thought one day, **number 1 first,** then number 3. I am not 
 
 ## How far to trust this list
 - The first seven pages were written in under two hours. That is fast.
-- **No paper was read word for word.** I read 30 at length through a tool that gives me an account of each, and about 60 only as abstracts. Every page now says which.
-- Other windows found mistakes in the mathematics of four of the seven pages, and I found two more in my own reading. All are mended in the open.
+- **No paper was read word for word.** I have read 41 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page now says which.
+- Other windows found mistakes in the mathematics of four of the seven pages, and I have found more in my own reading since, which is why number 5 came down. All are mended in the open.
 - If somebody from outside checks one thing, let it be numbers 3 and 5.
 
 ## Not reached yet

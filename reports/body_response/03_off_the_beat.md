@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 5 papers (Witek 2014, Matthews 2019, Sioros 2014, Senn 2018, Zalta 2024; the last four read after the page was first posted, and two of them changed it). **Abstract only: 9.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (brought up to date 31 December, 19:40). At length: 11 papers (Witek 2014, Matthews 2019, Sioros 2014, Senn 2018, Zalta 2024; and now Senn 2024, Seeberg 2025, Benson 2024, Romkey 2025, Stupacher 2022, Spiech 2022). Cameron 2023: the supplement only. **Abstract only: 6** (Sioros 2022, whose free page refused me; Klarlund, Wöllner, Céspedes-Guevara, Etani; and the body of Cameron). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** the paper's Window 47 holds Witek 2014 as a band for the drums, taken from hit records. Ledger A24 gives the beat its reason (it is for the waits, when people sing together) and says plainly that it "does not say why a beat makes people want to move". A55 is the nearest law (a break tells only against what has been kept). **Not held anywhere:** that the *amount* off the beat does not settle it. The *placing* does.
 
@@ -17,11 +17,13 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 |---|---|---|
 | Witek and others 2014 | 66 | 50 looped drum patterns. Both ends tried: the plain ones were rated below the middling ones, and so were the busy ones, for moving and for pleasure |
 | Matthews and others 2019 | 201 | The same for rhythm. **Not for chords:** plain and middling chords came out alike |
-| Spiech and others 2022 | not in the abstract | The same. The pupil of the eye held up longer for the beats people rated higher |
+| Spiech and others 2022 | 30 | The same, with drumbeats all made by one rule. The pupil of the eye held up longer for the beats people rated higher. *Its authors ask that the ratings be taken with caution* |
 | Cameron and others 2023 | dancers, others, children of 3 to 6 | Dancers and people who do not dance put the top at **the same place** |
 | Zalta and others 2024 | 66, then 29 | The same with **36 made-up tunes** over a steady drum. A clear hump in both groups |
-| Benson and others 2024 | 287 | The same, **even in the few who get no pleasure from music** (13 of them): lower marks all through, and the same hump |
-| Seeberg and others 2025 | 108 and 46 | The same when several drums share the work. **Nearly flat with a single drum** |
+| Benson and others 2024 | 287, of whom 13 get no pleasure from music, set beside 13 who do | 15 patterns from **real records.** A hump for pleasure, just (p = 0.048). **For wanting to move, none that could be told from chance** (p = 0.07). *(Mended: I had written "the same hump" for both.)* |
+| Romkey and others 2025 *(added)* | 17 who get no pleasure from music, 148 others | The same hump in both, with Matthews's rhythms |
+| Stupacher and others 2022 *(added)* | 169 | The same hump, with nine of Matthews's rhythms |
+| Seeberg and others 2025 | 108 and 46 | 12 rhythms based on **real pieces.** A plain hump with the full kit. **Nearly flat with a single drum** |
 | Klarlund and others 2026, not yet reviewed | Danish and Chinese listeners | The same in both, sharper in the Danes |
 
 **Against, or making it smaller.**
@@ -29,7 +31,26 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 - **The middling rhythms are often old favourites.** In Matthews 2019 (201 people) two of the three were well-known Cuban patterns. *Its authors say themselves that familiarity may have helped.*
 - Wöllner and others 2026: 192 people. The plain did as well as the middling; only the busy fell.
 - Céspedes-Guevara and others 2023: 76 people. Partly found.
-- **Senn and others 2024: two studies, asking how intricate a drum pattern *seemed*. No hump in either.** *(Added 31 December, 18:50; the abstract, not yet read at length. They hold that being off the beat and being intricate are two things.)*
+- **Senn and others 2024: 179 people, 39 patterns from real records. No hump, and no slope either.** Seeming intricate made a pattern more interesting and less regular, and the two cancelled.
+
+### Why the two sides disagree *(added 31 December, 19:40, on reading Senn 2024 at length)*
+**They went back to Witek's 50 patterns and split them by who had made them.** 36 came from real music. 14 had been made by the experimenters to fill the far ends, the very plain and the very busy. With all 50, the hump told 7 parts in 100. **With the 36 real ones alone it told 3 parts in a thousand.** The made ones were liked less, and they sat at the two ends.
+
+So I looked at how the other studies had made theirs:
+
+| Study | The middling rhythms | The plain and the busy ones |
+|---|---|---|
+| Matthews 2019; the same rhythms again in Stupacher 2022 and Romkey 2025 | two famous Cuban patterns, and one made | made from that pattern by the researchers |
+| Zalta 2024 | **the tunes as the composer wrote them** | the same tunes altered: every pushed note straightened, or as many pushed as could be |
+| Witek 2014 | mostly real | the far ends made by the researchers |
+| Spiech 2022 | made by one rule | made by the same rule |
+| Seeberg 2025, Benson 2024 | real | real |
+
+**In the first three rows "middling" also means "as a musician made it", and "plain" and "busy" also mean "as a researcher altered it".** Nobody can tell from those studies which of the two people were answering to.
+
+*The other way, and it must be said:* Cameron and others left out the busy patterns that had been made by hand, and a hump remained, though a good deal smaller. Seeberg's rhythms were all from real pieces and gave a plain hump. Spiech's were all made alike and gave one.
+
+*And several of the studies that seem to repeat each other are new people hearing the same nine rhythms or so.* That makes us surer of the people and no surer of the rule.
 - A review now under way says the hump "has not been consistently observed" (Etani and others 2026).
 
 **The finding that matters most to us is about PLACING.** Sioros and others (2022) took short pieces with several players in them, took out all the pushed notes, and then had a machine push notes at random, in various amounts. The originals were liked better than the plain ones. **The random ones were "not as successful"** (the abstract; in a talk the authors went further and said no better than the plain). In the originals some players had held the beat (the back-beat never moved, the steady cymbal hardly) while others left it. The random pushing had spread the leaving over everybody. *An earlier study by the same group, with plain piano tunes, says the same: more than none is better, and there is "no simple relation" between how much and how good.*
@@ -37,10 +58,11 @@ Played a steady beat with some notes pushed off it, people most want to move, an
 *About:* wanting to move, and liking. The two go together almost perfectly in these studies, so they may be one answer given twice.
 
 ## 3. Verdict
-**LIKELY, for rhythms made for the laboratory. Not found in rhythms taken from records.**
+~~**LIKELY, for rhythms made for the laboratory. Not found in rhythms taken from records.**~~
+**CONTESTED** *(lowered 31 December, 19:40).* That people rate those middling rhythms highest has been found again and again. **That it is *because* they are middling is what is in doubt.** They may simply be the better made.
 
 ## 4. About the hearer, or about particular music?
-**About the hearer, more than anything else I have read so far.** Made-up tunes, children, dancers and others, two cultures, and people who feel little from music all show it. *It has been tried on short loops, nearly always.*
+**About the hearer, it seemed, more than anything else I had read.** Made-up tunes, children, dancers and others, two cultures, and people who feel little from music all show it. *But many of them heard the same few rhythms, and it has been tried on short loops, nearly always. So how much of it is the hearer and how much those rhythms is now open.*
 
 ## 5. Does it follow from the six facts?
 **No.** L6 gives a beat its reason, and A24 says itself that it stops short of this. What is missing is that the listener keeps the beat going *himself* when the notes leave it. That he does so is well known in outline (I recall it and have not re-read it for this page).
@@ -78,15 +100,17 @@ A note off the beat is only *off* while the hearer still has the beat. So let n 
 3. **Backwards** a pushed note becomes a late one, so there may be a small arrow inside the bar. Nobody seems to have asked people.
 
 ## 7. What would overturn it
-- **Raise it to SOLID:** the review now under way finding the hump across studies, with the plain side falling as well as the busy side.
+- **Raise it:** rhythms all made by one hand and one rule, or all from real music, many of them, with both the plain and the busy falling away.
 - **Sink it:** the plain side does not fall once the studies are put together (Wöllner's result, repeated).
 - **Sink point 1 of section 6:** the same count of pushed notes, placed at random but with one player left holding the beat, liked no better than random over everybody.
 
 ## What I read, and how much
-*Through the reading tool, which gives an account of the page and not every word:* Witek 2014 (the first five sixths).
+*Through the reading tool, which gives an account of the page and not every word:* the eleven named at the head of the page.
 *Abstract only:* all the others. For Sioros 2022, the abstract and the authors' own summary of a talk on it. The word "deadpan" is from the talk.
+
+**A caution for whoever takes this up.** Senn and others think what counts is whether a pattern is *well formed,* and propose to learn the rules of that from great collections of drum patterns. **That road is copying, and not ours.** But the question under it is ours: what makes a pattern well formed, said without pointing at a pattern that exists?
 
 **First principles** has answered on the sum m × log₂(N/m); see section 6.
 **Ask of formulas or research vectors:** is there a b that depends on which notes leave, made only of A55's own terms (a place kept by one voice and left by another)?
 
-**Sources.** Witek 2014, PLoS ONE 9(4) e94446 (PMC3989225). Sioros 2022, Music Perception 39(5):503. Sioros 2014, doi 10.3389/fpsyg.2014.01036. Senn 2018, doi 10.1371/journal.pone.0199604. The rest by name and year, found through Consensus.
+**Sources.** Witek 2014, PLoS ONE 9(4) e94446 (PMC3989225). Sioros 2022, Music Perception 39(5):503. Sioros 2014, doi 10.3389/fpsyg.2014.01036. Senn 2018, doi 10.1371/journal.pone.0199604. Senn 2024 (PMC11567550). Benson 2024 (PMC11037533). Romkey 2025 (PMC11706506). Stupacher 2022 (PMC9119456). Spiech 2022 (PMC9270355). Seeberg 2025, Cognition. Zalta 2024 (PMC10917349). Cameron 2023 (supplement, from the laboratory's own page). The rest by name and year, found through Consensus.

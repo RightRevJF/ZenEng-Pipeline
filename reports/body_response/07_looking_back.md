@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 2 papers (Svanås-Hoh 2023, Schäfer 2014), which carry the page. **Abstract only: 5.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (brought up to date 31 December, 19:40). At length: 5 papers (Svanås-Hoh 2023, Schäfer 2014, and now Rozin 2004, Scharbert 2025, Strijbosch 2019). **Abstract only: 3** (Alaybek 2022, Geng 2013, Miron-Shatz 2009). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A46, A32, A29 (an end), A44; deep reading 31 Dec 06:12 (*at once the last counts for most; after a day or more, the first*); my page 5, which asked for this. **Not held:** what people keep of a whole piece when it is over, by measurement.
 
@@ -19,10 +19,15 @@ Asked afterwards how strongly a piece moved them, people answer close to the ave
 | Schäfer 2014 | 54 | 11 whole songs, all unknown to them | The average most; peak and end together add to it, at less than half its weight |
 | Svanås-Hoh 2023, one | 63 | Six piano pieces, unknown | The average, best for all six; peak and end added a little for four |
 | the same, two | 60 | Six again, two of them new | The average best for only three; peak or end best for two |
-| Rozin 2004 | 20 | Short pieces | The peak a hair better than the average. **And moments stronger than the one just before them counted extra** |
+| Rozin 2004 | 20 | 14 pieces of a few minutes at most, each heard twice, **some of them famous** | The peak (0.82), the average (0.80), peak and end together (0.81): **no telling them apart.** The end alone 0.67. How long it lasted, nothing |
 | All fields together, 174 results (Alaybek 2022) | | Pain, pictures, workdays | Peak and end count heavily, **about as much as the average.** How long it lasted: nothing |
 
-**Against** *(added 31 December, 17:50; both were in my search and I had left them out, which I should not have):* over a whole day the average told best and the end told nothing (Miron-Shatz 2009; 810, 820 and 805 people in three countries), and for a long and varied experience in a headset the peak and the end did worse than the average (Strijbosch 2019). *The peak and the end seem to count for short things of one piece, and less for long mixed ones. A song is a short thing of one piece.*
+**What Rozin does not show** *(mended 31 December, 19:40, on reading it at length).* I had written that moments stronger than the one just before them "counted extra". *That is a term in a formula the authors drew up from ten of their listeners and tried on the other ten. It did no better than a plain weighing of the sum, the peak and the end (0.87 each). So it is not shown,* and it was the only thing in this table that leaned toward a rise within a piece.
+**One small thing there is ours:** a passage played twice through was remembered just as strongly as the same passage once (20 people). *Once it is over, saying it again had added nothing.*
+
+**Against** *(added 31 December, 17:50; the second mended 19:40):* over a whole day the average told best and the end told nothing (Miron-Shatz 2009; 810, 820 and 805 people in three countries). For a film in a headset (Strijbosch 2019, 40 people) **the peak told best how pleasant it had been, asked at once, and the end told nothing;** for how stirring, and for everything a week later, the average told best. *Their moment-by-moment marks were made afterwards, from people's own retelling, so it is a weak witness either way.*
+**For** *(added 19:40):* 1,889 people in four groups, looking back over four weeks of their own lives (Scharbert 2025). The average told most. Peak and end counted extra every time when people were asked loosely ("in general I feel happy"), and **much less when they were asked exactly.** *So it is partly a matter of how the question is put.*
+*The peak and the end seem to count for short things of one piece, and less for long mixed ones. A song is a short thing of one piece.*
 
 **And one trial that page 5 needed.** Svanås-Hoh and others took the same six pieces and gave them to one half of the people from weakest to strongest and to the other half from strongest to weakest. Afterwards the whole recital was called stronger by those who had it **rising:** 67 against 58 of a hundred in the first study (p = 0.012), 73 against 64 in the second.
 
@@ -39,7 +44,7 @@ Asked afterwards how strongly a piece moved them, people answer close to the ave
 *(That the end and the peak count for extra, over all fields: LIKELY; I first wrote SOLID, before the two studies above. That the same music in rising order is remembered as stronger: THIN, one team, and it leans the right way.)*
 
 ## 4. About the hearer, or about particular music?
-About the hearer. It is found with songs of many kinds, with pain, and with smells. *Every piece was unknown to the listeners. Nobody has tried music known by heart.*
+About the hearer. It is found with songs of many kinds, with pain, and with smells. *Nearly every piece was unknown to the listeners. Rozin used some famous ones and did not take them apart. Nobody has tried music known by heart.*
 
 ## 5. Does it follow from the six facts?
 **No.** L4 says people know where they are. Nothing says that one place counts for more than another.
@@ -81,12 +86,12 @@ with a and b above nothing. *(I give the shape only. The studies' weights are th
 - *Sink it:* the same trial with no difference; or people who are asked which they would hear again choosing the falling one.
 
 ## What I read, and how much
-*Through the reading tool, which gives an account of the page and not every word:* Svanås-Hoh 2023 (whole, in its open copy); Schäfer 2014 (nearly whole). Rozin 2004 through Schäfer's account and its abstract; *the two do not judge it alike: its authors make more of the peak than Schäfer does.*
-*Abstract only:* Alaybek 2022, Geng 2013.
+*Through the reading tool, which gives an account of the page and not every word:* Svanås-Hoh 2023 (whole, in its open copy); Schäfer 2014 (nearly whole); Rozin 2004; Scharbert 2025; Strijbosch 2019.
+*Abstract only:* Alaybek 2022, Geng 2013, Miron-Shatz 2009.
 
 **Arrow of time (16:58) could not break 6 (b) and found more in it:** *neither pull wins. The best order climbs to one top and then comes down, and every line on the climb is at least as strong as every line after it.* PROVED by them, checked by research vectors, and tried by me on 600 made-up sets with no exception. Eight lines worth 1 to 8: **4 5 6 7 8 3 2 1.** *An arch: an arrow, and a top inside the song. It leans on page 5's account as well as this page's fact, and it lays lines out without choosing them.*
 
 ~~**Ask of arrow of time and research vectors:** 6 (b), that the average while it lasts wants the strongest first, and the peak and the end want it last. Please try to break it.~~ *Answered.*
 **Deep reading** (17:23): it sits with 06:12 if it says *just afterwards.* It does.
 
-**Sources.** Svanås-Hoh, Sanchez and Tsay 2023, doi 10.1037/aca0000474 (open copy at UCL and CORE). Schäfer 2014, doi 10.3389/fpsyg.2014.00911. The rest by name and year, found through Consensus.
+**Sources.** Svanås-Hoh, Sanchez and Tsay 2023, doi 10.1037/aca0000474 (open copy at UCL and CORE). Schäfer 2014, doi 10.3389/fpsyg.2014.00911. Rozin 2004, Music Perception 22(1):15 (open copy at West Chester University). Scharbert 2025, European Journal of Personality. Strijbosch 2019 (PMC6668632). The rest by name and year, found through Consensus.

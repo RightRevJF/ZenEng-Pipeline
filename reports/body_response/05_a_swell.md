@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 3 papers (the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 14.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 19:40) At length: 4 papers (Bach 2007, on skin and brain; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A46 (begin plain and grow dear, reached from how unsure he is), A32 and A33 (the true top late), A44, C15 (W puts the changes last), arrow of time's page 4 and deep reading's 16:24 ("every arrow lives in the finding and none in the knowing"). *Leaky, builds up and fades, crescendo:* not in the ledger. **Not held:** that the ear itself is not the same forwards and backwards, by measurement, in newborns.
 
@@ -20,7 +20,7 @@ Play people a sound that swells, and then the very same sound backwards so that 
 - The swell also seems to last longer (Grassi and others 2012). For pictures that grow and shrink this last was not found: *it is the ear's.*
 
 **In the body: quarrelled over.**
-- Growing sounds woke the body and the brain's alarm more than fading ones (Bach and others 2007 and 2009, with tones and noises).
+- Growing sounds woke the body and the brain's alarm more than fading ones (Bach and others 2007, read at length 19:40: in 21 people the skin answered more and the heart slowed more; in 35 others, in a scanner, the seat of alarm woke. Bach 2009, abstract). *These were two-second tones, and the authors take them for a warning of something coming near. It is about being alerted and not about being pleased; nobody was asked what he felt.*
 - **But with a violin chord the skin answered MORE to the fading one** (Olsen and others 2013, 45 people), though the same people said the growing one roused them more. *A chord that begins at full strength is a sudden thing, and the skin starts at sudden things.*
 - In music: with only the loudness of a piece turned upside down, how rousing people found it turned upside down with it (Dean and others 2011, 38 people). *That says loudness carries it. It does not say that growing beats fading.*
 
