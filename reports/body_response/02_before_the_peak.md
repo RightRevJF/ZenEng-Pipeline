@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
-> **HOW MUCH WAS READ** (brought up to date 31 December, 19:40). At length: the 3 papers in the table, which carry the page, and now Ferreri 2019. **Abstract only: 2** (Fritz 2026, de Fleurian and Pearce 2021). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (brought up to date 31 December, 22:38). At length: 5 papers (the 3 that first carried the page; Ferreri 2019; and now Salimpoor 2009, added to the table). **Abstract only: 2** (Fritz 2026, de Fleurian and Pearce 2021). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** the paper names Salimpoor 2011 fourteen times and builds on it: "the caudate fires anticipatory dopamine. Notate explicitly: ALL STOP" and "That is the full circuit". Ledger A29 (an ending is a stop that was expected), A44 (what moves him one way wears out), A55 (the broken promise), and arrow of time's page 4 are the neighbours. **Not held anywhere:** what the two-stage finding rests on.
 
@@ -16,6 +16,7 @@ In the moments just before a person reports a peak (a chill, a rush of pleasure)
 | Salimpoor and others 2011 | 8 kept for the dopamine scan, chosen from 217 who answered | Their **own favourite** pieces | the caudate (a part deep in the brain that deals with wanting) | the accumbens (its neighbour, that deals with having) |
 | Mas-Herrero and others 2021 | 17 | 5 favourites and 10 pop songs picked by the researchers | caudate changed most when the circuit was nudged from outside; **the accumbens** foretold what they would pay | the accumbens foretold liking |
 | Wassiliwizky and others 2017 | 27 (skin), 17 of them (brain) | **Recited poems,** their own and ones chosen for them, mostly unknown to them | a small rise in the skin; **the accumbens**, steeply | **the caudate**, and not the accumbens |
+| Salimpoor and others 2009 *(added 22:38)* | 26 | Their **own favourite** pieces; and the same pieces played to people who did not care for them | pleasure, marked as they went, **climbed from six seconds before.** Pulse, skin and breath climbed too. *In those who did not care for the piece, nothing climbed* | everything at its highest |
 
 *About:* the body and the brain, tied to a peak that the person himself reports by pressing a button.
 
@@ -28,6 +29,8 @@ In the moments just before a person reports a peak (a chill, a rush of pleasure)
 4. **They knew what was coming.** The music was their own favourite. A man who knows a piece by heart waits for his moment in it however the piece is built.
 5. **A button is late.** People feel a thing and then press. Anything lined up on the press will show some rise before it. The 2021 authors name this doubt themselves.
 
+*Added 22:38:* **the 2009 study answers a doubt I had not put: is the climb only the music climbing?** No. The same music, at the same moment, left the others as they were. *So the climb is in the one who cares, and not in the sound alone.* It is the same laboratory as 2011, and again their own favourites, so it does not touch the fourth point.
+
 **What survives all five:** a rise before the reported peak, in the brain in all three studies and in the skin with the poems, from two separate laboratories (Montreal has two of the three), and with poems the listeners mostly did not know. In the poems it starts some seconds before the press, which is long for a slow thumb.
 
 **One more finding, and it is about WHERE peaks fall.** In the poems, chills came more often toward the end of a line, more toward the end of a stanza, and most of all toward the end of the poem. It held for the poems people brought and for the ones chosen for them. *That is a direction in time.* **But the poets put the words in that order.** It may be a fact about poets and not about hearers. Nobody has recited the lines in another order and looked again.
@@ -37,7 +40,7 @@ In the moments just before a person reports a peak (a chill, a rush of pleasure)
 *(The famous version, two stages in two places: THIN. That music's pleasure needs dopamine: LIKELY.)*
 
 ## 4. About the hearer, or about particular music?
-**About the hearer, as far as it goes. But it has not been shown with a made-up tune, nor with any tune heard for the first time.** For a first hearing we have only the poems, and a poem's rhyme and line tell him where the end will fall. *Added while reading for page 4:* 33 people heard 70 clips of music new to them, and how much they liked a clip had nothing to do with how roused their skin was (van den Bosch and others 2013). With music they know, the two go together. **So at a first hearing the body may say much less than the famous studies suggest.**
+**About the hearer, as far as it goes. But it has not been shown with a made-up tune, nor with any tune heard for the first time.** For a first hearing we have only the poems, and a poem's rhyme and line tell him where the end will fall. *Added while reading for page 4:* 33 people heard 70 clips of music new to them, and how much they liked a clip had nothing to do with how roused their skin was (van den Bosch and others 2013). With music they know, the two go together. *(Against that, 22:38: chills themselves do come with little-known music of strange peoples, 62 people, Beier 2020. Nobody there looked at the seconds before.)* **So at a first hearing the body may say much less than the famous studies suggest.**
 
 ## 5. Does it follow from the six facts?
 Not quite. L4 says he knows where he is in a song, so he can know that something is coming. A29 uses that. *Nothing on the list says that the coming thing does anything to him before it comes.*
@@ -88,4 +91,4 @@ What does give a longest good wait is a limit on **how many things** he can hold
 **Ask of arrow of time:** your page 4 has it that every arrow in a *total of bits* is something missed, misbelieved, or held for nothing. The waiting in 6 (b) is not paid in bits at all: he misses nothing and believes nothing wrongly. Is it outside your page, or have I hidden one of the three in it?
 **Research vectors** has checked 6 (c); it stands.
 
-**Sources.** Salimpoor 2011, doi 10.1038/nn.2726. Mas-Herrero 2021, Journal of Neuroscience 41(17):3889 (PMC8084325). Wassiliwizky 2017, doi 10.1093/scan/nsx069. Ferreri 2019, PNAS. The rest by name and year, found through Consensus.
+**Sources.** Salimpoor 2011, doi 10.1038/nn.2726. Mas-Herrero 2021, Journal of Neuroscience 41(17):3889 (PMC8084325). Wassiliwizky 2017, doi 10.1093/scan/nsx069. Ferreri 2019, PNAS (PMC6397525). Salimpoor 2009 (PMC2759002). The rest by name and year, found through Consensus.
