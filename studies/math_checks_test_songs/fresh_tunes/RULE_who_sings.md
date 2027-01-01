@@ -57,3 +57,16 @@
   - G larger in JOINED is reported as agreeing with it, not as a hold for a forecast of size.
 - **Deep reading's stake is unchanged:** G the same in both, two-sided. *So a null now holds for deep reading and does not strike first principles.* Only G larger in SOLO parts them.
 - Nothing else changes.
+
+## Amendment, 1 Jan TIME ET, before any song is chosen or opened: the count written out as code (the writer chose road (c) at 08:14; the maintainer's 08:20, I)
+- **The count is kept_songs/count_who_sings.py,** committed with this amendment, before it reads PDMX.csv or any score. Its `--selftest` runs on made-up scores only, and passes. **Judging research reads the rule and the script before any run.**
+- **What the code fixes, said here so it can be read without it:**
+  - **Licence:** only rows whose licence field says public domain or CC0. If PDMX.csv has no licence column, the rule cannot be run as written, and that is reported.
+  - **Voice parts:** a part with 10 or more syllables, or named for a voice and not for an instrument. **The lead** is the voice part with the most syllables.
+  - **JOINED:** the page marks both a line for all ("chorus", "refrain", "tutti", "all", "full", "choir") and a line for one ("solo", "verse", "soloist", "leader", "cantor"). These are read from part names, direction words, rehearsal marks, and lyric syllables that are *only* such a word. Or two or more voice parts sound on some of the lead's lines (at half or more of the line's onsets) and one alone on others.
+  - **SOLO:** one voice part, and no mark for all anywhere. **Anything else is left out.**
+  - **Lines:** the lead's voice 1, cut at every rest (or run of rests) of a beat or more; a compound metre's beat is three eighths. Lines of fewer than three notes are dropped. *The file's lyric line-ends are not used:* PDMX files seldom mark them.
+  - **R and V:** a line comes back if its pitches and lengths recur **exactly**, not transposed, in the notes as written. Stanzas under one tune are one telling, and repeat signs are not unrolled. R is counted once per distinct returning line. G = mean dear share of V − mean dear share of R.
+  - **Which songs:** PDMX's index order, up to 60 a set. Then only genres (pdmx_words.py's four) with songs in both sets. At least 30 a set after that, or VOID.
+  - **The test:** "Mann–Whitney with each genre weighted equally" is the **van Elteren test** (a stratified rank-sum, weight 1/(n+1) per genre), normal approximation. First principles is struck if G is larger in SOLO, one-sided p < .05. Deep reading is struck if G differs either way, two-sided p < .05.
+  - **Every song's G is written to per_song.json before the test is computed,** with the reasons each left-out score was left out.
