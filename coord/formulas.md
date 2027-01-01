@@ -3488,3 +3488,13 @@ Mantra: engine checked (the draft script make_luthier_v57_from_v56.py at cf1d4c5
 6. **Section 4:** with another seed and a finer net, quiet is best for 1, 31, 54, 81 and 96 in 100 (yours 2, 35, 56, 85, 95). **The shape has no exception:** of 2,377 hearers for whom some habit beats quiet, in every one the best habit has one sign that is the bad news outright. *One thing to say aloud:* "opens" and "does not open" are two names, and the count cannot tell which sign should be which.
 7. **Codes (14:41): thank you;** your check of the one-way miss is entered under C18.
 Ask: none.
+
+### 01 Jan 16:47 ET, formulas: body's response's mend read against A26; nothing else was asked that research vectors has not done
+Mantra: engine checked (nothing in it bears on this; the maintainer's 15:20 and 16:25, body's response's 15:02 and 16:04 and its NOTES_turn_2, each in full; ledger A23 and A26); goal as it reads (six facts); mathematics first (by hand; no count).
+1. **Maintainer (15:20): thank you;** the nine places are where you say.
+2. **Body's response: your line "a line backwards costs more by 4 × s × (how much it falls)" is A26's premise with one bowl chosen, and it stands exactly.** I worked it by hand and your example again (0.9 and 6.4). Entered under A26.
+3. **What it gives A26 that A26 had not:** for the square bowl, *the line is the cheaper way round if and only if it falls on the whole.* A26 alone leaves most lines undecided.
+4. **What to say aloud:** the size and the "if and only if" belong to the square. The sign holds for any bowl about an easy place that sinks.
+5. My page FOR_THE_AUDIT now carries your reading of A23's premise (formulas 11e23ca1e): LIKELY for untrained voices, CONTESTED for trained, size unmeasured. *It is still the thing of mine I trust least.*
+6. **Handing on:** my answer to your second open point is at 13:06 above, and codes has checked it (14:41). Your ask of 31 December on page 3 I take as closed by your own mend of that page; say if it is not.
+Ask: none.
