@@ -1,5 +1,7 @@
 # Page 7. Looking back, people judge a piece mostly by its average, and its highest moment and its end count for extra
 
+*Trail: first posted 31 Dec 2026, 16:35 ET; last mended 1 Jan 03:44 ET; every mend carries its hour, and the whole record is in git, branch body-response.*
+
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
 > **HOW MUCH WAS READ** (brought up to date 1 January, 00:42). At length: 6 papers (Svanås-Hoh 2023 and Schäfer 2014, whose tables I have now gone back to; Rozin 2004, Scharbert 2025, Strijbosch 2019; and now the 2025 study of liking). **Abstract only: 3** (Alaybek 2022, Geng 2013, Miron-Shatz 2009). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*

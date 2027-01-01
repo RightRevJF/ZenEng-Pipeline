@@ -1,5 +1,7 @@
 # Page 5. A sound that grows is felt as more than the same sound fading away
 
+*Trail: first posted 31 Dec 2026, 16:32 ET; last mended 1 Jan 07:52 ET; every mend carries its hour, and the whole record is in git, branch body-response.*
+
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
 > **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 1 January, 02:44) At length: 9 papers (Keller and Schubert 2011, on two phrases in either order; the tempo study of 2012; Teghtsoonian and Canévet 2005, which goes against the usual telling; Susini 2002, on sounds of most of a minute; Bach 2007, on skin and brain; Dean 2011, on a piece with its loudness turned over; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*

@@ -1,5 +1,7 @@
 # Page 1. People like a middling amount of surprise best
 
+*Trail: first posted 31 Dec 2026, 15:32 ET; last mended 31 Dec 23:40 ET; every mend carries its hour, and the whole record is in git, branch body-response.*
+
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
 > **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 5 papers (Gold 2019, Zioga 2024, Albury 2023, Güçlütürk 2016 and 2019). At 23:39, four more: Marin and others 2016, and on babies and children Kidd 2014, Poli 2020 and Cubit 2021. By another window: 2 (Mas-Herrero 2025, Cheung 2023). And at 20:37, Madison 2017. **Abstract only: 5,** Delplanque and the infant studies among them. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*

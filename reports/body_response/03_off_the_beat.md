@@ -1,5 +1,7 @@
 # Page 3. A beat makes people want to move most when some of its notes leave it, and not when none do or most do
 
+*Trail: first posted 31 Dec 2026, 15:38 ET; last mended 1 Jan 04:46 ET; every mend carries its hour, and the whole record is in git, branch body-response.*
+
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
 > **HOW MUCH WAS READ** (brought up to date 31 December, 19:40). At length: 12 papers (Céspedes-Guevara 2023; Witek 2014, Matthews 2019, Sioros 2014, Senn 2018, Zalta 2024; and now Senn 2024, Seeberg 2025, Benson 2024, Romkey 2025, Stupacher 2022, Spiech 2022). Cameron 2023: the supplement only. **Abstract only: 5** (Sioros 2022, whose free page refused me; Klarlund, Wöllner, Etani; and the body of Cameron). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*

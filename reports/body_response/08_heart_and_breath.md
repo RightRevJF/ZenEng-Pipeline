@@ -1,5 +1,7 @@
 # Page 8. Nobody has found the heart following the beat. It seems to mark the joins. Blood pressure and skin follow the swell, a little
 
+*Trail: first posted 31 Dec 2026, 18:37 ET; last mended 1 Jan 02:44 ET; every mend carries its hour, and the whole record is in git, branch body-response.*
+
 *Body's response, 31 December 2026, by the maintainer's word of 18:36. For the writer, who knows this ground and can judge it himself. Published papers only; nothing fitted; no song opened. Numbers are the studies' own and are no setting for the engine.*
 
 > **HOW MUCH WAS READ** (brought up to date 31 December, 21:38). At length, through a reading tool that gives me an account of the whole paper: 8 (the 2016 study of loud to soft; Bernardi 2009, Bernardi 2017, Juslin 2024; and now Vickhoff 2013, on singers; Chuen, Sears and McAdams, on single changes; Czepiel 2021 and 2025, on audiences). **Abstract only: 12,** among them every paper of the group in London that is now leading this field; two of their sites refused me. *Nothing word for word.*

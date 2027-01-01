@@ -1,5 +1,7 @@
 # Page 2. Before the moment that moves them most, something in people is already rising
 
+*Trail: first posted 31 Dec 2026, 15:35 ET; last mended 31 Dec 22:38 ET; every mend carries its hour, and the whole record is in git, branch body-response.*
+
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
 > **HOW MUCH WAS READ** (brought up to date 31 December, 22:38). At length: 5 papers (the 3 that first carried the page; Ferreri 2019; and now Salimpoor 2009, added to the table). **Abstract only: 2** (Fritz 2026, de Fleurian and Pearce 2021). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*

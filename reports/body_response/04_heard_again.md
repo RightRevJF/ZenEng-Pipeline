@@ -1,10 +1,33 @@
-# Page 4. A thing met again too soon moves us less, and it gets its strength back when it is left alone
+# Page 4. The same thing again, close together. Four things were measured, and they are not one thing
+
+*(Title until 1 January, 09:56: ~~"A thing met again too soon moves us less, and it gets its strength back when it is left alone"~~.)*
+
+*Trail: first posted 31 Dec 2026, 15:59 ET; last mended 1 Jan 10:02 ET; every mend carries its hour, and the whole record is in git, branch body-response.*
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up letters only.*
 
-> **HOW MUCH WAS READ** (brought up to date 1 January, 03:45). At length: 21 papers (Kathios 2024, on tunes nobody had met; Agres 2017, on the order of chords; Eckert 2024; the young choir, 2022; the two-voice study of 2016; "collective satiation", on tiring in company; the study of happy and sad pieces, which is about LIKING; Rankin 2009, which carries the law; van den Bosch 2013; the 2025 chills paper; Smart 2024; for a line, the spoken phrases of 2024, the loops of 2018 and the pieces heard twice of 2017; and now Madison 2017, Madsen 2019, Galak 2011, Mrkva and Van Boven, the two studies of pictures shown over and over, and the listening records of 2022). **Abstract only: 6,** Margulis 2013 among them, which is not open. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (brought up to date 1 January, 10:02). At length: 22 papers (the chorus study of 2015; Kathios 2024, on tunes nobody had met; Agres 2017, on the order of chords; Eckert 2024; the young choir, 2022; the two-voice study of 2016; "collective satiation", on tiring in company; the study of happy and sad pieces, which is about LIKING; Rankin 2009, which carries the law; van den Bosch 2013; the 2025 chills paper; Smart 2024; for a line, the spoken phrases of 2024, the loops of 2018 and the pieces heard twice of 2017; and now Madison 2017, Madsen 2019, Galak 2011, Mrkva and Van Boven, the two studies of pictures shown over and over, and the listening records of 2022). **Abstract only: 6,** Margulis 2013 among them, which is not open. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A44 (one-way things wear out; "what is wound up again between hearings"), A39 (aʲ, what he has still not got at the j-th hearing), A55; deep reading's READING_what_makes_him_come_back, 5 to 5c; "Human preference and lasting music" on wearing in and wearing out. The word *habituation* is nowhere in the ledger. **Not held:** the law by which a response tires and recovers, and that our equation has nothing in it that recovers.
+
+## 0. Read this first: the four things, kept apart *(added 1 January, 09:56, after the outside audit)*
+
+*ChatGPT's hostile audit of 1 January (reports/chatgpt/AUDIT_1_January.md, result 4) says that this page ran several things together under one word, SOLID. **It is right, and the page is mended here.** What follows below was written before it; where the two differ, this section holds.*
+
+| What was measured | Studies, and WHAT was repeated | The same, close together | Spread out, or half listened to | Verdict |
+|---|---|---|---|---|
+| **A. A creature's answer** to a plain signal (a start, a sweat, a twitch) | Rankin 2009, a review of many species. *Not music, and not liking* | falls | comes back with rest, after a little repeating | **SOLID,** and only for this |
+| **B. Attention** | Taher 2016: a short figure in one of two voices (40 people, 20 more). Madsen 2019: whole excerpts (40). Stirring pictures (25, 25) | goes over to the other voice, for the short figure and **not for one twice as long.** Falls for excerpts in a style they know, **and not in a strange one** | not tried | **LIKELY,** for short figures and whole excerpts |
+| **C. Enjoyment, or liking** | Galak 2011: a whole favourite song (20 people straight on, 21 with a minute between). Schellenberg 2012: new pieces of one mood (94). In company: a whole excerpt (84). *From the audit, not read by me:* Ratner 1999, a clip of a favourite song (22); Schellenberg 2008, whole excerpts (108) | falls. *In the 2008 study it rose at first, and fell only after many hearings* | **does not fall, or rises:** Galak with the minute; Madison 2017 (15); Kathios 2024 (1,185); Schellenberg 2008 when people listened with half an ear | **LIKELY,** for whole pieces listened to closely |
+| **D. How long they will stay** | Janata 2018: bare loops (98, 93 and 283 people) | most stop during the second time round. Boredom is the first reason, in nearly half the trials. New instruments keep them | not tried | **LIKELY,** for bare loops. *Stopping is a mixture of wearying, novelty, and never having liked it* |
+
+**And one that goes the other way. Sounding like song:** a spoken phrase eight times running came to sound more like song, and more so than with others between (Kubit 2024; 82 people taken on, and 52 more).
+
+**And one that asked about newness only.** Songs nobody knew were called a little less *new* when the chorus came twice and not once (Nunes, Ordanini and Valsesia 2015; 126 people; read at length 1 January, 10:00). A second trial, of one line said over, leaned the same way and could have been chance (141). *Nobody in those two trials was asked about liking.*
+
+> **For a LINE that comes back inside a song, nobody has measured liking. THIN.** The nearest is chords (page 09). *So there is no general law here for lines, and nobody should build as if there were.*
+
+*The audit also asks that a mark given at each hearing, a mark for the whole sitting, and liking for the piece itself be kept apart. Galak's fall is of the first kind.*
 
 ## 1. The effect, in one sentence
 A living creature answers less and less to the same thing met again and again; the sooner it comes back the faster this goes; and the answer returns when the thing is left alone, or when something else comes between.
@@ -28,7 +51,7 @@ The older marks "have been seen across all species studied". ~~Later work finds 
 | **Fades** | The piece's *own* surprise is gone within half an hour (36 people; deep reading's page) | one careful study |
 | | Liking, under close listening in one sitting: up over the first few, back down by the thirty-second (on file) | several studies, and under half the people follow the curve one by one |
 | | Listeners' brain waves agree less at the second and third hearing, straight after one another, for music in a style they know; not for a strange style (Madsen 2019) | three trials in one paper, 40 people. *How much they liked a piece did not explain it* |
-| | **Their own favourite song nine times running: enjoyed less each time. With a minute between: no fall that could be told from chance** (Galak 2011) *(added 20:37)* | 106 people, about 20 to a group |
+| | **Their own favourite song nine times running: enjoyed less each time. With a minute between: no fall that could be told from chance** (Galak 2011) *(added 20:37)* | 106 people in four groups; these two groups had 20 and 21 |
 | | 125,000 people and new records, by whether they played on or skipped: more wanted for about a dozen plays, then slowly less. Old favourites: only less *(added 20:37; not yet reviewed)* | only those who played a song forty times in two months are counted |
 | **Does not fade, as far as it was followed** | The brain's answer to a note *outside the key*, after hundreds of hearings (deep reading's page) | two studies |
 | | **Made-up tunes of twenty seconds, in a scale nobody knows, met up to sixteen times and never straight after one another: liked a little more each time, and no fall found. *(Learning progress, 08:09: a bending line fits the liking better than a straight one, and sixteen did not reach its top. So this is as far as they went, and not further.)*** (Kathios and others 2024) *(added 1 January, 07:52)* | nine studies, 1,185 people, American and Chinese. *Only the third of them who care least for music rose and then fell* |
@@ -81,11 +104,11 @@ The older marks "have been seen across all species studied". ~~Later work finds 
 *About:* the law is about the body's answer. The table is about liking and attention.
 
 ## 3. Verdict
-**SOLID,** for the sentence in section 1, as a law of response.
+~~**SOLID,** for the sentence in section 1, as a law of response.~~ **See section 0** *(1 January, 09:56)*: SOLID for a creature's answer to a plain signal, and for nothing else here. LIKELY for attention, for enjoyment of whole pieces, and for how long people stay with a bare loop, each under its own conditions. **THIN for a line in a song.**
 *(That close repeats tire people of a piece of music: LIKELY. That mixing things in between cures it: CONTESTED.)*
 
 ## 4. About the hearer, or about particular music?
-**About the hearer, and about every living thing.** It owes nothing to music.
+**Row A of section 0 is about the hearer, and about every living thing.** It owes nothing to music. *Rows B to D are about people with music, and they hang on the music: a strange style, or a longer figure, did not show it (1 January, 10:00).*
 
 *Mended 31 December, 16:35. I had written that I found nobody who had tried it on a line. Deep reading found four, and they are not of one mind (READING_does_a_line_tire, branch deep-reading):*
 - **For a gain at first:** a spoken phrase, eight times running, came to sound *more* like song than with others between, and never fell off (2024). Difficult music made to repeat its own bits, at once or later, was liked better (2013).
@@ -97,7 +120,7 @@ The older marks "have been seen across all species studied". ~~Later work finds 
 - **2013, the difficult music:** only the abstract is open to me. Its music was hard and strange to the hearers.
 - **2017, whole pieces heard twice** (26, 37 and 24 people): liked a little better the second time, all told; not the one that was liked already.
 
-> **So: a line that comes back again and again tires people, and soon. LIKELY. That its first return is LIKED better is shown for hard or strange music and not for a plain tune. THIN.**
+> ~~**So: a line that comes back again and again tires people, and soon. LIKELY.**~~ *(1 January, 10:00: what was measured at this size is which voice the ear goes to, and how long people stay with a bare loop. For LIKING a line that comes back: THIN. See section 0.)* **That its first return is LIKED better is shown for hard or strange music and not for a plain tune. THIN.**
 
 *What this touches:* any plan that needs a line sung twice running to cost nothing.
 
@@ -108,7 +131,7 @@ The older marks "have been seen across all species studied". ~~Later work finds 
 
 > ~~**"What a listener has heard again and again moves him less, and it gets its strength back when he has been elsewhere."**~~
 >
-> **"The same thing again and again, with little between, holds a listener less and less."**
+> ~~**"The same thing again and again, with little between, holds a listener less and less."**~~ *Withdrawn 1 January, 09:56, after the audit: it says one thing where four were measured, and for a line in a song none of them was.*
 
 *(Made smaller 20:37, for the two findings above: "holds" and not "moves"; and nothing promised about its strength coming back.)*
 

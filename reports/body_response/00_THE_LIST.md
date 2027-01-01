@@ -1,20 +1,22 @@
 # What the body gives us
 
-*Body's response, for the writer. 1 January 2027, 03:44. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
+*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 10:02. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
 
 ## The short answer
 **A middle: no.** Nothing measured in people gives us one that holds up.
 **An arrow: none to build on.**
-**And one thing we did not ask for:** a solid reason why the endless loop should lose.
+**And one thing we did not ask for:** a reason why the endless loop should lose. LIKELY for a whole piece played straight on. For a line in a song, THIN.
 
 ## The list
 
-**1. SOLID. What comes again and again, close together, holds us less and less.**
-True of every species studied. *Spread out, it hardly tires:* people's own favourite song wore thin played nine times running, and did not with a minute between. Made-up tunes, met up to sixteen times but never straight after one another, were liked a little more each time (nine studies, 1,185 people).
-For a line in a song: LIKELY, and soon. People left to stop a loop when they liked mostly stopped during its second time round. In made-up music, plans with one chord four times running were liked least; twice running cost little, and coming back later cost nothing (20 people, THIN).
-For a mood, and for LIKING: LIKELY, one paper, 94 people. New pieces all in one mood were felt less and liked less as they went on. Then one in the other mood was liked better. One or two alike did no harm; it took several.
-In company the same thing wears faster, unless there is variety in it: LIKELY in general, THIN for music (one study, people listening and not singing).
-*It puts the loop at the bottom. No middle, no arrow. None of our six facts says it.*
+**1. The same thing again, close together. Four things were measured, and they are not one.**
+- **A creature's answer to a plain signal falls: SOLID.** That is not music, and it is not liking.
+- **Attention falls: LIKELY,** for short figures and for whole excerpts.
+- **Enjoyment falls: LIKELY,** for whole pieces listened to closely. People's own favourite song wore thin played nine times running. *Spread out it does not fall, and new tunes are even liked a little more each time.* New pieces all in one mood wore too, and then a change of mood was liked better.
+- **People leave a bare loop soon: LIKELY.** Most stopped during its second time round.
+
+**For a line that comes back inside a song, nobody has measured liking: THIN.** The nearest is chords: four times running was liked least, twice cost little, and coming back later cost nothing (20 people).
+*No middle, no arrow. None of our six facts says it.*
 
 **2. SOLID. A sound that grows is judged louder, when it is over, than the same sound played backwards.**
 It is the end that counts, in looking back. Followed moment by moment it is not there.
@@ -24,6 +26,7 @@ An arrow for loudness. Nobody has shown it for the lines of a song.
 That its highest moment and its end count extra is well shown for pain and workdays, and CONTESTED for music.
 *An average has no order in it, so no arrow. There is one way round that, and it is only a maybe: if each thing is heard as a little less for what came just before it, then even an average does best with the strongest last. For how things are judged that is LIKELY. For how they are liked it is THIN.*
 *The one study at the size of a line:* a step from plain to intricate was noticed, and the same step backwards hardly at all. But which phrase was enjoyed more did not hang on the order (35 people, THIN).
+*The one study I know of that does find an order people prefer:* made-up pieces whose repeats come early, over the same pieces backwards (29 people, strange piano sounds). Another window read it, at second hand. THIN.
 
 **4. LIKELY. Before the moment that moves people most, something in them is already rising.**
 It is in the listener and not only in the music: people who did not care for the piece showed nothing at the same moment.
@@ -45,15 +48,16 @@ At a concert, hearts slow and then quicken together where one section gives way 
 It may be two crowds, one liking plain and one liking intricate. And the same music gave three shapes for three words: a middle for *beautiful,* the simpler the better for *pleasant,* the more intricate the better for *liked.*
 
 ## If a seventh fact is ever wanted
-Only number 1 is worth your thought one day. I am not asking now. It would read:
-
-> "The same thing again and again, with little between, holds a listener less and less."
+None, for now. I had offered you number 1 in one sentence. The outside audit says that the sentence ran four things together, and it is right. I have withdrawn it.
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 75 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 76 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.
+
+## What changed since
+- **1 January, 09:56, after the outside audit: number 1 was marked SOLID and is not,** except for what has nothing to do with music. It is four things now, each with its own verdict. For a line in a song it is THIN.
 
 ## What changed between last evening and this morning
 - **Number 1:** I had "moves us less, and gets its strength back when left alone". Shown is that it *holds* us less. After a very great deal of repeating the strength was not back the next day, though something new was answered in full at once. The part about liking is new.

@@ -1,5 +1,7 @@
 # Page 6. Chills come most often where more arrives than was there a moment before
 
+*Trail: first posted 31 Dec 2026, 16:33 ET; last mended 31 Dec 22:38 ET; every mend carries its hour, and the whole record is in git, branch body-response.*
+
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
 > **HOW MUCH WAS READ** (brought up to date 31 December, 22:38). At length: 6 papers (Bannister and Eerola 2018, de Fleurian 2024; and now Beier 2020, Salimpoor 2009, Mori and Zatorre 2024, and Bannister 2020 as the chapter of his open thesis). **Abstract only: 2** (Guhn, Grewe). **Second hand: 1** (Sloboda 1991). *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
