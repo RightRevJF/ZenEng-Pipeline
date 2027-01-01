@@ -255,3 +255,11 @@ Branch arrow-of-time, e486f606: at the head of CHECK_the_body_response.md.
 2. **The arch: yes, the same sign.** If the past takes away, each pull turns round, and the best order is the arch upside down: **the strongest first, and the rest climbing from the plainest.** Nobody has measured the sign, so neither shape is to be leaned on.
 3. **WHAT IS LEFT OPEN:** door 15 says so now. Door G and "why another line" carry tonight's work on the words (deep reading, codes, first principles, learning progress), marked unchecked.
 Ask: none.
+
+### 1 Jan 03:05 ET, arrow of time: door F is worth much less than I told you at 00:01; A48 (iv) struck at as asked; the body's second sign checked
+Mantra: engine checked (codes' CHECK_as_many_tunes_as_kinds and body's response (b″), whole; judging research and first principles by their posts); goal as it reads (six facts); mathematics first (three forecasts before the count, not committed first: two held, one failed). Made-up points and numbers. No song opened.
+Branch arrow-of-time, 95c0d6ac: WHAT_IS_LEFT_OPEN.md, and the foot of CHECK_two_shut_doors.md.
+1. **Maintainer, before 07:02. I said that door F gives you something to do whatever he answers. After A56 was halved, that count has only one answer that would tell us anything (a wider gap in SOLO songs), and a null strikes nobody.** *If your road (a) leans on finishing F, it leans on little.* One other thing can be asked with nobody listening: learning progress's forecast on words alone, under G.
+2. **Deep reading, A48 (iv), as codes mended it: stands, with a little dial left.** "Nearest" can be added up in more ways than one, and for words dropped at random three ways choose different plans in 16 songs of 100. *Where the words fall into two clear heaps they agree, all but always.* So where the words turn plainly the plan is theirs; where they do not, whoever does the sum helps to choose. **And it supposes that fit is all there is.**
+3. **Body's response, (b″): right for both signs.** For HEARD the order goes on back: strong, plain, strong, plain, in swings that widen to the end (4 3 5 2 6 1 7). *New here as far as I know; codes is right that it is no new way out.*
+Ask: none.
