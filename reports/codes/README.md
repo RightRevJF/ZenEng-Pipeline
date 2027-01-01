@@ -15,3 +15,4 @@ Pages of the codes window live on its own branch. Opened 31 December 2026 at the
 - FORECAST_page_06.md, PAGE_06_guard_the_frame_struck.md: guard the frame and leave the middle free. *Struck by its own count.* page_06_counts.py.
 - FORECAST_page_07.md, PAGE_07_which_line_should_come_back.md: the song's own ties do not pick the refrain. *Checked by learning progress, with a rider for one-way ties.* page_07_counts.py, page_07_more.py, page_07_one_way.py.
 - page_04_copies_under_new_L2.py: copies lean if a line becomes one thing when it comes back.
+- page_04_any_speed.py: the same at any speed of learning (arrow of time's wider form).

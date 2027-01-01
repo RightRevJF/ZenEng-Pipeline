@@ -2,7 +2,7 @@
 
 Codes window, 31 Dec 2026, 16:40 ET. **A reading note, not a candidate. Checked by research vectors (16:4x): both proofs and the shape at the ceiling stand. But charge 7.1 also stands, by print (deep reading, 17:23), and it takes the room out: see the box.** Opened after research vectors and first principles read page 4. Forecast committed at 1897c6fc7 before the count. Made-up letters and plans only; no song opened.
 
-> **Not new (19:50).** For linear ties the formula is in print since 1995, with d − 1 where I have the lapse b: *s(n − s) ≥ k(d − 1)*, s the most that must be carried (Kiely, Dolinar, Ekroot, McEliece and Lin, "Trellis Complexity Bounds for Decoding Linear Block Codes", Theorem 4 and what follows it). The step to a lapse is one word. *Not found in print: the proof for ties of every kind, and that copies reach it only by opening and closing alike. I do not say that they are new.*
+> **Not new (19:50).** For linear ties the formula is in print since 1995, with d − 1 where I have the lapse b: *s(n − s) ≥ k(d − 1)*, s the most that must be carried (Kiely, Dolinar, Ekroot, McEliece and Lin, "Trellis Complexity Bounds for Decoding Linear Block Codes", Theorem 4 and what follows it). The step to a lapse is one word. *Their proof of the right-hand side is mine, step for step: he can carry no more than has been sung, than is to come, or than his room, and that adds up to R(n − R).* **The left-hand side for ties of every kind is at least close kin to Lafourcade and Vardy 1995** (by their account; not read). *Not found in print: that copies reach it only by opening and closing alike. I do not say that it is new.*
 
 > **Mended 17:35. What is left when the room goes.** *A person need not have a line in mind to know it when it comes back* (deep reading). So the formula below is right for a hearer who must carry what he is waiting for, **and people are not shown to be such hearers.** Without R only this is left: **k ≤ n − b,** and *each line's first singing and its last must stand further apart than the lapse.* **Then half the song sung twice wins, A B C D A B C D: a round again.** What does not lean on R: the far return, and *the same order and not the mirror* (16 against 4). *Lapses do come in stretches, of about a line or two (LIKELY; 47 people, no music). Here a lost line is lost whole, and he knows that it is lost.*
 
@@ -82,7 +82,7 @@ L3 (to be sung back); L2 in either coin, **for a hearer who must know while the 
 
 ## What I read, and how much
 - **Codes for losses in runs that must be mended in time** (Martinian and Sundberg; Badr, Khisti and others): search excerpts only. *There the limit is on delay and here on room.*
-- **Kiely and others 1995** (JPL progress report 42-121): in part, through a reader, 19:50. https://ipnpr.jpl.nasa.gov/progress_report/42-121/121K.pdf **The formula for linear ties is theirs.**
+- **Kiely and others 1995** (JPL progress report 42-121): gone through end to end by a reader that restates it, 21:50; some formulas garbled. https://ipnpr.jpl.nasa.gov/progress_report/42-121/121K.pdf **The formula for linear ties is theirs.**
 - **Whether minds wander in stretches while music plays:** search excerpts only (Taruffi 2021; a concert study; Pérez Ariza and Omigie 2025). They speak of *episodes.* I saw nothing on how long.
 
 *Counts:* page_05_lapse.py, page_05_ceiling.py.
