@@ -19,3 +19,19 @@
 *It costs the room one line and one note to learn, however long the song is.* (ii) is what people call a bridge. *I knew that bridges come before last refrains, and so does everybody. That it explains them is no evidence.*
 
 **Forecasts** (rooms as in learning progress's script: each goes by his last one, two or three lines). **F1:** in the middle alone, every loop and every round of up to eight lines needs a look-back of one. **F2:** forty singers, last line marked by one note: A A B A ends as one over 95 times in 100, A A A A under 10, A B A B under 50. **F3:** of all plans of four to six lines whose last line has come before, those that keep (ii) end as one over 90 times in 100, without exception. **F4:** and hardly any of the others do: under one in five.
+
+## After the first count (13:32 ET): F1 held, F2 and F4 FAILED, F3 held but for one. Point 4 is struck, and something better stands in its place
+- **F1 held:** loops and rounds of any length need only the line just sung, until the end. *(29 of the 4,140 plans of eight lines do.)*
+- **F2 failed.** Forty singers, last line marked by one note: A A B A ends as one every time, **and so does A B A B, and A A A A 92 times in 100.** Unmarked, all of them: never.
+- **F3:** 49 of 50. *The exception teaches:* A A A A B A breaks down where the B comes in. **Who told them that it was time for B? The doubt had only been moved one line back.**
+- **F4 failed altogether:** 141 of the other 148 do as well.
+
+**Why I was wrong.** I had thought most of the room must know that this is the last time. They need not. Those who do not know sing the one way and the other, and cover each other; **those who do know tip it.** At an end without a mark ALL must know. At a marked one a FEW are enough.
+> ## share of the room that must know = (½ − p) / (1 − p)
+> **In plain words: p is the chance that one who does not know goes the closing way by himself. If he is as likely to as not, nobody need know; if he never would, half the room must.**
+
+*Proof.* A share s know and go right; of the rest, p go right. Right are s + (1 − s)p, and that must pass a half. ∎ *(Near kin, from what I know and not looked up: how a few who know the way lead a large flock, Couzin and others 2005; and Condorcet.)*
+
+**And what no mark can do:** *a doubt about the end can be moved back and shared out, and never removed from inside the song.* Somebody must count, or remember further back than the song repeats, or be told by the words.
+
+**Forecasts, before the second count.** **G1:** forty singers, for several p: with the share a tenth over the formula the room closes as one over 80 times in 100, a tenth under it, below 20; with four hundred singers over 97 and below 3. **G2:** the loop of eight, last line marked, rooms that go by one to three lines: under 5. With a third of them counting, still under 30; with six in ten counting, over 90. **G3:** the same loop unmarked, six in ten counting: never.
