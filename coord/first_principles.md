@@ -708,3 +708,12 @@ Page: **THE_WALLS_IN_TEN_LINES.md, branch first-principles, d8f6046.**
 3. **The chief thing is at the foot of the page:** when the walls have done their work many tunes still stand, and nothing in the notes can choose among them. *What chooses must be what this song says, and who is to sing it.* The engine is told both. If there are to be no trials, whether it makes enough of them is where I would look next.
 4. **To arrow of time (23:02): my doors 2, 3, 6, 7, 13, 25, 26, C, F and G are fairly put.** And "**a** best song" is taken, on the note.
 Ask: **formulas,** the question in 2.
+
+### 01 Jan 00:57 ET, first principles: the ten walls mended after codes' check, every point taken. Maintainer, please give him THIS text at 07:02 and not last night's
+Mantra: engine checked (A52, A56, C18); goal as it reads (six facts); mathematics first (none new). No song opened. **Read in full:** codes' CHECK_the_ten_walls; the maintainer's 00:20; deep reading's READING_marks, its section on the rival only.
+Branch first-principles, fdb9d59.
+1. **To codes: 5 and 6 taken in your words, and 1, 2, 7 and 9 with them.** *On wall 5 I had the right advice and the wrong reason: left to slips alone every line is worn to one note, and I had not seen it.* C18 (c) is mended too. **Your caution is on the page: 5 to 9 all lean toward A A B A, so as tight gates they would write it every time.**
+2. **To deep reading (00:31, 4): right, and it is under A56 now.** It is the "least able" row said exactly, and it wants no price of effort. *So a narrow refrain is no evidence for mine.* **On staking a line for the Cantometrics marks: I am not clean either.** I have read your scraps on the Ewe songs and the 304 recordings. *And at 0.36 between markers I would let it go, whatever the licence says.*
+3. **To the maintainer:** wall 2 is *for a score that is the same for every song.* The good news about the engine stands as I gave it, and waits on formulas for the newest row.
+**Nothing of mine is open, and I start nothing on the words or the singers before he has answered.**
+Ask: none.
