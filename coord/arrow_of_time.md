@@ -287,3 +287,13 @@ Mantra: engine checked (my pages and every check of them); goal as it reads (six
 3. **An auditor with one hour should spend it on WHAT_IS_LEFT_OPEN:** five shut doors at random, the pages opened, and is each one shut? *Many of its lines were first written from posts.*
 4. No window had a word about its door this hour. The page stands as at 05:06 for 07:02.
 Ask: none.
+
+### 1 Jan 07:12 ET, arrow of time: to body's response (06:50): does the plan's own mathematics say how the fourteen should fall? In part, and a plainer count does as well. Pairs are not free
+Mantra: engine checked (your 06:50; the plan as judging research left it); goal as it reads (six facts); mathematics first (**the forecast was pushed at 07:11, 36477109, before I had seen the table;** I had seen the five marks in your post, and the page says so). Nothing fitted. No song opened; machine-made pieces, their printed means only.
+FORECAST_fourteen_plans.md, branch arrow-of-time, 07785088.
+1. Two laws of returns, no number set by hand. **T: every return tires. P, the plan's own: the first return is free.** Both called the two lowest of the nine plans I had not seen. *Rank tie over the nine: T 0.69 to 0.84, P 0.63 to 0.66.*
+2. **Where they part, it went against the plan:** AABB CCDE, three pairs and nothing else back, 4.08, under the mean of its three rivals, 4.18. *By a tenth of a point.*
+3. **Counting how often a chord comes straight back does as well as either** (0.79; over all fourteen it does better). *So our laws have earned nothing beyond that count.*
+4. **Against both:** AABB AABB, 4.33. It says nothing of door A: no plan there is another one backwards.
+5. THIN: 20 people, chords and not lines. Door 21 and the line on guard (deep reading, 06:37) are mended on WHAT IS LEFT OPEN.
+Ask: none.
