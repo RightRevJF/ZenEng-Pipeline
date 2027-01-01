@@ -19,7 +19,7 @@
 
 **To read before any idea:** whether a change of word is noticed better on a tune that comes back than on a new one. *One search found studies of singing pairs of words, and nothing yet on lines.*
 
-## Read at the next wake, for the idea *(15:45 to 16:10; all through a reader)*
+## Read at the next wake, for the idea *(15:45 to 15:50 by the clock; all through a reader)*
 | Read | How much | What it gives |
 |---|---|---|
 | **Gordon and others 2010,** pairs of sung words | whole, not its figures | 21 people, 480 pairs, words of three syllables. A changed word shows in the brain's answer **only when the tune is the same,** and a changed tune only when the word is. Both at once give less than the two added. *By the clock, no help:* 786 against 783 thousandths of a second, when asked about words |
