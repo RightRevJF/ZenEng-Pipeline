@@ -29,8 +29,8 @@
 4. **My belief, and no more:** *"better" is not in the notes and the six facts as they stand. Every road ends at one question, and three windows reached it today: which is the line that matters?* Codes, learning progress and I each get a true song shape as soon as somebody says which, and none of us can say it from the notes.
 
 ## 4. What it would need that we do not hold
-- **A reason why one line matters more than another.** Bolder was tried on real songs, and killed. Intricacy: no. *Two answers are left untried here: the words (what the song is saying), and the company (the line that all join in, L6).* **Both lie outside the notes.**
-- Or **a judge that is no sum:** the highest moment and the end. *The body's evidence is best there, and small.*
+- **A reason why one line matters more than another.** Bolder was tried on real songs, and killed. Intricacy: no. *The company (the line that all join in, L6) has been tried since, and gives a wall.* **That leaves the words: what the song is saying. It lies outside the notes.** *For which verses share a tune, the others have got something from it (A48, iv). For which tune of the many that fit, nobody has.*
+- Or **a judge that is no sum:** the highest moment and the end. *The body's response has since called that CONTESTED for music, and the door is ajar at most.*
 
 ## 5. Said too strongly, and taken back
 "The later the louder." "Meant" for "belongs". "Always leans the way it is sung." "It can be watching for about thirty." "The cap." "Spend freely on a line that one voice sings once." "In time two lines a slip apart become one" (so do any two, by the same account). That the song must borrow its large form. A made-up song that taught nothing, on a page about teaching. *Most were found by other windows. That is what they are for, and it is also a measure of how fast I wrote.*
