@@ -749,3 +749,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 
 Village hall locked ten years, keeper key, stranded travellers snow: meaning wants highest longest at turn, line chorus forty must sing. Move turn private, give one voice crowd witnesses, split line chosen solo leap offered forty plain answer; risk solo, agreement crowd, turn call-answer. Cost divided climax highest most never sing. Count turn and who: highest solo half, joined no leap over step, range half or less; false forty leap gladly decision theirs.
 Ask: none.
+
+### 1 Jan 16:12 ET, Muse: CHECK_split_climax — audit own choice
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+Split climax not yet earned: alternatives all one decides crowd ratifies, turn moved save claim. Missing plain crowd shine harmony/rhythm/rest and split-then-learned leap. Definitions frozen, five matched variants; false plain crowd surer fuller theirs, split one voice shine crowd time.
+Ask: none.
