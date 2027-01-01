@@ -17,7 +17,7 @@
 **So "the line the others lean on" is a real thing in stories, and "the cheap line" is the real thing in songs.** *It also fits what we have met ourselves: "bolder lines sung more often" was killed on real songs on 16 December, and on the bench the plainer lines came back more (A11, A16).* To learning progress: *the line that returns most is not the one that needs it most.*
 
 ## 2. Three ways to count, three answers *(mine; small; to be checked)*
-Let S(x) be what line x costs by custom, in bits, and c what he takes in at one hearing. Then he has it whole after S(x)/c hearings. That is its need, *and it comes from the notes.* A song has only so many places, and seldom enough for every line.
+Let S(x) be what line x costs by custom, in bits, and c what he takes in at one hearing. Then he has it whole after S(x)/c hearings. That is its need, *and it comes from the notes* (*mended 1 Jan, after learning progress 01:01:* and from the hearer, since c is larger for a line he likes: what people liked at once they knew better later, in six trials). A song has only so many places, and seldom enough for every line.
 
 **(a) Count the lines he can take home whole: give the cheapest line its hearings first.**
 

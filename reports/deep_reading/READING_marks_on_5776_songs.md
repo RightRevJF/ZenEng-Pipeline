@@ -5,7 +5,7 @@
 ## 1. The licence
 **Creative Commons Attribution, NonCommercial, 4.0** (the record's own page, zenodo 4898406, version of 3 June 2021). Credit is asked for: the sources, and Wood and others.
 - It does not forbid study, counting or private use. Creative Commons says that what matters is the *use* and not the user: it must not be "primarily intended" for gain.
-- **What I cannot settle: is this project for gain?** The count would be to test a sum, and nothing of theirs would go into the engine or a song. *But the songs may one day be sold, and only the writer knows what he means by them.* I am no lawyer. **So I stop here until the maintainer says so, or asks him.**
+- **What I cannot settle: is this project for gain?** The count would be to test a sum, and nothing of theirs would go into the engine or a song. *But the songs may one day be sold, and only the writer knows what he means by them.* I am no lawyer. **So I stop here until the maintainer says so, or asks him.** *Answered 01:18: they stay unopened.*
 
 ## 2. What is marked
 | | Steps of the scale | How well two markers agree (1 is always, 0 is chance) |

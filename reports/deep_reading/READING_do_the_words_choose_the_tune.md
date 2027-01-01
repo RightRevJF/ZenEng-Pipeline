@@ -1,4 +1,4 @@
-# Do the words choose the tune? (deep reading, 1 Jan 2027, 01:45 ET)
+# Do the words choose the tune? (deep reading, 1 Jan 2027, 01:33 ET)
 
 *Door G is the one nobody has worked: "what chooses must be what this song says" (first principles' ten walls, at the foot). Before asking hearers, ask the makers. They have been given the same words over and over for three hundred years. Do they come out with the same tune? Not an idea page. No song opened and no data. **In short: no. The same words have been set a hundred times by one man, and some hundreds of times by many, and they do not agree even on two beats or three. Words lean on a tune, lightly. They choose the neighbourhood and not the house. And there is one line in a song that words could fit closely: the one whose words never change.***
 
@@ -6,7 +6,7 @@
 | The same words | Who set them | How far they agree |
 |---|---|---|
 | A short verse of Metastasio, "Mi lagnerò tacendo" | **Rossini alone, a hundred times and more** (133 scores counted), over some thirty years | No likeness between them has been measured. They are described as each its own in character and length. *(2026, at length)* |
-| An aria from "Demofoonte", a man over a child | 22 settings | 13 in two, 8 in three, 1 in between. **Take any two: they agree on the beat 46 times in 100.** *(Llorens and Torrente 2021, two thirds read; the 46 is my sum)* |
+| An aria from "Demofoonte", a man over a child | 22 settings | 13 in two, 8 in three, 1 in a rocking two. **Take any two: they agree on the beat 46 times in 100.** *(Llorens and Torrente 2021, two thirds read; the 46 is my sum)* |
 | "Son regina", a queen's refusal | other settings of Metastasio | 87 in 100 in two. *Here the words, or a habit, did settle it* |
 | all of Metastasio's arias so far, 2,404 of them | many | The authors: the shape of the verse **does not explain** the beat chosen. The key goes more with the **composer** than with the words |
 | Heine, "Du bist wie eine Blume" | some 415 settings are known | not measured by anybody I found |
@@ -49,7 +49,7 @@ A tune that carries several verses must serve all their words. Let fit(x, c) be 
 **A forecast that needs no hearer and no notes:** in songs with a middle part that comes once, its words are further in feeling from the verses than the verses are from each other. *If they are no further, point 2 is a fancy.* (Words only, out of copyright. For the maintainer.)
 
 ## 5. What tells against all this
-- Opera of one century, and Lieder. **Makers avoid what others have done,** so settings of the same words may be *more* unlike than words alone would make them. Rossini wrote his for albums, as a game.
+- Opera of one century, and Lieder. **Makers avoid what others have done,** so settings of the same words may be *more* unlike than words alone would make them. Rossini, as I recall it, wrote his for albums and half in play.
 - The beat is a coarse thing, and one aria is one aria.
 - **"Some hundreds of settings and no two alike" says many tunes are ALLOWED. It does not say that all are as good.** One setting of Heine's flower is still sung and most are not. *Nobody knows whether that is the words, the tune, or the name on it.*
 
