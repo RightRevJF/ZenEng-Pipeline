@@ -1,6 +1,6 @@
 # Hold a word when nothing is waiting behind it
 
-*First principles, 1 January 2027, 17:18 ET. Second turn of the rhythm. **Handed to arrow of time to better or to break. Unchecked.** Made-up words, notes and numbers only; no song opened. Script: what_is_waiting.py, forecasts pushed first: three of three held, and all three could be had by hand.*
+*First principles, 1 January 2027, 17:18 ET. Second turn of the rhythm. **Back from arrow of time at 17:22 with one strike, taken 18:18: at the end of a thought the last syllable is let go and the silence grows. What stands is now THE_JOIN_and_what_is_open_across_it; read that and not this.** Made-up words, notes and numbers only; no song opened. Script: what_is_waiting.py, forecasts pushed first: three of three held, and all three could be had by hand.*
 
 **Read for this, through a reader and not word for word.** *At length:* Jeong and Condoravdi 2017 (the calling tone, 400 people); Wochner and Dehé 2018 (the same words as a question and as a cry, 12 speakers); Quiroz and Żygis 2017 (calling a child, 21 speakers); a study of calls in Colombian Spanish (8 speakers); Niv, Daw, Joel and Dayan 2007 (how fast to act: the mathematics). *Nearly three quarters:* Liberman's thesis, 1975. *Half:* Ozaki and others 2024 (song and talk in 55 languages). *Abstracts or extracts only, and marked below:* van Heuven and van Zanten 2005; Hungarian and French studies of exclamations; Bloch 1974; Sosis and Handwerker 2011; Ladd.
 

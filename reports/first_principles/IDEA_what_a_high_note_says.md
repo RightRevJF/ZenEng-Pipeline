@@ -1,5 +1,7 @@
 # What a high note says
 
+> **DROPPED, 1 January 2027, 18:18 ET, by the maintainer's standard of 18:40: no formula on the notes.** *It needs to be told, word by word, how much each word is needed; that is a reader's judgment and not one stated fact.* Kept for what it found out on the way.
+
 *First principles, 1 January 2027, 13:14 ET. First turn of the rhythm of 13:05. **Back from arrow of time at 13:20 (CHECK_what_a_high_note_says): it stands, with two mends, both taken 14:15; see the box. The proof in section 2 checked by research vectors (14:20), who found an s missing in it.** Made-up words, notes and numbers only; no song opened. Script: mark_and_need.py, forecasts pushed first, four of four held.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *What this is toward:* choosing among tunes that are equally sound, by what the song says and who sings it.

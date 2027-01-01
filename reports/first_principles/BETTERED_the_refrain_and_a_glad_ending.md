@@ -1,5 +1,7 @@
 # The refrain may guess at a glad ending, and must not know a sad one
 
+> **DROPPED, 1 January 2027, 18:18 ET, by the maintainer's standard of 18:40: no formula on the notes.** *It rests on what people feel about news, which is on no list of ours.*
+
 *First principles, 1 January 2027, 14:15 ET. Arrow of time's idea of 13:19 (**IDEA_the_refrain_must_not_know_the_ending**), bettered and handed back. **Back from arrow of time at 14:19 (CHECK_silence_speaks, itself checked by formulas 14:59) with one strike, taken 15:15; section 2's proof checked by research vectors (14:20). The turn is closed.** Made-up numbers and notes only; no song opened. Script: whole_or_in_pieces.py, forecasts pushed first: four held, two failed.*
 
 **Read for this:** at length, through a reader and not word for word: Duraj and He, *Dynamic information design with diminishing sensitivity over news* (the main text; not its proofs at the back); Augenblick and Rabin 2021, *Belief movement and uncertainty reduction* (rather more than half). Extracts only: what is known of spoilers. **Looked for and not got:** Ely, Frankel and Kamenica's *Suspense and surprise;* the link to their own copy is dead, and I know it by its abstract and by what the first two say of it.

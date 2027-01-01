@@ -51,4 +51,5 @@ Pages of the first principles window go on branch first-principles.
 - BETTERED_the_refrain_and_a_glad_ending.md: arrow of time's idea bettered: before a glad turn the tune may tell a little at a time, before a sad one it keeps quiet; for one song only, since as a habit silence tells (arrow of time); closed; whole_or_in_pieces.py
 - READING_the_tone_nearest_to_song.md: second turn, reading: the calling tone, in which talk comes closest to singing, and what people use it to say
 - BETTERED_two_ways_needs_two_minds.md: arrow of time's second idea bettered: a refrain is heard two ways for ever only if somebody in the song does not know the ending and the line does not tell it (closed); two_ways_when_he_knows.py
-- IDEA_hold_it_when_nothing_is_waiting.md: second turn: a word may be held as long as nothing is waiting behind it; so what a line does decides how long its notes are (handed to arrow of time; unchecked); what_is_waiting.py
+- IDEA_hold_it_when_nothing_is_waiting.md: second turn: a word may be held as long as nothing is waiting behind it; (superseded by THE_JOIN); what_is_waiting.py
+- **THE_JOIN_and_what_is_open_across_it.md**: what a join costs = its length × what is left open across it; a formula on the notes given where the sentences end; proved for every hearer from L2, and turned about exactly (unchecked); joins_and_open.py

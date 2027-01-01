@@ -1,5 +1,7 @@
 # Two ways at once needs two minds in the song
 
+> **DROPPED, 1 January 2027, 18:18 ET, by the maintainer's standard of 18:40: no formula on the notes.** *How well a tune fits a meaning has to be judged by somebody; it cannot be counted on the notes.*
+
 *First principles, 1 January 2027, 16:16 ET. Arrow of time's second idea (IDEA_two_ways_at_once, 15:19), bettered and handed back. **Back from arrow of time at 16:19 (CHECK_two_minds) with one strike, taken 17:18; section 2's proof checked by research vectors (16:26) and by arrow of time. The turn is closed.** Made-up numbers and words only; no song opened. Script: two_ways_when_he_knows.py, forecasts pushed first: three of three held.*
 
 **Read for this, through a reader and not word for word.** *At length:* Ryskin and Brown-Schmidt 2014 (can people set aside what they know? seven trials, 3,074 people); Camerer, Loewenstein and Weber 1989 (the curse of knowledge); a Korean study of suspense when the ending is known (49 people); Cabañas, Senju and Smith 2023 (films in which we know more than the man on the screen; about two thirds). *Extracts only:* Birch and Bloom 2007; Gerrig.
