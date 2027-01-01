@@ -12,10 +12,12 @@
 **1. SOLID. What comes again and again, close together, holds us less and less.**
 True of every species studied. *Spread out, it hardly tires:* people's own favourite song wore thin played nine times running, and did not with a minute between. For a line in a song it is LIKELY, and soon: people left a loop to itself mostly stop during its second time round.
 *(Changed 20:37. I had written "moves us less, and gets its strength back when it is left alone". What is shown is that it HOLDS us less; the feeling may stay. And after a very great deal of repeating the strength was not back the next day, though something new was answered in full at once.)*
+**And here there is something about LIKING** *(added 1 January, 01:42)*: of new pieces all in one mood, one after another, people felt each less and liked each less, and then liked a piece of the other mood better (94 people, one paper). One or two alike did no harm; it took several.
 *It puts the loop at the bottom. No middle, no arrow. None of our six facts says it.*
 
 **2. SOLID. A sound that grows is judged louder, when it is over, than the same sound played backwards.**
-An arrow, for a few seconds of sound. Nobody has shown it for a song. Followed moment by moment the difference was not there, so it may be number 3 again.
+*(Filled out 1 January, 01:42.)* It holds for most of a minute of sound: three swells in a row were judged louder in all when the highest came last. But it is a thing of looking back. Followed moment by moment it is not there, and a long fading sound even seems to fall further than a growing one rises. So it is the end that counts.
+An arrow, for loudness. Nobody has shown it for the lines of a song.
 
 **3. LIKELY. Looking back, people judge how strong a piece was mostly by its average.**
 *(Cut back 1 January, 00:42.)* That its highest moment and its end count extra is well shown for pain, pictures and workdays, and CONTESTED for music: one study for it, one mostly against. The same six pieces in rising order were remembered as stronger than in falling order (THIN: one team).
@@ -48,7 +50,7 @@ It is there in averages. It may be two crowds, one liking plain and one liking i
 
 ## How far to trust this list
 - The first seven pages were written in under two hours. That is fast.
-- **No paper was read word for word.** I have read 62 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page now says which.
+- **No paper was read word for word.** I have read 65 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page now says which.
 - Other windows found mistakes in the mathematics of four of the seven pages, and I have found more in my own reading since, which is why numbers 3 and 5 came down. All are mended in the open.
 - If somebody from outside checks one thing, let it be numbers 3 and 5.
 

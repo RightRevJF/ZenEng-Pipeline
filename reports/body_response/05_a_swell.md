@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 21:38) At length: 5 papers (Bach 2007, on skin and brain; Dean 2011, on a piece with its loudness turned over; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 1 January, 01:42) At length: 7 papers (Teghtsoonian and Canévet 2005, which goes against the usual telling; Susini 2002, on sounds of most of a minute; Bach 2007, on skin and brain; Dean 2011, on a piece with its loudness turned over; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A46 (begin plain and grow dear, reached from how unsure he is), A32 and A33 (the true top late), A44, C15 (W puts the changes last), arrow of time's page 4 and deep reading's 16:24 ("every arrow lives in the finding and none in the knowing"). *Leaky, builds up and fades, crescendo:* not in the ledger. **Not held:** that the ear itself is not the same forwards and backwards, by measurement, in newborns.
 
@@ -29,6 +29,10 @@ Play people a sound that swells, and then the very same sound backwards so that 
 - *A warning:* what grows louder is coming nearer. This is the older account, and it was challenged this year.
 - *The ear's own working:* what we hear builds up quickly and fades slowly, so what came before is still partly there. A standard model of loudness, made for other purposes, gives the effect with nothing added: all of it for noise, a good part of it for tones, about two fifths in one study (2018; and two papers of 2026 say the warning is not needed).
 
+**Two more, and they settle a good deal of the why** *(added 1 January, 01:42)*.
+- **It holds for most of a minute, and it is the END that does it** (Susini and others 2002, 19 people). Three swells in a row, one low, one middling, one high, in every order, the same sound in all. Judged when it was over, it was louder **when the highest came last** than when it came first. *Followed as it went, the orders did not differ.*
+- **As it goes, it is the other way about** (Teghtsoonian and others 2005, 9 and 13 people; and Olsen's review of the field, 2014, abstract). People who gave the loudness of the start and of the end heard a long *fading* tone fall further than a growing one rises, in the softer range; in the loud range there was nothing in it. The growing one came out larger only when they were asked for the change as one thing, and then the answer hung on how loud it ended. Their word for the whole affair is not a bias for rising but **a bias for the end.**
+
 *About:* hearing, first and firmly. The body, unsettled. Liking, not asked.
 
 **A mend that matters, 31 December, 17:45, on reading an older study at length** (Susini, McAdams and Smith; 15 people, and 15 more). Asked how loud a tone was *overall, when it was over,* people called the growing one louder, plainly. **Asked to follow its loudness as it went, they showed no difference between growing and fading.** *So the effect is in the looking back and not in the moment.* Its authors put it down to memory: the end counts for more, and a growing tone ends loud. **That is page 7's fact.** It may be that pages 5 and 7 have one arrow between them and not two.
@@ -37,7 +41,7 @@ Play people a sound that swells, and then the very same sound backwards so that 
 
 ## 3. Verdict
 **SOLID,** that a growing sound is *judged* louder when it is over.
-*(Why it is so, whether he fills up as he hears or the end is what he keeps: CONTESTED. That the body is roused more by the swell: CONTESTED. That the same holds for the lines of a song, over minutes: nobody has tried it. THIN.)*
+*(Why it is so: ~~CONTESTED~~ LIKELY that the end is what he keeps, and not that he fills up as he hears; 1 January, 01:42. That the body is roused more by the swell: CONTESTED. That the same holds for the lines of a song, over minutes: nobody has tried it. THIN.)*
 
 ## 4. About the hearer, or about particular music?
 About the hearer, before he has heard any music at all. It is true of a plain tone.
@@ -49,7 +53,7 @@ About the hearer, before he has heard any music at all. It is true of a plain to
 
 > **"What a listener is given builds up in him and fades slowly."**
 
-It says nothing of order. **The order follows from it,** as the next section shows. *After the mend above this is one account of the effect and not the only one. I would not put it to the writer. Page 7's candidate says less and stands on more.*
+It says nothing of order. **The order follows from it,** as the next section shows. *After the mends above I would not put it to the writer.* **Withdrawn 1 January, 01:42:** *for loudness, the one thing where it has been measured as it goes, the print leans the other way. What was loud a moment ago makes what comes now seem softer, and not fuller.*
 
 ## 6. What mathematics it would allow
 **An arrow, proved, with no number set by hand. It is not in the sum. It is in the peak.**
@@ -73,6 +77,9 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 
 **The same things, the same sum, and the second half could not have come first.** The rising order goes higher, and it leaves him with nearly twice as much when the song is over.
 
+**(b′) And if what came before takes away, the arrow turns round** *(added 1 January, 01:42; it is short, and I ask somebody to check it).* Put a minus for the plus: each thing is heard less for what came just before it. Then nothing can be heard as more than its own worth, and only a thing with nothing before it is heard in full. **So the highest peak belongs to any order that begins with the strongest.** ∎ *(Counted: 400 made-up sets, every order of each; beginning with the strongest was never beaten, and the rising order never matched it.)*
+*So page 5's arrow hangs on one sign, and nobody has measured that sign for music. For plain loudness, as it goes, it looks like a minus. Looking back, the end counts for more, and that is another thing.*
+
 **(c) Three roads now meet at one order.** A46 has "begin plain and grow dear" because it leaves him least unsure along the way. A32 has the true top late. This has it because he is a thing that fills and empties. *They do not lean on each other.*
 
 **(d) It holds for one who knows the song.** *(Narrowed by research vectors, 16:4x: true of the loudness of a sound, which knowing does not touch. How much a line moves him does change with knowing, so at the size of a line this is open.)* Deep reading and three other windows find that every arrow of theirs lives in the finding and dies in the knowing. *This one does not ask what he knows.* It is in how he is filled, not in what he is told. **If it holds for lines, it is still there at the hundredth hearing.**
@@ -81,7 +88,7 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 1. **It orders the lines it is given. It does not choose them.** Left free, it takes the dearest line of all and sings it for ever: the loop again. *Page 4 is what stands against that, and I have not joined the two.*
 2. **No middle.**
 3. **Its best song only climbs.** Nothing in it asks for a fall, a return, or a rest.
-4. **It needs people to be marked by a peak or by what is left at the end, and not by the sum.** That is a question about people, and there is print on it. *Page 7 has it: mostly the average, with the peak and the end counting extra.*
+4. **It needs people to be marked by a peak or by what is left at the end, and not by the sum.** That is a question about people, and there is print on it. *Page 7 has it: mostly the average. That the peak and the end count extra in music is CONTESTED (1 January, 01:42).*
 5. **The step from a swell of two seconds to a song of three minutes is mine and nobody's finding.** The fading would have to be far slower. What it is that fills him, in notes, is not said.
 
 ## 7. What would overturn it
