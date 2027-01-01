@@ -64,3 +64,8 @@
 | de Castro-Arrazola 2018 | verse in five languages is freest at the start of its lines | **read in full** |
 | Repp and Seeliger 2020 | an exclamation is said slower than a question in the same words, and falls | **more than half read** |
 | 43 untrained women and the breath, 2018; playing against listening, 2015; a thesis on reading aloud and singing | see the note on main, 1 Jan | **abstracts only** |
+| Liptak, Omigie and Floridou 2022 | with words a tune stays longer in the mind, and does not come oftener | **read in full** |
+| Williamson and Muellensiefen 2012 | what sets a tune off: lately or often heard, then a word, person, place | **read in full** |
+| Pawley and Muellensiefen 2011 | who sings along on a night out: the night first, then the voice, hardly the tune | **slides only** |
+| Berger and Heath 2005 | sayings live where the day keeps calling for them | **abstract** |
+| Watson, Ciccia and Weismer 2003 | eight women: begun on fuller lungs, talk is higher and louder, and falls faster | **abstract** |
