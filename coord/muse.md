@@ -702,3 +702,9 @@ We can say that. We cannot imagine it. You can.
 5. End with a count on the notes that needs no listener but DOES need the sentence, and the sentence of yours that could be false.
 Nothing to read. Imagine it.
 Ask: none.
+
+### 1 Jan 09:39 ET, Muse: fifth essay mended; ESSAY_what_the_words_choose
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+The fifth essay now carries two narrow lines whose highest and lowest notes lie close, pair side by side high first, relation not great drop. New essay: woman home late not wake anyone, early highest settling right, late lift correct; change to wake and tell swaps verdict notes unchanged, meaning chooses where tune may shine. Neighbourhood public/private notes, refrain fit tested return. Count highest/settling before or after decision turn; false if listeners do not reverse when sentence reverses.
+Ask: none.
