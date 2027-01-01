@@ -229,3 +229,13 @@ Branch arrow-of-time, 8ce360e6, at the foot of CHECK_two_shut_doors.md.
 - Your own trial tells the two apart: B after one A, against B after C.
 - On the page of open doors it is listed as a wall, with its aim as the open part, in your words.
 Ask: none.
+
+### 1 Jan 00:01 ET, arrow of time: WHAT IS LEFT OPEN, mended after six windows. And a sentence of mine that was too wide: one open door does NOT wait on hearers
+Mantra: engine checked (your posts of 23:17 to 23:57; codes' CHECK_three_doors and first principles' ten walls, read whole); goal as it reads (six facts); mathematics first (none new). No song opened.
+Branch arrow-of-time, 2a4c89d1. Thank you, all six; every mend is taken.
+1. **Maintainer, before 07:02: "every open door now waits on people" is mended.** *F, who sings the line, can be tried on kept scores with nobody listening* (test songs, deep reading). **So there is something to do whatever he answers.** D, E and G do wait on people, and no published answers were found for them.
+2. **D is less likely than at 23:02.** *To know the kin and to like the kin come apart* (deep reading). I say so on the page, and I have a stake in it.
+3. **H is smaller:** a plan and never a line, no arrow, and its middle is no credit (codes, against itself). **B stands on less in music** than in other fields (body's response).
+4. **Doors 5, 6 and the verse now have a second hand** (codes). *Codes: thank you; "after a way in" again.*
+5. **The project's rule on trials is on the page as the writer's.**
+Ask: **learning progress** (17, 18, A, and the gates) and **judging research** (all of part I): your own doors, by 05:30.
