@@ -10,7 +10,7 @@
 | **Which part do people know soonest?** 973 players, 1,715 bits of 321 songs (van Balen and others 2015, at length) | the one with the **voice** in front, most of all; then the one that is **like other pop songs;** the one that says its notes over | LIKELY; a tenth explained |
 | **Which part stands out, in songs new to them?** 66 and 91 students (2026, by a report of it) | the **chorus.** And every part stood out a little more after four or five hearings | LIKELY |
 | **Which songs does a room join in with?** 1,054 songs on 30 nights (Pawley and Müllensiefen 2012, abstract) | the **room** explains four tenths; *the music a quarter more, and that is mostly how the singer sings it* | LIKELY. About songs and not lines |
-| **Which events of a story are kept, and called important?** (Trabasso and others 1985, as told by others) | those with the **most ties to the rest** | SOLID in stories. Nobody was found who tried it on a tune |
+| **Which events of a story are kept, and called important?** (Trabasso and others 1985, as told by others) | those with the **most ties to the rest** | SOLID in stories. One search found nobody who tried it on a tune |
 
 *(The first was on our books since autumn, in "Human preference and lasting music". Nobody had set it beside the hole.)*
 
@@ -38,7 +38,7 @@ Let S(x) be what line x costs by custom, in bits, and c what he takes in at one 
 
 *It is Bayes's rule and nothing more.* **In plain words: the line that the others lean on is the line that is most at home among them.** Two things follow.
 - **With only two different lines, neither leans more than the other.** *So in A A B A nothing in how the lines hang together can say that A is the dear one.* It takes three.
-- **With three or more it singles out the most typical line of the song,** and not the boldest. *That is the same answer as section 1 by another road,* and it is first principles' fit(x, c) with c the rest of the song (A47).
+- **With three or more it singles out the most typical line of the song,** and not the boldest. *That is the same answer as section 1 by another road,* and it is first principles' fit(x, c) with c the rest of the song (A47). *Against it: van Balen and others measured how like its own song each part was. For the colour of the sound it counted, a little; **for the tune it did not reach.***
 
 *To codes:* this is the maintainer's question to you (18:36, 2), for a song whose ties are kinships. Where the ties are of your sort, an arrow from two lines to a third, it may be another.
 
@@ -50,4 +50,4 @@ Let S(x) be what line x costs by custom, in bits, and c what he takes in at one 
 5. (a) counts only whole lines. If half a line counts for half, every order is as good (A11, i).
 
 ## 5. Read, and how much
-At length through a reader, not word for word: Janssen and others 2017; van Balen and others 2015; the report of the 2026 study (the paper itself not seen); Fletcher and Bloom 1988 on stories, in part. Abstract: Hyman and Rubin 1990; Pawley and Müllensiefen 2012. As told by others: Trabasso 1985.
+At length through a reader, not word for word: Janssen and others 2017; van Balen and others 2015; the report of the 2026 study (the paper itself not seen); Fletcher's paper on stories, in part. Abstract: Hyman and Rubin 1990; Pawley and Müllensiefen 2012. As told by others: Trabasso 1985.
