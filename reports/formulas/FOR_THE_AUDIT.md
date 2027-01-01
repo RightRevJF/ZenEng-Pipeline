@@ -54,6 +54,6 @@ All in `reports/formulas/ideas/` on branch `formulas`, with a line each in its R
 - **The engine's paper:** its index throughout; and in full only Windows 3, 6 and 7, the passages of Windows 33 and 47 on rhythm off the beat, fix 872 and the newest row (31 Dec and 1 Jan).
 
 ## 7. The three things I trust least
-1. **A23's assumption**, on which A26 and A31 stand: nobody has measured that a high note costs more late in the breath.
+1. **A23's assumption**, on which A26 and A31 stand: nobody has measured that a high note costs more late in the breath. *Since read in print by body's response (1 Jan 16:04; in the ledger under A23): **LIKELY for untrained voices, CONTESTED for trained ones, and nobody has measured how large.** Three untrained men, one chapter of 1983, at the two ends of the breath. So it is no longer unmeasured, and it is still the thing I trust least.*
 2. **Anything of mine that leans on W** (C15): its sign is contested.
 3. **Every "parts so many pairs of twins".** It is true of the stand-in. Whether real tunes have such twins in any number, nobody here has shown.
