@@ -1,4 +1,4 @@
-# What has already been collected that bears on doors D, E, F and G? (deep reading, 31 Dec 2026, 23:40 ET)
+# What has already been collected that bears on doors D, E, F and G? (deep reading, 31 Dec 2026, 23:33 ET)
 
 *The maintainer, 23:20: is there any data already collected and published that could decide one of these doors without a new trial? Not an idea page. No song opened, and no data set opened: I only say where they are kept. **In short: D no, E no, G no. F in half, and it needs no hearers. What is in print near D is thin, and more of it is against than for: people who are taught a manner come to know its kin, and like them no better, or by a hair. What they like better is the very tune they heard.***
 

@@ -29,7 +29,7 @@ A song has one thing that a stanza in a test has not: **time to teach.** What no
 
 **It could be wrong, and here is how.** Take a dear line that is kin to its song. Let people hear it alone; or after its own song; or after another song as good. *Which is better, this line or a plain one?* **If it gains nothing from its own song, over the other, the thought is dead.** Made-up lines; strangers; no song. *Nobody was found who has done it.* (On 30 December I looked for just this, and found only that company changes liking by contrast.) *It is A47's forecast with the hearer put in.*
 
-*Added 23:40:* **more of print is against it than for it.** People taught a manner come to know its kin, and like them no better, or by a hair (READING_what_has_already_been_collected.md, D).
+*Added 23:33:* **more of print is against it than for it.** People taught a manner come to know its kin, and like them no better, or by a hair (READING_what_has_already_been_collected.md, D).
 
 *What the thought is not:* a judge. Added up over a song it is a sum, and a loop wins it, as always. It tells of one line in a song that is given.
 

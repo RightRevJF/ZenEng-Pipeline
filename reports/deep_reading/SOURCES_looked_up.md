@@ -20,4 +20,4 @@
 | Loui and Wessel 2008; Loui, Wessel and Hudson Kam 2010 | taught a new scale, people know new tunes of the same make and like them no better | **read at length** (small groups, 12 to 24) |
 | Kathios and others 2024 | the oftener heard, the better liked; a changed end a little less; all open at osf.io/n84d5 | **read at length**; the data not opened |
 | Meredith 2018 (thesis) | tunes ending away from home are no better liked after many of them | **abstract read** |
-| Cantometrics (Wood and others 2022) | 5,776 songs marked on 37 points, who sings among them; zenodo 4898406 | **two thirds read**; the data not opened |
+| Cantometrics, the paper that gives the data out (PMC9629617) | 5,776 songs marked on 37 points, who sings among them; zenodo 4898406 | **two thirds read**; the data not opened |
