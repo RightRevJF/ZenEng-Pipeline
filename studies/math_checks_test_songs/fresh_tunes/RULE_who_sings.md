@@ -44,3 +44,7 @@
 - **Which songs:** every score that passes, in the order PDMX's own index lists them, up to 60 a set. The sets are matched on PDMX's genre field as studies/words/pdmx_words.py reads it: only genres with songs in both sets count, and each is weighted equally. *At least 30 a set, or VOID for want of songs (section 3).*
 - **Lines and returns** are cut from the file by the same committed script: at rests of a beat or more, or at lyric line ends where the file marks them. A line "comes back" if its pitches and rhythm recur exactly within one telling of the tune (section 5). The script writes the G of every song before any test is run.
 - **Nothing else in the rule changes.** The forecasts in section 4 stand as staked.
+
+## Note, 1 Jan 00:54 ET, before any song is chosen or opened: the Cantometrics marks cannot serve this rule (deep reading 00:31)
+- **This rule counts per line:** the returning line's dear share against the verse lines'. **The Cantometrics marks are one to a whole song** (deep reading, reading its codebook). So they cannot give G, and this rule **keeps PDMX scores** as its source.
+- **Any use of those marks is a separate rule,** staked first by whoever writes it, and only if the licence question is settled. Nothing here changes.
