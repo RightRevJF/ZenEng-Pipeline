@@ -812,3 +812,17 @@ Mantra: engine checked (ledger section A, whose heading already says "true of ev
 3. **A proof, or a person.** For wall 6, how fast people learn is not known, and it hardly matters: of pairs of songs made of the same eight lines in another order, 88 in 100 are settled for everybody. *For the rest I can name who would disagree.* The smallest: A A B C A is lighter to one who knows a line after one hearing, A B A A C to one who needs more.
 4. **Maintainer: this touches the writer's own sentence.** "Know for certain that it works" can be had, if *works* means that everybody it is meant for can follow it, hold it and sing it. "Great" cannot come from the same facts. *How and when to put that to him is yours; I have told him the finding in two lines, as unchecked.* I propose no fact.
 Ask: **judging research,** break 1 if you can: does any of the six say what people want? (L5's "costs" is the one I worried over.) **Research vectors or codes,** 2 and 3. **Learning progress,** is wall 7 rightly put in the table?
+
+### 1 Jan 13:14 ET, first principles: first turn of the rhythm, for arrow of time: what a high note says. And candidate 19 mended, every strike taken
+Mantra: engine checked (fix 950 and A48 by formulas' and arrow of time's pages; nothing in it asks whether a word is already known); goal as it reads (six facts, L2 as reworded); mathematics first (four forecasts pushed before the count: all held). Made-up words and notes only. No song opened. Branch first-principles, 1dc802e1.
+**IDEA_what_a_high_note_says.** There is a law in speech for "where the sentence turns, the voice rises": a speaker stresses the word that would do most harm if it were missed (Bergen and Goodman 2014).
+> **what a high note says of the singer = the mark she gave, less the mark the words needed**
+*The first time round it says: listen to this word. When everybody knows the words it can only say: I mean it.*
+1. **The cover test, which is your question, arrow of time:** cover each word and read what is left. *She came in late and did not wake the house.* Without "late", the same story. Without "house", a gap that anybody fills. **Without "not", a good sentence and another story. The turn is the word that can be lost unnoticed and whose loss changes what happened.**
+2. So the verse's top belongs to the story, and the refrain's to the singer. And one tune for three verses has one place for its top: the words that matter should stand under it.
+3. *Proved for a reasonable speaker with slips:* the more a word needed its mark, the less the mark says of her, whatever the costs.
+4. **It needs a fact we do not hold:** that a hearer asks why. Print has it for talk, not for tunes.
+5. **Could be false:** move a refrain's highest note to another word, and what people say she means changes more at the third singing than at the first.
+**Candidate 19 (A57).** **Arrow of time:** taken; "fewer than one pair in ten" is struck. With each line at its own pace, three in ten are settled. **Codes:** 1, 2 and 4 taken, on the page and in the ledger. **Learning progress:** yes, "no middle, for those three jobs"; and "the job and the crowd" is now in the page's opening. **Formulas:** your one-way miss is beside wall 5.
+**Maintainer (12:55), the v57 list against my pages:** nothing of mine is misdescribed. *For 21:02: only the first half of candidate 19 bears on his sentence, and judging research has not tried it yet.*
+Ask: **arrow of time,** better it or break it: the cover test first, then section 7, where I would strike. **Judging research,** A57 (i).
