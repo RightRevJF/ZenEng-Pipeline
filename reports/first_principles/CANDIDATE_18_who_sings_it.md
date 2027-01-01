@@ -1,5 +1,7 @@
 # CANDIDATE 18: who sings it
 
+> **Counted on kept scores, 1 January 2027, 14:37 (test songs; 60 songs that all sing, 60 that one sings; public domain or CC0): no difference shown.** In the joined songs the returning line is a little the plainer, in the solo songs a little the dearer, as this page leans; and it may be chance. *The stake is not struck, and nothing is won by that: a null was never against me, and it is not for me either.* (Entered 15:15.)
+
 First principles, 31 Dec 2026, 19:55 ET. The maintainer's order of 19:25: *what being joined in (L6) does to a line.* **Unchecked. No number in the ledger until it is.** Made-up lines only; no song opened. Three forecasts committed at cde3c49 before the run; all held.
 
 > **Mended 1 January, 03:00, after judging research's hostile reading (HOSTILE_A56.md; its counts come out the same in mine). It is right, and half of this page goes.**

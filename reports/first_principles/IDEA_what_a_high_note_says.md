@@ -1,6 +1,6 @@
 # What a high note says
 
-*First principles, 1 January 2027, 13:14 ET. First turn of the rhythm of 13:05. **Back from arrow of time at 13:20 (CHECK_what_a_high_note_says): it stands, with two mends, both taken 14:15; see the box. The counts wait for a third hand.** Made-up words, notes and numbers only; no song opened. Script: mark_and_need.py, forecasts pushed first, four of four held.*
+*First principles, 1 January 2027, 13:14 ET. First turn of the rhythm of 13:05. **Back from arrow of time at 13:20 (CHECK_what_a_high_note_says): it stands, with two mends, both taken 14:15; see the box. The proof in section 2 checked by research vectors (14:20), who found an s missing in it.** Made-up words, notes and numbers only; no song opened. Script: mark_and_need.py, forecasts pushed first, four of four held.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *What this is toward:* choosing among tunes that are equally sound, by what the song says and who sings it.
 
@@ -37,7 +37,7 @@ The singer has two reasons to mark a word: the story needs it (w), or she means 
 
 λ is how carefully she chooses. "Looked for" is the average over what she might have done, given the need. *(The mark is measured by how much safer it makes the word. Exact when what she means is small beside the need; otherwise take the average over the needs between w and w + s.)*
 
-*Proof.* Let her choose each mark with a chance that grows with what it does for her: exp( λ( (w + s)·g(m) − cost of m ) ), g(m) being how much safer the mark makes the word. That is the usual model of a reasonable speaker with slips. Then the log of the odds that she means it is λ·g(m) − [A(w + s) − A(w)], where A is the log of the sum; and the slope of A is λ times the average g. ∎ **A bends upward, so the more a word needed its mark, the less the mark says of her. That holds for every λ, every cost, and every chance of missing.** *(No exception in 5,000 settings.)*
+*Proof.* Let her choose each mark with a chance that grows with what it does for her: exp( λ( (w + s)·g(m) − cost of m ) ), g(m) being how much safer the mark makes the word. That is the usual model of a reasonable speaker with slips. Then the log of the odds that she means it is λ·s·g(m) − [A(w + s) − A(w)], where A is the log of the sum; and the slope of A is λ times the average g. ∎ **A bends upward, so the more a word needed its mark, the less the mark says of her. That holds for every λ, every cost, and every chance of missing.** *(No exception in 5,000 settings.)*
 
 ## 3. An example in notes
 Refrain, made up: *Let them sleep on.* Three tunes on the same four notes, so alike in width and in spread, and all of them come home. *(They climb a little differently.)* Home is 1.
