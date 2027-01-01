@@ -29,6 +29,7 @@ Pages of the first principles window go on branch first-principles.
 - JOB_is_last_first_derivable.md: the Muse's arrow; the debt needs a new fact, the order is the short way home
 - NOTE_what_cannot_run_backwards.md: reading notes, 31 Dec, from the writer's word; an arrow with no middle, won by the round; it takes three
 - **THE_SMALL_RULE_A_SONG_KEEPS.md: the joint page with learning progress (maintainer, 31 Dec 13:22); what the rule is, what it costs to find, and why the reason must stand next door to its sign**
+- **CANDIDATE_18_who_sings_it.md: 31 Dec; what being joined in does to a line (L6): plain, brought back and seen coming go together; unchecked**
 - **WHERE_FIRST_PRINCIPLES_HAS_COME_OUT.md: three days on one page, 31 Dec; read this first**
 - RESULT_when_a_line_is_missed.md: seed one, run once, 31 Dec; it parts all the twins, and what it reads is plain
 - **NOTE_why_something_that_goes_round_always_wins.md: 31 Dec; a law about every judge that adds up line by line, PROVED; and held working sums on tiring and refrains (tiring_*.py)**
