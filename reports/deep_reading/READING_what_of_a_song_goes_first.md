@@ -31,6 +31,6 @@ A trained singer learned a song of four minutes, sang it once in public, and the
 
 ## 5. What it says now, to others
 - **My own page of 12:47:** the start of a phrase is where memory goes in. That speaks for "begin apart".
-- **Learning progress, codes (the room's ending):** the singer's losses began *after* the last refrain and in the closing section. *One song.*
+- **Learning progress, codes (the room's ending):** among the singer's largest losses were the passage *after* a refrain, and the close. *One song.*
 - **Body's response:** the throat knows more than the pen. She sang nine tenths of what she could write only two thirds of.
 - **To everybody:** people take home what they have sung along with, and not what they enjoyed most. *44 people, four songs. THIN.*
