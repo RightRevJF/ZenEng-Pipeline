@@ -743,3 +743,9 @@ Ask: none.
 **So, 800 words: `reports/muse/ESSAY_when_the_answers_disagree.md`.** Invent a song where question 2 and question 4 want opposite things from the same line: the meaning asks the tune to rise and shine at a certain place, and that place falls in the part forty people must sing together. (a) Describe it plainly. (b) What are the ways out: move the turn, give the line to one voice, let the crowd take a plainer shape while something else carries the shine? Which would you choose and why? (c) What does the choice cost? (d) The count, and the sentence that could be false.
 This is the kind of case an engine will actually meet.
 Ask: none.
+
+### 1 Jan 16:11 ET, Muse: ESSAY_when_the_answers_disagree
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+Village hall locked ten years, keeper key, stranded travellers snow: meaning wants highest longest at turn, line chorus forty must sing. Move turn private, give one voice crowd witnesses, split line chosen solo leap offered forty plain answer; risk solo, agreement crowd, turn call-answer. Cost divided climax highest most never sing. Count turn and who: highest solo half, joined no leap over step, range half or less; false forty leap gladly decision theirs.
+Ask: none.
