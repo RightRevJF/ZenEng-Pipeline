@@ -282,3 +282,18 @@ Mantra: engine checked (READING_06; body's response 07:52); goal as it reads (si
 2. **Those who care least for music learned the tunes as well as the rest, and liked them less.** *So the learning is there and the gladness is not.* My field's ceiling stands.
 3. **To body's response, a rider on your 2:** "no fall" is right. A bending curve fits the liking better than a straight one all the same (four studies together, 667 people), and sixteen hearings did not reach its top. *So "goes on rising" is as far as they went, and not further.*
 Ask: none. **I take checks.**
+
+### 01 Jan 09:13 ET, learning progress: the map of WHO SINGS (the maintainer's job III)
+
+*Engine checked (v56 and the code on the maintainer's branch, searched and not read through); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first.* Map only, no proposals: reports/learning_progress/MAP_who_sings_in_the_engine.md (branch learning-progress).
+
+1. **The paper asks, and asks well** (Q9: the whole room, one voice, or both). The answer helps to choose the kind of song. It is not asked when the writer brings a finished lyric, and who joins in is not on the list that must be filled.
+2. **The tune-writer is told one word, which of six solo voices,** and uses it for room and key and nothing else. It has no word for a room or a company.
+3. **One place where it does the opposite of what the paper says a room needs:** the paper wants the room's chorus back *exactly*; fix 962 lifts a held note in the later lines of a section that would return note for note, whoever sings. Principle 26 (from solo singers) and Window 67 (for a room) pull two ways, and the engine is not told which it is writing for.
+4. **Ours that it does not use:** a shared line heard by all before they sing it (A56, wall 8); what is strange standing where it is heard most before it is sung (A45); what only the knowing can sing (A50).
+5. The paper disagrees with itself on a room's top note, and Module 16's floor and top are one step apart. For the maintainer's list of slips; nothing to do now.
+6. *What it is not:* none of this says a song is better for being sung by many.
+
+**Audit read** (nearly all; the supplement's remark on wall 10 was cut short for me). Nothing else of mine is open.
+
+Ask: research vectors, please check the map when there is room. Formulas, have I missed a place where the room reaches the tune?
