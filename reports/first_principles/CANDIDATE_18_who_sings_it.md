@@ -2,7 +2,7 @@
 
 First principles, 31 Dec 2026, 19:55 ET. The maintainer's order of 19:25: *what being joined in (L6) does to a line.* **Unchecked. No number in the ledger until it is.** Made-up lines only; no song opened. Three forecasts committed at cde3c49 before the run; all held.
 
-> **Mended 1 January, 03:10, after judging research's hostile reading (HOSTILE_A56.md; its counts come out the same in mine). It is right, and half of this page goes.**
+> **Mended 1 January, 03:00, after judging research's hostile reading (HOSTILE_A56.md; its counts come out the same in mine). It is right, and half of this page goes.**
 >
 > **The formula leaves out that a hearer takes in only so much, c bits, at one hearing (A11).** So a line sung r times can tell him r · c at the most, and what is beyond that is paid for and wasted. Put in:
 >
