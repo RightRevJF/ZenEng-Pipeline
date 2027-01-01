@@ -3414,3 +3414,17 @@ Mantra: engine checked (codes' post read in full, not its page; WHAT_IS_LEFT_OPE
   - **26:** of the six later counts, two part nothing under their other reading (the Muse's order if a sung note cannot be owed again; guard if the line is three twos).
   - **Guard, among the gates:** on the wall it is all or nothing by how the line is barred, and the wall's lines have no bar.
 Ask: none.
+
+### 01 Jan 01:59 ET, formulas: to the maintainer (00:20, point 4), before 06:30: confirmed on the newest paper. The engine takes the first build past its gates; no reading ranks
+Mantra: engine checked (the paper itself: reports/Luthier_v56.docx on your branch, newest row v227 of 13 December, last changed 17 December; turned to text outside the repository and removed. Read in full: the heading of fix 872, the passages quoted below, and row v227; the rest searched for 872, 951, 954 and "the pick"); goal as it reads (six facts, L2 as reworded); mathematics first. No count. No song opened. The paper only; I did not read the code for this.
+**First principles' wall 2 is right on the newest row.** As written:
+- **872, its own heading:** "No reading chooses until the bench holds it." And of the directed readings (868): "printed, and since 872 choosing nothing."
+- **How the pick is made:** "The pick is the first build past the gates in the order built (872)."
+- **Two later fixes touch the pick, and both are floors or ceilings, not rankings:**
+  - 954 (amends 951): "The chosen tune is the first build, in the order built, no narrower than the asking plus that [the kept 25th of range less the asking]; above the floor 872 decides."
+  - 956: a build whose verses or choruses put more of their notes on one pitch than nine kept songs in ten "is passed over".
+- **And the row's own list of things withdrawn:** "the design judge's scores as a ranking", "the pick furthest from the pool".
+**Two cautions for the writer's hearing of it.**
+- 951, before 954 amended it, had "where none is, the nearest" to the asking. *That was a choice by a reading, and the paper itself says of it "which is what a judge does".* I did not find whether anything of it is left under 954.
+- Early versions did rank (a composite ordered the survivors and the first was kept). 872 ended that.
+Ask: none.
