@@ -1,0 +1,31 @@
+Q1 dear pairs, price 1, M = 20
+  all, once          2.3
+  one, once          7.1
+  one, three times   6.4
+  all, three times   0.3
+  top (t = 0): 7.50
+Q2 the free end
+  one sings once before    20: dear pairs 7.15, H 6.57 nats = 9.48 bits (all 720 evenly: 9.49 bits)
+  one sings once before   200: dear pairs 7.46, H 6.58 nats = 9.49 bits (all 720 evenly: 9.49 bits)
+  one sings once before  2000: dear pairs 7.50, H 6.58 nats = 9.49 bits (all 720 evenly: 9.49 bits)
+  one sings once before 20000: dear pairs 7.50, H 6.58 nats = 9.49 bits (all 720 evenly: 9.49 bits)
+Q3 the roof put in: M = 20, theta = 1; solo once against solo three times
+  c = 0.2 nats (0.29 bits): once 0.03 pairs, H 0.20; three times 0.13 pairs, H 0.60; three times DEARER
+  c = 0.5 nats (0.72 bits): once 0.10 pairs, H 0.50; three times 0.43 pairs, H 1.50; three times DEARER
+  c = 1.0 nats (1.44 bits): once 0.25 pairs, H 1.00; three times 1.20 pairs, H 3.00; three times DEARER
+  c = 1.5 nats (2.16 bits): once 0.43 pairs, H 1.50; three times 2.43 pairs, H 4.50; three times DEARER
+  c = 2.0 nats (2.89 bits): once 0.65 pairs, H 2.00; three times 4.69 pairs, H 6.00; three times DEARER
+  c = 2.5 nats (3.61 bits): once 0.91 pairs, H 2.50; three times 6.45 pairs, H 6.50; three times DEARER
+  c = 3.0 nats (4.33 bits): once 1.20 pairs, H 3.00; three times 6.45 pairs, H 6.50; three times DEARER
+  c = 4.0 nats (5.77 bits): once 1.96 pairs, H 4.00; three times 6.45 pairs, H 6.50; three times DEARER
+  c = 6.0 nats (8.66 bits): once 4.69 pairs, H 6.00; three times 6.45 pairs, H 6.50; three times DEARER
+  c = 6.6 nats (9.52 bits): once 7.15 pairs, H 6.57; three times 6.45 pairs, H 6.50; once dearer or equal
+  c = 8.0 nats (11.54 bits): once 7.15 pairs, H 6.57; three times 6.45 pairs, H 6.50; once dearer or equal
+  the sign turns back (once dearer again) from c = 6.6 nats
+  and the joined line: all, once, with the roof at c = 1 nat: 0.25 pairs; all, three times: 0.26
+  verse solo once against joined refrain three times, c = 1 nat: 0.25 against 0.26
+Q4 M - 1 for M, at M = 20
+  all, once          M 2.32   M-1 2.17
+  one, once          M 7.15   M-1 7.13
+  one, three times   M 6.45   M-1 6.39
+  all, three times   M 0.26   M-1 0.22

@@ -1,0 +1,97 @@
+forms: k=2 10  k=3 280  k=4 15400
+
+P1 C13 reproduced
+ k 2 a 0 lam 0.3 ['AABBAB'] 1 plan
+ k 2 a 0 lam 0.6 ['AABBAB'] 1 plan
+ k 2 a 0 lam 0.9 ['AABBAB'] 1 plan
+ k 2 a 0.05 lam 0.3 ['AABBAB'] 1 plan
+ k 2 a 0.05 lam 0.6 ['AABBAB'] 1 plan
+ k 2 a 0.05 lam 0.9 ['AABBAB'] 1 plan
+ k 2 a 0.5 lam 0.3 ['AABBAB'] 1 plan
+ k 2 a 0.5 lam 0.6 ['AABBAB'] 1 plan
+ k 2 a 0.5 lam 0.9 ['AABBAB'] 1 plan
+ k 3 a 0 lam 0.3 ['AABBCCABC'] 1 plan
+ k 3 a 0 lam 0.6 ['AABBCCABC'] 1 plan
+ k 3 a 0 lam 0.9 ['AABBCCABC'] 1 plan
+ k 3 a 0.05 lam 0.3 ['AABBCCABC'] 1 plan
+ k 3 a 0.05 lam 0.6 ['AABBCCABC'] 1 plan
+ k 3 a 0.05 lam 0.9 ['AABBCCABC'] 1 plan
+ k 3 a 0.5 lam 0.3 ['AABBCCABC'] 1 plan
+ k 3 a 0.5 lam 0.6 ['AABBCCABC'] 1 plan
+ k 3 a 0.5 lam 0.9 ['AABBCCABC'] 1 plan
+ k 4 a 0 lam 0.3 ['AABBCCDDABCD'] 1 plan
+ k 4 a 0 lam 0.6 ['AABBCCDDABCD'] 1 plan
+ k 4 a 0 lam 0.9 ['AABBCCDDABCD'] 1 plan
+ k 4 a 0.05 lam 0.3 ['AABBCCDDABCD'] 1 plan
+ k 4 a 0.05 lam 0.6 ['AABBCCDDABCD'] 1 plan
+ k 4 a 0.05 lam 0.9 ['AABBCCDDABCD'] 1 plan
+ k 4 a 0.5 lam 0.3 ['AABBCCDDABCD'] 1 plan
+ k 4 a 0.5 lam 0.6 ['AABBCCDDABCD'] 1 plan
+ k 4 a 0.5 lam 0.9 ['AABBCCDDABCD'] 1 plan
+
+P2 random u non-increasing, v increasing strictly concave
+ k 3 draws 2000 not the plan alone: 0 
+ k 4 draws 300 not the plan alone: 0 
+
+P3 the first return tires by d times the later law: u = 1 - d*lam**g, v = 1 - lam**g
+ research vectors' F4b reproduced: ['ABABCCABC']
+ k 2 lam 0.3 d* = 0.150 (u(1) = 0.955 of u(oo)) just past: ['ABABAB']  at d=1: ['ABABAB'] 1
+ k 2 lam 0.6 d* = 0.300 (u(1) = 0.820 of u(oo)) just past: ['ABABAB']  at d=1: ['ABABAB'] 1
+ k 2 lam 0.9 d* = 0.450 (u(1) = 0.595 of u(oo)) just past: ['ABABAB']  at d=1: ['ABABAB'] 1
+ k 3 lam 0.3 d* = 0.013 (u(1) = 0.996 of u(oo)) just past: ['ABABCCABC']  at d=1: ['ABCABCABC'] 1
+ k 3 lam 0.6 d* = 0.108 (u(1) = 0.935 of u(oo)) just past: ['ABABCCABC']  at d=1: ['ABCABCABC'] 1
+ k 3 lam 0.9 d* = 0.364 (u(1) = 0.672 of u(oo)) just past: ['ABABCCABC']  at d=1: ['ABCABCABC'] 1
+ k 4 lam 0.3 d* = 0.001 (u(1) = 1.000 of u(oo)) just past: ['ABABCCDDABCD']  at d=1: ['ABCDABCDABCD'] 1
+ k 4 lam 0.6 d* = 0.039 (u(1) = 0.977 of u(oo)) just past: ['ABABCCDDABCD']  at d=1: ['ABCDABCDABCD'] 1
+ k 4 lam 0.9 d* = 0.295 (u(1) = 0.734 of u(oo)) just past: ['ABABCCDDABCD']  at d=1: ['ABCDABCDABCD'] 1
+ u(1) = 1 - e, u(g >= 2) = 1; v = c(1 - lam**g): largest e that keeps the plan
+  k 3 lam 0.3 [(0.1, 0.0003), (1, 0.0028), (10, 0.0283)]
+  k 3 lam 0.6 [(0.1, 0.0026), (1, 0.0259), (10, 0.2592)]
+  k 3 lam 0.9 [(0.1, 0.0033), (1, 0.0328), (10, 0.328)]
+
+P4 the arrow identity
+ largest miss over 200 random forms and laws: 1.7763568394002505e-15
+
+P5 flat third (second 1 at once else 0; third 1 if gap >= 2 else 0)
+ k 2 1 winners
+ k 3 5 winners
+ k 4 36 winners
+
+P6 page 4's law (tiredness adds up over all earlier singings)
+ k 2 second exempt a 0 lam 0.3 ['AABBAB'] 1
+ k 2 second exempt a 0 lam 0.6 ['AABBAB'] 1
+ k 2 second exempt a 0 lam 0.9 ['AABBBA'] 1
+ k 2 second exempt a 0.5 lam 0.3 ['AABBAB'] 1
+ k 2 second exempt a 0.5 lam 0.6 ['AABBAB'] 1
+ k 2 second exempt a 0.5 lam 0.9 ['AABBBA'] 1
+ k 2 second tires a 0 lam 0.3 ['ABABAB'] 1
+ k 2 second tires a 0 lam 0.6 ['ABABAB'] 1
+ k 2 second tires a 0 lam 0.9 ['ABABBA'] 1
+ k 2 second tires a 0.5 lam 0.3 ['ABABAB'] 1
+ k 2 second tires a 0.5 lam 0.6 ['AABBAB'] 1
+ k 2 second tires a 0.5 lam 0.9 ['AABBBA'] 1
+ k 3 second exempt a 0 lam 0.3 ['AABBCCABC'] 1
+ k 3 second exempt a 0 lam 0.6 ['AABBCCABC'] 1
+ k 3 second exempt a 0 lam 0.9 ['AABBCCCBA'] 1
+ k 3 second exempt a 0.5 lam 0.3 ['AABBCCABC'] 1
+ k 3 second exempt a 0.5 lam 0.6 ['AABBCCABC'] 1
+ k 3 second exempt a 0.5 lam 0.9 ['AABBCCCBA'] 1
+ k 3 second tires a 0 lam 0.3 ['ABCABCABC'] 1
+ k 3 second tires a 0 lam 0.6 ['ABCABCABC'] 1
+ k 3 second tires a 0 lam 0.9 ['ABCABCCBA'] 1
+ k 3 second tires a 0.5 lam 0.3 ['ABCABCABC'] 1
+ k 3 second tires a 0.5 lam 0.6 ['AABBCCABC'] 1
+ k 3 second tires a 0.5 lam 0.9 ['AABBCCCBA'] 1
+
+P7 four hearings a line, the fourth paid as the third
+ k 2 lam 0.3 ['AABBABAB'] 1
+ k 2 lam 0.6 ['AABBABAB'] 1
+ k 2 lam 0.9 ['AABBABAB'] 1
+ k 3 lam 0.3 ['AABBCCABCABC'] 1
+ k 3 lam 0.6 ['AABBCCABCABC'] 1
+ k 3 lam 0.9 ['AABBCCABCABC'] 1
+
+P8 plan minus round, per line, C13 law a = .05
+ lam 0.3 [(2, 0.042), (3, 0.0281), (4, 0.0198), (6, 0.0155), (8, 0.0151), (12, 0.015)]
+ lam 0.6 [(2, 0.084), (3, 0.0941), (4, 0.0826), (6, 0.0558), (8, 0.0408), (12, 0.0316)]
+ lam 0.9 [(2, 0.045), (3, 0.079), (4, 0.1042), (6, 0.1348), (8, 0.1475), (12, 0.1444)]
