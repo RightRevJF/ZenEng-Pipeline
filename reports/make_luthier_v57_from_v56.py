@@ -104,6 +104,37 @@ sub_cells("Syncopated mid-range patterns introduce moderate syncopation at the s
           "Syncopated mid-range patterns introduce a middling amount of syncopation",
           "the pattern table row", 1)
 
+# ---------- nine more places, found by formulas (V57_PART1_places_missed.md, 1 Jan 14:57) ----------
+# fix 988
+sub_cells("Design spec: Identify the synchronization channel the song targets before setting tempo. Songs at hybrid tempo (80–100 BPM) must make a structural commitment: cardiac channel or motor channel takes priority. Serving both simultaneously produces a song that satisfies neither.",
+          "Design spec: Decide which tempo convention the song follows before setting tempo. Songs at a middle tempo (80–100 BPM) should commit to one: slow and long-phrased, or motor. This is the engine's working convention and a craft judgement, not a finding about the heart (fix 988).",
+          "Window 7, the design line", 1)
+sub_cells("70–100 BPM cardiac", "70–100 BPM slow convention", "the anthem types table", 1)
+sub_cells("65–90 BPM cardiac channel", "65–90 BPM slow convention", "the love subtypes table (a)", 1)
+sub_cells("65–85 BPM cardiac channel", "65–85 BPM slow convention", "the love subtypes table (b)", 1)
+sub_cells("Which synchronization channel?", "Which tempo convention?", "workflow step 5", 1)
+# fix 989
+sub(par_with("The shuffle rhythm activates the basal ganglia, dorsal striatum, and motor cortex"),
+    "The blues shuffle is precisely calibrated medium syncopation: the long-short division creates the prediction error density that maximizes motor reward without disrupting",
+    "The blues shuffle is syncopated in a middling way: the long-short division is said to create a prediction error density that gives motor reward (whether a middling amount gives the most is contested for real music: fix 989) without disrupting",
+    "Window 15, the neurochemistry")
+sub_cells("NEW IN V18 — Grounded in Witek et al. (2014, PLOS ONE). The Wundt curve applied to rhythm.",
+          "NEW IN V18 — Drawn from Witek et al. (2014, PLOS ONE): a curve found for fifty laboratory drum breaks and contested for real music (this paper's own Window 90; Senn and others 2024; fix 989).",
+          "Module 15, its head", 1)
+sub(par_with("The groove song's primary payload is the pleasurable urge to move."),
+    "The relationship between syncopation and groove follows an inverted-U curve (Witek et al., 2014)",
+    "In some laboratory sets the relationship between syncopation and groove follows an inverted-U curve (Witek et al., 2014); it is small and linear in real drum patterns (Window 90) and contested (fix 989)",
+    "Module 15, the groove song")
+sub_cells("positions the blues at the medium-syncopation groove peak (Witek 2014)",
+          "gives the blues a middling amount of syncopation (whether that is a peak is contested: fix 989)",
+          "Module 21.6, the blues template", 1)
+sub_cells("Definitive empirical study of inverted-U between syncopation and groove. Direct basis for Module 15 Groove and Groove Sweet Spot.",
+          "The first empirical study of an inverted U between syncopation and groove, on fifty drum breaks; later work has not confirmed it for real music (fix 989). Source for Module 15 Groove.",
+          "the reference list, row 68", 1)
+sub_cells("Establishes the inverted-U relationship between syncopation and groove; grounds the blues shuffle’s position at the medium-syncopation peak. Window 15.",
+          "Reports an inverted-U relationship between syncopation and groove in a laboratory set; contested for real music (fix 989). Window 15.",
+          "the blues citations", 1)
+
 d.save("Luthier_v57_draft.docx")
 print(len(changed), "places changed:")
 for w in changed: print(" -", w)
