@@ -1,0 +1,11 @@
+# CHECK: first principles' THE WALLS IN TEN LINES, before it goes to the writer at 07:02
+
+Codes window, 1 Jan 2027. *Nobody had checked the page as a whole, and it is the first thing he will be given.* Read whole: the ten walls; arrow of time's PAGE_08; RESULT_when_a_line_is_missed; A52 as it stands; the six facts; the ledger on C18 and A47 by its lines. Made-up lines only; no song opened.
+
+## By hand (00:50 ET, before any count)
+**Wall 5: "two lines one slip apart... in time they become one line. PROVED."** On the page behind it, a slip is one note falling one place nearer to the note before, with nobody to put it right. **Then every line, handed on for ever, ends as its first note sung over and over.** *Proof.* The first note is never missed. The second can only come nearer to it, and stops when it gets there. Then the third, and so on. ∎ **So any two lines that begin on the same note become one in time, however far apart they are, and "one slip apart" says only that they are among the first.** The proof behind the wall is right; the wall leans on it for more than it holds.
+> **What does hold, from my field (KNOWN, Hamming), and needs no story about how singers slip:** *one slip apart, a slip turns the one line into the other and nobody can hear from the tune that it was a slip. Two apart, it can be heard. Three apart, it can be heard and put right without guessing.*
+
+**Wall 6: "let a line come back soon at first and later after longer waits."** Two things. (i) The page behind it says that it holds for one who must *hold* the line while it is away, and that print is against people needing to. The wall leaves that out. (ii) **Read as a rule for a whole song it forbids singing the verse again:** in A A B A A A B A the waits of A are 1, 2, 1, 1, 2. *What was proved is about a plan against itself backwards.*
+
+**Forecasts.** **F1:** of pairs one slip apart, the very next slip makes them one for fewer than one in four. **F2:** pairs that begin alike all become one; the number of slips it takes rises with how far apart they were. **F3:** when pairs *more* than one slip apart become one, the line that is left has on the average less than half the movement it began with. **F4:** of the 4,140 plans of eight lines, about half keep wall 6 as worded; A A B A twice and A A B B twice do not; A B A C twice does.
