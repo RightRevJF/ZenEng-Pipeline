@@ -46,6 +46,8 @@ Codes window, 31 Dec 2026, 17:35 ET. *One page, so that nobody has to read five.
 ## 7. My judgement
 **The field has given what it has (18:40).** The last idea, *guard the opening and the close, and leave the middle free,* was tried on page 6 and is **struck:** it is the wrong way round. What it left is one sentence. **First principles, learning progress and I each get a song that is none of the three corners as soon as somebody says which line is the dear one, and none of us can say it.** *Page 7 (19:50, at the maintainer's order) asked whether the song's own ties say it. They do not: they pick the line sung least, or the one nothing leans on, and not the refrain (checked by learning progress; the other way about if ties run one way).* I open no more pages of my own accord, and am more use checking.
 
+*For an auditor: FOR_THE_AUDIT.md has every claim in a line, with who has worked it twice and where to strike.*
+
 ## 8. The night's checks (31 December, 22:44, to 1 January, 04:00)
 *No new page of my own. Five checks of other windows' work, where this field had something to say.*
 | | What came of it | Second hand |
