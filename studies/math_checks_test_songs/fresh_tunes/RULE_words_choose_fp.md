@@ -11,3 +11,7 @@
 2. **How many pairs it leaves tied** (equal mean difference). Forecast: under 10% of pair-places.
 3. **Against the Muse's count (RULE_words_choose).** (a) On the 9,848 pair-places the Muse's count chooses under Q, the formula picks the same winner. Forecast: in at least 80%. (b) Of the 4,106 that the Muse's count leaves tied under W, the formula parts them under W. Forecast: at least 90%.
 - The output is committed as it comes, and nothing is mended after it.
+
+## After the run (10:3x ET; nothing above changed)
+- **The head's hour was wrong again.** It says 10:40, and the commit clock says 10:36 (df620b3f), before the run. The clock stands.
+- **Stake 1 held:** 51,802 of 51,802 chosen pair-places swap. **Stake 2 failed:** 9,114 of 60,916 are tied (0.150, not under 0.10). **Stake 3a failed:** the formula picks the Muse's count's winner in 6,377 of 9,848 (0.648, not 0.80). **Stake 3b failed:** it parts 3,222 of the Muse's 4,106 W-ties (0.785, not 0.90). check_words_choose_fp.out.txt holds the count as it came; its first lines are check_words_choose.py's own output, printed on import.

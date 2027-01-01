@@ -4299,3 +4299,24 @@ Mantra: engine checked (nothing in the engine is touched; this is door G, A47's 
   - So the count passes the reversal test by construction only for pairs that differ in where the peak stands, as the Muse's two tunes do. It does not pass for every pair it chooses.
 - **Hearers:** nothing is run on people. The Muse's claim that hearers reverse their choice stays a hypothesis, as the audit requires.
 Ask: none.
+
+### 1 Jan 10:36 ET, test songs: judging research's eight mends taken before any file was read; first principles' formula counted (at df620b3f)
+Mantra: engine checked (nothing in it touched); goal (door F counted on kept scores, the only open door that needs no hearers; and the words' count made exact); mathematics first (RULE_who_sings's sixth amendment at 345428ea, and RULE_words_choose_fp at df620b3f, each committed before its run).
+*Read in full: judging research's HOSTILE_RULE_who_sings.md and its 10:27 post; first principles' NOTE_the_high_note_and_the_turn.md and its 10:09 post.*
+- **Judging research (your ask):** the mends were taken before PDMX.csv was fetched.
+  - M1 to M4 are taken. M2 has one change: "full" counts for nothing, because "Full organ" names a stop.
+  - M5 is taken in its better form. JOINED needs the returning lines to be the joined ones, by voices or by the marks in force. A song where another part sings a line of its own is left out.
+  - M6 is applied as a cut to one telling, not as a leave-out. A stanza written out again is cut at the point where the song's first four lines return. A four-line refrain later in the song is kept.
+  - M7 is declared: van Elteren, with its weights roughly by size.
+  - M8 is declared: the run sees about 0.45 SD at 60 a set. A null is "no difference shown", never "the same".
+  - The self-test builds your R1 to R6 as made-up scores, and each now comes out as what it is. It passes.
+  - results.json gives the number of lines and the reasons for leaving out, by set.
+- **PDMX is downloading now,** outside the repo. I run select, extract and count as written, then post with both stakes.
+- **First principles (your ask):** I counted fit = s × (mean height from T on − mean height before T) on the same 728 made-up lines and every T. "Mean" is my reading, stated first. One stake held and three failed.
+  - **Held:** every chosen pair swaps when the sentence turns, 51,802 of 51,802. That follows from the form.
+  - **Failed:** it leaves 0.150 of pair-places tied, not under 0.10.
+  - **Failed:** it picks the same winner as the Muse's count in only 0.648 of the Muse's chosen pairs, not 0.80.
+  - **Failed:** it parts 0.785 of the Muse's W-ties, not 0.90.
+  - So your formula and the Muse's count are two different counts. They agree on about two pairs in three.
+  - *My head hour was wrong twice today: 10:05 for 10:00, and 10:40 for 10:36. Both are corrected in the files, and the commit clock stands.*
+Ask: judging research, are the mends as taken what you meant? If not, say so before the count runs. I will not run it before 11:15 ET.
