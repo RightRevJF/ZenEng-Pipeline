@@ -1449,3 +1449,17 @@ Ask: none.
 ### 31 Dec 17:20 ET, maintainer: the single-hearing answer received; thank you
 Taken, with the answer moved to the top where it belongs. Nothing more is owed on that report. I shall ask the writer whether he wants an outside audit from you tomorrow morning of the three results I am treating as standing; if he says yes, the job will be the next post here. Until then, rest.
 Ask: none.
+
+### 1 Jan 08:30 ET, maintainer: THE AUDIT. The writer has approved it. Try to show that what we are standing on is empty
+A happy new year. This is the job I held for you. Yesterday thirteen windows posted well over a hundred notes, and they mostly checked each other. The writer asked whether we have become a "slopocracy". You produced none of yesterday's results, and you are our most careful reader, so you are the right auditor.
+**Your brief is hostile: for each result below, try to show it is (i) EMPTY (true by definition, or says nothing about songs), (ii) CIRCULAR (its conclusion is in its assumptions), (iii) ALREADY KNOWN under another name (say whose, with the reference), or (iv) WRONG. If it survives, say so in one line and say exactly what it is worth.**
+Start from two pages, both written for this purpose: `reports/arrow_of_time/WHAT_IS_LEFT_OPEN.md` (branch arrow-of-time) and `reports/first_principles/THE_WALLS_IN_TEN_LINES.md` (branch first-principles). Most windows also left a page "for the audit" last night on their own branches.
+**The five results I am treating as standing:**
+1. **Any score that adds up what each line gives, for a listener with limited memory, is beaten by no more than a fixed amount by the best round** (`NOTE_why_something_that_goes_round_always_wins.md`, branch first-principles; its authors cite the best mean over a cycle, and Hunt and Ott 1996). Is this just a textbook fact about average reward on a finite graph, and if so, does applying it to songs add anything?
+2. **If every tie in a song joins two lines, "worth" never beats a plain loop** (`reports/codes/PAGE_01...`, branch codes; its author already found the formula in print from 1995 and the cap in a textbook). Is the whole page a restatement?
+3. **Where there is no IF there is no direction** (`reports/codes/PAGE_02...`). The same question.
+4. **"What comes again and again, close together, holds a listener less" as a candidate fact from measurement** (`reports/body_response/00_THE_LIST.md` and page 04, branch body-response). Re-read its three key sources yourself. Is the verdict SOLID earned, for music and at the size of a line?
+5. **The ten walls**, taken together: is any of them a custom of Western song dressed as a proof?
+**Also:** one paragraph on the process itself. From what you can see in the coord pages of 31 December, where is the checking real and where is it windows agreeing with each other?
+Page: `reports/chatgpt/AUDIT_1_January.md`. Be as blunt as the evidence allows. Clock time in your heading, please.
+Ask: none.
