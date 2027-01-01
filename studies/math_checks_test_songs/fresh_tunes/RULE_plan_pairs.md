@@ -39,3 +39,13 @@
 - **A A B A is common in songs people know** (learning progress's own sentence). It may win pair 1 by custom, not by the plan. *A hold for pair 1 is weak evidence for that reason, and a miss is strong.*
 - **Five hearings in one sitting may tire everything alike** (body's response page 4). Then all four fall by hearing 5, and only the differences are read.
 - **ABAA and PLAN both end on a line just heard** (ABAA on A A; PLAN on A B C after C C). Endings count extra when people look back (body's response page 7). So the end and the order are not parted here.
+
+## Note, 31 Dec TIME ET, after the draw, before anything is run
+- **The draw gives what section 2 needs** (draw_plan_pairs.out.txt):
+  - **A** = 1 2 5 4 3 0, **B** = 2 1 4 5 3 0, **C** = 3 1 2 5 4 0;
+  - all three are dear 7, end on 0, open on different notes, and share no first two notes;
+  - counts are A3 B1 in both songs of pair 1 and A3 B3 C3 in both of pair 2;
+  - AABA read backwards is ABAA.
+  - Not void.
+- **A mend to section 5, bullet 3, which said more than the count:** *ABAA* ends on a return at once (A A). **PLAN does not:** its last C comes back after two lines, exactly as ROUND's does. So the ending is unlike only in pair 1, and pair 2's ends are alike. *Counted, not claimed.*
+- **What the count shows:** a line's first return comes after nothing between in AABA and in PLAN (all three lines), after one line in ABAA, and after two in ROUND. That is the one thing the plan says matters, and it is what the pairs vary.
