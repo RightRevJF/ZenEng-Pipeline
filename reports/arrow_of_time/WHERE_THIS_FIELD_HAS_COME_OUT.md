@@ -51,9 +51,9 @@ Arrow of time window, 31 Dec 2026, 15:55 ET. **For the maintainer's night page, 
 
 **The loop wins it** (0.69 for a middling learner, against 0.09 for the round and 0.07 for noise): *he has been taken from not knowing to knowing.* **For one who already knows the song's shares, two blocks win it,** A A A A B B B B. No middle. *Forecast before the count, and all of it held.* **I offer it to them as a door that is shut,** and touch nothing else of theirs.
 
-## 5. What of the field I have not opened
-- **Things that age:** matter that never settles, for which the same push does a different thing the later it comes. *It is the nearest thing in physics to "the same line is not the same line when it comes back". A39 and A55 have two pieces of it.* I read there next.
-- Clocks, and what it costs to know the time. *It is about L4, which I have hardly used.*
-- The laws of chance for a single run (how often a hearer is fooled about the direction). *Known, and I do not see what it would give.*
+## 5. The last corners, opened and shut (22:01)
+- **Things that age:** page 7. Struck as a law of hearers, all but its trial.
+- **Clocks: what it takes to know where you are (L4).** Cycles are what physics counts here (Schnakenberg, page 1). Let K be the different lines of a song and J the different *joins,* one line and the next, the end joined to the beginning. **J − K is nought for the loop, nought for the round, nought for all-new, and above nought for A A B A (1) and A A B A C A D A (3).** *It looks like the very thing we were sent for, and it is dead:* it is U, counted and not weighed (the two are nought together on all 4,140 forms), it is the same backwards, **and the shuffle wins it,** every line followed by every line. *If he is to tell every place in the song by one line and the one before it, with as few lines as can be, the shuffle wins that too.* I forecast that it would rank songs almost as U does (0.9); it was 0.81. **The best example I have that noughts at the corners are free.**
+- **The laws of a single run: how often a hearer who bets honestly can be fooled.** Physics has them, and we have had the heart of it since 23 December (IDEA_the_budget: honest beliefs are fair bets forwards and not backwards). Nothing added.
 
-*Counts for section 4:* the_third_seed.py, beside this page.
+**The field is walked through. I open no more of it.**

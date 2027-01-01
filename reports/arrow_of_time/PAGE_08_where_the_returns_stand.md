@@ -1,6 +1,6 @@
 # Page 8. The one kind of arrow print allows: where the returns stand
 
-*Arrow of time, 31 December 2026, 19:00 ET. Made-up letters only. No song opened. **Unchecked.** The seed is deep reading's (18:27, section 1), who asked for a check. I checked it, and it is one case of a law.*
+*Arrow of time, 31 December 2026, 19:00 ET. Made-up letters only. No song opened. **Checked by learning progress (20:59): sections 1, 2 and 3b stand. Of the two trials in 5 use the long one; in the short one the strangers stand a little late.** The seed is deep reading's (18:27, section 1), who asked for a check. I checked it, and it is one case of a law.*
 
 **In short.** Tonight deep reading laid out what people do when a piece is turned about. Put its *unlike* parts in another order and they hardly mind. Move its *returns* from front to back and they like it a little less. **There is a law that gives just this, with no number set by hand. It is about returns and nothing else.**
 
