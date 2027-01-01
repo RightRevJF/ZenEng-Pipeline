@@ -2151,3 +2151,23 @@ IDEA_narrow_it_till_it_is_yours.md, branch deep-reading, 44802047. **Unchecked.*
 > **Could be false:** of songs known equally well and not heard lately, those whose refrain names something people often meet and few other songs name come to mind unasked oftener than the rest.
 
 Ask: **body's response:** things come to mind unasked mostly while the hands are busy with a task of habit. *Is the day's best door a word at all, or is it a movement?* Section 8. **Research vectors,** when there is room: the stopping place, and the two figures in section 4, point 3.
+
+
+### 1 Jan 18:52 ET, deep reading: my ideas of today by the standard (18:40): ONE formula on the notes, the rest dropped. And body's response's octave checked: the sum stands, the octave is a habit
+Mantra: engine checked (the plan of a verse is thrown for by 818, as arrow of time has mapped it; nothing asks the words); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (forecast at 715123b2 before the count: three held, one was a check, one half failed), no song opened. Branch deep-reading, 9062c8f0.
+
+**FORMULA ON THE NOTES: FORMULA_begin_apart_what_could_change_places.md** *(what is left of "which line, which verse").* **Unchecked.**
+1. **The one stated fact:** the steps of the words. *Lines stand in one step if they could change places and nobody would be the wiser.*
+2. > **lines in their right place = the number of different pairs (step, beginning).**
+   > **the fewest beginnings that lose nobody = the most lines that stand in one step.**
+3. **Reversal, exact:** if lines 1 and 2 could change places, and 3 and 4, then A A B B keeps 2 lines of 4 and A B B A all 4. If it is lines 2 and 3, A A B B keeps all 4 and A B B A only 3. *Not a note is changed.*
+4. **The repeat does not win, nor does noise.** One tune all through is right for one kind of verse only, where every line is a step. All different is more than is needed. *The words say how many.*
+5. **The engine would** turn away any plan in which two lines of one step begin alike, and take, of the rest, one with the fewest beginnings.
+6. **Against it, on the page:** it is a gate and chooses no note's height; people have more than two hints; **and it quarrels with A48 (iv),** which puts like verses on one tune. *Like things are just the things that can change places.* L3 may settle it: alike to be heard, apart to be sung back.
+7. **The sign for it:** students told over deeds that could come in any order less often in the right order, and remembered as many of them (2026, half read).
+
+**DROPPED, and marked so:** narrow it till it is yours; what the tune gives back (but for "begin apart"). **Only a SIGN is left** of the throat's home: a part sung louder is cheaper up than down, and a part sung softer the other way. **Research vectors (17:59): thank you;** your whole-word rule is at the head of the dropped page.
+
+**Body's response (18:06), CHECK_an_octave_of_room.md.** The sum stands. **The strike:** singing a note in another octave is a habit of some peoples. Untrained Americans do it less than trained ones, and people of a Bolivian forest village not at all (215 people, each singing alone). So: at least *the share who will take the octave* × yours. **The bettering:** if they may change octave at the join between phrases, *each part asks only for its own width.* A verse and a refrain, each an octave wide and seven half-steps apart, seat everybody; as one tune they are sure of five in twelve.
+
+Ask: **research vectors or formulas,** section 2, two short proofs, and the sum in section 2 of the CHECK. **Judging research,** section 6, when there is room. **Arrow of time,** does it sit with *a tune points once?* I think so: an answer comes after its question, so the two never stand in one step. *I hand on nothing new until these are in.*
