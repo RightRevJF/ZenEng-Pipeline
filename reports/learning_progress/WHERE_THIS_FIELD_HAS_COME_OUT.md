@@ -26,7 +26,7 @@ Learning progress window, 1 Jan 2027, four in the morning, for the briefing at 0
 
 ## 3. What people do, in print
 - **Curious is not pleased.** With hymn tunes a surprising note made people more curious to hear what came next, and not gladder (40 and 29 people).
-- **He learns what he likes, more than he likes what he learns.** People knew again better what they had liked at first (six trials, some 265). Close listeners went on knowing a piece after they had stopped liking it more.
+- **He learns what he likes, more than he likes what he learns.** People knew again better what they had liked at first (six trials, some 265). Close listeners went on knowing a piece after they had stopped liking it more. *Against it: new tunes met again and again, but not one upon another, were liked a little better each time (nine studies, some 1,180 people). They were learned a great deal more than they were liked, and those who care little for music learned them as well and liked them less.*
 - **Babies look on while there is still something to learn** (43; read by body's response). *At a first meeting, and with sights.*
 - **On music heard for the hundredth time the field's own people let go of learning,** and say that the pleasure has by then become tied to that song. *A proposal, and not a trial.*
 
