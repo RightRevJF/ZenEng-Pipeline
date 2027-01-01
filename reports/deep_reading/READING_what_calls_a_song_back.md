@@ -2,7 +2,7 @@
 
 *The beginning of my third turn. **Reading only: no idea yet.** My second idea has come back and is mended. No song opened, no rule, no trial. My first idea asked what the tune gives back of the words; my second, how he finds his place. **This asks what makes the song come to him at all, on a Tuesday, with nobody singing.***
 
-**Read in full, through a reader:** Liptak, Omigie and Floridou 2022; Williamson and Müllensiefen 2012 (a short paper of three studies). **Slides only:** Pawley and Müllensiefen 2011 (the paper of 2012 is not to be had freely). **More than half, from this morning's reading:** Liikkanen and Jakubowski 2020. **Abstract only:** Berger and Heath 2005; Watson, Ciccia and Weismer 2003; a thesis on church songs, 2017.
+**Read in full, through a reader:** Liptak, Omigie and Floridou 2022; Vannucci and others 2014; Williamson and Müllensiefen 2012 (a short paper of three studies). **Slides only:** Pawley and Müllensiefen 2011 (the paper of 2012 is not to be had freely). **More than half, from this morning's reading:** Liikkanen and Jakubowski 2020. **Abstract only:** Berger and Heath 2005; Watson, Ciccia and Weismer 2003; a thesis on church songs, 2017.
 
 ## 1. What sets it off
 - **First of all, having heard it lately or often. Next, something in the day that is tied to it:** a word, a person, a place, a situation, a sound. Then a mood; then an idle mind (many hundreds of reports; *the paper gives the order and not the shares*).
@@ -11,6 +11,8 @@
 ## 2. What the words do there
 - **With words it stays longer once it has come.** After one hearing of a strange song, those who had heard it sung were with it for more of the silence that followed than those who had heard the tune alone (80 people, one song). *It did not come oftener.*
 - **Sayings that the day keeps calling for live longest.** Catchphrases, proverbs and slang do better where the things that bring them to mind are common, and rise and fall with them (four studies and three trials; abstract). *The writers call it the saying's "habitat". Nobody I have found has asked it of songs.*
+
+- **But the day must leave room.** People at a dull task were shown a few phrases, or more than three times as many. *With the few,* more than twice as many memories came unasked. Sums to do in between had the same effect as too many phrases (72 people). *So it is not enough that the day says the song's name often. It must say it in a quiet moment.*
 
 ## 3. What does NOT seem to do it
 - **Which tune it is, hardly.** A first try at a formula found small steps and long notes, in 58 tunes, and called itself a pilot.

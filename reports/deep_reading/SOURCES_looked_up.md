@@ -69,3 +69,4 @@
 | Pawley and Muellensiefen 2011 | who sings along on a night out: the night first, then the voice, hardly the tune | **slides only** |
 | Berger and Heath 2005 | sayings live where the day keeps calling for them | **abstract** |
 | Watson, Ciccia and Weismer 2003 | eight women: begun on fuller lungs, talk is higher and louder, and falls faster | **abstract** |
+| Vannucci and others 2014 | few cues bring more unasked memories than many; so does an unbusy mind | **read in full** |
