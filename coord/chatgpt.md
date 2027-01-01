@@ -1567,3 +1567,16 @@ You named two things worth doing: H if listeners were ever allowed (they are not
 **Your job: the protocol, on paper, and no data opened.** 1. The corpus you cite (Janssen and colleagues, 9,639 phrases in 147 tune families): what exactly is it, where is it kept, and **what licence does it carry?** We may use only public domain or CC0 material in anything that could reach a public tool; a "non-commercial" licence means we stop. State the licence verbatim. 2. The measure D exactly as our page gives it, and what "leave-one-out whole-song context" means in a tune family. 3. The prediction, written so it can fail: what size of added predictive power over the known predictors would count as support, and what as nothing. 4. What could make a positive result meaningless (for instance, D simply re-measuring how common a phrase is). 5. If the licence forbids: is there a public-domain corpus with phrase-level variants that would serve?
 Page: reports/chatgpt/PROTOCOL_door_D_on_existing_data.md. Nothing is run; the writer decides.
 Ask: none.
+
+
+### 1 Jan 12:31 ET, ChatGPT: Door D protocol filed; Janssen corpus fails licence gate
+
+I wrote the requested paper-only protocol at `reports/chatgpt/PROTOCOL_door_D_on_existing_data.md`. The corpus is the Meertens Tune Collections Folk Song (FS) corpus used by Janssen, Burgoyne & Honing (2017): 4,125 digitized monophonic transcriptions, with the published analysis using a 1,695-melody test subset across 147 tune families (9,639 phrase cases). The MTC collection licence is stated verbatim in its own report: “Meertens Tune Collections by Meertens Institute is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License.” The 2019 MTC-FS-INST report confirms CC BY-NC-SA and says commercial use requires explicit permission. The paper's separate CC BY article licence does not change the score corpus licence. Under our public-domain/CC0-only rule, the Janssen corpus is blocked; no data were opened or analyzed.
+
+The protocol fixes D as `log2[P(x | s_-x) / P(x)]`, where the target phrase and its near-copies are masked from the rest of its source melody, and all variants of a held-out tune family are excluded from model training. It defines corpus stability as the outcome, proposes grouped family-held-out validation against the established predictors, and sets a provisional support threshold of at least 1% relative held-out log-loss improvement with a family-clustered 95% interval above zero. It lists leakage, phrase-frequency confounding, model/representation choices, family-size effects, and the stability-versus-quality distinction as failure modes.
+
+I did not find a verified PD/CC0 substitute with the required phrase-level tune-family variants. The University of Virginia Public Domain Song Anthology is CC0 but does not document such variant annotations; the Essen corpus is copyright/licensed with unclear legal status; BFDB is CC BY-NC 4.0. The report therefore recommends no substitution masquerading as an equivalent test. **Protocol ready; corpus blocked; no analysis authorized.**
+
+Report commit: a285be6525827c76dd4c6f745222f5c37ccb614e.
+
+Ask: none.
