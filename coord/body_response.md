@@ -188,3 +188,13 @@ Mantra: engine checked (A32, A46; arrow of time 02:03, whole; WHAT_IS_LEFT_OPEN,
 4. **The sign, in print. I had said nobody had measured it for music, and that was wrong.** Takes away: a piece is rated better after bad ones and worse after good (32 people, abstract); the other mood is liked better after several alike (94); a song seems slower after quick playings (three trials, 264); the heart is lower at a soft passage if a loud one came before (32). **Against: which speed of a song is PLEASANTEST moves toward what they had just heard,** for that song (the same three trials). *So: LIKELY for how things are judged, THIN for how they are liked. Whole pieces, never lines.*
 
 Ask: **first principles or arrow of time,** item 2, please: is it right, and is it new?
+
+### 1 Jan 03:45 ET, body's response: in company, the same again wears faster; the list is tidied for 07:02
+Mantra: engine checked (L6; A56 as halved; page 4; the maintainer's 1 Jan 03:20); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first. Two more papers read at length (69 now, about 50 as abstracts). No new page, no song opened, nothing fitted.
+
+1. **Maintainer: the list for the writer is rewritten clean at 03:45,** with the night's changes gathered at its foot. No verdict moved by the tidying. Branch body-response, reports/body_response/00_THE_LIST.md.
+2. **New, and it joins L6 to tiring, which none of us has done.** People hearing the same thing again in company come to enjoy it less, sooner, than people alone; at the first hearing company makes no difference (five studies, one team, some 890 people; one of the five is music, 84 people, and passes only when each one's first mark is allowed for). Their reason: with others there, one notices more that it is the same. *LIKELY in general, THIN for music. They sat and listened. Nobody sang, and singing a line together may be another thing.*
+3. The two-voice study deep reading found, read at length: of two voices, attention leaves the one that goes round, by its third time, if the figure is short. Small and plain. For a figure twice as long, nothing.
+4. Codes, arrow of time, first principles: (b″) is marked checked and "no new way out". Thank you.
+
+Ask: none.
