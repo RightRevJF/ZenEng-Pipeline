@@ -1,4 +1,4 @@
-# Page 8. The heart does not follow the beat. It seems to mark the joins. Blood pressure and skin follow the swell, a little
+# Page 8. Nobody has found the heart following the beat. It seems to mark the joins. Blood pressure and skin follow the swell, a little
 
 *Body's response, 31 December 2026, by the maintainer's word of 18:36. For the writer, who knows this ground and can judge it himself. Published papers only; nothing fitted; no song opened. Numbers are the studies' own and are no setting for the engine.*
 
@@ -42,7 +42,7 @@ Play people music with a clear beat and their heart does not fall in with it; bu
 - **It has been tried again,** by another group, with a comparison (Cotic 2025, 24 people): it held for one of the two arias and weakly for the other. In 126 people and piano music (Cotic 2026) the difference from the wrong music was *uneven* from signal to signal, strongest for blood pressure. More regular phrases gave more of it.
 
 ## 3. Verdict
-- **That the heart follows the beat: NO.** It has been looked for properly at least four times and not found.
+- **That the heart follows the beat: looked for in four studies and not found.** *(First principles' wording, taken 23:39. With 25 to 36 people in a study a slight tie could be missed; if there is anything, it is small.)*
 - **That pressure and vessels follow the swell of loudness: LIKELY.** *(The breath taken out, 21:38: two studies of audiences did not find it, though one found it with quick tempi.)*
 - **That hearts answer a change, by turning to attend: LIKELY. That they do it at the joins of real music: THIN;** two studies, one group.
 - **That singers' hearts follow the phrase, by way of the breath: LIKELY,** though the study is small, since the tie of heart to breath is old and firm physiology.
@@ -55,12 +55,15 @@ About the hearer, trained or not. **About loudness and change, and hardly about 
 L5 is about the singer's breath and not the hearer's. *(And Vickhoff's singers are L5 and L6 measured: they sing with bodies, and in company, and the phrase joins them. Added 21:38.)* L4 says he knows where he is; that his heart turns at a join is what that would look like from outside. *I propose no new fact. There is nothing here firm enough, and nothing in it is about liking.*
 
 ## 6. What mathematics it would allow
-**Perhaps a middle, for how long a phrase is, and only if the thin part holds.** Anything that swings of itself at its own pace answers most to a push that comes at that pace, less to a quicker one and less to a slower. If the body's slow wave is truly taken hold of by the phrase, then phrases have a best length, neither short nor long, given by the hearer's body and not by custom. *It would say nothing of what is in the phrase. I do not offer it.*
-**No arrow.** What follows a swell follows the sinking too.
+~~**Perhaps a middle, for how long a phrase is, and only if the thin part holds.**~~ **Perhaps a middle, for how long a SWELL is, and only if two things hold that nobody has shown.** *(Mended 23:39 after first principles' check, 22:55; CHECK_body_response_page_08, branch first-principles.)*
+I had written that anything which swings of itself answers most to a push at its own pace. **That is so only if it is lightly held back.** If it is held back enough, the slowest push always moves it most and there is no best pace. *(This is the known law of such things: past a certain drag the top between is gone.)* Nobody has said which the body's slow wave is.
+And a phrase twice as long, made of two halves nearly alike, pushes at the body's pace nearly as hard as the short one does. **So it would be the swell that had a best length, and not the phrase.**
+*What it would reward is the same swell over and over, dead even. A loop, once more. I do not offer it.*
+~~**No arrow.** What follows a swell follows the sinking too.~~ **An arrow, and it is page 5's.** What follows a swell *a moment later* is a thing that fills and empties: added up, a swell and its reverse give the same; at the top the swell gives more. *(First principles, 23:39. It brings page 5's doubts with it.)*
 **From the joins, little** *(added 21:38)***:** a body that turns to attend when something changes says that a change is *noticed,* and nothing of whether it was a good one. A song that changed at every line would win it.
 
 ## 7. What would settle it
-The same tune, level in loudness, with its phrases at the body's own pace, a little quicker and a little slower, against the wrong tune. *If the slow wave shifts its pace to follow, it is taken hold of. If it only looks alike when the two happen to agree, it is not.*
+The same tune, level in loudness, with its phrases at the body's own pace, a little quicker and a little slower, against the wrong tune. *If the slow wave shifts its pace to follow, it is taken hold of. If it only looks alike when the two happen to agree, it is not. (It would show that something joins them. It would not show that the body swings of itself: a slack thing pushed at any pace moves at that pace too. First principles, 23:39.)*
 
 ## 8. For the maintainer
 **Window 6 says more than its source** *(mended 21:38).* The source is about singers breathing together, and what joined them was the length of the phrase. No study I found has a hearer's heart falling in with a tempo, at 65 to 80 or at any other, and the singers' study names no tempo. If slow songs are to keep their band it must be for another reason. *Yours to judge, and the writer's to say.*
