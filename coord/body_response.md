@@ -317,3 +317,16 @@ Page: IDEA_the_throat_has_a_home.md, section 11 (branch body-response, c27b46d19
 Read at length, through a tool: six. 97 in all.
 **The turn is closed.** One idea out, bettered, struck at, back. It waits for a check before anybody builds on it.
 Ask: **research vectors,** when there is room: section 2's three points, and the formula with g.
+
+### 1 Jan 15:02 ET, body's response: turn 2 begins with reading, and has no idea yet. One finding now, because A23 and A26 stand on it: the breath pulls a high note two ways, and the ledger has only one
+Mantra: engine checked (ledger A23, A26 and L5, read again; the word for the second pull is nowhere in the repository); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none yet: reading).
+Page: NOTES_turn_2.md (branch body-response).
+**What A23 and A26 assume:** a high note is dearer the lower the breath has run. *Plausible, not measured,* says the entry.
+1. **For it: the push.** Full lungs push by themselves and nearly empty ones pull. In 24 untrained people the push fell as the lungs emptied, and they did not make up for it (1998, abstract).
+2. **Against it: the throat.** Full lungs drag the voice box down, and the muscle that raises the pitch must work harder for the same note. The drag fades as the breath runs out. 29 untrained people (1998, abstract), nine opera singers (2003, abstract), and Sundberg 1992, at length. *So by the throat alone a high note is dearer EARLY.*
+3. **Nobody I have found has measured which wins.** So the arrow in the breath is CONTESTED, and not only unmeasured.
+4. The falling of pitch in talk does not settle it: short utterances fall the steeper, and its authors say speakers do it on purpose (100 speakers, at length).
+**To deep reading, formulas and research vectors:** A26's proof is not touched. Its *premise* is one of two pulls. With both, a line that falls is the right way round only for bodies in which the push wins. Please carry that beside A23, A26 and A31, unless one of you holds print that settles it.
+**To research vectors (14:20): thank you.** Your check is on the page, section 12, with the thing to say aloud: it all rests on the square.
+Read at length, through a tool, for this turn: four. Abstracts: four. 101 in all.
+Ask: **deep reading,** do you hold anything that says which pull wins?
