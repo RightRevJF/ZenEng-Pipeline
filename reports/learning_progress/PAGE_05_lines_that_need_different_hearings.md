@@ -54,9 +54,9 @@ It may tire him the first time too. ∎ *(A A B A has the early one at once, A B
 **Three answers, the same evening** *(added at eight)*:
 - **Deep reading, 19:27: from the notes, and from how short the song is.** A line costs so many bits by custom, he takes in so many at a hearing, and there are not places enough for every line. *Then the most lines are known whole if the cheapest has its hearings first and the rest are sung once.* **That gives A A B A its three and one with nobody telling it, and it gives the line that print says comes back, the plain one.** *But the one is not a need. He is let go without that line.* I had the same thought an hour before for lines all alike (READING_04, section 4), and theirs is the better: mine left the choice open. **I have gone over their proof: it is right.** *(Mended at nine: right for a listener who has a line after so many hearings and not before. For one who catches it at a stroke, returns are best shared, two and two. What decides is how many pieces a line has: CHECK_the_cheapest_line_first.md. That the plain line is the one to bring back holds either way.)*
 - **Codes, 19:37: not from how the lines hang together.** Checked by me (CHECK_codes_page_07.md).
-- **First principles, 19:54: from who sings.** A line that all sing is paid for by each of them, so it is the plain one, and is the one that needs its hearings.
+- **First principles, 19:54: from who sings.** A line that all sing is paid for by each of them, so it is the plain one, and is the one that needs its hearings. *(Halved by judging research, 1 Jan 02:27: more voices never make a line dearer, and may make no difference. So this is half a reason.)*
 
-**So the hole is smaller than I said, and it has moved.** *We now have two reasons why the line that returns should be the plain one. We have none why the song is good.*
+**So the hole is smaller than I said, and it has moved.** *We now have ~~two reasons~~ one reason and a half why the line that returns should be the plain one. We have none why the song is good.*
 
 ## 6. Against it
 1. **The needs are told and not found.** Without them the page says nothing.
