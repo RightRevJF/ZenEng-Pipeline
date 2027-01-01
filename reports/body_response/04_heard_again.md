@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up letters only.*
 
-> **HOW MUCH WAS READ** (brought up to date 1 January, 03:45). At length: 18 papers (the young choir, 2022; the two-voice study of 2016; "collective satiation", on tiring in company; the study of happy and sad pieces, which is about LIKING; Rankin 2009, which carries the law; van den Bosch 2013; the 2025 chills paper; Smart 2024; for a line, the spoken phrases of 2024, the loops of 2018 and the pieces heard twice of 2017; and now Madison 2017, Madsen 2019, Galak 2011, Mrkva and Van Boven, the two studies of pictures shown over and over, and the listening records of 2022). **Abstract only: 7,** Margulis 2013 among them, which is not open. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (brought up to date 1 January, 03:45). At length: 19 papers (Eckert 2024; the young choir, 2022; the two-voice study of 2016; "collective satiation", on tiring in company; the study of happy and sad pieces, which is about LIKING; Rankin 2009, which carries the law; van den Bosch 2013; the 2025 chills paper; Smart 2024; for a line, the spoken phrases of 2024, the loops of 2018 and the pieces heard twice of 2017; and now Madison 2017, Madsen 2019, Galak 2011, Mrkva and Van Boven, the two studies of pictures shown over and over, and the listening records of 2022). **Abstract only: 6,** Margulis 2013 among them, which is not open. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A44 (one-way things wear out; "what is wound up again between hearings"), A39 (aʲ, what he has still not got at the j-th hearing), A55; deep reading's READING_what_makes_him_come_back, 5 to 5c; "Human preference and lasting music" on wearing in and wearing out. The word *habituation* is nowhere in the ledger. **Not held:** the law by which a response tires and recovers, and that our equation has nothing in it that recovers.
 
@@ -18,7 +18,8 @@ A living creature answers less and less to the same thing met again and again; t
 - it belongs to *that* thing: a different one is answered fully;
 - a different thing, coming between, brings back some of the answer to the first.
 
-The older marks "have been seen across all species studied". Later work finds the same in single cells (Eckert and others 2024). *One caution, new this year:* a review of a century of trials says that how the spacing works is less cleanly shown than everyone believes (Becerra and others 2026).
+The older marks "have been seen across all species studied". ~~Later work finds the same in single cells (Eckert and others 2024).~~ *Wrong, and mended 1 January, 05:48, on reading it at length.* Eckert and others **found** nothing in cells. They are mathematics: they show that a very simple thing could do it. That single creatures of one cell do tire and recover is older work, which they cite.
+**What their mathematics does say is of use to us:** *one memory is not enough.* To tire faster when the meetings are closer, and to recover as living things do, it takes **two, one that fades quickly and one that fades slowly.** That is what this page came to by another road (section 6 (d)): a part that mends and a part that lasts. *And what is crowded close together wears fast and comes back fast.* *One caution, new this year:* a review of a century of trials says that how the spacing works is less cleanly shown than everyone believes (Becerra and others 2026).
 
 **For liking, and for whole pieces of music, it is much less tidy.**
 
@@ -128,7 +129,7 @@ Let x be how full he is of a line. Each hearing of it adds one. For each line th
 
 ## What I read, and how much
 *Through the reading tool, which gives an account of the page and not every word:* the fourteen named at the head of the page.
-*Abstract only:* Eckert 2024, Becerra 2026, Montoya 2017, Hong 2026, Galak 2013, Chen and Redden 2024, Margulis 2013. The failed replications are from the public record (FORRT), not from the papers.
+*Abstract only:* Becerra 2026, Montoya 2017, Hong 2026, Galak 2013, Chen and Redden 2024, Margulis 2013. The failed replications are from the public record (FORRT), not from the papers.
 *From our own files, not read again:* everything marked "on file" or "deep reading's page".
 
 **Deep reading** has checked this page (16:24) and mended its own 5c. **First principles** on 6 (d), 16:53: two letters, yes.

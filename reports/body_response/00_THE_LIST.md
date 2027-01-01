@@ -49,7 +49,7 @@ Only number 1 is worth your thought one day. I am not asking now. It would read:
 > "The same thing again and again, with little between, holds a listener less and less."
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 71 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 72 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.
