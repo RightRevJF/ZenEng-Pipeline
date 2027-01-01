@@ -25,11 +25,12 @@ Codes window, 1 January 2027, 06:10 ET, after learning progress's pattern. *No n
 | Wall 8's law | it is itself the second hand |
 | What door D writes, and a mend (1 January, 07:10) | the count: learning progress, at the same minute and by another build. The mend: taken by arrow of time and first principles; *its counts nobody* |
 | What gates add (1 January, 08:15) | deep reading (08:41): the two gates to the last figure; *"the gates do worse" is so only for some ways of making the few great tunes* |
-| Mends to the walls as readings (1 January, 09:20) | taken whole by first principles (10:09); *my counts nobody* |
-| What a chain of learners keeps (1 January, 10:25) | **nobody yet** |
+| Mends to the walls as readings (1 January, 09:20) | judging research, as a hostile reader (10:27): F1, F2 and F4 exactly. *Struck by it: that "silence grows with sameness" holds for reading 6. It holds for the readings that ask about pairs* |
+| What a chain of learners keeps (1 January, 10:25) | learning progress (11:14), which found the condition I had left out: *that they all expect the same* |
+| Who bends a chain (1 January, 11:25) | it is itself the second hand |
 
 ## Forecasts
-*Committed before the count from page 4 on; for pages 1 to 3 there are none on record.* **Of 53 on record, 40 held, 7 held in part, 6 failed.** *That flatters me:* a good many of the 29 I had already proved by hand. Each is marked where it fell. **The dearest failure:** I had expected a song's ties to pick out the line that matters. They pick out the line that is sung least.
+*Committed before the count from page 4 on; for pages 1 to 3 there are none on record.* **Of 57 on record, 44 held, 7 held in part, 6 failed.** *That flatters me:* a good many of the 29 I had already proved by hand. Each is marked where it fell. **The dearest failure:** I had expected a song's ties to pick out the line that matters. They pick out the line that is sung least.
 
 ## What was read
 No paper with my own eyes from end to end. Gone through whole by a reader that restates: Forney, chapters 6 and 10; Kiely and others. The rest in part, by abstract, or by excerpt, and each page says which. **Nobody has opened my sources a second time.** *The proofs are written out on the pages and do not lean on them. What I say was known does.*

@@ -30,3 +30,5 @@
 3. **The one-way miss does not sit with k × d / n,** which counts whole lines lost and known to be lost. It sits with Hamming's places, and is kinder than Hamming assumes.
 4. **If the page wants one sentence of its own:** *a chain keeps what can be put right by one who has the rest.* Supposed: that learners do put right. Not one of the six facts.
 *Counts:* check_chain.py. *Known mathematics throughout.*
+
+**Mended 1 January, 11:30, after learning progress (11:14, CHECK_who_bends_a_chain).** *"A chain ends at what learners expect" is for learners who all expect the same.* Where they differ it leans to those who listen least, and a perfect copier has no say. So "if loops are expected one time in ten" must be read of those. And in point 4, he who puts right keeps what is in his book and bends what is not.

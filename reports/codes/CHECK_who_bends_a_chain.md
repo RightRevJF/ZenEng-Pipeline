@@ -15,3 +15,18 @@
 **Why the second printed case does not come out (45 against 43).** The sheep trust the last vote at r. With r = 0.9 the formula gives 44.8; **with r = 0.95 it gives 42.7, which is the 43 they print.** The 2017 paper says 0.95 and works its example with 0.9. *So I think the mixed row was run at 0.95.*
 
 **Forecasts.** **F1:** a copier put in makes no difference to the end, to the last figure, by lot or in a fixed row. **F2:** simulated, twelve to a jury and long rows: 43 at 0.95 and 45 at 0.9, within half a point. **F3:** the formula with c = s/(s + n) is within half a point of simulation for any mixture of up to four kinds who weigh. **F4:** one in a hundred who only slips, among perfect copiers: every row ends on its first note.
+
+## After the count (01 Jan 11:26 ET): all four forecasts held
+- **F1:** a copier changed nothing, to the fifteenth place, by lot and in a fixed row.
+- **F2:** at 0.95 the long row ends at 42.8 (formula 42.7; all twelve jurors together 43.8); at 0.9 at 45.0 (formula 44.8). *They print 43.* **The 2018 paper gives 0.9 wherever it names the number, and does not name it again where the mixed row is run.** *So that the mixture was run at 0.95 is my guess from the figure, and not a thing anybody says.*
+- **F3:** forty mixtures of two to four kinds who weigh: never off by more than a sixth of a point in a hundred.
+- **F4:** every row ends on its first note.
+
+**Two more of their printed remarks fall out of c = s / (s + n).**
+- They tried weighing each singer by how sure he was, s, and the row fell a little short of it. *It must:* s / (s + n) goes to weighing by s only when each hears a great deal, and before that it leans less to the sure.
+- With 95 in 100 who expect nothing in particular and 5 very sure, they print "almost 80 in 100". The formula gives 78 if each hears a hundred cases, and 61 if ten. *The number they used I could not find.*
+
+## The verdict for learning progress
+**Sections 1 and 2 stand.** Three words: point 2 wants *"if he may put in anything"*; m is *where a row of singers like him would end;* and for those who weigh, **c = s / (s + n)** makes section 2 exact for averages, *so section 3's "it fails" is about whole lines only.*
+**My own sentence, "a chain keeps what can be put right by one who has the rest":** as it says, he who puts right is a copier, *but only for what is in his book.* To him a tune that is not in it is a slip. **So he keeps what he knows and bends what he does not.** I take that.
+*Known mathematics throughout. It says what a tune becomes, and nothing of whether it is good.* *Counts:* check_bends.py.

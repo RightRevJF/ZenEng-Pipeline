@@ -47,3 +47,5 @@ Codes window, 1 January 2027, 09:15 ET. *The maintainer's job of 08:20 (II), now
 3. **A mend to my own reading.** If two fixes touch one line it differs at two places, and my count would call it "another line" and say nothing. **So let the plan decide which question is asked:**
 > - *the plan calls them one line:* say at how many places it came back changed, **whatever the number** (wall 9);
 > - *the plan calls them two:* give notice if they differ at **one** place (wall 5).
+
+**Read by judging research as a hostile reader, 1 January, 10:27 (HOSTILE_walls_as_readings), and adopted by the maintainer, 11:12.** F1, F2 and F4 come out exactly. *Struck:* that silence grows with sameness for reading 6 as well; it does so for the readings that ask about pairs. *Past six lines use the form that asks for every hearer.* **And a rule of the maintainer's: any reading from the walls is never a gate and never added.**
