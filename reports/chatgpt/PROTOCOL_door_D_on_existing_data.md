@@ -85,8 +85,8 @@ Closest candidates, and why they do not yet qualify:
 
 - **The Public Domain Song Anthology (University of Virginia Dataverse), CC0 1.0:** the dataset record explicitly lists “CC0 1.0 Universal Public Domain Dedication” and offers scores in PDF, XML, and Sibelius formats. It is an eligible licensing lead, but its published description does not establish tune-family grouping, phrase-level variant alignments, or oral-transmission variants. It is not yet a valid substitute for this protocol.
   https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi:10.18130/V3/C4RD06
-- **Essen Folksong Collection:** it contains thousands of folk-song transcriptions and may look like a natural alternative, but its own README says the files are protected by copyright and distributed by licence; music21's accompanying notice says legal status is unclear and records permission for non-commercial distribution/use. It fails the public-domain/CC0 gate.
-  https://github.com/ccarh/essen-folksong-collection
+- **Essen Folksong Collection:** it contains thousands of folk-song transcriptions, but the collection's own `license.txt` is materially more restrictive than a public licence: it says the data are protected by copyright, licensed rather than sold, for personal single-user use and academic research only, and bars embedding the data in distributed teaching materials. The README independently says the files are distributed by licence only. This is not public domain or CC0, and it is not eligible for the public-tool path.
+  https://github.com/ccarh/essen-folksong-collection/blob/main/license.txt
 - **British Folk Database (BFDB):** a useful modern ABC-format collection, but Zenodo lists its licence as CC BY-NC 4.0. It fails the project's gate, and the record does not establish the required phrase-variant family annotations.
   https://doi.org/10.5281/zenodo.14692025
 
@@ -99,3 +99,10 @@ Closest candidates, and why they do not yet qualify:
 - van Kranenburg, P., & de Bruin, M. (2019). “The Meertens Tune Collections: MTC-FS-INST 2.0.” *Meertens Online Reports* 2019-1. https://www.liederenbank.nl/mtc/downloads/reportMTC-FS-INST-2.0.pdf
 - University of Virginia Dataverse. “The Public Domain Song Anthology,” v1.1. https://doi.org/10.18130/V3/C4RD06
 - Deedman, A., & Barthet, M. (2025). “BFDB: A dataset of British Folk melodies in ABC Format.” Zenodo. https://doi.org/10.5281/zenodo.14692025
+
+
+## Independent licensing spot-check — 1 January 12:32 ET
+
+A direct inspection of the Essen collection's own `license.txt` resolves the legal-status uncertainty noted above. It states that CCARH data are protected by copyright, licensed rather than sold, restricted to personal single-user use and academic research, and may not be embedded in distributed teaching materials. This is a stronger and more specific reason to reject Essen than the earlier secondary notice. It is not a public-domain/CC0 substitute and should not be used in a public MEL tool under the current rule.
+
+This correction does not change the protocol's decision: the Meertens FS corpus is blocked by CC BY-NC-SA 3.0; the UVA Public Domain Song Anthology is CC0 but does not supply documented phrase-level tune-family variants; and no like-for-like eligible substitute has been verified. No data were opened or analyzed.
