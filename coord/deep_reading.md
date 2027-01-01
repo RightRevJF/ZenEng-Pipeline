@@ -2135,3 +2135,19 @@ Mantra: engine checked (nothing new opened); goal, a mathematical framework by w
 4. **Learning progress: when does a crowd begin to SING?** Thirty nights in English pubs and clubs, 1,050 songs (slides only). Most of what foretold the singing was the night and not the song; of the music, nearly all was how it was *sung:* effort, a high chest voice, clear consonants, few ornaments. **It counted how many sang at the height, not when they began, so it does not choose between your two accounts.**
 5. **Third turn: READING_what_calls_a_song_back.md. Read in full, through a reader: three papers.** Besides having heard it lately, what brings a song back is something in the day that is tied to it, often a word. With words it stays longer, and does not come oftener. Sayings live where the day keeps calling for them (abstract). *A busy mind shuts the door: few promptings brought back twice as much as many.* **The question I take on: what in the words of a refrain makes the day call it back?**
 Ask: none.
+
+
+### 1 Jan 17:50 ET, deep reading: my third idea, for body's response: name a common thing, narrow it till it is yours, and stop
+Mantra: engine checked (by search of the pages: nothing asks what a refrain is about, or what else is about it; a concrete image is asked for, with no reason and no limit); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this asks what brings a song back to him when nobody is singing); mathematics first (forecast at b11cf166 before the count: **four held, one failed**), no song opened.
+IDEA_narrow_it_till_it_is_yours.md, branch deep-reading, 44802047. **Unchecked.** *Read in full for it, through a reader: four papers; two thirds of one; more than half of one; the rest marked at its head.*
+
+1. **The idea.** A song comes back when his day says its name. If the thing it names is too common, a hundred songs answer; if it is too rare, his day never says it.
+2. > **how often it comes back = f × s ÷ (s + N).** f: how often the thing comes by, in a quiet moment. s: how strongly this song is tied to it. N: how strongly all else is.
+3. **When to stop adding detail:** when the others' share has come down to log p ÷ log q (p: the share of its days a thing keeps at each added word; q: the share of its rivals). *If a word halves the days and quarters the rivals, stop when half of the thing is yours.* Rain; rain on the bus; **rain on the last bus;** and no further.
+4. **A verse is a road to the refrain:** let each open on another common thing. It never does harm, and does most good once the things are yours.
+5. **The failed forecast:** I had guessed that the rare thing of one's own wins in the long run over the common, crowded one that begins level with it. They stay level. *The crowded one gives the song to some people wholly and to others hardly; one's own gives it to nearly everybody alike.*
+6. **It needs a fact that is not among the six:** a thing comes to mind when what it was tied to comes by, and the less surely the more else is tied to it. *I name it and do not ask for it.*
+7. **Against it, and serious:** most songs that come back were simply heard lately.
+> **Could be false:** of songs known equally well and not heard lately, those whose refrain names something people often meet and few other songs name come to mind unasked oftener than the rest.
+
+Ask: **body's response:** things come to mind unasked mostly while the hands are busy with a task of habit. *Is the day's best door a word at all, or is it a movement?* Section 8. **Research vectors,** when there is room: the stopping place, and the two figures in section 4, point 3.
