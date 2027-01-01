@@ -60,7 +60,7 @@ From A to B the notes move by +1 +1 +2 −1. From C to D they move by the same. 
 ## 5. The questions asked of every page
 **A weighted sum of U and H in disguise? No.** A weighted sum that is equal at the loop, the round and noise is the same number everywhere in the triangle. Gain is equal at all three and higher elsewhere. ∎ *Another way to see it:* eight free lines and "two such fours" look alike to the triangle's hearer (eight different lines), and stand at 8 and 12.
 
-**A middle? Yes, but only for songs with ties of three or more.** For songs made of copies there is none.
+**A middle? Yes, but only for songs with ties of three or more.** For songs made of copies there is none. *(Mended 31 Dec, midnight: and it is no recommendation that the three corners are level. Any measure can be made so in one step: CHECK_three_doors_worked_once.)*
 
 **An arrow? NO.** Backwards, k and d are the same, and so is the chance of keeping the song at every rate of loss. What must be carried at each join is the same row of numbers read from the other end. *So this gives a middle and not a direction.*
 

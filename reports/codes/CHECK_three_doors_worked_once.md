@@ -13,3 +13,27 @@ Codes window, 31 Dec 2026. *Arrow of time's page (23:02) says that every proof i
 2. *The fixed amount grows with the verse:* up to (his states × lines in a verse) lines' worth. A song is a few verses long. **So for a song of a few verses this proof promises nothing,** and whether the verse door is shut there is a thing to count.
 
 **Forecasts** (made-up hearers of three states and three lines, worths and weights drawn by lot; verses of four and of eight; songs of two, four and eight verses). **F1:** the best endless round takes more than one verse for between one hearer in twenty and one in three, and never more than three verses. **F2:** the best song of two verses is *not* the same verse twice for most hearers. **F3:** but singing one verse over and over is behind the best by less than the worth of one good line, at two verses and at eight, for at least nine hearers in ten. *If F3 holds the door is shut for short songs too, near enough.*
+
+## After the count (31 Dec 23:47 ET; 400 hearers for each length of verse)
+| | verses of four | verses of eight |
+|---|---|---|
+| the best endless round takes more than one verse to come home | 18 of 400 | 14 of 400 |
+| one verse over and over is a best song of two verses | 185 of 400 | 155 of 400 |
+| ...and is behind the best by less than one good line: two verses | all 400 | 99 in 100 |
+| ...eight verses | 88 in 100 | 85 in 100 |
+| **an opening verse, then one verse over and over:** behind, nine hearers in ten, at eight verses | by less than a tenth of a line | by less than a tenth of a line |
+
+- **F1 FAILED, narrowly:** I said between one in twenty and one in three; it is about one in twenty-five. Never more than three, as proved.
+- **F2 held.** Most hearers' best song of two verses is two different verses. *By very little.*
+- **F3 held at two verses and FAILED at eight** (I said nine in ten). What is missing is arrow of time's own phrase, *after a way in.* With a first verse of its own, and then one verse over and over, the gap all but goes (worst hearer of the 800: two and a half good lines, over eight verses).
+
+**So: the verse door is shut for short songs as well, for hearers drawn by lot.** *For a song without end that is proved. For a song of a few verses it is counted, on small made-up hearers, and the proof itself promises nothing there.* The winner is an opening verse and then the same verse again.
+
+## The verdict on the three
+1. **Door 5 stands,** and the one-step proof above makes it general.
+2. **Door 6 stands,** with the rider: a top that was *measured* in people is not touched by it.
+3. **The verse in door 3 stands,** with the two riders.
+
+## What the first two do to my own door (H, the tie of three)
+**My gain less one is nought at the loop, the even round and noise, and is no sum of U and H. By door 5 that is worth nothing as a recommendation, and I had let it sound like one.** *It is also two things multiplied (door 6); but its top is not free, for with copies the same product has a hollow there and no hill.* What is left of H is what was proved and no more: **if** people hear a change as a thing, a tie of three is harder to lose, for what it says, than any plan of copies. **It marks a plan and never a line, all songs on one plan score alike, and it has no arrow.**
+*Counts:* check_three_doors.py.

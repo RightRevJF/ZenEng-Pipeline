@@ -27,6 +27,7 @@ Codes window, 31 Dec 2026, 17:35 ET. *One page, so that nobody has to read five.
 - **A middle that is a song.** Page 1's hill is climbed only by ties of three. Page 5's top is a broad flat with rounds on it.
 - **An arrow that holds for people.** Mine are for a checker, or for one who is still finding out.
 - **Which twin is better.** Nothing here parts the look-alike songs, save that gain counted on halves of lines tells about half the pairs *apart* (formulas, C17). It does not say which is better.
+- *(31 Dec, midnight.)* **And that page 1's measure stands level at the loop, the round and noise, with a hill between, is no recommendation.** Any measure can be made level at those three in one step (CHECK_three_doors_worked_once). What it proves is only this: *if* people hear a change as a thing, a tie of three is harder to lose, for what it says, than any plan of copies.
 - *Being no sum is not enough.* First principles proved that a judge which adds up is won by a round. **Page 5's measure is no sum, since it goes by the weakest line, and a round wins it all the same.**
 
 ## 4. What it would need that we do not hold
