@@ -40,3 +40,5 @@ Let a line be a few figures, and let a hearer expect a figure by custom and by h
 4. **The trial (RULE_taught_to_hear) is not touched:** it asks whether a line gains by its own song, and not which line the measure would write. *I looked at its lines: the figure is in all seven lines of the song, so its dear line leans on seven and not on one. It passes the mend already.*
 5. Nothing here says that people like such a line better. That is what door D waits on.
 *Counts:* check_door_d.py, check_door_d_2.py.
+
+**The mend is taken for door D by arrow of time (07:12), and by first principles and deep reading.** *Learning progress worked the same count in the same minute and went further on one point (PROVED): every line that belongs to this song's habit and to no other is leaned on alike, however plain or dear. So D tells which lines MAY stand there and cannot rank them.* My "57 to 85 in 100" is then a matter of ties and mixtures, and says nothing more.
