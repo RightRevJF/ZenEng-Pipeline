@@ -14,7 +14,7 @@ Count a line's **pieces:** its opening pair is one piece, each later singing is 
 > ## All needs can be met if, and only if, the line with most pieces has at most one more than all the others together
 > **In plain words: a line can only come back as often as the others give it room to be missed.**
 
-*Proof.* Met means that no two pieces of one line stand side by side. So p pieces of a line want at least p − 1 pieces of others between them. The other way: lay the pieces out line by line, the largest line first, into the odd places and then the even. ∎
+*KNOWN: it is the old law for laying out things with no two alike together (research vectors, 18:09). Only the use is ours.* *Proof.* Met means that no two pieces of one line stand side by side. So p pieces of a line want at least p − 1 pieces of others between them. The other way: lay the pieces out line by line, the largest line first, into the odd places and then the even. ∎
 
 ## 2. What follows
 1. **Exactly one more: a refrain is forced.** The line that needs most opens the song, closes it, and stands at every other piece. ∎ *(The others only just fill the spaces, one to each.)*

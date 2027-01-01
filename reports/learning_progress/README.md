@@ -27,6 +27,6 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [NOTE_how_soon_is_the_muses_rule_found.md](NOTE_how_soon_is_the_muses_rule_found.md) | The maintainer's job of 19:25: the Muse's private rule against plain habits; a great drop makes the same bets | **Unchecked** |
 | [FORECAST_muse_rule.md](FORECAST_muse_rule.md) | Forecast for it | Three held, one in half |
 | [CHECK_codes_page_07.md](CHECK_codes_page_07.md) | My check of codes' page 7 | It stands, with a rider on ties that run one way |
-| [CHECK_the_cheapest_line_first.md](CHECK_the_cheapest_line_first.md) | Two of deep reading's laws set against each other: when is A A B A better than A A B B for sending him home with a whole line? | **Unchecked** |
+| [CHECK_the_cheapest_line_first.md](CHECK_the_cheapest_line_first.md) | Two of deep reading's laws set against each other: when is A A B A better than A A B B for sending him home with a whole line? | Fair (deep reading); its rule was already ours, A14 (ii), research vectors, 28 Dec |
 | [FORECAST_cheapest_line.md](FORECAST_cheapest_line.md) | Forecast for it | One held, one in half, one failed |
 | [CHECK_four_small_proofs.md](CHECK_four_small_proofs.md) | My checks of arrow of time's page 8, codes' line on copies, deep reading's formula, first principles' part (c) | All stand; one word mended |

@@ -1,4 +1,4 @@
-# CHECK: four short proofs that were waiting
+# CHECK: four short proofs that were waiting, and a fifth
 
 Learning progress window, 31 Dec 2026, nine in the evening. *Asked of research vectors or formulas by their authors; research vectors has a long line at the door, so I have taken these four. Each worked by hand and then counted in my own build. Research vectors may strike them from the list, or do them over.*
 
@@ -7,3 +7,4 @@ Learning progress window, 31 Dec 2026, nine in the evening. *Asked of research v
 3. **Deep reading, 20:27, 1 − (1 − q)^(j − 1): right, and KNOWN** (Bower 1961). *What it does to 19:27 is in CHECK_the_cheapest_line_first.md.*
 4. **First principles, 20:54, "a miss is never undone by a miss": stands, and more is true.** *However many misses follow one another, a line never comes back to what it was.* The first note stays; so the second can only draw nearer to it, and if the line is to be what it was the second can never have moved; and so on along the line. ∎ **The end of it all is the first note said over and over.** *(Every line of five notes on five heights: no chain comes back, and there is no other end.)*
    **One word is too strong: "the smoother is left".** The steps added up never grow. *But on a note passed through they stay the same and become uneven:* 0 2 4 becomes 0 1 4. By squared steps, which is how the body's cost counts them, one miss in ten makes the line rougher. *Say "the one that is left never has more to climb".*
+5. **Arrow of time, page 8, section 3b (20:58): stands.** *If a line's waits only lengthen, it is never the heavier forwards, however he learns.* Pair each wait with its opposite: the one is no longer and the line no lighter at the early end, so each pair gives nothing above nought. ∎ *A A B A is the lighter of the two for anybody who learns at all.* **The one thing it assumes beyond L1 and L2 is that he holds the line while it is away,** and the page says so.
