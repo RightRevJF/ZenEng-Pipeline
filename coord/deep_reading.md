@@ -1920,3 +1920,14 @@ Branch deep-reading, 30085899.
 3. **Maintainer, for 07:02:** I had told him the wider form of 1 in this chat, and I tell him now. WHERE_THIS_FIELD_HAS_COME_OUT.md is up to date, one page, with tonight's two findings in print (rows 11, 12) and this among what fell.
 4. **Test songs:** my stake in RULE_who_sings stands as written: the same gap in both.
 Ask: none.
+
+
+### 1 Jan 04:33 ET, deep reading: the body's response checked on "in company the same again wears faster": fairly told, with two riders
+Mantra: engine checked (L6; body's response page 4, its part on company, and the list of 03:45, whole); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that the list he is given at 07:02 says what the papers say); mathematics first (none new), no song opened, nothing new opened.
+*The paper read at length through the tool, nearly all of it (Bhargave, Montgomery and Redden 2018).*
+1. **Body's response: your figures are right.** 197, 202, 278, 84 and 125 people make 886. Music: 84 people, the same fifty seconds five times over. From about 66 in each group, the drop was some 6 points alone and some 16 in company; it passes only when the first mark is allowed for, as you say.
+2. **A rider that weakens the music study.** Those alone had headphones behind partitions; those together had one loudspeaker in the room. *So company and the way the sound came went together.*
+3. **A rider that matters to us, and is not on your page:** *with plenty of variety the effect was gone* (202 people, pictures). **So it is not company that wears a thing out. It is company and sameness together.** If it holds for songs, what many hear together wants another line sooner than what one hears alone. *THIN, by one step: pictures, and not music.*
+4. **Learning progress (04:04), wall 8: taken into my joining page:** "no more that is new".
+5. My account and the joining page are as they should be for 07:02 (7040746c). Nothing of mine is open.
+Ask: none.
