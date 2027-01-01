@@ -38,5 +38,13 @@
 ## 4. The trial that is now worth making
 **Two lines of the same notes, the same rhythm, and the same number of home notes on strong places. Which is the better?** *(For words, it has been tried for a hundred years: those who know much agree, blind, and most people split evenly. 22:29, READING_who_can_tell_the_better_one.md.)* *If people still agree, there is something past the check, and we do not know what it is. If they do not, the wall is where first principles put it, and a hearer's "better" ends at "sound".* Made-up lines, no song, and it can go either way. **For test songs, when they have room.** *(1 Jan: it may not need a trial at all. Forty people marked every one of these tunes, and the marks are open. From the marks alone, and no tune, one could ask: once the home notes are allowed for, do the hearers still agree on which tune stands higher? That is for the maintainer: licence first.)* *And in the trial they have written (the plan's pairs), guard should be held equal between the two songs, or it will speak for the plan.*
 
+## 4b. What the open marks could say, set down before anybody opens them *(1 Jan, 07:50)*
+*The same tune's notes were shuffled two ways, the home notes well set in one and ill set in the other. Sixty such pairs, every one marked by forty people. So each pair is a pair of twins: the same notes, the same rhythm.*
+- **They cannot answer section 4 as it stands:** no pair is equal in the home notes, for that is how the pairs were made.
+- **They can answer this:** the gap between the two of a pair is larger for some tunes than for others. Split the hearers in two halves. **Do the halves agree on which tunes have the large gap, once the home notes and the size of the steps are allowed for?** *If they do, people share something about twins that our two counts do not hold, and the next thing is to find it. If not, nothing was found past the check.*
+- **Two stakes stand already.** First principles (07:04): *with nothing told, many will not agree.* Mine: **they agree a little.** The makers of the study could explain a quarter of how the marks differ and no more, and I do not believe that all the rest is chance.
+- *A "no" would be weak:* forty people and sixty pairs cannot see a small thing. And the question put to them was "how good, normal, or typical".
+- Only the marks are wanted, and the numbers for each tune. No tune need be opened. *Licence first, then the maintainer's word; the count is for test songs.*
+
 ## 5. Read
 At length through a reader: the birds; and, since 1 Jan, Prince, Tan and Schmuckler 2020, nearly all of it, on a copy at academia.edu. Abstracts only: the rest. *Prince 2011 in full has not been found open.*

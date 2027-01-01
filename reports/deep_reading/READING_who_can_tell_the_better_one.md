@@ -31,6 +31,8 @@ A song has one thing that a stanza in a test has not: **time to teach.** What no
 
 *Added 23:33:* **more of print is against it than for it.** People taught a manner come to know its kin, and like them no better, or by a hair (READING_what_has_already_been_collected.md, D).
 
+*Made smaller on 1 Jan, 07:09 to 07:12 (learning progress, codes, arrow of time):* **every line that belongs to this song and to no other is leaned on alike, plain or dear.** *So the measure finds a family, and not the one dear line.* And a line is at home only so far as it still would be if any one other line were taken away, or a near copy walks through. *It says which lines may stand there, and not which should.* Taken.
+
 *What the thought is not:* a judge. Added up over a song it is a sum, and a loop wins it, as always. It tells of one line in a song that is given.
 
 ## 4. What is wrong with section 1
