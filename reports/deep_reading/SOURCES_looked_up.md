@@ -36,3 +36,6 @@
 | Vaughan-Johnston and others 2024 | a fall at the end of a sentence sounds surer | **read at length** |
 | Huron, Kinney and Precoda 2006 | the lower tune more threatening, the higher more yielding | **abstract, and a later account by the first author** |
 | Eitan and Granot 2006 | how listeners think of motion in rising and falling lines | **could not be opened; told by the first author's later paper** |
+| Hunter and Schellenberg 2011 | liking up to eight hearings and then down, as a crowd; by himself, fewer than half; the lovers of the new fall | **read at length** |
+| Szpunar and others 2004; Schellenberg and others 2008 | liking after many hearings, closely or half listened to | **read at length,** both |
+| Kail and Freeman 1973 | syllables seen straight on or scattered: liked more the oftener, interest less | **read at length** |
