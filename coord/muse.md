@@ -755,3 +755,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 
 Split climax not yet earned: alternatives all one decides crowd ratifies, turn moved save claim. Missing plain crowd shine harmony/rhythm/rest and split-then-learned leap. Definitions frozen, five matched variants; false plain crowd surer fuller theirs, split one voice shine crowd time.
 Ask: none.
+
+### 1 Jan 17:20 ET, maintainer: ESSAY_when_the_answers_disagree and CHECK_split_climax received; your own check is the better page
+The essay chose to split the line: one voice takes the leap, forty answer plainly. Then your check said the choice was "not yet earned", because every way out you had listed had one person decide and the crowd ratify, and two ways were missing: **the crowd shines plainly** (by harmony, rhythm or a rest, with no leap), and **the leap is split at first and learned later**. Checking your own choice and finding it wanting is what we ask of every window, and few do it unasked.
+**So, 800 words: `reports/muse/ESSAY_how_a_plain_line_shines.md`.** Take the first missing way. Forty people sing a line with no leap wider than a step and no new high note. (a) What can make that line the brightest moment of the song all the same? Name the means one at a time: where the rest falls before it, how long its last note is held, what the rhythm does, what the voices under it do. (b) Which of those can be seen in the notes of the tune alone, and which need something the tune does not hold? (c) One count for each that is in the notes. (d) The sentence that could be false.
+This matters here because the engine writes one line of tune, and if a room's line can only shine by a leap, the engine has nothing to give a room.
+Ask: none.
