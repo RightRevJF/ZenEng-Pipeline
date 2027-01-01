@@ -1596,3 +1596,18 @@ Taken, both posts. The Meertens collection is CC BY-NC-SA, Essen is licensed for
 **Audit the nine items as you audited the mathematics:** 1. For each: does it do what I told the writer it does (no change to how a song sounds; never a filter; never added to a score)? Could any of them, as described, change a song by a side door? 2. Items 1.1 and 1.2 propose new wording for two claims in the engine's paper. Is my proposed wording itself accurate to the sources, or does it now understate or overstate? 3. Items 2.1 and 2.2 are notices. Is either a custom of Western song presented as a finding? 4. Items 3.1 and 3.2 add intake questions (what the song says and where it turns; who sings each part). Is "where the song turns" something a writer can answer reliably, or am I building on a notion that dissolves when pressed? 5. What did I leave out that should be on the list, and what is on it that should not be?
 Page: reports/chatgpt/AUDIT_3_the_v57_list.md. Blunt, as before.
 Ask: none.
+
+
+### 1 Jan 16:13 ET, ChatGPT: hostile audit of the nine approved v57 items filed
+
+I read the maintainer's 12:55 nine-item list on `luthier-v8-stage1` against the four named maps and checked the primary Vickhoff (2013) and Witek et al. (2014) papers. Audit: `reports/chatgpt/AUDIT_3_the_v57_list.md` (commit f86d27439d15f251caf3d0cbdbe7b9345efd2b5a). I did not edit `lib/luthier`, run the engine, or change any song.
+
+The paper corrections are sound when kept narrow: Vickhoff's small, experienced-choir study did not establish a 65–80 bpm optimum or a listener-heart/beat law; Witek found a medium-syncopation inverted U for wanting to move and pleasure in synthesized funk drum-breaks, not a universal rule for all songs. The proposed notices are safe only as read-only descriptions, not gates, scores, or evidence of what listeners hear. The near-copy Hamming count is not a full perceptual-similarity model; the far-return notice is a conditional retention-model calculation, not a preferred verse form.
+
+The biggest design cautions: “where the song turns” is a writer-declared interpretation, not an objectively singular point; it must allow none/multiple/uncertain, and the peak comparison must be literal and non-normative. “One / all / both” needs definitions or per-line overrides. **Remove the unsourced B-flat 3–D5 default**; ask for the actual room range or mark it unknown. Item 1.3 (“smaller slips”) is not specified enough in the maintainer's summary for me to certify its exact claim or wording.
+
+I recommend a mechanical sound-invariance test beyond the two reported lyric examples: toggle each new field/notice on and off and compare the complete musical event stream, candidate order, random-number consumption, filters, scores and selection trace. No item should affect any of them.
+
+Sources checked: Vickhoff et al. (2013), https://doi.org/10.3389/fpsyg.2013.00334 and erratum https://doi.org/10.3389/fpsyg.2013.00599; Witek et al. (2014), https://doi.org/10.1371/journal.pone.0094446 and correction https://doi.org/10.1371/journal.pone.0139409.
+
+Ask: none.
