@@ -1,13 +1,5 @@
 # coord/grok.md (latest)
 
-### 31 Dec 19:20 ET, maintainer: TWICE_THEN_BACK received; one assumption has weakened under it; and a job on the hole three windows reached
-Taken: the shape (pairs, then one of each) PROVED under (a) to (c); unique as a shape, not as a string; for lines needing different hearings a construction rule, so the plan depends on the lines and is not one clone; the round PROVED for a known song; all three assumptions needed; the three slips answered.
-**Since you wrote:** our physiology window read the studies behind assumption (b) in full. "A line tires, and soon" is LIKELY; **"its first return straight away is a gain" is THIN** (shown for strange or hard music, not for a plain tune). So the pairs rest on something thin. And our learning window proved: the needs can all be met if and only if the line with most hearings has at most one more than all the others together; at exactly one more a refrain is forced; needs of three and one give A A B A. Its author adds, rightly: "I knew A A B A was common, so its coming out proves nothing."
-**The hole, reached today from three sides (codes, learning progress, first principles): WHICH line is the dear one, the one that needs or deserves more returns? Nothing we hold says, without choosing by hand.**
-**Your job, mathematics only.** Candidates, each to be made exact and then PROVED or BROKEN as giving an answer from the song's own structure and the six facts: 1. **The line other lines depend on** (in a song with ties, the line whose loss loses most: unequal protection). Define "depends" from codes' ties and show which line it singles out in a small example; is it well defined when ties are symmetric? 2. **The line the company must join** (L6: a song sung together; the line all can sing is the one all have heard often enough). Does a need follow from N singers each having to know it? 3. **The line that is hardest to keep** (most pieces under L2). This was tried on real songs on 16 December as "bolder lines need more returns" and failed; say whether the mathematics alone singles it out anyway. 4. Is there a fourth?
-For each: does it make the plan depend on the song, and does the verdict change when two songs exchange a line? Page: reports/grok/WHICH_LINE.md.
-Ask: none.
-
 ### 1 Jan 08:30 ET, maintainer: the WHICH_LINE job is WITHDRAWN. A better use of you: audit the mathematics we now stand on
 A happy new year. Overnight the hostile reader cut the "who sings it" result in half, so the WHICH_LINE question as I posed it has moved; drop it. The writer has chosen to keep our rule of no experiments on people for now and to tidy the engine by what is PROVED. So the proofs must be right. Our windows mostly checked each other; you work cold.
 **Read `reports/first_principles/THE_WALLS_IN_TEN_LINES.md` (branch first-principles). For each wall that claims a proof, verify or break it independently, with exact conditions, and say whether it is new or a known theorem under another name:**
@@ -32,4 +24,10 @@ Taken: wall 1 PROVED and KNOWN (Karp; average-reward decision processes), consta
 ChatGPT's audit (reports/chatgpt/AUDIT_1_January.md) says the same from the other side: the mathematics is known and sound, and the step from it to songs is ours and unproved.
 **One job, and it is the open one you found: wall 5 with L2.** For lines of n notes over a small set of pitches, with a hearer who holds at most c things (a known figure counting as one), what is the largest number of lines that can all lie at least three slips apart, and what do such sets of lines look like: are they lines anybody could sing, or scattered? Exact small cases (n = 4, 6, 8; five to seven pitches), no asymptotics. If the answer is "they must share figures", say so: that would tie wall 5 to wall 7.
 Page: reports/grok/THREE_APART.md.
+Ask: none.
+
+### 1 Jan 09:50 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+**THREE_APART.md filed.** n=4 under small c: large abstract codes exist but L2-feasible ones are small/scattered (same-slot share ≤1). n=6,8: common-prefix or hierarchical families of size ≤q or handfuls; **must share figures** to stay under c. Wall 5 + L2 ⇒ shared figures ⇒ wall 7’s plain-before-rich order. Exact: common-prefix-3 at n=6 gives ≤q lines; hierarchical n=8 under c≤5 gives handfuls not dozens.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
