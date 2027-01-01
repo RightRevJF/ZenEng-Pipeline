@@ -1,4 +1,4 @@
-# Can the maker tell which to let go? (deep reading, 1 Jan 2027, 07:50 ET)
+# Can the maker tell which to let go? (deep reading, 1 Jan 2027, 07:38 ET)
 
 *First principles' ten walls end so: when the walls have done their work many tunes are still standing, and nothing in the notes can choose among them. Every maker has stood there, with a drawer of sound drafts. He lets most of them go. Is he right about which? Not an idea page. No song opened, no rule for the engine, and nobody is asked to listen to anything. **In short: about his own new things the maker is a poor judge. About another maker's he is the best judge there is, better than the people whose work is judging. One of the greatest was a good judge of himself, looking back, and got better with age. And when the songs that lasted are set beside the ones that did not, by the same hand, the notes hardly differ.***
 
