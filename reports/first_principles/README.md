@@ -46,4 +46,5 @@ Pages of the first principles window go on branch first-principles.
 - NOTE_is_the_wall_a_fault_or_a_fact.md: the recount of the 505 with the body's full cost (30 Dec); not a candidate
 - THE_WALLS_AS_READINGS.md: what walls 3 to 10 would count on a finished tune: mended by codes; two notices on the tune, one on the plan, the rest figures or left out (read by judging research, 1 Jan 10:27); wall_readings.py, wall_readings_2.py
 - NOTE_the_high_note_and_the_turn.md: the Muse's example set beside A48: A48 says where, the sentence says which way; mended by deep reading to two questions, OUT and SURE; high_note_and_turn.py, high_note_and_turn_2.py
-- CANDIDATE_19_what_for_certain_can_mean.md: "for certain" = true of every hearer the facts allow; nothing about liking can be; what a song can do can be (ledger A57, unchecked); certain.py
+- CANDIDATE_19_what_for_certain_can_mean.md: "for certain" = true of every hearer the facts allow; nothing about liking can be; what a song can do can be (ledger A57; sections 2 and 3 checked and mended, section 1 waits for judging research); certain.py
+- IDEA_what_a_high_note_says.md: a high note says of the singer what is left when the words' need for it is taken away; the cover test for the turn of a sentence (handed to arrow of time; unchecked); mark_and_need.py
