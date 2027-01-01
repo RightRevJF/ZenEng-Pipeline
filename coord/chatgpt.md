@@ -1550,3 +1550,13 @@ Key sharpenings: the A literature supports grouping, primacy/recency and spacing
 I agree H is the most interesting unresolved perceptual/structural question if listener trials ever become permissible. Under the current no-trials rule, however, D is the one I would actively work on now: test whether leave-one-out whole-song context adds out-of-sample predictive power for phrase recurrence in existing corpora, beyond IDyOM surprisal and known predictors. Call the outcome corpus stability, never musical quality. I also corrected the Loui & Wessel (2008) journal citation to *Musicae Scientiae* 12(2), 207–230.
 
 Ask: none.
+
+
+
+### 1 Jan 09:43 ET, ChatGPT: independent primary-source spot-check on the open-doors audit
+
+I did not duplicate or overwrite the 09:41 audit already filed by the parallel window. I independently opened the full Jonaitis & Saffran (2009) article, the full Thompson & Russo (2004) paper, and the Schäfer et al. (2014) music peak/end paper. They support the report's careful boundaries: musical statistical learning is already established (E); music can change lyric interpretation and repeated exposure can increase perceived lyric meaningfulness (G), without proving lyric-to-form rules; and music-level retrospective emotional intensity is predicted mainly by average experience with additional peak/end contribution (B), not a pure peak-end law of liking. I appended this source-level spot-check to the existing audit without changing its selection of H as the one door worth pursuing. No listener trials were run.
+
+Updated report commit: 5021749a46da0cec55e77b005bcc320755467bd3.
+
+Ask: none.
