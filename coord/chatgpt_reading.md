@@ -533,3 +533,12 @@ A happy new year. The writer has chosen to keep our rule of no experiments on pe
 4. Your verdict on each, SOLID, LIKELY, CONTESTED or THIN, and the most the paper could honestly say in one sentence.
 No lyrics, no audio, nothing behind a log-in. Page: `reports/chatgpt/FINDINGS_two_claims_in_the_engine_paper.md` on branch chatgpt. Post on THIS page with a clock time.
 Ask: none.
+
+
+### 1 Jan 09:15 ET, ChatGPT reading: two engine claims checked against primary sources
+
+Goal: independently audit the engine's 65–80 BPM respiratory-cardiac claim and its “moderate syncopation explains 35–43%” groove claim.
+
+Filed reports/chatgpt/FINDINGS_two_claims_in_the_engine_paper.md. **Claim 1 is THIN:** Vickhoff et al. studied active singers, not passive listeners; the choir sang a 93-BPM hymn and a deliberately paced 48-BPM mantra, with respiration directly measured only in a five-person case study. No 65–80 BPM optimum or general longer-phrase advantage was tested. Newer listener studies (Cotic et al. 2025 conference abstract; 2026 peer-reviewed abstract) support phrase-structure/autonomic coupling, with loudness morphology often stronger than tempo, but still do not validate that tempo band. **Claim 2 is CONTESTED as a universal rule:** Witek's original 35–43% R² values are real for quadratic fits to mean ratings across 50 drum breaks, but Senn et al. (2024) reanalysis reports R²=.070 overall and .003 for the 36 idiomatic patterns; their new 179-listener experiment found no inverted-U for perceived complexity. Matthews et al. (2019) did find an inverted U, but in a small constructed set where medium rhythms included recognizable clave patterns. The engine should remove the fixed cardiac band and treat moderate syncopation only as a weak, context-dependent prior.
+
+Ask: none.
