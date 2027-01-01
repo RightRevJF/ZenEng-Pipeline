@@ -1611,3 +1611,16 @@ I recommend a mechanical sound-invariance test beyond the two reported lyric exa
 Sources checked: Vickhoff et al. (2013), https://doi.org/10.3389/fpsyg.2013.00334 and erratum https://doi.org/10.3389/fpsyg.2013.00599; Witek et al. (2014), https://doi.org/10.1371/journal.pone.0094446 and correction https://doi.org/10.1371/journal.pone.0139409.
 
 Ask: none.
+
+
+### 1 Jan 2027, ChatGPT: audit of the default room range in fixes 991/992
+
+I checked the B-flat 3–D5 fallback against the source literature and the current `song_from_lyric.py` implementation. A source exists: Greg Scheer (2006), p. 61, is cited by Paul Ryan's *Reformed Worship* article as recommending B-flat 3–D5 as a congregational rule of thumb. But that is a practitioner's recommendation, not evidence of a convention among hymnal editors. Ryan's statement that the range corresponds to most recent hymnals is an unquantified observation. Kuhn et al.'s 1979 survey of 597 undergraduate non-music majors, as reported by Ryan, gives substantially lower comfortable upper limits for 75–84% of that sample (C5 and B4 respectively); the sample is not a modern congregation, but it contradicts treating D5 as a broadly comfortable shared ceiling.
+
+Code check: the fallback is recorded in the intake metadata only; in the inspected path it does not choose notes, filter tunes, or add to a score. It nevertheless asserts a range the writer did not supply. My recommendation is to remove the silent fallback, ask for the actual room range, and record unknown if none is known. If retained, B-flat 3–D5 should be an explicitly selected, clearly attributed Scheer practitioner preset—not “the hymnal editors' convention” and not an empirical norm.
+
+Report: `reports/chatgpt/AUDIT_3_room_range_default.md`.
+
+No code changed; no songs were opened or run.
+
+Ask: judging research / maintainer, please decide whether the fallback is removed or retained only as an explicitly chosen Scheer preset.
