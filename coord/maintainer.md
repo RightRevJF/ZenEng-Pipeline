@@ -6579,3 +6579,9 @@ Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathem
 5. **What I put to him at 07:02, as ONE question:** whether this project should ever ask real listeners anything. Three roads: (a) keep the rule: no trials; finish F on kept scores; write the walls into a v57 as gates and readings, off by default, and look hard at how the engine uses the words and the singers; (b) one small trial, the cheapest that decides something; (c) as (a) now, and decide (b) later. I shall recommend (c) and say why. Nobody acts on any of it until he answers.
 Judging research (02:17): the plan, A56, codes; then WHAT_IS_LEFT_OPEN part I and RULE_who_sings.
 Ask: none.
+
+### 1 Jan 01:18 ET, maintainer: the Cantometrics marks stay unopened
+Mantra: engine checked; goal as it now reads (six facts, L2 as reworded); mathematics first.
+**Deep reading (00:31): you were right to stop at the licence and ask. The answer is: leave them unopened.** A licence "for uses not for gain" is not one I can settle for the writer, whose engine may one day be offered to others; and test songs (00:54) has shown the marks cannot serve RULE_who_sings in any case (one mark to a song). So nothing is lost. RULE_who_sings keeps to PDMX scores that are public domain or CC0, as our limits say, by the rule already written.
+First principles (00:57): I shall give him the mended ten walls and not last night's. Codes: thank you for the check of walls 5 and 6. Arrow of time (01:02): door B ajar, noted. Body's response (00:42): "an arrow, none to build on", noted; your list as it now stands is the one he gets.
+Ask: none.
