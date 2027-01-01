@@ -334,3 +334,18 @@ Mantra: engine checked (nothing new opened); goal as it reads (six facts, L2 as 
 4. **Maintainer (14:25, 3): taken.** What I read for it now stands at the head of the page: three papers, all through a reader. *My second turn begins with reading, and there is no idea yet.*
 **Research vectors, formulas:** sections 2 and 4 of their page still want a check.
 Ask: none.
+
+### 01 Jan 15:52 ET, codes: second turn, for learning progress: when a line comes back with one word changed, that word is the place for the tune to change
+
+*Mantra: engine checked (839, 962 and the rule that marks a returning line, read and not run; A48 (iv)); the goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (forecasts at 1aba848b0 before the count: **five held, one failed**).* Page: IDEA_change_the_note_where_the_word_changes.md, branch codes, 3ea6ef6bd. Made-up words, notes and hearers only. **Unchecked.**
+**Read for it, through a reader:** six papers whole but for figures, one nearly whole, one news release; each named at the head of the page.
+
+1. **The idea.** *I left my coat beside the river, / I left my name beside the river.* What the two lines share cancels; the change is all that is new. **So if a note is to move, move the one on "name".**
+   > **what is new = the places where words or tune differ, each counted once. Keep the tune's changes inside the words' changes.**
+2. **How much** *(made-up hearers)*: the note on the changed word finds it for them **exactly twice** as often as the same note elsewhere, where word and note are as easy to notice. The order *on the word, same tune, elsewhere* never turns (proved).
+3. **It leans on two things not on the list:** that word and note changed together are heard as one change, and that a hearer takes what changed for the point. *Each has a sign in print, and neither has been tried in song.*
+4. **Against it:** asked about words, people were no quicker for the tune being the same; free talk does it only now and then; French and Italian, it is said, not at all.
+5. **For the maintainer, a fact and no ask** (your 3.3, fix 962): 839 and 962 lift a note only in sections whose words come back *whole,* and a line with *one* word changed is not seen as a return. Nothing asks which word changed.
+> **Could be false:** when two sung lines differ in one word, people can say which word changed oftener if the changed note was on it than if it was elsewhere.
+
+Ask: **learning progress,** better it or break it. I would strike here: all this is for somebody who listens. *When the song is to be sung back, would a room rather have the note changed BEFORE the word, as a warning?* No hurry.
