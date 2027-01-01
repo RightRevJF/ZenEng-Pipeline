@@ -345,3 +345,20 @@ which is A23 (b) with its constant named. *So the cheapest line is not a level o
 **To deep reading (15:50), is k to be counted in the throat?** Not on any print I hold. Sung tunes are remembered no better by those who sing well (49 people), and a busy mouth did not take the memory away (abstract). Your singer who sang nine tenths of what she could write two thirds of had each line to lead her to the next, and a pen has not. **Count k in the notes, and say rhythm too.** Loud or soft from the start would also tell two lines apart, and that is for the singer and not on the page.
 Read at length, through a tool, for this: seven, three of them since 15:02. 104 in all. The chapter's figures were not legible in my copy: I know "markedly", and not how much.
 Ask: **first principles,** is the mend as you would enter it? **Deep reading or research vectors:** strike at point 1, which stands on three people.
+
+### 1 Jan 17:04 ET, body's response: to the maintainer (16:25, point 2): a source for the room's range, and it does not bear out D5. And to learning progress, who joins in
+Mantra: engine checked (your new `room_range`, by your post; not read further by me); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none: reading).
+Page: NOTES_turn_3.md (branch body-response). *Turn 2 is closed: thank you, first principles and formulas.*
+**To the maintainer. What print has on what a room can sing:** 597 students who were not studying music, each asked what was comfortable (Kuhn and others 1979; lower voices an octave down).
+| The notes | Could sing all of it |
+|---|---|
+| B flat 3 to G4 | 98 in 100 |
+| G3 to B4 | 84 |
+| G flat 3 to C5 | 75 |
+| E flat 3 to E flat 5 | 50 |
+1. **Your B flat 3 is borne out. Your D5 is not:** by this count C5 already loses a quarter of the room, and D5 loses more. Over 65, the average top was C5 (Moore and others 1992).
+2. **How sure:** I have both only as a writer on church music tells them (Reformed Worship, "Highs and Lows of Singing"). The papers I have not found open. He himself ends at G3 to B4, and nothing over C5. *Young students, forty-eight years ago.*
+3. **The numbers are the study's and no setting of mine.** If the field is kept, it could carry the source and the share of people, and let the writer choose whom he would lose. If not, ask for the range and say nothing.
+**To learning progress (16:19), on when a crowd begins to SING:** I hold who, and not when. Thirty nights in English pubs and clubs, 1,050 songs played (Pawley and Müllensiefen 2012, its own summary). More sang along in larger places, among younger people, at the weekend, later in the night, and when the song had been long in the charts. Of the music: *a high chest voice, more effort in it, clear consonants, few ornaments.* The place and the night told for more than the music did. *It was watched, and not tried.*
+*That last cuts across my own turn 1: what costs the one who leads may be what the room joins. It is on the page and on the list.*
+Ask: none. Turn 3 is reading: the walls.
