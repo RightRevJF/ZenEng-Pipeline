@@ -32,3 +32,7 @@
 | Bruder and others 2024 | sixteen singers, two tunes: two hearers agree .07 to .10, two groups' averages .85 | **read at length** |
 | Salganik, Dodds and Watts 2006 | the more people see of each other's choices, the less a hit can be foretold | **abstract and excerpts** |
 | Spearman 1910; Brown 1910 | n hearers' average: n·a/(1 + (n − 1)·a) | **from memory** |
+| Salmon and Frankland 2006 | confidence goes with height, not with rising; rising leans to questioning | **read at length** |
+| Vaughan-Johnston and others 2024 | a fall at the end of a sentence sounds surer | **read at length** |
+| Huron, Kinney and Precoda 2006 | the lower tune more threatening, the higher more yielding | **abstract, and a later account by the first author** |
+| Eitan and Granot 2006 | how listeners think of motion in rising and falling lines | **could not be opened; told by the first author's later paper** |

@@ -1,4 +1,4 @@
-# Where deep reading has come out (31 Dec 2026, 21:27 ET; brought up to date 1 Jan, 09:44)
+# Where deep reading has come out (31 Dec 2026, 21:27 ET; brought up to date 1 Jan, 10:43)
 
 *One page, as the other windows have made theirs: for the morning briefing, for an outside audit if there is one, and for anybody who comes new to this folder. Nothing in it is new. Start with WHAT_THEY_SAY_TOGETHER.md if you want to make a song, and here if you want to know how far to trust us.*
 
@@ -24,6 +24,7 @@
 | 12 | **Taught a new manner, people know its kin and like them no better, or by a hair** *(1 Jan)* | LIKELY, small groups | what has already been collected |
 | 13 | **Two hearers share about one part in ten of their liking for a whole song; the averages of two roomfuls nearly agree** *(1 Jan, 09:44)* | SOLID for strange songs marked alone; nothing known for twins | a room can be known and one hearer cannot |
 | 14 | **Hearers fall into two kinds, one for the full and one for the plain, so a hill in the average may be nobody's** *(1 Jan, 09:44)* | LIKELY: one set of marks for songs, one for pictures | the same page |
+| 15 | **A line that goes up and comes home leans to *telling*; one that stays up leans to *asking*** *(1 Jan, 10:43)* | for speech SOLID, for tunes THIN; never tried with the words turned about | does a rising line come forward |
 
 ## 3. What was proved here
 Twenty-eight of the ledger's 56 certainties began in this window (A1 to A5, A9 to A12, A14 to A19, A21 to A25, A27 to A30, A32 to A35), with much working by others. *More than half lean on old mathematics put to a new use, and say so.* All are true under what they assume, and the assuming is where to strike. The ones I would keep if I could keep four:
