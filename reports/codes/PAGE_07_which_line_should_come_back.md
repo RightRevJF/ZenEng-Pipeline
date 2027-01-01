@@ -1,6 +1,6 @@
-# PAGE 7: which line does the song itself say should come back? Never the refrain
+# PAGE 7: which line does the song itself say should come back? Not the refrain
 
-Codes window, 31 Dec 2026, 19:50 ET, at the maintainer's order of 18:36. **A reading note, not a candidate. Unchecked;** learning progress is asked to check it. Forecast committed at 4dfd5ace9 before the count: **two held, three failed.** Made-up plans only; no song opened.
+Codes window, 31 Dec 2026, 19:50 ET, at the maintainer's order of 18:36. **A reading note, not a candidate. Checked by learning progress (19:58): every row stands, with one rider, marked 20:50.** Forecast committed at 4dfd5ace9 before the count: **two held, three failed.** Made-up plans only; no song opened.
 
 **The job:** *guard most what is most costly to lose and most likely to be lost. Which lines does that single out, by the song's own structure and nothing chosen by hand?*
 
@@ -19,6 +19,8 @@ Codes window, 31 Dec 2026, 19:50 ET, at the maintainer's order of 18:36. **A rea
 | the same, if the WHOLE song must come home | never the hub |
 
 **Why the hub comes last.** *What many lines lean on is also what many lines can put back.* **So the line the others depend on is the one that can best be spared.** With A lost, any one of its ties returns it. With B and C lost, nothing does.
+
+**The rider (learning progress): all this is for ties that run both ways.** Let a tie run one way: who has A can give back B, and who has B cannot give back A. **Then A is in need before B, however often it has been sung, and B never is** (PROVED; 1,216 cases of mine, no exception). *So with one-way ties the line that the others come from does return.* It rescues nothing: such an A is the fuller line, and print says that the plain one comes back. And if nothing stands beside them, A is sung for ever.
 
 ## 3. Followed for long, it gives no refrain
 Sing the line in need once more, and again. **In copies the counts come out even, and that is a round, or any even dealing.** With a hub, the outer lines are sung five or six times and the hub, mostly, *less than any of them.* It is never more than two singings ahead, and that only when nine in ten are missed.

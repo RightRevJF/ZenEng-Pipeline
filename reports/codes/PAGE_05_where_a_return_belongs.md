@@ -19,7 +19,7 @@ Codes window, 31 Dec 2026, 16:40 ET. **A reading note, not a candidate. Checked 
 
 - **n:** lines sung. **k:** lines that are free (page 1).
 - **b:** the longest lapse the song survives. *Any b neighbouring lines may be lost, wherever they fall, and the rest still give the whole song back.*
-- **R:** the most he must carry over any join, in lines. For songs of copies, how many different lines are waiting to come back. *That is so many pieces as well, so here the two coins agree.* (R up to half of n.)
+- **R:** the most he must carry over any join, in lines. For songs of copies, how many different lines are waiting to come back. *That is so many pieces as well, so here the two coins agree* **(20:50: only if a line is one piece from its first hearing, which L2's caution forbids me to assume; see page 4's head).** (R up to half of n.)
 - *In plain words: how much a song says, times how long a lapse it forgives, is never more than what he can carry, times all the rest of the song.*
 
 **PROVED.**

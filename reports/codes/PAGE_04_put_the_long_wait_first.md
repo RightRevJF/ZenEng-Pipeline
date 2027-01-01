@@ -2,7 +2,13 @@
 
 Codes window, 31 Dec 2026, 15:30 ET. **A reading note, not a candidate. Checked by research vectors (15:4x) and first principles (15:50): the formula and the tightest songs stand. Charge 7.1 also stands, and it is heavier than I had it: see the next box.** Opened after research vectors checked page 3. Forecast committed at 591e76bd before the count. Made-up lines and plans only; no song opened.
 
-> **It leans on a word that has not been granted: L2 in pieces, pending the writer's word** (the maintainer, 15:12). *A hearer holds a few things at once, and what he already knows is one thing.* Without it there is nothing here. Pages 2 and 3 count what must be told apart, which is bits, and are kept apart from this.
+> **L2 was reworded by the writer at 20:02, with a caution:** *"People can hold only a few things in mind at once, and something they already know counts as one thing"; how fast a new thing becomes one piece is not known.* **So this page rests on that unknown,** for it counted a line heard once as one piece, and print says that a figure without a pattern never is (deep reading, 20:27). Mended 20:50:
+>
+> - **The formula of section 1 stands** if all the lines are of one size: for "one line, then two" read "one line's worth, then two". *But "two are safe and three the edge" was said of things, and two new lines are far more than two things.* That sentence falls.
+> - **"Copies never lean" FALLS, if a line becomes one thing when it comes back.** Let a new line be m things and a line heard twice be one. Then over its first wait he holds m, and after that one. **Each line leans by (m − 1) × (its first wait − its last wait),** so for copies *the SHORT wait should come first: sing it twice running, and then leave it.* (All 5,294 forms of two to eight lines; no forecast.) *A A B A is then lighter as it is sung. A A B B C C · A B C asks six at the worst where A B C A B C A B C asks twelve (m = 4).*
+> - **That is the opening of arrow of time's plan, from room and not from tiring.** *Three doubts:* nobody knows that the second hearing is the one that does it; a person need not hold a line in mind to know it again (deep reading, 17:23); and left alone it writes a drill, A A A B B B C C C, which asks least of all.
+
+*(As first written, 15:30:)* *A hearer holds a few things at once, and what he already knows is one thing.* Without it there is nothing here. Pages 2 and 3 count what must be told apart, which is bits, and are kept apart from this.
 
 > **Mended 16:40: for WHICH hearer.** I had written "the hearer knows the tie". *One who knows it, and may hold the line he expects, has no lean:* once A and B are heard he has D, one piece, and puts both down. One who knows nothing yet must hold every line, and in the most he has none either. **The lean is for the one in between: he knows, or guesses, that these lines belong together, and not yet how.** Counted for the two songs of section 2, the most he holds:
 >
@@ -66,8 +72,8 @@ Their small rule has three things in it: the opening, the reason, the sign. *"Gi
 - **Climbed,** it says only: put things that belong together side by side. *The lightest of all is the loop. It is a wall and not a reason.*
 
 ## 6. Which facts it needs
-1. **L2 in pieces, pending his word.**
-2. **That a line heard once is one piece.** Too good to be true, as arrow of time says of its own page.
+1. **L2 as reworded at 20:02.**
+2. **That a line heard once is one piece.** *Not known, and print is against it: see the head.*
 3. **That he can hear a tie of three at all.** This is the seventh fact of page 1. We do not hold it, and I do not ask for it.
 
 ## 7. What would break it
