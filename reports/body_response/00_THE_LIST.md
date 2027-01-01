@@ -42,7 +42,7 @@ It holds for little-known music too, among Western, Chinese and Indian listeners
 *It says when a listener may be reached, and not what reaches him.*
 
 **7. LIKELY. Blood pressure and skin follow the swell of the music a little. The heart has not been found to follow the beat,** in four studies that looked.
-In people who SING together, the phrases of the tune bring their hearts to rise and fall together: LIKELY.
+In people who SING together, the phrases of the tune bring their hearts to quicken and slow together: LIKELY.
 At a concert, hearts slow and then quicken together where one section gives way to another: THIN.
 
 **8. CONTESTED. People like a middling amount of surprise best.**
@@ -71,7 +71,7 @@ None, for now. I had offered you number 1 in one sentence. The outside audit say
 
 ## What changed since
 - **1 January, 18:06: number 10 is new.** Numbers 7 and 9 are put in the notes' terms.
-- **1 January, 13:03: number 9 is new. 14:01: mended,** with what deep reading found. 16:04: the lean of the breath added.
+- **1 January, 13:03: number 9 is new. 14:01: mended,** with what deep reading found. 16:04: what a high note costs late in a phrase added.
 - **1 January, 11:58: number 1, once more,** after deep reading checked it. At 10:59 I had said that putting other pieces in between does not save it. Those studies cannot show that, and I have taken it out. New is that people differ in it.
 - **1 January, 10:59: number 1 again.** I had written that spread out it does not fall. That was too simple, and for one sitting it is wrong. It is put right above, and on page 04, section 0b.
 - **1 January, 09:56, after the outside audit: number 1 was marked SOLID and is not,** except for what has nothing to do with music. It is four things now, each with its own verdict. For a line in a song it is THIN.
