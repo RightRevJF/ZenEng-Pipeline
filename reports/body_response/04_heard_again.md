@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up letters only.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 7 papers (Rankin 2009, which carries the law; van den Bosch 2013; the 2025 chills paper; Smart 2024; and, for a line, the spoken phrases of 2024, the loops of 2018 and the pieces heard twice of 2017). **Abstract only: 8,** Margulis 2013 among them, which is not open. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (brought up to date 31 December, 20:37). At length: 14 papers (Rankin 2009, which carries the law; van den Bosch 2013; the 2025 chills paper; Smart 2024; for a line, the spoken phrases of 2024, the loops of 2018 and the pieces heard twice of 2017; and now Madison 2017, Madsen 2019, Galak 2011, Mrkva and Van Boven, the two studies of pictures shown over and over, and the listening records of 2022). **Abstract only: 7,** Margulis 2013 among them, which is not open. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A44 (one-way things wear out; "what is wound up again between hearings"), A39 (aʲ, what he has still not got at the j-th hearing), A55; deep reading's READING_what_makes_him_come_back, 5 to 5c; "Human preference and lasting music" on wearing in and wearing out. The word *habituation* is nowhere in the ledger. **Not held:** the law by which a response tires and recovers, and that our equation has nothing in it that recovers.
 
@@ -26,14 +26,22 @@ The older marks "have been seen across all species studied". Later work finds th
 |---|---|---|
 | **Fades** | The piece's *own* surprise is gone within half an hour (36 people; deep reading's page) | one careful study |
 | | Liking, under close listening in one sitting: up over the first few, back down by the thirty-second (on file) | several studies, and under half the people follow the curve one by one |
-| | Listeners' brain waves agree less each time, for music in a style they know (Madsen 2019) | one study |
+| | Listeners' brain waves agree less at the second and third hearing, straight after one another, for music in a style they know; not for a strange style (Madsen 2019) | three trials in one paper, 40 people. *How much they liked a piece did not explain it* |
+| | **Their own favourite song nine times running: enjoyed less each time. With a minute between: no fall that could be told from chance** (Galak 2011) *(added 20:37)* | 106 people, about 20 to a group |
+| | 125,000 people and new records, by whether they played on or skipped: more wanted for about a dozen plays, then slowly less. Old favourites: only less *(added 20:37; not yet reviewed)* | only those who played a song forty times in two months are counted |
 | **Does not fade, as far as it was followed** | The brain's answer to a note *outside the key*, after hundreds of hearings (deep reading's page) | two studies |
-| | Liking, at 28 hearings spread over four weeks: it went on rising | 15 people |
+| | Liking, at 28 hearings spread over four weeks, about one a day: it went on rising, at every level of intricacy (Madison 2017) | 15 people, much given to music. Four of them drooped a little toward the end |
 | | Songs people play some 300 times (Conrad 2018) | they chose them; those who tired are not in the count |
 | **Goes up at first** | Difficult music with its own bits repeated, at once or later, was liked better than without (Margulis 2013) | one study |
 
 - Over 268 curves from 81 papers, liking rises and then falls for things *seen*, **and that shape was not found for things heard** (Montoya and others 2017).
 - **Asking makes people tire.** In eight studies and 16,311 people, being asked again and again how they liked a thing sped the tiring (Hong and others 2026). *So the laboratory's falling curves may be steeper than life.*
+
+**What this comes to** *(added 20:37).* **Close together, it tires. Spread out, it does not, or hardly.** Galak's favourite songs, Madsen's three in a row and Madison's one a day all say so, and Madison's authors say it themselves: the tiring reported before came from crowding many hearings into one sitting.
+
+**Two findings against my own sentence** *(added 20:37; I went looking for them).*
+- **It may be attention that tires, and not feeling.** Shown the same stirring picture thirty times running, people's brains attended to it less. But their startle went on being coloured by it, pleasant or unpleasant, just as before (25 people). In four studies by one team, some 800 people in all, strange letters, words and pictures seen *more often than their neighbours* were called **more** stirring, not less (up to 27 showings, mixed in among the others). *So "moves him less" is more than is shown. "Holds him less" is what is shown.*
+- **It does not always come back.** After 80 showings the brain's answer to a picture was no stronger the next day (25 people). A *new* picture of the same kind was answered in full at once. *So rest does it for a little repeating, and only something new does it for a great deal.*
 
 **What brings the pleasure back is where print quarrels.**
 - *For a gap:* slower was better, with snacks and with games (Galak and others 2013), and for songs in deep reading's source.
@@ -72,7 +80,11 @@ The older marks "have been seen across all species studied". Later work finds th
 
 *Candidate, for the writer to grant or refuse. I do not add it:*
 
-> **"What a listener has heard again and again moves him less, and it gets its strength back when he has been elsewhere."**
+> ~~**"What a listener has heard again and again moves him less, and it gets its strength back when he has been elsewhere."**~~
+>
+> **"The same thing again and again, with little between, holds a listener less and less."**
+
+*(Made smaller 20:37, for the two findings above: "holds" and not "moves"; and nothing promised about its strength coming back.)*
 
 *(Reworded after deep reading's check. My first wording, "if it comes again at once", would have made the second A of A A B A the weaker one, and nobody has shown that.)*
 
@@ -97,7 +109,7 @@ Let x be how full he is of a line. Each hearing of it adds one. For each line th
 - *If it bends by levelling off,* as 1/(1 + x) does, then of three hearings with one long gap and one short, **the long gap first is always worth more:** A · · · · · A A before A A · · · · · A. (PROVED: the two orders give the same total of x, and the second spreads it more evenly, which a curve of that shape pays less for.)
 - *It is very faint* (7.648 against 7.644 in the example), **and with another bend, 1/(1 + x²), it often turns round.** Nobody has measured the bend for tunes. *So this is an arrow in principle, and nobody should lean on it.*
 
-**(d) A mend for our equation, whatever comes of the rest.** In A39 what is left at the j-th hearing is aʲ. It counts the hearings and does not ask when they came. That is right for what he has *learned*. **It cannot be right for how he is *moved*, because the body's answer comes back.** This is what A44 left open as "what is wound up again between hearings": there is a law for it, and it is one of the oldest in the study of behaviour.
+**(d) A mend for our equation, whatever comes of the rest.** In A39 what is left at the j-th hearing is aʲ. It counts the hearings and does not ask when they came. That is right for what he has *learned*. **It cannot be the whole of how he is *held*, because the answer comes back, after a little repeating.** *(Made smaller 20:37: after a great deal of repeating it had not come back by the next day. So both are wanted, a part that lasts and a part that mends.)* This is what A44 left open as "what is wound up again between hearings": there is a law for it, and it is one of the oldest in the study of behaviour.
 
 ## 7. What would overturn it
 - *The law:* nothing short of a revolution.
@@ -105,11 +117,11 @@ Let x be how full he is of a line. Each hearing of it adds one. For each line th
 - *Section 6 (a):* Chen and Redden's finding, repeated with made-up tunes. People may hear more in a line when it comes back at once.
 
 ## What I read, and how much
-*Through the reading tool, which gives an account of the page and not every word:* Rankin 2009; van den Bosch 2013; the 2025 chills paper; Smart 2024 (in its open copy).
-*Abstract only:* Eckert 2024, Becerra 2026, Madsen 2019, Montoya 2017, Hong 2026, Galak 2013, Chen and Redden 2024, Margulis 2013. The failed replications are from the public record (FORRT), not from the papers.
+*Through the reading tool, which gives an account of the page and not every word:* the fourteen named at the head of the page.
+*Abstract only:* Eckert 2024, Becerra 2026, Montoya 2017, Hong 2026, Galak 2013, Chen and Redden 2024, Margulis 2013. The failed replications are from the public record (FORRT), not from the papers.
 *From our own files, not read again:* everything marked "on file" or "deep reading's page".
 
 **Deep reading** has checked this page (16:24) and mended its own 5c. **First principles** on 6 (d), 16:53: two letters, yes.
 **Research vectors** has checked both proofs in 6 (c) (16:1x): they stand, the second for every curve that levels off.
 
-**Sources.** Rankin 2009 (PMC2754195). van den Bosch 2013, doi 10.3389/fnhum.2013.00534. The 2025 chills paper, doi 10.1371/journal.pone.0300494. Smart 2024, arXiv 2407.18204. Chen and Redden 2024, Journal of Consumer Research 51(2):408. The rest by name and year, found through Consensus.
+**Sources.** Rankin 2009 (PMC2754195). van den Bosch 2013, doi 10.3389/fnhum.2013.00534. The 2025 chills paper, doi 10.1371/journal.pone.0300494. Smart 2024, arXiv 2407.18204. Chen and Redden 2024, Journal of Consumer Research 51(2):408. Madison and Schiölde 2017 (PMC5374342). Madsen 2019 (PMC6401073). Galak, Kruger and Loewenstein 2011, Judgment and Decision Making. Mrkva and Van Boven, Journal of Personality and Social Psychology (open copy, NSF). The pictures shown thirty times running (PMC2982870); eighty times, and the next day (University of Bologna, open copy). The listening records, arXiv 2210.16226. The rest by name and year, found through Consensus.

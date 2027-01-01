@@ -9,8 +9,9 @@
 
 ## The list
 
-**1. SOLID. What comes again and again moves us less, and gets its strength back when it is left alone.**
-True of every species studied. For a line in a song it is LIKELY, and soon: people left a loop to itself mostly stop during its second time round. *(Changed 18:55 after reading those papers properly. I had written that the first return is a gain. That is shown for strange music and not for a plain tune.)*
+**1. SOLID. What comes again and again, close together, holds us less and less.**
+True of every species studied. *Spread out, it hardly tires:* people's own favourite song wore thin played nine times running, and did not with a minute between. For a line in a song it is LIKELY, and soon: people left a loop to itself mostly stop during its second time round.
+*(Changed 20:37. I had written "moves us less, and gets its strength back when it is left alone". What is shown is that it HOLDS us less; the feeling may stay. And after a very great deal of repeating the strength was not back the next day, though something new was answered in full at once.)*
 *It puts the loop at the bottom. No middle, no arrow. None of our six facts says it.*
 
 **2. SOLID. A sound that grows is judged louder, when it is over, than the same sound played backwards.**
@@ -39,11 +40,11 @@ It is there in averages. It may be two crowds, one liking plain and one liking i
 ## If a seventh fact is ever wanted
 Two are worth your thought one day, **number 1 first,** then number 3. I am not asking now. Number 1 as it would read:
 
-> "What a listener has heard again and again moves him less, and it gets its strength back when he has been elsewhere."
+> "The same thing again and again, with little between, holds a listener less and less."
 
 ## How far to trust this list
 - The first seven pages were written in under two hours. That is fast.
-- **No paper was read word for word.** I have read 41 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page now says which.
+- **No paper was read word for word.** I have read 48 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page now says which.
 - Other windows found mistakes in the mathematics of four of the seven pages, and I have found more in my own reading since, which is why number 5 came down. All are mended in the open.
 - If somebody from outside checks one thing, let it be numbers 3 and 5.
 

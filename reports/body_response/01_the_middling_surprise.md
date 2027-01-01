@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 5 papers (Gold 2019, Zioga 2024, Albury 2023, Güçlütürk 2016 and 2019). By another window: 2 (Mas-Herrero 2025, Cheung 2023). **Abstract only: 8,** Delplanque and the infant studies among them. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). At length: 5 papers (Gold 2019, Zioga 2024, Albury 2023, Güçlütürk 2016 and 2019). By another window: 2 (Mas-Herrero 2025, Cheung 2023). And at 20:37, Madison 2017. **Abstract only: 7,** Delplanque and the infant studies among them. *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** the paper's Window 47 holds the rhythm half (Witek 2014) and a band for drums; ledger A51 with its notes (no sum of fit and news has a song at its top; a middle is known beyond that, and it writes a wander); deep reading's CANDIDATE_FACT, sections 12 and 13, on the sign of the crossing term. **Not held anywhere:** whether the hump itself is solid, what it is made of, and what it would pay for.
 
@@ -27,7 +27,7 @@ Asked how much they like a tune, a chord or a beat, people on average give the h
 |---|---|---|
 | Albury and others 2023 (one author of the first study above is on it) | 235 | 48 short tunes. Surprise as the model counts it did **not** foretell liking at all, straight or curved. A hump appeared only against the listener's **own** word for how predictable a tune was |
 | Güçlütürk and van Lier 2019 | 353 | 25 song clips. The average looks like a hump, but no curve could be told from chance. Sorted into two groups, 54 in 100 liked the intricate more and 46 in 100 liked the simple more: **two straight lines, crossing** |
-| Madison and Schiölde 2017 | 15 (deep reading's count) | 40 pieces, 28 hearings: liking rose at every level of intricacy, no hump |
+| Madison and Schiölde 2017 *(read at length 20:37)* | 15 | 40 pieces, 28 hearings, about one a day: liking rose at every level of intricacy. How intricate a piece was told nothing of how it was liked |
 | Klarlund and others 2026, not yet reviewed | not in the abstract | Danish and Chinese listeners: a hump for rhythm, **none for harmony** |
 | Cheung and others 2019, 2023 | about 40 | Chords: surprise counts against liking almost everywhere. No hump claimed |
 
@@ -89,7 +89,7 @@ One learner puts a bent pattern on top. The other puts a loop there. **The hump 
 
 ## What I read, and how much
 *Through the reading tool, which gives me an account of the page and not every word:* Gold 2019 (the first two thirds of the page), Zioga 2024, Albury 2023, Güçlütürk and van Lier 2019, Güçlütürk 2016 (pictures; the same crossing of two groups). *A caution on Zioga:* the printed surprise figures for its likely and unlikely notes do not seem to match their definitions, so I use only the direction.
-*Abstract only:* Delplanque 2018, Klarlund 2026, Madison and Schiölde 2017, Chmiel and Schubert 2017, Kidd 2012 and 2014, Cubit 2021, Cheung 2019, and every rhythm study named.
+*Abstract only:* Delplanque 2018, Klarlund 2026, Chmiel and Schubert 2017, Kidd 2012 and 2014, Cubit 2021, Cheung 2019, and every rhythm study named.
 *From deep reading's pages, not read again by me:* Cheung 2023, and Mas-Herrero 2025, whose own site refused me.
 
 **Ask of deep reading:** in Mas-Herrero 2025, how many of the 144 and the 262, one by one, had a top with a fall on both sides? That number could move the verdict.
