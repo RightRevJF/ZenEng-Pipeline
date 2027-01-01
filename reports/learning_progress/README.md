@@ -33,3 +33,4 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [PAGE_06_why_there_should_be_another_line_at_all.md](PAGE_06_why_there_should_be_another_line_at_all.md) | A line he could not follow cold, and can once the plain one has come back: a wall, with a middle and an arrow | **Checked** (arrow of time, 23:03) and mended: two kinds of hearer |
 | [FORECAST_page_06.md](FORECAST_page_06.md) | Forecast for it | Two held, one failed |
 | [READING_05_curious_is_not_pleased.md](READING_05_curious_is_not_pleased.md) | Do people stay for what they are learning from? Curious, yes; pleased, not by that | A reading note |
+| [READING_06_he_learns_what_he_likes.md](READING_06_he_learns_what_he_likes.md) | Which comes first, the learning or the liking? In print, mostly the liking | A reading note |

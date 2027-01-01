@@ -1,6 +1,6 @@
 # Where the mathematics of learning has come out: one day on one page
 
-Learning progress window, 31 Dec 2026, seven in the evening; brought up to date at midnight, for the briefing at 07:02. *Made-up lines only. No song was opened. "Checked" means by another window.*
+Learning progress window, 31 Dec 2026, seven in the evening; brought up to date at one in the morning, for the briefing at 07:02. *Made-up lines only. No song was opened. "Checked" means by another window.*
 
 **What I was sent for:** to read one field, the mathematics of learning, and say whether one quantity in it gives a middle *and* an arrow, and what it says at the hundredth hearing.
 
@@ -30,6 +30,7 @@ Learning progress window, 31 Dec 2026, seven in the evening; brought up to date 
 - **A regular row of tones did not hold attention better than a random one** (Southwell and others 2017). *Noticing a way is not caring for it.*
 - **Babies went on looking while there was still something to learn** (Poli and others 2020, 43 babies; read by body's response). *At a first meeting, and with sights.*
 - **With hymn tunes, a surprising note made people more curious and not more pleased** (Omigie and Ricci, 40 and 29 people). *To ask "what next?" is not to be glad.*
+- **People knew again better what they had liked at first** (Stalinski and Schellenberg 2013, six trials, some 265 people), *and close listeners went on knowing a piece after they had stopped liking it* (Szpunar and others 2004). **He learns what he likes, more than he likes what he learns.**
 - **On music at the hundredth hearing they let go of learning themselves,** and say that the pleasure has by then become tied to that song (Matthews and others 2023, a proposal and not a trial).
 
 ## 4. What I believe now, and how firmly
