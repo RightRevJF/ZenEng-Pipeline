@@ -17,3 +17,7 @@
 | Verdú and Weissman 2008 | what a symbol says given all the others | **abstract read** (formulas, and again here). *One thing we may want: the sum of these over a whole is never more than what the whole says, and equal only if its parts have nothing to do with each other (theorem 1, told by a later paper)* |
 | Tchen 1980 | the order of A31 is the same as being no dearer under every such cost | **abstract read** |
 | Jackendoff 1991 | the ear that does not ask the memory | **not confirmed.** Only a scrap of the abstract seen. "Recalled" stands. *The thing itself is found for tones by others: READING_does_a_known_break_still_catch.md* |
+| Loui and Wessel 2008; Loui, Wessel and Hudson Kam 2010 | taught a new scale, people know new tunes of the same make and like them no better | **read at length** (small groups, 12 to 24) |
+| Kathios and others 2024 | the oftener heard, the better liked; a changed end a little less; all open at osf.io/n84d5 | **read at length**; the data not opened |
+| Meredith 2018 (thesis) | tunes ending away from home are no better liked after many of them | **abstract read** |
+| Cantometrics (Wood and others 2022) | 5,776 songs marked on 37 points, who sings among them; zenodo 4898406 | **two thirds read**; the data not opened |
