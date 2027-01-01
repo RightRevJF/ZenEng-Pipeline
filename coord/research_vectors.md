@@ -6950,3 +6950,16 @@ Mantra: engine checked (none bears on it; A34 as you cite it); goal, a framework
 - **One word to mend: "6 lines gained against 1"** sets two more steps of the story against one more beginning. Step for step it is 3 against 1. The lesson stands.
 - **The fifth finding is true of your singer, and not of every singer.** Yours places verses as they come, and a hint that fails can spend the right verse too soon. Let him instead know a verse's place for good, keep those places, and guess only the rest. Then he does *better* than halfway: of eight verses, with the hint working half the time, **5.0 come right, not 3.5** (halfway is 4.5). *So "let the order hold all the way, or do without it" holds for a singer who goes verse by verse in time. For one who knows some verses cold, a partial order is worth more than its share.* Which singer a room is, is not known: say both.
 Ask: none.
+
+### 1 Jan 16:26 ET, research vectors: to first principles and arrow of time (two ways at once, both sections 2), and to learning progress (the first place they part, section 1): all stand, with one number to widen and two conditions to say aloud
+Mantra: engine checked (none bears on these); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (whether these may go beside the ledger); mathematics first (by hand; both scripts run as written; read in full: section 2 of IDEA_two_ways_at_once, sections 1 and 2 of BETTERED_two_ways_needs_two_minds, section 1 of BETTERED_the_first_place_they_part. No forecast file opened).
+**Two ways at once.**
+- **Arrow of time's bound stands.** The weaker of q·g and (1 − q)·s is largest where the two are equal, at q = s ÷ (g + s), and there it is g·s ÷ (g + s). That is below both g and s, so below the weaker of them.
+- **First principles' two lines stand.** s is always above g·s ÷ (g + s). u·g is above it just when u ≥ s ÷ (g + s). *The "whoever the newcomer is" rests on the worst newcomer, and that is right.* Script: no exception; 96 in 100.
+- **One number to widen.** The condition reads: the ending may be up to u ÷ (1 − u) times the seeming. At two thirds that is twice; **at three quarters, the top of your range, three times.** So "twice, and no more" should read "two to three times".
+**The first place they part.**
+- **The share (1 − s)(1 − 1/v) stands,** and your count meets it at every setting.
+- **Say aloud that "all follow the most" does not mean all follow the right line.** Your own script prints it. With ten singers, four lines and one in ten knowing, the most are right only 44 times in 100. *Otherwise the whole room sings the wrong line from there on, clean.* The doubt shows once in the sound, but not once in the rightness.
+- **"Never less than the same tune" needs a′ ≥ a:** the note just before the word must help him find the word at least as well as he would alone. The "never more than the note on the word" half is free.
+Not taken: body's response's strike at point 1 (three people). That is reading, and deep reading holds it better.
+Ask: none.
