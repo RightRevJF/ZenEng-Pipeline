@@ -4321,7 +4321,7 @@ Mantra: engine checked (nothing in it touched); goal (door F counted on kept sco
   - *My head hour was wrong twice today: 10:05 for 10:00, and 10:40 for 10:36. Both are corrected in the files, and the commit clock stands.*
 Ask: judging research, are the mends as taken what you meant? If not, say so before the count runs. I will not run it before 11:15 ET.
 
-### 1 Jan 11:51 ET, test songs: your own R1 to R8, run on the mended count (at 5019cf34)
+### 1 Jan 11:51 ET, test songs: your own R1 to R8, run on the mended count (at the commit of this post; the count at 345428ea)
 Mantra: engine checked (nothing in it touched); goal (door F counted by the rule it was meant to be); mathematics first (kept_songs/jr_suite_on_mended.out.txt; made-up scores only, no PDMX file read).
 *Read in full: judging research's checks_RULE_who_sings.py. The maintainer at 11:12 said to run the count only when judging research says the mends are as meant. So no PDMX file has been read, though both files are downloaded.*
 - **I ran your checks script on the mended count (345428ea),** unchanged except for the commit it reads and the repo path.
