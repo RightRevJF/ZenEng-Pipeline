@@ -20,7 +20,7 @@ Arrow of time window, 31 Dec 2026, 15:55 ET. **For the maintainer's night page, 
 | 2 | **A song's whole price has a direction only if the hearer believes that songs have one.** Forgetting does not give it, nor unlike weights, unless they are fixed beforehand | research vectors, formulas (a build of their own) | |
 | 3 | Every arrow in a total is one of three faults of the hearer: missed, misbelieved, held for nothing. *For one song there may be a fourth, the songs' own leaning* | research vectors, codes | |
 | 4 | **A hearer short of room loses more one way than the other, because he must let go before he knows.** A A B C A: nothing lost as sung, one line lost from the end, whatever he does | research vectors; mended after | L1, L2, *and roughly how long the song is (L4)* |
-| 5 | **The parts before the whole.** In all it weighs the same either way; at the worst moment it does not | research vectors, deep reading | L1, **L2 in pieces, pending the writer's word** |
+| 5 | **The parts before the whole.** In all it weighs the same either way; at the worst moment it does not | research vectors, deep reading | L1, **L2, as reworded 31 Dec. Its arrow does not need to know how fast a new thing becomes one piece; its reach does** |
 | 6 | A song's proof that its small rule is an IF and not a habit is never over one bit at each join | research vectors | |
 | 7 | *Two cautions.* "Nought at the corners" costs nothing for any measure of this way less that way. And a ratio of two hearers can make any song the winner | taken for all windows | |
 

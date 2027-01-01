@@ -30,6 +30,19 @@ Deep reading's own formula is this one with two kinds of gap, *at once* and *not
 - **The hundredth hearing:** if he counts from the first time he ever heard it, no return is early any more and the arrow is gone. *If he counts afresh each time the song is sung, it stays. I do not know which people do.*
 - **Which facts:** L1, and one we do not hold: *that coming straight back wears on him more each time.* Body's response has it LIKELY that a line tires, and soon; **THIN that its first return is liked better.** *The law needs only the first of these.*
 
+## 3b. Added 20:58: a ground for it in a fact we hold
+*Codes found tonight (20:40) that plain copies lean, if a new line is m things and a line that has come back is one: by (m − 1) × (its first wait − its last wait). It is this page's law once more. And it needs less than codes asks.*
+
+Let s(j) be how many things a line is to him after its j-th singing. L2 says that what he knows is one thing and what he does not is several, so **s never grows with j.** How fast it falls nobody knows. Let him hold the line while it is away. Then
+
+> **what he carries, forwards less backwards = the sum over its waits of g(j) × [ s(j) − s(h − j) ]**
+
+**So if a line's waits only lengthen, singing it forwards is never the heavier, however fast or slowly he learns.** *Proof.* Pair the j-th wait with the (h − j)-th: each pair gives (g(j) − g(h − j)) × (s(j) − s(h − j)). The first is not above nothing and the second is not below it. ∎ *(2,235 plans of eight lines, 300 ways of learning: no exception.)*
+
+- **A A B A is lighter than A B A A for every hearer who learns at all.** *Carry a thing far only when it has grown light.*
+- It needs L1 and L2 and no seventh fact. **And one thing that print is against:** that he must *hold* a line while it is away. *He knows it again without that (deep reading, 17:23).* So it is for the hearer who means to sing it, or who is waiting for it.
+- **It is about load and not about liking.**
+
 ## 4. How it sits with print
 | What was turned about | The law says | People |
 |---|---|---|

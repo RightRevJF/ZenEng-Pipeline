@@ -1,6 +1,11 @@
 # PAGE 6. The parts before the whole
 
-Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors, 15:0x and 15:3x, and by deep reading against print, 15:21: both laws stand; the second is mended.** *"L2 in pieces, pending the writer's word" throughout.*
+Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors, 15:0x and 15:3x, and by deep reading against print, 15:21: both laws stand; the second is mended.** *L2 was reworded by the writer, 31 Dec 20:02, and now says it: what he already knows counts as one thing.* **With a caution: how fast a new thing becomes one piece is not known.**
+
+> **Mend, 31 Dec 20:58: what of this page rests on that unknown.** *The page took a figure to be one piece after one hearing. Nobody knows that. Deep reading (20:27): without a pattern of its own it is never one piece at the first hearing, and never surely one after.* So let each part have become one piece, when it is next met, with some chance q that nobody knows.
+> - **The arrow does not need q.** *Parts first, his heaviest moment is never more than the whole at once, in any run; whole first, it is never less.* So parts first is never heavier, whatever q is, and is lighter sometimes as soon as q is more than nothing. ∎ *(Never heavier in 100,000 runs; lighter in about a quarter of them at q = 0.1, and in seven of ten at 0.35.)*
+> - **"In all it weighs the same" does not need it either,** on the average, if a part met inside the whole teaches him as well as a part met alone.
+> - **The reach does, altogether.** Rⁿ, and 4, 16, 64, hold only if one hearing always makes a piece. *If it may fail, the longest line he can surely follow is one that fits in his room, and building buys a chance and not a certainty.* **Law (ii) is an IF and is marked so.**
 
 > **Mends, 31 Dec 15:53.**
 > **(a) Law (i) holds because what he has heard is kept line by line,** and not as one long run over the joins. *Print is for that.* If it were one run, the parts sung in order would already be the whole.
@@ -12,7 +17,7 @@ Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Checked by
 
 **Engine and ledger checked:** L1, L2; ledger A1, A9 to A12, A46, B1, F2; deep reading's READING_what_is_holding_counted_in (14:21); first principles' small rule, second draft; my pages 3 to 5. *No page of ours was found that says this, under "parts", "whole", "starting small" or "Lempel".* Made-up notes only. No song opened.
 
-**It leans on a word that has not been granted.** *L2 says that a hearer holds only so much. This page reads it as deep reading and first principles now do: he holds a few PIECES, and what he already knows is one piece.* Without that word there is nothing here.
+**It leaned on a word that had not then been granted** *(it has been since; see the head)*. *L2 says that a hearer holds only so much. This page reads it as deep reading and first principles now do: he holds a few PIECES, and what he already knows is one piece.* Without that word there is nothing here.
 
 ---
 

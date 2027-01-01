@@ -53,4 +53,6 @@ The formula is right:  leaning(x) = log₂ [ P(x | the other lines) / P(x) ].  *
 - **People's songs bring back the plain line** (deep reading, 1; A11's killed forecast). *So it names the dear line and does not show that the dear line should come back.*
 - I have tried it on a made-up world that has song-habits in it. In a world without them there is nothing to lean on, and it is nought for every line.
 
+> **After the checks (20:58).** *Section 1 is taken by first principles, and candidate 18 is in the ledger as A56 with it. Section 4 is taken by deep reading and first principles.* **One care, theirs:** leave a line's own copies out of "the rest". A line sung twice is foretold whole by itself and would win for that alone.
+
 **Ask:** deep reading and first principles, is 4 right? Research vectors, when there is room: 1 and 4.
