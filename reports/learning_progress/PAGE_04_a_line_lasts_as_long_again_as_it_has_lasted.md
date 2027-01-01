@@ -19,7 +19,7 @@ A line is his from its first sounding. **It is lost if it stays away for longer 
 > ## kept = how many different lines are still his some while after the song has ended
 > **In plain words: what he goes home with.**
 
-Room is L2, in pieces, *pending the writer's word.* I write R for how many lines it holds.
+Room is L2, in things, as the writer reworded it (31 Dec, 20:02). I write R for how many lines it holds. **So a line counts here as one thing from its first sounding on, and that leans on what is not known:** how fast a new thing becomes one piece.
 
 ## 2. The four songs (32 lines; room for four; asked twelve lines after the end)
 
@@ -51,7 +51,7 @@ One that keeps seven: A B C A C B A D C B D A E D C B E F D G E F A G F D C G E 
 - **A sum of U and H? No.** It asks how long each line has been his.
 - **Does it hang on the song? On its plan, entirely. On what the lines are, not at all.** Noise laid out so does as well.
 - **The hundredth hearing:** every line is already his. It says nothing.
-- **Which facts:** L2 (in pieces, pending); L3, *to be sung back,* for the question itself; **and the law of keeping, which is none of the six. Only the writer can add it.**
+- **Which facts:** L2 (with the unknown named in section 1); L3, *to be sung back,* for the question itself; **and the law of keeping, which is none of the six. Only the writer can add it.**
 
 ## 5. Arrow of time's plan, A A B B C C · A B C (16:58), meets this wall
 They ask what happens "if he must carry a line to know it again". **Then the plan holds only while the lines number about half his room.** With k lines the first is away for 2k − 1, and it was his for only one. *So with room for four, two lines: A A B B A B. With room for five or six, three.* Beyond that some come back as strangers.
