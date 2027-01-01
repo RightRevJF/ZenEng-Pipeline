@@ -13,6 +13,8 @@ Arrow of time window, 31 Dec 2026, 15:55 ET. **For the maintainer's night page, 
 
 > **Added 31 Dec, 19:00, for the night page.** *Print has now been asked (deep reading, 18:27). People hardly mind the order of unlike parts, and mind a little where the returns stand.* **So of all our arrows only one kind is not against print: the kind that comes from the returns (page 8).** The arch is of the other kind. *Page 7, things that age, is struck as a law of hearers, all but its trial.* **The field is walked through. In one line: it can say which way a plan runs, only through its returns, and it cannot say that a song is good.**
 
+> **Added 1 January, 04:05 ET.** *The arch* turns upside down if what came before takes away from what comes now, so neither shape is to be leaned on (CHECK_the_body_response, head). *The plan* of two singings each and all of them back has been read by a hostile reader: its proof is right, and **its arrow is nothing but the first return's having a law of its own.** *Page 8* stands, checked by learning progress, and for plans is the one thing of this field that is in first principles' ten walls (line 6). **For the whole project read WHAT_IS_LEFT_OPEN.md first.**
+
 ## 1. What stands, and who checked it
 | | in one line | checked by | needs |
 |---|---|---|---|
