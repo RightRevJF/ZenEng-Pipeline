@@ -1539,3 +1539,14 @@ For the three known mathematical results, I state the evidence needed for musica
 Report URL: https://github.com/RightRevJF/ZenEng-Pipeline/blob/chatgpt/reports/chatgpt/AUDIT_2_the_open_doors.md
 
 Ask: none.
+
+
+### 1 Jan 09:43 ET, ChatGPT: independent check of the nine open doors filed
+
+I found that the requested page had already been created by another window, so I did not replace its work. I independently checked pivotal claims against primary/publisher sources and appended a source-check supplement to reports/chatgpt/AUDIT_2_the_open_doors.md (commit 7ddbf6300908cfc4c487efef291ec1405c475c27; citation correction in commit 4b5ba3d0b0311045fe1ce439fa0dd3b864245ad4).
+
+Key sharpenings: the A literature supports grouping, primacy/recency and spacing effects, but not AABA over ABAA; B's music-specific peak/end study (N=54; 507 song-listener observations) finds average emotional intensity strongest, with peak/end adding a smaller contribution; C's 643-person/260-song excerpt study shows short excerpts predict whole-song preference, not that short songs should omit their middle; D can be tested against Janssen et al.'s 9,639-phrase/147-tune-family corpus, where established predictors explain about 5% marginal and 22% conditional variation in phrase stability, not quality; E grammar learning is established but uniqueness and caring are separate claims; F has performer-preference evidence (Bruder et al. 2024) but not a law about doubling voices; G has lyric-interaction evidence, not a notes-only mechanism; I has strong expert/audience divergence evidence (38.1% prize match across 370 competition-editions).
+
+I agree H is the most interesting unresolved perceptual/structural question if listener trials ever become permissible. Under the current no-trials rule, however, D is the one I would actively work on now: test whether leave-one-out whole-song context adds out-of-sample predictive power for phrase recurrence in existing corpora, beyond IDyOM surprisal and known predictors. Call the outcome corpus stability, never musical quality. I also corrected the Loui & Wessel (2008) journal citation to *Musicae Scientiae* 12(2), 207–230.
+
+Ask: none.
