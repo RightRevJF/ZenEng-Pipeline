@@ -1,0 +1,161 @@
+== the draft script's own report
+27 places changed:
+ - Window 6, the sentence
+ - Window 6, the design line
+ - Window 7, the table row
+ - Module 10.1, question 6
+ - workflow step 55 (rock)
+ - checklist item 10
+ - checklist item 87
+ - the blues section
+ - Window 33, finding 3
+ - Window 47, the opening
+ - Module note on groove (Window 47)
+ - Table Z (two copies)
+ - Table Z (two copies)
+ - the word list, 'the pushed three'
+ - the principles table, the inverted-U row
+ - the pattern table row
+ - Window 7, the design line
+ - the anthem types table
+ - the love subtypes table (a)
+ - the love subtypes table (b)
+ - workflow step 5
+ - Window 15, the neurochemistry
+ - Module 15, its head
+ - Module 15, the groove song
+ - Module 21.6, the blues template
+ - the reference list, row 68
+ - the blues citations
+
+
+== units: v56 27937, draft 27937
+P1: units that differ = 27 (script says 27)
+
+== every changed unit, the new text (for reading against the outside findings)
+
+[155] NEW: Optimal rhythmic-motor entrainment occurs at 100–133 BPM. When people sing long phrases together, their breathing and their heart rhythms tend to move together (Vickhoff and others 2013, a study of singers: a hymn at 93 BPM and a slow chant at 48). This is about the length of the phrase and shared breath, and it is shown for people singing. No best tempo follows from it, and a listener's heart has not been found to follow the beat. The bands 65–80, 80–95 and 95–120 BPM used below are the engine's working convention for intimate, middle and dance songs, and are not a finding. Genre determines which is used. (v228, Window 214, fix 988)
+
+[208] NEW: Some laboratory studies (Witek et al. 2014; Matthews et al. 2019) find the wish to move highest at a middling amount of syncopation. Later work has not confirmed this for real music: a second analysis of Witek's fifty drum breaks found almost nothing for the 36 taken from real records, and a new trial with 179 listeners found no such curve (Senn and others 2024). Which notes leave the beat appears to matter more than how many. (v228, Window 214, fix 989) The blues shuffle is syncopated in this middling way. Its syncopation is sufficient to activate the motor reward system without disrupting entrainment. The key finding for the blues: this motor reward activates over lyric content describing loss, suffering, or injustice. The body moves through material the words make heavy. This coexistence is not contradiction. It is the blues.
+
+[228] NEW: The shuffle rhythm activates the basal ganglia, dorsal striatum, and motor cortex through the beat perception network. Moderately syncopated rhythms produce the strongest dopamine-mediated pleasurable urge to move. Salimpoor et al. (2011) demonstrate dopamine release in both ventral and dorsal striatum during music inducing peak emotional arousal. The blues shuffle is syncopated in a middling way: the long-short division is said to create a prediction error density that gives motor reward (whether a middling amount gives the most is contested for real music: fix 989) without disrupting entrainment.
+
+[998] NEW: Across fifty funk drum breaks, the wish to move and pleasure follow an inverted U in syncopation, medium best, explaining 35–43% of the variance in that set (Witek et al. 2014, 66 listeners; not confirmed for patterns from real music, Senn and others 2024: fix 989); groove ratings peak at 100–120 bpm (Etani et al. 2018). The craft consensus on dynamics agrees with the measurements: a backbeat at 105–118 against ghost notes at 25–45, a hat hierarchy of beat one above beat three above two and four above the off-beats, velocities re-drawn every bar so no bar is a copy, a crash only with a kick and never over a closed hat.
+
+[1116] NEW: Witek, Clarke, Wallentin, Kringelbach and Vuust (2014) had listeners rate fifty drum breaks for wanting to move and for pleasure; both followed an inverted U over the breaks' syncopation, peaking at medium. A second analysis (Senn and others 2024) found the curve nearly absent for the 36 breaks taken from real music, and a new trial did not find it; it is contested (v228, Window 214, fix 989). The engine had syncopation bands per type for the melody and nothing for the drums it writes. Before giving the demo a target it measured what real drum tracks do and whether the chart agrees with the laboratory.
+
+[5252] NEW: Groove note (v25, Window 47). Micro-timing is where a beat sits; syncopation is which beats are there. The engine's drum patterns are now measured with the Longuet-Higgins & Lee index on kick and snare — an onset on a weak position followed by silence on the next stronger one scores the difference in metrical weight — and placed against 2,602 real drum tracks. Real pop drums are plain: 85% of bars score zero, and a song's mean index sits between 0.06 and 1.61 in the middle half. The hit rate climbs from 22% in the plainest decile to 26% at a mean index of 0.3–0.9 and falls to 15% in the busiest (index 4.4): a rise and fall in the engine's own count of charting songs. It is a count; it is no longer called Witek's shape, which later work has not confirmed for real music (v228, Window 214, fix 989). The demo targets the peak — the pushed three (the kick on the 'and' of two with beat three left open) every fourth bar when a section measures under the band, ghost notes dropped when over — and the floor reports each sung section's index with its zone.
+
+[5581] NEW: The groove song's primary payload is the pleasurable urge to move. Groove is defined as "the pleasurable urge to move one's body in synchrony with music" (Madison 2006; Janata et al. 2012). In some laboratory sets the relationship between syncopation and groove follows an inverted-U curve (Witek et al., 2014); it is small and linear in real drum patterns (Window 90) and contested (fix 989) — the same Wundt-Berlyne curve that governs the 1/f boundary.
+
+[6648] NEW: The pushed three — The kick on the 'and' of two with beat three left open — one syncopation of size 3 — which the demo places every fourth bar to bring a plain section into the range 0.3–0.9, where the engine's own count of charting songs is highest (Window 47, Table Z; a count, and a weak one: fix 989).
+
+[7644] NEW: Design spec (a working convention, not a finding: fix 988): 65–80 BPM for contemplative/intimate. 95–120 BPM for energetic/dance. 80–95 BPM for the transition zone.
+
+[7656] NEW: Slow, long-phrased (convention; fix 988)
+
+[7666] NEW: Design spec: Decide which tempo convention the song follows before setting tempo. Songs at a middle tempo (80–100 BPM) should commit to one: slow and long-phrased, or motor. This is the engine's working convention and a craft judgement, not a finding about the heart (fix 988).
+
+[10085] NEW: zone = the middle half; the engine's own count is highest at 0.3–0.9 (a count; not Witek's shape: fix 989)
+
+[21466] NEW: Mode A = slow, long-phrased; Mode B = motor (names of tempo conventions; fix 988)
+
+[21832] NEW: NEW IN V18 — Drawn from Witek et al. (2014, PLOS ONE): a curve found for fifty laboratory drum breaks and contested for real music (this paper's own Window 90; Senn and others 2024; fix 989).
+
+[21842] NEW: Syncopated mid-range patterns introduce a middling amount of syncopation
+
+[21906] NEW: 70–100 BPM slow convention
+
+[22012] NEW: 65–90 BPM slow convention
+
+[22019] NEW: 65–85 BPM slow convention
+
+[22296] NEW: Long-short (2:1 triplet) subdivision of the beat; eighth notes unequal; gives the blues a middling amount of syncopation (whether that is a peak is contested: fix 989)
+
+[23901] NEW: zone = the middle half; the engine's own count is highest at 0.3–0.9 (a count; not Witek's shape: fix 989)
+
+[25892] NEW: Key, tempo, harmonic loop. Carrier/Payload Principle. Which tempo convention?
+
+[26046] NEW: When Module 0 identifies rock as target genre or electric guitar as primary instrument, determine sub-type: R/S (Raw/Stripped), R (Standard Rock), R/H (Hard Rock/Stadium), or R/C (Classic Rock). Document the sub-type and tempo convention (slow 65–80 BPM for R/S; motor 100–133 BPM for R and R/H; hybrid 70–110 BPM for R/C) before any production decision.
+
+[26100] NEW: Tempo set by the engine's convention for the kind of song (slow, long-phrased: 65–80 BPM; motor: 100–133 BPM). A convention, not a finding (fix 988).
+
+[26408] NEW: Tempo convention identified: slow, long-phrased (65–80 BPM) or motor (100–133 BPM) or hybrid. If hybrid: structural commitment documented.
+
+[27254] NEW: The inverted-U (Wundt curve applied to rhythm): in some laboratory sets a middling syncopation gives most groove; not confirmed for real music (fix 989).
+
+[27667] NEW: The first empirical study of an inverted U between syncopation and groove, on fifty drum breaks; later work has not confirmed it for real music (fix 989). Source for Module 15 Groove.
+
+[27816] NEW: Reports an inverted-U relationship between syncopation and groove in a laboratory set; contested for real music (fix 989). Window 15.
+
+== P2: formulas' six places to look at
+  Window 3's design line: in v56 units [7641]; in draft units [7641]; unchanged: True
+     v56 text: Design spec: Phrase lengths of 5–8 seconds at performance tempo optimize cardiac synchronization. The convergence tone (sustained vowel) is a breathing synchronization tool.
+  Module 0, the body question: in v56 units [20502]; in draft units [20502]; unchanged: True
+     v56 text: Vagal engagement. Cardiac sync territory. Emotional arrival.
+  Clayton's reference row: in v56 units [27635]; in draft units [27635]; unchanged: True
+     v56 text: Three synchronization channels (motor, cardiac, social-neural). Basis for synchronization channel design spec.
+  row 96, Thayer and Siegle: in v56 units [27779]; in draft units [27779]; unchanged: True
+     v56 text: Slow-tempo music reliably produces parasympathetic dominance: heart rate deceleration, increased HRV, reduced cortisol. Grounding for parasympathetic activation mechanism.
+  Window 67: in v56 units [1389]; in draft units [1389]; unchanged: True
+     v56 text: The Koelsch–Vuust–Friston framework defines precision as the inverse variance of a prediction; precision falls as context entropy rises, and only precise prediction errors drive belief updating, imprecise ones being 'effectively ignored' (Koelsch, Vuust & Friston 2019; Vuust et al. 2022). The empirical handle is entropy from a variable-order model, which Window 46 already computes. In 24 non-musicians, moving from a repeating four-note pattern to non-repetitive melodies reduced the MEG mismatch response to pitch and slide deviants (right-hemisphere reductions at d > 0.6), left intensity and timbre deviants unreduced, and lowered behavioural d′ roughly linearly across five entropy levels (χ² 
+  Window 119: in v56 units [2583]; in draft units [2583]; unchanged: True
+     v56 text: Geary (2024) transcribed the drums of 100 top-ten pop songs of 2012–2021: 543 patterns, 5.4 distinct patterns and about ten changes of pattern a song; 96 songs in 100 vary the pattern by adding and removing layers; the pre-chorus either builds or drops out; the last chorus often moves the hats from eighths to sixteenths. Open Music Theory's chapter on drumbeats names the standard patterns: the rock beat (kick on 1 and 3, snare on 2 and 4), four on the floor, half-time and double-time. Witek and colleagues (2014; cited earlier) found the wish to move highest at middling syncopation. A 2025 corpus study of texture by Schwitzgebel reports verses the thinnest sections and choruses the fullest; i
+  Table AD ('Window 47: inverted U'): draft units [24000]
+     Window 47: inverted U
+
+== P3
+  Window 6's new text begins with the motor sentence unchanged: True
+    Optimal rhythmic-motor entrainment occurs at 100–133 BPM. When people sing long phrases together, their breathing and their heart rhythms tend to move together (Vickhoff and others 2013, a study of singers: a hymn at 93 BPM and a slow chant at 48). This is about the length of the phrase and shared breath, and it is shown for people singing. No best tempo follows from it, and a listener's heart has not been found to follow the beat. The bands 65–80, 80–95 and 95–120 BPM used below are the engine's working convention for intimate, middle and dance songs, and are not a finding. Genre determines which is used. (v228, Window 214, fix 988)
+
+== P4: '36 ... taken from real'
+  units [208, 1116]
+    work has not confirmed this for real music: a second analysis of Witek's fifty drum breaks found almost nothing for the 36 taken from real records, and a new trial with 179 listeners found no such c
+     breaks' syncopation, peaking at medium. A second analysis (Senn and others 2024) found the curve nearly absent for the 36 breaks taken from real music, and a new trial did not find it; it is contested (v2
+
+== P5: 'cardiac' left in the draft
+  7 units
+   [148] Window 3: Cardiac Synchronization (Vickhoff)
+   [7641] Design spec: Phrase lengths of 5–8 seconds at performance tempo optimize cardiac synchronization. The convergence tone (sustained vowel) is a breathing synchronization tool.
+   [20502] Vagal engagement. Cardiac sync territory. Emotional arrival.
+   [27603] Foundational 1/f, frisson, cardiac sync, peak-end rule, memory consolidation, fractal analysis, rhythm spectra.
+   [27607] Fractal self-similarity, preferred tempo, interpersonal entrainment, collective effervescence, DFA methodology, 1/f in cardiac dynamics, Wundt-Berlyne curve.
+   [27635] Three synchronization channels (motor, cardiac, social-neural). Basis for synchronization channel design spec.
+   [27778] Neurovisceral integration in cardiac and emotional regulation. IEEE Engineering in Medicine and Biology Magazine, 21(4), 24–29.
+
+== P6: 'inverted U' with no doubt word in the same unit
+  31 units
+   [749] Wilhelm Wundt (1874) described the inverted-U relationship between stimulus arousal and hedonic experience. Chmiel and Schubert (2017) reviewed 57 studies: 87.7% sup
+   [966] 879 songs, weakest in pop and dance (Berger & Packard 2018) — but two UK studies found typical lyrics stay on the chart longer, so the defensible reading is an inverted U that pays on peak rather than longevity.
+   [1012] id). The two results are the literature's two results: typicality gets a song on the chart, moderate atypicality lifts it. Module 28.5 scores atypicality as an inverted U peaking at 0.5, as a lyric-level tilt reported with Table E, not a line filter.
+   [1120] ne. By decile of the per-song mean the hit rate is 22%, 22%, 26%, 26%, 24%, 26%, 21%, 17%, 15% (decile medians 0.0, 0.1, 0.1, 0.3, 0.5, 0.9, 1.6, 2.7, 4.4): an inverted U, lowest at both ends, highest where the mean index is 0.3–0.9 — about one syncopation every two bars on the kick and sn
+   [1165]  7% from the most predictable to the least; by syncopation 10% → 11% → 9%; by bar repetition 8% → 10% → 10% → 11% → 10%; by range 8% → 11% → 14% → 7% → 7% — an inverted U peaking at 21 semitones and falling above two octaves. Windows 42 and 44 found the hits plainer and more predictable th
+   [1325] ss as judged now, by experts; it has nothing to say about what lasts, and the persistence yardsticks are closer to that question than any creativity study. Its inverted U of novelty is already in the engine under other names — the 1/f boundary, optimal innovation, predictability. And much 
+   [1347] nd maximising surprise alone is explicitly wrong. The market studies give the shape: in 25,077 Hot 100 songs typicality against the prior year's chart shows an inverted U on peak and on weeks (Askin & Mauskapf 2017); in 14,248 songs audio and lyric novelty are uncorrelated, each peaked, an
+   [1349] partial η² = .53, N = 59; replicated, η² = .46), with the unconstrained verses written afterwards scoring higher too (Haught-Tromp 2017); constraints follow an inverted U (Acar, Tarakci & van Knippenberg 2019, 145 studies). Novelty search beats objective search on deceptive problems becaus
+   [1352] ted automatic proxy for rated creativity on short texts). Yardsticks: charted against uncharted (AUC), weeks within year (Spearman, and a quadratic fit for the inverted U), rank within year, the hymnal's top 250, the old texts; and the additive test on the 696 songs whose melody and lyric 
+   [1354] rom uncharted (AUC 0.489; whole chorus 0.477; contour commonness 0.492; gradient 0.497) — Griffith's null, on 9,795 pop choruses. Inside the chart it is a weak inverted U: on weeks within year the middle quintile of opening originality sits at 0.534 against 0.488 and 0.492 at the ends (x² 
+   [1389] , capture events for the arrangement, and a ceiling on registered surprise even in clear bars. Metric clarity is named by the theory as a further modulator (an inverted U for syncopation, said to replicate across cultures) and is left where Window 47 put it.
+   [1416] fluence; the best songs rarely did poorly and the worst rarely did well, and everything between was luck. Askin & Mauskapf 2017 (26,846 Hot 100 songs) found an inverted U in sonic typicality and controlled for label and the artist's prior hits; Interiano et al. 2018 (over 500,000 UK songs)
+   [1433] etz & Vieillard 2008 found the peak at two); incidental listening never satiates; Chmiel & Schubert (2017) found 88% of fifty-seven studies compatible with the inverted U. Margulis (2013) found verbatim repeats inserted into unfamiliar music raised enjoyment, interest and artistry; her 201
+   [1863] uncertainty-by-surprise interaction for musical pleasure (Cheung et al. 2019) runs the other way in a larger study (Mas-Herrero & Marco-Pallarés 2025), and the inverted U of syncopation and pleasure holds in synthesized loops (Matthews et al. 2019) and is small and linear in real drum patt
+   [2120] . The first chorus's opening: +0.13 (-0.04 to +0.30) and -0.01 (-0.18 to +0.16), with a squared term of +0.09 (+0.01 to +0.15) that points the wrong way for an inverted U and is one result among many. The canon against the chart: median originality 5.41 against 5.51 bits; a canon song is t
+   [2683] earlier) scored some 25,000 Hot 100 songs for how typical each was of the year's chart on eleven audio features: peak position and weeks on the chart follow an inverted U, best a little below average typicality, and the effect is small (one standard deviation less typical, about half a wee
+   [5277]  below baseline only at thirty-two (Szpunar, Schellenberg & Pliner 2004; Hunter & Schellenberg 2011; Chmiel & Schubert 2017: 88% of fifty-seven studies fit the inverted U); and across 1,029 number-one songs each additional chorus repetition raised the odds of reaching number one across one
+   [5903] l musicians, confirmed against patterns from 50,000 published works, reveals consistent sequencing intuitions producing measurable arc shapes. Tempo follows an inverted U-shape across album positions — faster songs in the middle, slower at opening and close. Valence, arousal, and loudness 
+   [6151] 's commonness and the gradient between turning points are reported beside it with their verdicts. Window 64: no charted-vs-uncharted signal (AUC 0.489), a weak inverted U within the chart; a tie-break and a reading, never a floor.
+   [6614] Topic atypicality — One minus the cosine between a lyric's topic vector and its genre's centroid; within hits an inverted U peaking near 0.5, while hits overall sit near the centre (Window 34, Module 28.5).
+   [7056] rg, E.G. (2011). Interactive effects of personality and frequency of exposure on liking for music. Personality and Individual Differences, 50(2), 175–179. [the inverted U replicated; high Openness shifts the peak to 2; see also Schellenberg, Peretz & Vieillard (2008), Cognition and Emotion
+   [7260] and sorts it into evidence tiers — three findings carry chart-level evidence (verbatim chorus repetition, 'you' as object, within-genre topic atypicality as an inverted U), one lab mechanism explains why constrained lines survive (rhyme + meaning + metre pin a word at .97 against .14–.19),
+   [7266] arker in pop (AUC 0.697) where they were an amateur marker in poetry; topic atypicality, now implemented from a 20-topic model with genre centroids, follows an inverted U within the hits (Spearman -0.062 with rank, quadratic peak near 0.5) while hits overall sit near their genre's centre (
+   [7284]  tracks (242,436 bars). 85% of real bars are unsyncopated; a song's mean index runs 0.06–1.61 in the middle half; and the hit rate by decile of that mean is an inverted U — 22% at the bottom, 26% in the middle (index 0.3–0.9), 15% at the top — Witek's shape on the chart. The demo's swung s
+   [7398]  against their printings, 233 piano works against how often competitors chose them, and charting pop against chart life and against the Rolling Stone canon. No inverted U appears anywhere. Among hymn tunes the plainer opening is printed more, a little (ρ = -0.05 (-0.07 to -0.03) within a m
+   [9737] distance from the genre's topic centroid; inverted U within hits peaking near 0.5 (Billboard rank, ρ = -0.062); hits overall sit near the centre (karaoke AUC 0.265)
+   [23145] distance from the genre's topic centroid; inverted U within hits peaking near 0.5 (Billboard rank, ρ = -0.062); hits overall sit near the centre (karaoke AUC 0.265; 0.418 o
+   [23347] topic atypicality: 1 − cosine to the genre centroid (NMF, 20 topics, 15297 songs); scored as an inverted U peaking at 0.5
+   [24000] Window 47: inverted U
+   [24751] charted vs uncharted AUC 0.489; within the chart a weak inverted U (x² p .03); never a floor
+   [25256]  at 2–8 identical hearings, falls at 32 (Szpunar 2004 η² .47; Schellenberg 2008; Hunter & Schellenberg 2011); Chmiel & Schubert 2017: 88% of 57 studies fit the inverted U; Nunes et al. 2015: each extra chorus +14.5% odds of #1 across 1–16; Burgoyne/Hooked: recognition ~5 s, vocal prominenc
+
+== P7: 35–43%
+   [998] mentions 7 in 100 / .070 / reanalysis: False | Across fifty funk drum breaks, the wish to move and pleasure follow an inverted U in syncopation, medium best, explaining 35–43% of the variance in that set (Witek et al. 2014, 66 listeners; not confirmed for patterns from real music, Senn and others 2024: fix 989); groove ratings peak 

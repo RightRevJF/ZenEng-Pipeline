@@ -1,0 +1,19 @@
+per_song keys: ['songs', 'left_out_unmatched', 'reasons']
+D1: n J 60 S 60; mean G J +0.0509 S -0.0375; above nought J 36 S 28
+   results.json: {'SOLO': -0.0374773052618772, 'JOINED': 0.05094209138272457} {'SOLO': 28, 'JOINED': 36}
+   genre other classical: SOLO 47, JOINED 43; mean G S -0.012 J +0.046
+   genre popular: SOLO 8, JOINED 9; mean G S -0.080 J -0.015
+   genre hymns and sacred: SOLO 2, JOINED 3; mean G S -0.316 J +0.281
+   genre folk: SOLO 3, JOINED 5; mean G S -0.146 J +0.070
+D2: my z = -1.2629, one-sided p 0.8967, two-sided 0.2066; theirs {'z': -1.2629379191207704, 'p_one_sided': 0.8966942544013976, 'p_two_sided': 0.2066114911972048}
+D3: by genre: {'other classical': 90, 'popular': 17, 'hymns and sacred': 5, 'folk': 8}
+D4: sign of G agrees with sign of (step V - step R) in 67 of 118 (0.57)
+    JOINED: 35 of 60; R smaller steps in 31 of 60; mean step R 1.84 V 1.83
+    SOLO: 32 of 58; R smaller steps in 37 of 60; mean step R 1.85 V 1.89
+D5: JOINED G above nought 36 of 60 non-zero; sign test two-sided p 0.155; G exactly nought in 0
+D5: SOLO G above nought 28 of 59 non-zero; sign test two-sided p 0.795; G exactly nought in 1
+D6: plain Mann-Whitney two-sided p 0.073
+D7: mean lines J 14.40 S 12.27; mean n_R J 2.18 S 2.30; mean n_V J 8.98 S 6.80
+   dear_R mean J 0.322 S 0.364; dear_V mean J 0.373 S 0.326
+   songs whose G rests on one returning line: J 28, S 30
+   songs with 4 lines or fewer: J 0, S 5
