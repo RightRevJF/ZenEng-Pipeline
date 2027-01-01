@@ -44,7 +44,7 @@ L1 (he knows the same again), L6 (it matters most in company: one who is lost co
 ## 6. What I read for it
 | | | Read |
 |---|---|---|
-| **Crowder, Serafine and Repp 1990** | A tune heard once or twice was known better with its own words than with other words it had been heard beside (4.85 against 3.63 of 6). **With nonsense for words too. And when the words had only been spoken over a hum** | whole, through a reader |
+| **Crowder, Serafine and Repp 1990** | A tune heard once or twice was known better with its own words than with other words it had been heard beside **With nonsense for words too** (4.85 against 3.63 of 6), **and when the words had only been spoken over a hum** (4.46 against 4.00) | whole, through a reader |
 | **Peretz, Radeau and Arguin 2004** | In songs that people know, a line of tune quickens the words, and words the tune, as much one way as the other, *and backwards too* | whole, through a reader |
 | **Rubin and Wallace 1989** | above | whole, through a reader |
 | **Schulkind 2004** | 63 people. A known tune let out a few notes at a time was worst known when its first notes were kept back longest | whole, through a reader |
