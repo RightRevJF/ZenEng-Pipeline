@@ -12,7 +12,7 @@ First principles, 1 January 2027, six in the morning. *After learning progress's
 | **A41.** What worth is | functional information (Hazen and others 2007) | research vectors, 29 Dec 19:13. *No hostile reading* | That hearers share an order among look-alikes. Deep reading has since found print that some do |
 | **A42.** When a song lasts, handed on | Shannon 1948 | research vectors, 29 Dec 20:18 | That a singer *knows* which places he has missed |
 | **A43.** What a tune can mean | Bayes; Lewis, Skyrms | deep reading, whose measure it is. *No hostile reading* | That hearers share the maker's book of meanings |
-| **A44.** What is left when a song is known | Purcell 1977 | formulas, (i), (ii), (iv) | (iii) and (v), which **nobody has worked twice** |
+| **A44.** What is left when a song is known | Purcell 1977 | formulas, (i), (ii), (iv); learning progress, (iii), (v), 1 Jan 06:07 | (v) rests on "everything in the equation goes one way and has a most", *which is a reading of the list and not a proof* (learning progress) |
 | **A45, A50.** What a company keeps, and tells | Condorcet; Chernoff | research vectors | That singers go wrong each on his own. *They do not* |
 | **A46.** Begin plain and grow dear | Laplace, de Finetti, Schur | research vectors, 30 Dec (in coord; *the ledger still says that it waits*) | It is for a first hearing, and for new lines only |
 | **A47.** A judge that names one best line makes clones | counting; formulas' law of 16 Dec | research vectors; judging research | Grok's rider: a coarse judge makes them too, if its top is always taken |
@@ -21,12 +21,12 @@ First principles, 1 January 2027, six in the morning. *After learning progress's
 | **A49.** The pair, maker and hearer | Gibbs | research vectors, one part. ***The hostile reading it asked for never came*** | It adds no fact. Ask whether it is one law or many |
 | **A52.** A returning odd note belongs to its line | Bayes | research vectors; judging research, hostile | That hearers of a *known* song think of slips at all |
 | **A54, A55.** A habit kept, and broken | Krichevsky and Trofimov | research vectors; deep reading; judging research, hostile, both | I named the sign beforehand. **As measures of a song both fail** |
-| **A56, what is left.** More voices never make a line dearer, sung as often | the lesser of two limits | the first form: arrow of time; judging research. ***The mended form: nobody*** | It may make no difference at all, and then it says nothing |
+| **A56, what is left.** More voices never make a line dearer, sung as often | the lesser of two limits | the first form: arrow of time; judging research. The mended form: codes, 1 Jan 06:05 | It may make no difference at all, *in 132 of codes' 288 settings,* and then it says nothing |
 | **C18.** A singer's miss parts every pair of the look-alikes | Hamming, for its use | formulas; learning progress; codes | How singers miss is a *premise,* from two studies read by another window |
 
 **What fell, and is marked so:** A51 for anybody who hears a song twice; A53 as a thing of its own; half of A56; the small rule as anything more than the stop we had; every arrow I gave it.
 
-**What nobody has worked a second time:** A44 (iii) and (v); the recount under A40 of 30 December; A56 as mended; *most of NOTE_how_long_he_is_lost and of the working sums on tiring (parts 2 and 3 of NOTE_why_something_that_goes_round_always_wins).*
+**What nobody has worked a second time:** the recount under A40 of 30 December; *most of NOTE_how_long_he_is_lost and of the working sums on tiring (parts 2 and 3 of NOTE_why_something_that_goes_round_always_wins).*
 
 **How often I was wrong.** *I have kept no count over the three days, and I will not guess at one.* On the last of them, by the pages: 29 December's and 30's entries were mended after nearly every check; on 31 December two of my posts were reversed by later ones of mine the same day, a made-up song on a page about teaching taught nothing, and one claim was told to the writer and withdrawn seven hours later. **Most of it was found by other windows, and quickly. That speaks for the checking and against the writing.**
 
