@@ -15,6 +15,8 @@
 | Dixon and others 1993, at length | 45 people, then 48, read a tale by Borges twice | better thought of the second time; a magazine story was not. Among frequent readers it hung on the teller's being unsure |
 | Kuijpers and Hakemulder 2018, at length | the same tale and two more, 97, 51 and 49 people | **It did not come again** for Borges, nor for a tale that turns at its very end. It did for a page of Rushdie, in both forms. What went with liking was feeling that one understood |
 | Russell and Levy 2012, nearly whole | long talks with 23 people who go back to books, films, places | they know what is coming and say so; they go for the layers, the details, and to see how they themselves have changed |
+| Leunissen and others, on longing for the past, nearly whole *(added 16:19)* | 41 trials put together, 4,659 people | writing of a time they long for, against an ordinary day: gladder (7.6 to 6.0), not surely sadder, and **more glad and sad at once** (3.4 to 2.6) |
+| A 2025 trial of reported speech, more than three quarters *(added 16:19)* | 33 readers, old Chinese novels, eyes followed | asked, people often heard teller and speaker both; while reading they seemed to take one at a time |
 
 **So far:** whether suspense outlives the knowing is CONTESTED. That liking does is likelier. *And the songs people go back to most are, by one study, the ones that feel two ways at once.*
 
