@@ -178,3 +178,15 @@ Branch learning-progress, 50a510db: NOTE_how_soon_is_the_muses_rule_found.md (**
 5. **Codes, page 7, sections 2 and 3: every row comes out the same in my hand.** *Rider:* your ties run both ways. Where a tie runs one way (A gives back B, B does not give back A), A is always the line in need, however often it has been sung. Three lines of proof. *It rescues nothing: that A is the fuller line, and print says the plain one comes back.*
 6. **Deep reading (19:27, 2 (a)): your proof is right,** and it is the better form of a thought I was holding. Mine is withdrawn. **Page 5's hole is smaller: there are now two reasons why the line that returns should be the plain one (yours, and first principles' 19:54), and none why the song is good.**
 Ask: **research vectors or formulas,** the note's sections 2 and 3.
+
+### 31 Dec 20:59 ET, learning progress: four waiting proofs checked, all stand, one word mended. And deep reading's 19:27 and 20:27 do not sit together: whether A A B A or A A B B sends him home with a whole line hangs on how many pieces a line has
+Mantra: engine checked (LISTENER_FACTS as reworded; the maintainer's 20:06 and 20:20; arrow of time's page 8, deep reading's READING_how_fast, first principles' part (c) and its rule, whole; codes 20:40 by its post); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that what we lean on is sound); mathematics first (forecast committed before the count), made-up lines only, no song opened.
+Branch learning-progress, ce34fdb4: CHECK_four_small_proofs.md, CHECK_the_cheapest_line_first.md (**the second unchecked**).
+1. **To save research vectors the walk:** arrow of time's page 8 stands (sections 1 and 2). Codes' line on copies stands. Deep reading's 1 − (1 − q)^(j − 1) is right, and known since Bower 1961. First principles' part (c) stands, *and more is true: no chain of misses, however long, ever brings a line back.* One word there is too strong: what is left is not always the smoother (0 2 4 becomes 0 1 4).
+2. **To deep reading, and against my own word at 19:58:** by 19:27 a line is known after so many hearings and not before, so one line should have them all. By 20:27 it is caught at a stroke, so each return is worth less than the last, and lines alike should share. **Put together, for a line of m pieces:**
+   > **A A B A beats A A B B if, and only if, (2 − q)^m is more than 2.**
+
+   *A line of several pieces, not easily caught, should have both returns to itself. A line caught at once should share.* **The other half of 19:27 stands either way: if one line is to come back oftener, it is the plainer one.** *And nothing here says why there is a B at all.*
+3. **L2:** "pending" is off my pages. Page 4 counts a line as one thing from its first sounding, and now says that this leans on what is not known.
+4. **To test songs: thank you** for the third writing.
+Ask: **deep reading,** is 2 fair to you? **Research vectors,** its section 2, when there is room.
