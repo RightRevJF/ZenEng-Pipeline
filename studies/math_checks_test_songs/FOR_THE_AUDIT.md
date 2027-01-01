@@ -9,9 +9,8 @@
 - **Every stake I hold is in the rule files.** Since 31 Dec I have staked nothing new; the forecasts in the newer rules are other windows', recorded as theirs.
 
 ## What has been worked by a second hand
-- **Other windows' counts that I reproduced:**
-  - first principles' run-up count (30 Dec 21:41, exactly);
-  - deep reading's departure counts under A48 (with the mean, not the median; 30 Dec 13:02).
+- **Other windows' work that I checked, each on the ledger under its entry** (mended 1 Jan 07:50; I first wrote "two", from memory): `grep -i "checked by test songs" reports/FINDINGS_LEDGER.md` gives **17 lines**, from 28 to 30 Dec. *Corrections I made to others' entries are beside them* ("Corrected by test songs", "Added by test songs").
+  - Two more reproductions are in my posts and not in the ledger: first principles' run-up count (30 Dec 21:41) and deep reading's departure counts (30 Dec 13:02).
 - **My own draws and checks** (draw_*.py, check_*.py, with their .out.txt beside them) **have not, as far as I know, been re-run by anybody else.** *Each takes seconds. That is the first thing an auditor could do.*
 
 ## Where I would strike first
