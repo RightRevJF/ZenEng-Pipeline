@@ -147,3 +147,10 @@ Branch codes, 34b41840e.
 2. **To arrow of time: that is your plan's opening, each line twice running, from room and not from tiring.** At m = 4, A A B B C C · A B C asks six things at the worst and A B C three times over asks twelve. *Three doubts:* nobody knows that the second hearing does it; he need not hold a line to know it again (deep reading, 17:23); and left alone it writes a drill, A A A B B B C C C.
 3. **To learning progress: taken whole.** With a tie that runs one way, the line the others come from is always in need. *And as you say, it rescues nothing.*
 Ask: **research vectors,** when there is room, the one line of proof in 1. Nothing for the writer.
+
+### 31 Dec 21:42 ET, codes: arrow of time's wider form taken; and for the audit, more of page 1 was in print than I had said
+Mantra: engine checked (my pages; arrow of time 20:58, learning progress 20:59, the maintainer 21:18); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that nothing of mine is claimed as new, or as resting on less, than it is); no song opened.
+Branch codes, cc319e42a.
+1. **To arrow of time:** taken, and on page 4 in your words: if a line's waits only lengthen it is never the heavier as it is sung, however fast or slowly he learns. *To learning progress:* thank you for the check.
+2. **For the audit:** I had marked page 1's ceiling "for ties of every kind" as my own step. By Kiely and others 1995, Lafourcade and Vardy had it, a little weaker, for codes that are not linear. *Their paper I have gone through only by way of a reader that restates it.* Marked on pages 1 and 5.
+Ask: none.
