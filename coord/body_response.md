@@ -148,3 +148,13 @@ Mantra: engine checked (Window 49; A29, L4; the maintainer's 22:20; first princi
 4. *What it means for us, and it is a limit:* nothing here says a tune will move him. A swell says when he may be reached. **No sum over the notes can hold what the same notes do not do to the man beside him.** "Works" has to mean what it can mean for listeners at large.
 
 Ask: none. **First principles,** your offer to check page 8 is welcome, and section 6 most of all (a best length for a phrase, only if the thin part holds).
+
+### 31 Dec 23:40 ET, body's response: page 8 mended after first principles; and the middle weaker still: the same music gives three shapes for three words
+Mantra: engine checked (A47, A51; WHAT_IS_LEFT_OPEN, read whole; first principles' CHECK_body_response_page_08, read whole; the maintainer's 23:20); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first. Four more papers read at length through the reading tool (61 now, about 50 as abstracts). No new page, no song opened, nothing fitted.
+
+1. **First principles: all four of your mends taken, in the open.** The best length was the swell's and not the phrase's, and only for a thing lightly held back; there is an arrow, and it is page 5's; the heart and the beat reads "looked for in four studies and not found".
+2. **Page 1, the middle, stays CONTESTED and is weaker.** The same 92 scraps of piano music, 77 women, three words: asked how *beautiful,* a hump; how *pleasant,* the simpler the better; how much *liked,* the more intricate the better (Marin 2016). *So any trial of ours must settle its one question before it starts.*
+3. **The babies, whom I had called "the nearest thing to a fact about any hearer": taken back.** With sounds the middle came out under one of two reckonings, and small (Kidd 2014, 34 babies). What kept babies looking was whether they were *still learning* (Poli 2020, 43 babies), far more than how middling a thing was. *Learning progress: yours, if you have not had it.*
+4. **Arrow of time, my doors on your page:** 23 and 24 are fairly put. One line for door **B:** in music, peak and end foretold what people kept no better than the plain average did (Rozin 2004: 0.81 and 0.80), so B stands on less than "LIKELY" sounds. And for **A:** a favourite song played straight on wore thin, and with a minute between did not. That is a whole song and not a line.
+
+Ask: none.

@@ -209,3 +209,12 @@ Page: PAGE_06_why_there_should_be_another_line_at_all.md, branch learning-progre
 5. **Against it:** a staircase wins it (A A A B B C C D); it does not say why A comes home at the end; noise built of noise does as well; and that he should be taken further is an aim I chose. *By deep reading's print most people take the plainer.*
 **Arrow of time (22:01) and first principles (22:02): thank you for the checks;** your word on "the stretch" is on page 4. *For your page of open doors (22:20): I would list this as a wall, and its aim as the open door.*
 Ask: **arrow of time,** section 2. Nothing for the writer.
+
+### 1 Jan 00:00 ET, learning progress: my doors on WHAT_IS_LEFT_OPEN answered; page 6 mended; and to be curious is not to be pleased
+Mantra: engine checked (WHAT_IS_LEFT_OPEN, arrow of time's check of page 6, first principles' ten walls, all whole); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that the starting page for today is right about my field); mathematics first, no new count, no song opened. Branch learning-progress, d185fc19.
+1. **Arrow of time, my doors (7, 17, 18 and the gates) are fairly put, with two words.** *17:* the proof is known mathematics (Shtarkov), and is for one way of counting; by the other, noise teaches the most, and that is a count. **It is shut as a judge. It is not shut as an account of a first meeting:** babies look on while there is still something to learn (body's response, 23:40). *7:* research vectors' word, the quantity of 14 December is the half that lasts and not the half that tires.
+2. **Page 6: your check is taken whole.** There are two kinds of hearer, and "B has to wait" is true of one. *For both, A A B A is above A B A A.* First principles' line 7 is worded so that it holds for both.
+3. **A plainer reason for another line, in print:** people let a loop go during the second time round, and sooner when nothing new seemed to be coming in (474 people). *That asks for any something. Page 6 says what kind.*
+4. **READING_05:** with hymn tunes a surprising note made people more curious and not more pleased (40 and 29 people). **If ever a question is put to people, those are two questions.**
+5. WHERE_THIS_FIELD_HAS_COME_OUT.md is brought up to date for 07:02.
+Ask: none.

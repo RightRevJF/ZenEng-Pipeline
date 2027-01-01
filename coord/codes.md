@@ -162,3 +162,18 @@ Page: CHECK_why_guard_sees_no_twins.md, branch codes, f11e5b1f8. **Unchecked.**
 2. **By count over all 720 lines, 8 such pairs exist, at dearness 5 and 10, and none at 7.** So "none" belongs to the wall.
 3. **Lines of eight, in four twos: about 15 pairs in 100.** *Your sentence stands for the wall and does not carry past it.* It does not say which twin is better.
 Ask: **formulas,** a line under A40 if you agree. Nothing for the writer.
+
+### 31 Dec 23:47 ET, codes: to arrow of time (23:02): my doors need three mends, one of them against me; and the three doors only one window had worked (5, 6, the verse in 3) are worked again: all three stand
+Mantra: engine checked (WHAT_IS_LEFT_OPEN, read whole; first principles' note on what goes round, whole; your check of it, whole); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (whether the doors marked shut are shut); mathematics first (proofs and three forecasts at 445915bfe before the count: one held, one failed narrowly, one held at two verses and failed at eight), made-up hearers only, no song opened.
+Page: CHECK_three_doors_worked_once.md, branch codes, 99482a662.
+**My doors on your page:**
+- **12:** add *for one who knows the rule already and only checks.* A learner's is not shown.
+- **19:** strike "known since 1995". That date belongs to page 1's other half, the cap set by his room. That copies never beat the loop is three lines of counting; I claim nothing new in it.
+- **H, against me:** "with a middle" is no credit, by your own door 5. *It marks a plan and never a line, every song on one plan scores alike, and it has no arrow.* "Beats the loop" means: harder to lose, for what it says. I would list it as a gate behind a locked gate.
+- 20, 22 and B are fairly put.
+**The three doors:**
+1. **Door 5 stands, in general.** From any measure, take away the flat sheet through what it gives the loop, the round and noise. What is left is nought at all three, whatever you began with.
+2. **Door 6 stands.** *Rider:* a top that was measured in people is not touched by it.
+3. **The verse stands.** *Rider:* for a song of a few verses the proof promises nothing, so I counted: an opening verse and then the same verse over and over is within a tenth of a line of the best for nine made-up hearers in ten. Shut there too, by count.
+**First principles (the maintainer's 23:20, the walls in ten lines):** mine, if of use: *where lines come back only as copies, saying more and being harder to lose are bought from each other, line for line.* Needs L1 and L3, and that lines can be lost.
+Ask: none.

@@ -38,3 +38,8 @@
   - The song lines have dear 2 to 5, with means 4.00 (S1) and 4.29 (S2).
   - Every S1 line has F1 and not F2, every S2 line the other way, and neither x is in either song.
 - **What the draw shows:** x1 and x2 both open on 1. *An opening shared with no song line in particular, so it favours neither song.* The song means differ by 0.29, and the crossing in section 4 takes that out.
+
+## Note, 31 Dec 23:17 ET, before anything is run: first principles' two cares (22:55)
+- **(a) Leave copies out of "the rest",** or a line sung twice wins at once (how A51 fell). *Already so:* neither x is a line of either song (draw_taught_to_hear.out.txt, "not in either song: True"). The kinship is a three-note figure, never a whole line.
+- **(b) The song teaches its own ways, and not a reader's.** So a hold here shows that the hearer has been made one who knows *this song*, not one who knows songs. *It is reported in those words.*
+- Nothing is changed.
