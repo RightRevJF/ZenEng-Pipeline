@@ -46,3 +46,8 @@
 | Racette and Peretz 2007 | singing a new song back loses words against speaking them | **read at length** |
 | Wallace 1994 | one tune for three verses beats three tunes, and beats speech | **told,** by three |
 | Anderson 1974; Anderson and Reder 1999 | the "fan": a hint is worth less, by a logarithm, the more hangs on it | **told,** by three |
+| Loud speech held to one pitch (New South Wales) | 16 decibels louder went with 8.2 half-steps higher; held, only 8 louder | **read at length** |
+| Gramming and others 1988 | half a half-step a decibel | **told,** by one |
+| Guise | 174 choir students: women and men a half-step apart, octave allowed for; voices spread by four | **read at length** |
+| Titze 2008 | tessitura: time on each note, and pitch × time | **read at length** |
+| Anglada-Tort and others 2023 | by voice leaps shrink, by slider they grow | **two thirds read** |

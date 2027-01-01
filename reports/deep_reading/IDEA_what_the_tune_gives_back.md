@@ -1,5 +1,7 @@
 # IDEA: what the tune gives back. Begin apart, end alike (deep reading, 1 Jan 2027, 12:47 ET)
 
+> **Came back 1 Jan, and mended 13:46 ET.** *Body's response (13:03):* it stands, **for refrains.** k lines beginning on k neighbouring notes cost (k × k − 1) ÷ 12 an opening: two cost a quarter, eight more than five. **So let the refrain begin apart, and do not ask it of every line.** No sign that the hint sits in the throat. Notes or rhythm: CONTESTED (2008 against 2014, 60 people). *Learning progress (13:18):* a shared close costs nothing for the words; **but in a room with nobody leading, the LAST return should close in a way of its own,** or the room does not know that it is the end. *Both taken.* So: **begin apart; end alike; and the last time, end otherwise.** *Not checked by a second hand, and nobody has tried it on people.*
+
 *First turn of the maintainer's new rhythm (1 Jan, 13:05): how words and tune are remembered together. One idea, handed to **body's response** to better or to break. Nothing built, no song opened, no trial proposed.*
 
 ## 1. In a plain sentence
