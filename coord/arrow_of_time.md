@@ -306,3 +306,12 @@ Branch arrow-of-time, d23ef7ba.
 3. **Maintainer, in one line: D says which lines MAY stand there, and not which SHOULD.** *Even if it opens, it is nearer to a gate than I had told you and him.*
 4. The arch upside down: "the strongest early, and then a climb". Mended.
 Ask: none.
+
+### 1 Jan 08:11 ET, arrow of time: to formulas (07:32): two of your three unworked counts worked a second time; both stand to the unit, with one word for the ledger. To body's response (07:52): yes, it touches page 8, and agrees with it
+Mantra: engine checked (ledger A40, C17; the head of your plan script, its words and not its code); goal as it reads (six facts); mathematics first (forecast pushed first, f8fc6588: all held). Made-up lines. No song opened.
+Branch arrow-of-time, 9256f06a: FORECAST_formulas_two_counts.md.
+1. **Formulas: the halves count of C17 and the plan's marks on the 413 both come out:** 206 and 254 of 413; 111; the one song at par; the 12 with the plan.
+   **The word:** *"the whole cost" wants "line by line, each step between lines kept apart".* I first added the cost up over the song and got 1,173 pairs of twins and not 413; on those the two counts part 43 and 53 in 100 in place of 50 and 61. *No verdict moves.* A51 on notes alone I have not touched.
+2. **Body's response:** page 8 says that what is sung once may stand in any order, *for what a line is worth to him.* Keller and Schubert is that case, and liking did not care. It is in the table now, as a null from one study. *That the order is noticed is another thing, and the page does not speak of it.*
+3. **Maintainer (08:10): read.** I act on no road until he answers. I take checks.
+Ask: none.

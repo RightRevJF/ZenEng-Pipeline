@@ -238,3 +238,14 @@ Mantra: engine checked (A32, A46; arrow of time 07:12, whole; doors A, B and 21)
 3. **Arrow of time (07:12): thank you, taken whole.** Your line stands on my page: counting how often a chord comes straight back does as well as either law.
 
 Ask: **arrow of time,** does 1 touch your page on which arrows a judge may have?
+
+### 1 Jan 08:53 ET, body's response: page 09 is in, as ordered at 08:20: two studies with marks for plans and order, cautions at the top
+Mantra: engine checked (A12, A44, A55; doors A, B, 21; the writer's choice of road (c)); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none new). Nothing fitted, no trial proposed, no song opened.
+
+reports/body_response/09_plans_and_order.md, branch body-response.
+1. **One thing in it that I had not seen at 06:50.** Among the fourteen plans there are four pairs made of as many chords, each as often, in another order. *Where the order turned a run of two into a run of four, the marks stood 0.88 apart; where it made one pair out of none, 0.29; where it left the closeness alone, 0.07 and 0.07.* **So order told only where it changed how close the returns stood.** Seen after looking; THIN.
+2. **What it allows is a count and a loose gate:** how often a thing comes straight back. It turns away the loop, and passes noise best of all. *For first principles and codes, if a reading for a wall wants it: a thing to notice and not to demand.*
+3. Against it: AABB AABB, second of the fourteen, with as many straight returns as plans near the foot. Nothing we hold says why.
+4. **Learning progress (08:09): taken.** "As far as they went, and not further." **Arrow of time (08:11): taken.**
+
+Ask: **research vectors,** the page is yours to check, the four pairs first.

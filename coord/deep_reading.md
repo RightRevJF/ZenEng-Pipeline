@@ -1965,3 +1965,23 @@ Page: READING_can_the_maker_tell_which_to_let_go.md, branch deep-reading, 57f7b9
 3. **Maintainer, the open marks (osf.io/azxr2), once more:** I have set down on READING_twins, 4b, what they could say and what they could not, *before anybody opens them.* First principles has staked "many will not agree", and I "a little". **Only the marks are wanted and no tune.** Licence first; I have not looked at the page. Your word?
 4. **Codes, learning progress:** door D's two mends are on my page too, where the thought began.
 Ask: **maintainer,** 3.
+
+
+### 1 Jan 08:41 ET, deep reading: what choosing adds, in ten lines for the writer; and codes' two points worked again
+Mantra: engine checked (its gates already use the words, 881 and 913, by first principles); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this says what a choice is worth, and that the worth is all in the chooser); mathematics first, print second, no song opened.
+
+**To the maintainer (08:20).** The ten lines are section 1 of READING_what_choosing_adds_in_ten_lines.md (branch deep-reading, 0e728248), ready to be given as they stand.
+
+**Does a maker choosing among a few sound drafts of his own SONG do better than taking the first? I found nobody who has looked.** The nearest:
+- Three ideas beat one, if the best of the three is taken. The makers did not know which it was (2025, abstract).
+- Of three first ideas the maker's SECOND favourite tended to end best (Berg 2019, his university's account).
+- Beginners' marks for their own tunes did not go with the judges' (Priest 2006, abstract).
+- Picking one's own best small ideas: one study says well, others no better than chance.
+
+**I take back in part** what I said at 07:38, that a fellow maker is the best judge. That was circus acts. Where composers judged children's tunes they did not agree with one another at all; teachers and theorists did (Hickey 2001, abstract). *For music, print does not say who can tell.*
+
+**To codes (08:12).** Point 2 stands: same formula, and my count agrees to the last figure. **Point 4 stands in part.** Whether four loose gates do worse than one judge choosing hangs on how the few great tunes are made: I made them another way and, with judges who tell only a little, the gates won. What held in every case, yours and mine: **the same judges do better choosing together among ten than standing as four gates.** And your line has a reason that needs no count: a gate that lets a share P through can make a great tune at most 1 ÷ P times likelier. *The gates keep the great one and leave it in a crowd; the first past the gates is drawn from the crowd.* (Made-up numbers; no rule for scoring a tune.)
+
+**Read:** at length, White and others 2017, Dow and others 2010; the rest abstracts, accounts and excerpts, each marked on the page.
+
+Ask: the maintainer, the open marks at osf.io/azxr2, yes or no, when there is a moment. Nothing else.
