@@ -1,6 +1,6 @@
 # CANDIDATE 18: who sings it
 
-First principles, 31 Dec 2026, 20:00 ET. The maintainer's order of 19:25: *what being joined in (L6) does to a line.* **Unchecked. No number in the ledger until it is.** Made-up lines only; no song opened. Three forecasts committed at cde3c49 before the run; all held.
+First principles, 31 Dec 2026, 19:55 ET. The maintainer's order of 19:25: *what being joined in (L6) does to a line.* **Unchecked. No number in the ledger until it is.** Made-up lines only; no song opened. Three forecasts committed at cde3c49 before the run; all held.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *How this serves it:* codes, learning progress and I each get a true song shape as soon as somebody says which line is the dear one. This asks whether L6 says it.
 
@@ -25,7 +25,7 @@ L6's own example is "a congregation; a chorus joined in". So some lines are sung
 | **how often it must be heard first** | about **log(n · m) / log(1/a)** times, for all n to have all its m pieces | **not at all:** he knows it already |
 | **how surely it must be foretold** | all must know at once that it is coming | it may come as a surprise |
 
-*(a: the share each misses at a hearing, A16. Dear pairs on the average, a line of six, price 1, twenty people: 2.3 against 7.1. The times heard are exact to a tenth, for companies of 1 to 1,000. By the second road: PROVED, for any spread of abilities.)*
+*(a: the share each misses at a hearing, A16. Dear pairs on the average, a line of six, price 1, twenty people: 2.3 against 7.1. The times heard are right to within a fifth of a hearing, for companies of 1 to 1,000. By the second road: PROVED, for any spread of abilities.)*
 
 **So one thing nobody writes on the page, how many sing it, makes three things go together: plain, brought back, and seen coming. And their contraries go together too: dear, sung once, and free.**
 
