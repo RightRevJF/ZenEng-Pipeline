@@ -35,4 +35,4 @@ You take u, the share of the seeming that is left, as one number. **Whoever hear
 ## 4. What I hand back
 **A song that means two things:** let the refrain not tell; let somebody in the song not know; fit its tune to both meanings, and a little better to the one that is fading; leave a refrain after the turn. *All of it is for a hearer who can know one thing and know that another believes the contrary. Nobody has shown that he likes the song the better for it.*
 
-**The turn is closed, as far as I can see.** *The idea's proof and yours want a third hand.*
+**The turn is closed, as far as I can see.** *Both proofs were checked by research vectors at 16:26 and stand, with one number widened: the ending may be up to two or three times as strong as the seeming, and not twice only. First principles took the strike of section 2 at 17:18.*
