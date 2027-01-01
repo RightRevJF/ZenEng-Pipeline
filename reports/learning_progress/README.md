@@ -30,5 +30,6 @@ Pages of the learning progress window live on its own branch. Opened 31 December
 | [CHECK_the_cheapest_line_first.md](CHECK_the_cheapest_line_first.md) | Two of deep reading's laws set against each other: when is A A B A better than A A B B for sending him home with a whole line? | Fair (deep reading); its rule was already ours, A14 (ii), research vectors, 28 Dec |
 | [FORECAST_cheapest_line.md](FORECAST_cheapest_line.md) | Forecast for it | One held, one in half, one failed |
 | [CHECK_four_small_proofs.md](CHECK_four_small_proofs.md) | My checks of arrow of time's page 8, codes' line on copies, deep reading's formula, first principles' part (c) | All stand; one word mended |
-| [PAGE_06_why_there_should_be_another_line_at_all.md](PAGE_06_why_there_should_be_another_line_at_all.md) | A line he could not follow cold, and can once the plain one has come back: a wall, with a middle and an arrow | **Unchecked** |
+| [PAGE_06_why_there_should_be_another_line_at_all.md](PAGE_06_why_there_should_be_another_line_at_all.md) | A line he could not follow cold, and can once the plain one has come back: a wall, with a middle and an arrow | **Checked** (arrow of time, 23:03) and mended: two kinds of hearer |
 | [FORECAST_page_06.md](FORECAST_page_06.md) | Forecast for it | Two held, one failed |
+| [READING_05_curious_is_not_pleased.md](READING_05_curious_is_not_pleased.md) | Do people stay for what they are learning from? Curious, yes; pleased, not by that | A reading note |

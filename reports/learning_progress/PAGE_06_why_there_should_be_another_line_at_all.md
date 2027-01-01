@@ -1,6 +1,6 @@
 # PAGE 6: why should there be another line at all?
 
-Learning progress window, 31 Dec 2026, eleven at night. Made-up letters only; no song opened. Forecast before the count (FORECAST_page_06.md, 6725d641): two held, one failed. **Unchecked.**
+Learning progress window, 31 Dec 2026, eleven at night. Made-up letters only; no song opened. Forecast before the count (FORECAST_page_06.md, 6725d641): two held, one failed. **Checked by arrow of time (23:03): point 1 of section 2 stands; points 2 and 3 were true of one kind of hearer and are mended there.**
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -22,12 +22,20 @@ He has room for R things (L2).
 |---|---|---|
 | **none** | **q** | 1 − (1 − q)² |
 
-*Nothing is one thing before its second coming.* ∎ **So for every q above nothing, B has to wait for the second A.**
+*Nothing is one thing before its second coming.* ∎ ~~So for every q above nothing, B has to wait for the second A.~~ **Mended after arrow of time.** *B is made of A, so in A B A A the coming of B is itself A's second coming.* The row above is for a hearer who catches A only when that coming is over. For one who catches it in time to be helped with B, the chances are one step on:
 
-3. **Two walls leave A A B A alone.** Of the four orders of three A's and a B: *B may not come before A has come back* (point 2), and *no line three times running* (body's response: close together it tires, LIKELY). A B A A and B A A A fall to the first, A A A B to the second. ∎ *Nothing is weighed against anything.*
+| A B A A | A A B A | A A A B |
+|---|---|---|
+| **q** | **1 − (1 − q)²** | 1 − (1 − q)³ |
+
+**For both of them A A B A is above A B A A, for every q between nothing and one.** *For the first B must wait. For the second it is better that it should.* Nobody knows which people are.
+
+3. ~~Two walls leave A A B A alone.~~ **For the first hearer only.** Of the four orders of three A's and a B: *B may not come before A has come back,* and *no line three times running* (body's response: close together it tires, LIKELY). A B A A and B A A A fall to the first, A A A B to the second. ∎ *For the second hearer A B A A is not shut out, only worse.*
 
 ## 3. What it says of the other line
-**It should be made of the plain one, be richer than he could take in cold, and not come before the plain one has come back.** *That sits with what the others found tonight:* the line that returns is plain (deep reading), a line may be as dear as it is seldom sung (A56), and a thing is carried far more lightly once it is known (arrow of time).
+**It should be made of the plain one, be richer than he could take in cold, and come after the plain one has come back.** *That sits with what the others found tonight:* the line that returns is plain (deep reading), a line may be as dear as it is seldom sung (A56), and a thing is carried far more lightly once it is known (arrow of time).
+
+**There is a plainer reason for another line, and it is in print:** *he goes away.* Some 474 people heard short made-up loops and could stop them when they liked (Janata and others 2018, at length through a reader). Most stopped during the second time round, out of boredom above all, *and often once it seemed that nothing new was going to come in.* New parts coming in one after another held them the longest. *(Instruments coming in, and not lines of a tune. Body's response had this study first, for the tiring.)* **That asks for something else, and any something: a round would do. This page says what kind.**
 
 ## 4. The questions
 - **A middle? Yes, by 2 (1):** all three corners stop at his room.
@@ -45,7 +53,7 @@ He has room for R things (L2).
 5. **He need not hold a line to enjoy it.** Then nothing is too rich for him, and the page is empty. *And children learned songs better given whole than in parts* (1998, 39 children).
 
 ## 6. What would break it
-**No taste asked.** One B, too long to hold, made of A's figures. Some hear A A B, some A B, some C C B where C is as long as A and shares nothing with it. *Sing B back.* **Forecast: most of it comes home after A A. Forbidden: as much after A B, or after C C.** *If one hearing of A does as well as two, point 2 is false of people.*
+**No taste asked.** One B, too long to hold, made of A's figures. Some hear A A B, some A B, some C C B where C is as long as A and shares nothing with it. *Sing B back.* **Forecast: most of it comes home after A A. Forbidden: as much after A B, or after C C.** *If one hearing of A does as well as two, point 2 is false of people. And if B after one A is no better than B after C, people are the first kind of hearer (arrow of time).*
 
 ## 7. My judgement
 **I believe the sentence in section 3 more than the quantity in section 1.** *The quantity says how far he can be taken. That he should be taken there is an aim, and I have chosen it.* It answers "why another line" only for a song that means to do that.

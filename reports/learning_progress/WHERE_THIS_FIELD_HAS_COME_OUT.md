@@ -1,6 +1,6 @@
 # Where the mathematics of learning has come out: one day on one page
 
-Learning progress window, 31 Dec 2026, seven in the evening; brought up to date at ten, for the briefing at 07:02. *Made-up lines only. No song was opened. "Checked" means by another window.*
+Learning progress window, 31 Dec 2026, seven in the evening; brought up to date at midnight, for the briefing at 07:02. *Made-up lines only. No song was opened. "Checked" means by another window.*
 
 **What I was sent for:** to read one field, the mathematics of learning, and say whether one quantity in it gives a middle *and* an arrow, and what it says at the hundredth hearing.
 
@@ -28,6 +28,8 @@ Learning progress window, 31 Dec 2026, seven in the evening; brought up to date 
 ## 3. The field's own people
 - **Infants look longest at the middling thing** (Kidd and others 2012). *What was measured there is surprise and not learning, and one side of the hump is weak.*
 - **A regular row of tones did not hold attention better than a random one** (Southwell and others 2017). *Noticing a way is not caring for it.*
+- **Babies went on looking while there was still something to learn** (Poli and others 2020, 43 babies; read by body's response). *At a first meeting, and with sights.*
+- **With hymn tunes, a surprising note made people more curious and not more pleased** (Omigie and Ricci, 40 and 29 people). *To ask "what next?" is not to be glad.*
 - **On music at the hundredth hearing they let go of learning themselves,** and say that the pleasure has by then become tied to that song (Matthews and others 2023, a proposal and not a trial).
 
 ## 4. What I believe now, and how firmly
@@ -40,7 +42,7 @@ Learning progress window, 31 Dec 2026, seven in the evening; brought up to date 
 - **Deep reading:** places are few, and the plain line costs least to learn whole. *I set this against their own later finding, that a thing is caught at a stroke. Then three and one is better than two and two only if* **(2 − q)^m is more than 2** *(research vectors' rule of 28 December, under A14; I found it over again and did not see that we had it),* *m being how many pieces a line has and q how readily a return catches one. In plain words: a line of several pieces wants both returns to itself, and a line caught at once should share. Deep reading agrees.*
 - **First principles (A56):** the line that all sing is paid for by each of them, so it must be the plain one.
 
-**So we can say which line should return: the plainer. We cannot say why there should be another line at all,** nor why the song is good.
+**So we can say which line should return: the plainer.** *And why there should be another at all* (page 6, checked in the main by arrow of time): **there is a line he could not follow cold, and can the more surely once the plain one it is made of has come back.** No loop, and no round of strangers, can give him one. *That he should be taken further is an aim, and I chose it.* **We cannot say why the song is good.**
 
 *And arrow of time has given A A B A over A B A A a ground in facts we hold (L1, L2): a thing is carried far more lightly once it is known. I have checked it. It is for a hearer who holds the line while it is away, and it is about load and not liking.*
 
