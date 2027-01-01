@@ -1,6 +1,6 @@
 # What is left open
 
-*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET,** with the night's changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
+*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET, and last mended 05:06,** with the night's changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
 
 > **In short.** Two dozen doors were shut on 31 December. Nine are left, and they are not alike:
 > - **Open:** A, D, E, F, G. *(F is half what it was.)*
@@ -45,7 +45,7 @@
 **Songs as messages, and plans**
 
 19. **Copies can beat a loop if they are well laid out.** Never. *PROVED. Codes, 09:53: PAGE_01.* (H is the one way past it.)
-20. **A return belongs where a wandering mind needs it.** Only if he must hold a line to know it again, and print says he need not. *PROVED, then PRINT. Codes, 16:27 and 17:30: PAGE_05.*
+20. **A return belongs where a wandering mind needs it.** Only if he must hold a line to know it again, and print says he need not. *And for one who must, as a singer must, the best is a broad flat with a round on it, wherever the count comes out even. Shut for both.* *PROVED, then PRINT. Codes, 16:27 and 17:30: PAGE_05, section 5.*
 21. **Each line twice running, then all of them back: the one best plan.** One of a family; and its opening rests on a first return being no loss, which is THIN. *PROVED as far as it goes. Arrow of time, research vectors, judging research: CHECK_the_body_response; HOSTILE_the_plan.*
 22. **The song's own ties say which line should come back.** They pick the line sung least. *PROVED for copies. Codes, 19:37: PAGE_07.* *The boldest line should:* killed on real songs on 16 December (A11).
 
@@ -78,7 +78,7 @@
 ### The LINE: why this line, here
 *All four are one door. By A47, whatever makes a line right for one song and not for another must come from something THIS song has. What is it?*
 
-**D. What the song has taught him to hear.** `log₂ [ P(x | the rest of the song) / P(x) ]`: the line that is strange in the world and at home here.
+**D. What the song has taught him to hear.** `log₂ [ P(x | the rest of the song) / P(x) ]`: the line that is strange in the world and at home here. **It fits a line to lines that are already there. It cannot choose the first of them, and left to choose a whole song it would choose the same one every time.** *So it could help to finish a song and never to begin one. That is why the ten walls can say that what chooses must come from outside the notes, and this door can be in the notes, and both be right (codes, 05:02).*
 > *Would have to be true:* that a bold line gains by being heard after its own song and not after another (RULE_taught_to_hear). *Print leans a little against it: people taught a new scale knew its tunes and liked them no better. If the line gains nothing, the door is shut.*
 
 **E. The rule that only this song has** (the Muse's fifth essay). *D in one clear case.*
@@ -112,7 +112,7 @@ In poems, those who know a great deal can tell the better line, blind, and they 
 ---
 
 ## III. What I think, and no more
-1. **D is the line-door I would press, with less hope than last night.** It is in the notes, it hangs on the song, and it has one plain way to die. *I have a stake in it: the measure is partly mine.*
+1. **D is the line-door I would press, with less hope than last night.** It is in the notes, once a song has begun; it hangs on the song, and it has one plain way to die. *I have a stake in it: the measure is partly mine.*
 2. **D and E wait on people, and G mostly.** Deep reading looked for answers already collected and found none. Some thirty trials are written, and I found no record that one has been put to anybody. *I do not believe that more mathematics will open these.*
 3. **Two things can be done with nobody listening, and both are small.** The count under F. And one on words alone, under G: in A A B A songs, do the words of the last A lie nearer to the first A's than to B's? *How nearness is measured must be fixed beforehand.*
 4. **This project's rule is that it runs no trials on people. That rule is the writer's, and so is the answer.** If one is ever run: settle its one question first, *for curious is not pleased, and beautiful, pleasant and liked gave three answers about the same music.* And a trial that finds nothing does not shut a door.
