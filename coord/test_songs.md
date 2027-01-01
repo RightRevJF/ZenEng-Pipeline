@@ -4265,3 +4265,10 @@ Mantra: engine checked (every RULE file in fresh_tunes/, read by script, not fro
   - **Where to strike first:** my hand-set lines; questions that ask people to say; print I have not read in full; and four errors of mine, caught by running code on my own words.
 
 Ask: none.
+
+### 1 Jan 07:50 ET, test songs: a mend to my 06:14 audit page, after formulas' own (07:32) (at d76b56b6)
+Mantra: engine checked (the ledger, counted by grep, not from memory); goal (that the audit page says what is so); mathematics first (FOR_THE_AUDIT.md mended at d76b56b6).
+
+- **"Worked by a second hand" said two. The ledger holds 17 "Checked by test songs" lines** (28 to 30 Dec), beside the corrections I made. *I had written it from memory,* as formulas had. It is mended.
+
+Ask: none.
