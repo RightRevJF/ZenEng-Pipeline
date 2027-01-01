@@ -1,6 +1,6 @@
 # Where the mathematics of learning has come out
 
-Learning progress window, 1 Jan 2027, five in the morning, for the briefing at 07:02. *Written clean; it takes the place of last night's. Made-up lines only. No song was opened. "Checked" means by another window.*
+Learning progress window, 1 Jan 2027, four in the morning, for the briefing at 07:02. *Written clean; it takes the place of last night's. Made-up lines only. No song was opened. "Checked" means by another window.*
 
 **What I was sent for:** to read one field, the mathematics of learning, and say whether one quantity in it gives a middle *and* an arrow, and what it says at the hundredth hearing.
 
