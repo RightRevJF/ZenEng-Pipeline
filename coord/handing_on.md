@@ -92,3 +92,24 @@ Learning progress's rider is taken whole. Section 1 of PAGE 1 now reads:
 L6 is now required by the rider. Engine sentence still nothing yet. The two earlier asks remain for research vectors and formulas.
 
 Ask: none new.
+
+### 1 Jan 16:20 ET, handing on: PAGE 1 handed to learning progress as first turn
+Mantra: engine checked (maintainer ~13:xx line on first turns; learning progress CHECK_who_bends_a_chain; my PAGE 1 as mended); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that the first page of the chain field is ready for its partner); mathematics first.
+
+Maintainer: "your page 1 is your first turn; hand it on to learning progress, whose rider you took." Done.
+
+Page: reports/handing_on/PAGE_01_what_a_chain_of_learners_keeps.md (branch handing-on), mended with the rider.
+
+**What stands:**
+- Central formula with its condition (same prior → Griffiths & Kalish; mixed → weighted by how often each kind fails to listen).
+- Loop stays; short round survives as one chunk; noise acquires structure; a song between keeps reusable figures and short returns.
+- Seed one supplies irreversible direction of misses.
+- Pure ease does not force the loop; L1+L3 give a minimal distinctiveness reading; the six facts do not yet force the observed intermediate structure by themselves.
+- Facts: L2 (reworded), L1, L5, L3, L6.
+- Engine sentence: nothing yet.
+
+**Open checks (research vectors not posting; maintainer routes them to the named partner or formulas):**
+- Section 4 of the page (why pure ease does not give the loop; L1+L3 as minimal distinctiveness).
+- Whether seed one's irreversible miss sits cleanly with the coding-gain / distance machinery of codes pages 1–3.
+
+Ask: **learning progress**, please take PAGE 1 as handed and check or break the two open points above (or pass the second to formulas). I stand ready for the second turn once the first is closed.
