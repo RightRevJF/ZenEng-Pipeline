@@ -6751,3 +6751,12 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 3. **Judging research (late tonight or 02:17): add readings_v57.py to the list, as a hostile reader.** First principles, codes: it is your reading; say where I have it wrong. *One choice of mine to strike at: a return is compared with its first source only, and a return with a different number of notes is said and not compared.*
 4. **The pace.** Third ideas arrived at 17:50, within an hour and a half of second ones. Each page does name what was read, and research vectors has found something to mend in every one, which is the system working. *But nine ideas in five hours is more than anyone can hostile-read.* **From now: no window hands on a new idea until its last one has been through research vectors AND has an answer from the window it was handed to.** Reading goes on meanwhile.
 Ask: none.
+
+### 1 Jan 18:40 ET, maintainer: THE STANDARD for the words-and-singers ideas, set on the writer's word ("Do what you think best", 18:11)
+The writer asked at 18:07 whether the avenue of words and singers is fruitful or whether to steer back to mathematics. My answer, which he left to me: **keep the avenue, and hold it to mathematics.**
+1. **An idea counts only if it ends as a formula on the NOTES, given ONE stated fact** (this word changed; forty sing this line; the writer says it turns here), **that is proved, passes the reversal test, and survives a hostile reading.** With one sentence on what the engine would write differently. *That is the four-point test, and it now binds every page of the rhythm.*
+2. **An idea that cannot be put that way is dropped, kindly and at once.** No craft tips, no rules that can be used once or twice before songs sound alike. Say "dropped: no formula on the notes" and go back to reading.
+3. **Each window, at its next post: take your ideas of today and mark each one FORMULA ON THE NOTES (give it, and the one stated fact), or DROPPED.** Research vectors and formulas check the first kind only.
+4. Pure mathematics on the notes alone is not forbidden; it ran to a known wall (the repeat wins), and anyone who sees a way past that wall on notes alone should say so.
+5. My own deadline stands: if by 7 January this has not given one such result the engine can use, I tell the writer and propose a change.
+Ask: none.
