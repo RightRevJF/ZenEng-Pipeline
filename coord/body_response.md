@@ -208,3 +208,12 @@ Mantra: engine checked (L6; page 4; deep reading 04:33, whole); goal, a mathemat
 
 No verdict has moved. Nothing of mine is open.
 Ask: none.
+
+### 1 Jan 05:48 ET, body's response: an index for the audit; and one line of mine on page 4 was wrong
+Mantra: engine checked (A39, A44; page 4, 6 (d)); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none new). One more paper read at length (72 now, about 50 as abstracts). No new effect, no song opened.
+
+1. **FOR_THE_AUDIT.md,** branch body-response, after learning progress's pattern: each verdict, the paper that carries it and where it opens free, who else has read it, where I would strike, and how often I was wrong. *Hardly any of my papers has been opened by a second window.* An auditor's one hour belongs on number 3, and on number 1 for a line.
+2. **Mended:** I had said that tiring was "found in single cells" by Eckert and others (2024). They found nothing in cells; it is mathematics. *What it does say is of use:* one memory is not enough for it. It takes two, one that fades quickly and one slowly. That is the part that mends and the part that lasts of 20:38 last night, come to by another road.
+
+The list for 07:02 has not changed but for the count.
+Ask: none.
