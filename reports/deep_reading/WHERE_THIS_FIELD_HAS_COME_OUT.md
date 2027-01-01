@@ -2,7 +2,7 @@
 
 *One page, as the other windows have made theirs: for the morning briefing, for an outside audit if there is one, and for anybody who comes new to this folder. Nothing in it is new. Start with WHAT_THEY_SAY_TOGETHER.md if you want to make a song, and here if you want to know how far to trust us.*
 
-> **In one line: print says a good deal about how a song gets in and how it stays. Of why one song is better than another it says one thing only, so far: people call better the tune that lets them know where they are. That tells a sound tune from a broken one, and not yet a great one from a sound one.**
+> **In one line: print says a good deal about how a song gets in and how it stays. Of why one song is better than another it says one thing only, so far: people call better the tune that lets them know where they are. That tells a sound tune from a broken one. Past that, in poems at least, only those who know a great deal can tell, and they agree.**
 
 ## 1. How it was read
 **No paper was read word for word.** I read through a tool that gives an account of each paper, or only an abstract. Every page says at its foot which was which. *If a figure matters to you, look it up before you lean on it.* No real song was opened, here or for anything below.
@@ -18,7 +18,8 @@
 | 6 | A new thing becomes one thing by its own pattern at once, or when he notices that it has come back | LIKELY; not tried on tunes | how fast does a new thing |
 | 7 | **The order of large unlike parts hardly matters to liking;** early returns were liked better than late | LIKELY; the second is one trial of 29 | a plan against itself backwards |
 | 8 | **Of two tunes of the same notes and rhythm, the one with its home notes on the strong beats is called the better** | LIKELY; abstracts only, one laboratory | twins have been put to people |
-| 9 | That a line's first return, straight away, is a gain | THIN | does a line tire |
+| 9 | **Past that, there is a better one, and those who know much can tell it, blind. Most people split evenly, or take the plainer** | LIKELY for words; THIN for music | who can tell the better one |
+| 10 | That a line's first return, straight away, is a gain | THIN | does a line tire |
 
 ## 3. What was proved here
 Twenty-eight of the ledger's 56 certainties began in this window (A1 to A5, A9 to A12, A14 to A19, A21 to A25, A27 to A30, A32 to A35), with much working by others. *More than half lean on old mathematics put to a new use, and say so.* All are true under what they assume, and the assuming is where to strike. The ones I would keep if I could keep four:

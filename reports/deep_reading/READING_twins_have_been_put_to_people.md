@@ -29,7 +29,7 @@
 4. Averages of crowds. How far one hearer agrees with another the abstracts do not say.
 
 ## 4. The trial that is now worth making
-**Two lines of the same notes, the same rhythm, and the same number of home notes on strong places. Which is the better?** *If people still agree, there is something past the check, and we do not know what it is. If they do not, the wall is where first principles put it, and a hearer's "better" ends at "sound".* Made-up lines, no song, and it can go either way. **For test songs, when they have room.** *And in the trial they have written (the plan's pairs), guard should be held equal between the two songs, or it will speak for the plan.*
+**Two lines of the same notes, the same rhythm, and the same number of home notes on strong places. Which is the better?** *(For words, it has been tried for a hundred years: those who know much agree, blind, and most people split evenly. 22:29, READING_who_can_tell_the_better_one.md.)* *If people still agree, there is something past the check, and we do not know what it is. If they do not, the wall is where first principles put it, and a hearer's "better" ends at "sound".* Made-up lines, no song, and it can go either way. **For test songs, when they have room.** *And in the trial they have written (the plan's pairs), guard should be held equal between the two songs, or it will speak for the plan.*
 
 ## 5. Read
 Abstracts only, but for the birds. Prince and others' paper, its publisher's page, and Prince 2011 in full were not opened: no search gave me an open copy. *The year of the first I did not see.*
