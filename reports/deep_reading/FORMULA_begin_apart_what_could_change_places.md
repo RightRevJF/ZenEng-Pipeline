@@ -27,7 +27,7 @@
 | *The words:* lines 2 and 3 could change places, and no others | **4** | **3** |
 
 **Not a note is changed. The words are, and the better plan is the other one.**
-*Words for the first row:* Her coat was on the chair, her cup was on the sill; / and then the lights went out, and then the house was still. *(Put a step between lines 3 and 4 and the pair (3, 4) is free as well.)*
+*Words for the first row:* Her coat was on the chair, her cup was on the sill; / and then the lights went out, and then the house was still.
 *Words for the second:* At six she locked the gate. / Her coat was on her arm, her key was in her hand. / By ten she was asleep.
 *Notes, for line beginnings:* A = 1 1 2 3, B = 5 5 4 3.
 

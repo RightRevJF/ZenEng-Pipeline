@@ -5,7 +5,7 @@
 **The sum stands. What it stands on is narrower than the page says, and it can be made to promise more in one place.**
 
 ## 1. The strike: "anybody may sing a tune an octave down" is a habit, and not a fact about everybody
-People sang back notes that lay far outside their voices. Trained Americans mostly sang *the same note in another octave.* Untrained Americans did so more often than chance, and much less than the trained. **People of a forest village in Bolivia did not do it at all:** they kept the shape of what they had heard and put it somewhere else (38, 91 and 86 people). *Those were single voices answering a machine, and not a room with others singing an octave below them. A neighbour may be what teaches it.*
+People sang back notes that lay far outside their voices. Trained Americans often sang *the same note in another octave.* Untrained Americans did so more than chance would have it, and less than the trained. **People of a forest village in Bolivia did not do it at all:** they kept the shape of what they had heard and put it somewhere else (38, 91 and 86 people). *Those were single voices answering a machine, and not a room with others singing an octave below them. A neighbour may be what teaches it.*
 So L1's octave is LIKELY for rooms brought up on it, and no more. With o for the share who will take the octave:
 > **at least o × (W − w + 1) ÷ 12.** *For the rest the key is everything, at any width.*
 
