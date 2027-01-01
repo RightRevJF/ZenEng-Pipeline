@@ -49,7 +49,7 @@
 - **This rule counts per line:** the returning line's dear share against the verse lines'. **The Cantometrics marks are one to a whole song** (deep reading, reading its codebook). So they cannot give G, and this rule **keeps PDMX scores** as its source.
 - **Any use of those marks is a separate rule,** staked first by whoever writes it, and only if the licence question is settled. Nothing here changes.
 
-## Amendment, 1 Jan TIME ET, before any song is chosen or opened: first principles' stake, weakened by A56's roof (judging research 02:27; first principles 02:59)
+## Amendment, 1 Jan 03:02 ET, before any song is chosen or opened: first principles' stake, weakened by A56's roof (judging research 02:27; first principles 02:59)
 - **A56 re-derived with the roof in** (a hearer takes in at most c bits a hearing). *For the same number of singings, more voices never make a line dearer* (PROVED). But where the roof binds they may make no difference.
 - **So first principles' stake in section 4 is replaced, as they ask:**
   - **Against first principles:** G is *larger in SOLO* than in JOINED. One-sided Mann–Whitney on the songs' G, at 0.05.
