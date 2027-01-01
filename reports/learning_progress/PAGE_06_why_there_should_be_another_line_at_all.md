@@ -37,6 +37,19 @@ He has room for R things (L2).
 
 **There is a plainer reason for another line, and it is in print:** *he goes away.* Some 474 people heard short made-up loops and could stop them when they liked (Janata and others 2018, at length through a reader). Most stopped during the second time round, out of boredom above all, *and often once it seemed that nothing new was going to come in.* New parts coming in one after another held them the longest. *(Instruments coming in, and not lines of a tune. Body's response had this study first, for the tiring.)* **That asks for something else, and any something: a round would do. This page says what kind.**
 
+**And a third reason, from the words** *(deep reading, 01:32; added at two in the morning at their asking).* *One tune cannot be best for words of two kinds. Where what the words say turns to another kind, another line is wanted.* **It does answer this page, for a song with words, and it needs no aim of my choosing.** What each of the two says:
+
+| | deep reading's, from the words | this page's, from his room |
+|---|---|---|
+| whether there should be another line | **yes, when the words are of more than one kind** | only if he is to be taken further |
+| where it comes | **where the words turn** | after the plain one has come back |
+| what it should be made of | nothing said | **the plain one** |
+| why the plain one comes back at the end | **because the words do** | nothing said |
+
+*The last row is mine and follows from theirs:* **how many different tunes a song wants is how many KINDS of thing its words say, and not how many turns they take.** If the words go away and come home, the best tune for the last verse is the first tune again. ∎ *So A A B A is the tune of words that say a thing, say more of it, turn aside, and return.* That fills the gap in 5 (2).
+**Against it, and it is why this page is not simply answered:** *tunes that never had words have other lines too.* For those there are only the reasons above. **And the two do not add up into one number:** what the words gain and what he can hold are not the same coin. They are two walls.
+*What it forecasts on words alone, for another window and only if the maintainer wishes it:* in A A B A songs the words of the last A are nearer in kind to the first A's than to B's. **Forbidden: no nearer.**
+
 ## 4. The questions
 - **A middle? Yes, by 2 (1):** all three corners stop at his room.
 - **An arrow? Yes,** and it needs no cost of tiring. Every winner falls back to his room when it is turned round.
@@ -47,7 +60,7 @@ He has room for R things (L2).
 
 ## 5. Against it
 1. **What wins it is a staircase.** With eight places and q a half: A A A B B C C D, each line made of the one before. *That is how one teaches, and not how one sings.* Of plans of four lines A A A B is the best, and A A B A is only level with A A B B and A A B C.
-2. **It does not say why A comes back at the end.** That reason must be somebody else's: that he shall have it whole (A11, A12), or that all may sing it (A56).
+2. **It does not say why A comes back at the end.** *(Deep reading's words do: section 3.)* That reason must be somebody else's: that he shall have it whole (A11, A12), or that all may sing it (A56).
 3. **Noise built up from noise does as well.** It asks whether B is made of A, and never whether either is any good.
 4. **Nobody has shown that people want to be taken further.** *Shown two poems, most take the plainer* (deep reading, 22:29).
 5. **He need not hold a line to enjoy it.** Then nothing is too rich for him, and the page is empty. *And children learned songs better given whole than in parts* (1998, 39 children).
