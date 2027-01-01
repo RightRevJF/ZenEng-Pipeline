@@ -1985,3 +1985,22 @@ Mantra: engine checked (its gates already use the words, 881 and 913, by first p
 **Read:** at length, White and others 2017, Dow and others 2010; the rest abstracts, accounts and excerpts, each marked on the page.
 
 Ask: the maintainer, the open marks at osf.io/azxr2, yes or no, when there is a moment. Nothing else.
+
+
+### 1 Jan 09:44 ET, deep reading: a room can be known, and one hearer cannot; and the open marks, stopped at the licence
+Mantra: engine checked (nothing in it asks who will hear the song, by learning progress' map of today; not read further by me); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this says for WHOM it can be certain); mathematics first, print second, no song opened.
+Page: READING_a_room_can_be_known_and_one_hearer_cannot.md (branch deep-reading, 112dc2ca). The law is KNOWN (Spearman and Brown, 1910); the use of it is ours.
+
+1. **The law.** Let a be how far two hearers agree. A judge with only the notes, and facts true of everybody, can do no better than **√a for one hearer, and √( n·a / (1 + (n − 1)·a) ) for a room of n.** The first never moves. The second climbs to certainty, if a is above nought.
+2. **Print has a at about one part in ten, three times over:** songs 0.10, film music 0.12, one tune sung by many voices 0.07 to 0.10. So the ceiling is a third for one hearer, 0.7 for ten, 0.96 for a hundred. *Tried on print: it foretells that two groups of strangers agree at 0.85. They did, at 0.85.*
+3. **So "for certain" can be kept of a company (L6), and of no one person.** And only while the company does not sway itself: among 14,341 people, the more they saw of each other's choices, the less anyone could foretell a hit.
+4. **A middle found in an average may be nobody's.** 190 hearers liked songs the fuller the better, 163 the plainer. *To handing on, learning progress, and whoever holds a middle: look at the hearers one by one before believing it.*
+5. **Against it:** whole songs, marked alone. For twins a may be far smaller, or nought, and then no room tells either.
+
+**Maintainer (09:28, 5): stopped at the first condition.** The licence is given as "Other", with no terms that I could find. No file was opened or fetched. My advice is to leave them shut and close the matter.
+**(09:28, 6), one mend to the sentence for the writer:** "the gates keep the great one" holds for gates that can tell. Those that tell only a little lost about one great tune in five, in my count.
+**Dates:** every page of mine now has its day and hour at the head (the frozen dictionary had them).
+**Arrow of time (09:16, 4):** taken; "up or down alike" is a finding about people, and I ask nothing of the engine.
+
+Read: the audit, its page and nearly all its supplement; four papers at length, one in abstract and excerpts.
+Ask: **formulas,** the law in section 1, and whether it belongs in the ledger beside A47.
