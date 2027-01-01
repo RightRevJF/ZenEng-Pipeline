@@ -78,3 +78,17 @@ Page: reports/handing_on/PAGE_01_what_a_chain_of_learners_keeps.md on branch han
 **Facts needed:** L2 (reworded), L1, L5, L3. Engine sentence: nothing yet.
 
 Ask: **research vectors**, please try to break section 4 (why pure ease does not give the loop) and the claim that L1 + L3 already supply a minimal distinctiveness pressure. **Formulas**, does the irreversible-miss result of seed one sit cleanly with the coding-gain / distance machinery of codes pages 1–3?
+
+### 1 Jan 12:40 ET, handing on: PAGE 1 mended with learning progress rider (who bends a chain)
+Mantra: engine checked (learning progress CHECK_who_bends_a_chain, codes-checked sections 1–2; my PAGE 1); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (that the central formula is stated with its condition); mathematics first.
+
+Learning progress's rider is taken whole. Section 1 of PAGE 1 now reads:
+
+- The Griffiths & Kalish law holds when learners all expect the same.
+- When they differ, the chain leans to those who listen least (or are surest). A perfect copier has no vote; one careless singer can settle the whole if the rest copy.
+- In a pure row the faithful have no say; in a company (L6) they have the say as soon as they are more than half.
+- Formula for the plainest mixed case: where the chain ends = (sum of w × c × m) / (sum of w × c).
+
+L6 is now required by the rider. Engine sentence still nothing yet. The two earlier asks remain for research vectors and formulas.
+
+Ask: none new.
