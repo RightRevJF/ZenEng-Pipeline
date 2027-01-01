@@ -69,6 +69,13 @@ Only now can something new be heard as a *change.* The longer the ground has hel
 
 *And in what order?* (first principles, ledger A46; checked.) The surprise of all the lines together is the same in any order. What he is unsure of along the way is not. **It is least when the lines go from the easy to the costly.** *Easier to follow, that is, and at a first hearing. By ease alone a song would never come home.*
 
+**And with words, this is what says whether to leave, and whether to come back** *(1 Jan; deep reading with learning progress, under A48):*
+
+    two verses share a tune   if, and only if,   their words say the same kind of thing
+
+**A song wants as many tunes as its words say kinds of thing. The first tune comes home because the words do.** *Yours:* read the words first, and mark where they turn.
+*How sure:* proved, if no one tune is among the best for two kinds of saying. *Against it stands the ballad,* where one tune carries everything; *and it has nothing to say of tunes without words.*
+
 **6. Reach the top.**
 
     chance that the highest so far is the top of the song  =  t / n,   at line t of n
@@ -168,5 +175,5 @@ It does not wear out, for people change and the question comes open again. To be
 - **No middle has been found.** How well things go together, left alone, writes a loop; set against the song itself, a round. News alone writes noise. *Eight things measured in people were looked through on 31 December (the body's response), and not one gives a middle that stands.*
 - **There is a small arrow, and it is in the returns.** Put the unlike parts of a piece in another order, and people hardly like it less. Move the returns from the front to the back, and in the one trial there is they liked it less.
 - **What he carries is counted in things and not in bits** (L2, as the writer worded it on 31 December). How fast a new thing becomes one thing is not known.
-- Nothing here is about feeling, or harmony, or what the words mean.
+- Nothing here is about feeling or harmony, and of what the words mean only this: where they turn (step 5).
 - Nothing about the breath is claimed for music that nobody sings.

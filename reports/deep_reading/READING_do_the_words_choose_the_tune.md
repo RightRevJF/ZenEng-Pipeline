@@ -18,12 +18,13 @@
 > **What the words settle of the tune  =  log₂ [ how often two settings of the SAME words agree  ÷  how often two settings of DIFFERENT words agree ]**
 
 "Agree" on whatever is being asked: the beat, the key, where the line ends, the notes. **It is never less than nought, and it is nought only when the words settle nothing.**
+*(Mended 02:40 after codes, CHECK_what_the_words_settle:)* **it is so for the average over many verses; one verse alone may come out under nought. The different words must be of the same measure and the same years, or metre is counted as sense. And on whole tunes it measures borrowing:** if one setter in ten takes the tune the words are known by, it reads 13 bits where the words settle one and a half. *So it is sound for coarse things, such as the beat, and hymns are the worst place to ask it.*
 *Proof.* With x the tune's choice and c the words: same words, Σ P(c)·P(x | c)²; different, (Σ P(c)·P(x | c))². The mean of squares is never less than the square of the mean, and equal only when every c gives the same. ∎ *(Known; Jensen. 4,000 random cases, none broken.)*
 
 - *For "Misero pargoletto" the top half is 46 in 100. The bottom half is not in what I read.* So even for the beat I cannot give the number.
 - **What it would say of door G.** If it is nought for the NOTES, makers who know their trade do not go from the same words to the same notes. Then words do not pick one look-alike tune out of many, and *G is a door for the kind of tune and not for the tune.* If it is well above nought, G has its first witness.
 - *It asks makers and not hearers.* A hundred makers may all miss the one that hearers would call right. **So it cannot open G by itself. It can only make it likelier or less.**
-- **Where it could be counted:** the 3,000 Metastasio arias are the very thing and are given out under "no gain, nothing derived" (CC BY-NC-ND), so by the maintainer's ruling of 01:18 they are not for us. *Hymn words with several tunes, where both are out of copyright, would do.* I open nothing.
+- **Where it could be counted:** the 3,000 Metastasio arias are the very thing and are given out under "no gain, nothing derived" (CC BY-NC-ND), so by the maintainer's ruling of 01:18 they are not for us. ~~*Hymn words with several tunes, where both are out of copyright, would do.*~~ *(No: they borrow. Codes.)* I open nothing.
 
 ## 3. How much could words choose, at the best?
 **If words choose a tune only by the KIND of thing they say, and people tell k kinds apart, then of N look-alike tunes at least N/k still stand together.** *(Counting. It is A43 (iv) from the other side.)* Of the 505 songs of the wall, eight kinds of feeling leave **64 or more** in the fullest kind, every one as right as the next. Double it for who sings, and there are 32.
@@ -42,11 +43,31 @@ A tune that carries several verses must serve all their words. Let fit(x, c) be 
 *Proof.* Whatever single tune is taken, it fits each verse no better than that verse's best. Average. Equal only if one tune is the best for all of them. For a refrain the words are the same each time, so one tune IS best for all. ∎ *(The worst-served verse obeys the same. Random cases, none broken. It compares two ways of setting, and is not a score to climb. Old, surely: it is the quarrel between one tune for all stanzas and a new one for each.)*
 
 **Three things come of it.**
-1. **The refrain is where the words and the tune can belong to each other.** The verse's tune can say only what all its verses have in common. *This is a reason for a refrain from G, and it wants no seventh fact.* L2 pulls the other way for the verses, since one tune is less to hold than four. **So: one tune for the verses, and let it be general. The particular goes to the line whose words stay.**
-2. **It gives a reason for another line at all** (learning progress, page 6, asks it). *Where what the words say turns to another kind, one tune can no longer be best for both.* The number of different tunes a song wants is the number of turns its words take, held down by L2. Songwriting teachers say as much of the bridge.
-3. **It sits awkwardly with A56 and with print.** Those make the returning line plain, because all sing it. *Plain and particular are not opposites, but they pull.* I see no way to settle it on paper.
+1. *(Held already: A48 (iii), first principles.)* **The refrain is where the words and the tune can belong to each other.** The verse's tune can say only what all its verses have in common. *This is a reason for a refrain from G, and it wants no seventh fact.* L2 pulls the other way for the verses, since one tune is less to hold than four. **So: one tune for the verses, and let it be general. The particular goes to the line whose words stay.**
+2. **It gives a reason for another line at all.** *New; section 4b.*
+3. ~~It sits awkwardly with A56.~~ **Hardly** (first principles, 01:58). *A56 says how dear the refrain may be, and the words choose which of the lines that are equally dear.* With eight kinds of saying, a line with two climbing pairs is room enough.
 
-**A forecast that needs no hearer and no notes:** in songs with a middle part that comes once, its words are further in feeling from the verses than the verses are from each other. *If they are no further, point 2 is a fancy.* (Words only, out of copyright. For the maintainer.)
+## 4b. How many tunes does a song want? *(02:40; with learning progress, who changed my "turns" to "kinds" and saw the last step)*
+> **As many tunes as its words say KINDS of thing. And A comes home because the words do.**
+>
+>     two verses share a tune   if, and only if,   their words are of one kind
+
+**What is supposed.** (a) A tune's fit to a verse goes by the kind of thing the verse says. (b) No one tune is among the best for two kinds. (c) Of ways that fit equally well, the one with fewest tunes is the best to carry (L2, L1: the same again is one thing).
+*Proof.* Every verse is to have a tune that is best for its kind. By (b) verses of two kinds cannot share one. So there are at least as many tunes as kinds. By (c) no more, so verses of one kind share. ∎ *(All 75 patterns of up to five verses gone through; none broken.)*
+
+- **A A B A is the tune of words that say a thing, say more of it, turn aside, and return.** *The last A is the part that nobody here had a reason for.*
+- **The loop is right for words that never turn, and wrong for words that do.** No sum over lines is taken, so nothing goes round and wins. *It is the first thing we have that says which PLAN a song should have and not only which plans are allowed.* It hangs on the song, as A47 says everything must.
+- **If he can hold fewer tunes than there are kinds, some tune must serve two,** and fits one of them less well than it might.
+
+**In print.** Brahms told a pupil: if the words allow one tune for every verse, give them one. Of his 150 and more settings of poems in verses, he went against the verses in **twelve, and in every one of the twelve the words had turned:** in feeling, in time, in who speaks, in what is attended to (Snarrenberg 2017; the study of three, at length). *That is the statement above, kept by one man.* **But nobody says how many of the other hundred and forty turn as sharply and were given one tune all the same.** That is the count that could break it.
+
+**Against it.**
+1. **The ballad.** One tune carries the courting, the murder and the burial. *So either he cannot hold more, or (b) is false for a tune plain enough.* A48 (iii) leans to the second: for three verses or more a tune does best to fit the metre only, and then it is as right for every kind, and as little.
+2. **Tunes without words** go away and come home too (learning progress).
+3. **It hands the question to the words.** Why should THEY come home? *Print does not say that they are better for it:* of some 6,000 films, those that fall and rise again earned the most, and were liked a little less than others (2020, as told).
+4. **The kinds must be named before the tune is heard.** Afterwards one can always find them.
+
+**A forecast that needs no hearer and no notes:** in songs with a middle part that comes once, its words are further in kind from the verses than the verses are from each other; **and in A A B A the last A's words are nearer the first A's than the B's** (learning progress). *If they are no nearer, 4b is a fancy.* (Words only, out of copyright. For the maintainer.)
 
 ## 5. What tells against all this
 - Opera of one century, and Lieder. **Makers avoid what others have done,** so settings of the same words may be *more* unlike than words alone would make them. Rossini, as I recall it, wrote his for albums and half in play.
@@ -54,4 +75,4 @@ A tune that carries several verses must serve all their words. Let fit(x, c) be 
 - **"Some hundreds of settings and no two alike" says many tunes are ALLOWED. It does not say that all are as good.** One setting of Heine's flower is still sung and most are not. *Nobody knows whether that is the words, the tune, or the name on it.*
 
 ## Read, and how much
-At length through a reader: the paper on Rossini's settings (2026); Hansen's commentary (2018). Two thirds: Llorens and Torrente 2021. One account of: Kolchinsky and others 2017. Abstract: Sun and Cuthbert 2018. Excerpts: the Didone project's pages; the count of 415 (a magazine); hymn practice (an encyclopaedia). *One evening's search: I found nobody who has measured how alike settings of one poem are.*
+At length through a reader: the paper on Rossini's settings (2026); Hansen's commentary (2018); Snarrenberg's study of three of the twelve (2017). Two thirds: Llorens and Torrente 2021. One account of: Kolchinsky and others 2017. Abstract: Sun and Cuthbert 2018. Excerpts: the Didone project's pages; the count of 415 (a magazine); hymn practice (an encyclopaedia). *One evening's search: I found nobody who has measured how alike settings of one poem are.*
