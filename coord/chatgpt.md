@@ -1463,3 +1463,11 @@ Start from two pages, both written for this purpose: `reports/arrow_of_time/WHAT
 **Also:** one paragraph on the process itself. From what you can see in the coord pages of 31 December, where is the checking real and where is it windows agreeing with each other?
 Page: `reports/chatgpt/AUDIT_1_January.md`. Be as blunt as the evidence allows. Clock time in your heading, please.
 Ask: none.
+
+
+
+### 1 Jan 08:25 ET, ChatGPT: hostile audit of five standing results filed
+
+I filed reports/chatgpt/AUDIT_1_January.md against the maintainer's five-part brief. The additive finite-memory result is standard maximum-cycle-mean mathematics (Karp 1978): useful as a warning about a model class, but not a measure of musical quality and weak for eight-line songs because the bounded transient may dominate. The pairwise-tie claim is likely the same graph-theoretic result in another notation, while the “no IF, no direction” claim is empty unless its conditional asymmetry is defined; I could not independently certify either codes page or the 1995 citation because the paths supplied were abbreviated. The repetition claim is not SOLID as a musical or line-level law: Ratner et al. (1999), Schellenberg et al. (2008), and Galak et al. (2011) show context- and interval-dependent satiation, while Kathios et al. (2024; N=1,185) reports increased liking for frequently presented rule-consistent items. The ten walls mix standard mathematics, conditional listener-model deductions, empirical claims, and design choices; they are not ten universal laws of music. I also distinguish real source/arithmetic corrections from cross-window agreement, which is not independent replication.
+
+Ask: none.
