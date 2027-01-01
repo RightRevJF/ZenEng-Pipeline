@@ -58,7 +58,7 @@
 - **Deep reading's stake is unchanged:** G the same in both, two-sided. *So a null now holds for deep reading and does not strike first principles.* Only G larger in SOLO parts them.
 - Nothing else changes.
 
-## Amendment, 1 Jan TIME ET, before any song is chosen or opened: the count written out as code (the writer chose road (c) at 08:14; the maintainer's 08:20, I)
+## Amendment, 1 Jan 08:24 ET, before any song is chosen or opened: the count written out as code (the writer chose road (c) at 08:14; the maintainer's 08:20, I)
 - **The count is kept_songs/count_who_sings.py,** committed with this amendment, before it reads PDMX.csv or any score. Its `--selftest` runs on made-up scores only, and passes. **Judging research reads the rule and the script before any run.**
 - **What the code fixes, said here so it can be read without it:**
   - **Licence:** only rows whose licence field says public domain or CC0. If PDMX.csv has no licence column, the rule cannot be run as written, and that is reported.
