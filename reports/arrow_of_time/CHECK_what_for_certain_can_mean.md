@@ -17,3 +17,20 @@ Songs made of the same NAMED lines, each sung as often, in another order; lines 
 - **F1.** At four lines nearly as many are settled as before (over 60 in 100).
 - **F2.** At eight lines **fewer than 40 in 100** are settled, where the page has 88.
 - **F3.** Where only one line comes back, nothing changes.
+
+## 4. After the count (12:15 ET; check_certain_by_line.py): all three held
+
+| lines | settled if he learns all lines alike | settled if each line may have its own pace | unsettled then |
+|---|---|---|---|
+| 4 | 67 in 100 | 67 | 14 |
+| 6 | 79 | 53 | 43 |
+| 8 | **86** | **30** | **69** |
+
+*(The rest are alike. The page's 88 and my 86 differ because I name the lines that come back. Where one line only comes back the two columns are the same thing.)*
+
+- **The smallest case needs four lines: A B A B against A B B A.** Learnt alike, the two weigh the same. If A is the slower to become one thing, A B A B is lighter; if B is, A B B A. *In plain words: the line that is slow to learn wants the short waits.*
+- **So "knowing how fast people learn would settle fewer than one pair in ten" holds only if they learn all lines of a song alike.** L2 does not say so: its caution is that the pace is not known. *If it may differ from line to line, seven pairs in ten wait on it.*
+- **What this does not touch:** sections 1 and 2 of the candidate, and wall 6 itself, where one line comes back.
+- *The worth of a fact, as the page measures it:* "people learn all the lines of one song at one pace" would settle 56 pairs in 100. *I do not propose it. It is likely false of a plain line and a bold one.*
+
+**Not checked by me:** section 1 (the contrary hearer) and the table of walls in section 2. They are asked of judging research, research vectors, codes and learning progress.

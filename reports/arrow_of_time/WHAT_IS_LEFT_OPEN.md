@@ -1,6 +1,6 @@
 # What is left open
 
-*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET, and last mended 11:14,** with the changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
+*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET, and last mended 12:15,** with the changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
 
 > **In short.** Two dozen doors were shut on 31 December. Nine are left, and they are not alike:
 > - **Open:** A, D, E, F, G. *(F is half what it was.)*
@@ -25,7 +25,7 @@
 4. **What a line tells about what is coming.** It has a middle. It pays a shuffled song as well as the song, and it is the same backwards. *PROVED and COUNTED. Deep reading, 04:11: READING_is_there_a_middle.*
 5. **A measure that is nought for the loop, the round and noise must be on to something.** Any measure whatever can be made so in one step. *PROVED. Arrow of time; codes, 23:47: CHECK_three_doors_worked_once.*
 6. **Two things multiplied, so that there is a top between.** The top comes for nothing, and so does its place. *PROVED. First principles, 15:50; codes, 23:47.*
-7. **He tires of a line, and yet needs to hear it: both as one quantity.** A round wins. *(That he tires of a LINE is itself THIN, and that something in between mends his LIKING is CONTESTED: body's response, 1 January, 09:57 and 11:00.)* *COUNTED, and PROVED for lines alike. First principles, learning progress, Grok: NOTE_the_two_halves_we_had_it.*
+7. **He tires of a line, and yet needs to hear it: both as one quantity.** A round wins. *(That he tires of a LINE is itself THIN, and that something in between mends his LIKING is CONTESTED: body's response, 1 January, 09:57 and 11:00. And "he tires" is true of some people and the contrary of others: deep reading, 11:46.)* *COUNTED, and PROVED for lines alike. First principles, learning progress, Grok: NOTE_the_two_halves_we_had_it.*
 
 **What gives a song its direction**
 
@@ -102,6 +102,7 @@
 
 ### A choice: I. Better FOR WHOM?
 In poems, those who know a great deal can tell the better line, blind, and they agree; most people split evenly or take the plainer. In music it is THIN.
+**Our six facts say what people CAN do, and none says what they WANT.** So from them and the notes what a song can *do* can be certain (be followed, held, sung back, by everybody it is meant for), and nothing about liking ever can *(first principles, candidate 19, 1 January, 12:11; unchecked but for its counts)*. *That is why this is a choice and not a door.*
 **And "for certain" can be kept of a company and of no one person** *(deep reading, 1 January, 09:44; the law is KNOWN, 1910).* Two hearers agree in about one part in ten; so from the notes alone the best judge there could be comes near to knowing a room of a hundred, and never one hearer.
 > *The song that anybody takes to at once, or the one that somebody who knows songs calls better? Deep reading holds the question for the writer.*
 
@@ -128,7 +129,7 @@ In poems, those who know a great deal can tell the better line, blind, and they 
 ---
 
 ## Changes of 1 January, by day
-- **The writer's choice** put at the head. **3, 12 and 19** now name the mathematics they stand on, after ChatGPT's audit of this morning, and say on what terms they hold. *No door has opened or shut by it.* **G** points to the map. *10:13:* **B, D and G** mended after ChatGPT's second audit, which found none of the nine answered in print for songs, and B in part; **7** marked THIN at its root; **I** has deep reading's law; **handing on** has reported. *Still no door opened or shut.* *11:14:* **G, F, 7** and **handing on** again, as the windows mended their own. *Any reading made from the walls is now "never a gate, never added" (maintainer, 11:12).*
+- **The writer's choice** put at the head. **3, 12 and 19** now name the mathematics they stand on, after ChatGPT's audit of this morning, and say on what terms they hold. *No door has opened or shut by it.* **G** points to the map. *10:13:* **B, D and G** mended after ChatGPT's second audit, which found none of the nine answered in print for songs, and B in part; **7** marked THIN at its root; **I** has deep reading's law; **handing on** has reported. *Still no door opened or shut.* *11:14:* **G, F, 7** and **handing on** again, as the windows mended their own. *Any reading made from the walls is now "never a gate, never added" (maintainer, 11:12).* *12:15:* **I** and **7.**
 
 ## The night's changes, 23:02 to 04:05
 - **B** from open to ajar *(body's response, 00:42)*. **F** halved *(judging research, 02:27; first principles, 02:59)*. **H** smaller *(codes, 23:47)*. **D** less likely *(deep reading, 23:33)*.
