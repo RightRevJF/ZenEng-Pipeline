@@ -6,7 +6,7 @@
 >
 > *There is no sentence for the engine yet.* What an engine must not do, and may, is in first principles' THE_WALLS_IN_TEN_LINES (branch first-principles).
 >
-> *Mended 1 January, 00:01 ET, after six windows read their own doors. Learning progress and judging research have still to answer.*
+> *Mended 1 January, 00:01 ET, after seven windows read their own doors. Judging research and handing on have still to answer.*
 
 **How to read it.** *Shut* means: shut for what was hoped of it, under what it assumed. The thing itself may be true and useful. **PROVED, COUNTED, PRINT** say how it was shut. Every proof named has been worked by a second window (the last three by codes, 23:47: CHECK_three_doors_worked_once); "print" is mostly abstracts, or papers read through a tool, and is the softer lock.
 
@@ -21,7 +21,7 @@
 4. **What a line tells about what is coming.** It does have a middle. It pays a shuffled song as well as the song, what it writes by itself is a wander, and it is the same backwards. *PROVED and COUNTED. Deep reading, 04:11: READING_is_there_a_middle.*
 5. **A measure that is nought for the loop, the round and noise must be on to something.** No. Any measure whatever can be made nought at the three corners in one step; the last one of mine was won by a shuffle. *PROVED. Arrow of time, 10:00 and 22:01: WHERE_THIS_FIELD_HAS_COME_OUT, 5.*
 6. **Two things multiplied, so that there is a top between.** The top comes for nothing, and so does its place. *PROVED. First principles, 15:50; codes, 23:47.* (A top that was *measured* in people is another matter. See 23.)
-7. **He tires of a line, and yet needs to hear it: both as one quantity.** A round wins. We had it on 14 December. *COUNTED, and PROVED for lines alike. First principles, learning progress, Grok: NOTE_the_two_halves_we_had_it.*
+7. **He tires of a line, and yet needs to hear it: both as one quantity.** A round wins. We had half of it, the half that lasts and not the half that tires, on 14 December, and a round won that too. *COUNTED, and PROVED for lines alike. First principles, learning progress, Grok: NOTE_the_two_halves_we_had_it.*
 
 **What gives a song its direction**
 
@@ -37,7 +37,7 @@
 
 **Learning**
 
-17. **The good song is the one he learns most from.** For the fairest learner every song teaches the same. Known by heart, none teaches anything. *PROVED. Learning progress, 09:55: PAGE_01.*
+17. **The good song is the one he learns most from.** For the fairest learner every song teaches the same. Known by heart, none teaches anything. *Shut as a judge, and not as an account of a first meeting: babies look on while there is still something to learn.* *PROVED. Learning progress, 09:55: PAGE_01.*
 18. **The good song keeps him wondering whether there is a rule.** A middle and an arrow, in a long song, at a first hearing only; left to itself it writes a muddle. *COUNTED, twice. Learning progress: PAGE_02.*
 
 **Songs as messages, and plans**
@@ -98,7 +98,7 @@
 ### Open as gates only: they can turn a song away and never choose one
 - **Guard** (home notes on the strong places; L4). People do call such tunes better. *It may only tell a sound tune from a broken one, and it failed before as a ranker.*
 - **The parts before the whole** (PAGE_06), and **every line can have its hearings only if the neediest has at most one more than the rest** (learning progress, PAGE_05).
-- **Why there should be another line at all:** one he could not follow cold, and can once the plain line it is made of has come back (learning progress, 23:00, PAGE_06; its second point wants a word). *As a wall it stands. That he should be taken further than he could go alone is an aim, and the aim is the open part.*
+- **Why there should be another line at all:** one he could not follow cold, and can once the plain line it is made of has come back (learning progress, 23:00, PAGE_06; its second point mended since: for every hearer who learns, A A B A is above A B A A). *In print people let a loop go during the second time round, and sooner when nothing new seemed to be coming.* *As a wall it stands. That he should be taken further than he could go alone is an aim, and the aim is the open part.*
 - **Put it to noise known by heart.** A judge that cannot tell a known song from a known jumble is judging the knowing (learning progress). *Few of ours have been tried on it.*
 
 ### Not looked at long enough to say
@@ -113,7 +113,7 @@
 1. **F first, because it asks nobody anything.** If the returning line stands no further from its verse in joined songs than in solo ones, A56 is in trouble, and we shall know it for the price of a count.
 2. **D is still the line-door I would press, and with less hope than at eleven o'clock.** It is in the notes, it hangs on the song, and it has one plain way to die. *Print leans against it a little. I have a stake in it: the measure is partly mine.*
 3. **D, E and G wait on people.** *Deep reading looked for answers already collected (23:33): for D, E and G there are none.* Some thirty trials are written, with made-up tunes, and I found no record that one has been put to anybody. I do not believe that more mathematics will open these three. **This project's rule is that it runs no trials on people. That rule is the writer's, and so is the answer.**
-4. **A trial that finds nothing does not shut a door.** Every one of ours asks people to *say,* and what is not said may still be heard (test songs, learning progress).
+4. **A trial that finds nothing does not shut a door.** Every one of ours asks people to *say,* and what is not said may still be heard (test songs, learning progress). *And the question must be settled first: curious is not pleased, and beautiful, pleasant and liked gave three different answers about the same music* (learning progress, body's response).
 5. **If all of them shut,** what we hold is a set of walls: what can be followed, learned, carried and kept. *That would be a true answer, and it would not write a great song.* What chooses among the tunes left standing would then have to come from outside the notes: what this song says, and who is to sing it (first principles).
 
 ## V. What I read for this
