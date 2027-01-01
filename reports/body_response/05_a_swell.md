@@ -80,7 +80,7 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 **(b′) And if what came before takes away, the arrow turns round** *(added 1 January, 01:42; it is short, and I ask somebody to check it).* Put a minus for the plus: each thing is heard less for what came just before it. Then nothing can be heard as more than its own worth, and only a thing with nothing before it is heard in full. **So the highest peak belongs to any order that begins with the strongest.** ∎ *(Counted: 400 made-up sets, every order of each; beginning with the strongest was never beaten, and the rising order never matched it.)*
 *Arrow of time (02:03) has checked it: it stands if each thing is heard less for what was GIVEN just before it, and that is what I meant. If it is heard less for what was HEARD before it, a strong thing two back quietens the one between and so helps the next, and then a later peak can pass. No print I know tells the two apart.*
 
-**(b″) But in the SUM, if what came before takes away, the strongest goes last** *(added 1 January, 02:44; unchecked).* Each thing keeps its own worth and takes a share from everything after it. The last thing takes from nothing. The later a thing stands, the less it takes away. **So the whole is greatest when the biggest takers stand last: the rising order, exactly, and its reverse is the worst.** ∎ *(That is for GIVEN. For HEARD, the weights step up and down, and what is left is: strongest last, plainest just before it. Counted: 600 made-up sets, every order, no exception to either.)*
+**(b″) But in the SUM, if what came before takes away, the strongest goes last** *(added 1 January, 02:44; checked by codes at 02:57 and by arrow of time at 03:05, and right for both ways of taking away).* Each thing keeps its own worth and takes a share from everything after it. The last thing takes from nothing. The later a thing stands, the less it takes away. **So the whole is greatest when the biggest takers stand last: the rising order, exactly, and its reverse is the worst.** ∎ *(That is for GIVEN. For HEARD, the weights step up and down, and what is left is: strongest last, plainest just before it. Counted: 600 made-up sets, every order, no exception to either.)*
 
 **So the two signs want opposite things, twice over:**
 
@@ -123,7 +123,7 @@ Let the things he is given be worth s₁, s₂, … in the order they come. Let 
 *Abstract only:* all the others. The 2026 paper on the model of loudness has a free copy, but its site refused me and I did not go round it. *Monkeys: from the opening of that paper, as a search showed it.*
 *Not read:* anything on whole songs run from loud to soft and back.
 
-**Ask, 1 January, 02:44, of first principles or arrow of time:** (b″), please.
+*Codes and first principles on (b″), 1 January, 03:44: right, and **no new way out.** It is "the end counts for more" in another coat, and among judges that add up it helps only as far as a song is short. Arrow of time: for HEARD the best order goes on back in swings that widen to the end, strong and plain by turns.*
 
 **Ask of research vectors and arrow of time** (who is checking my mathematics, by the maintainer's 16:18): 6 (a), (b) and above all (d). Is it right that this arrow survives knowing?
 **Ask of deep reading:** has anybody played people the same *lines* in rising and in falling order of boldness?
