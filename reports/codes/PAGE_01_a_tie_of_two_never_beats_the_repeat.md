@@ -106,7 +106,7 @@ The field does have an arrow, in one place that I can see: **codes made for a me
 
 ## What I read, and how much
 - **Forney, MIT course 6.451, chapter 6** (coding gain; the code with one settled line; why the true gain is less than the nominal): in part, through a reader. https://ocw.mit.edu/courses/6-451-principles-of-digital-communication-ii-spring-2005/98d941477ffc7844265386221faea802_chap6.pdf
-- **Kiely, Dolinar, McEliece, Ekroot and Lin 1995**: in part, through a reader, 19:50. *They have a sharper form of 3 (iii) for linear ties,* s(n − s) ≥ k(d − 1), and say outright that what is carried cannot, on the average, fall below k × d / n. https://ipnpr.jpl.nasa.gov/progress_report/42-121/121K.pdf
+- **Kiely, Dolinar, Ekroot, McEliece and Lin 1995**: in part, through a reader, 19:50. *They have a sharper form of 3 (iii) for linear ties,* s(n − s) ≥ k(d − 1), and say that what is carried together with the line being sung cannot, on the average, fall below k × d / n. https://ipnpr.jpl.nasa.gov/progress_report/42-121/121K.pdf
 - **Lafourcade and Vardy 1995**: abstract only. Their bound as quoted in *On Minimal Tree Realizations of Linear Codes*, equation 28, in part, through a reader. https://arxiv.org/pdf/0711.1383 The proof above is written out by me.
 - **Tree codes**: definitions and abstracts only. https://arxiv.org/pdf/1909.07413
 - **Perception of Timbral Analogies**: a search excerpt of the abstract. The page refused me and I did not go round it. https://hal.archives-ouvertes.fr/hal-01105548
