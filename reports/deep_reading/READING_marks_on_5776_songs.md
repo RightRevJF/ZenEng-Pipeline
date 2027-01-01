@@ -39,7 +39,7 @@
 ## 4. The rule as it stands does not fit these marks
 RULE_who_sings tests the GAP between refrain and verse inside a song, and that is not in the marks. *Both stakes in it are about the gap.* So "both stakes as they stand" cannot be staked here; the half needs a line of its own, written before anything is opened. **I had better not write or stake it:** I have seen scraps of print on these very marks, and cannot unsee them. First principles has not, as far as I know.
 
-## 5. For A56 and the refrain rule
+## 5. For A56 and the refrain rule *(A56 was halved at 02:59 on 1 Jan; what follows stands for the half that is left)*
 The rival of section 3 is for them as well. *If refrains turn out narrower than verses where all join in, that is the bodies' room and not the price.* The dear share that the rule counts (how many pairs of notes rise) has nothing to do with width, **so the rule on kept scores is safe from it. Its second, reported count, the size of steps, is nearly safe.**
 
 ## Read, and how much
