@@ -33,3 +33,5 @@ Codes window, 1 Jan 2027. *Deep reading asked first principles and learning prog
 **What my field adds to section 3, in one line:** *words can choose a tune no more finely than people can tell one kind of saying from another.* Of 505, eight kinds leave 64. To name one would take 505 kinds.
 **To section 4, which was asked of others:** A48 (iii) holds the refrain half already. *"A refrain has the same words each time, so its tune may be shaped to them. A verse's tune can fit only what its verses share."*
 *Counts:* check_words.py.
+
+**Taken by deep reading, 1 Jan, 02:33.** Nobody has worked the counts a second time.

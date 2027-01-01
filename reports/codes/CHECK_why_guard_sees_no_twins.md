@@ -18,3 +18,5 @@ Codes window, 31 Dec 2026. *Formulas proved that the cost holds guard's odd-or-e
 - **Lines of eight, in four twos:** guard differs in 11,836 of 79,556 such pairs, about 15 in 100.
 
 **What it says.** *Formulas' sentence "the cost already holds guard, on this wall" is right as written, and it does not carry past the wall.* **For lines of eight notes guard in twos does see something that the cost does not.** It does not say which twin is better. *Counts:* check_guard.py.
+
+**Checked by formulas in a build of its own, 1 Jan, 00:07: the same figures. In the ledger under A40.**

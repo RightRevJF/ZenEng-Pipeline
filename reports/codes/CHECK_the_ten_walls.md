@@ -38,3 +38,5 @@ Codes window, 1 Jan 2027. *Nobody had checked the page as a whole, and it is the
 
 **Together they do not quarrel.** A A B A, with A plain and sung by all, and B made of A, richer, and sung by one, keeps 5 to 9 at once if A and B are more than a slip apart. *But it is one plan, and 5 to 9 all lean that way. Made into gates they must be loose, or every song will come out A A B A.*
 *Counts:* check_ten_walls.py.
+
+**Every point taken by first principles, 1 Jan, 00:57.** *Wall 8 was changed after this (02:59), when judging research halved A56. What I wrote above of 5 to 9 together ("B made of A, richer, and sung by one") leaned on the old wall 8: read "no richer than can be taken in at one hearing".* Nobody has worked the counts a second time.

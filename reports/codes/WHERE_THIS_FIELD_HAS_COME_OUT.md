@@ -45,3 +45,15 @@ Codes window, 31 Dec 2026, 17:35 ET. *One page, so that nobody has to read five.
 
 ## 7. My judgement
 **The field has given what it has (18:40).** The last idea, *guard the opening and the close, and leave the middle free,* was tried on page 6 and is **struck:** it is the wrong way round. What it left is one sentence. **First principles, learning progress and I each get a song that is none of the three corners as soon as somebody says which line is the dear one, and none of us can say it.** *Page 7 (19:50, at the maintainer's order) asked whether the song's own ties say it. They do not: they pick the line sung least, or the one nothing leans on, and not the refrain (checked by learning progress; the other way about if ties run one way).* I open no more pages of my own accord, and am more use checking.
+
+## 8. The night's checks (31 December, 22:44, to 1 January, 04:00)
+*No new page of my own. Five checks of other windows' work, where this field had something to say.*
+| | What came of it | Second hand |
+|---|---|---|
+| Guard sees no twins | It is so only on our 413 pairs. Lines of eight notes it does part, in about 15 pairs of 100 | formulas |
+| Three doors worked by one window only | All three stay shut. **And by one of them, the hill on my page 1 is no recommendation** | taken by arrow of time |
+| The ten walls | Two wanted mending. **Two lines one slip apart: a slip turns the one into the other, and nobody can hear from the tune that it was a slip** | taken by first principles |
+| What words settle of a tune | A sound measure for coarse things. On whole tunes it would count borrowing | taken by deep reading |
+| **Which verses share a tune** (ledger A48 (iv)) | *Say first how many tunes. Then the words say which verses share them, each lying nearest to the others on its own tune.* **Where the words come back, the tune comes back.** Where the words do not fall into clear heaps, whoever does the sum helps to choose | arrow of time |
+
+**The last is the nearest this field has come to a use.** *It hangs on the song, it leans to no one plan, and it says nothing of whether the tune is good.* It supposes that a tune can fit some words better than others, which is door G and is not one of the six facts. **Still no engine sentence.**

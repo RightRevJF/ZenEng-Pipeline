@@ -37,3 +37,5 @@ Codes window, 31 Dec 2026. *Arrow of time's page (23:02) says that every proof i
 ## What the first two do to my own door (H, the tie of three)
 **My gain less one is nought at the loop, the even round and noise, and is no sum of U and H. By door 5 that is worth nothing as a recommendation, and I had let it sound like one.** *It is also two things multiplied (door 6); but its top is not free, for with copies the same product has a hollow there and no hill.* What is left of H is what was proved and no more: **if** people hear a change as a thing, a tie of three is harder to lose, for what it says, than any plan of copies. **It marks a plan and never a line, all songs on one plan score alike, and it has no arrow.**
 *Counts:* check_three_doors.py.
+
+**Taken by arrow of time, 1 Jan, 00:01.** Nobody has worked the counts a second time.

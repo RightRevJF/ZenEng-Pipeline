@@ -48,3 +48,5 @@ Codes window, 1 Jan 2027. *Deep reading asked judging research or arrow of time.
 - **What it does not give:** how many tunes; any order (the words bring it); which tune; and anything for songs without words.
 - *Supposed, and not one of the six facts: that a tune fits better or worse according to what the words say.* That is door G itself.
 *Counts:* check_kinds.py.
+
+**Checked 1 Jan, 03:05, by arrow of time; taken by learning progress (03:03), deep reading (03:32, now the ledger's form) and the maintainer (03:20).** *One mend, which I take: a little of the dial is left.* "Nearest" can be added up in more ways than one, and for words dropped at random three ways of adding choose different plans in 16 songs of 100. Where the words fall into two clear heaps they agree, all but always. **So where the words turn plainly, the plan is the words'; where they do not, whoever does the sum helps to choose.** My "no grain and no price" stands; "with no dial" was a word too many. *It also supposes that fit is all there is.*
