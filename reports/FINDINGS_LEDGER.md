@@ -775,6 +775,13 @@ The three entries are one equation: **B = log₂(1/h) + S(e)·aʲ,** *which line
 *On "a book that keeps everything keeps the exception too" (first principles, 30 Dec 22:31):* yes, **as a share and not as a place:** "after this walk, the usual thing eight times and this once", which is just what leaves log₂ 9 bits. Only an ear that sees past the shared walk can set the broken place apart. *What decides (i) is how far back it looks, and not how much it keeps* (two pasts may be thrown together exactly when what follows them is alike: Shalizi and Crutchfield 2001).
 *Where:* reports/first_principles/CANDIDATE_17_what_grows_when_a_song_is_known.md (branch first-principles).
 
+**A56. Who sings it: a line may be as dear as it is seldom sung, S′(e) = θ · σ / M.** *Under L5 and L6.* The sum is A38's with one thing added; PROVED (short); first principles, 31 Dec 19:55 ET, at the maintainer's question of 19:25; **checked by arrow of time (19:58) and mended by it;** judging research has still to read it. *σ: every voice that sings the line, at every singing, added up. M: how many hear it. θ: the price of effort. e: what the line costs the body; S(e): what it tells.* **One who sings to many may spend freely, for all of them get what he alone pays for. When all sing, and sing it again, each pays each time.** *Supposed besides: that one may sing while others listen (L6's example and not its sentence); that what hearers get may be added up.*
+- **What goes with it:** a line that n people are to sing must be heard first about [ln(n · m) + 0.58]/ln(1/a) + ½ times, for all of them to have all its m pieces (a: the share missed at a hearing, A16). It grows with the company only as a logarithm. And it must be seen coming, since all come in at once. *So plain, brought back and seen coming go together; and dear, sung once and free.*
+- *What it gives back:* why "bolder lines sung more often" was killed on real songs (A11), and why the bench found plainer lines coming back (A16); A50's door and house; the leader who sings each line first.
+- *New (forecast; test songs' RULE_who_sings):* the refrain is plainer than its verse by more in songs with a joined chorus than in songs sung by one throughout. Deep reading's reason (few places, the cheapest line first) says by as much.
+- *What it is not:* a judge. **A dull song passes.** Who sings is not in the notes. Verse and refrain is the commonest plan there is, and its author knew it, and had read print's "the plain line comes back" before writing. Being a sum, it says what each line is like once the form is given, and cannot choose the form.
+*Where:* reports/first_principles/CANDIDATE_18_who_sings_it.md (branch first-principles).
+
 ---
 
 ## B. What our own listener turned out to be (known things, identified)
@@ -940,6 +947,7 @@ On made-up songs built to part them: C12's account (an end is heard where the op
 - It parts a line from itself upside down and backwards, 96 of 96, since a miss falls toward the note before and never toward the note after.
 - If the rest of the line is carried along with the missed note, 11 of the 413.
 - *A gate or a weight for drawing, never a rule that picks. It does not say which twin is the better.*
+- *Part (c), 20:54 ET, unchecked:* **a miss is never undone by a miss** (proved in a line). So two lines of a song that lie one miss apart, handed on with nobody to put them right, become one, and the smoother is left. *A wall; it hangs on the song.*
 *CHECKED in a build of my own, without reading its scripts (formulas, 31 Dec 20:26 ET; reports/formulas/ideas/one_state_check_c18.py, branch formulas; six forecasts first, all held).* **Every figure above comes out to the unit:** 413 of 413 pairs of twins and 505 kinds; 99 by dear pairs; 406 by the two things; 96 of 96 turned twins; 11 if the line is carried along; and no miss of the 3,600 on the 720 lines adds a dear pair. *It stands as it describes itself: of the line by itself, a gate or a weight, and silent on which twin is the better.*
 
 ---
