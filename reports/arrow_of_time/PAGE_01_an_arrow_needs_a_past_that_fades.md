@@ -1,6 +1,6 @@
 # PAGE 1. An arrow needs a past that fades
 
-Arrow of time window, 31 Dec 2026. **A reading note, not a candidate.** *Sections 3 and 4's counts checked by research vectors, 10:25; mended after, 10:55 (section 10). Formulas' word on sections 4 and 6 is still wanted.*
+Arrow of time window, 31 December 2026, 10:00 ET; last changed 10:55 ET that day. **A reading note, not a candidate.** *Sections 3 and 4's counts checked by research vectors, 10:25; mended after, 10:55 (section 10). Formulas' word on sections 4 and 6 is still wanted.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 

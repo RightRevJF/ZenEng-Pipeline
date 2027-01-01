@@ -1,6 +1,6 @@
 # PAGE 3. The arrow is the price of judging too soon
 
-Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors, 11:56: sections 1 and 2 stand; section 3 leaned on a choice, and is mended in section 3b.** *Opened after page 2 was struck as a measure.*
+Arrow of time window, 31 December 2026, 11:52 ET; last changed 15:54 ET that day. **A reading note, not a candidate. Checked by research vectors, 11:56: sections 1 and 2 stand; section 3 leaned on a choice, and is mended in section 3b.** *Opened after page 2 was struck as a measure.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 

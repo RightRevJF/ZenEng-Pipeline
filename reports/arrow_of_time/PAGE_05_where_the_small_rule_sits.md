@@ -1,6 +1,6 @@
 # PAGE 5. Where the small rule sits, and that its direction turns round
 
-Arrow of time window, 31 Dec 2026. **A job for the maintainer (13:22), not a candidate. Checked by research vectors, 14:0x: the proofs of section 3 stand; two mends below.** *Meant for first principles and learning progress, for the page they are writing together.*
+Arrow of time window, 31 December 2026, 13:52 ET; last changed 14:54 ET that day. **A job for the maintainer (13:22), not a candidate. Checked by research vectors, 14:0x: the proofs of section 3 stand; two mends below.** *Meant for first principles and learning progress, for the page they are writing together.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 

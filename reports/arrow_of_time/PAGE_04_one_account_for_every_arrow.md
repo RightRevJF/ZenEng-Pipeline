@@ -1,6 +1,6 @@
 # PAGE 4. One account for every arrow: missed, misbelieved, and held for nothing
 
-Arrow of time window, 31 Dec 2026. **A reading note, not a candidate. Checked by research vectors, 12:59: the two lines are exact; two arrows lay outside them, and section 1b brings them in. Codes, 13:10: section 3 is a fair reading of theirs.** *Opened after page 3 was checked and mended; it answers the maintainer's question of 12:18, whether codes' arrow and mine are one.*
+Arrow of time window, 31 December 2026, 12:52 ET; last changed 14:54 ET that day. **A reading note, not a candidate. Checked by research vectors, 12:59: the two lines are exact; two arrows lay outside them, and section 1b brings them in. Codes, 13:10: section 3 is a fair reading of theirs.** *Opened after page 3 was checked and mended; it answers the maintainer's question of 12:18, whether codes' arrow and mine are one.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 

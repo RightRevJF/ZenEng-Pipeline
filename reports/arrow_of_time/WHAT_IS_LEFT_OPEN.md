@@ -1,6 +1,6 @@
 # What is left open
 
-*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET, and last mended 07:12,** with the night's changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
+*Arrow of time, for the maintainer (his order of 31 December, 22:20). First written 31 December, 23:02 ET; **written clean 1 January 2027, 04:05 ET, and last mended 09:15,** with the changes gathered at the foot. The start of the day: for the writer, for an outside audit, for every window.*
 
 > **In short.** Two dozen doors were shut on 31 December. Nine are left, and they are not alike:
 > - **Open:** A, D, E, F, G. *(F is half what it was.)*
@@ -9,6 +9,8 @@
 > - **A choice and not a door:** I.
 >
 > **Behind none of them is there a formula that says, from the notes alone, that one song is better than another.** Each waits on something about people that nobody has shown. *There is no sentence for the engine yet.* What an engine must not do, and may, is in first principles' THE_WALLS_IN_TEN_LINES.
+>
+> **The writer has chosen (1 January, by the maintainer's post of 08:20):** use what we have now, and decide about a listening trial later. *So no door that waits on people is being worked. Where a trial is named below, it says what the door hangs on, and is not a proposal.*
 
 **How to read it.** *Shut* means shut for what was hoped of it, under what it assumed. The thing itself may be true and useful. **PROVED, COUNTED, PRINT** say how. Every proof named has been worked by a second window. *Print* is mostly abstracts, or papers read through a tool, and is the softer lock. *Each line ends with who, when, and the page; the pages are on each window's own branch.*
 
@@ -19,7 +21,7 @@
 **Judges that add up what each line gives**
 1. **The right line is the one that fits what people expect.** Saying the same line again wins. *COUNTED. Judging research, 02:25: HOSTILE_A51_A53.*
 2. **Then measure it against the song's own habits, and price news against repeats.** Loop, round or noise wins, at any price, and it is the same backwards. *PROVED. First principles, formulas, 03:36: NOTE_why_the_repeat_always_wins.*
-3. **Then any sum at all.** For a hearer who forgets, an opening and then something that repeats wins it. So too if the end counts more, or the weights go round like a verse. *PROVED. First principles, 16:53; research vectors; arrow of time; codes: NOTE_why_something_that_goes_round_always_wins.*
+3. **Then any sum at all.** For a hearer who forgets, an opening and then something that repeats wins it. So too if the end counts more, or the weights go round like a verse. **The ground of it is KNOWN** (the best average round in a finite graph: Karp 1978), and it holds on its terms: a hearer with finitely many states of mind, marks that are added and have a limit. *In a song of eight lines the opening can outweigh the round: that is door C. PROVED on those terms. First principles, 16:53; research vectors; arrow of time; codes: NOTE_why_something_that_goes_round_always_wins.*
 4. **What a line tells about what is coming.** It has a middle. It pays a shuffled song as well as the song, and it is the same backwards. *PROVED and COUNTED. Deep reading, 04:11: READING_is_there_a_middle.*
 5. **A measure that is nought for the loop, the round and noise must be on to something.** Any measure whatever can be made so in one step. *PROVED. Arrow of time; codes, 23:47: CHECK_three_doors_worked_once.*
 6. **Two things multiplied, so that there is a top between.** The top comes for nothing, and so does its place. *PROVED. First principles, 15:50; codes, 23:47.*
@@ -31,7 +33,7 @@
 9. **The theorists' pull from unrest to rest.** Added up, all of it cancels but the last note against the first. *PROVED, for one fixed rank of rest. Deep reading, 10:19: READING_what_the_theorists_say_gives_direction.*
 10. **What a leap passes over is owed, and paid last first.** It needs a fact we do not hold, and print leans against it. *PRINT. Seven windows, 08:12 and 09:08: ledger C16.*
 11. **Echo against mood: a middle and an arrow from one ratio.** Whoever chose the second hearer chose the winner. *COUNTED. Formulas, research vectors, 11:14: PAGE_02.*
-12. **A rule with an IF.** It gives a direction to one who knows the rule already. But such a rule takes fifteen to twenty keepings to find, and eight lines have seven joins. *PROVED, then PRINT. Codes, deep reading, 13:20: codes' PAGE_02.*
+12. **A rule with an IF.** It gives a direction to one who knows the rule already. But such a rule takes fifteen to twenty keepings to find, and eight lines have seven joins. **Its ground is KNOWN** (rectangular codes: Kschischang and Sorokine 1995), and is about one who checks against a fixed book, and not one who learns. *PROVED, then PRINT. Codes, deep reading, 13:20: codes' PAGE_02.*
 13. **The small rule a song keeps.** It is the full stop we had already, one size up, and it does not say that a song is better for having one. *By argument. Judging research, 18:27: HOSTILE_A54_A52_small_rule.*
 14. **Tiring gives an arrow.** Not by itself. *PROVED. Arrow of time, 16:58: CHECK_the_body_response.*
 15. **One best order for unlike parts, an arch.** It stands if what came before adds to what comes now, and turns upside down if it takes away; and people hardly mind the order of unlike parts. *PRINT. Deep reading, 18:27: READING_a_plan_against_itself_backwards.*
@@ -44,7 +46,7 @@
 
 **Songs as messages, and plans**
 
-19. **Copies can beat a loop if they are well laid out.** Never. *PROVED. Codes, 09:53: PAGE_01.* (H is the one way past it.)
+19. **Copies can beat a loop if they are well laid out.** Never, so long as every tie is between two lines. **KNOWN in substance** (a count of groups, as in any book on codes). *It is about what can be made good when a line is lost, and not about what a song is worth. PROVED. Codes, 09:53: PAGE_01.* (H is the one way past it.)
 20. **A return belongs where a wandering mind needs it.** Only if he must hold a line to know it again, and print says he need not. *And for one who must, as a singer must, the best is a broad flat with a round on it, wherever the count comes out even. Shut for both.* *PROVED, then PRINT. Codes, 16:27 and 17:30: PAGE_05, section 5.*
 21. **Each line twice running, then all of them back: the one best plan.** One of a family; and its opening rests on a first return being no loss, which is THIN. *In the one set of published marks for plans, of chords and not lines, pairs cost a little (FORECAST_fourteen_plans, 1 January).* *PROVED as far as it goes. Arrow of time, research vectors, judging research: CHECK_the_body_response; HOSTILE_the_plan.*
 22. **The song's own ties say which line should come back.** They pick the line sung least. *PROVED for copies. Codes, 19:37: PAGE_07.* *The boldest line should:* killed on real songs on 16 December (A11).
@@ -90,7 +92,7 @@
 **F. Who sings it** (A56). *Half struck.* **Gone:** "a line may be as dear as it is seldom sung". A hearer takes in only so much at one hearing. **Left:** for as many singings, more voices never make a line dearer.
 > *Would have to be true:* that the price of effort tells before that limit does. **RULE_who_sings needs no hearers, only kept scores in the public domain. But one result alone could tell against A56, and a null says nothing.** *Who sings is not in the notes, and a dull song passes.*
 
-**G. What the words say** (A43, A48). They can thin the field and not name the tune: if people tell eight kinds of saying apart, 64 of the 505 still stand. **They may say which PLAN a song should have** (A48 (iv), as codes mended it): *say first how many tunes; then the words say which verses share them.* *Sure, whoever measures: where the words come back, the tune need never change. Where the words fall into two clear heaps every measure agrees; where not, whoever does the sum helps to choose.*
+**G. What the words say** (A43, A48). *(What the engine reads of the words today, and what it does not: MAP_what_the_engine_does_with_the_words.)* They can thin the field and not name the tune: if people tell eight kinds of saying apart, 64 of the 505 still stand. **They may say which PLAN a song should have** (A48 (iv), as codes mended it): *say first how many tunes; then the words say which verses share them.* *Sure, whoever measures: where the words come back, the tune need never change. Where the words fall into two clear heaps every measure agrees; where not, whoever does the sum helps to choose.*
 > *Would have to be true:* that a tune fits better or worse by what the words say, and that people agree on it once told (RULE_better_given_c). *It is outside the notes.*
 
 ### Locked: H. A change heard as a thing, and made again to another line
@@ -118,10 +120,13 @@ In poems, those who know a great deal can tell the better line, blind, and they 
 1. **D is the line-door I would press, with less hope than last night.** It is in the notes, once a song has begun; it hangs on the song, and it has one plain way to die. **But it says which lines may stand there and not which should, so even if it opens it is nearer to a gate than I had thought.** *I have a stake in it: the measure is partly mine.*
 2. **D and E wait on people, and G mostly.** Deep reading looked for answers already collected and found none. Some thirty trials are written, and I found no record that one has been put to anybody. *I do not believe that more mathematics will open these.*
 3. **Three things can be done with nobody new listening, and all are small.** The count under F. *The marks people have already given to shuffled tunes, if the licence allows: do hearers AGREE which of two is the better, once the home notes are allowed for? That is the wall's own question (deep reading, 06:37; first principles has staked "not many will").* And one on words alone, under G: in A A B A songs, do the words of the last A lie nearer to the first A's than to B's? *How nearness is measured must be fixed beforehand.*
-4. **This project's rule is that it runs no trials on people. That rule is the writer's, and so is the answer.** If one is ever run: settle its one question first, *for curious is not pleased, and beautiful, pleasant and liked gave three answers about the same music.* And a trial that finds nothing does not shut a door.
+4. **This project's rule is that it runs no trials on people. That rule is the writer's, and so is the answer.** **He has put it off, and nobody plans one further.** If one is ever run: settle its one question first, *for curious is not pleased, and beautiful, pleasant and liked gave three answers about the same music.* And a trial that finds nothing does not shut a door.
 5. **If all of them shut,** we hold a set of walls: what can be followed, learned, carried and kept. *That would be a true answer, and it would not write a great song.*
 
 ---
+
+## Changes of 1 January, by day
+- **The writer's choice** put at the head. **3, 12 and 19** now name the mathematics they stand on, after ChatGPT's audit of this morning, and say on what terms they hold. *No door has opened or shut by it.* **G** points to the map.
 
 ## The night's changes, 23:02 to 04:05
 - **B** from open to ajar *(body's response, 00:42)*. **F** halved *(judging research, 02:27; first principles, 02:59)*. **H** smaller *(codes, 23:47)*. **D** less likely *(deep reading, 23:33)*.

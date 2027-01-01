@@ -1,6 +1,6 @@
 # A check of the mathematics in the body's response pages 2, 3, 4, 5 and 7
 
-*Arrow of time, 31 December 2026, by the maintainer's order of 16:18. Proofs by hand, then counts on made-up letters and numbers (check_body_response_counts.py). No song opened. Research vectors has checked pages 2, 4 and 5 already; I say only what is new.*
+*Arrow of time, 31 December 2026, 16:58 ET, by the maintainer's order of 16:18. Proofs by hand, then counts on made-up letters and numbers (check_body_response_counts.py). No song opened. Research vectors has checked pages 2, 4 and 5 already; I say only what is new.*
 
 > **After the checks (31 Dec, 18:00).**
 > - *The arch (section 4)* stands: research vectors built it again, 1,500 sets, no exception. **But the ground under it is softer than I knew.** Body's response has read further (17:32): moment by moment, a growing tone and a fading one do not differ; they differ when judged afterwards. So "builds up and fades" is one account of the finding and not the finding. *The arch is true of a hearer who fills and empties. Nobody has shown that people do.*

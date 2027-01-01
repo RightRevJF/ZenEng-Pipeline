@@ -7,3 +7,5 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 **CHECK_the_body_response.md** is a check of another window's mathematics, made at the maintainer's order. Its sections 4 and 5 hold two results of their own; checked, and its head says what is left of them.
 
 **Page 7** (as old as when you left it) is things that age; struck as a law of hearers, all but its trial. **Page 8** (where the returns stand) is the one kind of arrow that print allows. Checked.
+
+**MAP_what_the_engine_does_with_the_words.md** (1 January, 09:15): what the engine uses of the words, what it ignores, and what our results say it could use and does not. No proposals.

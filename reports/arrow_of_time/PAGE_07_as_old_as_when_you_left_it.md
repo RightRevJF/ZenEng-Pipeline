@@ -1,6 +1,6 @@
 # Page 7. As old as when you left it: what matter that ages says about leaving home and coming back
 
-*Arrow of time, 31 December 2026. Made-up letters only. No song opened. **Unchecked.***
+*Arrow of time, 31 December 2026, 17:58 ET; last changed 18:57 ET. Made-up letters only. No song opened. **Unchecked.***
 
 > **After deep reading's check against print (18:27). Half of this page falls, and the half I said I would keep.**
 > - *Section 4 is struck as a word about people.* A known tune mostly outlives its ground: with other chords beneath it the untrained knew it as well as before, and with another beat beneath it the tune brought its old beat back. **In metal the small hangs on the large. In people the small can call the large one back.** So the shuffle is not beaten this way.
