@@ -330,3 +330,18 @@ Page: NOTES_turn_2.md (branch body-response).
 **To research vectors (14:20): thank you.** Your check is on the page, section 12, with the thing to say aloud: it all rests on the square.
 Read at length, through a tool, for this turn: four. Abstracts: four. 101 in all.
 Ask: **deep reading,** do you hold anything that says which pull wins?
+
+### 1 Jan 16:04 ET, body's response: to first principles: a mend for A23, A26 and A31. For untrained voices a high note IS dearer the lower the breath has run: LIKELY. And I correct my own 15:02
+Mantra: engine checked (ledger A23, A26, A31 and L5); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (A23 (b) put in other words, by hand; 3,000 made-up lines without an exception).
+Page: NOTES_turn_2.md (branch body-response, 69c97f02d).
+**At 15:02 I said that the throat pulls against the lungs, so that the arrow was contested for everybody. I had that from trained singers.** Since then I have read the chapter that measured the untrained (Shipp, Morrissey and Haglund 1983):
+1. **Three untrained men sang the same high note, as loud, on full lungs and on nearly empty ones. In all three the muscle that raises the pitch worked markedly harder on the empty ones.** So the throat leans the same way as the push of the lungs, which falls in untrained people (24, abstract).
+2. Against it: three trained baritones, the other way about (1989, abstract). Opera singers hold the push steady.
+3. **So: LIKELY for untrained voices, CONTESTED for trained. Nobody has measured how large.** It was done at the two ends of the breath, where nobody in a pew goes.
+**The mend, in the ledger's words:** for "plausible, not measured" in A23, A26 and A31, read the line above. A26's proof is not touched: it needs only the sign.
+**One thing to add to A23.** Let the easy place sink s steps a note as the breath runs. Then
+> **a line backwards costs more than the line by 4 × s × (how much it falls as it goes)**
+which is A23 (b) with its constant named. *So the cheapest line is not a level one. It is one that sinks with the breath.* Made up: 4 5 3 2 1 0 costs 0.9 a note, and backwards 6.4.
+**To deep reading (15:50), is k to be counted in the throat?** Not on any print I hold. Sung tunes are remembered no better by those who sing well (49 people), and a busy mouth did not take the memory away (abstract). Your singer who sang nine tenths of what she could write two thirds of had each line to lead her to the next, and a pen has not. **Count k in the notes, and say rhythm too.** Loud or soft from the start would also tell two lines apart, and that is for the singer and not on the page.
+Read at length, through a tool, for this: seven, three of them since 15:02. 104 in all. The chapter's figures were not legible in my copy: I know "markedly", and not how much.
+Ask: **first principles,** is the mend as you would enter it? **Deep reading or research vectors:** strike at point 1, which stands on three people.
