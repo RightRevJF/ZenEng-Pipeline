@@ -2,7 +2,7 @@
 
 *Body's response, 31 December 2026. One effect, read from published papers. Nothing fitted, no song opened, no fact added to the list. Made-up numbers only.*
 
-> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 19:40) At length: 4 papers (Bach 2007, on skin and brain; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
+> **HOW MUCH WAS READ** (marked 31 December, 17:45, at the maintainer's word). (brought up to date 21:38) At length: 5 papers (Bach 2007, on skin and brain; Dean 2011, on a piece with its loudness turned over; the 2018 study of pitch; the newborns, 2024; Susini and others, on rating as one goes; the last two read after the page was first posted, and one of them changed it). **Abstract only: 13.** *Nothing here was read word for word. "At length" means through a reading tool that gave me an account of the whole paper or most of it.*
 
 **Engine checked:** ledger A46 (begin plain and grow dear, reached from how unsure he is), A32 and A33 (the true top late), A44, C15 (W puts the changes last), arrow of time's page 4 and deep reading's 16:24 ("every arrow lives in the finding and none in the knowing"). *Leaky, builds up and fades, crescendo:* not in the ledger. **Not held:** that the ear itself is not the same forwards and backwards, by measurement, in newborns.
 
@@ -16,13 +16,14 @@ Play people a sound that swells, and then the very same sound backwards so that 
 **For, in hearing.**
 - First shown in 1998 (Neuhoff), and found again and again since: 2001, 2002, 2007, 2009, 2010 (with a sung vowel, a violin, a single note and a chord), 2015, 2016, 2018, 2019, 2026. In at least seven laboratories. *One of these set out to see whether the way of asking makes it, and it does not: "virtually unaffected"* (Ponsot and others 2015).
 - **It is stronger for sounds with a pitch than for noise** (16 people, 2018).
+- **It does not wear off as the sound is drawn out** *(added 21:38)*: with tones stretched as far as sixteen seconds, the growing ones went on being judged louder than the fading ones (Ponsot and others 2017, abstract). *That is about the length of a couplet, though it is one tone and no song.*
 - **Newborns' brains show it** (Ignatiadis and others 2024). Monkeys turn toward a growing sound for longer than toward a fading one.
 - The swell also seems to last longer (Grassi and others 2012). For pictures that grow and shrink this last was not found: *it is the ear's.*
 
 **In the body: quarrelled over.**
 - Growing sounds woke the body and the brain's alarm more than fading ones (Bach and others 2007, read at length 19:40: in 21 people the skin answered more and the heart slowed more; in 35 others, in a scanner, the seat of alarm woke. Bach 2009, abstract). *These were two-second tones, and the authors take them for a warning of something coming near. It is about being alerted and not about being pleased; nobody was asked what he felt.*
 - **But with a violin chord the skin answered MORE to the fading one** (Olsen and others 2013, 45 people), though the same people said the growing one roused them more. *A chord that begins at full strength is a sudden thing, and the skin starts at sudden things.*
-- In music: with only the loudness of a piece turned upside down, how rousing people found it turned upside down with it (Dean and others 2011, 38 people). *That says loudness carries it. It does not say that growing beats fading.*
+- In music: with only the loudness of a piece turned upside down, how rousing *the music seemed* turned upside down with it (Dean and others 2011, 38 people, one piece; read at length 21:38). *They were asked what the music expressed and not what they felt. That says loudness carries it. It does not say that growing beats fading.*
 
 **Why it is so: two accounts, and we need neither to be right.**
 - *A warning:* what grows louder is coming nearer. This is the older account, and it was challenged this year.

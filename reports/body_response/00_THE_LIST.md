@@ -31,8 +31,9 @@ It has been found many times, but often with the same few rhythms. And in the st
 **6. LIKELY, but weak. Chills come at a swell, an entrance, or a surprise.**
 Mostly about sound, and about music already famous for it. Little use to us.
 
-**7. LIKELY. Blood pressure, skin and breath follow the swell of the music a little. The heart does NOT follow the beat.** *(Added 18:55; page 08.)*
-It is about loudness and not about notes, and nobody has tied it to liking.
+**7. LIKELY. Blood pressure and skin follow the swell of the music a little. The heart does NOT follow the beat.** *(Page 08; changed 21:38.)*
+New, and THIN: hearts at a concert slow and then quicken together *where one section gives way to another.* It is the body turning to attend. And in those who SING together, the phrase sets the breath and the breath sets the heart; that one is LIKELY.
+None of it has been tied to liking.
 
 **8. CONTESTED. People like a middling amount of surprise best.**
 It is there in averages. It may be two crowds, one liking plain and one liking intricate. *By itself it picks no winner, so it is not our middle.*
@@ -44,7 +45,7 @@ Two are worth your thought one day, **number 1 first,** then number 3. I am not 
 
 ## How far to trust this list
 - The first seven pages were written in under two hours. That is fast.
-- **No paper was read word for word.** I have read 48 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page now says which.
+- **No paper was read word for word.** I have read 53 at length through a tool that gives me an account of each, and about 50 only as abstracts. Every page now says which.
 - Other windows found mistakes in the mathematics of four of the seven pages, and I have found more in my own reading since, which is why number 5 came down. All are mended in the open.
 - If somebody from outside checks one thing, let it be numbers 3 and 5.
 
