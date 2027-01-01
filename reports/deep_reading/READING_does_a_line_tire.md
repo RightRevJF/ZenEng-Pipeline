@@ -26,7 +26,7 @@ And in the body: over forty short piano pieces from ten tunes, the part of the b
 1. the first return, straight away, is a gain;
 2. a short figure is spent by about the third time;
 3. a long one later;
-4. something new coming in gives it back;
+4. something new coming in gives *some of* it back *(mended 21:27: after a great deal of repeating the answer was no stronger the next day, the body's response, 20:38; so a part lasts and a part mends);*
 5. a gap alone helps, and "having been elsewhere" helps more.
 
 *Point 2 has been met twice before.* Two alike and then something else is the commonest way to build a joke, and the best (my 11:18). And A52, by argument alone: "twice, and no more". **Three roads that do not know of each other. I make no law of it.**

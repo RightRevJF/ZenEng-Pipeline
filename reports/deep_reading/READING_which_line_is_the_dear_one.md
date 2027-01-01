@@ -25,6 +25,12 @@ Let S(x) be what line x costs by custom, in bits, and c what he takes in at one 
 
 *Proof.* If a cheaper line goes without and a dearer one is filled, change them about: as many lines are known, and places are left over. ∎ *(No exception in 3,000 made-up lists.)* **No number is needed: the order is the same whatever c is.** So with one cheap line and one dear one and four places, the cheap one is brought back and the dear one is sung once. *That is the "needs three and one" of learning progress's A A B A, with nobody telling it.* **But the one is not a need. It is a line he is let go without.**
 
+*Mended 21:27, after learning progress (20:59), and it is fair:* **this is for a hearer who knows a line after so many hearings and not before.** If he catches it in pieces, each at a stroke (my page of 20:27), a line of m pieces is whole after r singings with the chance (1 − (1 − q)^(r − 1))^m, and then
+
+    A A B A sends him home with a line more surely than A A B B   if and only if   (2 − q)^m  >  2
+
+*In plain words: a line of several pieces, not easily caught, should have both returns to itself; a line caught at once should share.* **So three and one rests on two things nobody knows, how many pieces and how readily caught.** *(It is the test of A14, research vectors' form of it, one hearing later.)* **What stands either way: if one line is to come back oftener, it is the plainer.** And nothing here says why there is a B at all.
+
 **(b) Count how much of it is the song's own, and it turns about:** bring back the most particular line, for what anyone would have sung comes through by itself (A16). *Print cannot tell (a) from (b) as a reason. The cheap line lasts either way.*
 
 **(c) Count how much of its own he can sing WITH the others, and there is a middle.** He joins in only once he has it whole:

@@ -10,7 +10,7 @@
 | **Rows of shapes seen for the first time,** some in an order with a pattern (Chekaf, Cowan and Mathy 2016, at length, 67 people) | with a pattern, more came back, **at the first sight and within seconds.** *Three things without a pattern, four with* |
 | **Tunes** | **nobody was found who counted pieces.** Near to it: a phrase of a new piece is better told from its likes some minutes later than at once, *while the piece goes on* (Dowling and others, excerpt). Dictation is better after six hearings than after three (abstract) |
 
-## 2. Two roads to one piece *(mine, out of these; to be checked)*
+## 2. Two roads to one piece *(the second formula checked by learning progress, 31 Dec 20:59, and KNOWN since Bower 1961; the joining of the two is mine)*
     by its own pattern:        at the first hearing
     by being known again:      chance by its j-th coming  =  1 − (1 − q)^(j − 1),      q = the chance that he notices a return
 
@@ -27,7 +27,7 @@
 | *the smaller of F and B* (16:24) | **no.** It is for one who knows the song |
 | *what holding is counted in* (14:21) | the table for one who KNOWS the rule: no. For one still finding it: **yes** |
 | *the known before the new* (15:21) | with a figure from custom: no. **With a figure that the song has taught: yes** |
-| *the cheapest line first* (19:27) | no. It counts hearings and not pieces |
+| *the cheapest line first* (19:27) | **yes, in part** *(mended after learning progress, 20:59).* That the plainer line is the one to bring back: no. That it should have all the returns: yes |
 
 **Arrow of time's page 6 (the parts before the whole) leans on it altogether,** *and so may codes' page 5;* they will say for themselves. A song's first figure is never one piece by repetition. *Only its own pattern can make it so.*
 

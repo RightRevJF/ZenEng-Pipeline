@@ -1,0 +1,47 @@
+# Where deep reading has come out (31 Dec 2026, 21:27 ET)
+
+*One page, as the other windows have made theirs: for the morning briefing, for an outside audit if there is one, and for anybody who comes new to this folder. Nothing in it is new. Start with WHAT_THEY_SAY_TOGETHER.md if you want to make a song, and here if you want to know how far to trust us.*
+
+> **In one line: print says a good deal about how a song gets in and how it stays. Of why one song is better than another it says one thing only, so far: people call better the tune that lets them know where they are. That tells a sound tune from a broken one, and not yet a great one from a sound one.**
+
+## 1. How it was read
+**No paper was read word for word.** I read through a tool that gives an account of each paper, or only an abstract. Every page says at its foot which was which. *If a figure matters to you, look it up before you lean on it.* No real song was opened, here or for anything below.
+
+## 2. What print holds, strongest first
+| | in one line | how sure | page |
+|---|---|---|---|
+| 1 | **People carry things and not bits,** some three or four; a thing they know is one | SOLID for words and sights; some for tones | what is holding counted in |
+| 2 | Just afterwards the last counts for most; a day later, the first | SOLID for words; not tried on a song | first or last |
+| 3 | **What lasts in a tune is plain:** short, unsurprising, early, said again | SOLID for the signs, and they explain a twentieth | which line is the dear one |
+| 4 | **People agree on what a piece says far more than on whether they like it** | LIKELY | do people agree which is better |
+| 5 | They know a tune again, heard once, after nearly two hundred others | LIKELY, one laboratory | the plan against print |
+| 6 | A new thing becomes one thing by its own pattern at once, or when he notices that it has come back | LIKELY; not tried on tunes | how fast does a new thing |
+| 7 | **The order of large unlike parts hardly matters to liking;** early returns were liked better than late | LIKELY; the second is one trial of 29 | a plan against itself backwards |
+| 8 | **Of two tunes of the same notes and rhythm, the one with its home notes on the strong beats is called the better** | LIKELY; abstracts only, one laboratory | twins have been put to people |
+| 9 | That a line's first return, straight away, is a gain | THIN | does a line tire |
+
+## 3. What was proved here
+Twenty-eight of the ledger's 56 certainties began in this window (A1 to A5, A9 to A12, A14 to A19, A21 to A25, A27 to A30, A32 to A35), with much working by others. *More than half lean on old mathematics put to a new use, and say so.* All are true under what they assume, and the assuming is where to strike. The ones I would keep if I could keep four:
+- **The twin test (A22):** what the stated facts cannot hear. *The wall (A40) grew from it.*
+- **Only past the half can the top be known for the top (A33).**
+- **Two weak hints of different kinds name what neither can (A34).**
+- **A line is a breath (A25):** nothing in the order of new lines tells where one ends; only the singer's body can.
+
+*A9 speaks of room in bits. Since L2 is counted in things, A9 is an "if" with no figure behind it.*
+
+## 4. What fell, or was lowered
+- *Surprising at first and inevitable after,* as a score; progress in learning, as a reward; the look back at the end: killed by counts.
+- "The first return is a gain": I had it LIKELY. THIN, once the body's response had read the same papers.
+- "The line the others lean on is the typical one": wrong, and struck. Arrow of time showed that it is the strange one that is at home here.
+- "No hearer finds an IF inside one song": too wide. The ear finds one between neighbouring tones.
+- Two or three papers were first read to say more than they say. *Each was mended on the page, with the hour.* **That is the kind of fault to look for here: a right paper with too much put on it.**
+
+## 5. What nobody has tried, and somebody could
+*Each asks people, needs only made-up tunes, and could go against us.*
+1. **Two look-alike lines, both well set on the beat: which is the better?** *That is the wall put to people. Half of it has been tried (READING_twins_have_been_put_to_people.md): the same notes in another order are judged better when the home notes fall on the strong beats. What is left is whether they agree once that is made equal.*
+2. Home stayed in for a short time or a long one, then the same time away: does the return feel like one?
+3. An exact return against a changed one: which makes the line one thing sooner?
+4. A song known by heart, with its parts in another order. *Every trial of order that I found used music new to the hearer.*
+
+## 6. My judgement
+**The reading is not used up.** Its best use this week has been to say, of each thing we derive, whether people do it. *On why a song is good it has given two hints, numbers 4 and 8 above: ask what the song says, and ask whether it lets him know where he is.* The first agrees with first principles' "better here", and the second with L4. I would read on at both.
