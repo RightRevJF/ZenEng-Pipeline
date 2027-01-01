@@ -78,8 +78,11 @@
 ### The LINE: why this line, here
 *All four are one door. By A47, whatever makes a line right for one song and not for another must come from something THIS song has. What is it?*
 
-**D. What the song has taught him to hear.** `log₂ [ P(x | the rest of the song) / P(x) ]`: the line that is strange in the world and at home here. **It fits a line to lines that are already there. It cannot choose the first of them, and left to choose a whole song it would choose the same one every time.** *So it could help to finish a song and never to begin one. That is why the ten walls can say that what chooses must come from outside the notes, and this door can be in the notes, and both be right (codes, 05:02).*
-> *Would have to be true:* that a bold line gains by being heard after its own song and not after another (RULE_taught_to_hear). *Print leans a little against it: people taught a new scale knew its tunes and liked them no better. If the line gains nothing, the door is shut.*
+**D. What the song has taught him to hear.** `log₂ [ P(x | the rest of the song) / P(x) ]`: the line that this song makes likelier than the world does. *Smaller since two windows worked its count again (learning progress and codes, 1 January, 07:09; both taken).*
+- **It tells the lines that belong from those that do not, and it cannot rank those that belong.** *Every line that is this song's and no other's scores alike, plain or bold (proved).* "Strange in the world" is only a lean.
+- **It needs kin.** One bold line alone among plain ones is leaned on by nothing. And a near copy, one slip away, walks through it. *Codes' mend shuts that way in, with no number set: a line is at home only so far as it would still be, whichever one other line were taken away.* It wants four different lines.
+- **It fits a line to lines already there.** It could help to finish a song and never to begin one. *So the ten walls can say that what chooses must come from outside the notes, and this door can be in the notes, and both be right (codes).*
+> *Would have to be true:* that a bold line gains by being heard after its own song and not after another (RULE_taught_to_hear; its lines pass the mend already). *Print leans a little against it: people taught a new scale knew its tunes and liked them no better. If the line gains nothing, the door is shut.*
 
 **E. The rule that only this song has** (the Muse's fifth essay). *D in one clear case.*
 > *Would have to be true:* that people catch it within the song (RULE_high_low_3), **and that they care.** In print a break is heard, and where people were asked it was not liked.
@@ -112,7 +115,7 @@ In poems, those who know a great deal can tell the better line, blind, and they 
 ---
 
 ## III. What I think, and no more
-1. **D is the line-door I would press, with less hope than last night.** It is in the notes, once a song has begun; it hangs on the song, and it has one plain way to die. *I have a stake in it: the measure is partly mine.*
+1. **D is the line-door I would press, with less hope than last night.** It is in the notes, once a song has begun; it hangs on the song, and it has one plain way to die. **But it says which lines may stand there and not which should, so even if it opens it is nearer to a gate than I had thought.** *I have a stake in it: the measure is partly mine.*
 2. **D and E wait on people, and G mostly.** Deep reading looked for answers already collected and found none. Some thirty trials are written, and I found no record that one has been put to anybody. *I do not believe that more mathematics will open these.*
 3. **Three things can be done with nobody new listening, and all are small.** The count under F. *The marks people have already given to shuffled tunes, if the licence allows: do hearers AGREE which of two is the better, once the home notes are allowed for? That is the wall's own question (deep reading, 06:37; first principles has staked "not many will").* And one on words alone, under G: in A A B A songs, do the words of the last A lie nearer to the first A's than to B's? *How nearness is measured must be fixed beforehand.*
 4. **This project's rule is that it runs no trials on people. That rule is the writer's, and so is the answer.** If one is ever run: settle its one question first, *for curious is not pleased, and beautiful, pleasant and liked gave three answers about the same music.* And a trial that finds nothing does not shut a door.

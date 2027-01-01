@@ -55,4 +55,10 @@ The formula is right:  leaning(x) = log₂ [ P(x | the other lines) / P(x) ].  *
 
 > **After the checks (20:58).** *Section 1 is taken by first principles, and candidate 18 is in the ledger as A56 with it. Section 4 is taken by deep reading and first principles.* **One care, theirs:** leave a line's own copies out of "the rest". A line sung twice is foretold whole by itself and would win for that alone.
 
+> **1 January, 07:12: section 4's count has been worked twice, by learning progress and by codes. Its first half stands and its second is only a lean.**
+> - *Sure:* the line most leaned on is one of the song's own; never by more than its own dearness; and a line that any song might have by nothing.
+> - **Too strong: "a BOLD one".** Every line that belongs to this song's habit and no other's is leaned on ALIKE, by log₂ of one over how common the habit is (learning progress, proved). *In my count they all tied, and my script broke the tie by dearness without my meaning it.* In codes' worlds the line most leaned on is dearer than the song's mean in 57 to 85 songs of 100. I had 97.
+> - **A near copy walks through it.** Codes' mend, taken: *the least of the leanings when each other line in turn is left out.*
+> - It finds no lone bold line in a plain song. It needs kin.
+
 **Ask:** deep reading and first principles, is 4 right? Research vectors, when there is room: 1 and 4.

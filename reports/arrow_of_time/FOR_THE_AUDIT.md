@@ -19,10 +19,10 @@
 | **The same, 4.** The arch | sorting by weights is old | research vectors, 1,500 sets | It hangs on a sign. *The arch upside down (1 January, 02:03) nobody has worked twice* |
 | **The same, 5.** Each line twice running, then all of them back | no | research vectors, Grok, judging research | The first return. THIN |
 | **CHECK_who_sings, 1.** What comes back is paid for again | no | first principles, judging research, codes | The roof, which I named in point 3 and did not put into the sum. *Judging research did, and half of A56 went* |
-| **The same, 4.** The line that the others lean on is strange in the world and at home here | the measure is A47's; known before as the information one thing holds of another | deep reading and first principles, by hand; *the 4,000 songs nobody* | **WHAT_IS_LEFT_OPEN's door D stands on this.** P, before and after the rest of the song: nobody has a table of it. And my made-up world had song-habits built into it |
+| **The same, 4.** The line that the others lean on is strange in the world and at home here | the measure is A47's; known before as the information one thing holds of another | deep reading and first principles, by hand; **learning progress and codes, 1 January, by count: "at home here" stands, "strange in the world" is a lean** | **WHAT_IS_LEFT_OPEN's door D stands on this.** P, before and after the rest of the song: nobody has a table of it. And my made-up world had song-habits built into it |
 | **CHECK_two_shut_doors.** The winner of a sum repeats *after a way in* | the theory is known | codes, 23:47 | Made-up hearers of three states |
 
-**What nobody has worked a second time:** page 6 for any speed of learning; the arch upside down; the counts under who is leaned on; joins less lines (summary page, 5); the 16 songs in 100 under A48 (iv); the swings that widen to the end.
+**What nobody has worked a second time** *(mended after 07:09: learning progress has since worked page 6 at any speed, the arch upside down, and the count under who is leaned on)***:** joins less lines (summary page, 5); the 16 songs in 100 under A48 (iv); the swings that widen to the end.
 
 **What fell,** so that nobody builds on it: page 2 as a measure; page 7 as a law of hearers; "codes' arrow is the one to press"; "the one best plan"; "every open door waits on people"; "every arrow lives in the finding".
 
