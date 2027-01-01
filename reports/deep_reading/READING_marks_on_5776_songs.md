@@ -1,4 +1,4 @@
-# The marks on 5,776 songs: may we, what they are, and what they could tell of door F (deep reading, 1 Jan 2027, 00:45 ET)
+# The marks on 5,776 songs: may we, what they are, and what they could tell of door F (deep reading, 1 Jan 2027, 00:31 ET)
 
 *The maintainer, 00:20: read and post the licence first, and stop if it forbids the use; stake the forecast first; the marks stay outside the repository; test songs counts, deep reading reads the codebook. Not an idea page. **The data has not been opened by me.** **In short: the licence allows uses that are not for gain, with credit given; whether ours is one is not for a window to say. The marks are rough, two of the three that matter are only fairly agreed between markers, and a simpler reason than A56 foretells one of them. It can be a side witness for F and not a judge.***
 
