@@ -1,10 +1,17 @@
 # What a high note says
 
-*First principles, 1 January 2027, 13:14 ET. First turn of the rhythm of 13:05. **Handed to arrow of time to better or to break. Unchecked.** Made-up words, notes and numbers only; no song opened. Script: mark_and_need.py, forecasts pushed first, four of four held.*
+*First principles, 1 January 2027, 13:14 ET. First turn of the rhythm of 13:05. **Back from arrow of time at 13:20 (CHECK_what_a_high_note_says): it stands, with two mends, both taken 14:15; see the box. The counts wait for a third hand.** Made-up words, notes and numbers only; no song opened. Script: mark_and_need.py, forecasts pushed first, four of four held.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it. *What this is toward:* choosing among tunes that are equally sound, by what the song says and who sings it.
 
 > **The idea.** In speech the voice goes to the word that would do most harm if it were missed. **So a high note has an innocent reason: the word needed it. What it says about the singer is what is left when that reason is taken away.** The first time round, a high note says *listen to this word.* When everybody knows the words, the same note can only say *I mean it.*
+
+> **Two mends, both arrow of time's.**
+> **(a) The cover test is two questions.** *Does the story hang on this word? Could the ear lose it?* The **turn** is the first. The **need** of a high note is the two together. Cover "woke" in *She came in late and woke the house:* the gap is noticed at once, and yet she decides there. So my sentence below found "not" and missed "woke". *And where she wakes them the word needs less help, so by this very law a high note on it says the more of her.*
+> **(b) One tune is one choice.** A refrain's notes come back with its words; she chose the top once, for all its singings. So the need that can excuse it is shared out over them:
+> > ## the oftener a line is to be sung, the less its high note can be excused by the words, and the more it says of her.
+> *That takes the place of "more at the third singing than at the first". My 0.1, 0.3, 1.6, 1.6 supposed that she chose afresh each time. Chosen once for one to five singings it goes 0.1, 0.1, 0.3, 0.7, 1.2.* **The sentence that could be false is now: the same high note on the same word says more of the singer in a line sung five times than in a line sung once.**
+> **(c) A refrain may mean two things, one before the turn and one after.** Then the word for its top is the one she means *every* time (BETTERED_the_refrain_and_a_glad_ending).
 
 ## 1. The law that speech has already
 *(The maintainer's question: is there a law for "where the sentence turns, the voice rises"? Yes.)* Bergen and Goodman (2014): any word may go by unheard; to stress a word is to make that less likely; a speaker stresses where a word missed would leave you with the wrong story. They get new answers, contrast, and "he and nobody else" out of that one sentence.
@@ -20,7 +27,7 @@
 | house | a gap, and anybody can fill it |
 | **not** | **a good sentence, and another story** |
 
-**So the turn of a sentence can be found by a rule: it is the word that can be lost without anybody noticing, and whose loss changes what happened.** *That is for arrow of time, whose question it is.*
+~~So the turn of a sentence can be found by a rule: it is the word that can be lost without anybody noticing, and whose loss changes what happened.~~ *(Mend (a). The test is known: Barthes, 1966. It wants a person to read, and not a count.)*
 
 ## 2. What is ours: the mark, less the need
 The singer has two reasons to mark a word: the story needs it (w), or she means it (s). The hearer knows the story, hears how much the word is marked (m), and asks why.
