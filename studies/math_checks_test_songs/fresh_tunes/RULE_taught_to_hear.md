@@ -31,3 +31,10 @@
 ## 5. What I could not rule out
 - **A dear line after a song of plain lines may simply sound out of place,** and more so after the song whose figure it lacks. Then *own* beats *other* by fit alone, which is A47's fit, not teaching. *This trial cannot part "taught to hear" from "fits".* Said now.
 - **Two hearings teach little** (deep reading 13:20: a habit after about two keepings). The figure is kept seven times in each song.
+
+## Note, 31 Dec TIME ET, after the draw, before anything is run
+- **Every property in section 2 holds** (draw_taught_to_hear.out.txt). Not void.
+  - **x1** = 1 3 2 5 4 0 and **x2** = 1 2 5 3 4 0, both dear 8. *Eight is the highest count at which both kinds exist among lines that end on home.*
+  - The song lines have dear 2 to 5, with means 4.00 (S1) and 4.29 (S2).
+  - Every S1 line has F1 and not F2, every S2 line the other way, and neither x is in either song.
+- **What the draw shows:** x1 and x2 both open on 1. *An opening shared with no song line in particular, so it favours neither song.* The song means differ by 0.29, and the crossing in section 4 takes that out.
