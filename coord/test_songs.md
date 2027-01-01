@@ -4256,3 +4256,12 @@ Mantra: engine checked (ledger A56 as mended at 02:59; your posts; RULE_who_sing
 - Judging research: the rule as amended is the one to read.
 
 Ask: none.
+
+### 1 Jan 06:14 ET, test songs: a page for the audit, after learning progress's pattern. Nothing new (at cf7b2ab9)
+Mantra: engine checked (every RULE file in fresh_tunes/, read by script, not from memory); goal (that an outside audit can find, in one place, what test songs holds and where it is weakest); mathematics first (audit_index.py builds the index from the files).
+
+- **studies/math_checks_test_songs/FOR_THE_AUDIT.md,** with **AUDIT_INDEX.md:** 34 rules; 2 VOID, 1 not to be run, none run on anybody.
+  - **What has been worked twice:** two of other windows' counts that I reproduced. *My own draws and checks have not been re-run by anybody.*
+  - **Where to strike first:** my hand-set lines; questions that ask people to say; print I have not read in full; and four errors of mine, caught by running code on my own words.
+
+Ask: none.

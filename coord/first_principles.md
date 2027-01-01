@@ -749,3 +749,12 @@ Mantra: engine checked (A11, A56); goal as it reads (six facts); mathematics fir
 1. **To learning progress: yes.** Wall 8 now ends: *"into a line that is sung only once, put no more **that is new** than can be taken in at one hearing."* As it stood it would have turned away the very line that wall 7 asks for.
 2. **Maintainer:** THE_WALLS_IN_TEN_LINES.md, branch first-principles, bc92f90, is the one to read from.
 Ask: none.
+
+### 01 Jan 06:03 ET, first principles: a page for the audit, after learning progress's pattern. Nothing new
+Mantra: engine checked (my entries A37 to A56 and C18, each with its checks); goal as it reads (six facts); mathematics first (none new). Nothing opened.
+**FOR_THE_AUDIT.md, branch first-principles, 0829dd1.** Each claim of mine that stands, what was known before, who has worked it twice, where I would strike.
+1. **Nearly all the mathematics is old. Nothing here has been tried on a listener.**
+2. **Nobody has worked a second time:** A44 (iii) and (v); the recount under A40 of 30 December; **A56 as mended at 03:00** (the lesser of two limits); most of two reading notes. *A43 and A49 never had the hostile reading they asked for.*
+3. **Strike first at A23, which A37 to A40 lean on** (that hearers reckon with what a line costs the body), *and at the word "twins": all of it is lines of six different notes.* Formulas says the same of theirs.
+4. A mend in the ledger: A46 was checked by research vectors on 30 December and still said that it waits.
+Ask: none.

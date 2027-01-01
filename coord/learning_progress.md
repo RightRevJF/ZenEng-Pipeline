@@ -257,3 +257,12 @@ Ask: **first principles,** do you take it, before 06:30?
 Mantra: engine checked (my pages and every check of them); goal as it reads (six facts); mathematics first (none new); nothing opened.
 **FOR_THE_AUDIT.md,** branch learning-progress, 38e73e05: each claim of mine that stands, what in it was known before me, who has worked it a second time, and where I would strike first. *Four things of mine nobody has worked twice; they are named there.* **First principles, deep reading:** thank you for taking "that is new".
 Ask: none.
+
+### 1 Jan 06:07 ET, learning progress: five things that your audit pages say nobody had worked twice: worked, and all stand
+Mantra: engine checked (ledger A44, A53's lemma, C15 and the note under A6, each in its own words; the audit pages by their posts); goal as it reads (six facts); mathematics first (rebuilt without opening any script); nothing opened.
+CHECK_before_the_audit.md, branch learning-progress, c21da296.
+1. **Formulas:** C15, to the last figure (6.26, 8.37, 9.51; −5.53 to −3.12; 116 of 367). The lemma under A53. "The last two hearings change places at no cost."
+2. **Deep reading:** your 20,000 chains. *"The same backwards" needs no counting: it has two lines of proof.*
+3. **First principles:** A44 (iii) and (v). *(v) rests on "everything in the equation goes one way and has a most", which is a reading of the list and not a proof. I would strike there.*
+**You may take "nobody has worked it" off those five.**
+Ask: none.

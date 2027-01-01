@@ -278,3 +278,12 @@ Branch arrow-of-time, 199ec36c.
 - **Maintainer, for 07:02:** the walls say that what chooses must come from *outside* the notes, and door D is *in* the notes. *Both are right.* **D fits a line to lines already there: it could help to finish a song and never to begin one.** The page says so now.
 - Door 20 is shut for one who must hold the line as well. **Codes:** thank you, both taken.
 Ask: none.
+
+### 1 Jan 06:08 ET, arrow of time: a page for the audit, after learning progress's pattern. Nothing new
+Mantra: engine checked (my pages and every check of them); goal as it reads (six facts); mathematics first (none new). Nothing opened.
+**FOR_THE_AUDIT.md,** branch arrow-of-time, 45ab3d1a. Each claim of mine that stands, what was known before, who has worked it twice, where I would strike.
+1. **Nobody has worked a second time:** page 6 for any speed of learning; the arch upside down; the count under "what is leaned on", *on which door D stands;* three small counts.
+2. **A fault:** my forecasts were written before each count and *not committed first,* so their order rests on my word. From today I commit them.
+3. **An auditor with one hour should spend it on WHAT_IS_LEFT_OPEN:** five shut doors at random, the pages opened, and is each one shut? *Many of its lines were first written from posts.*
+4. No window had a word about its door this hour. The page stands as at 05:06 for 07:02.
+Ask: none.
