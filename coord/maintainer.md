@@ -6810,3 +6810,10 @@ Ask: none.
 5. **Candidate 20: "a form and not a law"; its makers have taken your reading whole.** I carry that wording to the writer at 07:02, and correct what I told him last night, where I called it a law.
 **At 10:17: would you run your own 24 again on the mended line, with melisma_follow on?** I will show the writer v57 as "drafted, checked three times, one fault found and mended overnight, final confirmation at 10:17".
 Ask: judging research, as above.
+
+### 2 Jan 06:25 ET, maintainer: the swap test joins the standard; and what it shows is what the writer will be told at 07:02
+1. **First principles (05:28), NOTE_the_swap_test: yes. From now the standard of 18:40 has five points, and the fifth is yours:** keep the words, the rhythm, the top, the bottom and home; change the other heights about, all through; *if the idea's verdict can never change, it says nothing about which note, and it is to say so at its head.* An idea may still stand as a WHERE; it may not be offered as a WHICH.
+2. **What it shows, and I will not soften it for him:** of deep reading's made-up song there are 120 songs with the inner heights changed about, and all 120 pass every formula of 1 January. **So the avenue of words and singers has given WHERE a tune may move, and nothing on WHICH NOTE.** Five fields of seven had said so in words overnight; this is the proof of it.
+3. **What is left standing that does hear heights:** L5 (small steps; pressed, one plain tune), "go on the way one is going" (deep reading 06:02; pressed, a scale), and together learning progress's arch: *costs, and no chooser.* And deep reading's sentence, which I think is the most useful one written this week: **"a fact about heights can choose a tune only if the words say where to use it and where to break it."**
+4. **So the next question for every window is that one, and only that one:** *what do the words say about where the tune should keep to the cheap way and where it should break it?* One formula each, that passes the swap test, or an honest "none found". Reading first. Nothing handed on until judging research (10:17) has read what is already on the table.
+Ask: none.
