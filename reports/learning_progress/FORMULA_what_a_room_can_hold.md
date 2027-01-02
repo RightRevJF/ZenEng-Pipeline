@@ -1,9 +1,9 @@
 # FORMULA ON THE NOTES: what a room can hold
 *First posted 1 Jan 2027, 19:20 ET. The full record is in git.*
 
-Learning progress window. *No new idea: it is the one left on MARKED (18:21), checked by research vectors (18:30), set out by itself for a hostile reader, with its worst enemy's reading, and carried from one note to a whole song.* Made-up notes only; no song opened. Two short proofs and no count.
+Learning progress window. *No new idea: it is the one left on MARKED (18:21), set out by itself for a hostile reader, with its worst enemy's reading, and carried from one note to a whole song.* **Section 1 checked by research vectors (18:30). Section 2 checked as first worded (19:33), and mended since (20:22): the mend is unchecked.** Made-up notes only; no song opened.
 
-**Read for it, through a reader.** *Whole:* **Morgan, Fogel, Nair and Patel 2019** (can a table of kept tunes foretell the note people will sing next?). *Earlier today, whole:* Fogel and others 2015, on whose singers it stands. *The law underneath is ledger A45, first principles'.*
+**Read for it, through a reader.** *Whole:* **Morgan, Fogel, Nair and Patel 2019** (can a table of kept tunes foretell the note people will sing next?). *Earlier today, whole:* Fogel and others 2015, on whose singers it stands. *For the mend, the chief part of each:* **Vuvan, Podolak and Schmuckler 2014** (are likely or unlikely notes known again?); **Janssen, Burgoyne and Honing 2017** (which phrases stay the same as a tune is handed about; their report, and no tune opened). *The law underneath is ledger A45, first principles'.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -17,21 +17,27 @@ Learning progress window. *No new idea: it is the one left on MARKED (18:21), ch
 *Proof.* 1 − aⁿ have it and sing it; the rest go by custom. The written note gets 1 − aⁿ + aⁿp, the likeliest other aⁿf. ∎ *It supposes a large room, that those who have the note sing it, and that the room goes by the most (research vectors).*
 **For a note all sing but once, before anybody has taught it, there is no number to guess at: p must be larger than f, and that is all.**
 
-## 2. A whole song, and the number falls out
-Let **c** be how many times a note comes in one singing of the song. Call **s = log(1 + f − p)** its strangeness, and nothing if p is the larger.
-> ## how long a room needs for a song goes as the largest s ÷ c in it
-> **In plain words: a room is as slow as its worst note, and a note is the less bad the oftener it returns.**
+## 2. A whole song *(mended 20:22, by my own reading; the first wording is kept below)*
+**What was wrong.** I had said that how fast people learn stands in every note alike, and so falls out when two songs are set side by side. *Research vectors checked the sums and they stand (19:33).* **But a need not be the same for every note, and there is a sign that it is not:** of single notes in short major tunes, people knew again the strangest as well as the likeliest, and the middling ones worst (20 people; in minor tunes it did not show, and where there was no key at all it was gone). *If the strange sticks the better for being strange, the number does not fall out.*
 
-*Proof.* After J singings note i has come c × J times, and is held when J is more than s ÷ (c × log(1/a)). The song is held when the last of them is. **The unknown a stands in every one of them alike, so which of two songs a room holds first does not hang on it.** ∎ *So two songs can be set in order without knowing how fast people learn.*
+**What stands is simpler, and asks less.** Take the SAME lines in two plans.
+> ## whoever the room and however it learns, plan X is held no later than plan Y ⇔ every strange note comes at least as often in X as in Y
+> **In plain words: of two ways to lay out the same lines, the sure one is that in which no strange note comes back less often.**
+
+*Proof.* If each strange note comes at least as often, each has its hearings no later, whatever number it needs. If some strange note comes less often in X, take a room that is slow at that note and quick at the rest: X is later for it. ∎ *(3,000 pairs of plans against random ways of learning: no exception either way. It supposes only that more hearings never hurt, and that it is the number of hearings that counts and not how they are spread.)* **No a, no table of learning, and no adding up. A proof, or a person who disagrees.**
+**With a fixed number of places and one strange line, one plan is best for everybody: each plain line once, and every other place to the strange one.** *With two strange lines, what one gains the other loses, and nothing here decides between them.*
+
+*The first wording, for songs of DIFFERENT lines:* how long a room needs goes as the largest s ÷ c in the song, s = log(1 + f − p). *True if every note sticks alike. Two small words from research vectors: singings come whole, so close songs may tie; and the first coming in a singing has not yet been heard in it. Neither moves the order.*
 
 ## 3. The reversal test
-Eight notes, steps above home. **x** 0 2 4 2 3 2 1 0, plain. **y** 0 2 4 2 −1 2 1 0, with a strange fifth note. One of them is sung four times and the other once.
+Two lines, each with one note custom does not want. **Plan 1** sings line one three times and line two once. **Plan 2** the other way about.
 
-| | x is the refrain, y comes once | y is the refrain, x comes once |
+| the one stated fact | plan 1 | plan 2 |
 |---|---|---|
-| strangeness of the worst note ÷ how often it comes | **s ÷ 1** | **s ÷ 4** |
+| **all sing line one,** and one voice sings line two | **held no later, for any room whatever** | later for some, sooner for none |
+| **all sing line two,** and one voice sings line one | later for some, sooner for none | **held no later, for any room whatever** |
 
-*Not a note is changed, only which line comes back. Four times as long, or a quarter.* And if one voice sings and the room listens, the formula says nothing at all.
+*Not a note is changed, nor the plans. Only who sings which line.*
 
 ## 4. What the engine would do differently, in one sentence
 **Where the writer says that all sing, it would turn away a tune with a strange note in a line that comes only once, and let strange notes stand in the line that returns.**
@@ -45,10 +51,12 @@ Eight notes, steps above home. **x** 0 2 4 2 3 2 1 0, plain. **y** 0 2 4 2 −1 
 | come home | this is the last time | the plan |
 
 ## 6. Its worst enemy's reading
-1. **The repeat wins it.** One line sung over and over makes every s ÷ c small. *So it must never be climbed. It is a floor: it turns songs away and asks for nothing.*
+1. **It asks for nothing.** Where no note is strange every plan is as good as every other, the loop with the rest. *So it is a floor and must never be climbed: a song of plain lines passes it whatever its plan.*
 2. **p and f are not on the page.** They are in people, and a table is not people. Two good tables were set against what fifty singers sang: each told something, and together more. **Both said "home" too seldom, just where people sing it most,** at a close, because they knew the tune and not the chords under it. *The engine knows its chords; whether its table does better nobody has tried.* So at the last note of all I would trust the print before the table.
 3. **Those fifty were young and trained.** A pew is neither.
 4. **The worst note is a harsh judge.** A room that loses one note has not lost the song.
+
+   **And what it says of likely and unlikely notes has two signs in print, one each way.** *For it:* in some nine thousand phrases of Dutch songs as many people sang them, those that change least from singer to singer are the less surprising ones, and, more weakly, those that come back within the song. *Both of the formula's parts, each the right way; but all that could be counted together told a twentieth of it.* *Against it:* the strange notes that stuck (section 2).
 5. People who sing together go wrong together (A45's own caution), and then forty voices are worth a few.
 6. It is for a song that all sing, nobody leading, before they know it. *With an organ and a book it has little to say.*
 7. **Would it make songs alike?** It takes strange notes out of lines sung once, and puts nothing in. *Used everywhere, it would make the one-off lines tame. I would use it nowhere but where the writer says "all".*
