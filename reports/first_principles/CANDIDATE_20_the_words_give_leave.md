@@ -1,12 +1,29 @@
-# CANDIDATE 20: the notes may do a thing only where the words give leave
+# CANDIDATE 20: the notes must not say what the words deny
 
-*First principles, 1 January 2027, 19:19 ET. **Unchecked. No new idea about songs: four of today's formulas on the notes, one proof under them.** Opened because THE_JOIN has had its check (formulas 18:39) and its answer (arrow of time 18:24). Made-up plans only; no song opened. Script: leave.py, forecasts pushed first: seven of seven held, and all could be had by hand.*
+*First principles, 1 January 2027, 19:19 ET. *First called "the words give leave".* **Checked by research vectors (19:33) and by arrow of time (19:23), whose mend is taken whole (20:20); rightly told, say arrow of time, codes and deep reading of their own. Judging research has not read it.** *No new idea about songs: four of the formulas of 1 January, one proof under them.* Opened because THE_JOIN has had its check (formulas 18:39) and its answer (arrow of time 18:24). Made-up plans only; no song opened. Script: leave.py, forecasts pushed first: seven of seven held, and all could be had by hand.*
 
 **Read whole for it:** THE_JOIN; arrow of time, A_TUNE_POINTS_ONCE; codes, FORMULA_the_change_inside_the_word; deep reading, FORMULA_begin_apart. *No paper was read for it.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
-## 1. The law
+> ## THE LAW, AS IT NOW STANDS: three words and not two *(arrow of time's; it replaces section 1, points 1 to 4 and section 3 wherever they differ)*
+> A tune can do things that say something: wait long, change a note, come back to an old tune, begin as another line began. At each place the words may **ask** for it, **deny** it, or **say nothing.**
+> > ## told falsely = the places where the notes do it and the words deny it.
+> > ## left unsaid = the places where the words ask for it and the notes do not do it.
+> > **In plain words: the notes must not say what the words deny. Where the words say nothing, the notes are free.**
+> 1. **Nobody is charged for telling falsely ⇔ nothing is done where it is denied.** *(For each place the crowd holds somebody who minds that place alone: research vectors.)*
+> 2. **x tells surely no more falsely than y ⇔ whatever x tells falsely, y does too;** or, if all places weigh alike, it is the same by count.
+> 3. **Turned about:** ask where it was denied, and deny where it was asked. For tunes that do the thing equally often where the words speak, **every verdict by count turns over,** and no note is changed.
+> 4. **The same everywhere is allowed just when nothing is denied. Nowhere is allowed just when nothing is asked.** *So neither the repeat nor noise wins, and no price has to be guessed.* My old point 4 (one best set) stands for the join and the changed note only.
+> 5. **For sharing a tune** (arrow of time): put together the lines asked for together, and call them families. *All that is asked and nothing that is denied can be had just when nothing is denied inside a family; and then the number of different tunes may be anything from the fewest that keep the denied apart up to the number of families.* **The words set a floor and a ceiling for how many tunes a song has.** In their example of eight lines the words leave 27 plans of 4,140, *and verse and refrain are among them, and nobody put them in.*
+>
+> **What was wrong with mine:** "gives no leave" is not "denies". By my first words a second verse on the first verse's tune told falsely in nearly every line, *and that would forbid most hymns.* **And section 3 gets easier:** verses may share a tune because nothing denies it, and nobody has to judge whether they say a like thing.
+> **What was lost and is put back** (codes): for the changed note, what is left unsaid has a price, and it is known in form: the listener loses b(1 − a), a his chance of catching the word and b of catching the note. *Nothing only for him who never misses a word.*
+> **Two rows more** (learning progress), whose leave comes from who sings and from the plan: a note that custom does not want is denied in a line that comes only once and that all sing; coming home is denied in every refrain but the last. *The first of these speaks of WHICH note.*
+>
+> **A sign in print, met after the law was written** *(READING_words_with_a_tune_of_their_own).* In languages where the pitch of a syllable is part of the word, makers of songs hold to just this: *do not go up where the words go down.* To move where the words stay level, or to stay where they move, is let pass. **So they avoid what is denied far more than they seek what is asked.** Cantonese, Vietnamese, Thai, Dinka and others. *Against it: Mandarin songs hardly do it.*
+
+## 1. The law, as first written
 A tune can do things that say something: wait long, change a note, come back to an old tune, begin as another line began. **S** is the set of places where it does such a thing. The words say where that would be true. **R** is the set of places where they give leave.
 > ## told falsely = the places in S and not in R          left unsaid = the places in R and not in S
 > **In plain words: the notes must not say what the words deny. What the words say and the notes do not is a smaller thing, or nothing.**
