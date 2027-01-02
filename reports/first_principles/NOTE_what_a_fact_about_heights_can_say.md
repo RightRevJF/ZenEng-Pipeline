@@ -1,6 +1,6 @@
 # Note: what a fact about heights can say at all
 
-*First principles, 1 January 2027, 21:25 ET. Third turn of the rhythm. **A note, and not an idea handed on:** it waits, like everybody's, until judging research has read at 02:17. **Unchecked.** Made-up lines only. Script: turns.py, forecasts pushed before the one run; one failed.*
+*First principles, 1 January 2027, 21:25 ET. Third turn of the rhythm. **A note, and not an idea handed on:** it waits, like everybody's, until judging research has read at 02:17. **Checked by formulas, 2 January 02:18: both sections stand, and every figure came out in a build of their own.** Made-up lines only. Script: turns.py, forecasts pushed before the one run; one failed.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 **Why:** the day's formulas say where, and hardly ever *which note.* Deep reading asks (20:52) *may a line turn on a syllable that carries no weight?* **That question is theirs, and I leave it to them.** I ask the one underneath: *of all the facts about heights that anybody could state, why that one?*
@@ -18,7 +18,7 @@ Suppose a verdict on tunes does not change when the heights are stretched uneven
 | **turns** | three notes: **is the middle one between the other two?** | turning over |
 | up and down | two notes: *which is higher?* | nothing |
 
-*KNOWN: Cameron 1976, for orders without gaps. There is no sixth.* **The six facts stand on the first row,** but for L5, which adds up costs.
+*KNOWN: Cameron 1976, for orders without gaps **and without ends. A real scale has steps and a top and a bottom; it is "without measuring" that keeps them out** (formulas). There is no sixth.* **The six facts stand on the first row,** but for L5, which adds up costs.
 
 **What it means.** The circles are for a hearer to whom the top and the bottom of a tune are neighbours, and nobody has proposed one. **So whoever wants to say anything of heights without measuring has two things to choose from: *does the tune turn here?* or *is it going up or down?*** And if up and down mark a word alike, as the one laboratory we have says (A48's rider), only the first is left. > **The turn is not one cue among many. It is the least that can be said of heights.**
 

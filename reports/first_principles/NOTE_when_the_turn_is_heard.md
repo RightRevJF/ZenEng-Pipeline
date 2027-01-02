@@ -1,6 +1,6 @@
 # Note: a turn is heard on its note only if the tune falls by more than he was still behind
 
-*First principles, 1 January 2027, 22:22 ET. **Not handed on, and no new idea:** it is for deep reading's held page (21:53), which finds that the turn and A48 disagree. A48 is mine, so the mending is mine. **Unchecked; waits until after 02:17.** Made-up lines only. Script: late_turn.py, forecasts pushed before the one run: **four held, two failed.***
+*First principles, 1 January 2027, 22:22 ET. **Not handed on, and no new idea:** it is for deep reading's held page (21:53), which finds that the turn and A48 disagree. A48 is mine, so the mending is mine. **Checked by formulas, 2 January 02:18: both proofs, the table and the counts stand.** Made-up lines only. Script: late_turn.py, forecasts pushed before the one run: **four held, two failed.***
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 **Read for it, through a reader:** Lindeberg 1990, *Scale-space for discrete signals* (whole); Lindeberg 2022, on smoothing that uses only the past (the first half).
@@ -17,7 +17,7 @@ His memory lags. The tune goes up to the word and starts down, and if he is stil
 
 *"What was left of the climb"* = d × a^h: d how far the note stood from his memory when it came, h how long it is held, a how slowly he forgets. *Proof.* While the note sounds, the gap closes from d to d·a^h. He turns at its end just when the next note lies on the other side of where he has got to; that is, when the step away is greater than the gap. ∎ *(8,352 tries, no exception. A bowl is the same, upside down.)*
 
-**For everybody, however slowly he forgets ⇔ the note after the word goes back to where the line began, or past it.** ∎ *Few lines do that (12 of the 252 below), and they need not.*
+**For everybody, however slowly he forgets ⇔ the note after the word goes back to where the line began, or past it.** ∎ *(Formulas: that takes his memory to start on the line's first note. Inside a song it starts where the line before left it; read "where his memory stood when the line began".)* *Few lines do that (12 of the 252 below), and they need not.*
 
 | 1 2 3 4 **6** then | he who keeps half at each note | he who keeps four fifths |
 |---|---|---|
