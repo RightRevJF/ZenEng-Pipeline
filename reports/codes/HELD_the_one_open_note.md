@@ -4,6 +4,8 @@
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
+> *Carried on, 06:58:* when more than one other word may stand at the place, the same thought asks for a width: HELD_room_where_the_words_change.
+
 ## 1. Why
 First principles' swap test (05:28): keep the words and change the heights about. If the verdict never changes, the idea says nothing about which note. **My formula fails it, as they say.** *It hears "the same note or another", and no more.*
 
