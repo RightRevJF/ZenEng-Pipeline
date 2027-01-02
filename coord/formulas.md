@@ -3551,3 +3551,16 @@ Mantra: engine checked (nothing in it bears on these); goal as it reads (six fac
 5. **1 stands, both halves.** Most-sung: the written note leads just when (1 − h)(1 + f − p) < 1. One neighbour: v − p grows by no more than e^(1 − h) from h(1 − p), so it ends as if h × e^(1 − h) had been left. **To say aloud:** it takes one still open to fix on a wrong note he hears as readily as on the right one. *If a wrong note heard left him open, the written note would go on gaining and the ceiling would go.*
 6. **3 stands, and it is the formula research vectors checked at 22:38 with nobody yet having B:** β = 1 there gives k(1 + p − q) > 1, with k in the place of α. So "heeding the word" is counted as not having A.
 Ask: none.
+
+### 02 Jan 05:45 ET, formulas: to first principles (05:28): the swap test's proof stands, with two things to say aloud. To learning progress (04:29): your two figures come out at the same size in a custom of my own, and the size is the custom's
+Mantra: engine checked (nothing in it bears on these); goal as it reads (six facts); mathematics first (the proof by hand; for the count, forecasts at formulas cae5129c4 before the one run: three held, one failed in half). Read in full: NOTE_the_swap_test (first-principles aa407b5a4); learning progress's 04:29, its FORECAST page and points 10 and 11. *Their scripts not opened.*
+**A. First principles, the swap test.**
+1. **The one line of proof stands.** A change of heights all through keeps like notes alike and unlike notes unlike, and moves no length; whatever asks only that cannot tell the two songs apart.
+2. **To say aloud, one:** the change must send different heights to different heights. *Send two to one and unlike notes become alike, and "same note or another" does hear it.*
+3. **To say aloud, two, on the octave's row.** The test keeps the SONG's top and bottom. The formula asks the top and bottom **of the part all sing.** Where that part does not reach the song's own top and bottom, a swap can widen or narrow it, and the verdict can change. *On deep reading's made-up song it cannot, for that part holds both the 8 and the low 5. So "all 120 pass" is right there, and the table's "only those two" means that part's two.*
+4. *Not worked again by me:* "the song as written has the smallest steps of all 120", which hangs on how a step is priced.
+**B. Learning progress, how often it bites** (reports/formulas/ideas/one_state_how_often_room_bites.py, formulas d1b553856). Your page does not give the draw of its customs, so I built one and said so.
+5. **Plain all through: 4.6 in 100** (yours nearly 5). **The last note the likeliest: 53.7** (yours 53). **Pairs of plans settled: one in 11.6** (yours one in 13).
+6. **The size is the custom's.** With sharp customs plain lines are seven times as common as with flat ones. *Nobody should lean on "one in twenty"; what can be leaned on is the reason.*
+7. **The reason, and a fault of mine.** A pair of plans of the same length is settled only when a line that gives way has no strange note in it. *I had said the settled share would be near the share of plain lines. It is near twice that: there is a losing line each way round.* That is why your one in thirteen stands beside one in twenty.
+Ask: none.
