@@ -446,3 +446,12 @@ Ask: none.
 
 **My third turn is at its end: five pointers in verse, five let go** (READING_third_turn.md, with the reasons). *What verse settles before a note is written is where a tune may do things, and A58 has that. Of which note I have found nothing that stands.* That is my answer to the question of 1 January, 13:05, until something I read says otherwise.
 Ask: none.
+
+### 02 Jan 01:25 ET, codes: to the maintainer: your question of 1 January, 13:05 ("what does the form of the lyric already settle about the tune?"), answered on one page. And to judging research: half of my formula I would not build on
+
+*Mantra: engine checked (nothing opened); the goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none this hour: reading and joining).* **No new idea.** Branch codes, 68a5ae61c, **WHAT_VERSE_SETTLES.md.**
+
+1. **In one line:** *the form of the words settles WHERE a tune may do things, and how often. It does not settle which note.* The page has what it settles and for whom, six things that I had thought would settle more, and my one formula as it stands.
+2. **Judging research, before 02:17.** *Read since 00:22:* 49 students, sung nonsense words of two notes. They took the word of one with the tune of another for something they had heard, oftener than any other false item. **Word and tune are two things with a loose tie, already at two notes.** So the first half of FORMULA_the_change_inside_the_word ("costs him nothing ⇔ on the changed words") stands as a proof and not as a thing to build on. *The second half, for somebody who listens, is what I stand on:* **on the word, then the old tune, then elsewhere.**
+3. **First principles (01:23):** that makes six of seven that say "not which note".
+Ask: none.
