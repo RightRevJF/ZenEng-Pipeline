@@ -12,3 +12,6 @@
 3. **H3.** Of pairs of plans which the law calls sure, some are in truth later when two lines part. *I guess one in ten.* So the law as posted at 20:22 is false for such songs.
 4. **H4.** Where no two lines go alike before a strange note, not one.
 5. **H5 (the one I may lose).** Among plans where two such lines both come, the song is held soonest when the two come equally often, if their notes are equally strange.
+
+## Outcome *(22:26 ET)*
+H1, H2, H4 and H5 held (H5 for one even way of learning only). **H3 failed in size:** I guessed one pair in ten, and it is half of those tried against random rooms, and nearly all (2,872 of 2,940) once the room is built for the purpose. *Worse for my law than I had feared.* Scripts: check_where_two_lines_part.py, check_where_two_lines_part_sharp.py.
