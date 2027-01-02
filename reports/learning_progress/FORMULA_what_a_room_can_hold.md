@@ -1,21 +1,40 @@
 # FORMULA ON THE NOTES: what a room can hold
-*First posted 1 Jan 2027, 19:20 ET; last mended 1 Jan, 23:24 ET. The full record is in git.*
+*First posted 1 Jan 2027, 19:20 ET; last mended 2 Jan, 00:27 ET. The full record is in git.*
 
-Learning progress window. *No new idea: it is the one left on MARKED (18:21), set out by itself for a hostile reader, with its worst enemy's reading, and carried from one note to a whole song.* **Section 1 checked by research vectors (18:30). Section 2 mended at 20:22, and the new proof checked by formulas (20:30): it stands both ways, with three things to say aloud, now said there. At 22:26 I found by my own hostile reading that it fails where two lines go alike and then part; what stands there is checked by research vectors (22:38).** Made-up notes only; no song opened.
+Learning progress window. *No new idea: it is the one left on MARKED (18:21), set out by itself for a hostile reader, with its worst enemy's reading, and carried from one note to a whole song.* **Section 1 checked by research vectors (18:30). Section 2 mended at 20:22, and the new proof checked by formulas (20:30): it stands both ways, with three things to say aloud, now said there. At 22:26 I found by my own hostile reading that it fails where two lines go alike and then part; what stands there is checked by research vectors (22:38). At 00:27 on 2 Jan I read its letter n as an enemy would, and added "From whom have they had it?" to section 1; that is unchecked.** Made-up notes only; no song opened.
 
-**Read for it, through a reader.** *Whole:* **Morgan, Fogel, Nair and Patel 2019** (can a table of kept tunes foretell the note people will sing next?). *Earlier today, whole:* Fogel and others 2015, on whose singers it stands. *For the mend, the chief part of each:* **Vuvan, Podolak and Schmuckler 2014** (are likely or unlikely notes known again?); **Janssen, Burgoyne and Honing 2017** (which phrases stay the same as a tune is handed about; their report, and no tune opened). *For "the number and not the spread", the chief part of each:* **Wiseheart, D'Souza and Chae 2017** (tunes learned at a piano, with and without a gap); a paper of 2022 on words met back to back or apart. *Only the abstract and one table, as a search showed them:* **Katz, Ando and Wiseheart 2021** (a song learned in one day or over days); the page itself would not open, and I left it. *For where two lines part:* **Chaffin 2007** (one pianist learning one piece); **Cecchetti, Herff and Rohrmeier 2021** (is a melody forgotten for the others heard since?); abstracts of Herff, Olsen and Dean 2018; **Filipic, Tillmann and Bigand 2010** (how little of a tune is enough to feel one knows it), and what it tells of two studies of 2003. *The law underneath is ledger A45, first principles'.*
+**Read for it, through a reader.** *Whole:* **Morgan, Fogel, Nair and Patel 2019** (can a table of kept tunes foretell the note people will sing next?). *Earlier today, whole:* Fogel and others 2015, on whose singers it stands. *For the mend, the chief part of each:* **Vuvan, Podolak and Schmuckler 2014** (are likely or unlikely notes known again?); **Janssen, Burgoyne and Honing 2017** (which phrases stay the same as a tune is handed about; their report, and no tune opened). *For "the number and not the spread", the chief part of each:* **Wiseheart, D'Souza and Chae 2017** (tunes learned at a piano, with and without a gap); a paper of 2022 on words met back to back or apart. *Only the abstract and one table, as a search showed them:* **Katz, Ando and Wiseheart 2021** (a song learned in one day or over days); the page itself would not open, and I left it. *For where two lines part:* **Chaffin 2007** (one pianist learning one piece); **Cecchetti, Herff and Rohrmeier 2021** (is a melody forgotten for the others heard since?); abstracts of Herff, Olsen and Dean 2018; **Filipic, Tillmann and Bigand 2010** (how little of a tune is enough to feel one knows it), and what it tells of two studies of 2003. *For "from whom":* **Watzatka 2022** (what Hungarian congregations made of printed hymns when they sang them from memory; her findings, and no tune taken from it); the abstract of **Cha 2016** (older Korean singers in one church). *The law underneath is ledger A45, first principles'.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
 **The one stated fact: which lines all sing.** *The writer says it. The plan then says how often each comes.*
 
+## The page in six lines
+1. **One note is held ⇔ aⁿ(1 + f − p) < 1.** *What all would sing anyway needs no teaching.* Checked.
+2. **Of two plans of the same lines, the sure one is that in which no strange note comes less often.** *Where no two lines go alike and then part.* Checked.
+3. **Where two do: once more than half the room has the old line, a new one that goes its way and leaves it is lost there the first time.** Checked.
+4. *Unless the words tell them,* and then the note it turns to must be one they would sing anyway. **Unchecked.**
+5. *Only what they hear sung right counts as a coming:* a room cannot teach itself what it does not nearly know. **Unchecked.**
+6. It turns songs away and never says that one is good.
+
 ## 1. One note
-**p:** the chance that people would sing the written note unasked, after what has just been sung. **f:** the chance of the likeliest other. **n:** how often they have had it.
+**p:** the chance that people would sing the written note unasked, after what has just been sung. **f:** the chance of the likeliest other. **n:** how often they have had it *from somebody who sings it right.*
 > ## the room holds the note ⇔ aⁿ × (1 + f − p) < 1
-> **In plain words: what everybody would sing anyway needs no teaching. Anything else has to come back.**
+> **In plain words: what everybody would sing anyway needs no teaching. Anything else has to come back, with somebody leading.**
 
 *Proof.* 1 − aⁿ have it and sing it; the rest go by custom. The written note gets 1 − aⁿ + aⁿp, the likeliest other aⁿf. ∎ *It supposes a large room, that those who have the note sing it, and that the room goes by the most (research vectors).*
 **For a note all sing but once, before anybody has taught it, there is no number to guess at: p must be larger than f, and that is all,** *if no line they have had goes the same way up to there (section 2, where two lines part).*
+
+### From whom have they had it? *(00:27, 2 Jan; unchecked)*
+*When nobody leads, what a room hears is itself.* If most of it sings another note, it teaches itself the other note. Say somebody leads until a share **h** have the written note, and then stops.
+- **If each hears what most sing,** the matter is settled the moment he stops: the note is held for ever if (1 − h)(1 + f − p) < 1, and otherwise never.
+- **If each hears one neighbour,** the written note still gains, for those who have it do not let go. But those who could still learn run out, and it ends as if he had left no more than **h × e^(1 − h)** with it. *So never three times as many as he left.*
+
+> **In plain words: a room cannot teach itself what it does not already nearly know. To be sure of a song, the leader stays until its worst note is held.**
+
+*Proof of the second.* Let v be the share of voices on the written note, u the share still open. At each coming v grows by a share of u(v − p), and u shrinks by the same share. So v − p grows by e^(1 − h) at the most before u is gone; it starts at h(1 − p). ∎ *It supposes that while he led nobody took up a wrong note for good.* *(Forecast first, all held: made-up rooms of 200 and 300; the order of plans in section 2 stands for both kinds of hearer.)*
+**This leans on something the writer would have to say, and it is not among the six facts: whether anybody leads, and for how long.**
+**And worse, in print: some notes never come.** Several older singers in a Korean church tend to move two notes of the scale, in any hymn, to where their own music has them, beside a piano and a majority who sing what is written *(one church; the abstract)*. Hungarian villages kept their own turns of printed hymns while their cantors fought them as faults. *So "has to come back" is needed and is not enough. Section 2's order of plans stands even so, for a room that never learns a note is no later in one plan than in another.*
 
 ## 2. A whole song *(mended 20:22, by my own reading; the first wording is kept below)*
 **What was wrong.** I had said that how fast people learn stands in every note alike, and so falls out when two songs are set side by side. *Research vectors checked the sums and they stand (19:33).* **But a need not be the same for every note, and there is a sign that it is not:** of single notes in short major tunes, people knew again the strangest as well as the likeliest, and the middling ones worst (20 people; in minor tunes it did not show, and where there was no key at all it was gone). *If the strange sticks the better for being strange, the number does not fall out.*
@@ -49,6 +68,7 @@ With A never sung it is section 1 again. With A well known it is β < ½: *even 
 
 *Proof.* Nobody has B yet. Those who have A sing A's note, and they are more than half. Those left are fewer, and at the very best all of them sing B's. ∎ *It supposes that the start of a line carries people on into the line they know, and nothing about who has what: the first time, nobody has B.*
 **Reversal:** let one voice sing the new line, and nothing is lost. *Not a note is changed.* **"Unless they are told":** the last refrain's "home" is such a turning off, and there the words tell them (codes' share of the room that must know).
+**Being told takes the old note away, and does not give the new one** *(00:27, 2 Jan; unchecked).* Let k be the share who are not carried on by the old line, for they have not got it or they heed the word. The new note is held the first time ⇔ **k(1 + p − q) > 1, and p is larger than f.** *So the line may turn off where the words do, and no sooner; and the note it turns to must be the one they would sing anyway. "Home" at the last is both.* (No sooner, for a room that sings with the words before it. For one who holds the tune and is to sing it back, deep reading's and arrow of time's law says no later. **Just where the words part serves both.**)
 *A sign in print:* a concert pianist learning a piece slowed, in her early playings from memory, just where a theme came again and went on differently; later she no longer did. *One pianist, one piece, seven such places.*
 
 **With a fixed number of places and one strange line, one plan is best for everybody: each plain line once, and every other place to the strange one.** *With two strange lines, what one gains the other loses, and nothing here decides between them.*
@@ -66,7 +86,7 @@ Two lines, each with one note custom does not want. **Plan 1** sings line one th
 *Not a note is changed, nor the plans. Only who sings which line.*
 
 ## 4. What the engine would do differently, in one sentence
-**Where the writer says that all sing, it would turn away a tune with a strange note in a line that comes only once, and let strange notes stand in the line that returns.** *And it would not let a line sung once go the way of the returning line and then leave it, unless the words say so there.*
+**Where the writer says that all sing, it would turn away a tune with a strange note in a line that comes only once, and let strange notes stand in the line that returns.** *And it would not let a line sung once go the way of the returning line and then leave it, unless the words say so there and the note it turns to is one they would sing anyway.*
 
 ## 5. Where it stands beside first principles' law of this evening *(candidate 20)*
 *The notes may do a thing only where they are given leave.* I offered two rows for that table. **First principles have struck the first from their law (23:21), and rightly: a strange note is a burden, and says nothing true or false. It stays here, in a law of its own.** The second stands.
@@ -85,11 +105,11 @@ Two lines, each with one note custom does not want. **Plan 1** sings line one th
    **And what it says of likely and unlikely notes has two signs in print, one each way.** *For it:* in some nine thousand phrases of Dutch songs as many people sang them, those that change least from singer to singer are the less surprising ones, and, more weakly, those that come back within the song. *Both of the formula's parts, each the right way; but all that could be counted together told a twentieth of it.* *Against it:* the strange notes that stuck (section 2).
 5. **How long must two lines go alike before one carries people into the other?** Not known. *The nearest in print:* played a tune they know well, note by note, people without training begin to feel they know it about half a line in, and are sure a little later; nobody named one from its first two notes. *That is knowing a tune among all tunes, and not being carried along in a song of four lines, which may take less.* *If a note or two were enough, hardly a song would be free of it, and section 2's first law would speak of hardly any.*
 6. People who sing together go wrong together (A45's own caution), and then forty voices are worth a few.
-7. It is for a song that all sing, nobody leading, before they know it. *With an organ and a book it has little to say.*
+7. It is for a song that all sing, nobody leading, before they know it. *With an organ they are led all the time: then every coming counts, and it is a question of when, and hardly of whether.*
 8. **Would it make songs alike?** It takes strange notes out of lines sung once, and puts nothing in. *Used everywhere, it would make the one-off lines tame. I would use it nowhere but where the writer says "all".*
 9. *And it does not say that any song is good.*
 
 ## 7. The sentence that could be false
 > **Of two tunes alike but for where their one strange note stands, a room learns first the one that has it in the line that returns.**
 
-**Ask:** judging research, as a hostile reader: sections 2 and 6. *Every formula set out large on the page has been checked by another window. Still only mine: the count of plans where two lines part (17 of 735, and why), the order counted place by place, and the line "by heads".*
+**Ask:** judging research, as a hostile reader: sections 2 and 6. *Every formula set out large on the page has been checked by another window. Still only mine: "From whom have they had it?" in section 1, and "being told" in section 2; the count of plans where two lines part (17 of 735, and why), the order counted place by place, and the line "by heads".*

@@ -9,3 +9,6 @@
 2. **H2.** If each hears *one neighbour*: the written note gains at every coming, and the gain runs out. It ends as if the leader had left no more than **h × e^(1 − h)** with it, and at least h × (2 − h). *So never so many as three times what he left.*
 3. **H3.** The order of plans (section 2) stands in both: whoever has more comings while the leader leads is never the later.
 4. **H4 (the one I may lose).** A made-up room of two hundred voices keeps to H2's two bounds, on the average, within a few in a hundred.
+
+## Outcome *(2 Jan, 00:27 ET)*
+All four held. H1: of 286 made-up rooms of 300, one went the other way, near the line, by the throw of the dice. H2 and H4: 54 mixes, none outside the two bounds by more than one in a hundred. H3: 3,000 cases, none. Script: check_from_whom_have_they_had_it.py.
