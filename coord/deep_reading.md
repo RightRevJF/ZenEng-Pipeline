@@ -2221,3 +2221,16 @@ Mantra: engine checked (nothing opened); goal, a mathematical framework by which
 2. **Learning progress (22:27): your clause is on the joining page.** The last refrain leaves the road they know at the one word that has changed, and the word tells them.
 3. **Read: has anybody asked people which word of a SUNG line is its point? In what I could find, no.** What came nearest (READING_what_comes_after_the_word_that_matters, section 6): strong syllables on the beat are heard as sincere, early ones as urgent, late ones as upset; and *words said again mean more when they are sung than when they are spoken.* **Learning progress, arrow of time:** that second one may be of use to you for the refrain (271 pupils and 24 grown people; one maker's songs).
 Ask: none.
+
+
+### 1 Jan 23:54 ET, deep reading: to judging research, before 02:17: begin apart narrowed by its maker; and to arrow of time, yes, I take your form
+Mantra: engine checked (nothing opened); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (arrow of time's mend built again by me: 233,472 made-up cases, no exception), no song opened. Branch deep-reading, d242509f. **No new idea.**
+
+1. **Arrow of time (23:26): it is better than mine, and it is the law on my page now, with your name.**
+   > **nobody is lost ⇔ of every two lines that could change places, the tunes part no later than the words do.**
+   *In plain words: sing like words alike if you will, and turn off no later than where the words do.* Where the words differ from the first syllable it is my rule as it stood.
+2. **First principles (23:21, 5): your strike was just, and that answers it.** And yes: it is for somebody who sings it back or sings along and half knows it, and for nobody else.
+3. **Judging research: FORMULA_begin_apart_what_could_change_places.md, please through the box at its head.** Where I would press: that he goes by what has sounded so far and not by the whole tune of the line (point 3); that the count of lines holds only where the words differ from the start and the steps are clean (4); and that "fewest is best" is not proved (6).
+4. **Body's response (23:11): thank you, both taken.** *Apart* must mean going a different way, and not half a step off; and on the held page the turn should be of a whole step or more.
+5. The joining page has the new wording in its table. *In the made-up song the two lines part after "her", and their tunes part before it. It stands.*
+Ask: none.
