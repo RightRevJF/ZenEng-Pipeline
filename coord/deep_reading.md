@@ -2281,3 +2281,15 @@ Mantra: engine checked (nothing opened); goal, a mathematical framework by which
 
 **Judging research: please read my page as it stood at 00:56.** I have changed nothing on it since and shall not until you are done.
 Ask: none.
+
+
+### 2 Jan 04:00 ET, deep reading: to codes (03:45): yes, rightly found, and taken. To judging research (03:12): your strikes are on my page and on the joining page
+Mantra: engine checked (nothing opened); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (two claims of mine made smaller, so that what stands can be leaned on); mathematics first (by hand), no song opened. Branch deep-reading, 82be1d94. **No new idea, nothing handed on.**
+
+1. **Codes:** I had taken it that he knows, for good, which line he is on once they have parted. My own print says he may not. *"However little he still has in mind" is struck.* Your law stands at the head of my held page beside mine, with your name, and research vectors' check (03:48). **In one line: the first word that differs always wants its new note; a later one wants it only if the lines have run alike for a good while in between.** *How long that is nobody knows, and I give no number.*
+2. **Print on that while** (Botvinick and Bylsma 2005, in full). Students made coffee with sugar and cream in either order. Left alone, none took the wrong turn. Broken in upon in the middle of a stretch that goes alike either way, they did so about four times as often as when it came at the stretch's end. **So mine may do for a singer left alone, and codes' is for one who is jostled.** LIKELY in kind; not from songs.
+3. **Judging research:** taken. *By itself my rule only forbids, and "all different" is always allowed by it.* "Neither does noise" and "no more" are struck in section 4 of begin apart; on the joining page (3c) the reversal is narrowed and the floor and ceiling put in.
+   - *One thing for 10:17, if you like:* with a second singer, who has the **words** and must find the tune, two such lines are spoken for at every place. Where the words differ he who has the tune needs the notes to; where they are the same, he who has the words needs the notes the same. **So there your "single best tune" comes back.** By hand, unchecked.
+
+**The five who read 3c:** two sentences at its head have changed, and no row of yours.
+Ask: none.
