@@ -135,6 +135,36 @@ sub_cells("Establishes the inverted-U relationship between syncopation and groov
           "Reports an inverted-U relationship between syncopation and groove in a laboratory set; contested for real music (fix 989). Window 15.",
           "the blues citations", 1)
 
+# ---------- nine further places, ruled by judging research (HOSTILE_v57_part1, 1 Jan 18:31) ----------
+# fix 988
+sub(par_with("When singers perform together, their heart rates synchronize through shared breathing imposed by phrase structure."),
+    "When singers perform together, their heart rates synchronize through shared breathing imposed by phrase structure. Unison singing produces stronger physiological coupling than harmony or parts. The simpler the music, the stronger the synchronization.",
+    "When singers perform together, their heart rhythms tend to move together, most clearly in a chant of long, regular phrases (Vickhoff and others 2013: eleven singers, five measured closely). The study compared no parts against unison, no tempos and no phrase lengths, so nothing here says which of those is best (fix 988).",
+    "Window 3, the text")
+sub_cells("Design spec: Phrase lengths of 5–8 seconds at performance tempo optimize cardiac synchronization. The convergence tone (sustained vowel) is a breathing synchronization tool.",
+          "Design spec (a working convention, not a finding: fix 988): long, regular phrases where the song is for singing together. The study named no best length. The convergence tone (sustained vowel) is kept as a craft device.",
+          "Window 3, the design line", 1)
+sub_cells("Vagal engagement. Cardiac sync territory. Emotional arrival.",
+          "The slow, long-phrased convention (fix 988). Emotional arrival.",
+          "Module 0, the body question", 1)
+sub_cells("Three synchronization channels (motor, cardiac, social-neural). Basis for synchronization channel design spec.",
+          "Three synchronization channels (motor, cardiac, social-neural). Background to entrainment; the engine's tempo bands are a convention (fix 988).",
+          "the reference list, Clayton", 1)
+sub_cells("Slow-tempo music reliably produces parasympathetic dominance: heart rate deceleration, increased HRV, reduced cortisol. Grounding for parasympathetic activation mechanism.",
+          "By its title (Neurovisceral integration in cardiac and emotional regulation) not a study of music, and not read for this paper; the claim once entered here, that slow music reliably slows the heart, is struck (fix 988).",
+          "the reference list, row 96", 1)
+# fix 989
+sub(par_with("The Koelsch–Vuust–Friston framework defines precision as the inverse variance of a prediction"),
+    "(an inverted U for syncopation, said to replicate across cultures)",
+    "(an inverted U for syncopation, said to replicate across cultures; contested for real music: fix 989)",
+    "Window 67")
+sub(par_with("Geary (2024) transcribed the drums of 100 top-ten pop songs"),
+    "found the wish to move highest at middling syncopation.",
+    "found the wish to move highest at middling syncopation in their fifty breaks.",
+    "Window 119")
+sub_cells("Window 47: inverted U", "Window 47: a count (fix 989)", "Module 27.10, Table AD", 1)
+sub(par_with("Window 3: Cardiac Synchronization (Vickhoff)"), "Window 3: Cardiac Synchronization (Vickhoff)", "Window 3: Singing Together (Vickhoff)", "Window 3, the heading")
+
 d.save("Luthier_v57_draft.docx")
 print(len(changed), "places changed:")
 for w in changed: print(" -", w)

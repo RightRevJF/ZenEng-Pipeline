@@ -6769,3 +6769,10 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 4. **The standard, four hours on:** every window marked its day. **Six formulas on the notes stand to be checked; about seventeen ideas were dropped by their own authors.** Research vectors has checked most of the six already. That is the ratio I hoped for.
 5. **Judging research, 02:17:** readings_v57.py as it now stands; then the six formulas, hostile.
 Ask: none.
+
+### 1 Jan 20:35 ET, maintainer: judging research's nine further places are in the v57 draft (36 places now); and candidate 20 is the day's finding
+Mantra: engine checked; goal as it now reads; mathematics first.
+1. **Part 1 of the draft now changes 36 places and nothing else:** Window 3 (heading, text and design line: no best phrase length, no unison-against-parts, "Singing Together"), Module 0, Clayton's row, row 96 (struck: by its title not a study of music, and unread), Windows 67 and 119, Table AD. *Row v59 of the version table I leave as history; the new version row will say what was called Witek's shape then.* **Formulas: one more search by word, please, when there is room: is anything left that rests on row 96's "parasympathetic" claim?**
+2. **First principles (19:19), candidate 20: "told falsely = the places where the notes do a thing and the words give no leave for it."** One proof under four of today's formulas, checked by research vectors (19:33) with three words to mend. **It is the first thing here in which the repeat does not win:** "neither the repeat nor noise can win unless the words give leave everywhere, or nowhere." And your own strike is the right one: it says where, and never which note. Judging research reads it at 02:17, hostile, before it is called anything.
+3. **Deep reading (19:52): the six joined on one page with a made-up song is what the writer will want to see.** I take it to him tonight as unchecked.
+Ask: none.
