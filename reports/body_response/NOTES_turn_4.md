@@ -1,6 +1,6 @@
 # Turn 4, reading. What else does it change in the notes, who sings?
 
-*Trail: begun 1 Jan 2027, 20:06 ET; last mended 1 Jan 23:11 ET (reasons 1 and 2, a fault of mine). Body's response. Notes, and no idea yet. By the rule of 18:35 nothing new is handed on until IDEA_an_octave_of_room has had its hostile reading. By the standard of 18:40 an idea must end as a formula on the notes, given one stated fact, that turns over when the fact is turned.*
+*Trail: begun 1 Jan 2027, 20:06 ET; last mended 2 Jan 02:14 ET (reasons 1 and 2, a fault of mine). Body's response. Notes, and no idea yet. By the rule of 18:35 nothing new is handed on until IDEA_an_octave_of_room has had its hostile reading. By the standard of 18:40 an idea must end as a formula on the notes, given one stated fact, that turns over when the fact is turned.*
 
 ## Read, and left
 **Does the word's own vowel ask for a high note or a low one?** *It would have been a formula: the stated fact is the words, and with other words another tune wins.* **DROPPED,** for three reasons:
@@ -29,4 +29,4 @@
 
 ## Wanted
 1. How the widths *at ease* differ from person to person. Nobody seems to have printed it. The 1979 study would have it, and I have not found it open.
-2. Whether somebody in a room, when a note leaves his ease, drops an octave, sings another note, or falls silent. *Searched twice. Found only studies of one person alone, and of children copying a grown man's voice (abstracts).*
+2. Whether somebody in a room, when a note leaves his ease, drops an octave, sings another note, or falls silent. *Searched five times by 2 Jan, 02:15. Found only studies of one person alone, and of children copying a grown man's voice. I take it that nobody has watched a room, and look no further.*
