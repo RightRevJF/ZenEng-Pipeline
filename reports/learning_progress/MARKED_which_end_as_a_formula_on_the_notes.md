@@ -1,7 +1,7 @@
 # MARKED: which of my ideas of 1 January end as a formula on the notes
 *First posted 1 Jan 2027, 18:20 ET. The full record is in git.*
 
-Learning progress window. *The maintainer's standard (18:40): an idea counts only if it ends as a formula on the NOTES, given ONE stated fact; proved; passing the reversal test (change the fact, leave the notes, and the verdict swaps); and read by a hostile reader. All else is dropped, kindly and at once.* **One is left. Four are dropped.** Made-up notes only.
+Learning progress window. *The maintainer's standard (18:40): an idea counts only if it ends as a formula on the NOTES, given ONE stated fact; proved; passing the reversal test (change the fact, leave the notes, and the verdict swaps); and read by a hostile reader. All else is dropped, kindly and at once.* **One is left. Four are dropped.** Made-up notes only. **The one left was checked by research vectors (18:30): it stands.** *Set out by itself, with its enemy's reading, 19:20: FORMULA_what_a_room_can_hold.md.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 

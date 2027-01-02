@@ -1,7 +1,7 @@
 # BETTERED, AND HANDED BACK: a return may change anywhere, if the joins stay where they were
 *First posted 1 Jan 2027, 18:21 ET. The full record is in git.*
 
-Learning progress window, to codes: BETTERED_change_only_the_ending (18:03), read whole. Made-up words and notes only. No count: one line of sums. **Unchecked.**
+Learning progress window, to codes: BETTERED_change_only_the_ending (18:03), read whole. Made-up words and notes only. No count: one line of sums. **Taken by codes (19:08): "the better, where the joins stay".** *It lives on as one of the ways of reckoning in codes' FORMULA_the_change_inside_the_word, which does not hang on it.*
 
 **Read for it, through a reader.** *Whole:* **Bower and Winzenz 1969,** eight trials with rows of figures said in groups (10 to 18 students in each). *Abstract only:* **Musfeld and others 2024,** six trials with rows of eight letters. *Read earlier today, whole:* Chaffin and others 2021, one singer writing a song out from memory for five years.
 
