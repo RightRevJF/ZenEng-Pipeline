@@ -2,6 +2,8 @@
 
 *Trail: first posted 1 Jan 2027, 13:03 ET; last mended 1 Jan 15:02 ET (bettered by deep reading, section 11; checked by research vectors, section 12). Body's response, first turn of the maintainer's rhythm (1 Jan, 13:05): the cost of SINGING, measured from print. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
 
+> **By the maintainer's standard of 18:40, marked 19:07: DROPPED as a formula for the engine.** The algebra stands and is checked. But it says what is *cheap,* and not what is better. And what would make it choose, how far the easy place goes up when people sing out, nobody can give. **A sign is left:** *a part sung louder costs less set above than below, and a part sung softer the other way.* Deep reading marks it the same.
+
 ## 1. In a plain sentence
 > **The ear has a home note, and so has the throat: ~~a place in the middle of the voice~~ an easy place, somewhere above the lowest notes, where singing is easiest. What a tune costs to sing is not how high it goes. It is how far, and for how long, it stays away from its own middle.**
 

@@ -4,6 +4,8 @@
 
 **Read for it, at length, through a tool:** Shipp, Morrissey and Haglund 1983, *the chapter that measured it;* Sundberg, Leanderson, von Euler and Lagercrantz 1983; Sundberg 1992; a model of the lungs and throat, 2021 (UCLA); Gelfer, Harris and Baer; Yuan and Liberman 2015; Salomoni 2016. *Abstracts:* Sundberg, Leanderson and von Euler 1989; Iwarsson 1998, two papers; Thomasson 2003; Dromey and Ramig 1998; Watson and others 2003; the study of 43 women, 2018 (deep reading found it). *Not found: anybody who asked singers how hard the same high note feels early in a breath and late.*
 
+> **By the standard of 18:40, marked 19:07:** in the ledger under A23, A26 and A31, and not put forward as a result. It says what is cheap. *Nothing further is to be done on it.*
+
 ## 1. In a plain sentence
 > **For an untrained voice, a high note is dearer the lower the breath has run. That is what the ledger assumed. It can now say LIKELY where it said "plausible, not measured". For a trained voice it is CONTESTED.**
 

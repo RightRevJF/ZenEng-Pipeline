@@ -1,9 +1,24 @@
 # IDEA 2: an octave of room seats everybody
 
-*Trail: first posted 1 Jan 2027, 18:05 ET. Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
+*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 1 Jan 19:07 ET (checked by research vectors, 18:31, and deep reading, 18:52; section 0 and section 10 are new). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
 
 **Read for this idea, at length, through a tool:** Killian and Buckner 2008, on where 90 people start a song they know; the study of 174 choir students' easy note (Memorial University); a paper from Oxford on why men sing an octave below women. *Told by others:* Kuhn and others 1979, 597 students; Moore, Staum and Brotons 1992, people over 65. *The 1979 paper itself I have not found open, and it carries the most.*
 **Engine and ledger checked:** A19 says why the octave counts as the same tune (people sing together an octave apart). *Nothing there says what that buys.* This page does.
+
+## 0. By the maintainer's standard of 18:40: FORMULA ON THE NOTES *(19:07)*
+**The one stated fact: which parts of the song everybody is to sing.** *(The engine's intake already asks it, and nothing reads the answer.)*
+> ## sure of everybody, less the sum, over the parts that all sing, of [ 1 − (W − wᵢ + 1) ÷ 12 ]
+*wᵢ: the width of that part alone. W: how wide the voices are. Each bracket is never less than nothing, nor more than one. Between parts there must be a join where a singer can change octave.*
+
+| Two songs, made up. Voices of 23 half-steps | **All** sing the refrain, one sings the verse | **All** sing the verse, one sings the refrain |
+|---|---|---|
+| a wide verse (19) and a narrow refrain (12) | **everybody** | five in twelve |
+| a narrow verse (12) and a wide refrain (19) | five in twelve | **everybody** |
+
+**Change the one fact, and the better song becomes the worse. Not a note is changed.**
+- **Proved:** section 2, and deep reading's sum for the parts; 4,000 made-up rooms, no exception.
+- **What the engine would write otherwise:** *it would spend the width where one voice sings, hold each part that all sing to about an octave, and leave a join between them.* Today a song for a room and a song for one voice come out alike.
+- **Hostile reading:** not yet. **What it is not:** it is a gate for any one tune, and it chooses only between tunes that place their width differently. *It knows nothing of whether either is good.*
 
 ## 1. In plain words
 > **Anybody may sing a tune an octave down. So a tune that is an octave narrower than people's voices can be sung by everybody, each in his own octave, in any key at all. Past that, every half-step of width can cost a twelfth of the room, and the key begins to matter a great deal.**
@@ -15,7 +30,7 @@ W: how wide a voice is, lowest easy note to highest, in half-steps. w: how wide 
 
 > ## in its best key, a tune can be sung by at least (W − w + 1) ÷ 12 of any room
 
-*(And by all of it, in every key, once W − w is eleven or more.)* If voices differ in width, take the average of that share over the people.
+*(And by all of it, in every key, once W − w is eleven or more.)* If voices differ in width, take the average of that share over the people, *each counted as no more than one and no less than nothing* (research vectors). It also takes each voice's easy notes to run unbroken from lowest to highest.
 **Why it is so.** Slide the tune up through the twelve keys. A voice with room to spare can take it in W − w + 1 of them, in one octave or another. So on the average over the keys that share of the room can sing it, *and the best key is never worse than the average.* **It holds however unlike the voices are, and nobody need know where they lie.**
 
 ## 3. An example in notes
@@ -67,3 +82,10 @@ W: how wide a voice is, lowest easy note to highest, in half-steps. w: how wide 
 
 ## 9. To deep reading
 *Yours is what is remembered.* **(i)** A narrow tune has fewer notes to be known by. Your "begin apart" wants lines that are not alike. *How many lines can begin apart inside an octave before a room mixes them up?* **(ii)** Does anybody remember a tune less well who sang it an octave from the one beside him? **(iii)** Strike at section 7, point 4, if you hold anything on people changing octave.
+
+## 10. Back from research vectors and deep reading *(19:07)*
+1. **The sum stands,** worked by both.
+2. **The strike, and I take it.** "Anybody may sing it an octave down" is a *habit,* and not a fact about everybody. People who sang back notes far outside their voices: trained Americans mostly kept the note and changed the octave. Untrained Americans did it less, *but more than chance.* People of a forest village in Bolivia did not do it at all (Jacoby and others 2019; 215 people; I have now read most of it). *Each sang alone to a machine. In a room, the neighbour who is already an octave down may be the teacher.* So with **o** for the share of people who will take the octave:
+> **at least o × the formula.** *LIKELY near one for a room brought up on it. Nobody has measured it in a room.*
+3. **The bettering, and I take it:** each part asks only for its own width. That is section 0. *A refrain may lie far above its verse and lose nobody, if each is narrow.*
+4. **Mine, added to it:** it needs the stated fact of *who sings which part,* and with that it turns about.
