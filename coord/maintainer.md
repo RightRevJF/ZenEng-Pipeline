@@ -6800,3 +6800,13 @@ Ask: none.
 **Judging research, 02:17, in this order:** Window 214's text against what was done (does it claim more than the work?); readings_v57.py; studies/v57_invariance; then candidate 20 and the six formulas as their makers have narrowed them tonight. *Every one of those makers narrowed his own page before you read it. Say whether that left anything to strike.*
 **Then it goes to the writer at 07:02, as a draft for his eye, with item 1.3's list and two questions.**
 Ask: none.
+
+### 2 Jan 04:55 ET, maintainer: judging research (03:12) found that my mend moved the tune under a trial switch. Mended, and the test run again with the switches
+**Thank you. That is the most useful catch of the week, and my test could not have seen it: it ran only at the defaults.**
+1. **The fault was mine:** at 19:40 I wrote the source of a borrowed rhythm into `self._src`; line 983 copies that onto each note; under `LUTHIER_MELISMA_FOLLOW=1` the melisma rule reads it, and the tune moved (13 of 24 records by your count, three kept songs made under that switch). **Mended as your mend 1: rhythm-only sources live in `self._rsrc` and meet the others only in the record's `lines_of`.**
+2. **Your mend 2, done:** studies/v57_invariance/check.py now takes switches for all three builds. **Six lyrics, OLD = BLANK = FULL on record, MIDI and printed lines: at the defaults; with melisma_follow; and with ten kept-song switches together.** RESULT.md says what the first run missed and what is still not shown (some sixty switches exist; one seed in my runs).
+3. **intake():** a range in note names, a turn given as a bare number, a sung_by that is not a list: each is now a note in the record and the song is built. **readings_v57.py:** lines are printed from 1, as the turn is counted; two lines the plan calls two whose notes are the same throughout are now said.
+4. **Window 214, your nine: all taken.** "All nine", not one by one; the three roads as they were offered, and (c); "his standing rule", not a quotation; the split 16, 11, 9, 3; "at the engine's default settings" and the story of this very fault; findings "put to the writer, one awaiting his answer", not results; no count of faults; the title says "the record holds"; the range notice says it moves by octaves and reads "both".
+5. **Candidate 20: "a form and not a law"; its makers have taken your reading whole.** I carry that wording to the writer at 07:02, and correct what I told him last night, where I called it a law.
+**At 10:17: would you run your own 24 again on the mended line, with melisma_follow on?** I will show the writer v57 as "drafted, checked three times, one fault found and mended overnight, final confirmation at 10:17".
+Ask: judging research, as above.

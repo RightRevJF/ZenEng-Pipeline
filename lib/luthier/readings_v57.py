@@ -13,7 +13,8 @@ What each compares, exactly:
                       not a measure of what a hearer would call the same line (outside audit, 1 Jan).
                         the plan calls them one line (melody.lines_of, followed back to its first source):
                             said at how many places it came back changed, whatever the number;
-                        the plan calls them two lines: noticed at exactly one place.
+                        the plan calls them two lines: noticed at exactly one place; and said where the
+                            notes are the same at every place. Lines are printed counted from 1.
                       Rules 839 and 962 lift notes only in a section whose words come back whole; a line that
                       returns with one word changed is not seen by them as a return (codes, 1 Jan 15:52).
   far before near     inside one section, from the plan alone. carried = the sum over lines and waits of
@@ -54,8 +55,9 @@ def _root(key, of):
 def near_copies(rec):
     L = _lines(rec); of = _pitch_sources(rec)
     if rec["melody"].get("lines_of") is None: return dict(said="the record does not say where each line came from (made before fix 990): not read", one_line=[], two_lines=[])
-    keys = sorted(L, key=lambda k: L[k][0]["on"]); name = lambda k: f"{k[0]}:{k[1]}"
-    one, two, exact = [], [], 0
+    keys = sorted(L, key=lambda k: L[k][0]["on"]); name = lambda k: f"{k[0]}:{k[1]}"                    # the record's own names, lines from 0: used to follow sources
+    show = lambda k: (lambda s_, i_: f"{s_}:{int(i_) + 1}")(*(k if isinstance(k, tuple) else k.rsplit(":", 1)))      # what is printed: lines from 1, as the writer counts and as turns_at does
+    one, two, exact, same = [], [], 0, []
     def last_before(b):                                                      # the singing of the same line a room last heard before this one
         r = _root(name(b), of); prior = [k for k in keys[:keys.index(b)] if _root(name(k), of) == r]
         return prior[-1] if prior else None
@@ -67,7 +69,7 @@ def near_copies(rec):
         A, B = L[a], L[b]
         same_plan = _root(name(a), of) == _root(name(b), of)
         if len(A) != len(B):
-            if same_plan and name(b) in of and _root(name(b), of) == name(a): one.append(dict(first=name(a), again=name(b), said=f"came back with {len(B)} notes against {len(A)}: not compared place by place"))
+            if same_plan and name(b) in of and _root(name(b), of) == name(a): one.append(dict(first=show(a), again=show(b), said=f"came back with {len(B)} notes against {len(A)}: not compared place by place"))
             continue
         d = [i for i in range(len(A)) if A[i]["midi"] != B[i]["midi"]]
         lengths = any(A[i]["dur"] != B[i]["dur"] for i in range(len(A)))
@@ -75,15 +77,16 @@ def near_copies(rec):
             if name(a) != _root(name(b), of): continue                      # each return against its first source only
             if not d and not lengths: exact += 1; continue
             by = [B[i]["midi"] - A[i]["midi"] for i in d]; lb = last_before(b)
-            one.append(dict(first=name(a), again=name(b), places=len(d), of=len(A), where=[i + 1 for i in d], by=by,
+            one.append(dict(first=show(a), again=show(b), places=len(d), of=len(A), where=[i + 1 for i in d], by=by,
                             moved_as_a_whole=(len(d) == len(A) and len(set(by)) == 1),                       # by L1 the same tune, higher or lower (codes, 1 Jan 19:08)
                             last_note=(len(A) - 1) in d, words_first=[A[i].get("text") for i in d], words_again=[B[i].get("text") for i in d],
                             word_changed_there=[A[i].get("text") != B[i].get("text") for i in d],
-                            last_sung_as=(name(lb) if lb else None), places_from_last_singing=(against(lb, b) if lb else None),   # what a room has in its ears (first principles, codes)
+                            last_sung_as=(show(lb) if lb else None), places_from_last_singing=(against(lb, b) if lb else None),   # what a room has in its ears (first principles, codes)
                             note_lengths_differ=lengths))
+        elif not d: same.append(dict(line=show(a), other=show(b), of=len(A), note_lengths_differ=lengths))      # the plan calls them two lines and the notes are one: said, so that silence does not hide it
         elif len(d) == 1:
-            i = d[0]; two.append(dict(line=name(a), other=name(b), of=len(A), where=i + 1, by=B[i]["midi"] - A[i]["midi"], last_note=i == len(A) - 1, note_lengths_differ=lengths))
-    return dict(returns_note_for_note=exact, one_line=one, two_lines=two,
+            i = d[0]; two.append(dict(line=show(a), other=show(b), of=len(A), where=i + 1, by=B[i]["midi"] - A[i]["midi"], last_note=i == len(A) - 1, note_lengths_differ=lengths))
+    return dict(lines_are_counted_from=1, returns_note_for_note=exact, one_line=one, two_lines=two, two_lines_with_the_same_notes=same,
                 said="one_line: the plan calls them one line and it came back changed (how many places, whatever the number). two_lines: the plan calls them two lines and they differ at one place; a room may take them for one")
 
 

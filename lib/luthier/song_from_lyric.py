@@ -445,9 +445,12 @@ def intake(L):
     singers comfortable only to C5); "says": one plain sentence of what the song says; "turns_at": where the writer says it turns, as "Verse 3:5" (lines counted from 1), or a list
     of such, or nothing: his reading, not a fact the engine finds. Mended 1 Jan on judging research's six points: every key that matches nothing, and every turn that names no
     line, gets a note; a kind matches only a name that holds the kind's word; a range is kept whoever sings, and put low note first; the three words are defined in the record."""
-    out = dict(sung_by={}, room_range=None, says=(L.get("says") or None), turns_at=(([L["turns_at"]] if isinstance(L.get("turns_at"), str) else list(L["turns_at"])) if L.get("turns_at") else None), notes=[],
+    ta = L.get("turns_at"); ta = None if not ta else [ta] if isinstance(ta, (str, int, float)) else list(ta) if isinstance(ta, (list, tuple)) else [ta]
+    out = dict(sung_by={}, room_range=None, says=(str(L["says"]) if L.get("says") else None), turns_at=([str(t) for t in ta] if ta else None), notes=[],
                meaning=dict(one="one voice sings the section", all="everyone present sings the section", both="one voice and everyone, in turn or together, within the section"))
-    sb = {str(k_).lower(): v_ for k_, v_ in (L.get("sung_by") or {}).items()}; used = set()
+    sb = L.get("sung_by") or {}
+    if not isinstance(sb, dict): out["notes"].append(f"sung_by is {sb!r}: not a list of section and who sings it; left blank"); sb = {}
+    sb = {str(k_).lower(): v_ for k_, v_ in sb.items()}; used = set()
     found = lambda name: next((k for k in ("pre", "verse", "chorus", "refrain", "tag", "bridge", "intro", "outro") if k in name.lower()), None)      # the kind's word really in the name: no fallback to verse
     for name, _ in L["sections"]:
         key = next((k for k in (name.lower(), base(name).lower(), found(name)) if k is not None and k in sb), None)
@@ -457,11 +460,13 @@ def intake(L):
         out["sung_by"][name] = v
     out["notes"] += [f"sung_by names {k!r}, which matches no section: left out" for k in sb if k not in used]
     rr = L.get("room_range")
-    if rr:
-        lo_, hi_ = sorted((int(rr[0]), int(rr[1]))); out["room_range"] = dict(range=[lo_, hi_], source="the writer")
-        if [lo_, hi_] != [int(rr[0]), int(rr[1])]: out["notes"].append("room_range was given high note first: put low note first")
+    try: pair = (int(rr[0]), int(rr[1])) if rr else None
+    except Exception: pair = None; out["notes"].append(f"room_range {rr!r} cannot be read as two MIDI numbers, low and high (B flat 3 is 58, C5 is 72): left blank")      # a bad field is a note in the record, never a lost song (judging research, 2 Jan 03:12)
+    if pair:
+        lo_, hi_ = sorted(pair); out["room_range"] = dict(range=[lo_, hi_], source="the writer")
+        if (lo_, hi_) != pair: out["notes"].append("room_range was given high note first: put low note first")
         if not any(v in ("all", "both") for v in out["sung_by"].values()): out["notes"].append("a room_range is given and no section is said to be for all or both: kept, and no notice about the room's range can be made")
-    elif any(v in ("all", "both") for v in out["sung_by"].values()): out["notes"].append("a section is for all and no room_range is given: none is supplied, and no notice about the room's range can be made")
+    elif not rr and any(v in ("all", "both") for v in out["sung_by"].values()): out["notes"].append("a section is for all and no room_range is given: none is supplied, and no notice about the room's range can be made")
     count = {name: len(lines) for name, lines in L["sections"]}
     for t in out["turns_at"] or []:
         m = re.match(r"^\s*(.+?)\s*:\s*(\d+)\s*$", str(t))

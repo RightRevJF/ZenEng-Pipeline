@@ -14,3 +14,17 @@ The record holds every note, the counts of builds made, living and killed by eac
 **What it does not show:** six lyrics are not every lyric; the pipelines beyond song_from_lyric.py (scores, songbook) were not run. `readings_v57.py` is imported by nothing (searched).
 
 Run it again: `python3 studies/v57_invariance/check.py <a worktree at cf1d4c56~1> . studies/v57_invariance/made_up_*.json`
+
+## Added 2 January 2027, 04:50 ET: what the first run missed, and the second run
+
+**Judging research (03:12, HOSTILE_v57_whole) repeated the test at four seeds (24 of 24 the same at the defaults) and then set the trial switch `LUTHIER_MELISMA_FOLLOW=1`, under which the records of lyrics 68, 70 and 72 were made. There the engine was NOT the same: 13 of 24 records changed, the tune itself in 9.** The cause was my mend of 1 January 19:40: the source of a borrowed rhythm was written into `self._src`, which line 983 copies onto each note, where the trial's rule for melismas reads it. My test ran only at the defaults and could not have seen it.
+
+**Mended:** rhythm-only sources are kept in a dict of their own (`self._rsrc`) and joined only in the record's `lines_of`. The test now takes switches (`V57_SWITCHES`), applied to all three builds.
+
+| Switches | Result, all six lyrics, OLD = BLANK and BLANK = FULL (record, MIDI, printed) |
+|---|---|
+| none | the same |
+| LUTHIER_MELISMA_FOLLOW=1 | the same |
+| ten together: MELISMA_FOLLOW=1, MELISMA_RATE=2, BAR_MEMORY=1, AGAIN_INSIDE=1, TITLE_FRESH=1, SPAN_OCTAVE=1, ECHO_ROOM=1, VERSE_CLOSER=apart, LOOP=chance, JUDGE_DERIVED=2 | the same |
+
+**Still not shown:** the other trial switches (there are some sixty), one seed only in my runs, and the steps after song_from_lyric.py.

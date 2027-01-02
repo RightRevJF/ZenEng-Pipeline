@@ -768,7 +768,7 @@ class Engine:
             ps = None
         return ps
     def build(self, rng):
-        lines = {}; prev = None; plans = {}; self._figs = None; self._runin = None; self._peaked = False; self._src = {}
+        lines = {}; prev = None; plans = {}; self._figs = None; self._runin = None; self._peaked = False; self._src = {}; self._rsrc = {}
         for name, opts in self.S.get("plans", {}).items(): plans[name] = rng.choice(opts)
         self._lh = self.draw_heights(rng) if self.S.get("line_heights") else None
         self._pre = {}
@@ -874,7 +874,7 @@ class Engine:
                     if r is not None and r[0][0] >= tm and (cap is None or r[-1][0] <= cap) and (lim_ is None or r[-1][0] - r[0][0] <= lim_) and (not self.S.get("again_inside") or r[-1][0] <= slot - (12 if self.LE else self.BREATH)) and all(b2 > a2 for a2, b2 in zip([t for t, _ in r], [t for t, _ in r][1:])):      # trial (again inside): a line sung again ends inside its own slot
                         r2_ = self.join(r, lines, k, sec, i) if x < bw["figure"] else None               # 929
                         if r2_ is not None: lines[(sec, i)] = r2_; prev = r2_[-1][1]; self.stats["818: a line sings an earlier line of its section again"] += 1; self._made[(sec, i)] = "818 again"; self._src[(sec, i)] = (sec, j); continue
-                        ons = [t for t, _ in r]; self.stats["818: a line takes an earlier line's rhythm"] += 1; self._made[(sec, i)] = "818 rhythm"; self._src[(sec, i)] = (sec, j, "rhythm only")      # 990, mended (judging research, 1 Jan 18:31): the source of a borrowed rhythm is written too, marked
+                        ons = [t for t, _ in r]; self.stats["818: a line takes an earlier line's rhythm"] += 1; self._made[(sec, i)] = "818 rhythm"; self._rsrc[(sec, i)] = (sec, j, "rhythm only")      # 990, mended twice (judging research, 1 Jan 18:31 and 2 Jan 03:12): the source of a borrowed rhythm is written too, in a dict OF ITS OWN. Written into _src it reached each note's "of" and, under the trial melisma_follow, moved the tune
             if ons is None and self.S.get("source_words") and self.S.get("stress_place") and self.later_sets(sec, i):      # trial (749.252): a line that will be sung again is drawn for every set of words it will carry: twelve draws by today's rule, one taken by the later sets' summed stress score
                 cs_ = [c_ for c_ in (self.rhythm(rng, sy, tm, slot, cap, hook=f"{sec}:{i}" in self.S.get("hooks", ())) for _ in range(12)) if c_ is not None]
                 if cs_: sc_ = [1.4 * self.later_score(c_, sec, i) for c_ in cs_]; ons = rng.choices(cs_, [math.exp(x_ - max(sc_)) for x_ in sc_])[0]; self.stats["749.252: a line that will be sung again drawn for every set of words it will carry"] += 1
@@ -981,7 +981,7 @@ class Engine:
             for n in flat:
                 n["u"] = n["on"] - self.line_start(n["sec"], n["line"])
                 if (n["sec"], n["line"]) in self._src: n["of"] = list(self._src[(n["sec"], n["line"])])
-        return dict(notes=flat, plans=plans, lines_made={f"{s_}:{i_}": v_ for (s_, i_), v_ in self._made.items()}, lines_of={f"{s_}:{i_}": list(v_) for (s_, i_), v_ in self._src.items()}), None      # 990 (v57, item 2.4): how each line of THIS build was made and, where it sings another, which; a record, it changes no note
+        return dict(notes=flat, plans=plans, lines_made={f"{s_}:{i_}": v_ for (s_, i_), v_ in self._made.items()}, lines_of={f"{s_}:{i_}": list(v_) for (s_, i_), v_ in {**self._rsrc, **self._src}.items()}), None      # 990 (v57, item 2.4): how each line of THIS build was made and, where it sings another, which; a record, it changes no note
     # ---- readings, gates, the pick
     def readings(self, notes):
         p = [n["p"] for n in notes]; iv = np.diff(p); bars = collections.defaultdict(list); BAR, BEAT = self.BAR, self.BEAT
