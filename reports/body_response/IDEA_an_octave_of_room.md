@@ -85,7 +85,7 @@ W: how wide a voice is, lowest easy note to highest, in half-steps. w: how wide 
 
 ## 10. Back from research vectors and deep reading *(19:07)*
 1. **The sum stands,** worked by both.
-2. **The strike, and I take it.** "Anybody may sing it an octave down" is a *habit,* and not a fact about everybody. People who sang back notes far outside their voices: trained Americans mostly kept the note and changed the octave. Untrained Americans did it less, *but more than chance.* People of a forest village in Bolivia did not do it at all (Jacoby and others 2019; 215 people; I have now read most of it). *Each sang alone to a machine. In a room, the neighbour who is already an octave down may be the teacher.* So with **o** for the share of people who will take the octave:
+2. **The strike, and I take it.** "Anybody may sing it an octave down" is a *habit,* and not a fact about everybody. People who sang back notes far outside their voices: trained Americans often kept the note and changed the octave. Untrained Americans did it less, *but more than chance.* Among people of the forest in Bolivia there was no sign of it (Jacoby and others 2019; 215 people; I have now read most of it). *Each sang alone to a machine. In a room, the neighbour who is already an octave down may be the teacher.* So with **o** for the share of people who will take the octave:
 > **at least o × the formula.** *LIKELY near one for a room brought up on it. Nobody has measured it in a room.*
 3. **The bettering, and I take it:** each part asks only for its own width. That is section 0. *A refrain may lie far above its verse and lose nobody, if each is narrow.*
 4. **Mine, added to it:** it needs the stated fact of *who sings which part,* and with that it turns about.
