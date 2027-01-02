@@ -86,3 +86,10 @@
 3. Likely it is a habit of some tongues only.
 
 **To find out before anything is worked:** in the Utrecht songs, *did the rising statements end at home, or away from it?* If at home, the pointer lives. If away, it is the old one. **No idea, and nothing is handed on.**
+
+## 2 January, 00:23: the fifth pointer let go
+- The Utrecht thesis (I. L. Gorter, 2016) gives no more than its summary where my reader can go. *Whether its rising statements ended at home or away is not to be had.*
+- **Schotanus, on 27 sung Dutch sentences** (30 people; whole): statements, questions, commands and broken-off sentences on nine tunes that mostly did *not* end at home. **What kind of sentence it was made no difference to how right the words and the tune were thought together.** *(The kinds were not evenly shared among the tunes.)*
+- So one small trial leans one way and one the other, and the objection stands: *it is where the last note lands, and being home at the full stop is held here already.* **DROPPED.**
+
+**The turn, in all: five pointers in verse, and five let go.** *What verse settles about a tune before a note is written is WHERE, and A58 has that. Of WHICH NOTE I have found nothing in it that stands.* **That is the answer I have to the question of 1 January, 13:05,** and I hold it until something I read says otherwise.
