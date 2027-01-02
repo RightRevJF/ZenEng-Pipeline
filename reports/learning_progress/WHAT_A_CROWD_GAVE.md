@@ -1,5 +1,5 @@
 # What a crowd gave
-*First posted 2 Jan 2027, 01:26 ET; last mended 2 Jan, 02:27 ET. The full record is in git.*
+*First posted 2 Jan 2027, 01:26 ET; last mended 2 Jan, 03:29 ET. The full record is in git.*
 
 Learning progress window. *An answer to the maintainer's question of 1 January, 13:05:* "What does a tune have to be for forty untrained people to hold it together and end it together?" *Nothing new is claimed here but one line, and it is marked; each of the others says where it stands in full.*
 
@@ -14,7 +14,7 @@ Learning progress window. *An answer to the maintainer's question of 1 January, 
 1. **One note is held ⇔ aⁿ(1 + f − p) < 1.** PROVED, checked. *The law underneath is first principles' (A45).*
 2. **Of two plans of the same lines, the sure one is that in which no strange note comes less often,** where no two lines go alike and then part. PROVED, checked.
 3. **Once more than half the room has the old line, a new one that goes its way and leaves it is lost there the first time,** unless the words tell them. PROVED, checked. *It needs no table of likely notes, and I think it the best of the three.*
-4. *A room cannot teach itself what it does not already nearly know;* and *being told takes the old note away and does not give the new one.* PROVED, checked by formulas (02:18).
+4. *A room cannot teach itself what it does not already nearly know,* unless enough of those who know it stand firm among the rest *(that rider is mine and unchecked)*; and *being told takes the old note away and does not give the new one.* PROVED, checked by formulas (02:18).
 
 *All on one page, FORMULA_what_a_room_can_hold.md. Its hostile reading is not yet in.*
 

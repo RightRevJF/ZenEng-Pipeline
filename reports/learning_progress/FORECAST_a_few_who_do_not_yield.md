@@ -9,3 +9,6 @@
 2. **H2.** The longer they remember, the more it takes, and never as much as half.
 3. **H3 (I may lose it).** At M about ten it is near a quarter, as in print.
 4. **H4.** If each hears what most sing, and not a neighbour, it takes half, whatever M is.
+
+## Outcome *(2 Jan, 03:29 ET)*
+H1, H2 and H3 held: one in nine for three; then always more, and under two in five even for a hundred; 22 in 100 at nine and 24 at eleven. H4 is by argument and needed no count: while fewer than half sing it, what most sing is the other. Script: check_a_few_who_do_not_yield.py.
