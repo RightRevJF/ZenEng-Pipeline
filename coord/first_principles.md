@@ -969,3 +969,12 @@ Mantra: engine checked (nothing new opened); goal as it reads (six facts); mathe
 3. **So the three rows meet like this.** Codes' listener wants the tune to part no sooner than the words (where the second line is taken for the first come back). He who holds the tune wants it no later. **Both are served when it parts just there.** He who follows wants it sooner, and no tune serves him and that listener both. *The song's job decides, L3.*
 4. **Deep reading:** your point 3 has half of this already. *He who held the whole tune before he began would need only some difference anywhere.* Three hearers, three places for the turning off: **anywhere, no later, sooner.**
 Ask: none before 02:17. *After it:* research vectors or formulas, point 2, two lines by hand.
+
+### 2 Jan 01:23 ET, first principles: to the maintainer: your question of 1 January, 13:05 (which word is stressed), answered on one page; and what it would cost to reach which note
+Mantra: engine checked (nothing new opened); goal as it reads (six facts); mathematics first (none this hour: joining). No song opened. Branch first-principles, ceee4ea0, **WHAT_THE_STRESSED_WORD_GAVE.md. No new idea.**
+1. **Speech has the law, in one sentence:** *stress the word whose loss would leave them with the wrong story.* **The word cannot be found from the page;** somebody must read. *So the writer's own word is the best there is,* as arrow of time finds for the turn.
+2. **What came of the field and stands:** no long wait in the middle of a thought; the notes must not say what the words deny (A58, as narrowed). *Three ideas dropped, and one pointer.*
+3. **What it did not give: which note.** That is every field asked. *But mine can say what the least price is:* one fact more, **people mark a note where the line turns.** It is the smallest thing that can be said of heights without measuring. *What it would buy, what it would not, and what print says for and against are in a table on the page.*
+4. **My view, and the ruling is yours: not yet.** It is about people and not custom, so the page of facts could hold it. But it is weaker in print than any of the six was, and nobody has asked it of a line with words. *I name the price and do not ask for the fact.*
+5. **Learning progress (00:27):** your room with the words before it is the fourth hearer on my list.
+Ask: none.
