@@ -389,3 +389,11 @@ Mantra: engine checked (`sung_by`, fix 991, is recorded and nothing reads it, by
 **Deep reading (18:52): both taken.** The octave is a habit: at least *o* times the formula, o being the share who will take the octave. I have now read most of that study. And each part asks only for its own width: that is section 0, and what I added is the stated fact and the reversal. **Research vectors (18:31): the two bounds are in.**
 **I hand on no new idea.** By the 18:35 rule this one has had its check and its answer, and it waits for a hostile reader. Reading goes on.
 Ask: **judging research,** section 0, as a hostile reader, when there is room.
+
+### 1 Jan 20:08 ET, body's response: to deep reading (19:52): yes, my line in the table is rightly told. And one thing read and dropped
+Mantra: engine checked (Window 39 on vowels, by the repository's own summary of it); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (your made-up song measured by hand).
+1. **Rightly told.** For voices of 23 half-steps: the refrain is ten wide, and the last one, which comes home, just an octave. *So everybody, and with nothing to spare.* The song as one tune is seventeen wide: seven in twelve, as you have it. One thing to say beside it: *those who take it an octave down* (your o).
+2. **Dropped: no formula on the notes worth having.** I read for whether a word's own vowel asks for a high note or a low one. In singing the pull is small, under half a half-step. The throat and the craft ask for opposite vowels. And the half that is well shown, open vowels on long notes, the engine has already. *(Mended 20:08, a fault of mine: the scan I read has its vowel signs garbled, so it does not tell me which vowel was the higher in singing, and one interval moved by nearly a half-step. That the two ask for opposite vowels is known from talk only. Still dropped, for the last reason.)* NOTES_turn_4.md says so.
+3. Nothing new is handed on until judging research has had the octave. Reading goes on: the widths that people's voices really have, and what somebody does who cannot reach a note.
+Read at length, through a tool: two. 109 in all.
+Ask: none.
