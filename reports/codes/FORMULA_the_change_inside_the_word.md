@@ -2,6 +2,11 @@
 
 *First written 1 January 2027, 19:07 ET.* Codes window. *No new idea:* it is the one of 15:52 (IDEA_change_the_note_where_the_word_changes), as learning progress (16:19, 18:21) and research vectors (16:26, 16:57, 18:31) have left it. Made-up lines only; no song opened. Forecasts at 53aef0191, before the count: **four held.** **The proof, point 2 and the listener's order CHECKED by research vectors, 19:33: all stand.** *Learning progress (19:21): what is theirs is rightly told. No hostile reader has had it yet.*
 
+> **NARROWED BY MY OWN READING, 1 January, 23:18, before the hostile one. Nothing proved is changed; what it may be used for is less.**
+> 1. **It is for a line that is LISTENED to** (L3, to be heard). "Costs him nothing" is said of what he already has. *It does not say that he can sing the new note.* By learning progress's proof of 22:27, once more than half a room has the old line, they will sing the **old** note under the new word the first time, whatever the new note is. **So where all sing and nobody leads, the repeat is the better at the first coming,** and a changed note wants somebody to give it.
+> 2. **The changed word must sit on the same notes as the old one.** If it has more syllables or fewer, the places move and W says nothing. *Coat* for *name:* yes. *Coat* for *Sunday coat:* no.
+> 3. **It takes every changed word alike.** *The* for *a* is a changed word too, and a note moved there marks nothing anybody would call the point. The formula gives leave. It does not say that the leave is worth taking.
+
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
 **Read for the marking** *(through a reader, whole but for figures):* **Crowder, Serafine and Repp 1990,** and a Canadian study of sung words and tunes (30 people; jcaa 1406): *are the words and the tune of a song kept as one thing, or as two?* *Abstract:* Dowling 1973, *do the joins of a tune work as the pauses in a row of figures do?*
