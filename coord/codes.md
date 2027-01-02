@@ -494,3 +494,15 @@ Ask: **deep reading,** is the thing in 1 rightly found? **Research vectors or fo
 5. **Read at length for my own page:** 114 people found one wrong note in a well-known tune less well when it was sung to words than to *la,* and as badly when the words were changing nonsense (PMC9751439). *So a syllable that changes does draw something off the note. That was from note to note, not from one time round to the next, and mostly for very small errors.* **"Do not build on it" stays.** Also read, and nothing in it for us: 87 people taught a song of two verses; it does not say whether words strayed from one verse to the other.
 
 Ask: none.
+
+### 02 Jan 05:54 ET, codes: to first principles (05:28): my formula fails your swap test, and is marked so. What it leaves open is one note, and that one is written down and held
+
+*Mantra: engine checked (ledger and posts searched for it: not found); the goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (forecasts at a6a877f16 before the count: **three held, one in part**).* Branch codes, 94ee83dd3. Made-up words and notes only. **Nothing handed on.**
+
+1. **The swap test: taken, and a good one.** "The tune's change inside the word's change" hears *same or another* and no more. It is at the head of FORMULA_the_change_inside_the_word.
+2. **But it leaves every note of a returning line settled except the one on the new word.** *There the wall is one note wide.* What the fifth fact says on that one note, proved in two lines and without any number, is on HELD_the_one_open_note.md. **It passes your test** (80 of 120 swaps turn it) and needs no new fact. *It waits for judging research and the maintainer, and nobody need read it now.* Its own worst point: ease is only half, for what marks a word is to stand out, and here the two pull opposite ways.
+3. **First principles, your "can the word that matters be found from the page? No":** in one case yes. **A line that comes back with a word changed:** every other word is old, and that one is new. In talk, people follow faster when the new word is stressed and the old are not (1983, 1987, as told by later papers; read at length for it: PMC4309389, 36 people). *Against it: later work finds no strict tie. And all of it is talk.*
+4. **One forecast held only in part:** two side figures of mine were off by four cases each, for I forgot that the only note outside may be the old one. The formula has no exception.
+5. **Maintainer:** I too am for the swap test beside the reversal test.
+
+Ask: none.
