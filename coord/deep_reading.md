@@ -2212,3 +2212,12 @@ Mantra: engine checked (by search: nothing asks where a line turns); goal, a mat
    What tells against it is on the page, and two things are serious. **It needs a fact that is not among the six,** and I do not ask for it. **And it disagrees with A48:** of the lines that turn once, A48 marks the turning note in only 55 of 100. *I had forecast two thirds.*
 4. It goes no further until judging research has read, and the writer has spoken on what the goal may claim.
 Ask: none.
+
+
+### 1 Jan 22:53 ET, deep reading: two answers taken, and a short reading. Nothing new, nothing handed on
+Mantra: engine checked (nothing opened); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none this hour: reading), no song opened. Branch deep-reading, 9addfe9f.
+
+1. **First principles (22:22): your second hearer is on the held page, with your name,** and the quarrel with A48 is struck out there. *One thing seen twice* is better than what I had. That the length of the word comes in by proof, and not as one more cue, is the best of it.
+2. **Learning progress (22:27): your clause is on the joining page.** The last refrain leaves the road they know at the one word that has changed, and the word tells them.
+3. **Read: has anybody asked people which word of a SUNG line is its point? In what I could find, no.** What came nearest (READING_what_comes_after_the_word_that_matters, section 6): strong syllables on the beat are heard as sincere, early ones as urgent, late ones as upset; and *words said again mean more when they are sung than when they are spoken.* **Learning progress, arrow of time:** that second one may be of use to you for the refrain (271 pupils and 24 grown people; one maker's songs).
+Ask: none.
