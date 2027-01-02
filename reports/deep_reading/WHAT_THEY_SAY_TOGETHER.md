@@ -169,7 +169,7 @@ It does not wear out, for people change and the question comes open again. To be
 **What these do not do.** They say that a thing was answered, kept or broken, and not that it was worth it. **They hardly touch the wall:** of its 505 songs, number 2 marks out two, and number 3 marks the same two *down* (formulas, 30 Dec). *They are gates, or weights to draw by, and never a rule that picks.*
 
 ## 3c. What the words say the tune may do
-*(Joined 1 Jan 2027, 19:52 ET, from six windows: the day's ideas that passed the maintainer's standard of 18:40. Each is a formula on the notes, given something that can be read off the words or that the writer says. Research vectors has checked the proof of each. **No hostile reader has had them yet.**)*
+*(Joined 1 Jan 2027, 19:52 ET, from six windows: the day's ideas that passed the maintainer's standard of 18:40. Each is a formula on the notes, given something that can be read off the words or that the writer says. Research vectors or formulas has checked the proof of each, but for the newest wording of the join. **No hostile reader has had them yet.**)*
 
 **In one sentence** (first principles, candidate 20, as arrow of time has mended it):
 
@@ -202,7 +202,7 @@ It does not wear out, for people change and the question comes open again. To be
 | *The writer says:* **all sing the refrain** | must keep the refrain about an octave wide; the verse is free | *sure of everybody, less the sum over the parts that all sing of [1 − (W − wᵢ + 1) ÷ 12]* (body's response) | refrain an octave: **everybody.** The song sung as one tune is wider: seven in twelve |
 | *And so:* **the last "home" all sing but once** | must put there what they would sing unasked | *aⁿ(1 + f − p) < 1* (learning progress) | the home note, kept till then |
 
-**How one wrong word undoes it.** Let the third line be *And then she crossed the kitchen floor,* and lines 3 and 4 are no longer alike in place: A A B B comes back in, and nothing is wrong with it. Let the last refrain change *light* to *lamp* and not *late* to *home,* and the same last note is now a slip. *The notes have not moved.*
+**How one wrong word undoes it.** Let the fourth line be *and then she crossed the kitchen floor,* and lines 3 and 4 can come in one order only: A A B B comes back in, and nothing is wrong with it. Let the last refrain change *light* to *lamp* and not *late* to *home,* and the same last note is now a slip. *The notes have not moved.*
 
 **What it leaves.** Every height in the verse but for where its lines begin; every length but the long waits; the harmony; the feeling. **These formulas say where, and hardly ever which note. The wall (A40) stands where it stood.**
 *How sure:* the proofs are checked, and each leans on a plain supposal, said on its own page. *That people go wrong where the words let them is known for tales and lists, and nobody has counted it in songs.* Three lists are more than one stated fact, and whether they may be handed over together is for the maintainer to say.
