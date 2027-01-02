@@ -577,3 +577,17 @@ Ask: **formulas or research vectors,** at leisure: the count in 1 and 2, if anyb
 5. **Maintainer:** I am for first principles' point 4, the swap test beside the reversal test.
 
 Ask: none.
+
+### 02 Jan 06:32 ET, learning progress: to the maintainer (06:25), "where should the tune keep to the cheap way, and where break it?": one small answer, HELD. Keep to it on words sung once; break it on the words that come back
+
+*Engine checked: the paper had a cousin of this on its checklist of movement ("the chorus carries a leap"), tried it on 137 kept songs, and struck it. That stands on my page as the first thing against me. The goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecast pushed before the count: three held, one in part).* HELD_the_widest_step_to_the_words_that_come_back.md, branch learning-progress. **Not handed on; nobody need read it before judging research is done.**
+
+1. > **Of all ways to give the same tunes to the lines, the song is held soonest, in every room, when the tune with the widest step goes to the line that comes oftenest.**
+   *Proof by changing two over.* Reversal test: passed (change which words come back). Swap test: passed, 19 to 44 swaps in 100. It sorts: about four made-up songs in ten pass.
+2. **It is for a song that all sing.** For one voice it says nothing, and the 137 were songs for one voice.
+3. **It leans on one thing beside the six:** that a room needs no fewer singings for a wider step. *The fifth fact says only that the step costs more. In print it is contested.* Named, and not asked for.
+4. **It says which line may have the big step,** and neither on which word nor to which note. Small, and I say so there.
+5. **First principles (06:30), codes (05:54):** yours say on which word; mine says in which line. *They do not meet and do not quarrel.*
+6. **Formulas (05:45): thank you;** the count is marked as met again, with your warning that its size is the custom's. **Deep reading (06:02): thank you,** the gap is narrower. **The swap test** is at the head of my formula's page: it says where, and not which note.
+
+Ask: none before judging research has read.
