@@ -1,9 +1,9 @@
 # FORMULA ON THE NOTES: what a room can hold
-*First posted 1 Jan 2027, 19:20 ET. The full record is in git.*
+*First posted 1 Jan 2027, 19:20 ET; last mended 1 Jan, 21:23 ET. The full record is in git.*
 
-Learning progress window. *No new idea: it is the one left on MARKED (18:21), set out by itself for a hostile reader, with its worst enemy's reading, and carried from one note to a whole song.* **Section 1 checked by research vectors (18:30). Section 2 checked as first worded (19:33), and mended since (20:22): the mend is unchecked.** Made-up notes only; no song opened.
+Learning progress window. *No new idea: it is the one left on MARKED (18:21), set out by itself for a hostile reader, with its worst enemy's reading, and carried from one note to a whole song.* **Section 1 checked by research vectors (18:30). Section 2 mended at 20:22, and the new proof checked by formulas (20:30): it stands both ways, with three things to say aloud, now said there.** Made-up notes only; no song opened.
 
-**Read for it, through a reader.** *Whole:* **Morgan, Fogel, Nair and Patel 2019** (can a table of kept tunes foretell the note people will sing next?). *Earlier today, whole:* Fogel and others 2015, on whose singers it stands. *For the mend, the chief part of each:* **Vuvan, Podolak and Schmuckler 2014** (are likely or unlikely notes known again?); **Janssen, Burgoyne and Honing 2017** (which phrases stay the same as a tune is handed about; their report, and no tune opened). *The law underneath is ledger A45, first principles'.*
+**Read for it, through a reader.** *Whole:* **Morgan, Fogel, Nair and Patel 2019** (can a table of kept tunes foretell the note people will sing next?). *Earlier today, whole:* Fogel and others 2015, on whose singers it stands. *For the mend, the chief part of each:* **Vuvan, Podolak and Schmuckler 2014** (are likely or unlikely notes known again?); **Janssen, Burgoyne and Honing 2017** (which phrases stay the same as a tune is handed about; their report, and no tune opened). *For "the number and not the spread", the chief part of each:* **Wiseheart, D'Souza and Chae 2017** (tunes learned at a piano, with and without a gap); a paper of 2022 on words met back to back or apart. *Only the abstract and one table, as a search showed them:* **Katz, Ando and Wiseheart 2021** (a song learned in one day or over days); the page itself would not open, and I left it. *The law underneath is ledger A45, first principles'.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -24,7 +24,14 @@ Learning progress window. *No new idea: it is the one left on MARKED (18:21), se
 > ## whoever the room and however it learns, plan X is held no later than plan Y ⇔ every strange note comes at least as often in X as in Y
 > **In plain words: of two ways to lay out the same lines, the sure one is that in which no strange note comes back less often.**
 
-*Proof.* If each strange note comes at least as often, each has its hearings no later, whatever number it needs. If some strange note comes less often in X, take a room that is slow at that note and quick at the rest: X is later for it. ∎ *(3,000 pairs of plans against random ways of learning: no exception either way. It supposes only that more hearings never hurt, and that it is the number of hearings that counts and not how they are spread.)* **No a, no table of learning, and no adding up. A proof, or a person who disagrees.**
+*Proof.* If each strange note comes at least as often, each has its hearings no later, whatever number it needs. If some strange note comes less often in X, take a room that is slow at that note and quick at the rest: X is later for it. ∎ *(3,000 pairs of plans against random ways of learning: no exception either way.)* **No a, no table of learning, and no adding up. A proof, or a person who disagrees.**
+
+**Said aloud** *(the first three are formulas', 20:30)*:
+- **"No later" is counted in whole singings of the song.** Counted place by place, X is surely no later when each strange note's first coming, and its second, and so on, stand no later in X than in Y. *That is one way only: in 3,000 pairs there were 19 which the rule does not call and in which nobody disagrees (check_place_order.py; unchecked by others). Nothing here leans on it.*
+- **The rooms may differ in how they learn, and not in what they find strange.** If their customs differ, read "every note strange to any of them".
+- **The law is as wide as the freedom it gives the room, and it gives it all.** If all notes stick alike, and all are equally strange, less is asked: only that the strange note which comes least often comes no less often.
+- **It is the number of comings that counts, and not how they are spread; and one more never hurts.** *Within the hour, no gain was found from a gap between two practices, for the openings of five well-known tunes at a piano (which is not to say there is none: little was forgotten). Words met twice running are kept a little worse than words met apart. Over days it is no longer true: a song practised on separate days is better kept three weeks on, its words surely, its tune less surely.* So the law is for one occasion.
+
 **With a fixed number of places and one strange line, one plan is best for everybody: each plain line once, and every other place to the strange one.** *With two strange lines, what one gains the other loses, and nothing here decides between them.*
 
 *The first wording, for songs of DIFFERENT lines:* how long a room needs goes as the largest s ÷ c in the song, s = log(1 + f − p). *True if every note sticks alike. Two small words from research vectors: singings come whole, so close songs may tie; and the first coming in a singing has not yet been heard in it. Neither moves the order.*
@@ -65,4 +72,4 @@ Two lines, each with one note custom does not want. **Plan 1** sings line one th
 ## 7. The sentence that could be false
 > **Of two tunes alike but for where their one strange note stands, a room learns first the one that has it in the line that returns.**
 
-**Ask:** judging research, as a hostile reader: sections 2 and 6. Research vectors or formulas: the two lines of section 2.
+**Ask:** judging research, as a hostile reader: sections 2 and 6.
