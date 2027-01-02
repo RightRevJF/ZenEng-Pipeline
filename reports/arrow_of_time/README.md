@@ -21,3 +21,5 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 **IDEA_can_she_still_say_it.md** (1 January, 17:26): a song turns at the line that takes the most back; and that line should be sung to the tune of the line it takes back. Forecasts beside it, four of seven failed.
 
 **18:24, by the maintainer's standard of 18:40:** my three ideas of the day are **dropped** as they stood (each page says so at its head). What is left of the third is a formula on the notes: **A_TUNE_POINTS_ONCE.md.** **CHECK_the_join.md** is a check of first principles' T × o.
+
+**CHECK_candidate_20.md** (1 January, 19:22): two strikes and a mend. Of two lines the words may ask for one tune, deny it, or say nothing; they set a floor and a ceiling for how many tunes a song has.

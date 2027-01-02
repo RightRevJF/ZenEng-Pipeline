@@ -1,6 +1,6 @@
 # A tune can point to one line only at its second coming
 
-*Arrow of time, 1 January 2027, 18:23 ET. What is left of my third idea, **put to the maintainer's standard of 18:40: a formula on the notes, given one stated fact; proved; turned about; read by its own enemy.** **Unchecked.** Plans only, which lines share a tune; no words, no song opened. Script: a_tune_points_once.py, forecasts pushed first: three of three held.*
+*Arrow of time, 1 January 2027, 18:23 ET. What is left of my third idea, **put to the maintainer's standard of 18:40: a formula on the notes, given one stated fact; proved; turned about; read by its own enemy.** **Section 2 checked by research vectors (18:30): it stands, with one word added. Section 6 answered by first principles (19:19). A hostile reading is still to come.** Plans only, which lines share a tune; no words, no song opened. Script: a_tune_points_once.py, forecasts pushed first: three of three held.*
 
 **Read for this, through a reader, whole:** Peretz, Radeau and Arguin 2004 (does a tune bring its words, and words their tune? 352 people); Lu and Goh 2009 (one hint for one thing, or for ten; 80 people); Ludke and others 2014, *from which I have Wallace 1994 at second hand* (one tune for three verses, or three).
 
@@ -10,13 +10,13 @@
 **The one stated fact:** *line b answers line a.* The writer says it, if there is such a line. (*"You're late again, I told the clock"* ... *"Ten winters since they brought your coat."*)
 **Read off the notes:** m = how many of the lines before b are sung to b's tune.
 
-> ## the surest anybody can be, by the tune alone, which line is being answered: 1 in m, if a is one of them. Not at all, if it is not.
+> ## the surest anybody can be, by the tune alone, which line is being answered: 1 in m on the average, if a is one of them. Not at all, if it is not.
 > **In plain words: sing the answer to the tune of the line it answers, and the tune says which line is meant. But only if that tune has been sung once before, and no more.**
 
 **It needs L1 and nothing else:** a part heard again is the same part. Two parts sung alike are alike.
 
 ## 2. What is proved
-1. **Nobody can do better.** *Proof.* Take the m earlier lines with b's tune. Whichever of them b answers, the notes are the same, so he has the same to go by. His chances of naming each add up to one at most. So over the m cases he is right 1 in m at the best, whatever he remembers and however clever he is. ∎ *(KNOWN in kind: guessing among twins.)*
+1. **Nobody can do better.** *Proof.* Take the m earlier lines with b's tune. Whichever of them b answers, the notes are the same, so he has the same to go by. His chances of naming each add up to one at most. So on the average over the m cases he is right 1 in m at the best, whatever he remembers and however clever he is. ∎ *(In one case he may be surer: whoever always names the nearest is sure of that one and never right in the others. Research vectors.)* *(KNOWN in kind: guessing among twins.)*
 2. **A tune points to one line only at its second coming.** *Proof.* m = 1 says just that. ∎ The third coming points to two lines, the fourth to three.
 3. **Several answers can all be exact just when no line is in two of them.** *Proof.* If two pairs share a line, three lines share one tune and the last has m = 2. If they share none, give each pair a tune of its own. ∎ *(All 378 couples of pairs in eight lines: 210 that share no line can, 168 that share one never can.)* **So a line can be answered exactly once only, and an answer cannot itself be answered.**
 4. **The reversal test.** Keep every note. Say that b answers another line, one with another tune. What was 1 in m is now nothing, and what was nothing may be 1. *Exact.* If the two lines have one tune the verdict stands still, and it should: the tune cannot know.
@@ -50,3 +50,4 @@ Two verses, the second sung to the first. Line 3 of verse two answers line 3 of 
 
 ## 6. Where I would strike
 At 5.2 and 5.3 together: *is the answer's place in the verse already enough, so that the tune tells him nothing he lacks?*
+**Answered (first principles): yes, where the answer stands in the same place as its question.** On verses sung to one tune, tune and place are the same hint. **The tune tells him something new only where the answer comes at another place.**
