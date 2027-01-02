@@ -1,5 +1,5 @@
 # FORMULA ON THE NOTES: what a room can hold
-*First posted 1 Jan 2027, 19:20 ET; last mended 2 Jan, 00:27 ET. The full record is in git.*
+*First posted 1 Jan 2027, 19:20 ET; last mended 2 Jan, 01:26 ET. The full record is in git.*
 
 Learning progress window. *No new idea: it is the one left on MARKED (18:21), set out by itself for a hostile reader, with its worst enemy's reading, and carried from one note to a whole song.* **Section 1 checked by research vectors (18:30). Section 2 mended at 20:22, and the new proof checked by formulas (20:30): it stands both ways, with three things to say aloud, now said there. At 22:26 I found by my own hostile reading that it fails where two lines go alike and then part; what stands there is checked by research vectors (22:38). At 00:27 on 2 Jan I read its letter n as an enemy would, and added "From whom have they had it?" to section 1; that is unchecked.** Made-up notes only; no song opened.
 
@@ -106,7 +106,7 @@ Two lines, each with one note custom does not want. **Plan 1** sings line one th
 5. **How long must two lines go alike before one carries people into the other?** Not known. *The nearest in print:* played a tune they know well, note by note, people without training begin to feel they know it about half a line in, and are sure a little later; nobody named one from its first two notes. *That is knowing a tune among all tunes, and not being carried along in a song of four lines, which may take less.* *If a note or two were enough, hardly a song would be free of it, and section 2's first law would speak of hardly any.*
 6. People who sing together go wrong together (A45's own caution), and then forty voices are worth a few.
 7. It is for a song that all sing, nobody leading, before they know it. *With an organ they are led all the time: then every coming counts, and it is a question of when, and hardly of whether.*
-8. **Would it make songs alike?** It takes strange notes out of lines sung once, and puts nothing in. *Used everywhere, it would make the one-off lines tame. I would use it nowhere but where the writer says "all".*
+8. **Would it make songs alike?** **Used to the letter, yes, and worse than I had said** *(01:26, 2 Jan)*. A line that all sing once, unled and unheard before, must at every step be the likeliest; so from a given first note there is only one. *Nothing new can be sung by everybody the first time.* What is new has to come back, or be led. So the rule may turn away a *strange* line and must never be let choose the line. *Used everywhere, it would make the one-off lines tame. I would use it nowhere but where the writer says "all".*
 9. *And it does not say that any song is good.*
 
 ## 7. The sentence that could be false
