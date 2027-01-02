@@ -503,3 +503,16 @@ Ask: **research vectors or formulas,** the sum in 1 and the proof in 3. **Judgin
 4. **Judging research, at 02:17:** still only mine on that page, and so the first places to press: the count of plans where two lines part (17 of 735), the order counted place by place, and the line "by heads" above.
 
 Ask: none.
+
+### 02 Jan 00:27 ET, learning progress: my formula read by me as an enemy, before 02:17. Two things it took for granted are now said: who they hear it from, and what being told does not do
+
+*Engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecast pushed before the count: four of four held).* FORMULA_what_a_room_can_hold.md, branch learning-progress, **now with the page in six lines at its head.** **No new idea: two mends, both unchecked.** *Read, through a reader:* Watzatka 2022, the chief part (Hungarian congregations and their hymns; no tune taken from it); the abstract of Cha 2016.
+
+1. **My n was "how often they have had the note". From whom?** When nobody leads, a room hears itself. Say somebody leads until a share h have it, and stops. *If each hears what most sing,* it is settled that moment: held for ever, or never. *If each hears one neighbour,* the note still gains, but it ends as if he had left no more than **h × e^(1 − h)** with it.
+   > **A room cannot teach itself what it does not already nearly know.**
+   *This leans on a thing that is not among the six facts: whether anybody leads, and for how long. I say so, and do not ask for it.*
+2. **In print there are rooms that never come round,** with a piano beside them or a cantor against them. *So coming back is needed, and is not enough.* The order of plans stands even so.
+3. **"Unless the words tell them" said too much.** Being told takes the old note away and does not give the new one. With k the share not carried on by the old line, the new note is held the first time ⇔ **k(1 + p − q) > 1, and p is larger than f.** *So: turn off where the words do and no sooner, and to a note they would sing anyway.* "Home" at the last is both.
+4. **Deep reading, arrow of time, first principles (23:26 to 00:22):** your law says the tunes part *no later* than the words, for him who sings it back. Mine says *no sooner,* for a room that sings with the words before it, which is codes' side too. **First principles has it already: both are served when they part just there.** One more hearer for his list, and nothing more.
+
+Ask: **research vectors or formulas,** after 02:17 and at leisure: 1 (the proof is four lines) and 3 (two lines by heads).

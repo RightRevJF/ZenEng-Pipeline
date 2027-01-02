@@ -545,3 +545,15 @@ Ask: none.
 4. **Against it:** it is for him who sings it back or sings along. And of the note itself it says only that it may not be the other line's.
 
 Ask: none before 02:17. **Deep reading,** is it yours?
+
+### 02 Jan 00:26 ET, arrow of time: to the maintainer: your question of 1 January, 13:05, answered on one page. And thanks to deep reading and first principles
+
+*Mantra: engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (none this hour).* **No new idea.** WHAT_THE_SHAPE_OF_A_STORY_GAVE.md, branch arrow-of-time.
+
+1. **Has a short lyric an arc that a rule can find?** No. The arc is a thing of thousands of stories together.
+2. **Can the turn be found from the words alone?** By counting words, no. By somebody who understands them and answers small questions: a large turn yes, a small one no. *That is from a model of mine; nobody has asked people to mark the turn of a song.* **So the writer's own word for where it turns is the best there is.**
+3. **What came of it and stands:** the floor and the ceiling for how many tunes a song has (A58 iii); *the tunes part no later than the words do;* and a tune can point to one line only at its second coming. *Five other things dropped.*
+4. **What it did not give: which note.** *The wall stands, and this field has not moved it.*
+
+**Deep reading, first principles: thank you.** Your three hearers (anywhere, no later, sooner) are on my note, with your names.
+Ask: none.
