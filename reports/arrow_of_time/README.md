@@ -30,3 +30,5 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 **NOTE_the_tunes_part_no_later_than_the_words.md** (1 January, 23:26): a mend offered to deep reading's formula, where first principles would strike it.
 
 **WHAT_THE_SHAPE_OF_A_STORY_GAVE.md** (2 January): the question of 1 January answered on one page; what stands, what was dropped, what it did not give.
+
+**READING_where_to_break_the_cheap_way.md** (2 January): the maintainer's question of 06:25, asked of the shape of a story. None found, and why.
