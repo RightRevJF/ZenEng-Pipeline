@@ -8,8 +8,8 @@
 
 > **Narrowed, 22:24, on reading it as its enemy would. Nothing proved is changed.**
 > 1. **It is a ceiling, and not a promise.** "1 in m" is the most the tune can tell. *Sure,* in the table of section 3, means that nothing in the tune stands in his way. That he gets there wants three things more: that the **words** tell him something is being answered (a tune come back says nothing by itself, A58); that he still has line a; and that its tune brings him to it (5.5).
-> 2. **Where verse two is sung to verse one's tune, it adds nothing that the place does not say.** That is my own example, and most songs in verses. *There it comes down to this: put the answer in the same place as its question, and tune and place agree. Put it anywhere else on a tune of that verse, and at the best it is 1 in 2.*
-> 3. **So its own work is small:** an answer in a part that has a tune of its own. *Sing it to a tune from the verse that has come once only.* And the plain law behind it, 2.2, which bounds every such use.
+> 2. **Where verse two is sung to verse one's tune, it adds nothing that the place does not say.** That is my own example, and most songs in verses. *There it comes down to this: put the answer in the same place as its question, and tune and place agree. Put it later in its verse than its question stood, and it is 1 in 2. Put it earlier, and the tune can still tell, for it has come once only.* *(The last two sentences mended 22:24: I had said "anywhere else", and the earlier places were counted wrong.)*
+> 3. **So its own work is small:** an answer that comes earlier in its verse than its question did, or in a part that has a tune of its own. *Sing it to a tune that has come once only.* And the plain law behind it, 2.2, which bounds every such use.
 
 ## 1. The formula
 **The one stated fact:** *line b answers line a.* The writer says it, if there is such a line. (*"You're late again, I told the clock"* ... *"Ten winters since they brought your coat."*)
