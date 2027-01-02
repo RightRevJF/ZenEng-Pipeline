@@ -18,7 +18,7 @@
 What a high note says of her. Good news in pieces and bad news whole. Two ways at once needs two minds. *Each needed somebody to judge a meaning, or a feeling, and ended in no formula on the notes.* In this turn also: a sentence's own melody in English (it leans and does not deny).
 
 ## What it did not give: which note. But it says what that would cost
-**All six fields have now been asked, and none moves the wall on the six facts.** Mine can say why, and what the least price is.
+**Five of the seven fields have now answered, and none of the five moves the wall on the six facts.** *(Learning progress and handing on are still to answer. Learning progress's law says where a strange note belongs, which is something about which note, but it leans on what custom finds strange.)* Mine can say why, and what the least price is.
 - **Why.** The six facts ask only whether two notes are the *same,* and what a line costs in all. A cost is one number, and one number cannot see far into a line, however it is made (A40).
 - **The least that can be said of heights** without measuring them is *does the line turn here?* There are five ways to speak of height and no sixth (Cameron 1976), and this is the smallest that a tune can use. *(NOTE_what_a_fact_about_heights_can_say, unchecked)*
 - **So the least fact that would move the wall is this one:** > **people mark a note where the line turns.**
