@@ -1,6 +1,6 @@
 # What the body gives us
 
-*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 20:08. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
+*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 21:10. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
 
 ## The short answer
 **A middle: no.** Nothing measured in people gives us one that holds up.
@@ -57,7 +57,7 @@ The voice has an easy place. It takes the least push to make a sound there, and 
 *The first three stand on a page of their own, IDEA_the_throat_has_a_home. Deep reading bettered it and I struck at the bettering.*
 
 **10. How many can sing a tune at all. The arithmetic is checked.**
-An octave off is the same tune, so anybody may sing it an octave down. *From that it follows that a tune an octave narrower than people's voices can be sung by everybody, in any key.* For voices a little under two octaves, which is what students had, that means a tune of about an octave. **Every half-step beyond it can cost a twelfth of the room, and then the key matters a great deal.** One high note is enough to do it.
+An octave off is the same tune, so anybody may sing it an octave down. *From that it follows that a tune an octave narrower than people's voices can be sung by everybody at their ease, in any key.* For voices a little under two octaves, which is what students had, that means a tune of about an octave. **Every half-step beyond it can take a twelfth of the room out of its ease, and then the key matters a great deal.** One high note is enough to do it. *It is ease, and not power: pushed to both ends, grown people of one church choir could all reach far more than that (21 people). Children have less to spare.*
 **If you say which parts all are to sing, it tells two songs apart:** one with a wide verse and a narrow refrain is right when all sing the refrain, and wrong when all sing the verse. *Spend the width where one voice sings.*
 *A caution that came back: taking a tune down an octave is a habit that people are brought up in, and not born with. Untrained Americans have it, but less than trained ones (215 people).*
 It is under what a study of 597 students found, as it should be. *I have that study at second hand. Its own page: IDEA_an_octave_of_room.*
@@ -66,12 +66,13 @@ It is under what a study of 597 students found, as it should be. *I have that st
 None, for now. I had offered you number 1 in one sentence. The outside audit says that the sentence ran four things together, and it is right. I have withdrawn it.
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 109 at length through a tool that gives me an account of each, and about 60 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 112 at length through a tool that gives me an account of each, and about 60 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.
 
 ## What changed since
+- **1 January, 21:11: number 10.** I had said how many *can* sing a tune. It is how many can at their ease. Grown voices can reach much further than they like to.
 - **1 January, 18:06: number 10 is new.** 19:07: mended, after two windows checked it. Numbers 7 and 9 are put in the notes' terms.
 - **1 January, 13:03: number 9 is new. 14:01: mended,** with what deep reading found. 16:04: what a high note costs late in a phrase added.
 - **1 January, 11:58: number 1, once more,** after deep reading checked it. At 10:59 I had said that putting other pieces in between does not save it. Those studies cannot show that, and I have taken it out. New is that people differ in it.

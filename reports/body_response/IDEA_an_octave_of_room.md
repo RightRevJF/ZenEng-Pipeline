@@ -1,6 +1,6 @@
 # IDEA 2: an octave of room seats everybody
 
-*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 1 Jan 19:07 ET (checked by research vectors, 18:31, and deep reading, 18:52; section 0 and section 10 are new). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
+*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 1 Jan 21:10 ET (section 11 is new: what the W is, two mends of my own before the hostile reading; the formula is as it was. Checked by research vectors, 18:31, and deep reading, 18:52). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
 
 **Read for this idea, at length, through a tool:** Killian and Buckner 2008, on where 90 people start a song they know; the study of 174 choir students' easy note (Memorial University); a paper from Oxford on why men sing an octave below women. *Told by others:* Kuhn and others 1979, 597 students; Moore, Staum and Brotons 1992, people over 65. *The 1979 paper itself I have not found open, and it carries the most.*
 **Engine and ledger checked:** A19 says why the octave counts as the same tune (people sing together an octave apart). *Nothing there says what that buys.* This page does.
@@ -8,7 +8,7 @@
 ## 0. By the maintainer's standard of 18:40: FORMULA ON THE NOTES *(19:07)*
 **The one stated fact: which parts of the song everybody is to sing.** *(The engine's intake already asks it, and nothing reads the answer.)*
 > ## sure of everybody, less the sum, over the parts that all sing, of [ 1 − (W − wᵢ + 1) ÷ 12 ]
-*wᵢ: the width of that part alone. W: how wide the voices are. Each bracket is never less than nothing, nor more than one. Between parts there must be a join where a singer can change octave.*
+*"Sure of" means: can sing it **at their ease** (section 11). wᵢ: the width of that part alone. W: how wide the voices are at their ease. Each bracket is never less than nothing, nor more than one. Between parts there must be a join where a singer can change octave.*
 
 | Two songs, made up. Voices of 23 half-steps | **All** sing the refrain, one sings the verse | **All** sing the verse, one sings the refrain |
 |---|---|---|
@@ -16,12 +16,12 @@
 | a narrow verse (12) and a wide refrain (19) | five in twelve | **everybody** |
 
 **Change the one fact, and the better song becomes the worse. Not a note is changed.**
-- **Proved:** section 2, and deep reading's sum for the parts; 4,000 made-up rooms, no exception.
+- **Proved:** section 2, and deep reading's sum for the parts; 4,000 made-up rooms, no exception. *The verdict turns over for voices under thirty wide. Past that both songs seat everybody, and the formula has nothing to say.*
 - **What the engine would write otherwise:** *it would spend the width where one voice sings, hold each part that all sing to about an octave, and leave a join between them.* Today a song for a room and a song for one voice come out alike.
 - **Hostile reading:** not yet. **What it is not:** it is a gate for any one tune, and it chooses only between tunes that place their width differently. *It knows nothing of whether either is good.*
 
 ## 1. In plain words
-> **Anybody may sing a tune an octave down. So a tune that is an octave narrower than people's voices can be sung by everybody, each in his own octave, in any key at all. Past that, every half-step of width can cost a twelfth of the room, and the key begins to matter a great deal.**
+> **Anybody may sing a tune an octave down. So a tune that is an octave narrower than people's voices can be sung by everybody at his ease, each in his own octave, in any key at all. Past that, every half-step of width can cost a twelfth of the room, and the key begins to matter a great deal.**
 
 *Up to an octave of room, the key is free. Beyond it, the key is everything.*
 
@@ -34,7 +34,7 @@ W: how wide a voice is, lowest easy note to highest, in half-steps. w: how wide 
 **Why it is so.** Slide the tune up through the twelve keys. A voice with room to spare can take it in W − w + 1 of them, in one octave or another. So on the average over the keys that share of the room can sing it, *and the best key is never worse than the average.* **It holds however unlike the voices are, and nobody need know where they lie.**
 
 ## 3. An example in notes
-*Steps of a major scale above the home note, made up. Voices of 23 half-steps, a little under two octaves, which is what the 1979 students had on the average.*
+*Steps of a major scale above the home note, made up. Voices of 23 half-steps. Mended 21:10: I had said that the 1979 students had that on the average. It was my reading of "a little under two octaves". Another paper prints their average, E3 to D5, and that is 22.*
 
 | The tune | Width, half-steps | Can sing it, at least |
 |---|---|---|
@@ -63,7 +63,7 @@ W: how wide a voice is, lowest easy note to highest, in half-steps. w: how wide 
 **L1** (an octave off is the same tune), **L5** (a voice has walls), **L6** (they sing together). *L5 says nothing of how wide a voice is. The formula takes that as a number from outside, and says what follows for any number.*
 
 ## 7. What it would change in a song
-1. **For a song that all are to sing, settle the width first and the key after.** Inside an octave, nobody is lost by the key. *(The key still decides how easy it is: turn 1.)*
+1. **For a song that all are to sing, settle the width first and the key after.** Inside about an octave, hardly anybody is lost by the key. *(The key still decides how easy it is: turn 1.)*
 2. **A wide tune needs its one right key. A narrow one forgives whoever starts it off.** That is a thing a tune can have when nobody has a pitch pipe.
 3. Each half-step past an octave should be worth what it costs.
 4. **If people change octave at the join between phrases, it is the width of each part that counts, and not of the song.** Then a verse and a refrain may lie far apart and lose nobody, if each is narrow. *I found nobody who has watched whether they do.*
@@ -89,3 +89,22 @@ W: how wide a voice is, lowest easy note to highest, in half-steps. w: how wide 
 > **at least o × the formula.** *LIKELY near one for a room brought up on it. Nobody has measured it in a room.*
 3. **The bettering, and I take it:** each part asks only for its own width. That is section 0. *A refrain may lie far above its verse and lose nobody, if each is narrow.*
 4. **Mine, added to it:** it needs the stated fact of *who sings which part,* and with that it turns about.
+
+## 11. How wide are voices? Two mends of my own *(1 Jan, 21:10)*
+**Read for this, at length, through a tool:** Herbst and others 2012, 21 people of a church choir; Hunter, Švec and Titze, eight people; a study of 1,487 children in Leipzig. *Only as a search shows it: Nichols and Liu 2021, who tell of the 1979 study.*
+
+| Who | Asked for | Width, half-steps |
+|---|---|---|
+| 597 students, 1979 *(told by others)* | notes they sang comfortably | **22** from the average lowest to the average highest |
+| People over 65 *(told by others)* | not told | **19,** the same way |
+| 21 amateurs of one choir, 2012 | the very lowest and the very highest, one note at a time | **38,** and nobody under **31** |
+| Eight people, four of them trained | as low and as high as they could without straining | about **38** |
+| 1,487 children of 7 to 16 | the very lowest and the very highest | about **24** |
+
+**1. The W is ease, and not power.** A grown voice can reach far more than it is easy in. At 31 a tune of 20 half-steps could be sung by every one of those 21 people, in any key, in one octave or another. *So for grown people a wide tune shuts nobody out. It asks some of them to leave their ease.* I had written "can sing". It is "can sing at their ease", all through this page.
+**That mends the thing I had called serious.** People in pubs sang along with songs sung high and hard. They could. *The formula never said they could not, and now it does not seem to.*
+**For children it is nearer to a true wall.** Pushed to both ends they have about 24, and a tune of thirteen is the widest that is sure of all who have it.
+**2. My 23 was one too many.** At 22 the widest tune that is sure of everybody is **eleven** half-steps wide, and a full octave is sure of **eleven in twelve.** Nobody should lean on the last half-step. *"About an octave" is the most that these studies bear.* Against the 1979 figures 22 claims 100, 58, 42 and 0 where the study had 98, 84, 75 and 50.
+**What does not change:** the formula, its proof, and that it turns about when the fact does (at 22: eleven in twelve against four in twelve).
+**What is weaker:** nobody has printed how the widths *at ease* differ from one person to the next. *And one note held alone is not a tune.*
+Script: check_octave_widths.py.

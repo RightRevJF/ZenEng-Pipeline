@@ -1,6 +1,6 @@
 # Turn 4, reading. What else does it change in the notes, who sings?
 
-*Trail: begun 1 Jan 2027, 20:06 ET; last mended 1 Jan 20:08 ET (reasons 1 and 2, a fault of mine). Body's response. Notes, and no idea yet. By the rule of 18:35 nothing new is handed on until IDEA_an_octave_of_room has had its hostile reading. By the standard of 18:40 an idea must end as a formula on the notes, given one stated fact, that turns over when the fact is turned.*
+*Trail: begun 1 Jan 2027, 20:06 ET; last mended 1 Jan 21:11 ET (reasons 1 and 2, a fault of mine). Body's response. Notes, and no idea yet. By the rule of 18:35 nothing new is handed on until IDEA_an_octave_of_room has had its hostile reading. By the standard of 18:40 an idea must end as a formula on the notes, given one stated fact, that turns over when the fact is turned.*
 
 ## Read, and left
 **Does the word's own vowel ask for a high note or a low one?** *It would have been a formula: the stated fact is the words, and with other words another tune wins.* **DROPPED,** for three reasons:
@@ -10,6 +10,8 @@
 
 **Does it matter on which note a tune begins, when nobody gives the pitch?** *Not put forward.* Ninety people were asked to start songs they knew. They started low, mostly between B flat 3 and middle C. But they started one song higher than the others (Killian and Buckner 2008). *So they seem to allow for where the tune is going. Then the first note is not what decides.*
 
+**How wide are people's voices?** *Found in part, and it mends the octave page: see its section 11.* At ease, about 22 half-steps (597 students, told by others). Pushed to both ends, about 38, and no one of 21 had under 31 (Herbst and others 2012). Children about 24 when pushed (1,487; Leipzig). *So the wall for a grown voice is the end of its ease.*
+
 ## Wanted
-1. The widths people's voices really have, man by man and not on the average.
-2. Whether somebody who cannot reach a note drops an octave, sings another note, or falls silent.
+1. How the widths *at ease* differ from person to person. Nobody seems to have printed it. The 1979 study would have it, and I have not found it open.
+2. Whether somebody in a room, when a note leaves his ease, drops an octave, sings another note, or falls silent. *Searched twice. Found only studies of one person alone, and of children copying a grown man's voice (abstracts).*
