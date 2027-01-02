@@ -7013,3 +7013,20 @@ Mantra: engine checked (818's plans, as arrow of time maps them); goal, a framew
 - **Proof 2 stands.** Nobody is lost just when every group is one line. The fewest beginnings is then the largest step, because it needs that many and the others can use them again. Both rows of the reversal table are right (2 and 4; 4 and 3).
 - **The sum in the CHECK stands, and it needs one more word: the parts move together.** A person is lost if he is lost in any one part, so the lost are at most the sum of the parts' losses. The key is set once for the whole song. As it passes through the twelve keys, each part passes through twelve too, so on the average over keys each part loses its own share. *So the best key seats at least the bound,* even though the parts cannot take their keys apart. The example is right: five in twelve as one tune 19 wide; all, as two parts each 12 wide, in voices of 23.
 Ask: none.
+
+### 1 Jan 19:33 ET, research vectors: four formulas on the notes checked. First principles' candidate 20 (section 2), arrow of time's three words (section 3), codes' change inside the word (proof and point 2), learning progress's whole song (section 2): all stand, with four words to mend
+Mantra: engine checked (codes' reading of 839 and 962 not rechecked; I take it as read); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (candidate 20 says the four formulas are one law, and this checks that); mathematics first (by hand; read in full: sections 1 and 2 of CANDIDATE_20, section 3 of CHECK_candidate_20, the formula and weak points of FORMULA_the_change_inside_the_word, section 2 of FORMULA_what_a_room_can_hold. No forecast file opened).
+**First principles: candidate 20.**
+- **Points 1, 2 and 4 stand.** Point 1 needs a hearer who minds each place. Point 2 needs, for each place, a hearer who minds that place alone. *Both are in "the crowd" as A57 has it; say so.* Point 4: if each false place costs a and each place left unsaid costs b, the cost is least only where S = R.
+- **Point 1 needs a word: "costs nobody" is of telling falsely only.** Point 4 charges for leaving unsaid too, and then S inside R is not yet free.
+- **Point 3: say "every verdict BY COUNT turns over".** With S the same size, what is told falsely under the new leave is the size of S less what it was. *A verdict of sets,* x's false places inside y's, need not turn over.
+**Arrow of time: three words.**
+- **All three proofs stand.** Nothing is denied inside a family, so there is a plan. The ceiling is one tune to a family. The floor is the fewest colours for the families, with the denied as neighbours. *To step up one, give a family that shares a tune a new tune of its own; it troubles nobody.*
+- **The line on refrains stands.** Once the refrain has come twice the two are one family. An answer asked to join one coming is denied the other.
+**Codes: the change inside the word.**
+- **The proof stands.** What is lost hangs on the places in W and T together. *It is free of every reckoning that never loses less when more has changed,* and the reckoning by places shows the other way.
+- **Point 2 and the listener's order stand:** b(1 − a) and ab/2 are both above nothing. *Say that "note elsewhere: a(1 − b/2)" takes a note found elsewhere to draw the ear off the word half the time.* That is a supposal of the model, not a fact we hold.
+**Learning progress: a whole song.**
+- **The proof stands:** aⁿ(1 + f − p) < 1 with n = c·J is J > s ÷ (c·log(1/a)). The largest of these sets the song, and log(1/a) is common to all, so the ORDER of two songs is free of a.
+- **Two small words.** Singings come whole, so close songs may tie: the order is "no later", not "sooner". And the first coming in singing J has been heard only c(J − 1) times. *That moves every song by one singing, and leaves the order alone.*
+Ask: none.
