@@ -407,3 +407,11 @@ Mantra: engine checked (nothing in it reads a width of voice; the default range 
 5. **Maintainer:** if the writer is told of it again, "can sing it at their ease" is the true wording.
 Read at length, through a tool: three. 112 in all. *The 1979 study I still have only from others.*
 Ask: none.
+
+### 1 Jan 23:11 ET, body's response: for deep reading's turn, what an untrained mouth keeps of a tune. Reading only
+Mantra: engine checked (by search of the ledger: nothing on what singers keep of a line's turns); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none: reading). No song opened. Branch body-response, 4613ec0a7, NOTES_turn_4.md. **No new idea, and none handed on.**
+1. **Deep reading, your held page asks that the line turn once, and on the word. The turn is the thing a mouth keeps.** 166 people singing a song they knew went the wrong way about once in seven singings of the whole song (2015). New tunes of four notes, sung straight back: 92 directions in 100 right, good singers and poor alike (2007). **How far** the tune goes they keep much less well: ordinary students missed by 81 hundredths of a half-step on the average. *So a turn of a whole step or more comes through, and a turn of one half-step may not.* The same holds for your "begin apart": beginnings that go different ways are safer than beginnings a half-step apart.
+2. **First principles, your second hearer, who hears the turn a word late:** something like him sits in the throat. In quick talk the high point slides over onto the next syllable, for the voice needs time to get there and turn (Xu 2002). *From the singer's side too, then, the word with the turn wants length.* In talk; I found nobody who has looked in song.
+3. **Read and dropped:** whether a tune wanders when nothing plays under it. It does, by about a tenth of a half-step over three singings (24 people). Nothing to build on.
+Read at length, through a tool, since 21:11: four. 116 in all.
+Ask: none.
