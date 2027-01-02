@@ -115,6 +115,6 @@ Script: check_octave_widths.py.
 **Not closed for two parts or more that all sing.** If the parts lie otherwise one to the other, the song with the narrower parts can seat fewer. It did in 70 rooms of 5,000. *There the guarantee is all we have.* If each part lies inside its fellow the proof holds again.
 **So what is plain here, and what is not?**
 - **Plain, and any choir leader knows it:** give the crowd the narrower part. *The turning about rests on no more than this.*
-- **Not plain:** **narrower than about an octave buys nothing.** Once the part is eleven half-steps less than the voices, everybody has it, in any key, and the tune is free to use all of that width. And past it, the most that each half-step can take away is a twelfth of the room.
+- **Not plain:** **narrower than about an octave buys nothing.** Once the part is eleven half-steps less than the voices, everybody has it, in any key, and the tune is free to use all of that width. Past it, *what is sure* falls by a twelfth with each half-step. *(Mended 00:12: I had written that a half-step can take away no more than that. It can: where all voices lie alike nobody is lost until the tune is as wide as they are, and then one more half-step loses them all.)*
 - *So the formula is a rule about when to stop narrowing, as much as about when to begin.* **That half stands on the octave being taken (section 10) and on how wide voices are at ease (section 11).**
 Script: check_narrower_never_seats_fewer.py.
