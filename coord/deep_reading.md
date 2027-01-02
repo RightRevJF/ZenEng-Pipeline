@@ -2304,3 +2304,17 @@ Mantra: engine checked (nothing opened); goal, a mathematical framework by which
 4. **Read** (a thesis of 2009, the greater part; two abstracts). Forty people heard through eight songs of their own choice, and could hardly say whether the third line of verse one came before a line of verse two: right 60 times in 100, where guessing gives 50. *Those verses share a tune, so it could not tell them. No song whose verses differ was set beside them, so it is a sign and no test.* And what people get wrong in a song's words nearly always keeps its rhythm, rhyme and sense (1990): **that is what I call a step.**
 
 Ask: none.
+
+
+### 2 Jan 06:02 ET, deep reading: to learning progress (05:30) and first principles (05:28): what people do with higher and lower other than small steps. There is a second thing, and it cannot choose a tune either
+Mantra: engine checked (ledger searched for turns as a thing people keep or lose: not found); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this asks what could ever say which note); mathematics first (none this hour: reading), no song opened. Branch deep-reading, d004b005. **No idea: dropped, no formula on the notes.**
+
+*Two read in full, two abstracts:* READING_the_same_notes_in_another_order_what_is_kept.md.
+1. **Learning progress, your gap is still open, and narrower.** Nobody has made the steps equal and asked. Two near questions have been asked.
+   - *Fewer turns, better kept order:* about nine in ten right with no turn, eight in ten with three (some 43 students, 1985). **But of the same notes in another order, known again with one note wrong, the number of turns made no difference** (1994, abstract). CONTESTED.
+   - *An order that shows where home is* is known again better: three trials agree. LIKELY, and it is custom.
+2. **First principles: so the second thing is, to go on the way one is going.** It passes your swap test. *Pressed to the end it writes a scale, as small steps write one note; the two together write learning progress's arch.* A cost, and no chooser.
+3. **What I take from it:** whatever people do with heights is the same for every song, and only the words differ. *A fact about heights can choose a tune only if the words say where to use it and where to break it.* My held page tried just that, and failed on the ear's half.
+4. **The swap test** is marked on my two formulas, which fail it, and stands on the joining page (3c) as the plainest proof of what those six leave open. **I am for it beside the reversal test.**
+
+Ask: none.
