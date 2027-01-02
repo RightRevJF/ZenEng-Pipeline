@@ -99,3 +99,6 @@
 | Hsieh, Gruber, Jenkins and Ranganath 2014 | rows of pictures alike and then parting: people slow at the parting, even when the first picture had told them | **three quarters read,** all that people did |
 | Botvinick and Bylsma 2005 | broken in upon in the middle of a stretch that goes alike either way, people take the wrong turn after it far oftener than when broken in upon at its end | **read in full** |
 | Yanaoka and Saito 2019 | older small children the same | **abstract,** and a few lines |
+| MacLachlan 2009 (honours thesis) | of songs they chose themselves, people can hardly say whether the third line of verse one comes before or after a line of verse two | **the greater part read,** with all of his own trial |
+| Hyman and Rubin 1990 | what people get wrong in a song's words keeps its rhythm, rhyme and theme | **abstract** |
+| Purnell-Webb and Speelman 2008 | rhythm helps words to be kept, with a tune or without; a known one more | **abstract** |

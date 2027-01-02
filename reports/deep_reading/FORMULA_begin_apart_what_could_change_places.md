@@ -20,6 +20,13 @@
 
 > 8. **Judging research's reading of candidate 20 (2 Jan 03:12), in which this is one of four rows, taken 04:00.** *By itself this rule only forbids.* A plan in which every line begins differently is always among the best, as point 6 had half said. **So "neither does noise" at the head of section 4, and "and no more" in it, are struck.** That a tune should come again must come from elsewhere: from L2, or from a singer who has the words and must find the tune *(HELD_turn_off_just_where_the_words_do.md, not yet handed on).*
 
+> 9. **Before the reading of 10:17: where I would strike it myself** (05:01).
+>    - **It is near to saying nothing new.** *If a thing is all he has to go by, it must tell him by the time he needs to know.* What the page adds is the place: the word where the words part.
+>    - **The fact it is given is somebody's judgement.** Whether two lines could change places is for the writer to say, and two readers may not agree. Nobody has tried whether they do.
+>    - **How often it bites hangs on that and on nothing else.** If one pair of a verse's four lines could change places it turns away 5 of the 15 plans. If none could, it is silent. If all could, only the plan with four beginnings is left. *How many verses have such a pair I do not know, and have opened none to see.*
+>    - **Makers do the contrary every day:** a couplet sung twice to one tune; a list on one line of tune. *It does not say that they fail.*
+>    - **Between verses it cannot be kept,** and ought not to be.
+
 ## 1. In plain words
 **A verse says some things that could only come in one order, and some that could come in any. Somebody who half knows it cannot lose his place among the first kind. Among the second kind only the tune can tell him where he is.**
 
