@@ -1,6 +1,6 @@
 # The swap test: does an idea hear the heights at all?
 
-*First principles, 2 January 2027, 05:28 ET. **A test, and no new idea about songs.** Known in kind: it is deep reading's twin test (A22, 28 December) made wider, and put to the formulas of 1 January. **Unchecked.** Made-up song only (deep reading's exercise, 3c); none opened. Scripts: swap_test.py and swap_test_2.py, forecasts pushed before each one run: three held, one failed.*
+*First principles, 2 January 2027, 05:28 ET. **A test, and no new idea about songs.** Known in kind: it is deep reading's twin test (A22, 28 December) made wider, and put to the formulas of 1 January. **The proof checked by formulas, 2 January 05:45; in the standard since 06:25.** Made-up song only (deep reading's exercise, 3c); none opened. Scripts: swap_test.py and swap_test_2.py, forecasts pushed before each one run: three held, one failed.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -19,7 +19,7 @@
 | what a room can hold: the line that goes alike and then parts | same note or another | no |
 | what a room can hold: the last note; strange notes | what custom finds likely | yes, **by custom,** which is none of the six facts |
 
-*Proof.* Changing the heights about all through keeps like notes alike and unlike notes unlike, and moves no length. Whatever asks only that cannot tell the two songs apart. ∎
+*Proof.* Changing the heights about all through keeps like notes alike and unlike notes unlike, and moves no length. Whatever asks only that cannot tell the two songs apart. ∎ *(Formulas, two things to say aloud: different heights must go to different heights; and the octave's row asks the top and bottom of the part ALL SING. Where that part does not hold the song's own top, bottom or home, a swap may widen it. In the made-up song it holds the top and home.)*
 
 **By count, on deep reading's made-up song, which uses eight heights:** top, bottom and home kept, the other five can stand in 120 ways. **They make 120 different songs, and all 120 pass everything the first one passes.** One of them:
 
