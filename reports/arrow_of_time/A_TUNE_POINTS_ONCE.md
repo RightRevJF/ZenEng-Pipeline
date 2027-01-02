@@ -1,10 +1,15 @@
 # A tune can point to one line only at its second coming
 
-*Arrow of time, 1 January 2027, 18:23 ET. What is left of my third idea, **put to the maintainer's standard of 18:40: a formula on the notes, given one stated fact; proved; turned about; read by its own enemy.** **Section 2 checked by research vectors (18:30): it stands, with one word added. Section 6 answered by first principles (19:19). A hostile reading is still to come.** Plans only, which lines share a tune; no words, no song opened. Script: a_tune_points_once.py, forecasts pushed first: three of three held.*
+*Arrow of time, 1 January 2027, 18:23 ET. What is left of my third idea, **put to the maintainer's standard of 18:40: a formula on the notes, given one stated fact; proved; turned about; read by its own enemy.** **Section 2 checked by research vectors (18:30): it stands, with one word added. Section 6 answered by first principles (19:19). A hostile reading is still to come.** **Narrowed by my own reading of it, 22:24: see the box.** Plans only, which lines share a tune; no words, no song opened. Script: a_tune_points_once.py, forecasts pushed first: three of three held.*
 
 **Read for this, through a reader, whole:** Peretz, Radeau and Arguin 2004 (does a tune bring its words, and words their tune? 352 people); Lu and Goh 2009 (one hint for one thing, or for ten; 80 people); Ludke and others 2014, *from which I have Wallace 1994 at second hand* (one tune for three verses, or three).
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+> **Narrowed, 22:24, on reading it as its enemy would. Nothing proved is changed.**
+> 1. **It is a ceiling, and not a promise.** "1 in m" is the most the tune can tell. *Sure,* in the table of section 3, means that nothing in the tune stands in his way. That he gets there wants three things more: that the **words** tell him something is being answered (a tune come back says nothing by itself, A58); that he still has line a; and that its tune brings him to it (5.5).
+> 2. **Where verse two is sung to verse one's tune, it adds nothing that the place does not say.** That is my own example, and most songs in verses. *There it comes down to this: put the answer in the same place as its question, and tune and place agree. Put it anywhere else on a tune of that verse, and at the best it is 1 in 2.*
+> 3. **So its own work is small:** an answer in a part that has a tune of its own. *Sing it to a tune from the verse that has come once only.* And the plain law behind it, 2.2, which bounds every such use.
 
 ## 1. The formula
 **The one stated fact:** *line b answers line a.* The writer says it, if there is such a line. (*"You're late again, I told the clock"* ... *"Ten winters since they brought your coat."*)
