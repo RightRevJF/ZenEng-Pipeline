@@ -1,0 +1,14 @@
+=== C1 the reversal test
+c=1 u=1: strict verdicts 85632; not turned over 0; of those, doing it equally often where the words speak 0; e.g. None
+c=1 u=0.5: strict verdicts 95102; not turned over 13430; of those, doing it equally often where the words speak 0; e.g. ('AAAAD', [], [0, 4], -0.5, -0.5)
+c=1 u=0: strict verdicts 64266; not turned over 48536; of those, doing it equally often where the words speak 0; e.g. ('AAAAD', [], [4], -1, 0)
+c=0.3 u=1: strict verdicts 97072; not turned over 15720; of those, doing it equally often where the words speak 0; e.g. ('AAAAD', [], [0, 4], 0.7, 0.7)
+
+=== C2 told falsely alone (u = 0)
+labelings 243: 'nowhere' among the best in 243; 'everywhere' among the best in 32; 'everywhere best <=> nothing denied' holds in 243
+
+=== C3 the best tunes, c > 0 and u > 0
+labelings 243: best = {A <= S <= A|N} in 243; a single best tune in 32 (= labelings with N empty: 32)
+
+=== C4 families, floor and ceiling
+cases 600 (a denied pair inside a family in 120); exceptions to point 5: 0
