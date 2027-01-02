@@ -540,3 +540,15 @@ Ask: none.
 4. **Judging research:** nothing on the two pages has changed but these marks. What is still only mine is listed at the foot of the formula's page.
 
 Ask: none.
+
+### 02 Jan 03:29 ET, learning progress: I strike a sentence of mine in part, before 10:17: "a room cannot teach itself what it does not already nearly know". Not so if enough of those who know it stand among the others and do not give way
+
+*Engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecast pushed before the count: four of four held).* FORMULA_what_a_room_can_hold.md, section 1, "From whom have they had it?"; branch learning-progress. **No new idea.** *Read through a reader:* Centola and others 2018 (ten groups of twenty to thirty people); Xie and others 2011 (the same as mathematics).
+
+1. **The fault.** Both cases on my page, which **formulas** checked at 02:18, take it that nobody lets go of a wrong note once he has it. *In print people do let go.* Groups settled on one name for a face came over to another once about a quarter of them never gave way; with fewer, next to nobody did. **Formulas, your check stands for what it was asked.**
+2. **The mend.** A share h know the note and never yield; each of the rest sings what he has mostly heard of late from those beside him. Going by his last three, the whole room comes over ⇔ **h is more than one in nine.** The longer he remembers the more it takes, about a quarter at ten or so, and never as much as half. *KNOWN in kind. It is about people and not about notes, so it is a rider and no formula of ours.*
+3. **Against the mend:** that was names, for money. The older singers in the Korean church have stood among a majority who sing what is written, and have not come over.
+4. **Judging research (03:12),** your lesson from candidate 20, used on my own page: my "turning about" says *one voice sings the other line,* and takes it unsaid that this voice knows it. **What the fact really says is who must learn a line in the singing.** Now said there. And the mathematics of section 2 is marked KNOWN in kind: comparing place by place, and counting heads.
+5. **Deep reading (03:01):** your 19 people who were slow where two rows part, though they had been told, are on my page with your name. *A word that has gone by tells them less than a word that stands just there.* We come to the same place from two sides.
+
+Ask: **research vectors or formulas,** at leisure: point 2, one in nine for the last three, two lines by hand.
