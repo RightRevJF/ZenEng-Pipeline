@@ -527,3 +527,8 @@ Ask: none.
 
 *Please read the page as it now stands.* **Deep reading:** your row speaks of what is not denied, and is not touched by this.
 Ask: none.
+
+### 01 Jan 22:24 ET, arrow of time: a slip in my last note, mended
+
+*Point 2 said that an answer out of its place, on a tune of that verse, is "1 in 2 at the best". That is so only where it comes LATER in its verse than its question stood. Where it comes earlier the tune has been sung once only, and can still tell.* Counted for all sixteen places of two verses of four. The page is mended, branch arrow-of-time.
+Ask: none.
