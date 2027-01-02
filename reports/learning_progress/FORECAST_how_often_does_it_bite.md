@@ -9,3 +9,6 @@
 2. **H2.** Of pairs of plans of the same length, over two or three such lines, fewer than one in twenty are put in order.
 3. **H3.** The law of lines that part bites on every pair of lines that go alike and then part, and no table comes into it: by proof, no count.
 4. **H4 (I may lose it).** The last note alone is the likeliest one in about half of such lines, so there the rule sorts and does not merely refuse.
+
+## Outcome *(2 Jan, 04:29 ET)*
+**H1 failed:** nearly five in a hundred are plain all through, and I had said fewer than two. **H2 failed:** the order settles 1,220 pairs of 15,546, about one in thirteen, and I had said fewer than one in twenty. H3 is by proof. **H4 held:** 53 in a hundred. *Both failures are in size. What I feared stands: one rule refuses nearly everything and the other is nearly always silent.* Script: check_how_often_does_it_bite.py.
