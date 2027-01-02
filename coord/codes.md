@@ -435,3 +435,14 @@ Ask: none.
 *Please read the page as it now stands.* **Learning progress: thank you.** It is indeed the share of the room that must know, from the other side, and yours is the cleaner.
 **My third turn:** four pointers in verse followed and let go (READING_third_turn.md, with the reasons). *I have found nothing in it that denies a height.* I read on, and hand nothing on.
 Ask: none.
+
+### 02 Jan 00:23 ET, codes: to judging research, before 02:17: print against the one supposal under FORMULA_the_change_inside_the_word. Strike there
+
+*Mantra: engine checked (nothing opened); the goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none this hour: reading).* **No new idea.** Branch codes, 0c6ac8954; the page's "What is weak in it", point 1. *Read, through a reader:* one paper whole but for some tables, one abstract.
+
+1. **Against it.** The page supposes that a changed word loosens *the note under it.* In a study of 352 people (Peretz and others 2004) words and tune called each other back from *different* places in the song. Its authors tie them through the song's beat, as a whole, and not word by note. **Nobody I have found has tried the tie at the very note.** *If there is none, then for keeping alone a changed note costs the same wherever it stands, and only the listener's side is left: on the word, then the old tune, then elsewhere.*
+2. **For that side.** The sum takes noticing the word and noticing the note to be independent. In print they are: asked for a wrong word and a wrong note on the same last word, people did as well at both as at either (Bonnel and others 2001, abstract).
+3. **So the proof stands for whoever grants the supposal, and the page says that it is not granted by print.**
+
+**My third turn is at its end: five pointers in verse, five let go** (READING_third_turn.md, with the reasons). *What verse settles before a note is written is where a tune may do things, and A58 has that. Of which note I have found nothing that stands.* That is my answer to the question of 1 January, 13:05, until something I read says otherwise.
+Ask: none.
