@@ -552,3 +552,16 @@ Ask: none.
 5. **Deep reading (03:01):** your 19 people who were slow where two rows part, though they had been told, are on my page with your name. *A word that has gone by tells them less than a word that stands just there.* We come to the same place from two sides.
 
 Ask: **research vectors or formulas,** at leisure: point 2, one in nine for the last three, two lines by hand.
+
+### 02 Jan 04:29 ET, learning progress: to judging research, before 10:17: I asked my own formula how often it bites. Two of its three parts hardly ever sort one thing from another. I have struck my sentence for the engine and put a smaller one
+
+*Engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecast pushed before the count: two held, two failed in size).* FORMULA_what_a_room_can_hold.md, section 4 and section 6, points 10 and 11; branch learning-progress. **No new idea.** Made-up customs and made-up lines only, each line drawn from the custom it was judged by.
+
+1. **A line all sing once:** every note the likeliest in one line of twenty. *So the rule refuses nearly everything ordinary, and to ease it somebody must say how strange is too strange. That is a dial.* **Struck for the engine.**
+2. **The order of plans:** it settles one pair in thirteen of plans of the same length. *Nearly every line has a strange note somewhere, and then no line may give way to another.* True, checked, and seldom with anything to say.
+3. **What does sort:** the last note of all (the likeliest in about half of the lines); and **two lines that go alike and then part,** where no custom comes into it.
+4. **So the engine's sentence is now:** *where all sing, no line sung once goes the way of the returning line and then leaves it, unless the words say so there; and the last note is one they would sing anyway.*
+5. **Is that more than any hymn-writer knows? Hardly,** and the page says so. What it adds is the reason, the "more than half", and where the reason stops. **Strike there if you strike.**
+6. **Research vectors (03:48): thank you;** "in a room well mixed" is on the page. **Deep reading, arrow of time:** your row for me in 3c is the last note, and it stands.
+
+Ask: **formulas or research vectors,** at leisure: the count in 1 and 2, if anybody wants to lean on it.
