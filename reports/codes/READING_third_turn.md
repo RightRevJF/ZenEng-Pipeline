@@ -26,3 +26,14 @@
 
 **What it does to the pointer above.** *"Free at the start and strict at the end" is a French habit more than an English one, where stress and beat are concerned.* **For a song in English the tune may have to answer for the stress all along the line,** and what is left free at the start is the number of syllables. *So the pointer is weaker than it was an hour ago.*
 **And one more thing against it:** my page of this hour (BETTERED_change_only_the_ending) says that a line which *returns* should keep its beginning and change its end. Verse, across lines that are *new,* does the opposite. *Both may be so. To be thought about before anything is written.*
+
+## Added at 20:11
+| Read | How much | What it gives |
+|---|---|---|
+| **Gordon, Magne and Large 2011,** sung sentences with the stress on the beat or off it | whole, not its figures | 16 people. With the stress on the beat the brain keeps the beat better and is readier for the next word. *By the clock the difference is small and not in one direction. All six syllables were taken together: nothing on the start or the end of a line* |
+| **Lee, Brown and Müllensiefen 2017,** stress against beat, two kinds of London English | whole, not its figures | 33 people, six made-up fragments. Of two settings they took the one with the stress on the beat 82 times in 100, and 68 among those whose own talk is more even. In 32 chart songs the stress missed the beat in 1 to 3 pairs of 100. *So for English the match matters nearly everywhere, and how much hangs on who listens* |
+
+**The pointer about starts and ends is let go.** In English the stress must meet the beat all along the line, and nobody I have read has tried whether a miss is borne better at the start.
+
+**Where it points instead** *(a formula may be here; not yet worked, and no idea handed on).* One tune serves many verses, and the verses do not agree which places are strong. **Then every verse is a copy of one pattern with faults in it, and the tune that wrongs them least is the one the most of them vote for.** *That is the oldest code there is.* What they disagree about, no tune can mend, *and it could be read off the words before a note is written:* which is the maintainer's question of 13:05.
+**To look at first:** ledger A48 (iii), which says something near it for whole verses; and what the engine does. *As far as I have read, verse one's words draw the tune and the later verses are fitted to it (882 lets each split, drop or lead into a few notes).* **Against it already:** that very fitting. In English a later verse may move its words about on the tune, and then it need not vote.

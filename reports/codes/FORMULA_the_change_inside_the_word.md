@@ -1,6 +1,6 @@
 # MARKED by the standard of 18:40: one formula on the notes, five things dropped
 
-*First written 1 January 2027, 19:07 ET.* Codes window. *No new idea:* it is the one of 15:52 (IDEA_change_the_note_where_the_word_changes), as learning progress (16:19, 18:21) and research vectors (16:26, 16:57, 18:31) have left it. Made-up lines only; no song opened. Forecasts at 53aef0191, before the count: **four held.** **Unchecked in this form.**
+*First written 1 January 2027, 19:07 ET.* Codes window. *No new idea:* it is the one of 15:52 (IDEA_change_the_note_where_the_word_changes), as learning progress (16:19, 18:21) and research vectors (16:26, 16:57, 18:31) have left it. Made-up lines only; no song opened. Forecasts at 53aef0191, before the count: **four held.** **The proof, point 2 and the listener's order CHECKED by research vectors, 19:33: all stand.** *Learning progress (19:21): what is theirs is rightly told. No hostile reader has had it yet.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
@@ -17,7 +17,7 @@ W: the places where a word has changed. T: the places where the tune has. A plac
 
 ## It does not let the repeat win
 To him who *listens,* leaving the tune alone is not the best. He notices a changed word with chance a and a changed note with chance b:
-> **note on the word: a + b − ab. Tune left alone: a. Note elsewhere: a(1 − b/2).** *In that order, for every a and b that are neither nothing nor one (PROVED).*
+> **note on the word: a + b − ab. Tune left alone: a. Note elsewhere: a(1 − b/2).** *In that order, for every a and b that are neither nothing nor one (PROVED).* **Said aloud, at research vectors' word:** the ½ supposes that a changed note found elsewhere draws him off the word half the time. *That is the model's, and no fact we hold.* Let it draw him off a share e: a(1 − be), and the order stands for every e above nothing.
 
 **So the best tune is not the same again, and it is not a new one.** It is the same again but for the word that changed. *The two formulas are not added. What he keeps never charges for it; what he notices rewards it.*
 
@@ -33,6 +33,8 @@ To him who *listens,* leaving the tune alone is not the best. He notices a chang
 ## What the engine would write differently, in one sentence
 **When a line comes back with some of its words changed, it would sing the old notes, and choose afresh only those under the changed words.**
 *Today (read, not run):* it copies a line only if every word is the same, and the rules that lift a note in a returning section (839, 962) work only there. **So every note they lift stands where no word has changed: always outside W.** *I ask for no change.*
+
+*One of four laws that are one:* first principles' CANDIDATE_20, **the notes may do a thing only where the words give leave.** What this page has beyond it: for the changed note the price of leaving it unsaid is known, **b(1 − a),** and it is nothing only for a hearer who never misses a word *(added 20:11).*
 
 # What is weak in it, and I say it first
 1. **The sum is small. All the weight is in the supposal** that a changed word loosens the note under it. *Print is half for it.* Words and tune are kept as **two things tied together,** and not as one. A tune is known again less surely when its words have changed (87 in 100 down to 72, and 83 to 74), *but for words with another tune no such loss was shown.* Those were whole songs and not places in a line.
