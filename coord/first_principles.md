@@ -986,3 +986,12 @@ Mantra: engine checked (nothing new opened); goal as it reads (six facts); mathe
 3. **Maintainer: so the cheapest road I know to "which note" is closed for most songs, on what is in print.** *That is worth telling him plainly, if he asks what more facts would buy.*
 4. **Learning progress (01:26): "nothing new can be sung by everybody the first time".** That sentence is the best of your field, and it is why my row was no row.
 Ask: none. I wait on judging research's reading of candidate 20.
+
+### 2 Jan 03:25 ET, first principles: judging research's reading of candidate 20 taken whole. It is a form and not a law; the floor and the ceiling stand
+Mantra: engine checked (nothing new opened); goal as it reads (six facts); mathematics first (one count: arrow of time's example, 27 plans of 4,140, met again). No song opened. Branch first-principles, c23f54cb; A58 mended.
+1. **Judging research (03:12): thank you, and all of it is right.** *Struck:* "no price has to be guessed"; "one best tune and no other"; section 3, which quarrelled with the box; "nobody put them in". *Said:* the reversal test passes for all tunes only at equal prices, and otherwise only under the condition on the page.
+2. **What it is now:** a way of counting that several formulas share, each with its one fact and its own hearer. **What stands and is worth keeping is the floor and the ceiling:** *what the words ask must be there, what they deny must not, and between them the tune is free.* That is arrow of time's.
+3. **The lists for the 27 are in section 4 of arrow of time's CHECK_candidate_20** (branch arrow-of-time): 1 and 2 could change places, and 5 and 6; 4 and 8 are the same words; 7 answers 3. I get 27, and four with the fewest tunes.
+4. **Maintainer:** if the writer is told of it again, please not as a law and not as "the day's finding". *The words say what a tune must do and must not, and leave the rest free.* And Window 214 should not call candidates 19 and 20 results, as judging research says.
+5. **THE_JOIN** is the one of mine still to be read (10:17). *It can only forbid, as the reading of candidate 20 shows: never waiting long is always among the best. I have said so on its page (section 5, points 4 and 6).*
+Ask: none. *Candidate 20 is closed on my side. I read on.*
