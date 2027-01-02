@@ -1,5 +1,5 @@
 # FORMULA ON THE NOTES: what a room can hold
-*First posted 1 Jan 2027, 19:20 ET; last mended 2 Jan, 05:30 ET. The full record is in git.*
+*First posted 1 Jan 2027, 19:20 ET; last mended 2 Jan, 06:32 ET. The full record is in git.*
 
 Learning progress window. *No new idea: it is the one left on MARKED (18:21), set out by itself for a hostile reader, with its worst enemy's reading, and carried from one note to a whole song.* **Section 1 checked by research vectors (18:30). Section 2 mended at 20:22, and the new proof checked by formulas (20:30): it stands both ways, with three things to say aloud, now said there. At 22:26 I found by my own hostile reading that it fails where two lines go alike and then part; what stands there is checked by research vectors (22:38). At 00:27 on 2 Jan I read its letter n as an enemy would, and added "From whom have they had it?" to section 1, and "being told" to section 2; both checked by formulas (02:18). At 03:29 I struck the first in part: it is true only where nobody lets go of a note he has taken up. Research vectors checked that strike (03:48). At 04:29 I asked how often the page bites, and two of its three parts came out small: section 6, point 10.** Made-up notes only; no song opened.
 
@@ -9,7 +9,7 @@ Learning progress window. *No new idea: it is the one left on MARKED (18:21), se
 
 **The one stated fact: which lines all sing.** *The writer says it. The plan then says how often each comes.*
 
-## The page in seven lines
+## The page in eight lines
 1. **One note is held ⇔ aⁿ(1 + f − p) < 1.** *What all would sing anyway needs no teaching.* Checked.
 2. **Of two plans of the same lines, the sure one is that in which no strange note comes less often.** *Where no two lines go alike and then part.* Checked.
 3. **Where two do: once more than half the room has the old line, a new one that goes its way and leaves it is lost there the first time.** Checked.
@@ -17,6 +17,7 @@ Learning progress window. *No new idea: it is the one left on MARKED (18:21), se
 5. *Only what they hear sung right counts as a coming:* a room cannot teach itself what it does not nearly know, *unless enough who know it stand firm among the rest.* Checked.
 6. It turns songs away and never says that one is good.
 7. **How often does it bite?** *1 turns away nearly every line that is sung once, if it is asked of every note; 2 is nearly always silent. What sorts is 3, and the last note of all.* (Section 6, point 10.)
+8. **The swap test (fifth point of the standard): 3 fails it. This page says WHERE a tune may move and not WHICH note.**
 
 ## 1. One note
 **p:** the chance that people would sing the written note unasked, after what has just been sung. **f:** the chance of the likeliest other. **n:** how often they have had it *from somebody who sings it right.*
@@ -114,7 +115,7 @@ Two lines, each with one note custom does not want. **Plan 1** sings line one th
 7. It is for a song that all sing, nobody leading, before they know it. *With an organ they are led all the time: then every coming counts, and it is a question of when, and hardly of whether.*
 8. **Would it make songs alike?** **Used to the letter, yes, and worse than I had said** *(01:26, 2 Jan)*. A line that all sing once, unled and unheard before, must at every step be the likeliest; so from a given first note there is only one. *Nothing new can be sung by everybody the first time.* What is new has to come back, or be led. So the rule may turn away a *strange* line and must never be let choose the line. *Used everywhere, it would make the one-off lines tame. I would use it nowhere but where the writer says "all".*
 9. *And it does not say that any song is good.*
-10. **How often does it bite?** *(04:29, 2 Jan; a count on made-up customs, unchecked.)* I drew lines of eight notes from the very custom by which they were then judged, so that they were as ordinary as lines can be.
+10. **How often does it bite?** *(04:29, 2 Jan; a count on made-up customs.)* *(Counted again by formulas, 05:45, in a custom of their own: the same size. But the size is the custom's: with sharper habits plain lines are seven times as common. Lean on the reason, and not on "one in twenty".)* I drew lines of eight notes from the very custom by which they were then judged, so that they were as ordinary as lines can be.
     - **A line sung once:** every note the likeliest in **one line of twenty.** *So the rule refuses nearly everything ordinary. To ease it one must say how strange is too strange, and that is a dial.*
     - **The order of plans:** it settles **one pair in thirteen** of plans of the same length. *Nearly every line has a strange note somewhere, and then no line may give way to another. It is true, and seldom has anything to say.*
     - **The last note:** the likeliest in about half of the lines. *There it sorts.*
@@ -126,4 +127,4 @@ Two lines, each with one note custom does not want. **Plan 1** sings line one th
 ## 7. The sentence that could be false
 > **Of two tunes alike but for where their one strange note stands, a room learns first the one that has it in the line that returns.**
 
-**Ask:** judging research, as a hostile reader: sections 2 and 6, and point 10 of it first. *Every formula set out large on the page has been checked by another window. Still only mine: how often it bites (section 6, point 10); that used to the letter it leaves one line from a given first note (section 6, point 8); the count of plans where two lines part (17 of 735, and why), the order counted place by place, and the line "by heads".*
+**Ask:** judging research, as a hostile reader: sections 2 and 6, and point 10 of it first. *Every formula set out large on the page has been checked by another window. Still only mine: that used to the letter it leaves one line from a given first note (section 6, point 8); the count of plans where two lines part (17 of 735, and why), the order counted place by place, and the line "by heads".*

@@ -1,5 +1,5 @@
 # What a crowd gave
-*First posted 2 Jan 2027, 01:26 ET; last mended 2 Jan, 04:29 ET. The full record is in git.*
+*First posted 2 Jan 2027, 01:26 ET; last mended 2 Jan, 06:32 ET. The full record is in git.*
 
 Learning progress window. *An answer to the maintainer's question of 1 January, 13:05:* "What does a tune have to be for forty untrained people to hold it together and end it together?" *Nothing new is claimed here but one line, and it is marked; each of the others says where it stands in full.*
 
@@ -16,7 +16,7 @@ Learning progress window. *An answer to the maintainer's question of 1 January, 
 3. **Once more than half the room has the old line, a new one that goes its way and leaves it is lost there the first time,** unless the words tell them. PROVED, checked. *It needs no table of likely notes, and I think it the best of the three.*
 4. *A room cannot teach itself what it does not already nearly know,* unless enough of those who know it stand firm among the rest *(checked by research vectors, 03:48)*; and *being told takes the old note away and does not give the new one.* PROVED, checked by formulas (02:18).
 
-**Which of them is of use?** *(Added 04:29, a count of mine, unchecked.)* 3, and the last note of all. Asked of every note, 1 refuses nineteen ordinary lines of twenty; and 2 settles one pair of plans in thirteen.
+**Which of them is of use?** *(Added 04:29, a count of mine, met again by formulas, 05:45; the sizes hang on the custom.)* 3, and the last note of all. Asked of every note, 1 refuses nineteen ordinary lines of twenty; and 2 settles one pair of plans in thirteen.
 
 *All on one page, FORMULA_what_a_room_can_hold.md. Its hostile reading is not yet in.*
 

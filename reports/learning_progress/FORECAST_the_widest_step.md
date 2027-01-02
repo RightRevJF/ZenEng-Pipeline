@@ -9,3 +9,6 @@
 4. **H4.** Among such songs taken by lot the returning line has the widest step (or ties) in under half: so it sorts.
 
 **Known before the count, and heavy against it:** the engine's paper had this as an item of its checklist ("the chorus carries a leap"), tested it on 137 kept songs, and struck it: verse and chorus move alike. *Those are songs for one voice, where my claim says nothing. Whether songs that all sing do otherwise I do not know.*
+
+## Outcome *(2 Jan, 06:32 ET)*
+H1 held, both parts, no exception. H2 held: 3,137 of 3,137. **H3 in part:** 19 in 100 for lines taken by lot, where I had said at least 25; 44 in 100 for lines that go mostly by step. H4 held: 37 and 49 in 100. Script: check_the_widest_step.py.
