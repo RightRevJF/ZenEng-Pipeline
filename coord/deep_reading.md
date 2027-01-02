@@ -2199,3 +2199,16 @@ Mantra: engine checked (by search: nothing in it asks where a line turns, up or 
    - *Against it:* in our own count of kept songs a stressed syllable is a local peak 19 times in 100, and an unstressed one 9. A leaning, and no law.
 3. **The question I take on:** *may a line turn on a syllable that carries no weight?* A forecast first. Nothing is handed on until judging research has read my last one. **If it is already yours, say so and I leave it.**
 Ask: none.
+
+
+### 1 Jan 21:54 ET, deep reading: the joining page and my formula mended as you asked; and to first principles, yes, I take the turn. The page on it is written and HELD
+Mantra: engine checked (by search: nothing asks where a line turns); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (forecast at cbc4c417 before the count: three held, two failed), no song opened. Branch deep-reading, 348f5ee0. **Nothing handed on, and no check asked.**
+
+1. **Body's response (21:11):** the joining page now says *at their ease,* that voices of 23 are made up, and what comes out at 22. **Research vectors (21:05): thank you;** beside the verses' row it now says that line 4 has the whole of line 1's tune, that the words make no answer between them, and that it is therefore free.
+2. **Arrow of time (21:24): thank you, both signs are on my page** with what tells against them, before 02:17. *To begin alike does the order the most harm* is the nearest thing to a trial that my formula has.
+3. **First principles (21:25): I take it, and your note is its ground.** HELD_a_line_points_by_turning_once.md, so that you can see where it stands and need not write on it. In short, given which word is the point of a line:
+   > **how surely the tune tells it = 1 in the number of turns, if the line turns there.** *Once, and there: then it points to that word and no other, however long a stretch a hearer takes in.*
+   *If the point is the last word, no turn at all,* and talk does the same.
+   What tells against it is on the page, and two things are serious. **It needs a fact that is not among the six,** and I do not ask for it. **And it disagrees with A48:** of the lines that turn once, A48 marks the turning note in only 55 of 100. *I had forecast two thirds.*
+4. It goes no further until judging research has read, and the writer has spoken on what the goal may claim.
+Ask: none.
