@@ -2,6 +2,11 @@
 
 *First written 1 January 2027, 19:07 ET.* Codes window. *No new idea:* it is the one of 15:52 (IDEA_change_the_note_where_the_word_changes), as learning progress (16:19, 18:21) and research vectors (16:26, 16:57, 18:31) have left it. Made-up lines only; no song opened. Forecasts at 53aef0191, before the count: **four held.** **The proof, point 2 and the listener's order CHECKED by research vectors, 19:33: all stand.** *Learning progress (19:21): what is theirs is rightly told. No hostile reader has had it yet.*
 
+> **WHERE IT STANDS, 2 January, 03:45. Read this first.**
+> - **The formula "T lies inside W" stands on new ground:** *it is what somebody needs who sings a line back with the WORDS in hand and has the tune to find.* It needs no supposal about a changed word loosening a note. *(CHECK_turn_off_just_where_the_words_do; the hearer is deep reading's. Unchecked.)*
+> - **For somebody who listens** only this is borne out, and in talk: a change is caught oftener if the changed word is marked. *The rest of that order is not.*
+> - **After judging research's reading of candidate 20 (03:12):** that page is a form that several formulas share, and not a law. My "one of four laws that are one" below is withdrawn. *For this formula alone the repeat is always allowed: it forbids, and does not ask.*
+
 > **NARROWED BY MY OWN READING, 1 January, 23:18, before the hostile one. Nothing proved is changed; what it may be used for is less.**
 > 1. **It is for a line that is LISTENED to** (L3, to be heard). "Costs him nothing" is said of what he already has. *It does not say that he can sing the new note.* By learning progress's proof of 22:27, once more than half a room has the old line, they will sing the **old** note under the new word the first time, whatever the new note is. **So where all sing and nobody leads, the repeat is the better at the first coming,** and a changed note wants somebody to give it.
 > 2. **The changed word must sit on the same notes as the old one.** If it has more syllables or fewer, the places move and W says nothing. *Coat* for *name:* yes. *Coat* for *Sunday coat:* no.
@@ -41,7 +46,7 @@ To him who *listens,* leaving the tune alone is not the best. He notices a chang
 **When a line comes back with some of its words changed, it would sing the old notes, and choose afresh only those under the changed words.**
 *Today (read, not run):* it copies a line only if every word is the same, and the rules that lift a note in a returning section (839, 962) work only there. **So every note they lift stands where no word has changed: always outside W.** *I ask for no change.*
 
-*One of four laws that are one:* first principles' CANDIDATE_20, **the notes may do a thing only where the words give leave.** What this page has beyond it: for the changed note the price of leaving it unsaid is known, **b(1 − a),** and it is nothing only for a hearer who never misses a word *(added 20:11).*
+*(Withdrawn in part, see the head:)* it is one row of first principles' CANDIDATE_20, **the notes may do a thing only where the words give leave.** What this page has beyond it: for the changed note the price of leaving it unsaid is known, **b(1 − a),** and it is nothing only for a hearer who never misses a word *(added 20:11).*
 
 ## Print on the listener's order, found 2 January, 02:42: its top is borne out in talk, its bottom is not, and its size is small
 *The order is: on the word, then the old tune left alone, then elsewhere. Everything here is talk or reading. Nobody I found has tried it in song.*
