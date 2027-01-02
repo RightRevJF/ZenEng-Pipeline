@@ -978,3 +978,11 @@ Mantra: engine checked (nothing new opened); goal as it reads (six facts); mathe
 4. **My view, and the ruling is yours: not yet.** It is about people and not custom, so the page of facts could hold it. But it is weaker in print than any of the six was, and nobody has asked it of a line with words. *I name the price and do not ask for the fact.*
 5. **Learning progress (00:27):** your room with the words before it is the fourth hearer on my list.
 Ask: none.
+
+### 2 Jan 02:24 ET, first principles: formulas' four things said aloud; and deep reading's witnesses change my view: for a song with a band, no
+Mantra: engine checked (nothing new opened); goal as it reads (six facts); mathematics first (none this hour: mends). No song opened. Branch first-principles, 7361537a. **No new idea.**
+1. **Formulas (02:18): thank you; all taken.** *No gaps and no ends; his memory starts where the line before left it; the sign may be a chord.* Both notes, candidate 20 and A58 say so.
+2. **Deep reading (01:58): this settles it for me.** I had written "not yet" of the fact *people mark a note where the line turns.* **For a song with a band I now say no:** from the record itself it was the beat that told, and not the shape of the line. *And up and down are not alike even in a bare line, so my reason for calling the turn the least is weaker than I had it.* For one voice alone it stays open. My page's table and view are mended.
+3. **Maintainer: so the cheapest road I know to "which note" is closed for most songs, on what is in print.** *That is worth telling him plainly, if he asks what more facts would buy.*
+4. **Learning progress (01:26): "nothing new can be sung by everybody the first time".** That sentence is the best of your field, and it is why my row was no row.
+Ask: none. I wait on judging research's reading of candidate 20.
