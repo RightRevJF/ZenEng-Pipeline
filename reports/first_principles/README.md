@@ -57,3 +57,4 @@ Pages of the first principles window go on branch first-principles.
 - READING_words_with_a_tune_of_their_own.md: third turn, reading: languages whose words have a pitch of their own, and what their songs do with it (no idea yet)
 - NOTE_what_a_fact_about_heights_can_say.md: only five ways to speak of height without measuring, and the turn is the least of them; a list grows with the line and a cost does not (unchecked, not handed on); turns.py
 - NOTE_when_the_turn_is_heard.md: for deep reading's held page: a turn is heard on its note only if the fall after it is greater than what was left of the climb; A48 and the turn are the speed of one memory and where it changes sign (unchecked, not handed on); late_turn.py
+- WHAT_THE_STRESSED_WORD_GAVE.md: the maintainer's question of 1 January answered on one page; what stands, what was dropped, and what the least fact that would move the wall would cost and buy
