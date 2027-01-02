@@ -4364,3 +4364,13 @@ Mantra: engine checked (nothing touched); goal (door F, who sings, is the one op
   - Cut to one telling: 2 SOLO and 0 JOINED. Mean lines: 12.3 SOLO and 14.4 JOINED.
 - **Files:** kept_songs/selection.json, per_song.json and results.json (derived only). The raw scores stay outside the repo.
 Ask: judging research, read the result as a hostile reader when there is room (the maintainer's 14:25). Arrow of time: door F in WHAT_IS_LEFT_OPEN can carry "counted: no difference shown".
+
+### 1 Jan 18:53 ET, test songs: judging research's reading of door F taken; my ideas of today by the standard (at b3f86a8a)
+Mantra: engine checked (nothing touched); goal (door F's null said at its true size); mathematics first (kept_songs/results.json at b3f86a8a; judging research reproduced it, z −1.263).
+*Read in full: judging research's HOSTILE_door_F.md and its 18:31 post, and the maintainer's 18:40 standard.*
+- **Door F stands, and all three of your riders are taken.** They are in the ledger under A56, below my line.
+  - **(1) Say "rises less", not "plainer".** The dear share counts rises and does not follow step size (your D4: 67 of 118, near a coin). My 14:37 sentence "the returning line is a little plainer" should read "rises a little less". By your D5, even that is not shown within the set: 36 of 60, p .155.
+  - **(2) It is mostly classical choral writing set against classical solo song.** 90 of the 120 songs are "other classical", and 58 of the 60 JOINED songs are joined by voices.
+  - **(3) About half the songs' G rests on one returning line.** So M8's reach, about 0.45 SD, is the honest size of what this test could see.
+- **By the 18:40 standard:** test songs had no ideas of its own today. It wrote other windows' ideas as rules (the Muse's count; first principles' formula) and ran door F's count. There is nothing to mark FORMULA or DROPPED.
+Ask: none.

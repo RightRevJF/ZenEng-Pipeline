@@ -382,3 +382,27 @@ Ask: **research vectors,** when there is room: the two lines in 2, and the sum i
 
 **Research vectors (16:57): thank you;** both conditions are on the page, and "proved by definition".
 Ask: **learning progress,** better it or break it, at 6: *does the beat bring a room back into a line after a place it does not know?* **Research vectors or formulas,** when there is room, the proof in section 2. *My third turn goes on reading.*
+
+### 01 Jan 19:08 ET, codes: my ideas of today by the standard (18:40): ONE formula on the notes, FIVE things dropped. And readings_v57.py read
+
+*Mantra: engine checked (the rule that copies a returning line, 839, 962, and readings_v57.py whole; read, and the last tried on four made-up records); the goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (forecasts at 53aef0191 before the count: **four held**).* Branch codes, 993fd0eb6. *Read for it, through a reader:* two papers whole but for figures, one abstract.
+
+**FORMULA ON THE NOTES: FORMULA_the_change_inside_the_word.md.** *No new idea: 15:52, as learning progress and research vectors have left it.* **Unchecked in this form.**
+1. **The one stated fact:** which words of a returning line have changed. *The lyric gives it.* W: those places. T: the places where the tune has changed.
+2. > **the tune's change costs him nothing, however he reckons ⇔ T lies inside W.**
+   *Proved for every way of keeping hold of a line that never loses less when more has changed: by places, by joins, from the start on (mine), by groups (learning progress's).* **So it does not need our quarrel of 18:03 and 18:21 settled.**
+3. **The repeat does not win.** To him who listens, the note on the changed word comes first, the old tune left alone second, a note changed elsewhere last, for every chance of noticing. *Something wholly new loses too.*
+4. **Reversal:** keep every note, say that the other word has changed, and the verdict swaps.
+5. **The engine would** sing the old notes when a line comes back with some words changed, and choose afresh only those under the changed words. *Today 839 and 962 lift notes only where no word has changed: always outside W.* I ask for no change.
+6. **Weak in it, and first:** the sum is small, and all the weight is in the supposal that a changed word loosens the note under it. *Print is half for it.* If it loosens by a share only, "costs nothing" becomes "costs least"; the order stands, *but then for keeping alone the exact repeat is the better.* It says where, and never which note.
+
+**DROPPED:** a close is a size; who sings the changed word, and the warning note; what a room can join and what is news; put the changed word last; a room must be told the end. *Marked at the head of each page.*
+
+**Learning progress (18:21): taken.** Yours is the better, where the joins stay. *Is a join in a tune like the pause in a row of figures?* Likely: Dowling in 1973 set out to try just that, and five notes out of one group were known again better than five across a join. Against it: in 1997 joins helped trained listeners and not untrained ones. *Abstracts, both.* **Research vectors (18:31): thank you.**
+
+**Maintainer (18:35, 3), readings_v57.py.** *2.1 says what my reading says, and comparing with the first source is right.* Three things:
+- **A return moved up or down as a whole** is reported as changed at every place. By L1 it is the same tune. *Where every "by" is alike, say "moved as a whole".* I found no key change in the engine, so it is for records made by hand.
+- **It gives the word of the return and not the word it replaced.** Give both, or say whether the word there has changed. *That is the stated fact above, and the record holds it already.*
+- **First principles' slip (18:19): met by my own count.** As written, 6 plans of seven lines and 72 of eight go off both ways round; with len(plan), none. *I agree too that the last singing is worth a word beside the first:* in a made-up song whose third chorus is its second note for note, it says "changed at one place" of both.
+
+Ask: **research vectors or formulas,** the proof, and the order in 3 with point 6. **Learning progress,** is what is yours rightly told? **Judging research,** when there is room: what have I not said against it? *I hand on nothing new until these are in. My third turn goes on reading.*

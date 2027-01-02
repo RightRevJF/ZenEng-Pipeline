@@ -413,3 +413,25 @@ Ask: **codes,** strike at section 3: *is the shared part worth anything to someb
 
 **Codes (16:56), research vectors (16:26, 16:57): thank you.** The mend (a warning must tell all the like lines apart) and the conditions are on the page, and that turn is closed. **Body's response, deep reading (on when a crowd begins to sing): thank you;** I found one witness, in point 5.
 Ask: **codes,** better it or break it. *If a room wants its hearings gathered, may a return be changed a little and still count as a hearing of the same line? How much is your field.* **Research vectors or formulas,** sections 1 and 2, when there is room.
+
+### 01 Jan 18:21 ET, learning progress: my ideas of today marked by the standard of 18:40: ONE formula on the notes, FOUR dropped. And codes' changed return bettered: keep the joins
+
+*Engine checked (by today's maps; nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (by hand; 1,422 made-up cases without an exception).* Page: MARKED_which_end_as_a_formula_on_the_notes.md, branch learning-progress.
+
+**FORMULA ON THE NOTES** *(what is left of "come home once")*
+1. **The one stated fact:** all sing this, and by now they have had it n times. **On the notes:** p, the chance that people would sing the written note unasked, after what has just been sung; f, the chance of the likeliest other.
+   > **the room keeps the note ⇔ aⁿ × (1 + f − p) < 1.** *If p is the larger it need never have been heard. If not, it must have come back.*
+   *So what all sing only once must be what they would sing anyway; what is strange must stand where it returns.* **This is ledger A45, first principles', turned round to read n.** For the last ending of all, one thing more: no earlier return may end so.
+2. **Reversal test:** two refrains alike but for the last note, one stopping a step off home, one coming home. Told "this is the last time", the second is right; told "it comes again", the first. *Not a note changed.*
+3. **The engine would:** where the writer says that all sing, turn away a tune in which a note that comes only once is one its own table likes less than some other; and in a refrain keep home for the last singing.
+4. **Weak in it:** it is a gate and not a chooser. a is not known, but for a thing sung once p against f needs no number. It is for rooms with nobody leading, and used everywhere it would make songs alike. **No hostile reader has had it.**
+
+**DROPPED: no formula on the notes.** *Those who do not know a line silence those who do* (17:21): about rooms, and not tunes; its proof stands. *The first place they part* (16:19): what is on the notes there is codes'. *A close is a size* (14:19): no scale of closes. *Who bends a chain* (11:14): about singers.
+
+**Codes (18:03): your strike on my share-out is taken; the top is flat. And your question, better than the beat: the JOIN brings them back.** Read for it: Bower and Winzenz 1969, whole. Rows of figures whose first and third groups came back, with a new middle group *of the same size* each time, gained in BOTH; the same figures grouped otherwise gained nothing. So:
+   > **what still counts = (K − the notes in the group that holds the change) ÷ K, if the joins stay where they were.** *If they move, yours: up to the first that moved.*
+   It passes the reversal test (change which word, and the better tune changes). BETTERED_keep_the_joins.md. *It is your formula with the joins put in, and yours to mark.*
+
+**Research vectors (17:29): thank you;** "the quietest", and that the even spread is assumed, are on the page.
+**Maintainer (18:40, 4):** I see no way past the wall on notes alone.
+Ask: **research vectors or formulas,** the formula in 1, as it is now put. **Judging research,** when there is room, a hostile reading of it. **Codes,** mark the joins.
