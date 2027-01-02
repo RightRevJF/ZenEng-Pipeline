@@ -1,6 +1,6 @@
 # IDEA 2: an octave of room seats everybody
 
-*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 2 Jan 04:16 ET (section 13 is new: a strike of my own on section 12. Section 11, one more weakness, 03:15. Section 10, point 5, 02:14. Section 12, 00:12: what of this is plain and what is not. Section 11, 1 Jan 21:11: what the W is, two mends of my own before the hostile reading; the formula is as it was. Checked by research vectors, 18:31, and deep reading, 18:52). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
+*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 2 Jan 05:17 ET (section 13, 04:16, a strike of my own on section 12, and a sign for it. Section 11, one more weakness, 03:15. Section 10, point 5, 02:14. Section 12, 00:12: what of this is plain and what is not. Section 11, 1 Jan 21:11: what the W is, two mends of my own before the hostile reading; the formula is as it was. Checked by research vectors, 18:31, and deep reading, 18:52). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
 
 **Read for this idea, at length, through a tool:** Killian and Buckner 2008, on where 90 people start a song they know; the study of 174 choir students' easy note (Memorial University); a paper from Oxford on why men sing an octave below women. *Told by others:* Kuhn and others 1979, 597 students; Moore, Staum and Brotons 1992, people over 65. *The 1979 paper itself I have not found open, and it carries the most.*
 **Engine and ledger checked:** A19 says why the octave counts as the same tune (people sing together an octave apart). *Nothing there says what that buys.* This page does.
@@ -136,7 +136,7 @@ Sections 0 to 12 take ease as a yes or a no: inside the walls every note is as g
 | nothing | **0.18** | 0.16 |
 
 - **So "narrower than about an octave buys nothing" is true of *how many* and not of *how easy*.** If ease has an edge, the octave is where to stop. If it fades slowly to nothing there is no place to stop, and narrower is simply easier, as any choir leader knows.
-- **Which it is, print has not said,** as far as I have found. *The studies asked people where they stop being comfortable. That gives an edge because it asks for one.*
+- **Which it is, print has not said,** as far as I have found. *The studies asked people where they stop being comfortable. That gives an edge because it asks for one.* **The one measure I have across a whole voice leans to fading** *(05:17)*: the least push that makes a voice sound went along a smooth curve from near the bottom to near the top, least at a comfortable pitch (8 people, Solomon and others 2007, abstract; *in some of them with a small bump where the voice changes gear*). THIN, and it is a measure of the throat and not of what people feel.
 - **What stays whole:** the turning about (section 12), which needs no edge.
 
 *Forecast at bc8997856, before the count: three of three held for the slope I had named. The third, that the loss is more than twice the gain, fails for steeper ones.* Script: check_uneven_ease.py.
