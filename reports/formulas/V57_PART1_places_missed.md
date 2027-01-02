@@ -43,3 +43,24 @@ Formulas window, 1 January 2027, 14:57 ET, at the maintainer's question of 13:40
 
 ## 3. One line on the whole
 **Sixteen places are right; nine more carry the same two claims in words as strong or stronger,** four for the band and five for the off-beat claim. The two that matter most are Window 7's design line and the head of Module 15.
+
+## 4. Added 1 January 2027, 20:30 ET: what still rests on row 96 (the maintainer's question of 20:35)
+*Read for it:* the paper v56 on the maintainer's branch at e1a0d1630, **searched by word** (parasympathetic, Thayer, vagal, vagus, slow tempo, autonomic, heart rate), each place below read in its own cell or sentence; the draft script as it stands (170 lines), searched for each. *A place worded otherwise I would not have found.*
+
+**Row 96 is struck in the draft. Five places still rest on its claim, and the draft touches none of them.**
+
+| Where | What it says | How it rests on row 96 |
+|---|---|---|
+| **Window 13 (stillness), row 3 of its table** | "Parasympathetic Activation by Slow Music (Thayer & Siegle, 2002) | Heart rate deceleration; cortisol reduction; ... | Tempo below 70 BPM; gradual dynamic descent; no sudden changes" | **By name. This is the place row 96 was the source for,** and it gives a tempo as its design line |
+| **Module 20 (the meditative song), its head** | "Three sub-types grounded in alpha wave induction, DMN suppression, parasympathetic activation, and hypnagogic threshold research" | One of its four grounds |
+| **The worship arc, stage 4** | "Full parasympathetic activation ... At or below 70 BPM" and "Dynamic swell that disrupts the parasympathetic state" | The same claim and the same tempo. *Its own source is row 91 (a brain-scan study of nuns), which nobody here has read* |
+| **The four W sub-types** | "Parasympathetic frisson" | A name built on it |
+| **The word list** | "Surrender Response: the parasympathetic physiological state at Stage 4" | The same |
+
+**Three more places are of Window 3's family, and the draft has mended Window 3 and not these:**
+- **The Room Engineering Toolkit, the convergence tone:** "synchronizing heart rates via the vagus nerve ... Sustained tone of 3–5 seconds triggers the vagal response."
+- **Part XII, the melodic contour checklist, item 11:** "3–5 second ... (Vickhoff vagal sync)". *The draft now says of that study that it compared no phrase lengths.*
+- **The word list:** "Convergence tone ... Triggers vagal coupling."
+
+*And one thing larger than the question.* **Windows 11, 12 and 13 are tables of what a song does in the body, each row resting on one source named by its title.** Row 96 was one of those rows. Nobody here has read the others. *I name them and go no further: whether to read them is the maintainer's to say.*
+
