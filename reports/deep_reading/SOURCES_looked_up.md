@@ -75,3 +75,7 @@
 | Ding and Zacks 2026 | deeds that could come in any order are told over in the wrong order; no fewer are remembered | **half read,** the results of two trials whole |
 | Jacoby and others 2019 | singing a note in another octave is a habit of some peoples and not of all | **two fifths read,** the results whole |
 | Bauer and others 1998 | small children keep an order that is forced, and lose one that is not | **abstract** |
+| Xu, Xu and Sun 2004 | the word that matters is found by what follows it, pressed low, as well as by itself | **read in full** |
+| Rump 1995; Hermes and Rump 1993 | where the first word is the point, the second peak is brought to nothing | **read in full,** both |
+| Liu 2021 | a note three half-steps above the last is taken for an accent, five for a surprise | **read in full** |
+| Taniguchi, sung words | stress on the strong beat helps a sung word to be made out | **abstract** |
