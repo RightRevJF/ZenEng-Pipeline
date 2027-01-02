@@ -29,7 +29,18 @@ WHAT I SAY BEFORE THE RUN (their figures, to come out in a build of my own):
  G4. (mine, from (d)) For those 12 he is on the note for every a on a net up to 0.999; for each of the other
      240 there is an a on the net for which he is late. No exception either way.
 
-RESULT: (written after the one run)
+RESULT (one run, 2 January, after the forecasts were pushed at 2058804b5): ALL FOUR HELD.
+ G1. 3.10, 4.63, 7.68, 10.73 bits (of 9.5, 15.3, 28.8, 44.3), the same whichever comes first, light or strong.
+ G2. 12 / 38 / 51 of the 101; 96 not their own twin; 70 of them parted. The same for either barring.
+ G3. 252 lines; on the note in 49.2, 76.2 and 100 in 100; 12 lines for everybody.
+ G4. The 12 lines on the note for every a on the net are exactly the 12 whose next note goes back to the start
+     or past it; each of the other 240 is late for some a.
+SO: both notes stand as far as I was asked: section 2's line and the telling of Cameron in the first; the two
+proofs in section 2 of the second.
+TO SAY ALOUD: (d) takes his memory to start on the line's first note. Inside a song it starts where the line
+before left it, and then "where the line began" must read "where his memory stood when the line began".
+And Cameron's five are for a scale with no gaps and no ends; a real scale has steps, and "without measuring"
+is what keeps the steps out.
 """
 from itertools import permutations
 from math import factorial, log2
