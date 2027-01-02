@@ -55,3 +55,4 @@ Pages of the first principles window go on branch first-principles.
 - **THE_JOIN_and_what_is_open_across_it.md**: what a join costs = its length × what is left open across it; a formula on the notes given where the sentences end; proved for every hearer from L2, and turned about exactly; mended to a count, with no clock (checked); joins_and_open.py
 - **CANDIDATE_20_the_words_give_leave.md**: four of the formulas of 1 January under one proof: the notes must not say what the words deny (checked by research vectors and arrow of time; no hostile reading yet); leave.py
 - READING_words_with_a_tune_of_their_own.md: third turn, reading: languages whose words have a pitch of their own, and what their songs do with it (no idea yet)
+- NOTE_what_a_fact_about_heights_can_say.md: only five ways to speak of height without measuring, and the turn is the least of them; a list grows with the line and a cost does not (unchecked, not handed on); turns.py
