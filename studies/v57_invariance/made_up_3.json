@@ -1,0 +1,38 @@
+{
+ "title": "Slow Train Home",
+ "metre": "6/8",
+ "bpm": 60,
+ "genre": "folk",
+ "voice": "baritone",
+ "lead": "guitar",
+ "mode": "major",
+ "seed": 2,
+ "note": "Made up by the maintainer for the v57 invariance test, 1 Jan 2027. An exercise, not a song.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "There's a slow train leaving the valley tonight",
+    "with a seat by the window for me",
+    "and the fields going by in the last of the light",
+    "are as green as I knew they would be"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "There's a porch and a lamp and a dog at the gate",
+    "and a road that I walked as a boy",
+    "and I know I am early and know I am late",
+    "and I know it is sorrow and joy"
+   ]
+  ],
+  [
+   "Tag",
+   [
+    "Slow train home slow train home",
+    "roll me on slow train home"
+   ]
+  ]
+ ]
+}

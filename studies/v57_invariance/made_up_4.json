@@ -1,0 +1,63 @@
+{
+ "title": "Count Me In",
+ "metre": "4/4",
+ "bpm": 124,
+ "genre": "pop",
+ "voice": "mezzo",
+ "lead": "piano",
+ "mode": "major",
+ "seed": 5,
+ "note": "Made up by the maintainer for the v57 invariance test, 1 Jan 2027. An exercise, not a song.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "Monday came in like a dare",
+    "coffee cold and no one there",
+    "I put my name on the list",
+    "nobody asked but I insist"
+   ]
+  ],
+  [
+   "Pre-Chorus 1",
+   [
+    "Say the word and I am ready",
+    "hold the door and hold it steady"
+   ]
+  ],
+  [
+   "Chorus 1",
+   [
+    "Count me in count me in",
+    "wherever you are going count me in",
+    "lose or win thick or thin",
+    "wherever you are going count me in"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "Tuesday came in like a drum",
+    "all my doubts had gone and come",
+    "I wrote it down on my hand",
+    "nobody asked but here I stand"
+   ]
+  ],
+  [
+   "Pre-Chorus 2",
+   [
+    "Say the word and I am ready",
+    "hold the door and hold it steady"
+   ]
+  ],
+  [
+   "Chorus 2",
+   [
+    "Count me in count me in",
+    "wherever you are going count me in",
+    "lose or win thick or thin",
+    "wherever you are going count me in"
+   ]
+  ]
+ ]
+}

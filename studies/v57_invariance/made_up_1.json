@@ -1,0 +1,65 @@
+{
+ "title": "The Ferry Light",
+ "metre": "4/4",
+ "bpm": 96,
+ "genre": "folk",
+ "voice": "tenor",
+ "lead": "guitar",
+ "mode": "major",
+ "seed": 1,
+ "note": "Made up by the maintainer for the v57 invariance test, 1 Jan 2027. An exercise, not a song.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "The ferry leaves at half past nine",
+    "I watch it from the quay",
+    "the lamps go out along the line",
+    "and no one waits for me"
+   ]
+  ],
+  [
+   "Chorus 1",
+   [
+    "Carry me over carry me home",
+    "the water is wide and the night is long",
+    "carry me over carry me home",
+    "sing me across with an old song"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "My mother kept a candle lit",
+    "in the window by the stair",
+    "I never asked the why of it",
+    "until she wasn't there"
+   ]
+  ],
+  [
+   "Chorus 2",
+   [
+    "Carry me over carry me home",
+    "the water is wide and the night is long",
+    "carry me over carry me home",
+    "sing me across with an old song"
+   ]
+  ],
+  [
+   "Bridge",
+   [
+    "And if the boat is gone by morning",
+    "I will walk the river road"
+   ]
+  ],
+  [
+   "Chorus 3",
+   [
+    "Carry me over carry me home",
+    "the water is wide and the night is long",
+    "carry me over carry me home",
+    "sing me across with an old song"
+   ]
+  ]
+ ]
+}

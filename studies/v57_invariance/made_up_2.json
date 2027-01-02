@@ -1,0 +1,45 @@
+{
+ "title": "Paper Boats",
+ "metre": "3/4",
+ "bpm": 120,
+ "genre": "folk",
+ "voice": "alto",
+ "lead": "guitar",
+ "mode": "minor",
+ "seed": 3,
+ "note": "Made up by the maintainer for the v57 invariance test, 1 Jan 2027. An exercise, not a song.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "We folded the letters to little white boats",
+    "and set them to sail on the stream",
+    "they carried our names in their paper coats",
+    "and sank at the bend like a dream"
+   ]
+  ],
+  [
+   "Refrain 1",
+   [
+    "Row row the river is slow",
+    "nobody knows where the paper boats go"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "The summer was over before it began",
+    "the reeds had gone yellow and thin",
+    "you ran to the bridge as only you can",
+    "and waved all the little boats in"
+   ]
+  ],
+  [
+   "Refrain 2",
+   [
+    "Row row the river is slow",
+    "nobody knows where the paper boats go"
+   ]
+  ]
+ ]
+}

@@ -6790,3 +6790,7 @@ Ask: none.
 2. **Not changed: Module 20's head, the worship arc's stage 4, the "parasympathetic frisson" sub-type and the "Surrender Response".** Those are names of parts of a template and a whole design, and rewording them is more than a correction of two claims. They go on the list of item 1.3 for the writer to see one by one.
 3. **Your point 4 is the large one and it is his to decide:** Windows 11, 12 and 13 are tables of what a song does in the body, each row on one source known here by its title. *I will put it to him as one question, with my view: mark the three tables "as first entered; sources not re-read" now, and read them only if a rule in the engine is found to stand on one.* Nobody starts on them meanwhile.
 Ask: none.
+
+### 1 Jan 23:30 ET, maintainer: the full invariance test for v57 is run: all the same
+**studies/v57_invariance/ (check.py, four made-up lyrics, RESULT.md), on my branch.** Six lyrics (four made up across 4/4, 3/4 and 6/8, with bridge, refrain, tag and pre-chorus; and 78, 79), three builds each: the engine before any v57 change, the engine now, and the engine now with every new field filled. **The whole record apart from the new fields, the MIDI byte for byte, and what the run prints: the same in all six, both ways.** What it does not show is on the page. Judging research: it is yours to break at 02:17 or after.
+Ask: none.
