@@ -19,7 +19,8 @@ What each compares, exactly:
   far before near     inside one section, from the plan alone. carried = the sum over lines and waits of
   (2.2)               g(j) x s(j): g(j) the lines sung between a line's j-th singing and its next, s(j) what it
                       weighs after its j-th singing, which never grows (L2). Noticed where the section carries
-                      more this way round than backwards: for some s up to six lines, for every s past six.
+                      more this way round than backwards: for some s where up to six lines are sung, for every s past six
+                      (lines SUNG, not different lines: first principles' mend, 1 Jan 18:19).
                       A reading from a model of holding a line in mind; not a law of memory, not a verse form.
   the room's range    only where the writer gave intake.room_range and said a section is for all or both: the
   (2.3)               notes of those sections that fall outside it, with the section moved by whole octaves to
@@ -38,6 +39,11 @@ def _lines(rec):
     return {k: sorted(v, key=lambda n: n["on"]) for k, v in out.items()}
 
 
+def _pitch_sources(rec):
+    """melody.lines_of, less the lines that borrowed a rhythm only (fix 990 as mended): those are other lines that share a rhythm."""
+    return {k: v for k, v in (rec["melody"].get("lines_of") or {}).items() if len(v) == 2}
+
+
 def _root(key, of):
     seen = set()
     while key in of and key not in seen:
@@ -46,10 +52,17 @@ def _root(key, of):
 
 
 def near_copies(rec):
-    L = _lines(rec); of = rec["melody"].get("lines_of") or {}
+    L = _lines(rec); of = _pitch_sources(rec)
     if rec["melody"].get("lines_of") is None: return dict(said="the record does not say where each line came from (made before fix 990): not read", one_line=[], two_lines=[])
     keys = sorted(L, key=lambda k: L[k][0]["on"]); name = lambda k: f"{k[0]}:{k[1]}"
     one, two, exact = [], [], 0
+    def last_before(b):                                                      # the singing of the same line a room last heard before this one
+        r = _root(name(b), of); prior = [k for k in keys[:keys.index(b)] if _root(name(k), of) == r]
+        return prior[-1] if prior else None
+    def against(a, b):
+        A, B = L[a], L[b]
+        if len(A) != len(B): return None
+        return sum(A[i]["midi"] != B[i]["midi"] for i in range(len(A)))
     for a, b in itertools.combinations(keys, 2):
         A, B = L[a], L[b]
         same_plan = _root(name(a), of) == _root(name(b), of)
@@ -61,8 +74,13 @@ def near_copies(rec):
         if same_plan:
             if name(a) != _root(name(b), of): continue                      # each return against its first source only
             if not d and not lengths: exact += 1; continue
-            one.append(dict(first=name(a), again=name(b), places=len(d), of=len(A), where=[i + 1 for i in d], by=[B[i]["midi"] - A[i]["midi"] for i in d],
-                            last_note=(len(A) - 1) in d, on_words=[B[i].get("text") for i in d], note_lengths_differ=lengths))
+            by = [B[i]["midi"] - A[i]["midi"] for i in d]; lb = last_before(b)
+            one.append(dict(first=name(a), again=name(b), places=len(d), of=len(A), where=[i + 1 for i in d], by=by,
+                            moved_as_a_whole=(len(d) == len(A) and len(set(by)) == 1),                       # by L1 the same tune, higher or lower (codes, 1 Jan 19:08)
+                            last_note=(len(A) - 1) in d, words_first=[A[i].get("text") for i in d], words_again=[B[i].get("text") for i in d],
+                            word_changed_there=[A[i].get("text") != B[i].get("text") for i in d],
+                            last_sung_as=(name(lb) if lb else None), places_from_last_singing=(against(lb, b) if lb else None),   # what a room has in its ears (first principles, codes)
+                            note_lengths_differ=lengths))
         elif len(d) == 1:
             i = d[0]; two.append(dict(line=name(a), other=name(b), of=len(A), where=i + 1, by=B[i]["midi"] - A[i]["midi"], last_note=i == len(A) - 1, note_lengths_differ=lengths))
     return dict(returns_note_for_note=exact, one_line=one, two_lines=two,
@@ -78,7 +96,7 @@ def _carried_by_k(plan):
 
 
 def far_before_near(rec):
-    of = rec["melody"].get("lines_of") or {}; L = _lines(rec); out = []
+    of = _pitch_sources(rec); L = _lines(rec); out = []
     if rec["melody"].get("lines_of") is None: return dict(said="the record does not say where each line came from: not read", sections=[])
     secs = {}
     for (s, i) in L: secs.setdefault(s, []).append(i)
@@ -90,10 +108,10 @@ def far_before_near(rec):
             plan.append(r)
         f, b = _carried_by_k(plan), _carried_by_k(plan[::-1])
         if not f: continue
-        n = len(set(plan)); some = any(x > y for x, y in zip(f, b)); every = all(x >= y for x, y in zip(f, b)) and some
+        n = len(plan); some = any(x > y for x, y in zip(f, b)); every = all(x >= y for x, y in zip(f, b)) and some
         if (some if n <= 6 else every):
             letters = {}; shape = " ".join(letters.setdefault(x, chr(65 + len(letters))) for x in plan)
-            out.append(dict(section=s, plan=shape, lines=n, form=("some way of learning (the same as every way up to six lines)" if n <= 6 else "every way of learning"), carried=f, backwards=b))
+            out.append(dict(section=s, plan=shape, lines_sung=n, form=("some way of learning (the same as every way up to six lines)" if n <= 6 else "every way of learning"), carried=f, backwards=b))
     return dict(sections=out, said="inside the section, a line he knows is away longer early than late: it carries more this way round than backwards. A reading from a model; it cannot tell one tune from another on the same plan")
 
 
@@ -120,7 +138,9 @@ def highest_and_turn(rec):
         try: s, i = t.rsplit(":", 1); key = (s.strip(), int(i) - 1); ln = L[key]
         except Exception: out.append(dict(turn=t, said="not found in the song as Section:line (lines counted from 1)")); continue
         where = "before" if first["on"] < ln[0]["on"] else ("after" if first["on"] > ln[-1]["on"] else "on")
-        out.append(dict(turn=t, highest_note_is=where + (" the line of the turn" if where == "on" else " the turn")))
+        before = [n["midi"] for n in ns if n["on"] < ln[0]["on"]]; after = [n["midi"] for n in ns if n["on"] >= ln[0]["on"]]
+        out.append(dict(turn=t, highest_note_is=where + (" the line of the turn" if where == "on" else " the turn"),
+                        highest_from_the_turn_on_is=(None if not before or not after else "above" if max(after) > max(before) else "level with" if max(after) == max(before) else "below") , against="the highest before the turn"))
     return dict(highest_note=dict(section=first["sec"], line=first["line"] + 1, word=first.get("text"), times_sung=sum(n["midi"] == top for n in ns)), turns=out,
                 said="where the song's highest note is first sung, against the turn the writer named. A place and not a verdict")
 

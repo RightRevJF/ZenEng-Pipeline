@@ -440,21 +440,32 @@ def root_pc(rn):
     m = re.match(r"(b|#)?(VII|III|IV|VI|II|V|I|vii|iii|iv|vi|ii|v|i)", rn); return (C.DEG[m.group(2).upper()] + (-1 if m.group(1) == "b" else 1 if m.group(1) == "#" else 0)) % 12
 def intake(L):
     """991, 992 (v57, items 3.2 and 3.1): what the writer says of the song before a note, RECORDED ONLY. Nothing here chooses or changes a note; a blank is a blank.
-    "sung_by": {section name or kind: "one" | "all" | "both"} (who sings it: one voice, the room, or both in turn); "room_range": [low, high] in MIDI, the range a room shares
-    (the writer's own, or none: no range is supplied for him. A default of B flat 3 to D5 was struck the day it was written: it is one practitioner's rule of thumb (Scheer 2006),
-    and Kuhn and others 1979 found three in four untrained singers comfortable only to C5);
-    "says": one plain sentence of what the song says; "turns_at": where the writer says it turns, as "Verse 3:5", or a list of such, or nothing: his reading, not a fact the engine finds."""
-    out = dict(sung_by={}, room_range=None, says=(L.get("says") or None), turns_at=(([L["turns_at"]] if isinstance(L.get("turns_at"), str) else list(L["turns_at"])) if L.get("turns_at") else None), notes=[])
-    sb = {str(k_).lower(): v_ for k_, v_ in (L.get("sung_by") or {}).items()}
+    "sung_by": {section name or kind: "one" | "all" | "both"}; "room_range": [low, high] in MIDI, the range a room shares (the writer's own, or none: no range is supplied for him.
+    A default of B flat 3 to D5 was struck the day it was written: it is one practitioner's rule of thumb (Scheer 2006), and Kuhn and others 1979 found three in four untrained
+    singers comfortable only to C5); "says": one plain sentence of what the song says; "turns_at": where the writer says it turns, as "Verse 3:5" (lines counted from 1), or a list
+    of such, or nothing: his reading, not a fact the engine finds. Mended 1 Jan on judging research's six points: every key that matches nothing, and every turn that names no
+    line, gets a note; a kind matches only a name that holds the kind's word; a range is kept whoever sings, and put low note first; the three words are defined in the record."""
+    out = dict(sung_by={}, room_range=None, says=(L.get("says") or None), turns_at=(([L["turns_at"]] if isinstance(L.get("turns_at"), str) else list(L["turns_at"])) if L.get("turns_at") else None), notes=[],
+               meaning=dict(one="one voice sings the section", all="everyone present sings the section", both="one voice and everyone, in turn or together, within the section"))
+    sb = {str(k_).lower(): v_ for k_, v_ in (L.get("sung_by") or {}).items()}; used = set()
+    found = lambda name: next((k for k in ("pre", "verse", "chorus", "refrain", "tag", "bridge", "intro", "outro") if k in name.lower()), None)      # the kind's word really in the name: no fallback to verse
     for name, _ in L["sections"]:
-        v = sb.get(name.lower(), sb.get(base(name).lower(), sb.get(kind_of(name))))
-        if v is None: continue
+        key = next((k for k in (name.lower(), base(name).lower(), found(name)) if k is not None and k in sb), None)
+        if key is None: continue
+        used.add(key); v = sb[key]
         if v not in ("one", "all", "both"): out["notes"].append(f"sung_by for {name} is {v!r}: not one, all or both; left blank"); continue
         out["sung_by"][name] = v
-    if any(v in ("all", "both") for v in out["sung_by"].values()):
-        rr = L.get("room_range")
-        if rr: out["room_range"] = dict(range=[int(rr[0]), int(rr[1])], source="the writer")
-        else: out["notes"].append("a section is for all and no room_range is given: none is supplied, and no notice about the room's range can be made")
+    out["notes"] += [f"sung_by names {k!r}, which matches no section: left out" for k in sb if k not in used]
+    rr = L.get("room_range")
+    if rr:
+        lo_, hi_ = sorted((int(rr[0]), int(rr[1]))); out["room_range"] = dict(range=[lo_, hi_], source="the writer")
+        if [lo_, hi_] != [int(rr[0]), int(rr[1])]: out["notes"].append("room_range was given high note first: put low note first")
+        if not any(v in ("all", "both") for v in out["sung_by"].values()): out["notes"].append("a room_range is given and no section is said to be for all or both: kept, and no notice about the room's range can be made")
+    elif any(v in ("all", "both") for v in out["sung_by"].values()): out["notes"].append("a section is for all and no room_range is given: none is supplied, and no notice about the room's range can be made")
+    count = {name: len(lines) for name, lines in L["sections"]}
+    for t in out["turns_at"] or []:
+        m = re.match(r"^\s*(.+?)\s*:\s*(\d+)\s*$", str(t))
+        if not m or m.group(1) not in count or not 1 <= int(m.group(2)) <= count[m.group(1)]: out["notes"].append(f"turns_at {t!r} names no line of the song (Section:line, lines counted from 1): recorded as given")
     return out
 def write(L, N=1000, K=12):
     spec, form, flags = plan(L); mode = L.get("mode", "major"); W = C.Writer(mode, chromatic=L.get("chromatic", 1.0)); W.loop_less = {"gentle": "gentle", "median": True, "chance": "chance"}.get(os.environ.get("LUTHIER_LOOP", "off"), "chance" if L.get("chords") == "loop_less" else False); drafts = []      # 965 (749.185): a lyric that asks for chords that loop less gets the gate with a chance; LUTHIER_LOOP=median and =gentle are the two failed forms, for studies      # 749.184: the switch is off unless it names a form.      # 960 (749.159): a setting, off unless the lyric asks
