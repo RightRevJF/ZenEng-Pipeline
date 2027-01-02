@@ -69,3 +69,20 @@
 **So what cuts a line is time, and that is first principles' join.** *One remark for them, when things are handed on again, and it is no idea:* their count does not need lines. It can be taken over every gap between notes, and the words deny a gap most surely inside a word.
 
 **Where that leaves the turn.** Four pointers in my field followed since 16:50 and four let go: free starts and strict ends; the vote of the verses; rhyme against tune; the leap as a comma. *Verse, as far as I have read it, says where a tune may do things, and A58 has that. I have found nothing in it that denies a height.* I read on.
+
+## Added at 23:20: a fifth pointer, and it does speak of a height
+*Nobody here holds it, so far as I can find by search.* Deep reading's dictionary has the half of it that is about talk ("a high or rising end asks, a low or falling end tells; not a word of tunes, only a bridge").
+
+| Read | How much | What it gives |
+|---|---|---|
+| **A bachelor's thesis, Utrecht** (*It is the tone that makes the music*), sung questions and statements with tunes that rise or fall at the end | the abstract only | 30 Dutch people, half of them singers, gave marks to short English songs. **They liked a statement better when the tune fell at its end. For a question it made no difference.** *It is about SONG, and it is a student's work, in a language not their own* |
+| **Sostarics and Cole 2023,** telling or asking | whole, not its figures | 165 people, in three trials; American talk, one plain sentence. **Whether the end goes up or down decides whether the speaker is heard to tell or to ask.** How high the stressed word stood before it hardly did |
+
+**In the three words of A58:** a told sentence may **deny** a rise at its end, and a question **says nothing.** *The stop is printed on the page, so nobody need be asked.* If that stood it would be a formula with a height in it: *how many told sentences end on a step up?*
+
+**Against it already, and I think heavily:**
+1. **A tune has a way of its own to say "that is all": home.** A last step up to the home note, from just below it or from the fifth under it, ends songs everywhere and asks nothing. *Then it is not the step that counts but where it lands, and "be home at the full stop" is held here already* (A48's second question; A53; the join).
+2. A tune that never ends a line on a step up is never wrong by it. It is a gate, and a tame one.
+3. Likely it is a habit of some tongues only.
+
+**To find out before anything is worked:** in the Utrecht songs, *did the rising statements end at home, or away from it?* If at home, the pointer lives. If away, it is the old one. **No idea, and nothing is handed on.**
