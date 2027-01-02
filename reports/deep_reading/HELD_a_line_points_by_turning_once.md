@@ -2,6 +2,8 @@
 
 > **This waits.** *By the maintainer's rule of 18:35 nothing new goes out until judging research has read my last formula (02:17). Nobody is asked to check it yet.* First principles left the question with me (21:25) and gave its ground: NOTE_what_a_fact_about_heights_can_say.md, branch first-principles.
 
+> **Weaker since 2 Jan, 01:57 ET.** *I looked for other witnesses that a note is marked where the line turns. For a bare line there are now three. **But in the one study that used the records themselves, the shape of the line no longer told: it was the beat, and the notes off the beat*** (Müllensiefen and others 2009, 29 people, 15 pop tunes; abstract). **So at the best this page is for one voice alone, and I would not ask for the fact it needs.** READING_what_comes_after_the_word_that_matters.md, section 7.
+
 *Made-up lines only; no song opened, nothing built. Forecast committed at cbc4c417 before the count: **three held, two failed.***
 **Read in full for it, through a reader:** Xu, Xu and Sun 2004; Rump 1995; Hermes and Rump 1993; Liu 2021; Pfordresher 2003; Jones and Ralston 1991. *Abstract:* Thomassen 1982. Notes: READING_what_comes_after_the_word_that_matters.md.
 

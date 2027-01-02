@@ -43,3 +43,17 @@ A48: the singer leaves the line where the sense is. What marks a note is how far
 - **Steady notes are remembered better than gliding ones:** the same ups and downs on one syllable, a change caught 70 times in 100 against 55, and 58 against 42 (31 and 21 people; a harder trial showed little). *Singing is a way of saying a thing so that its turns can be kept.*
 
 **Where this leaves the held page:** its sentence that could be false is still nobody's finding. *Nothing read this hour touches it, for or against.*
+
+## 7. "People mark a note where the line turns": is that one laboratory's word? (2 Jan, 01:57 ET)
+*First principles named this as the least fact that would let a formula speak of heights (2 Jan 01:23), and said it was weak in print. I looked for others who have tried it.*
+**In full, through a reader:** Zhang and others 2024; Balch and Muscatelli 1986 (for what it tells of Dyson and Watkins 1984). **Abstract:** Müllensiefen, Pfleiderer and Frieler 2009.
+
+| | For | Against |
+|---|---|---|
+| **Dyson and Watkins 1984** (told) | two tunes are told apart better when the note that differs is one on which the line **turns** than when the line goes on through it. *A second laboratory, and it is about what people notice, and not about what they call an accent* | |
+| **Zhang and others 2024,** some 72 people | given one tune twice, with one note louder, they liked it better when the louder note was the **top of a turn.** How surprising the note was made no difference, nor had training | troughs were not looked at by themselves. *So "up and down alike" has still only one witness* |
+| **Müllensiefen and others 2009,** 29 people marked every note of 15 pop tunes | heard on a **machine, one line alone,** the shape of the line was among the rules that foretold their marks, with length, beat, steps and place in the phrase | **heard on the record itself, it was not. There it was the beat, and notes off the beat** |
+
+**So:** of a bare line the fact is now **LIKELY, with three witnesses** and no longer one. **Of a song as people hear it, with a band and a beat, the one study there is says that the shape of the line does not tell.** *That is the song we are trying to write.*
+
+**What I make of it.** The held page is weaker for it, and not stronger. *For a tune sung by one voice alone it may still hold.* For a song with a band the beat does the marking, and the engine has the beat already. **I would not put this fact before the writer.**

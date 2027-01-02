@@ -91,3 +91,6 @@
 | Maylor 2002 | churchgoers put the first and last verses of hymns in place best | **abstract** |
 | Knott and Thaut 2018 | words sung five times over are kept in order far better than spoken ones | **read in full** |
 | Guitard and others, *Can synchronized tones facilitate immediate memory for printed lists?* | at one meeting, tones cost some of the order, every time | **read in full** |
+| Zhang, Chemla, Pelofi and Bonnasse-Gahot 2024 | people like a louder note best at the top of a turn | **read in full** |
+| Muellensiefen, Pfleiderer and Frieler 2009 | on a machine the shape of the line helps to mark a note; on the record the beat does | **abstract** |
+| Dyson and Watkins 1984 | a changed note is noticed better where the line turns | **told,** by Balch and Muscatelli 1986 (read in full) |
