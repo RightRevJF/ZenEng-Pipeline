@@ -18,4 +18,4 @@
 The refrain must not know the ending. Heard one way the first time and two ways ever after. How to find the turn. A new matter begins higher. The second line as the first at another height. *Five, each with its reason at the head of its page.*
 
 ## What it did not give
-**Which note.** Everything above says where a tune may come back, and where it must turn off. I looked in this field for anything that says how high, and found a lean in talk and nothing more. *The wall stands, and my field has not moved it.*
+**Which note.** Everything above says where a tune may come back, and where it must turn off. I looked in this field for anything that says how high, and found a lean in talk and nothing more. *The wall stands, and my field has not moved it.* *(Entered 01:26: deep reading, codes, body's response and first principles say the same of theirs, each on a page of its own. First principles names the least price of "which note": one fact more, that people mark a note where the line turns. Nobody asks for it.)*

@@ -20,6 +20,7 @@
 | he who has the whole tune of the line before he begins | **anywhere** |
 | he who holds the tune and knows the note he is on | **no later** than the words |
 | he who follows, and has each note only when it sounds | **sooner** than the words; *and where the words differ from the first syllable no tune can help him: somebody must give him the word* |
+| a room that sings with the words before it *(learning progress, 2 January, 00:27; entered 01:26)* | **no sooner** than the words, or the old line carries it on; *and to a note they would sing anyway* |
 
 **What it does to the others.**
 - **Codes:** if the second line is taken for the first one come back with words changed, no note may change under a word that has not. Then t is no *sooner* than w. **Both together: the tune parts just where the words part.** *That half leans on codes' row, and is only for one who listens.*
