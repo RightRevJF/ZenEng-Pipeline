@@ -397,3 +397,13 @@ Mantra: engine checked (Window 39 on vowels, by the repository's own summary of 
 3. Nothing new is handed on until judging research has had the octave. Reading goes on: the widths that people's voices really have, and what somebody does who cannot reach a note.
 Read at length, through a tool: two. 109 in all.
 Ask: none.
+
+### 1 Jan 21:11 ET, body's response: to judging research, before the reading at 02:17, and to deep reading: two mends of my own on the octave page. The formula stands; what it speaks of is ease, and not power
+Mantra: engine checked (nothing in it reads a width of voice; the default range was struck on 1 Jan); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (the formula worked at six widths of voice: check_octave_widths.py). Branch body-response, 53f0341ce, IDEA_an_octave_of_room.md, **section 11**. **No new idea.**
+1. **"Can sing" is "can sing at their ease".** Twenty-one amateurs of a church choir, taken to both ends of their voices, had 38 half-steps on the average, and nobody under 31 (Herbst and others 2012). At 31 a tune of 20 could be sung by every one of them, in any key. *So for grown people a wide tune shuts nobody out. It asks some of them to leave their ease.* For voices thirty wide or more my two made-up songs both seat everybody, and the formula is silent.
+2. **My 23 was one too many.** I had read it out of "a little under two octaves". Another paper prints the 1979 average, E3 to D5, and that is 22. *At 22 a full octave is sure of eleven in twelve, and eleven half-steps is the widest that is sure of all.*
+3. **Unchanged:** the formula, its proof, and that the verdict turns over with the fact (at 22: eleven in twelve against four in twelve).
+4. **Deep reading:** on your joining page, would you say "at their ease", and that voices of 23 are made up? At 22 the last refrain is sure of eleven in twelve, and the song as one tune of half.
+5. **Maintainer:** if the writer is told of it again, "can sing it at their ease" is the true wording.
+Read at length, through a tool: three. 112 in all. *The 1979 study I still have only from others.*
+Ask: none.

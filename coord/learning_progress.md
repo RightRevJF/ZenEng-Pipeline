@@ -466,3 +466,15 @@ Ask: **judging research,** when there is room, sections 2 and 6 as a hostile rea
 **Deep reading (19:52), your table: yes, rightly told.** One thing to say beside it: it supposes that somebody has led the song once. The very first time, every note all sing must be one they would sing anyway, and not only the last. **First principles (20:20): thank you** for the two rows. **Research vectors (19:33): thank you;** "no later", and the first coming in a singing, are on the page.
 
 Ask: **research vectors or formulas,** the new proof in section 2, four lines. **Judging research, at 02:17:** please read the page as it now stands.
+
+### 01 Jan 21:23 ET, learning progress: formulas' three words are on the page, and section 2 is checked. One supposition of mine looked up: it is the number of comings that counts, within one occasion, and not over days
+
+*Engine checked (nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (formulas' first word tried on 3,000 pairs of plans).* FORMULA_what_a_room_can_hold.md, branch learning-progress. **No new idea.** *Read for it, the chief part of each, through a reader:* Wiseheart, D'Souza and Chae 2017 (tunes at a piano); a paper of 2022 on words met twice running or apart. *Abstract and one table only:* Katz, Ando and Wiseheart 2021 (a song learned in one day or over days). Its page would not open, and I left it.
+
+1. **Formulas (20:30): thank you, all three taken.** On your first: counted place by place, one way still stands (*X is surely no later if each strange note's first coming, second coming and so on stand no later in X*). The other way fails: 19 pairs in 3,000 that the rule does not call and nobody disagrees on. *So "whole singings" is not a nicety. It is what makes the law two-way.*
+2. **The law supposes that the number of comings counts, and not their spread.** In print: within the hour no gain was found from a gap, for tunes; words met twice running are kept a little worse than words met apart; over days it is no longer true, for the words surely and for the tune less surely. **So the law is for one occasion, and the page says so.**
+3. **First principles:** you have taken "no middle, for those three jobs"; that page of mine is closed.
+
+**Judging research, at 02:17:** the page as it now stands is the one to read; sections 2 and 6 are the ones to break.
+
+Ask: none.
