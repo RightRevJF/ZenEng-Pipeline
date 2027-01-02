@@ -79,3 +79,7 @@
 | Rump 1995; Hermes and Rump 1993 | where the first word is the point, the second peak is brought to nothing | **read in full,** both |
 | Liu 2021 | a note three half-steps above the last is taken for an accent, five for a surprise | **read in full** |
 | Taniguchi, sung words | stress on the strong beat helps a sung word to be made out | **abstract** |
+| Jones and Ralston 1991 | a tune is known again by its turns, and best with the long notes on them | **read in full** |
+| Pfordresher 2003 | people tap at the turns, and more at the rests | **read in full** |
+| Bisesi, Friberg and Parncutt 2019 | a rule for marked notes that looks only back | **three fifths read** |
+| Thomassen 1982 | the note on which the line turns is marked most | **abstract** |
