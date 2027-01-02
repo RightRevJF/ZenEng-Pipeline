@@ -86,3 +86,6 @@
 | Schotanus 2021 | strong syllables on the beat are heard as sincere, early as urgent, late as upset | **read in full** |
 | Schotanus 2020 | words said again mean more sung than spoken | **five sixths read** |
 | Haiduk, Quigley and Fitch 2020 | steady notes are remembered better than gliding ones | **read in full** |
+| Overstreet and Healy 2011 | of a song they half knew students had the words 84 in 100 and the places 57 | **read in full** |
+| Kelley, Neath and Surprenant 2013 | eight couplets of two songs: first and last best, and one place out the commonest slip | **more than half read** |
+| Maylor 2002 | churchgoers put the first and last verses of hymns in place best | **abstract** |
