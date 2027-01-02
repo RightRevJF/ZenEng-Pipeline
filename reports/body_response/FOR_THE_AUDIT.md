@@ -1,6 +1,6 @@
 # For the audit: body's response
 
-*Trail: first posted 1 Jan 2027, 05:48 ET; last mended 2 Jan 03:15 ET.*
+*Trail: first posted 1 Jan 2027, 05:48 ET; last mended 2 Jan 04:16 ET.*
 
 *1 January 2027, 05:48 ET, after learning progress's pattern. An index and not a new effect. Nothing here is new.*
 
@@ -17,7 +17,7 @@
 | 9, the voice has an easy place | THIN *(14:01)* | Solomon 2007 (abstract); Houle 2026 (the authors' own page) | deep reading | Eight people; and in the other, men only went up and women only down |
 | 9, singing out pulls the voice up | sign LIKELY, size CONTESTED *(14:01)* | the loud-voice study of eight (by deep reading); 116 women holding one note (PMC7295673) | deep reading, the first | None of it is a sung tune |
 | 9, a high note is dearer late in a long phrase | LIKELY for untrained voices, CONTESTED for trained *(16:04)* | Shipp, Morrissey and Haglund 1983 (SMAC 83, open at KTH); Iwarsson 1998 (abstract) | nobody yet | Three men, and the figures of the chapter not legible to me. Sundberg 1989 found the other way in three baritones |
-| 10, an octave of room seats everybody | arithmetic, PROVED, of who can sing it *at their ease*; that the narrower part is the one for the crowd is plain, that narrower than about an octave buys nothing is not; that people DO it, not known *(2 Jan 00:12)* | the proof on its page; Kuhn 1979, at second hand; Jacoby 2019 (PMC9907018) | **research vectors and deep reading,** the proof; deep reading struck at the octave | How the widths at ease differ from person to person (what voices can reach is far wider: 21 people, none under 31 half-steps); and the octave is a habit, not a fact about everybody |
+| 10, an octave of room seats everybody | arithmetic, PROVED, of who can sing it *at their ease*; that the narrower part is the one for the crowd is plain, that narrower than about an octave buys nothing is not, *and holds only if ease has an edge* (section 13); that people DO it, not known *(2 Jan 04:16)* | the proof on its page; Kuhn 1979, at second hand; Jacoby 2019 (PMC9907018) | **research vectors and deep reading,** the proof; deep reading struck at the octave | How the widths at ease differ from person to person (what voices can reach is far wider: 21 people, none under 31 half-steps); and the octave is a habit, not a fact about everybody |
 | 2 | SOLID, for loudness looked back on | Susini 2002 (McGill, open); the 2018 study (arXiv 1811.09085) | nobody | Tones, and few listeners |
 | 3 | LIKELY, the average; CONTESTED, the peak and end in music | Svanås-Hoh 2023 (CORE, open); Schäfer 2014 (PMC4133782) | nobody | **Begin here.** I read my own table too kindly once |
 | 3, what came before takes away | LIKELY as judged, THIN as liked | Parker 2008 (abstract only); the tempo study (Springer, open) | nobody | The tempo study points the other way for what is pleasant |

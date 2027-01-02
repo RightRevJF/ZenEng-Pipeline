@@ -19,7 +19,7 @@
 | **More people joined in when the one who led sang high and hard** | 1,050 songs played in pubs and clubs, watched and not tried. *The slides I read print nothing on width* | LIKELY |
 
 ## What came of it
-1. **One formula on the notes,** given which parts everybody is to sing: IDEA_an_octave_of_room. *Give the crowd the narrower part, which is plain; and narrower than about an octave buys nothing, which is not.* Its hostile reading is still to come.
+1. **One formula on the notes,** given which parts everybody is to sing: IDEA_an_octave_of_room. *Give the crowd the narrower part, which is plain; and narrower than about an octave lets nobody more in, which is not.* *(Mended 04:16: I had "buys nothing". It may still be easier; that page, section 13.)* Its hostile reading is still to come.
 2. **One mend in the ledger:** the high note late in a long phrase (A23, A26, A31).
 3. **One help to others:** let a turn, or a beginning that must be told from another, be a matter of *which way* and not of a half-step.
 

@@ -1,6 +1,6 @@
 # IDEA 2: an octave of room seats everybody
 
-*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 2 Jan 03:15 ET (section 11, one more weakness. Section 10, point 5, 02:14. Section 12, 00:12: what of this is plain and what is not. Section 11, 1 Jan 21:11: what the W is, two mends of my own before the hostile reading; the formula is as it was. Checked by research vectors, 18:31, and deep reading, 18:52). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
+*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 2 Jan 04:16 ET (section 13 is new: a strike of my own on section 12. Section 11, one more weakness, 03:15. Section 10, point 5, 02:14. Section 12, 00:12: what of this is plain and what is not. Section 11, 1 Jan 21:11: what the W is, two mends of my own before the hostile reading; the formula is as it was. Checked by research vectors, 18:31, and deep reading, 18:52). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
 
 **Read for this idea, at length, through a tool:** Killian and Buckner 2008, on where 90 people start a song they know; the study of 174 choir students' easy note (Memorial University); a paper from Oxford on why men sing an octave below women. *Told by others:* Kuhn and others 1979, 597 students; Moore, Staum and Brotons 1992, people over 65. *The 1979 paper itself I have not found open, and it carries the most.*
 **Engine and ledger checked:** A19 says why the octave counts as the same tune (people sing together an octave apart). *Nothing there says what that buys.* This page does.
@@ -116,6 +116,27 @@ Script: check_octave_widths.py.
 **Not closed for two parts or more that all sing.** If the parts lie otherwise one to the other, the song with the narrower parts can seat fewer. It did in 70 rooms of 5,000. *There the guarantee is all we have.* If each part lies inside its fellow the proof holds again.
 **So what is plain here, and what is not?**
 - **Plain, and any choir leader knows it:** give the crowd the narrower part. *The turning about rests on no more than this.*
-- **Not plain:** **narrower than about an octave buys nothing.** Once the part is eleven half-steps less than the voices, everybody has it, in any key, and the tune is free to use all of that width. Past it, *what is sure* falls by a twelfth with each half-step. *(Mended 00:12: I had written that a half-step can take away no more than that. It can: where all voices lie alike nobody is lost until the tune is as wide as they are, and then one more half-step loses them all.)*
-- *So the formula is a rule about when to stop narrowing, as much as about when to begin.* **That half stands on the octave being taken (section 10) and on how wide voices are at ease (section 11).**
+- **Not plain:** **narrower than about an octave buys nothing.** *(Struck in part by me, section 13: it lets nobody more in, but it may be easier.)* Once the part is eleven half-steps less than the voices, everybody has it, in any key, and the tune is free to use all of that width. Past it, *what is sure* falls by a twelfth with each half-step. *(Mended 00:12: I had written that a half-step can take away no more than that. It can: where all voices lie alike nobody is lost until the tune is as wide as they are, and then one more half-step loses them all.)*
+- *So the formula is a rule about when to stop narrowing, as much as about when to begin.* **That half stands on the octave being taken (section 10), on how wide voices are at ease (section 11), and on ease having an edge (section 13).**
 Script: check_narrower_never_seats_fewer.py.
+
+## 13. If ease has no edge: a strike of my own *(2 Jan, 04:16)*
+Sections 0 to 12 take ease as a yes or a no: inside the walls every note is as good as another. *But ease is said to lean low (section 11), and perhaps it fades and does not stop.*
+**The formula goes through.** Let **g** be how easy a voice is at each place, from nothing to one, and let a tune be as easy as its least easy note. By the same averaging over the twelve keys:
+> ## in its best key, the room's ease is at least the average, over the twelve keys, of the easiest octave in each
+*With walls and no slope this is the formula of section 2. 3,000 made-up rooms, no exception. It takes the slope to be the same for all.*
+**But the corner at the octave goes soft.** Voices of 22, easiest a third of the way up. *The slopes are made up; nobody has printed one.*
+
+| At the walls, ease has fallen to | Made narrower, 11 to 7: ease gained | Made wider, 11 to 16: ease lost |
+|---|---|---|
+| all of it still there (the page so far) | **0** | 0.42 |
+| three quarters | 0.05 | 0.35 |
+| a half | 0.09 | 0.29 |
+| a quarter | 0.14 | 0.22 |
+| nothing | **0.18** | 0.16 |
+
+- **So "narrower than about an octave buys nothing" is true of *how many* and not of *how easy*.** If ease has an edge, the octave is where to stop. If it fades slowly to nothing there is no place to stop, and narrower is simply easier, as any choir leader knows.
+- **Which it is, print has not said,** as far as I have found. *The studies asked people where they stop being comfortable. That gives an edge because it asks for one.*
+- **What stays whole:** the turning about (section 12), which needs no edge.
+
+*Forecast at bc8997856, before the count: three of three held for the slope I had named. The third, that the loss is more than twice the gain, fails for steeper ones.* Script: check_uneven_ease.py.
