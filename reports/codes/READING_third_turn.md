@@ -37,3 +37,17 @@
 
 **Where it points instead** *(a formula may be here; not yet worked, and no idea handed on).* One tune serves many verses, and the verses do not agree which places are strong. **Then every verse is a copy of one pattern with faults in it, and the tune that wrongs them least is the one the most of them vote for.** *That is the oldest code there is.* What they disagree about, no tune can mend, *and it could be read off the words before a note is written:* which is the maintainer's question of 13:05.
 **To look at first:** ledger A48 (iii), which says something near it for whole verses; and what the engine does. *As far as I have read, verse one's words draw the tune and the later verses are fitted to it (882 lets each split, drop or lead into a few notes).* **Against it already:** that very fitting. In English a later verse may move its words about on the tune, and then it need not vote.
+
+## Added at 21:14: the vote of the verses is DROPPED, for it is here already
+*Looked at before anything was worked, as I said I would.*
+- **The ledger has the law:** A48 (iii), *a verse's tune can fit only what its verses share,* and how fast that falls with their number.
+- **The engine has the deed:** rules 749.252 and 749.254, a trial of 28 November, off unless asked for. *A line that will be sung again is drawn for every set of words it will carry,* twelve draws, and the one taken whose stresses suit them all best. It was tried in one 3/4 build, kept there, and made lines come back more nearly as they were. *At 20:11 I wrote that verse one's words draw the tune and the rest are fitted to it. That is so only while this is off.*
+- **What would be left** is the floor: how much misfit no one tune can mend, to be read off the words alone. The maintainer named that question on 28 November and did not count it. *It is one line of sums, it says nothing of any note, and a later verse may move its words about.* **Dropped: no formula on the notes.**
+
+| Read | How much | What it gives |
+|---|---|---|
+| **Lea and others 2021,** what a rhyme brings back | whole, but not its tables | 30 people, then 81. When the rhyming word came, a word from the line it rhymed with, four lines back, was known again a third of a second sooner. *So a rhyme calls its partner's whole line back.* Those who live by verse were readier before the rhyme had come. *Silent reading, couplets only* |
+| *A study of coupled against alternate rhyme (Vienna)* | *not read* | *Its page stood behind a shield against robots, and I left it there* |
+
+**Where this points, and no more.** A tune that comes back points to an earlier line (arrow of time, A_TUNE_POINTS_ONCE). **So does a rhyme. They may point to two different ones.** *Is that something the words deny?* In the ledger and the pages I find rhyme as a hint to memory, and test songs' I8 as a law of liking, mended three times. *Nothing yet on two pointers that disagree.*
+**Against it already:** songs cross the two all the time, a tune A B A B under couplets and the other way about, and nobody has shown that it harms. **No idea, and nothing is handed on tonight** (maintainer, 21:20).
