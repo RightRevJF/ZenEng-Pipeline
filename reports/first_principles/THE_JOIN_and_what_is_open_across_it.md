@@ -1,12 +1,22 @@
 # The join between lines, and what is left open across it
 
-*First principles, 1 January 2027, 18:18 ET. The second idea (IDEA_hold_it_when_nothing_is_waiting), as it comes back from arrow of time and **put to the maintainer's standard of 18:40: a formula on the notes, given one stated fact; proved; turned about; read by its own enemy.** **Unchecked.** Made-up joins only; no song opened. Script: joins_and_open.py, forecasts pushed first: three held, one failed.*
+*First principles, 1 January 2027, 18:18 ET. The second idea (IDEA_hold_it_when_nothing_is_waiting), as it comes back from arrow of time and **put to the maintainer's standard of 18:40: a formula on the notes, given one stated fact; proved; turned about; read by its own enemy.** **The proofs checked by arrow of time (18:24) and by formulas (18:39). Mended 19:19: the clock is taken out of it, see the box.** Made-up joins only; no song opened. Script: joins_and_open.py, forecasts pushed first: three held, one failed.*
 
 **Read for this form, through a reader:** at length, Chen, Gibson and Wolf 2005 (what an unfinished sentence costs the reader: three trials, 63, 44 and 28 people); Watson and Gibson 2004 (where speakers put their joins: three trials, 16, 10 and 11 pairs). Arrow of time's page of 17:22, whole.
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
-## 1. The formula
+> **The strike, and the answer (arrow of time; formulas named the same weak place).** *T × o says that holding costs by the clock. L2 does not say so, and print is divided.* **The clock is not needed.** Say of a wait only that a longer one costs him no less than a shorter. Then count, and do not measure:
+> > ## for every length you may choose to call long: how many of the long joins stand where the sentence runs on?
+> > **In plain words: no long wait in the middle of a thought.**
+> 1. **x has no more of them than y, at every length ⇔ x is no heavier than y for EVERY hearer,** however his cost grows with the wait; *even if bare waiting costs him nothing, for then the two are level.* *Proof.* Any cost that never falls is a sum of plain steps, in the length and in what is open; a step times a step is a count of just these joins. ∎
+> 2. **The longest joins where nothing is open: that tune has the fewest at every length at once.** ∎ *(KNOWN: the lower bound of Fréchet and Hoeffding.)* So one order is best for everybody, and no clock has to be read.
+> 3. **The reversal stands, exactly,** for the same joins in another order: at each length, those on run-ons and those on stops add up to the same.
+> 4. **And there are two reasons for it, and it does not matter which is true.** Either he is left holding an unfinished thing (L2), or a long silence is taken for an end and misleads him (arrow of time's). *If the chance of being misled never falls as the join grows, the count that decides is the same count.*
+> *No exception in 20,000 pairs. With joins of four lengths, 75 pairs in 100 are decided for everybody, 18 are level, 7 are left open.* **Said aloud, as both asked:** a wait with empty hands is taken to cost nothing, or the same in both tunes.
+> **Mended in 2.4 (formulas):** the verses need not stop in the same places. It is enough that their run-ons are *nested,* so that one order of the joins suits them all.
+
+## 1. The formula, as first written
 For the join after each line of a tune:
 - **T** = how long it is, from the line's last word to the next word. *Read off the notes.*
 - **o** = how many things are unfinished there. *The one stated fact, and the words give it: where the sentences end.* 0 if the thought is done; 1 if it runs on; 2 if it runs on inside a thought that runs on.
@@ -20,7 +30,7 @@ For the join after each line of a tune:
 1. **For everybody.** Nobody knows how much an open thing weighs. It does not matter. > **Tune x is the lighter for every hearer ⇔ for each t, the joins with t or more things open add up to less in x.** *Proof.* Any weight that never falls as more is open is a sum of plain steps, "nothing below t, and alike from t on". ∎ *(No exception in 20,000 pairs.)*
 2. **The same joins in another order: the lightest tune puts its longest joins where least is open.** *KNOWN: Hardy, Littlewood and Pólya's rule for pairing large with small.* ∎
 3. **The reversal test, and it passes exactly.** Take two tunes with the same joins in another order, and a sentence that is open or shut at each. Change every stop into a run-on and every run-on into a stop. **Every verdict turns over, and not a note has been changed.** *Proof.* T × o and T × (1 − o) add up to T, which is the same for both tunes. ∎
-4. **One tune for several verses:** add up o over the verses at each join. *So the long join belongs where the fewest verses run on.* **And let the verses stop in the same places, or no tune is right for all of them.**
+4. **One tune for several verses:** add up o over the verses at each join. *So the long join belongs where the fewest verses run on.* ~~**And let the verses stop in the same places, or no tune is right for all of them.**~~ *(Too strong: the box.)*
 
 ## 3. An example
 *She took the key down off the nail / that nobody had missed. / The stair still knows which step to spare. / ...* Joins: after *nail* (o = 1), after *missed* (o = 0), after *spare* (o = 0).

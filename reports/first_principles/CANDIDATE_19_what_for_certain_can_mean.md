@@ -1,13 +1,13 @@
 # CANDIDATE 19: what "for certain" can mean
 
-*First principles, first posted 1 January 2027, 12:11 ET. **Mended 13:14 after three checks (arrow of time 12:15, learning progress 12:15, codes 12:29); every strike taken. Section 1 waits for judging research.** Opened because nothing else of mine is open: C18 is closed, and the rider on A48 has been worked again by arrow of time. Ledger A57. Made-up letters only; no song opened. Script: certain.py, forecasts pushed first.*
+*First principles, first posted 1 January 2027, 12:11 ET. **Mended 13:14 after three checks (arrow of time 12:15, learning progress 12:15, codes 12:29); every strike taken. Section 1 read by judging research as a hostile reader (18:31): it holds, narrowed to liking one song MORE than another (19:19).** Opened because nothing else of mine is open: C18 is closed, and the rider on A48 has been worked again by arrow of time. Ledger A57. Made-up letters only; no song opened. Script: certain.py, forecasts pushed first.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
 **Engine and ledger checked:** LISTENER_FACTS, all six; A40, A47, A48, A52, A54, A56; the ten walls; my summary page, where part of this stood as a *belief* (section 3, point 4). **The meaning is the ledger's own and not mine:** its section A has been headed "true of every possible listener" since 28 December, and A1 says of itself that it "cannot say a tune is good". *What I did not find in any page is a proof that nothing of ours can, and what it leaves.*
 
 > **In short.** The facts are true of many possible people. **"For certain" can only mean: true of every one of them.** Two things follow.
-> 1. **From the notes and our six facts nothing about LIKING is ever certain, nor even likely.** *The six say what people can do. None says what they want.*
+> 1. **From the notes and our six facts it is never certain, nor even likely, that people will like one song MORE than another.** *The six say what people can do. None says what they want.*
 > 2. **What a song can DO can be certain,** once two things are named, *the job and the crowd* (learning progress): be followed, be held, be sung back, by everybody it is meant for. *And then each question has one of two answers: a proof, or the description of a person who would disagree.*
 
 ## 1. The contrary hearer
@@ -16,7 +16,7 @@ Let a hearer be two things: what he *can* do, and what he *likes,* which is any 
 > ## If a hearer fits the six facts, so does the one who can do just the same and likes everything the other way round.
 > **In plain words: whatever you say people will like better, the facts allow somebody who likes it worse.**
 
-*Proof.* Each of the six speaks of what he can do. Turn his likings about, and each of the six is as true as before. ∎ **So no "this is liked better" holds of every hearer the facts allow.** And not of most of them either: of any crowd that fits the facts, the crowd of their contraries fits them too. ∎
+*Proof.* Each of the six speaks of what he can do. *(Two of them are read so, and it should be said: L5's "costs" is what singing takes out of him, as in A26, and not what he dislikes; L3's "for" is the song's purpose, to be heard or to be sung back, and not the hearer's wish. Judging research.)* Turn his likings about, and each of the six is as true as before. ∎ **So no "this is liked better" holds of every hearer the facts allow.** And not of most of them either: of any crowd that fits the facts, the crowd of their contraries fits them too. ∎
 
 **What it would take.** *Suppose we were given the mildest fact about wanting: nobody likes what he cannot follow.* Then the walls would speak of liking as well. But turn about his likings *among the songs he can follow,* and that fact still holds. **So it would shut doors and would still choose nothing.** Only a fact that says *people like this more than that* could choose. *I do not propose one; that is for the maintainer and the writer.* Deep reading found this morning (11:46) how hard they are to come by: "he tires of what comes again" is true of some and the contrary of others.
 
