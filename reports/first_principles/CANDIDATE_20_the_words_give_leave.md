@@ -6,6 +6,15 @@
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
+> ## NARROWED BY MY OWN READING, 23:21, before the hostile one
+> *Nothing proved is changed. What it may be called is less.*
+> 1. **Points 1 to 3 below are the arithmetic of false alarms, and that is old.** What is ours: that several laws are one count, and point 5, *a floor and a ceiling for the number of tunes,* which is arrow of time's.
+> 2. **"Told falsely" is the name of the count, and not always a lie.** A long wait in mid-thought misleads him, or keeps him holding. A note changed under an unchanged word takes something from him. A beginning that two lines share loses him his place. *One count, three different harms. So places of different kinds may be counted together only by him who minds them alike, and nobody has shown that anyone does.* Point 1 stands all the same, for nothing is nothing.
+> 3. **No row is for everybody; each has its own hearer, and he must be named.** The join: one new to the words. The changed note: one who *listens;* where all sing and nobody leads, the old note is sung the first time, whatever the new one is (learning progress 22:27, codes 23:19). The beginning: one who is to sing it back. The answer: *1 in m is the most the tune can tell, and not what it will* (arrow of time 22:24).
+> 4. **Struck: the strange note as a row of this law.** *"A note that custom does not want"* is a burden on those who must learn it, and says nothing, true or false. It belongs to learning progress's own law. **So of WHICH note this law says one thing only: not home before the last time. And that leans on a fact we do not hold, that home is heard as the end.**
+> 5. **Where I would strike it, were I the enemy:** *lines that open with the same words and could change places.* (*The cup is on the shelf, / the cup is by itself.*) The words do not tell them apart, and so the law wants the tune to, at the very opening. A maker's hand goes the other way, and sings like words alike. **If kept songs do so nearly always, the row of the beginnings is wrong for most uses, or is only for those who sing it back.** *That can be counted, and nobody need listen. I have not counted, and open no song.*
+> 6. It is handed three or four lists, and that is more than one stated fact.
+>
 > ## THE LAW, AS IT NOW STANDS: three words and not two *(arrow of time's; it replaces section 1, points 1 to 4 and section 3 wherever they differ)*
 > A tune can do things that say something: wait long, change a note, come back to an old tune, begin as another line began. At each place the words may **ask** for it, **deny** it, or **say nothing.**
 > > ## told falsely = the places where the notes do it and the words deny it.
@@ -19,7 +28,7 @@
 >
 > **What was wrong with mine:** "gives no leave" is not "denies". By my first words a second verse on the first verse's tune told falsely in nearly every line, *and that would forbid most hymns.* **And section 3 gets easier:** verses may share a tune because nothing denies it, and nobody has to judge whether they say a like thing.
 > **What was lost and is put back** (codes): for the changed note, what is left unsaid has a price, and it is known in form: the listener loses b(1 − a), a his chance of catching the word and b of catching the note. *Nothing only for him who never misses a word.*
-> **Two rows more** (learning progress), whose leave comes from who sings and from the plan: a note that custom does not want is denied in a line that comes only once and that all sing; coming home is denied in every refrain but the last. *The first of these speaks of WHICH note.*
+> **~~Two rows~~ One row more** (learning progress), whose leave comes from the plan: ~~a note that custom does not want is denied in a line that comes only once and that all sing;~~ coming home is denied in every refrain but the last. *(The first was struck by my own reading: box above, 4.)*
 >
 > **A sign in print, met after the law was written** *(READING_words_with_a_tune_of_their_own).* In languages where the pitch of a syllable is part of the word, makers of songs hold to just this: *do not go up where the words go down.* To move where the words stay level, or to stay where they move, is let pass. **So they avoid what is denied far more than they seek what is asked.** Cantonese, Vietnamese, Thai, Dinka and others. *Against it: Mandarin songs hardly do it.*
 

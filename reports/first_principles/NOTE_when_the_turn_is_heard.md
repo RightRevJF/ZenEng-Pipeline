@@ -41,6 +41,6 @@ d is A48's mark: how far the note stands from what came before. *And it is also 
 ## 5. Its enemy's reading
 1. **It needs the same fact that is not among the six,** that a note is marked where the line turns, *and a second supposal:* that heights blend in the mind at all. L2 speaks of things held, and a thing held does not fade toward the next one. *For a hearer who holds the notes as notes, deep reading's own proof is the right one, and the turn is never late.*
 2. With two fading memories in a row he is always late, and there is no "on the word" but only "soon after it".
-3. It is old craft: hold the high word, and then drop.
+3. It is old craft: hold the high word, and then drop. *(Added 23:21, from body's response, 23:11: something like him sits in the throat. In quick talk the high point slides over onto the next syllable, since the voice needs time to get there and turn; Xu 2002. So the word with the turn wants length from the singer's side too. In talk; nobody has looked in song.)*
 4. Nothing in it says that the word *ought* to be marked. The writer says that, or nobody.
 5. It is only for the few lines that have one word for their point.
