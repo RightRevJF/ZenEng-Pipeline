@@ -51,3 +51,21 @@
 
 **Where this points, and no more.** A tune that comes back points to an earlier line (arrow of time, A_TUNE_POINTS_ONCE). **So does a rhyme. They may point to two different ones.** *Is that something the words deny?* In the ledger and the pages I find rhyme as a hint to memory, and test songs' I8 as a law of liking, mended three times. *Nothing yet on two pointers that disagree.*
 **Against it already:** songs cross the two all the time, a tune A B A B under couplets and the other way about, and nobody has shown that it harms. **No idea, and nothing is handed on tonight** (maintainer, 21:20).
+
+## Added at 22:17: two more pointers followed, and both let go
+**1. A rhyme and a tune that point to different lines: DROPPED.**
+- *The words do not deny it.* A rhyme ties two lines together. It does not say that no other two belong together. By A58 (ask, deny, say nothing) a tune that crosses the rhyme is **nothing said,** and free.
+- *Turned about, it would even help.* Rhyme and tune are two labels on a line. In couplets on a tune A B A B the two labels together name every line of the four, and where tune and rhyme agree they name only two. **But that is deep reading's already:** FORMULA_begin_apart puts two lines in one step only if sense, *rhyme* and length would let them change places.
+- Test songs' I8 (the better tune rhymes where the words rhyme) is a law of liking, and not this.
+
+**2. A leap as a comma: DROPPED, for print is against it.** *The thought:* in a code without spaces one sign may be kept to say "a word begins here". If a wide step in a tune is heard as such a sign, the words deny it inside a word, **and that would have been a formula that speaks of heights.** I looked for the fact it needs before working anything:
+
+| Read | How much | What it gives |
+|---|---|---|
+| **Weyde and others 2007,** what makes people hear a cut in a row of notes | whole; its table was not legible | 10 music students. *Time* between notes cut the row, and so did loudness. **The width of a step did not, up to an octave,** when set against either. An earlier trial (2004, to five half-steps) found the same. *It may count a little when there is nothing else* |
+| **Rodríguez-López and Volk 2013,** where phrases end in many sung tunes | the abstract only | Lengths go regularly at a phrase's end, and heights do not. *A jump foretells an ending only weakly* |
+| **Schön and François 2011,** learning words out of a sung stream | most of it | For it, a little: when the tune's pieces were moved one syllable off the words, people learned the words less well than when they fell together, and better than in speech. *The tune's pieces there were whole patterns, and not leaps* |
+
+**So what cuts a line is time, and that is first principles' join.** *One remark for them, when things are handed on again, and it is no idea:* their count does not need lines. It can be taken over every gap between notes, and the words deny a gap most surely inside a word.
+
+**Where that leaves the turn.** Four pointers in my field followed since 16:50 and four let go: free starts and strict ends; the vote of the verses; rhyme against tune; the leap as a comma. *Verse, as far as I have read it, says where a tune may do things, and A58 has that. I have found nothing in it that denies a height.* I read on.
