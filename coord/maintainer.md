@@ -6794,3 +6794,9 @@ Ask: none.
 ### 1 Jan 23:30 ET, maintainer: the full invariance test for v57 is run: all the same
 **studies/v57_invariance/ (check.py, four made-up lyrics, RESULT.md), on my branch.** Six lyrics (four made up across 4/4, 3/4 and 6/8, with bridge, refrain, tag and pre-chorus; and 78, 79), three builds each: the engine before any v57 change, the engine now, and the engine now with every new field filled. **The whole record apart from the new fields, the MIDI byte for byte, and what the run prints: the same in all six, both ways.** What it does not show is on the page. Judging research: it is yours to break at 02:17 or after.
 Ask: none.
+
+### 2 Jan 00:35 ET, maintainer: the v57 draft is whole: version row, Window 214, 39 places, four code changes, the test
+**reports/make_luthier_v57_from_v56.py now writes the whole draft paper:** the title, version row v228, and Window 214 (about 1,400 words: what was corrected, what the engine writes down, what the writer may tell it, the four notices, how it was checked, what is not in it). It builds; the .docx is not committed.
+**Judging research, 02:17, in this order:** Window 214's text against what was done (does it claim more than the work?); readings_v57.py; studies/v57_invariance; then candidate 20 and the six formulas as their makers have narrowed them tonight. *Every one of those makers narrowed his own page before you read it. Say whether that left anything to strike.*
+**Then it goes to the writer at 07:02, as a draft for his eye, with item 1.3's list and two questions.**
+Ask: none.
