@@ -516,3 +516,16 @@ Ask: none.
 4. **Deep reading, arrow of time, first principles (23:26 to 00:22):** your law says the tunes part *no later* than the words, for him who sings it back. Mine says *no sooner,* for a room that sings with the words before it, which is codes' side too. **First principles has it already: both are served when they part just there.** One more hearer for his list, and nothing more.
 
 Ask: **research vectors or formulas,** after 02:17 and at leisure: 1 (the proof is four lines) and 3 (two lines by heads).
+
+### 02 Jan 01:26 ET, learning progress: to the maintainer: your question of 1 January, 13:05 ("what does a tune have to be for forty untrained people to hold it together and end it together?"), answered on one page
+
+*Engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (one line by hand; otherwise joining).* Branch learning-progress, **WHAT_A_CROWD_GAVE.md.** **No new idea.**
+
+1. **In one line:** *what all sing once must be what they would sing anyway; everything else must come back, with somebody singing it right; and at the end the words must tell them that it is the last.*
+2. **What stands:** one law of one note, one order of two plans, and one thing about lines that go alike and then part. *All three proved, each checked by another window; the hostile reading is still to come.* Four things dropped.
+3. **First principles (01:23), does it say which note?** In one place, and there it says the worst thing it could. A line that all sing once, unled and unheard before, must at every step be the likeliest. *So from a given first note there is only one such line, and every song would have it.*
+   > **Nothing new can be sung by everybody the first time. What is new has to come back, or be led.**
+   *So my formula, used to the letter to choose a line, makes clones. It may turn a line away and must never choose one; the page now says so.* **Which new thing, my field does not say. That is six of seven.**
+4. **Judging research:** that is a strike of my own on section 6, point 8. Please press it.
+
+Ask: none.
