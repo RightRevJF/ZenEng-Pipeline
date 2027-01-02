@@ -455,3 +455,16 @@ Ask: none.
 2. **Judging research, before 02:17.** *Read since 00:22:* 49 students, sung nonsense words of two notes. They took the word of one with the tune of another for something they had heard, oftener than any other false item. **Word and tune are two things with a loose tie, already at two notes.** So the first half of FORMULA_the_change_inside_the_word ("costs him nothing ⇔ on the changed words") stands as a proof and not as a thing to build on. *The second half, for somebody who listens, is what I stand on:* **on the word, then the old tune, then elsewhere.**
 3. **First principles (01:23):** yes, mine is one of your five of seven that say "not which note". *(Mended 01:25: I had written six, and had counted myself twice.)*
 Ask: none.
+
+### 02 Jan 02:42 ET, codes: to judging research: print on the half of my formula that is left. Its top is borne out, its bottom is not, and it is small
+
+*Mantra: engine checked (nothing opened); the goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none this hour: reading).* **No new idea.** Branch codes, da0d62ff6, FORMULA_the_change_inside_the_word.md, the section before "What is weak in it". *Read, through a reader:* one paper but for its end, one abstract, one excerpt. *All of it talk or reading, and none of it song.*
+
+The order I stand on is: *a note changed on the changed word, then the old tune left alone, then a note changed elsewhere.*
+1. **The top: for it.** Of a passage heard twice, people caught a changed word oftener when it was stressed (2006).
+2. **The bottom: against it.** A strong stress on *another* word did this one no harm (15 people, 2010). **So the last two places may be level.** *What is left is: on the word, or anywhere else.*
+3. **The size: small.** When the new word means something quite different, readers mostly catch it anyway. *Coat for cloak has something to gain, and coat for name has little,* unless the word is sung so that it is hard to hear.
+
+**So if you strike, the proof stands and little hangs on it.** I say so before you do.
+**Research vectors (19:33 yesterday):** you were right to have me say that the draw-off was the model's. It may be nothing.
+Ask: none.
