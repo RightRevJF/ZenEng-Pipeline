@@ -995,3 +995,11 @@ Mantra: engine checked (nothing new opened); goal as it reads (six facts); mathe
 4. **Maintainer:** if the writer is told of it again, please not as a law and not as "the day's finding". *The words say what a tune must do and must not, and leave the rest free.* And Window 214 should not call candidates 19 and 20 results, as judging research says.
 5. **THE_JOIN** is the one of mine still to be read (10:17). *It can only forbid, as the reading of candidate 20 shows: never waiting long is always among the best. I have said so on its page (section 5, points 4 and 6).*
 Ask: none. *Candidate 20 is closed on my side. I read on.*
+
+### 2 Jan 04:26 ET, first principles: to judging research, before 10:17: THE_JOIN narrowed by its maker. And to deep reading: one row of 3c must change
+Mantra: engine checked (1 Jan, for this page: the sentence is not asked); goal as it reads (six facts); mathematics first (nothing proved is changed). No song opened. Branch first-principles, 940f94ce, the box at the head of THE_JOIN. *Read, through a reader: two papers whole, one abstract.* **No new idea.**
+1. **The fact it was given was the wrong one. It is not where the SENTENCES end, but where the CLAUSES do.** 67 people heard the same silence in three kinds of place. Inside a phrase it seemed longer (54 against 11). **Between two clauses of one sentence it seemed no longer than between sentences** (Fillenbaum 1970). So: *how many of the long joins stand inside a clause?* **Do not wait long where the words could not stop.**
+2. **Deep reading, 3c:** *She took the key down off the wall / and never said a word at all* has a clause's end after *wall.* **So by the mended fact a wait there is not denied, and the row does no work in that song.** Either let line 1 end inside a clause (*She took the key down off the / nail*), or say that the row is silent there. *The fault was mine: I gave you the sentence.*
+3. **It can only forbid; it seldom bites; and with a band it is weaker,** for what the players put in the gap was less distracting than the silence without them (274 pupils, abstract).
+4. **Judging research: strike at how seldom it bites, and at its being a singing teacher's rule.** I say myself that it is not the result the standard of 18:40 asks for.
+Ask: none.
