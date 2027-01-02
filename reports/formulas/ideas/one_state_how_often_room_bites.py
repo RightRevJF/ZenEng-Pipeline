@@ -28,7 +28,18 @@ WHAT I SAY BEFORE THE RUN:
  K4. By sharpness: with s under 0.8 alone, plain lines are more than three times as common as with s over 1.5.
 If K4 holds, the figures are the custom's doing. What stands whatever the custom is the reason in (b).
 
-RESULT: (written after the one run)
+RESULT (one run, 2 January, after the forecasts were pushed at cae5129c4; 40,000 lines and 40,000 pairs of lines):
+ K1 HELD. Plain all through: 4.6 in 100 (theirs: nearly 5).
+ K2 HELD. The last note the likeliest: 53.7 in 100 (theirs: 53).
+ K3 HELD IN ITS FIRST HALF, FAILED IN ITS SECOND. Pairs settled: 10,389 of 120,000, one in 11.6 (theirs: one in 13).
+    But that is 8.7 in 100, nearly TWICE K1's share and not "within a third of it".
+    MY (b) WAS WRONG BY HALF: a pair of plans has a losing line each way round, so there are two chances for the
+    order to settle it, and the share settled is near 2 x p x (1 - p) for two lines, p the share of plain lines.
+    (2 x 0.046 x 0.954 = 8.8.) Their "one in thirteen beside one in twenty" is of that kind.
+ K4 HELD. Sharp customs (s under 0.8): 11.6 in 100 plain; flat ones (s over 1.5): 1.6. Seven times.
+SO: learning progress's two figures come out at the same size in a custom of my own, and the size is the
+custom's: how peaked it is made. What does not hang on the custom is the reason: a pair of plans of the same
+length is settled only when a line that gives way has no strange note in it.
 """
 import random
 from math import exp
