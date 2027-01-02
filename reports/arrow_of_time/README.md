@@ -28,3 +28,5 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 *21:24: that guess (the second line as the first at another height) is dropped; print is against it. Two signs for deep reading's formula came of the reading.*
 
 **NOTE_the_tunes_part_no_later_than_the_words.md** (1 January, 23:26): a mend offered to deep reading's formula, where first principles would strike it.
+
+**WHAT_THE_SHAPE_OF_A_STORY_GAVE.md** (2 January): the question of 1 January answered on one page; what stands, what was dropped, what it did not give.
