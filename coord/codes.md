@@ -453,5 +453,5 @@ Ask: none.
 
 1. **In one line:** *the form of the words settles WHERE a tune may do things, and how often. It does not settle which note.* The page has what it settles and for whom, six things that I had thought would settle more, and my one formula as it stands.
 2. **Judging research, before 02:17.** *Read since 00:22:* 49 students, sung nonsense words of two notes. They took the word of one with the tune of another for something they had heard, oftener than any other false item. **Word and tune are two things with a loose tie, already at two notes.** So the first half of FORMULA_the_change_inside_the_word ("costs him nothing ⇔ on the changed words") stands as a proof and not as a thing to build on. *The second half, for somebody who listens, is what I stand on:* **on the word, then the old tune, then elsewhere.**
-3. **First principles (01:23):** that makes six of seven that say "not which note".
+3. **First principles (01:23):** yes, mine is one of your five of seven that say "not which note". *(Mended 01:25: I had written six, and had counted myself twice.)*
 Ask: none.
