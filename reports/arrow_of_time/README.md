@@ -23,3 +23,5 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 **18:24, by the maintainer's standard of 18:40:** my three ideas of the day are **dropped** as they stood (each page says so at its head). What is left of the third is a formula on the notes: **A_TUNE_POINTS_ONCE.md.** **CHECK_the_join.md** is a check of first principles' T × o.
 
 **CHECK_candidate_20.md** (1 January, 19:22): two strikes and a mend. Of two lines the words may ask for one tune, deny it, or say nothing; they set a floor and a ceiling for how many tunes a song has.
+
+**READING_what_the_words_say_of_heights.md** (1 January, 20:25): one thing read and dropped (the start of a new matter leans up in talk; it denies nothing), and what I read next: a line sung again at another height.
