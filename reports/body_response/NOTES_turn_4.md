@@ -29,7 +29,7 @@
 
 **How does ease differ from one person to the next?** *(2 Jan, 03:15) Looked for again in two searches, and **not found in numbers.*** What came instead:
 - Left to choose the key, people are said to put the lowest note of a song about five half-steps above the floor of their voice, and hardly to use its top quarter (Moore, *as a paper on Finnish speakers tells it,* Lennes and others 2023). *So ease is not even between its own two ends: it leans low. The octave page takes it as even, and that is a weakness of the page.*
-- How truly people copy a note grows through childhood and then stays level into old age, with or without lessons (632 people from 6 to 99, by computer; Pfordresher 2022, at length). *Nobody need write down to older singers for truth of pitch. For width, yes: theirs is told as 19 half-steps.*
+- How truly people copy a note grows through childhood and then stays nearly level into old age. Once years of lessons are allowed for, it falls in middle and later life (632 people from 6 to 99, by computer, and volunteers; Pfordresher 2022, at length). *So width is the plainer difference in older singers: theirs is told as 19 half-steps.*
 
 ## Wanted
 1. How the widths *at ease* differ from person to person. Nobody seems to have printed it. The 1979 study would have it, and I have not found it open.
