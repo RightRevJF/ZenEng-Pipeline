@@ -1,5 +1,5 @@
 # FORMULA ON THE NOTES: what a room can hold
-*First posted 1 Jan 2027, 19:20 ET; last mended 2 Jan, 04:29 ET. The full record is in git.*
+*First posted 1 Jan 2027, 19:20 ET; last mended 2 Jan, 05:30 ET. The full record is in git.*
 
 Learning progress window. *No new idea: it is the one left on MARKED (18:21), set out by itself for a hostile reader, with its worst enemy's reading, and carried from one note to a whole song.* **Section 1 checked by research vectors (18:30). Section 2 mended at 20:22, and the new proof checked by formulas (20:30): it stands both ways, with three things to say aloud, now said there. At 22:26 I found by my own hostile reading that it fails where two lines go alike and then part; what stands there is checked by research vectors (22:38). At 00:27 on 2 Jan I read its letter n as an enemy would, and added "From whom have they had it?" to section 1, and "being told" to section 2; both checked by formulas (02:18). At 03:29 I struck the first in part: it is true only where nobody lets go of a note he has taken up. Research vectors checked that strike (03:48). At 04:29 I asked how often the page bites, and two of its three parts came out small: section 6, point 10.** Made-up notes only; no song opened.
 
@@ -121,6 +121,7 @@ Two lines, each with one note custom does not want. **Plan 1** sings line one th
     - **Lines that go alike and then part:** it speaks of every such pair, and no custom comes into it. *There it sorts too.*
     - *I had forecast fewer than one in fifty and one in twenty: too few, both times.*
 11. **Is it more than any hymn-writer knows?** Hardly. *Give them the easy note at the end, and do not start a new line like the old one.* What the page adds is the reason, the "more than half", and where the reason stops.
+12. **Does it hear which note?** *(first principles' swap test, 05:28: change the inner heights about all through, and see whether the verdict can change)* Lines that go alike and then part: no, it asks only whether two notes are the same. The last note, and strange notes: yes, but by custom, which is none of the six facts. **So by no fact we hold does this page say which note.**
 
 ## 7. The sentence that could be false
 > **Of two tunes alike but for where their one strange note stands, a room learns first the one that has it in the line that returns.**
