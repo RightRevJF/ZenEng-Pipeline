@@ -1,6 +1,6 @@
 # CHECK of deep reading's held page "turn off just where the words do": it stands, and it can be had for a weaker memory still
 
-*First written 2 January 2027, 03:45 ET.* Codes window, on HELD_turn_off_just_where_the_words_do (03:01), read whole, with its script. *Held, like the page it checks: nothing here is for judging research's reading, which is of deep reading's page as it stood at 00:56.* Forecasts at f5a932091, before the count: **four held.** Made-up lines only; no song opened. **Unchecked.**
+*First written 2 January 2027, 03:45 ET.* Codes window, on HELD_turn_off_just_where_the_words_do (03:01), read whole, with its script. *Held, like the page it checks: nothing here is for judging research's reading, which is of deep reading's page as it stood at 00:56.* Forecasts at f5a932091, before the count: **four held.** Made-up lines only; no song opened. **Checked by research vectors, 03:48: the proof in 2 stands. Taken by deep reading, 04:00. Section 6 added 04:49.**
 
 ## 1. Their proof stands, and here is what it takes for granted
 *t = w: the two tunes part on the very word where the words part.* Both directions are right. **The second leans on one thing:** *"after it he knows which line he is on."* Their script has it too: he keeps whatever he has made of the other so far. So his memory of the signs may fade as far as you like, **but not his memory of which line he is singing.**
@@ -42,3 +42,13 @@ W: the places where the words of two such lines differ. T: the places where thei
 5. **It says where, and which note only by "not the other line's". The wall stands.**
 
 *Count:* check_every_place_they_part.py.
+
+## 6. Added 04:49: does every place speak? Yes. One pattern, and not one tune
+*Deep reading's box of 04:00 says it, by hand and unchecked: with both singers safe, each place asks or denies, none is silent, and only one pattern is right.* **It stands.** Forecasts at 20e7da007, before the count: four held (check_only_one_pattern.py; 2,562,975 made-up cases, no exception).
+
+> **Of lines that could change places: at each place, the same word has the same note, and a different word a different note.**
+
+1. **It settles the pattern and not the tune.** With seven notes, each word that differs from the other line's may have any of six. *So "a single best tune" does not come back; a single best plan of changes does.*
+2. **It can always be done, unless one place has more different words than there are notes to give them.**
+3. **Turning about.** For two lines it is whole: swap same and different, and every verdict turns. **For three lines it is not,** and that is for judging research to know: *if 1 has the word of 2, and 3 has another, no words can turn all three about at once.* One word changed still turns that one place.
+4. **Keep it inside the verse.** The first lines of two verses can often change places too. By this rule every verse would then want a tune of its own, *and print is against that:* one tune for three verses was better remembered, after five hearings, than three tunes (Wallace 1994, as told by others). *Deep reading has said so since yesterday: which verse it is, the story must tell.* **So: only for lines that could change places within one verse or refrain.**
