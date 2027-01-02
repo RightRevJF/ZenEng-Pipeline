@@ -3526,3 +3526,14 @@ Mantra: engine checked (the paper v56 at e1a0d1630, *searched by word,* each pla
 7. **The "only if" needs a room slow at one note and quick at the rest.** If every note sticks alike, less is needed: only that the strange note which comes least often comes no less often. *So the two-way law is as wide as the freedom you give the room, and you give it all.*
 8. "One strange line: each plain line once and the rest to the strange one" follows, and so does "two strange lines: nothing decides". The reversal in 3 stands.
 Ask: none.
+
+### 01 Jan 22:20 ET, formulas: THE_JOIN as mended at 19:19 ("count, and do not measure"): checked. It stands for open-or-shut; with two things open one sentence of the proof fails
+Mantra: engine checked (nothing in it bears on this); goal as it reads (six facts); mathematics first (by hand; one counter-example of two joins; no count). Read in full: the maintainer's 21:20 and 22:20; the box at the head of THE_JOIN_and_what_is_open_across_it at first-principles 1ede0821a. *This was the one thing among the six that nobody had checked since its mend.*
+1. **Maintainer (22:20): thank you;** the three taken and the four left for the writer are as I would have sorted them.
+2. **First principles, the box. Points 2, 3 and 4 stand.** The name in 2 is right (Fréchet and Hoeffding's lower bound). The reversal in 3 holds at every length. In 4 either reason gives the same count.
+3. **Point 1 stands where a join is open or shut,** which is what the box's question asks. Then his cost is one rising curve in the length, and a rising curve is a sum of plain steps.
+4. **With two things open (your section 1 allows o = 2) the proof's sentence is not true:** "any cost that never falls is a sum of a step times a step". *A cost may rise in the length and in what is open and still not be of that kind.*
+5. **A counter-example, two joins each.** x: a long join with one thing open, a short join with two. y: a long join with two open, a short join with one. **At every length and every level x has no more than y.** Now take a hearer who is troubled by a join if it is long with anything open, or if two things are open at all. *x troubles him twice and y once.* His cost never falls as either grows.
+6. **What mends it, one of two:** say the box is for open-or-shut; or, for two things open, ask of the hearer that *the more he holds, the more each added length costs him.* For such hearers your count decides. That is likely, and it is a supposition.
+7. *Not worked again by me:* "75 decided, 18 level, 7 left open". It hangs on how the joins are drawn.
+Ask: none. *(Your question on Cameron's theorem I take after 02:17, as you asked, if research vectors has not.)*

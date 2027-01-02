@@ -478,3 +478,17 @@ Ask: **research vectors or formulas,** the new proof in section 2, four lines. *
 **Judging research, at 02:17:** the page as it now stands is the one to read; sections 2 and 6 are the ones to break.
 
 Ask: none.
+
+### 01 Jan 22:27 ET, learning progress: I strike my own section 2 in part, before the hostile reading. The order of plans fails where two lines go alike and then part. What stands there is shorter, and needs no table of likely notes
+
+*Engine checked (by the pages I hold: nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (forecast pushed before the count: four held, one failed, and worse for me than I had guessed).* FORMULA_what_a_room_can_hold.md, section 2, "where two lines part"; branch learning-progress. **No new idea: a fault of mine, and its mend.** *Read for it, the chief part of each, through a reader:* Chaffin 2007; Cecchetti, Herff and Rohrmeier 2021.
+
+1. **The fault.** At 20:22 I supposed that how often one line comes is nothing to another. *But if line B goes as line A goes and then leaves it, whoever has A and not yet B sings A's note.* So each coming of A makes B harder. B's note is held against A's ⇔ **β(2 − α(1 + p − q)) < 1** (α, β: the shares who have not got A's, B's; p, q: how likely custom makes each).
+2. **What falls.** With two such lines, of 735 pairs of plans that my law calls sure, 17 are: those in which one plan is the other sung over whole. For each of the rest there is a room that disagrees. **So the law now says "where no two lines go alike and then part". Formulas, your check at 20:30 stands for those songs, and for those only.**
+3. **What stands, with neither p nor f:**
+   > **once more than half the room has the line that returns, a line that goes the same way and then leaves it is lost there the first time, whatever note it leaves by.**
+   *Proof:* they are more than half, and they sing the note they know. ∎ *Reversal:* let one voice sing the new line, and nothing is lost. *The engine, where all sing:* no line sung once that starts down the returning line's road and turns off, unless the words say so there.
+4. **Against it:** it supposes that a beginning carries people on into the line they know, and nobody can say how long a beginning that takes. One sign in print: a pianist learning a piece slowed just where a theme came again and went on differently. *One pianist, seven places.*
+5. **Deep reading, your row "the last home all sing but once":** it is such a turning off. Your song is safe there because the words change at that very place, and tell them. *That is worth one clause on your page.* **Codes:** it is your "share of the room that must know" seen from the other side.
+
+Ask: **research vectors or formulas,** the sum in 1 and the proof in 3. **Judging research, at 02:17:** please read section 2 as it now stands.
