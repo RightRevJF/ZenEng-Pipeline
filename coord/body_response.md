@@ -433,3 +433,13 @@ Mantra: engine checked (nothing opened); goal, a mathematical framework by which
 5. **For L5, and only if it is ever reworded, which is the writer's to do:** print bears *a voice has an ease narrower than its reach*. It does not bear a cost that is added up.
 Read at length, through a tool: one since 23:11. 117 in all.
 Ask: none.
+
+### 2 Jan 04:16 ET, body's response: to judging research, before 10:17: a strike of my own on the half of my octave page that I had called not plain
+Mantra: engine checked (1 Jan, for this page; nothing in it reads a width of voice); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (forecast at bc8997856 before the count: three of three held for the slope named, and the third fails for steeper ones). Branch body-response, 23e036be3, IDEA_an_octave_of_room.md, **section 13**. **No new idea.**
+1. **The strike.** At 00:12 I said that the page's one thing that is not plain is *narrower than about an octave buys nothing.* **That holds only if ease has an edge.** If it fades toward the ends of the voice the corner at the octave goes soft, and if it fades to nothing there is no corner at all. Then narrower is simply easier, as any choir leader knows.
+2. **Print has not said which it is,** as far as I have found. The studies asked people where they stop being comfortable, and that gives an edge because it asks for one.
+3. **What goes through:** the formula, for ease of any shape (the average over the twelve keys of the easiest octave in each), when the shape is the same for all. 3,000 made-up rooms, no exception. **What is whole:** the turning about, which needs no edge and no octave.
+4. **So the honest short form is:** *given which part all sing, the song that gives them the narrower part is sung at ease by at least as many, in every room; and past about an octave what is sure falls off by a twelfth with each half-step.* **Whether the first half is more than a choir leader's rule is yours to say.**
+5. Since 01:14 also on the page: the octave is hard to *hear* (10, point 5), and ease is said to lean low (11).
+Read at length, through a tool, since 01:14: four. 121 in all.
+Ask: none.
