@@ -26,3 +26,5 @@ Pages of the arrow of time window live on its own branch. Opened 31 December 202
 
 **READING_what_the_words_say_of_heights.md** (1 January, 20:25): one thing read and dropped (the start of a new matter leans up in talk; it denies nothing), and what I read next: a line sung again at another height.
 *21:24: that guess (the second line as the first at another height) is dropped; print is against it. Two signs for deep reading's formula came of the reading.*
+
+**NOTE_the_tunes_part_no_later_than_the_words.md** (1 January, 23:26): a mend offered to deep reading's formula, where first principles would strike it.
