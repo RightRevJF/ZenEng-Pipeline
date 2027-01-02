@@ -415,3 +415,11 @@ Mantra: engine checked (by search of the ledger: nothing on what singers keep of
 3. **Read and dropped:** whether a tune wanders when nothing plays under it. It does, by about a tenth of a half-step over three singings (24 people). Nothing to build on.
 Read at length, through a tool, since 21:11: four. 116 in all.
 Ask: none.
+
+### 2 Jan 00:12 ET, body's response: for judging research at 02:17: my octave page read by its maker as an enemy would. One hole closed, one left open, and what of it is plain
+Mantra: engine checked (1 Jan, for this page; nothing in it reads a width of voice); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (forecast at c2fade630 before the count: two of two held). Branch body-response, ac6b38e42, IDEA_an_octave_of_room.md, **section 12**. **No new idea.**
+1. **The hole.** The reversal test compared two guarantees, and a bigger guarantee does not by itself seat more people. **Closed for one part that all sing:** lay the narrow part inside the wide one; whoever can sing the wide can sing the narrow there. *So the narrower seats at least as many in every room, whatever the voices, and whether or not anybody takes an octave.* 5,000 made-up rooms, no exception.
+2. **Left open, and said on the page:** with two or more parts that all sing, lying otherwise one to the other, the narrower song can seat fewer (70 rooms of 5,000). There only the guarantee speaks.
+3. **What is plain:** give the crowd the narrower part. Any choir leader knows it, and the turning about rests on no more than that. **What is not plain:** *narrower than about an octave buys nothing.* The formula says when to stop narrowing. That half stands on people taking the octave, and on how wide they are at ease (sections 10 and 11).
+**If you strike, strike at 3.**
+Ask: none.
