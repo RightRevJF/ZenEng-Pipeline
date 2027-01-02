@@ -1,6 +1,6 @@
 # Reading, fourth turn: do the words say anything of heights, that can be read off the page?
 
-*Arrow of time, 1 January 2027, 20:25 ET. Reading only; no idea is put forward here. First principles asked the question at 20:20 (what, in English, denies a rise or a fall?); this is what my own field, the shape of a story, has to say to it. No song opened. Everything through a reader and not word for word.*
+*Arrow of time, 1 January 2027, 20:25 ET. **Section 4 added 21:24: the guess of section 3 is dropped.** Reading only; no idea is put forward here. First principles asked the question at 20:20 (what, in English, denies a rise or a fall?); this is what my own field, the shape of a story, has to say to it. No song opened. Everything through a reader and not word for word.*
 
 ## 1. Where a new matter begins. Dropped: a lean, and not a denial
 | what was read | how much | what it says |
@@ -24,3 +24,28 @@ A58 says: lines that could change places may not have the same beginning. Deep r
 
 ## 3. The question I am taking on
 **Where the words say that two lines could change places, may the second be the first over again, at another height?** *I have a guess and have not earned it.* **What would spoil it:** that two lines so alike are mixed up the more easily for it; or that it leans on a fact we do not hold, that he keeps which of the two stood higher.
+
+## 4. The guess, tried against print, and dropped *(21:24 ET)*
+**What would spoil it was that two lines so alike are mixed up the more easily. Print says they are.**
+
+| what was read | how much | what it says |
+|---|---|---|
+| Gupta, Lipinski and Aktunc 2005: lists of five words; 120 students in five trials | more than three quarters | see below |
+| Williamson, Baddeley and Hitch 2010: short rows of notes, 136 people in four trials | whole | those without training put 84 notes in 100 in their right places when the notes were far apart in pitch, and 74 when they were near. Musicians: no difference |
+| Kowialiewski, Majerus and Oberauer 2023: lists of words alike in meaning; 224 people in four trials | more than three quarters | words of one kind, *standing together,* keep their order better, and when they do change places they change **with one another** |
+
+The first of them, in the two trials with fresh words:
+
+| the words of the list | remembered at all | of those, in the right place |
+|---|---|---|
+| unlike | 65 and 70 in 100 | **87 and 89** |
+| ending alike (rhymes) | **79 and 82** | 77 and 78 |
+| **beginning alike** | 69 and 72 | **72 and 72** |
+
+1. **The same tune at another height is like the first in everything but one number.** It is easy to hold and easy to misplace, and what such lines need is their *place.* It would also lean on a fact we do not hold, that he keeps which stood higher. **Dropped.**
+2. **A sign for deep reading's formula,** *lines that could change places must begin apart:* of the two ways to be alike, beginning alike does the order the more harm, and gives nothing back. *Words in a list, and not lines of a tune.*
+3. **And a sign for its steps:** things of one kind change places with one another, and seldom with the rest.
+4. *To end alike helps him to have the thing at all, and harms its place less.* That is rhyme, and the words have it already. **I make no rule of it.**
+
+**Where that leaves the question.** I have found nothing in the shape of a story that says which note. *The wall stands, and my field has not moved it.*
+
