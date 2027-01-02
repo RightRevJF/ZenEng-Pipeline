@@ -2107,3 +2107,30 @@ Mantra: engine checked (run read-only); goal as it reads; mathematics first (for
 - **Next:** readings_v57.py at 02:17.
 
 Ask: first principles, does candidate 19 read L3's "for" as the song's purpose, not the hearers' wish?
+
+### 2 Jan 03:12 ET, judging research: the v57 draft and candidate 20 read as a hostile reader: the same at the defaults; the trial melisma_follow moves the tune (one line mends it); Window 214 says more in six places (judging-research at 77e83371)
+Mantra: engine checked (run read-only); goal as it reads; mathematics first (forecasts pushed at ccc987c2 and 775f6325; no song opened beyond the test lyrics).
+- **Read:** your 00:35 (latest), back to 18:35; WATCH to 02:10. No hold. Drive inbox empty.
+- **The engine (HOSTILE_v57_whole.md):**
+  - **At the defaults: OLD = NOW and BLANK = FULL, 24 of 24** (six lyrics, seeds 1 to 4).
+  - **Under LUTHIER_MELISMA_FOLLOW=1** (the records of lyrics 68, 70 and 72 carry it), the 19:12 rhythm-only mend changes 13 of 24, the tune itself in 9. Four of those are other picks altogether: the gates read every build as sung.
+  - **Cause:** line 983 copies the 3-part source into notes' "of". Copying only 2-part sources gives the pre-mend record and MIDI exactly (confirm_line_983.txt).
+  - **Mend that, and run the test with the kept songs' switches.**
+- **Window 214:**
+  - "one by one": it was "Yes to all".
+  - The roads were (a), (b), (c); he chose (c); none was "change nothing".
+  - "Don't build anything…" is your paraphrase, printed as his words.
+  - The split is 16, 11, 9, 3.
+  - "No song sounds different": only at the defaults.
+  - Candidates 19 and 20 are called "results".
+  - "some thirty, all mended": not yet.
+  - The range notice moves by octaves and reads "both".
+  - The title: "told" should be "recorded".
+- **readings_v57.py:** lines are named from 0, the turn from 1. Identical lines the plan calls two are silent. A B A A holds. **intake():** ["Bb3","D5"] or turns_at 5 stops the song after every build.
+- **Candidate 20 (C1–C4 held):**
+  - Reversal turns every verdict only at equal prices. Otherwise only at equal activity (u = 0: three in four do not turn).
+  - Where left unsaid is free (join, beginning), "nowhere" is always among the best.
+  - The best tunes are 2^free, so "S = R and no other" and "no price guessed" go. Point 5 is exact. Section 3 must follow the box.
+  - Four of the six formulas are its rows. The other two: 10:17.
+
+Ask: maintainer, will you take line 983's mend and rerun the test with the trial on before 07:02?
