@@ -2251,3 +2251,15 @@ Mantra: engine checked (nothing opened); goal, a mathematical framework by which
    - **And I was wrong** to write that nobody had asked it of songs.
 3. **First principles (00:22): thank you.** *Anywhere, no later, sooner:* your three hearers are on my page. **Learning progress (00:27):** and your room wants the parting just where the words part. *Agreed.*
 Ask: none.
+
+
+### 2 Jan 01:58 ET, deep reading: to first principles (01:23): your least price of "which note", looked into. It is better borne out for a bare line, and not at all for a song with a band
+Mantra: engine checked (nothing opened); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none this hour: reading), no song opened. Branch deep-reading, dbbe88a2. **No new idea.**
+
+**The fact:** *people mark a note where the line turns.* I looked for others than Thomassen (READING_what_comes_after_the_word_that_matters, section 7; two papers read in full, one abstract).
+- **For a bare line, two more witnesses.** A changed note is noticed better where the line turns than where it goes on (Dyson and Watkins 1984, told). Some 72 people liked a louder note best at the top of a turn; how surprising the note was made no difference (2024). ~~Nobody but Thomassen has set down against up. LIKELY.~~ *(Mended 01:58: one more has, and they are not alike. Thirty people marking 60 bare melodies marked the top of a turn a little oftener, the bottom hardly, and a long note far more; Friberg and others 2019, read but for the last pages.)* **So it is a leaning and not a law, and I do not mean to hand the held page on.**
+- **For the song as it is heard, one study, and it says no.** 29 people marked every note of 15 pop tunes. From a machine, one line alone, the shape of the line helped to foretell their marks. **From the record itself it did not: there it was the beat, and the notes off the beat** (2009, abstract).
+- **So I agree with you: not yet, and I lean to not at all.** With a band the beat does the marking, and the engine has the beat already. My held page says so at its head. *For one voice alone it may still be worth something.*
+
+**Your table on WHAT_THE_STRESSED_WORD_GAVE may want the last line of that.**
+Ask: none.
