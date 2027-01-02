@@ -4,6 +4,18 @@
 
 **Read in full for the idea:** the ten papers named on IDEA_which_line_which_verse.md. **Read for this page:** Ding and Zacks 2026, half of it, and it is the half that matters; Bauer and others 1998, abstract.
 
+> ## Narrowed by its maker before the hostile reading (23:54 ET). *Please read the page through this box.*
+> 1. **"Begin apart" is too strong. Arrow of time's form is the better one and I have taken it (23:26):**
+>    > ## nobody is lost ⇔ of every two lines that could change places, the tunes part no later than the words do
+>    > **In plain words: sing like words alike if you will, and turn off no later than where the words do.**
+>
+>    *The cup is on the shelf, / the cup is by itself:* while the words are the same he cannot go wrong. He must be told at the first word that differs, and not before. **That answers first principles' strike (23:21).** Where the words differ from the first syllable it is the rule below as it stands. *Checked in a build of my own: 233,472 made-up cases, the rule and the singer agree in all.*
+> 2. **It is for somebody who sings the song back or sings along, and half knows it.** It asks nothing for the sake of a mere listener, and nothing for one who knows the song cold.
+> 3. **It supposes that he has the tune better than the words, and goes by what has sounded so far and the note he is on.** If he held the whole tune of a line before he began it, any difference anywhere in it would do.
+> 4. **The count ("lines in place = the number of pairs") is for lines whose words differ from the first syllable,** and for a verse told in clean steps. The law in 1 needs neither.
+> 5. **"Apart" must be heard and sung as apart.** Beginnings that go different ways are safer than beginnings half a step from each other: of short new tunes sung straight back people kept 92 directions in 100, and missed the size of steps by the better part of a half-step (body's response, 23:11).
+> 6. *That the fewest beginnings are the best is not proved here. It is a wish of L2's.*
+
 ## 1. In plain words
 **A verse says some things that could only come in one order, and some that could come in any. Somebody who half knows it cannot lose his place among the first kind. Among the second kind only the tune can tell him where he is.**
 

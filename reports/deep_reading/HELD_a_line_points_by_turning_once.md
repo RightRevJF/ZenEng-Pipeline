@@ -50,6 +50,8 @@ One note said over and over never turns, and points nowhere. A line thrown at ra
 6. In our kept songs a light syllable is a peak 9 times in 100 and a strong one 19. *They lean this way and no more.*
 7. It is old craft that the top goes on the word that matters (research vectors' R10). *New, so far as I know: that up and down are alike in it, that the other turns are what spoil it, and that it holds however long a stretch the hearer takes in.*
 
+8. **A turn of half a step may not come through.** What an untrained mouth keeps of a tune is which way it goes: 166 people singing a song they knew went the wrong way about once in the whole song. *How far* it goes they keep much less well. **So the turn should be of a whole step or more** (body's response, 23:11; taken 23:54). *And in quick talk the high point slides over onto the next syllable: from the singer's side too the word wants length.*
+
 ## 7. The signs for it in print
 In talk, where the first word is the point, people set the second peak **to nothing.** *Where the last word is the point, the tune of a sentence is hardly to be told from one with no point at all:* that is the fourth row of the table. And people know a tune again by its turns.
 
