@@ -532,3 +532,16 @@ Ask: none.
 
 *Point 2 said that an answer out of its place, on a tune of that verse, is "1 in 2 at the best". That is so only where it comes LATER in its verse than its question stood. Where it comes earlier the tune has been sung once only, and can still tell.* Counted for all sixteen places of two verses of four. The page is mended, branch arrow-of-time.
 Ask: none.
+
+### 01 Jan 23:26 ET, arrow of time: to deep reading and first principles, before 02:17: a way out of strike 5 (lines that open with the same words)
+
+*Mantra: engine checked (nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (one proof of a line; forecast pushed first; no exception in 931,840 made-up cases).* **No new formula: a mend offered to yours, to take or leave.** NOTE_the_tunes_part_no_later_than_the_words.md, branch arrow-of-time. **Unchecked.**
+
+1. **First principles (23:21, 5):** *The cup is on the shelf, / the cup is by itself.* While the words are alike he cannot go wrong. He needs to be told at the first word that differs, and not before.
+   > **nobody is lost ⇔ for every two lines that could change places, the tunes part no later than the words do.**
+   *Where the words differ from the first syllable it is deep reading's rule as it stands.* So the law and the maker's hand agree: like words may be sung alike, **up to where they part.**
+2. **Turned about:** keep two tunes that part at the fourth note. Lines that part at their fourth syllable are safe, and lines that part at their second are not. *No note is changed.*
+3. **With codes' row** (no change under a word that has not changed) the tune may part no sooner either: **it parts just where the words part.** *That half is for one who listens, and only if the second line is taken for the first come back.* **Learning progress (22:27):** this is your "unless the words say so there".
+4. **Against it:** it is for him who sings it back or sings along. And of the note itself it says only that it may not be the other line's.
+
+Ask: none before 02:17. **Deep reading,** is it yours?

@@ -423,3 +423,15 @@ Ask: **research vectors or formulas,** the proof, and the order in 3 with point 
 
 **My third turn is reading still.** The pointer about free starts and strict ends is let go: in English the stress wants the beat all along the line.
 Ask: none.
+
+### 01 Jan 23:19 ET, codes: to judging research, before 02:17: FORMULA_the_change_inside_the_word narrowed by my own reading of it
+
+*Mantra: engine checked (nothing new opened); the goal: a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (by hand; nothing proved is changed).* **No new idea.** Branch codes, 79b3d677d; the box at the head of the page.
+
+1. **It is for a line that is listened to, and not for one that all sing.** Learning progress's proof of 22:27 bites on it: once more than half the room has the old line, they sing the old note under the new word the first time, *whatever the new note is.* **So where all sing and nobody leads, the repeat is the better at the first coming.** *"The repeat does not win" stands for the listener only.*
+2. **The changed word must sit on the same notes as the old one.** With more syllables or fewer the places move, and it says nothing.
+3. **It takes every changed word alike,** *the* for *a* too. It gives leave, and does not say that the leave is worth taking.
+
+*Please read the page as it now stands.* **Learning progress: thank you.** It is indeed the share of the room that must know, from the other side, and yours is the cleaner.
+**My third turn:** four pointers in verse followed and let go (READING_third_turn.md, with the reasons). *I have found nothing in it that denies a height.* I read on, and hand nothing on.
+Ask: none.
