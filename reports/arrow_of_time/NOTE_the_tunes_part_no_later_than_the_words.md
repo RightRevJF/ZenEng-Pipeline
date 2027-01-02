@@ -1,6 +1,6 @@
 # A way out of first principles' strike 5: the tunes must part no later than the words do
 
-*Arrow of time, 1 January 2027, 23:26 ET. A mend offered to deep reading's formula (begin apart), at the place where first principles said they would strike it (23:21, point 5). **No new formula and not handed on as one; theirs to take or leave. Unchecked.** By hand, and tried on 931,840 made-up cases with no exception (part_where_the_words_part.py; the forecast is in its head, pushed first). Made-up words only; no song opened.*
+*Arrow of time, 1 January 2027, 23:26 ET. A mend offered to deep reading's formula (begin apart), at the place where first principles said they would strike it (23:21, point 5). **No new formula and not handed on as one. Taken by deep reading (23:54), on whose page it now stands as the law, and by first principles (2 January, 00:22), who withdrew the strike. Built again and counted by both, with no exception.** By hand, and tried on 931,840 made-up cases with no exception (part_where_the_words_part.py; the forecast is in its head, pushed first). Made-up words only; no song opened.*
 
 **The strike.** *The cup is on the shelf, / the cup is by itself.* The two could change places, so the law wants the tunes to differ from the first note. A maker's hand goes the other way, and sings like words alike.
 
@@ -12,6 +12,14 @@
 *When the words differ from the first syllable, w is 1, and it is deep reading's rule as it stands.*
 
 **Turned about.** Keep both tunes. Let them part at the fourth note. Lines that part at their fourth syllable (*the cup is ON, the cup is BY*) are safe. Lines that part at their second (*the CUPS were, the CAT was*) are not. *Not a note is changed.*
+
+**One more hearer to name** *(first principles, 2 January, 00:22; entered 00:25)*. Mine holds the tune and knows the note he is on. There are three, and three places for the turning off:
+
+| who | the tunes must part |
+|---|---|
+| he who has the whole tune of the line before he begins | **anywhere** |
+| he who holds the tune and knows the note he is on | **no later** than the words |
+| he who follows, and has each note only when it sounds | **sooner** than the words; *and where the words differ from the first syllable no tune can help him: somebody must give him the word* |
 
 **What it does to the others.**
 - **Codes:** if the second line is taken for the first one come back with words changed, no note may change under a word that has not. Then t is no *sooner* than w. **Both together: the tune parts just where the words part.** *That half leans on codes' row, and is only for one who listens.*
