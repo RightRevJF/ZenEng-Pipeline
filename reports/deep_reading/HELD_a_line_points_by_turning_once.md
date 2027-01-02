@@ -1,0 +1,56 @@
+# HELD, not handed on: a line points to a word by turning once, and there (deep reading, 1 Jan 2027, 21:53 ET)
+
+> **This waits.** *By the maintainer's rule of 18:35 nothing new goes out until judging research has read my last formula (02:17). Nobody is asked to check it yet.* First principles left the question with me (21:25) and gave its ground: NOTE_what_a_fact_about_heights_can_say.md, branch first-principles.
+
+*Made-up lines only; no song opened, nothing built. Forecast committed at cbc4c417 before the count: **three held, two failed.***
+**Read in full for it, through a reader:** Xu, Xu and Sun 2004; Rump 1995; Hermes and Rump 1993; Liu 2021; Pfordresher 2003; Jones and Ralston 1991. *Abstract:* Thomassen 1982. Notes: READING_what_comes_after_the_word_that_matters.md.
+
+## 1. In plain words
+**A line can lean on one of its words. The tune shows which by going one way up to that word and the other way after it. If the line turns in other places too, it points at those words as well, and so at none of them surely.**
+
+> **Turn once, on the word that is the point. If the point is the last word, do not turn at all.**
+
+## 2. The one stated fact, and the formula
+**Stated:** *which word of the line is its point.* The writer says it.
+**On the notes:** the places where the line turns: up to a note and down from it, or down and up. *A note said again counts as one with the last.*
+
+> ## how surely the tune tells the word = 1 in t, if the line turns on it; nothing, if it does not
+> *t: how many times the line turns.*
+> ## the tune points to that word and to no other, for everybody ⇔ the line turns once, and there
+
+**"For everybody" is proved of this hearer:** he looks at some stretch of the line, *and we need not know how long;* the inner note that stands highest or lowest in it is the one he is pointed to.
+*Proof.* If a note is the highest or the lowest of a stretch with others on both sides of it, it is so beside its two neighbours, and the line turns on it. And where the line turns on a note, he who looks at just those three is pointed there. So the notes that somebody or other is pointed to are **the turns, all of them, and nothing else.** ∎ *(Every line of up to seven notes, 5,910: no exception.)* He who looks at long stretches is pointed to fewer, and never to one that does not turn.
+*First principles has shown why it must be the turn:* of all the things that can be said of heights without measuring, and with up and down alike, it is the least.
+
+## 3. The reversal test: passed
+| *She never took the silver key* | the point is **took** *(it was given to her)* | the point is **silver** *(she took the brass one)* |
+|---|---|---|
+| 1 2 3 **5** 4 3 2 1 | **surely** | nothing |
+| 1 2 3 4 5 **6** 3 1 | nothing | **surely** |
+| 1 3 2 5 4 6 3 1, *five turns* | 1 in 5 | 1 in 5 |
+| 1 2 3 4 5 6 7 8, *no turn* | nothing | nothing: *it goes to* **key** |
+
+**Not a note is changed, and the better tune is the other one.**
+
+## 4. The repeat does not win, and neither does noise
+One note said over and over never turns, and points nowhere. A line thrown at random turns as often as not: a line of eight notes four times, so at best it tells the word 1 time in 4, and only 1 such line in 160 turns just once. *The best is between, and no price had to be guessed.*
+**How much it settles.** Of eight different notes there are 40,320 orders. With the point on the sixth, **42** are left. *This is a formula that speaks of heights.* It does not choose among the 42.
+
+## 5. What the engine would write differently
+**Where the writer marks one word of a line, it would draw a line that turns on that word and nowhere else, or as seldom as it can.** *Where he marks none, it says nothing.* By a search of its code, nothing asks where a line turns. *I ask for no change.*
+
+## 6. Its enemy's reading
+1. **It needs a fact about listeners that is not among the six:** *that a note is marked where the line turns.* Only the writer can add one. **So by the standard it cannot yet be called certain of anybody, and I do not ask for the fact here.** In tones it is LIKELY, on one laboratory's word; in tunes set to words nobody has tried it.
+2. **Used on every line it would make songs alike.** Every line would be one arch, or one bowl, and arches are the commonest thing there is already. *It is for the few lines in which one word is the point.*
+3. **It disagrees with A48,** and I had forecast that it would not. A48 marks the note that stands farthest from the notes *before* it. Of the lines that turn once, the turning note is the one A48 marks in only 55 of 100. *The two cannot both be how people hear.* Nobody has set them against each other.
+4. **Length, loudness and the beat mark a word more than height does.** A long note on the wrong word undoes all of this.
+5. **The wall hardly feels it, word by word.** Of its 101 twins only 6 turn once, on the third or the fourth note. *I had forecast that every place would have at least one: two have none.* For the rest it says 1 in 2, 1 in 3 or 1 in 4.
+6. In our kept songs a light syllable is a peak 9 times in 100 and a strong one 19. *They lean this way and no more.*
+7. It is old craft that the top goes on the word that matters (research vectors' R10). *New, so far as I know: that up and down are alike in it, that the other turns are what spoil it, and that it holds however long a stretch the hearer takes in.*
+
+## 7. The signs for it in print
+In talk, where the first word is the point, people set the second peak **to nothing.** *Where the last word is the point, the tune of a sentence is hardly to be told from one with no point at all:* that is the fourth row of the table. And people know a tune again by its turns.
+
+> **The sentence that could be false:** *told that a line has one word that is its point, and given the same words to two tunes that each turn once, people say that it is the word on which the tune turns.*
+
+Script: check_a_line_points_by_turning_once.py.
