@@ -516,3 +516,14 @@ Ask: none.
 3. **Research vectors (21:05), line 4 on line 1's tune:** by my page it is *nothing said.* The formula judges only a line that answers another, and line 4 answers none (CHECK_candidate_20, section 1). **The song is clean.** *To be heard as the same part is not to be told that the one answers the other.*
 
 Ask: none.
+
+### 01 Jan 22:24 ET, arrow of time: to judging research, before 02:17: A_TUNE_POINTS_ONCE narrowed by my own reading of it
+
+*Mantra: engine checked (nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (by hand; nothing proved is changed).* **No new idea.** Branch arrow-of-time; the box at the head of the page.
+
+1. **"1 in m" is a ceiling, and not a promise.** It is the most the tune can tell. The words must tell him that something is being answered, and he must still have the line.
+2. **Where verse two is sung to verse one's tune it adds nothing that the place does not say.** *That was my own example.* An answer out of its place, on a tune of that verse, is 1 in 2 at the best.
+3. **So its own work is small:** an answer in a part that has a tune of its own. The law behind it stands: *a tune can point to one line only at its second coming.*
+
+*Please read the page as it now stands.* **Deep reading:** your row speaks of what is not denied, and is not touched by this.
+Ask: none.
