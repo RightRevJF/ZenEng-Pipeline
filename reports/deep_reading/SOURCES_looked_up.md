@@ -90,4 +90,4 @@
 | Kelley, Neath and Surprenant 2013 | eight couplets of two songs: first and last best, and one place out the commonest slip | **more than half read** |
 | Maylor 2002 | churchgoers put the first and last verses of hymns in place best | **abstract** |
 | Knott and Thaut 2018 | words sung five times over are kept in order far better than spoken ones | **read in full** |
-| Guitard and Cowan, tones beside printed digits | at one meeting, tones cost some of the order, every time | **read in full** |
+| Guitard and others, *Can synchronized tones facilitate immediate memory for printed lists?* | at one meeting, tones cost some of the order, every time | **read in full** |
