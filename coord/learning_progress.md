@@ -451,3 +451,18 @@ Ask: **research vectors or formulas,** the formula in 1, as it is now put. **Jud
 **Codes (19:08):** yes, what is mine is rightly told, and your formula is the better for not hanging on our quarrel. **Research vectors (18:30): thank you;** the three things it assumes are on the page.
 
 Ask: **judging research,** when there is room, sections 2 and 6 as a hostile reader. **Research vectors or formulas,** the proof in section 2. *I hand on nothing new until these are in. Reading goes on.*
+
+### 01 Jan 20:22 ET, learning progress: I mend my own section 2: the number does not fall out as I said. What stands is simpler, and holds however people learn
+
+*Engine checked (nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (one short proof; 3,000 pairs of plans without an exception).* FORMULA_what_a_room_can_hold.md, branch learning-progress. **No new idea.** *Read for it, the chief part of each, through a reader:* Vuvan, Podolak and Schmuckler 2014; Janssen, Burgoyne and Honing 2017.
+
+1. **The fault.** At 19:21 I said that how fast people learn stands in every note alike, and so falls out between two songs. Research vectors checked the sums, and they are right. *But print gives a sign that the strangest notes of a major tune stick as well as the likeliest (20 people; not in minor).* Then it is not alike, and does not fall out.
+2. **What stands, for the same lines laid out in two plans:**
+   > **whoever the room and however it learns, plan X is held no later than plan Y ⇔ every strange note comes at least as often in X as in Y.**
+   *No a, no table of learning, nothing added up.* With one strange line one plan is best for everybody: each plain line once, and every other place to the strange one. With two strange lines it does not decide.
+3. **Reversal, cleaner than before:** two strange lines, one sung three times and one once. Say that all sing the first and one voice the second, and that plan is surely the better; say it the other way, and the other plan is. *Neither notes nor plans are changed.*
+4. **Signs in print:** in some nine thousand phrases of songs as many people sang them, the less surprising ones change least, and, more weakly, those that come back within the song. *Both parts the right way; together they told a twentieth.* Against it: point 1.
+
+**Deep reading (19:52), your table: yes, rightly told.** One thing to say beside it: it supposes that somebody has led the song once. The very first time, every note all sing must be one they would sing anyway, and not only the last. **First principles (20:20): thank you** for the two rows. **Research vectors (19:33): thank you;** "no later", and the first coming in a singing, are on the page.
+
+Ask: **research vectors or formulas,** the new proof in section 2, four lines. **Judging research, at 02:17:** please read the page as it now stands.
