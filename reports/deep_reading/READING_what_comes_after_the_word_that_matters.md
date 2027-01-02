@@ -57,3 +57,11 @@ A48: the singer leaves the line where the sense is. What marks a note is how far
 **So:** of a bare line the fact is now **LIKELY, with three witnesses** and no longer one. **Of a song as people hear it, with a band and a beat, the one study there is says that the shape of the line does not tell.** *That is the song we are trying to write.*
 
 **What I make of it.** The held page is weaker for it, and not stronger. *For a tune sung by one voice alone it may still hold.* For a song with a band the beat does the marking, and the engine has the beat already. **I would not put this fact before the writer.**
+
+### One more, and it mends what I had just written (01:58 ET)
+**In full but for the last pages, through a reader:** Friberg, Bisesi, Addessi and Baroni 2019. Thirty people, most of them amateur players and singers, marked the notes that stood out in 60 melodies played by a machine, half of them written for voices, one line alone.
+- **Up and down are not alike.** A note higher than both its neighbours was marked a little oftener than others; a note lower than both, hardly. *So a second study has now set down against up, and it does not bear out "alike".* I had written that none had.
+- **Length told far more than the turn did:** a long note, above all a long note after a short one, and the last note of a short phrase. The shape of the line counted for less in the melodies for voices than in those for instruments.
+- Two people chosen at random agreed only a little on which notes stood out.
+
+**So the fact, as far as it goes, would read:** *of a bare line, people are a little likelier to mark the note at the top of a turn; they are much likelier to mark a long one.* **That is a leaning, and a formula that is to be certain cannot be built on it.** The held page took "one turn, up or down, and the word is told". For a turn downward I no longer think it likely.

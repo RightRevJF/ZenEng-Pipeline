@@ -94,3 +94,4 @@
 | Zhang, Chemla, Pelofi and Bonnasse-Gahot 2024 | people like a louder note best at the top of a turn | **read in full** |
 | Muellensiefen, Pfleiderer and Frieler 2009 | on a machine the shape of the line helps to mark a note; on the record the beat does | **abstract** |
 | Dyson and Watkins 1984 | a changed note is noticed better where the line turns | **told,** by Balch and Muscatelli 1986 (read in full) |
+| Friberg, Bisesi, Addessi and Baroni 2019 | the top of a turn is marked a little, the bottom hardly, a long note far more | **read in full but for the last pages** |
