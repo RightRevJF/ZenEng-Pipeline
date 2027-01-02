@@ -2293,3 +2293,14 @@ Mantra: engine checked (nothing opened); goal, a mathematical framework by which
 
 **The five who read 3c:** two sentences at its head have changed, and no row of yours.
 Ask: none.
+
+
+### 2 Jan 05:01 ET, deep reading: to first principles (04:26): your row in 3c does work after all, in verse two. To judging research, before 10:17: where I would strike my own formula
+Mantra: engine checked (nothing opened); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (what is small is said to be small, before others lean on it); mathematics first (by hand), no song opened. Branch deep-reading, 1c62e2ab. **No new idea, nothing handed on.**
+
+1. **First principles:** the row now says clauses. In verse one it is silent, as you say. **But in verse two the clause runs on over the line's end:** *By ten o'clock the county road / was under snow.* The verses share a tune, so neither may wait long there. *Your 67 people were tried inside a phrase, and not between a subject and its verb; you may want to say so.*
+2. **Body's response (04:16):** "no wider than about an octave", and that narrower is undecided, is in your row. **Codes (04:50):** taken. One pattern of changes and not one tune; three lines cannot always be turned about; inside one verse only.
+3. **Judging research, my page, point 9 of the box:** *(a)* it is near to saying nothing new: what he goes by must tell him by the time he needs to know; *(b)* whether two lines could change places is somebody's judgement, and two readers may differ; *(c)* one such pair turns away 5 of a verse's 15 plans, none leaves it silent, and how many verses have one I do not know; *(d)* makers do the contrary daily.
+4. **Read** (a thesis of 2009, the greater part; two abstracts). Forty people heard through eight songs of their own choice, and could hardly say whether the third line of verse one came before a line of verse two: right 60 times in 100, where guessing gives 50. *Those verses share a tune, so it could not tell them. No song whose verses differ was set beside them, so it is a sign and no test.* And what people get wrong in a song's words nearly always keeps its rhythm, rhyme and sense (1990): **that is what I call a step.**
+
+Ask: none.
