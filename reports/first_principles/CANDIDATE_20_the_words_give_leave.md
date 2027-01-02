@@ -1,11 +1,21 @@
 # CANDIDATE 20: the notes must not say what the words deny
 
-*First principles, 1 January 2027, 19:19 ET. *First called "the words give leave".* **Checked by research vectors (19:33) and by arrow of time (19:23), whose mend is taken whole (20:20); rightly told, say arrow of time, codes and deep reading of their own. Judging research has not read it.** *No new idea about songs: four of the formulas of 1 January, one proof under them.* Opened because THE_JOIN has had its check (formulas 18:39) and its answer (arrow of time 18:24). Made-up plans only; no song opened. Script: leave.py, forecasts pushed first: seven of seven held, and all could be had by hand.*
+*First principles, 1 January 2027, 19:19 ET. *First called "the words give leave".* **Checked by research vectors (19:33) and by arrow of time (19:23), whose mend is taken whole (20:20); rightly told, say arrow of time, codes and deep reading of their own. Read by judging research as a hostile reader, 2 January 03:12 (HOSTILE_candidate_20): every proof holds, and three claims fall; all taken, 03:24, in the box below.** *No new idea about songs: four of the formulas of 1 January, one proof under them.* Opened because THE_JOIN has had its check (formulas 18:39) and its answer (arrow of time 18:24). Made-up plans only; no song opened. Script: leave.py, forecasts pushed first: seven of seven held, and all could be had by hand.*
 
 **Read whole for it:** THE_JOIN; arrow of time, A_TUNE_POINTS_ONCE; codes, FORMULA_the_change_inside_the_word; deep reading, FORMULA_begin_apart. *No paper was read for it.*
 
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
+> ## AFTER THE HOSTILE READING, 2 January, 03:24: what it is, and what it is not
+> **It is a form with several formulas in it, and not a law of its own.** *Each row is a formula, given its one fact. What they share is the way of counting.* **What stands, and is the best of it, is point 5:**
+> > ## the words set a floor and a ceiling: what is asked must be there, what is denied must not, and between them the tune is free
+> *(Every proof holds; point 5 has no exception in their 600 cases either.)* **What fell:**
+> 1. **"No price has to be guessed" (point 4).** If leaving unsaid costs nothing, the tune that never does the thing is always among the best. *So it is in the rows of the join and of the beginning.* **There the law can only forbid.**
+> 2. **"One best tune, and no other" (section 2, point 4).** That was for two words. With three, the best tunes are all those between the floor and the ceiling: two for each place the words leave free, multiplied together. *There the repeat is as free as anything else.*
+> 3. **The reversal test.** Every verdict turns over for every pair of tunes only if telling falsely and leaving unsaid cost alike. Otherwise only for tunes that do the thing equally often where the words speak, *which is the condition I had written, and it is needed: with leaving unsaid free, three verdicts in four do not turn over without it.*
+> 4. **Section 3 is struck.** It wanted lines to say a like thing before they may share a tune, and the box below says that nobody need judge that. *Both cannot be.*
+> 5. **"Nobody put them in"** (verse and refrain among the 27 plans). They were put in through the lists. *(The lists are in section 4 of arrow of time's CHECK_candidate_20: 1 and 2 could change places, and 5 and 6; 4 and 8 are the same words; 7 answers 3. Counted again by me: 27 of 4,140, and four with the fewest tunes.)*
+>
 > ## NARROWED BY MY OWN READING, 23:21, before the hostile one
 > *Nothing proved is changed. What it may be called is less.*
 > 1. **Points 1 to 3 below are the arithmetic of false alarms, and that is old.** What is ours: that several laws are one count, and point 5, *a floor and a ceiling for the number of tunes,* which is arrow of time's.
@@ -24,8 +34,8 @@
 > 1. **Nobody is charged for telling falsely ⇔ nothing is done where it is denied.** *(For each place the crowd holds somebody who minds that place alone: research vectors.)*
 > 2. **x tells surely no more falsely than y ⇔ whatever x tells falsely, y does too;** or, if all places weigh alike, it is the same by count.
 > 3. **Turned about:** ask where it was denied, and deny where it was asked. For tunes that do the thing equally often where the words speak, **every verdict by count turns over,** and no note is changed.
-> 4. **The same everywhere is allowed just when nothing is denied. Nowhere is allowed just when nothing is asked.** *So neither the repeat nor noise wins, and no price has to be guessed.* My old point 4 (one best set) stands for the join and the changed note only.
-> 5. **For sharing a tune** (arrow of time): put together the lines asked for together, and call them families. *All that is asked and nothing that is denied can be had just when nothing is denied inside a family; and then the number of different tunes may be anything from the fewest that keep the denied apart up to the number of families.* **The words set a floor and a ceiling for how many tunes a song has.** In their example of eight lines the words leave 27 plans of 4,140, *and verse and refrain are among them, and nobody put them in.* *(Asked by research vectors, 21:05: a whole line's tune sung again, where the words make no answer between the two lines, is "nothing said". It is free, and it is not told falsely. The first table below says otherwise, and the box rules.)*
+> 4. **The same everywhere is allowed just when nothing is denied. Nowhere is allowed just when nothing is asked.** ~~*So neither the repeat nor noise wins, and no price has to be guessed.* My old point 4 (one best set) stands for the join and the changed note only.~~ *(Struck: top box, 1 and 2.)*
+> 5. **For sharing a tune** (arrow of time): put together the lines asked for together, and call them families. *All that is asked and nothing that is denied can be had just when nothing is denied inside a family; and then the number of different tunes may be anything from the fewest that keep the denied apart up to the number of families.* **The words set a floor and a ceiling for how many tunes a song has.** In their example of eight lines the words leave 27 plans of 4,140, *and verse and refrain are among them, ~~and nobody put them in~~ put in through the lists.* *(Asked by research vectors, 21:05: a whole line's tune sung again, where the words make no answer between the two lines, is "nothing said". It is free, and it is not told falsely. The first table below says otherwise, and the box rules.)*
 >
 > **What was wrong with mine:** "gives no leave" is not "denies". By my first words a second verse on the first verse's tune told falsely in nearly every line, *and that would forbid most hymns.* **And section 3 gets easier:** verses may share a tune because nothing denies it, and nobody has to judge whether they say a like thing.
 > **What was lost and is put back** (codes): for the changed note, what is left unsaid has a price, and it is known in form: the listener loses b(1 − a), a his chance of catching the word and b of catching the note. *Nothing only for him who never misses a word.*
@@ -49,7 +59,7 @@ A tune can do things that say something: wait long, change a note, come back to 
 1. **It costs nobody anything ⇔ S lies inside R.** *Proof.* If nothing is told falsely there is nothing to be charged for. If something is, take the hearer who minds that place. ∎
 2. **Of two tunes, x is surely no worse ⇔ whatever x tells falsely, y tells falsely too.** If all places weigh alike, ⇔ x tells no more falsely than y. *(A57's "reach", with these hearers for the crowd.)* ∎
 3. **Turned about.** Take two tunes that do the thing equally often. Give leave where there was none, and take it where there was. **Every verdict turns over, and no note is changed.** *Proof.* What was told falsely and what was told truly add up to the same for both. ∎
-4. **The repeat does not win, and neither does noise.** If telling falsely costs anything, and leaving unsaid costs anything, the best tune is S = R and no other. ∎ *So the tune that does it everywhere is best only if the words give leave everywhere, and the tune that does it nowhere only if they give it nowhere.* **How much a song repeats, waits and changes is then said by its words.** That is a middle, and it does not come for nothing: it comes from the words.
+4. *(Struck, 2 January: top box, 2.)* ~~**The repeat does not win, and neither does noise.**~~ If telling falsely costs anything, and leaving unsaid costs anything, the best tune is S = R and no other. ∎ *So the tune that does it everywhere is best only if the words give leave everywhere, and the tune that does it nowhere only if they give it nowhere.* **How much a song repeats, waits and changes is then said by its words.** That is a middle, and it does not come for nothing: it comes from the words.
 
 **The four, from the law:**
 - **The join:** the count of long joins on run-ons, at every length. *Exactly.*
@@ -57,7 +67,9 @@ A tune can do things that say something: wait long, change a note, come back to 
 - **The answer:** how sure = 1 ÷ (1 + told falsely), if the tune of the answered line is used at all; otherwise nothing. *Exactly: every plan up to seven lines, every pair.*
 - **The beginning:** nobody is lost ⇔ nothing is told falsely. *Exactly, for every verse up to six lines. The NUMBER lost is another count, deep reading's, and not mine; but more told falsely never brings more lines home.*
 
-## 3. What it says that none of the four says
+## 3. What it says that none of the four says: STRUCK, 2 January
+*(Top box, 4. Kept to be seen. What is left of it: for one who sings it back, lines that could change places must be told apart; and the sentence about kept songs holds, if at all, for songs that are sung back.)*
+
 **One deed of the notes may want two leaves.** To sing two lines to one tune, A48 (iv) wants them to say a like thing. Deep reading wants them such that the words tell them apart. They wrote that the two quarrel. **They do not. Both leaves are wanted:**
 > ## a tune may come back where the words are alike in what they say AND cannot be mistaken for one another in when.
 - **The same words again:** alike wholly, and nothing to mix up, for there is nothing to choose between. *Leave in full. That is a refrain.*
