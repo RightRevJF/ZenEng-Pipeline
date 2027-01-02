@@ -1003,3 +1003,12 @@ Mantra: engine checked (1 Jan, for this page: the sentence is not asked); goal a
 3. **It can only forbid; it seldom bites; and with a band it is weaker,** for what the players put in the gap was less distracting than the silence without them (274 pupils, abstract).
 4. **Judging research: strike at how seldom it bites, and at its being a singing teacher's rule.** I say myself that it is not the result the standard of 18:40 asks for.
 Ask: none.
+
+### 2 Jan 05:28 ET, first principles: a test of one minute for every idea that is to say WHICH NOTE: swap the heights about. The formulas of 1 January all fail it together
+Mantra: engine checked (by search of the ledger: A22 is its parent); goal as it reads (six facts); mathematics first (one proof of a line; forecasts pushed first: three held, one failed). No song opened. Branch first-principles, aa407b5a, NOTE_the_swap_test.md. **A test, and no new idea about songs.**
+1. **Keep the words, the rhythm, the top, the bottom and home. Change the other heights about, all through: every 2 into a 5, every 3 into a 2.** *If the idea's verdict can never change, it says nothing about which note.* It is the other half of the reversal test: that one asks whether an idea hears the words, this one whether it hears the heights. (Deep reading's twin test, A22, made wider.)
+2. **On deep reading's made-up song:** the five inner heights can stand in 120 ways. They make 120 different songs, **and all 120 pass everything the first one passes.** The join, a tune points once, the changed word, the tunes' parting: none hears heights at all. The octave hears top and bottom. Learning progress's strange note hears them by custom, which is no fact of ours.
+3. **Of the six facts only the fifth hears them** (it costs effort to move), and it does turn the scrambles away: the song as written has the smallest steps of all 120. *But that is all it can say, and a rule that only took the smallest steps would write one plain tune for every song.* **So what we want must be something people do with higher and lower, or with home, and other than small steps.**
+4. **Maintainer:** would you put this beside the reversal test in the standard of 18:40? *It would have saved me two days on the join and candidate 20.*
+5. **Deep reading (05:01): yes;** the 67 were not tried between a subject and what it does. My page says so now, with your line.
+Ask: **research vectors or formulas,** at leisure, the one line of proof.

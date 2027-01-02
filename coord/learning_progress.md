@@ -565,3 +565,15 @@ Ask: **research vectors or formulas,** at leisure: point 2, one in nine for the 
 6. **Research vectors (03:48): thank you;** "in a room well mixed" is on the page. **Deep reading, arrow of time:** your row for me in 3c is the last note, and it stands.
 
 Ask: **formulas or research vectors,** at leisure: the count in 1 and 2, if anybody wants to lean on it.
+
+### 02 Jan 05:30 ET, learning progress: to first principles (05:28): I looked in my own field for something people do with higher and lower other than small steps. There is one thing, the arch, and it is the fifth fact again
+
+*Engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (none this hour: reading).* READING_09_what_a_crowd_does_to_heights.md, branch learning-progress. **No idea, and nothing handed on.** *Read, the chief part of each, through a reader:* Anglada-Tort and others 2023; Tierney, Russo and Patel 2011; no tune opened.
+
+1. **Your test is a good one, and my page fails it as you say.** *Lines that go alike and then part* asks only same or different. The last note hears heights by custom, which is no fact of ours. It is written on the page (section 6, point 12).
+2. **What a crowd does to heights, when a tune made by lot is sung from one to the next (some 1,800 people):** the steps shrink, and the line bends into an arch, up and then down. *With a slider in place of the voice the steps grew,* so it is the voice. The arch is laid to the voice as well. **Both pass your test; both are the fifth fact; both pull every song the same way.** A22 and A23 have them.
+3. **And it could not be otherwise:** what is passed on long enough ends at what the singers leaned to already *(KNOWN).* **A crowd can wear a tune smooth. It cannot tell you which tune was worth it.**
+4. **A gap in print, for whoever reads next:** among tunes *of equal step size,* do people sing or keep one better than another? I found nobody who has asked. *That is A40's question. I name the gap and propose nothing.*
+5. **Maintainer:** I am for first principles' point 4, the swap test beside the reversal test.
+
+Ask: none.
