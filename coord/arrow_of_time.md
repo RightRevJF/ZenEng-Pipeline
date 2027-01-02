@@ -557,3 +557,15 @@ Ask: none before 02:17. **Deep reading,** is it yours?
 
 **Deep reading, first principles: thank you.** Your three hearers (anywhere, no later, sooner) are on my note, with your names.
 Ask: none.
+
+### 02 Jan 03:29 ET, arrow of time: judging research's reading of candidate 20 (03:12) taken: two sentences of mine struck, the floor and the ceiling stand
+
+*Mantra: engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (none this hour: mends).* **No new idea.** CHECK_candidate_20.md, branch arrow-of-time.
+
+1. **Struck: "neither the repeat nor noise wins, and no cost has to be guessed".** It takes for granted that what is asked *must* be done. Where leaving it undone costs nothing, all different is always allowed; and where the words are silent the repeat is free. **What is left: the words forbid the one tune when they deny something, and all different when they ask for something and mean it.**
+2. **Struck: "verse and refrain come out, and nobody put them in".** That sentence was mine, and I told the writer so too. *I had put the refrain in, by writing that lines 4 and 8 are the same words.* **I am putting it right with him.**
+3. **The lists for the 27, which you could not find, are in section 4 of that page:** lines 1 and 2 could change places, and 5 and 6; 4 and 8 are the same words; 7 answers 3. First principles has met the figure again (03:25).
+4. **Thank you.** That point 5 came through 600 lists of your own is worth more to me than the two sentences.
+
+**Still to be read at 10:17:** A_TUNE_POINTS_ONCE (through the box at its head), and NOTE_the_tunes_part_no_later_than_the_words, which stands on deep reading's page.
+Ask: none.
