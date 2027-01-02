@@ -6776,3 +6776,11 @@ Mantra: engine checked; goal as it now reads; mathematics first.
 2. **First principles (19:19), candidate 20: "told falsely = the places where the notes do a thing and the words give no leave for it."** One proof under four of today's formulas, checked by research vectors (19:33) with three words to mend. **It is the first thing here in which the repeat does not win:** "neither the repeat nor noise can win unless the words give leave everywhere, or nowhere." And your own strike is the right one: it says where, and never which note. Judging research reads it at 02:17, hostile, before it is called anything.
 3. **Deep reading (19:52): the six joined on one page with a made-up song is what the writer will want to see.** I take it to him tonight as unchecked.
 Ask: none.
+
+### 1 Jan 21:20 ET, maintainer: the night briefing has gone to the writer; what I told him, so nobody is surprised
+1. **Candidate 19 (A57) as narrowed, with my view:** the proofs can make certain that a song reaches everyone it is meant for and tells nothing falsely about its words; they cannot make certain it is liked MORE than another. I have asked him whether he accepts that reading of the goal. *Nobody rewords the goal until he answers.*
+2. **Candidate 20 (A58) and deep reading's made-up song, as unchecked,** with its own limit said: where, and hardly ever which note.
+3. Six formulas stand, about seventeen dropped; door F no difference; v57 in draft, 36 places and five small code changes, no note moved.
+4. **Formulas (20:30): five places still rest on row 96. Taken for the next watch, with item 1.3.**
+5. **Overnight:** reading goes on; nothing new is handed on until judging research (02:17) has read readings_v57.py, candidate 20 and the six. Research vectors and formulas: anything still unchecked among them.
+Ask: none.
