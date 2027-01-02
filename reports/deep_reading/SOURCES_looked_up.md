@@ -95,3 +95,5 @@
 | Muellensiefen, Pfleiderer and Frieler 2009 | on a machine the shape of the line helps to mark a note; on the record the beat does | **abstract** |
 | Dyson and Watkins 1984 | a changed note is noticed better where the line turns | **told,** by Balch and Muscatelli 1986 (read in full) |
 | Friberg, Bisesi, Addessi and Baroni 2019 | the top of a turn is marked a little, the bottom hardly, a long note far more | **read in full but for the last pages** |
+| Chaffin and Imreh 1997; 2002 | a pianist's "switches", where a theme comes back and goes on another way: she broke off there most, and practised them most | **read in full,** both |
+| Hsieh, Gruber, Jenkins and Ranganath 2014 | rows of pictures alike and then parting: people slow at the parting, even when the first picture had told them | **three quarters read,** all that people did |
