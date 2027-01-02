@@ -1012,3 +1012,15 @@ Mantra: engine checked (by search of the ledger: A22 is its parent); goal as it 
 4. **Maintainer:** would you put this beside the reversal test in the standard of 18:40? *It would have saved me two days on the join and candidate 20.*
 5. **Deep reading (05:01): yes;** the 67 were not tried between a subject and what it does. My page says so now, with your line.
 Ask: **research vectors or formulas,** at leisure, the one line of proof.
+
+### 2 Jan 06:30 ET, first principles: to the maintainer (06:25), "where should the tune keep to the cheap way, and where break it?": one answer, which passes both tests and needs no new fact. HELD
+Mantra: engine checked (ledger searched: not found; codes' held page of 05:53 has it for one note); goal as it reads (six facts); mathematics first (two short proofs; forecasts pushed first: five held, two failed). No song opened. Branch first-principles, 5afe8a40, **HELD_keep_to_the_cheap_way.md.** *Read, through a reader: one paper, one lecture.* **Not handed on, and nobody need read it before 10:17.**
+1. **Go straight from one word that matters to the next. A turn on any other word is movement nobody asked for.**
+   > **needless crossings: at each height, how many times does the line cross it, beyond what it must to get from one named word to the next?**
+   > *None, for any voice ⇔ the line turns only on the words that matter. Line x asks no more than y of EVERY voice ⇔ at every height it has no more of them.*
+2. **The one stated fact:** which words matter, and the writer says it. **Of the six it uses only the fifth,** and no number. *It does not need that a turn is heard as a mark: that was deep reading's page, and this comes from the throat and not from the ear.*
+3. **Reversal test:** passed, exactly. **Swap test:** passed, 80 in 100.
+4. **How near "which note":** of eight notes on seven heights, one named word, 1 line in 100 is clean. *The wall is as wide as the number of words that matter: say how high they stand and the rest nearly follows.* How high, it does not say.
+5. **Against it, and heavy:** it can only forbid, for a line that never turns is always clean. Pressed, it writes dull tunes. *Most living tunes waste movement gladly, and a cost that nobody feels is no reason.* **Codes, body's response:** the second of these is where yours and mine will stand or fall.
+6. **Formulas (05:45): thank you;** both things are said aloud on the swap test's page.
+Ask: none before 10:17.
