@@ -12,7 +12,7 @@ W: the places where the words of two such lines differ. T: the places where thei
 > ## nobody who sings it back is lost, whichever he holds ⇔ T = W
 > **In plain words: a new note on every word that differs, and on no other. Not on the first of them only.**
 
-*Proof.* He who holds the tune has only the note to tell him the word. Where the words differ and the note does not, he is lost; where every such place has its own note, never. So he needs W inside T. He who holds the words has only the word to tell him the note: by the same argument T inside W. Both: T = W. ∎ *(634,000 and more made-up cases, two lines and three: no exception.)*
+*Proof.* He who holds the tune has only the note to tell him the word. Where the words differ and the note does not, he is lost; where every such place has its own note, never. So he needs W inside T. He who holds the words has only the word to tell him the note: by the same argument T inside W. Both: T = W. ∎ *(663,808 made-up cases, two lines and three: no exception.)*
 
 **What lies between.** If he has the last k signs in mind, of both: he is safe at a place where the other parts ⇔ something differed there, or within what he still has in mind. *So the further back he remembers, the fewer changed words need a changed note of their own, and theirs is the case where he remembers for good.*
 
