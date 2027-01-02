@@ -1,6 +1,6 @@
 # What they say together: a whole song, in the order it is made (deep reading, 29 Dec 2026)
 
-> **30 Dec 2026, 07:42 ET: the writer has granted that a song is sung by a body (L5), and often in company (L6).** Wherever this page says "if" of either, it now stands under a stated fact. *"Plausible, and nobody has measured it" stays where it is written: that is of the cost of a high note late in a breath, and he did not rule on that.*
+> **30 Dec 2026, 07:42 ET: the writer has granted that a song is sung by a body (L5), and often in company (L6).** Wherever this page says "if" of either, it now stands under a stated fact. *What a high note costs late in a long phrase he did not rule on; see step 2.*
 
 *Not an idea page and not a new entry. The maintainer asked for it on 29 Dec at 12:03 ET: one page that joins ledger A23 to A35 (and since then A36 to A55). Sections 1 to 4 are for the writer. *The making of a song is in 2 and 3. What one part of it says about another is in 3b.* Sections 5 to 7 are for the windows, and since 31 Dec they have a page of their own: WHAT_THEY_SAY_TOGETHER_for_the_windows.md.*
 
@@ -32,8 +32,8 @@ From the start a listener can know where home is, how the time goes, and roughly
 
     cost of a line  =  the sum of (height × how late it comes)          for the simplest body
 
-While every line has been new, nothing in their order tells a listener where one ends. Only the singer's breath can. *Yours:* a line one breath can carry. High notes early is the easy way, late is the costly way.
-*How sure:* the line and its breath are proved, since songs are sung by **a body** (L5). *That a high note costs more late in a breath is plausible, and nobody has measured it* (ChatGPT, having read the studies in full, 29 Dec 17:04). Easy and costly, here and in steps 5 and 6, lean on it.
+While every line has been new, nothing in their order tells a listener where one ends. Only the singer can: a line is as long as he can carry it. *Yours:* a line that can be sung to its end. High notes early is the easy way, late is the costly way.
+*How sure:* that the singer marks the line is proved, since songs are sung by **a body** (L5). *That a high note costs an untrained singer more late in a long phrase than early is LIKELY, for trained ones it is contested, and nobody has measured how much* (body's response, 1 Jan 16:04; mended here 19:52). Easy and costly, here and in steps 5 and 6, lean on it.
 
 **3. Tie it.**
 
@@ -168,6 +168,45 @@ It does not wear out, for people change and the question comes open again. To be
 
 **What these do not do.** They say that a thing was answered, kept or broken, and not that it was worth it. **They hardly touch the wall:** of its 505 songs, number 2 marks out two, and number 3 marks the same two *down* (formulas, 30 Dec). *They are gates, or weights to draw by, and never a rule that picks.*
 
+## 3c. What the words say the tune may do
+*(Joined 1 Jan 2027, 19:52 ET, from six windows: the day's ideas that passed the maintainer's standard of 18:40. Each is a formula on the notes, given something that can be read off the words or that the writer says. Research vectors has checked the proof of each. **No hostile reader has had them yet.**)*
+
+**In one sentence** (first principles, candidate 20, as arrow of time has mended it):
+
+> **The words ask for some things, deny some, and say nothing of the rest. The tune does what is asked, does nothing that is denied, and in the rest it is free.**
+
+**Turn the words about and every verdict turns over, with not a note changed.** *So no one tune wins for all songs, neither the one that repeats all through nor the one that never does.* How much a song repeats, waits and changes is said by its words.
+
+**A whole song, made up, to show all of it at work.** *One voice sings the verses, and all sing the refrain. Places of the scale; 5, is the 5 below home. An exercise, and not a good song.*
+
+| | | The tune |
+|---|---|---|
+| 1 | She took the key down off the wall | 5, 1 1 1 2 3 4 2 |
+| 2 | and never said a word at all. | 5, 1 1 1 2 3 2 1 *and wait* |
+| 3 | Her coat was hanging by the door, | 6 6 5 3 5 5 4 3 |
+| 4 | her shoes were on the kitchen floor. | 5, 1 1 1 2 3 4 2 *and wait* |
+| **All** | **Leave the light on in the hall, / I'll be late.** | 8 8 6 5 6 5 3 / 3 3 **2** |
+| 1 | By ten o'clock the county road | *as verse one, line for line* |
+| 2 | was under snow, and still it snowed. | |
+| 3 | The dog was sleeping on the stair, | |
+| 4 | the clock was ticking by her chair. | |
+| **All** | **Leave the light on in the hall, / I'll be late.** | the same |
+| **All, last** | **Leave the light on in the hall, / I'll be home.** | the same, and 3 3 **1** |
+
+| What the words say | So the tune | The formula | Here |
+|---|---|---|---|
+| **Lines 3 and 4 could change places.** Line 2 could not come before line 1 | must begin 3 and 4 differently, and may let the others share | *lines in place = the number of different pairs (step, beginning)* (deep reading) | all four of four. **Of the 15 plans for a verse 10 are left,** and with the fewest beginnings 4. A A B B is turned away here |
+| **The thought runs on after line 1,** in both verses, and stops after 2 and 4 | must not wait long after line 1 | *for every length you call long: how many long joins stand where the sentence runs on?* (first principles) | none |
+| **The verses can come in one order only** (*by ten o'clock*) | may sing both to one tune | *nothing denied inside a family* (arrow of time) | one tune for the verses, one for the refrain |
+| **"Late" has become "home", and no other word has changed** | may change the last note, and no other | *the change costs him nothing ⇔ it lies on the changed words* (codes) | only 2 has become 1 |
+| *The writer says:* **all sing the refrain** | must keep the refrain about an octave wide; the verse is free | *sure of everybody, less the sum over the parts that all sing of [1 − (W − wᵢ + 1) ÷ 12]* (body's response) | refrain an octave: **everybody.** The song sung as one tune is wider: seven in twelve |
+| *And so:* **the last "home" all sing but once** | must put there what they would sing unasked | *aⁿ(1 + f − p) < 1* (learning progress) | the home note, kept till then |
+
+**How one wrong word undoes it.** Let the third line be *And then she crossed the kitchen floor,* and lines 3 and 4 are no longer alike in place: A A B B comes back in, and nothing is wrong with it. Let the last refrain change *light* to *lamp* and not *late* to *home,* and the same last note is now a slip. *The notes have not moved.*
+
+**What it leaves.** Every height in the verse but for where its lines begin; every length but the long waits; the harmony; the feeling. **These formulas say where, and hardly ever which note. The wall (A40) stands where it stood.**
+*How sure:* the proofs are checked, and each leans on a plain supposal, said on its own page. *That people go wrong where the words let them is known for tales and lists, and nobody has counted it in songs.* Three lists are more than one stated fact, and whether they may be handed over together is for the maintainer to say.
+
 ## 4. What it does not say
 
 - **It does not say that a song will work for you.** *(1 Jan, 09:44.)* From the notes, and facts true of everybody, one hearer can be foretold no better than √a, a being how far two hearers agree, and for whole songs that is about one part in ten. A room of n can be foretold up to √( n·a / (1 + (n − 1)·a) ), which climbs to certainty. *Whatever is sure on this page is sure of a company, and only of the part that people share.* (READING_a_room_can_be_known_and_one_hearer_cannot.md)
@@ -180,4 +219,4 @@ It does not wear out, for people change and the question comes open again. To be
 - **There is a small arrow, and it is in the returns.** Put the unlike parts of a piece in another order, and people hardly like it less. Move the returns from the front to the back, and in the one trial there is they liked it less.
 - **What he carries is counted in things and not in bits** (L2, as the writer worded it on 31 December). How fast a new thing becomes one thing is not known.
 - Nothing here is about feeling or harmony, and of what the words mean only this: where they turn (step 5).
-- Nothing about the breath is claimed for music that nobody sings.
+- Nothing said here of the singer is claimed for music that nobody sings.

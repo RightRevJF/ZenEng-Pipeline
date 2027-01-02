@@ -1,6 +1,6 @@
 # FORMULA ON THE NOTES: what could change places must begin apart (deep reading, 1 Jan 2027, 18:52 ET)
 
-*My second idea of the day (IDEA_which_line_which_verse.md), put to the maintainer's standard of 18:40. Made-up words, notes and plans only; no song opened, nothing built. Forecast committed at 715123b2 before the count: **three held, one was a check, one held in half and failed in half.** **Not yet checked by another window, and no hostile reader has had it.***
+*My second idea of the day (IDEA_which_line_which_verse.md), put to the maintainer's standard of 18:40. Made-up words, notes and plans only; no song opened, nothing built. Forecast committed at 715123b2 before the count: **three held, one was a check, one held in half and failed in half.** **The two proofs checked by research vectors, 19:01: they stand. It sits with arrow of time's "a tune points once", always (19:23), and first principles' candidate 20 holds it as one case of a wider law (19:19). No hostile reader has had it yet.***
 
 **Read in full for the idea:** the ten papers named on IDEA_which_line_which_verse.md. **Read for this page:** Ding and Zacks 2026, half of it, and it is the half that matters; Bauer and others 1998, abstract.
 
@@ -10,14 +10,14 @@
 > **Lines that could change places must begin differently. Lines that could not may share a tune.**
 
 ## 2. The one stated fact, and the formula
-**Stated:** *the steps of the words.* The writer says where the next thing could only come next. Lines between two such places stand in one step: they could change places, and nobody would be the wiser.
+**Stated:** *the steps of the words.* The writer says where the next thing could only come next. Lines between two such places stand in one step: they could change places, and nobody would be the wiser. **[Said more plainly 19:51, for I had gone wrong in it myself:]** *nobody, by the sense, by the RHYME or by the LENGTH of the line.* **Two lines that do not rhyme with each other, where the verse rhymes, or that are not equally long, are told apart already. So the danger is the couplet:** *two lines that rhyme together and say things that could come in either order.*
 **On the notes:** which lines of the verse begin alike.
 
 > ## lines in their right place = the number of different pairs (step, beginning)
 > ## the fewest beginnings that lose nobody = the most lines that stand in one step
 
 **Proved** (from L1, for which beginnings are alike, and L4, that he goes by what he knows of the place):
-1. Two lines of one step that begin alike he cannot tell apart: change them about, and neither the words nor the tune is broken. So he guesses, and among any number of look-alikes one guess on the average is right (1708). Each pair (step, beginning) brings home one line.
+1. Two lines of one step that begin alike he cannot tell apart: change them about, and neither the words nor the tune is broken. So he guesses, and among any number of look-alikes one guess is right *on the average* (1708). *(It supposes that he never mixes up lines of different steps: that is L4, as it is used here.)* Each pair (step, beginning) brings home one line.
 2. Nobody is lost just when no pair comes twice. So a step of three lines needs three beginnings; and three are enough for the whole verse, for the next step may use them over again.
 
 ## 3. The reversal test: passed, exactly
@@ -27,8 +27,8 @@
 | *The words:* lines 2 and 3 could change places, and no others | **4** | **3** |
 
 **Not a note is changed. The words are, and the better plan is the other one.**
-*Words for the first row:* Her coat was on the chair, her cup was on the sill; / and then the lights went out, and then the house was still.
-*Words for the second:* At six she locked the gate. / Her coat was on her arm, her key was in her hand. / By ten she was asleep.
+*Words for the first row:* Her coat was on the chair, / her cup was on the stair, / and then the lights went out, / and then there was a shout. **[Mended 19:51:** *my first words were chair, sill, out, still. There the rhyme of sill with still tells the lines apart, and the table did not hold for them.* **]**
+*Words for the second:* At six she locked the gate. / The cups were on the shelf, / the cat was by itself. / By ten it was too late.
 *Notes, for line beginnings:* A = 1 1 2 3, B = 5 5 4 3.
 
 ## 4. The repeat does not win, and neither does noise
@@ -42,7 +42,7 @@
 ## 6. Its enemy's reading
 1. **It chooses a plan, and no note's height.** It is a gate, and after it the wall stands where it stood.
 2. **"All different" always passes.** That fewer is better is not proved here. It leans on L2, and on the finding that a tune for every verse did worse than none (told).
-3. **He has more to go by than two hints:** rhyme, and what the last line said. *So it says how much these two hold up, and not how many people would be lost.*
+3. **He has more to go by than two hints:** rhyme and length, if they are not counted in with the steps, and what the last line said. *So it says how much these two hold up, and not how many people would be lost.*
 4. **It quarrels with A48 (iv),** which puts verses that say a like thing on one tune. *Things that are alike are just the things that can change places.* **Both may be right, for different jobs:** alike on one tune for somebody who listens; apart for somebody who is to sing it back. **L3 decides, and it should be said in the ledger.**
 5. **Steps are not always clean.** Words may say of *some* lines only which comes first. Then as many beginnings as there are lines of which no two are put in order is always enough *(Dilworth, 1950),* **but not always needed:** of 357 such stories in five lines, 59 could do with fewer. *I had forecast nine in ten and it is five in six.*
 6. Songs of lists are sung happily on A A B A. *It does not say that they fail. It says where they will go wrong.*

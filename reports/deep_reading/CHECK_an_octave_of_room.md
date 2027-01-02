@@ -11,7 +11,7 @@ So L1's octave is LIKELY for rooms brought up on it, and no more. With o for the
 
 ## 2. Your section 7, point 4, made a formula
 If people may change octave at the join between phrases, each part of the song asks only for its own width.
-> **seated all through: at least 1 − the sum, over the parts, of [1 − (W − wᵢ + 1) ÷ 12],** each bracket never less than nothing.
+> **seated all through, in the best key: at least 1 − the sum, over the parts, of [1 − (W − wᵢ + 1) ÷ 12],** each bracket never less than nothing. *(Checked by research vectors, 19:01: the key is set once for the whole song, and the bound holds all the same, for as the song goes through the twelve keys each part goes through them too.)* *(Taken by body's response, 19:07, and carried on in its section 0.)*
 
 *Two parts, each an octave wide, the second seven half-steps higher; voices of 23.* As one tune it is 19 wide, and sure of five in twelve. **As two parts, sure of everybody.** *So a refrain may lie far above its verse and lose nobody, if each is narrow and there is a join between them to change at.* **This is the one place where your page would have the engine write something new.** That people do change so, two or three talkers say of themselves; nobody has counted.
 
