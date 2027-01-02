@@ -10,7 +10,7 @@
 >    > ## for every length you may choose to call long: how many of the long joins stand inside a clause?
 >    > **In plain words: do not wait long where the words could not stop.**
 >
->    *She took the key down off the wall / and never said a word at all* may have its wait after *wall.* *She took the key down off the / nail* may not. **Nothing proved is changed:** the proofs ask only that each join be marked open or shut, and this says better which are open.
+>    *She took the key down off the wall / and never said a word at all* may have its wait after *wall.* *She took the key down off the / nail* may not. *(Deep reading, 05:01: the 67 were tried inside a phrase, and not between a subject and what it does:* By ten o'clock the county road / was under snow. *There a speaker may well stop, and nobody was asked.)* **Nothing proved is changed:** the proofs ask only that each join be marked open or shut, and this says better which are open.
 > 2. **It can only forbid.** A tune that never waits long is always among the best by it (judging research, of candidate 20). *It is a gate, and it chooses nothing.*
 > 3. **It bites seldom.** Few lyric lines end inside a clause. *Where none does, it is silent: that is most songs, and I have not counted and open none.*
 > 4. **With a band it is weaker, and may be nothing.** In the 274 pupils' hearing what the players put between the sung phrases was less distracting than the silence that stood there without them. *So it is for a voice alone, or for a join that is left empty.*
