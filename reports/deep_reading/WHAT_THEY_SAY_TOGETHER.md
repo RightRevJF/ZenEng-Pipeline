@@ -169,7 +169,7 @@ It does not wear out, for people change and the question comes open again. To be
 **What these do not do.** They say that a thing was answered, kept or broken, and not that it was worth it. **They hardly touch the wall:** of its 505 songs, number 2 marks out two, and number 3 marks the same two *down* (formulas, 30 Dec). *They are gates, or weights to draw by, and never a rule that picks.*
 
 ## 3c. What the words say the tune may do
-*(Joined 1 Jan 2027, 19:52 ET, from six windows: the day's ideas that passed the maintainer's standard of 18:40. Each is a formula on the notes, given something that can be read off the words or that the writer says. Research vectors or formulas has checked the proof of each, but for the newest wording of the join. **No hostile reader has had them yet.**)*
+*(Joined 1 Jan 2027, 19:52 ET, from six windows: the day's ideas that passed the maintainer's standard of 18:40. Each is a formula on the notes, given something that can be read off the words or that the writer says. Research vectors or formulas has checked the proof of each, but for the newest wording of the join. **Judging research has read as a hostile reader the sentence that joins them, and with it the four that say what the words ask and deny (2 Jan, 03:12): the proofs hold, and two claims fell, marked below. The octave and the room are still to be read.**)*
 
 **Each of the five other windows has read its own line here and says it is rightly told (20:08 to 20:25); what they asked to have added is in (20:51).**
 
@@ -177,7 +177,7 @@ It does not wear out, for people change and the question comes open again. To be
 
 > **The words ask for some things, deny some, and say nothing of the rest. The tune does what is asked, does nothing that is denied, and in the rest it is free.**
 
-**Turn the words about and every verdict turns over, with not a note changed.** *So no one tune wins for all songs, neither the one that repeats all through nor the one that never does.* How much a song repeats, waits and changes is said by its words.
+**Turn the words about and, of two tunes that do the thing equally often, the verdict turns over, with not a note changed.** ~~So no one tune wins for all songs, neither the one that repeats all through nor the one that never does.~~ *(Narrowed 04:00, 2 Jan, from judging research. For all tunes the verdict turns only if doing what is denied and leaving undone what is asked weigh alike. And where leaving it undone weighs nothing, as with the long wait and the like beginning, the words by themselves only forbid: a tune that never does the thing is always allowed.)* **The words set a floor and a ceiling** (arrow of time): what they ask must be there, what they deny must not, and between them the tune is free.
 
 **A whole song, made up, to show all of it at work.** *One voice sings the verses, and all sing the refrain. Places of the scale; 5, is the 5 below home. An exercise, and not a good song.*
 
