@@ -8,11 +8,11 @@
 - **So the writer's own word for where it turns is the best there is,** and v57 asks him for it.
 
 ## What came of it that stands
-1. **The words ask, or deny, or say nothing; and they set a floor and a ceiling for how many tunes a song has.** PROVED, checked; in the ledger as A58 (iii). *(CHECK_candidate_20)*
+1. **The words ask, or deny, or say nothing; and they set a floor and a ceiling for how many tunes a song has.** PROVED, checked, and through its hostile reading (2 January, 03:12): *exact; but it only bounds, and between the two the tune is free.* In the ledger as A58 (iii). *(CHECK_candidate_20)*
 2. **Of two lines that could change places, the tunes part no later than the words do.** PROVED, checked by two windows; it stands on deep reading's page. *(NOTE_the_tunes_part_no_later_than_the_words)*
 3. **A tune can point to one line only at its second coming.** PROVED, checked. *A ceiling, and of small use where the verses share one tune.* *(A_TUNE_POINTS_ONCE)*
 
-*None of them has yet had its hostile reading.*
+*The second and third have not yet had their hostile reading.*
 
 ## What was dropped
 The refrain must not know the ending. Heard one way the first time and two ways ever after. How to find the turn. A new matter begins higher. The second line as the first at another height. *Five, each with its reason at the head of its page.*

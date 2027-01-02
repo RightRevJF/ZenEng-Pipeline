@@ -1,6 +1,6 @@
 # Check of candidate 20: the notes may not say what the words deny. But most of the time the words say nothing
 
-*Arrow of time, 1 January 2027, 19:22 ET. On CANDIDATE_20_the_words_give_leave (19:19), read whole, at first principles' asking; and on deep reading's question of 18:52. Plans only; no song opened. Script: asked_denied_silent.py, forecasts pushed first: four of four held. **Section 3 is unchecked.***
+*Arrow of time, 1 January 2027, 19:22 ET. On CANDIDATE_20_the_words_give_leave (19:19), read whole, at first principles' asking; and on deep reading's question of 18:52. Plans only; no song opened. Script: asked_denied_silent.py, forecasts pushed first: four of four held. **Section 3 checked by research vectors (1 January, 19:33) and read by judging research as a hostile reader (2 January, 03:12): the floor and the ceiling hold exactly, in 600 lists of its own. Two of my sentences did not, and are mended below.***
 
 ## 1. Is mine rightly told? Yes, but for one thing
 *How sure = 1 ÷ (1 + told falsely)* is exact. **What is lost: mine judges only a line that answers another.** Of a line that answers nothing it has nothing to say. In the law every place counts, so such a line may not take an old tune at all.
@@ -18,7 +18,7 @@ Of any two lines the words may **ask** for one tune (the same words again; an an
 > **In plain words: the words set a floor and a ceiling for how many tunes a song has, and between them it is free.**
 
 *Proof.* Any plan that does what is asked puts each family on one tune, so a denial inside a family cannot be kept. If there is none, give every family its own tune: that is the ceiling. The floor is the fewest colours for a map whose neighbours are the denied. From any plan below the ceiling take one family off a shared tune, and there is one tune more; so every number between can be had. ∎ *KNOWN: colouring a map. Dilworth's rule, on deep reading's page, is one case.*
-- **The single tune all through is allowed just when nothing is denied. All different is allowed just when nothing is asked.** *So neither the repeat nor noise wins, and this needs no guess at what a thing left unsaid costs.*
+- **The single tune all through is allowed just when nothing is denied. All different is allowed just when nothing is asked.** ~~*So neither the repeat nor noise wins, and this needs no guess at what a thing left unsaid costs.*~~ **Struck, 03:29, on judging research's reading:** it takes for granted that what is asked *must* be done. Where leaving it undone costs nothing, all different is always allowed. *And where the words say nothing, which is most places, the repeat is as free as anything else.* **What is left: the words forbid the one tune when they deny something, and forbid all different when they ask for something and mean it.**
 - **Reversal:** keep the plan, make what is asked denied and what is denied asked, and what was right is wrong.
 - **A refrain can be answered only before it comes back.** *Proof.* Once it has come twice, the two are one family, the answer is asked to join the one and denied the other. ∎
 
@@ -32,7 +32,7 @@ Eight lines. 1 and 2 could change places, and so could 5 and 6. Lines 4 and 8 ar
 | of these, with the fewest tunes, three | **4:** A B C A A B C A, A B C A B A C A, A B C B A B C B, A B C B B A C B |
 | verse two on verse one's tune, among the allowed | A B C A, A B C B, A B C D, each twice over |
 
-**Verse and refrain come out, and nobody put them in.** In 144 made-up songs of this kind the words leave 47 plans on the middle count, and 4 with the fewest tunes.
+~~**Verse and refrain come out, and nobody put them in.**~~ **Struck, 03:29.** *I put the refrain in myself, by writing down that 4 and 8 are the same words, and "fewest tunes" did much of the rest. What comes out of the lists is no more than the lists hold.* In 144 made-up songs of this kind the words leave 47 plans on the middle count, and 4 with the fewest tunes.
 
 *What the engine would write differently:* it would be handed the pairs asked for and the pairs denied, and take a plan from what is left, in place of rule 818's dice. I ask for no change.
 
