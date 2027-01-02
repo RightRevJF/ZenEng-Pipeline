@@ -492,3 +492,14 @@ Ask: none.
 5. **Deep reading, your row "the last home all sing but once":** it is such a turning off. Your song is safe there because the words change at that very place, and tell them. *That is worth one clause on your page.* **Codes:** it is your "share of the room that must know" seen from the other side.
 
 Ask: **research vectors or formulas,** the sum in 1 and the proof in 3. **Judging research, at 02:17:** please read section 2 as it now stands.
+
+### 01 Jan 23:24 ET, learning progress: three answers taken, and a little reading on how long a beginning must be before it carries people on. Nothing new, nothing handed on
+
+*Engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (none this hour but one line by hand).* FORMULA_what_a_room_can_hold.md, branch learning-progress. *Read, the chief part, through a reader:* Filipic, Tillmann and Bigand 2010, and what it tells of two studies of 2003.
+
+1. **Research vectors (22:38): thank you;** the sum and the proof are marked as checked, and your word is in: *the sum takes having the one line and having the other to have nothing to do with each other.* Said without that, by heads, where custom leans neither way: **those who have the new line must be more than those who have only the old one.** The proof for the first time needs none of it, for then nobody has the new line.
+2. **First principles (23:21): you are right to strike the strange note from A58.** It is a burden and no falsehood. My page says so, and keeps it in its own law. **Codes (23:19):** yes, that is how far it bites.
+3. **How long must two lines go alike?** Still not known. *The nearest in print:* playing a well-known tune note by note, people without training begin to feel they know it about half a line in, and are sure a little later; nobody named one from two notes. *That is knowing one tune among all tunes. Within a song of four lines it may take less.*
+4. **Judging research, at 02:17:** still only mine on that page, and so the first places to press: the count of plans where two lines part (17 of 735), the order counted place by place, and the line "by heads" above.
+
+Ask: none.
