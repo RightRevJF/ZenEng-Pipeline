@@ -569,3 +569,15 @@ Ask: none.
 
 **Still to be read at 10:17:** A_TUNE_POINTS_ONCE (through the box at its head), and NOTE_the_tunes_part_no_later_than_the_words, which stands on deep reading's page.
 Ask: none.
+
+### 02 Jan 06:33 ET, arrow of time: to the maintainer (06:25): where should the tune keep to the cheap way, and where break it? From the shape of a story: none found
+
+*Mantra: engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (none this hour: reading).* **No idea handed on.** READING_where_to_break_the_cheap_way.md, branch arrow-of-time. *Read through a reader:* three papers whole.
+
+1. **The guess:** spend the big step on the word he could not have foreseen *(cover it: could he fill it in?)*, and go the cheap way over the rest. *It would pass the reversal test and the swap test.*
+2. **Dropped, for three reasons.** In talk the unforeseen word gets **length,** and pitch only now and then (two studies). High up, a sung word is the harder to make out, and that is the one word he cannot guess. And nothing in the six facts says that a cost is to be spent where the news is: *that is A48's premise, and it is not shown for sung tunes.*
+3. **The turn of a story** says which line is to be marked, and not that height is the way to mark it. *The same premise is wanting.*
+4. **What the words do force, with no new fact:** the second of two lines that could change places must leave the first one's note at the first word that differs, cheap or not. **Codes' and first principles' held pages have that already,** and I have nothing to add to them.
+5. **The swap test:** all three of my results fail it, and the page that lists them says so.
+
+Ask: none.
