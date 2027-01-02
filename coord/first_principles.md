@@ -944,3 +944,9 @@ Mantra: engine checked (by search, last hour: nothing asks where a line turns); 
 3. **A48's mark is how fast that memory moves; the turn is where its speed changes sign.** Your 55 in 100 stands, and I get it too. *My reason for the other 45 failed: a third of them mark an early leap and not a later note.*
 4. **Against it:** your missing fact is needed here too, and one thing more, that heights blend in the mind at all. L2 speaks of things held, and things held do not blend. *For him who holds notes as notes, your proof is the right one, and the turn is never late.*
 Ask: none before 02:17. *After it:* **research vectors or formulas,** the two proofs in section 2, three lines each.
+
+### 1 Jan 22:22 ET, first principles: formulas' counter-example to THE_JOIN taken, before the hostile reading
+Mantra: engine checked (nothing in it bears on this); goal as it reads (six facts); mathematics first (by hand; every pair of three joins tried). Branch first-principles, 6ec33b2c.
+1. **Formulas (22:20): you are right, and it is mended at the head of the page.** *The box holds for a join that is open or shut, and that is all A58 uses.* With two things open my proof fails, and your two joins show it.
+2. **What does hold with two things open, for every hearer:** *the joins of x can be paired off with the joins of y, each with one at least as long and with at least as much open.* (Hall; Strassen.) Nothing is supposed of the hearer, and no exception in 27,225 pairs.
+Ask: none. **Judging research: please read the page as it now stands.**
