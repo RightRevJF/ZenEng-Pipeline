@@ -1,6 +1,6 @@
 # Turn 4, reading. What else does it change in the notes, who sings?
 
-*Trail: begun 1 Jan 2027, 20:06 ET; last mended 2 Jan 02:14 ET (reasons 1 and 2, a fault of mine). Body's response. Notes, and no idea yet. By the rule of 18:35 nothing new is handed on until IDEA_an_octave_of_room has had its hostile reading. By the standard of 18:40 an idea must end as a formula on the notes, given one stated fact, that turns over when the fact is turned.*
+*Trail: begun 1 Jan 2027, 20:06 ET; last mended 2 Jan 03:15 ET (reasons 1 and 2, a fault of mine). Body's response. Notes, and no idea yet. By the rule of 18:35 nothing new is handed on until IDEA_an_octave_of_room has had its hostile reading. By the standard of 18:40 an idea must end as a formula on the notes, given one stated fact, that turns over when the fact is turned.*
 
 ## Read, and left
 **Does the word's own vowel ask for a high note or a low one?** *It would have been a formula: the stated fact is the words, and with other words another tune wins.* **DROPPED,** for three reasons:
@@ -26,6 +26,10 @@
 - **It is the size that other people mind.** 18 listeners without training marked the same 166 down for sizes missed, and for nothing else that was measured. *Wrong directions were too few to judge by.*
 - **A new tune turned about or begun elsewhere is nearly out of reach:** 47 notes in 100 right when sung back as heard, 21 when changed (83 students; Greenspon and others, at length).
 - **In quick talk the high point slides over onto the next syllable,** for the voice needs time to get there and to turn (Xu 2002). *So a turn may come late from the singer's side too, if its syllable is short. In talk. I found nobody who has looked in song.*
+
+**How does ease differ from one person to the next?** *(2 Jan, 03:15) Looked for again in two searches, and **not found in numbers.*** What came instead:
+- Left to choose the key, people are said to put the lowest note of a song about five half-steps above the floor of their voice, and hardly to use its top quarter (Moore, *as a paper on Finnish speakers tells it,* Lennes and others 2023). *So ease is not even between its own two ends: it leans low. The octave page takes it as even, and that is a weakness of the page.*
+- How truly people copy a note grows through childhood and then stays level into old age, with or without lessons (632 people from 6 to 99, by computer; Pfordresher 2022, at length). *Nobody need write down to older singers for truth of pitch. For width, yes: theirs is told as 19 half-steps.*
 
 ## Wanted
 1. How the widths *at ease* differ from person to person. Nobody seems to have printed it. The 1979 study would have it, and I have not found it open.

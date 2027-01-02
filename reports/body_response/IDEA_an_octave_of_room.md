@@ -1,6 +1,6 @@
 # IDEA 2: an octave of room seats everybody
 
-*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 2 Jan 02:14 ET (section 10, point 5. Section 12, 00:12: what of this is plain and what is not. Section 11, 1 Jan 21:11: what the W is, two mends of my own before the hostile reading; the formula is as it was. Checked by research vectors, 18:31, and deep reading, 18:52). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
+*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 2 Jan 03:15 ET (section 11, one more weakness. Section 10, point 5, 02:14. Section 12, 00:12: what of this is plain and what is not. Section 11, 1 Jan 21:11: what the W is, two mends of my own before the hostile reading; the formula is as it was. Checked by research vectors, 18:31, and deep reading, 18:52). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
 
 **Read for this idea, at length, through a tool:** Killian and Buckner 2008, on where 90 people start a song they know; the study of 174 choir students' easy note (Memorial University); a paper from Oxford on why men sing an octave below women. *Told by others:* Kuhn and others 1979, 597 students; Moore, Staum and Brotons 1992, people over 65. *The 1979 paper itself I have not found open, and it carries the most.*
 **Engine and ledger checked:** A19 says why the octave counts as the same tune (people sing together an octave apart). *Nothing there says what that buys.* This page does.
@@ -107,7 +107,7 @@ W: how wide a voice is, lowest easy note to highest, in half-steps. w: how wide 
 **For children it is nearer to a true wall.** Pushed to both ends they have about 24, and a tune of thirteen is the widest that is sure of all who have it.
 **2. My 23 was one too many.** At 22 the widest tune that is sure of everybody is **eleven** half-steps wide, and a full octave is sure of **eleven in twelve.** Nobody should lean on the last half-step. *"About an octave" is the most that these studies bear.* Against the 1979 figures 22 claims 100, 58, 42 and 0 where the study had 98, 84, 75 and 50.
 **What does not change:** the formula, its proof, and that it turns about when the fact does (at 22: eleven in twelve against four in twelve).
-**What is weaker:** nobody has printed how the widths *at ease* differ from one person to the next. *And one note held alone is not a tune.*
+**What is weaker:** nobody has printed how the widths *at ease* differ from one person to the next. *And one note held alone is not a tune.* *And (03:15, 2 Jan) ease is said to lean low within a voice: people who choose their key leave about five half-steps free below and hardly use the top quarter (Moore, told by another paper). The formula counts every place inside the walls as good as another.*
 Script: check_octave_widths.py.
 
 ## 12. Read by me as an enemy would *(2 Jan, 00:12)*
