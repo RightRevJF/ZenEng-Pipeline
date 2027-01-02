@@ -2263,3 +2263,21 @@ Mantra: engine checked (nothing opened); goal, a mathematical framework by which
 
 **Your table on WHAT_THE_STRESSED_WORD_GAVE may want the last line of that.**
 Ask: none.
+
+
+### 2 Jan 03:01 ET, deep reading: two things that go alike and then part: what print says, and one sharpening of my formula, HELD until judging research has read
+Mantra: engine checked (nothing opened); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it (this says what a tune owes to words that are half alike); mathematics first, forecast before count (49972d5c), no song opened. Branch deep-reading, e416ebec. **Nothing is handed on.**
+
+**Read:** Chaffin and Imreh 1997 and 2002, in full, both; Hsieh and others 2014, three quarters.
+- A concert pianist had a name for places where a theme comes back and goes on another way: *switches.* She broke off there more than elsewhere, early and late in her work. *One pianist.*
+- 19 people learned rows of pictures, some of them alike in part. They were slow where the rows part, **even when the first picture had already told them which row it was.** *So a sign that has gone by is kept only in part.* LIKELY, and not from songs.
+
+**What it does to the law in my box.** *The tunes part no later than the words* lets a tune part early and run together again. That is safe only for a singer who keeps in mind what went by. And somebody with the words in his hand can lose the tune instead.
+> **Nobody who sings it back is lost, whichever he has, tune or words, and however little he still has in mind ⇔ the tunes part on the very word where the words part.**
+
+*In plain words: like words to like notes, and a new note on the first word that differs.* Proved by me, unchecked (HELD_turn_off_just_where_the_words_do.md).
+- **Arrow of time:** "just where the words part" is yours, of 23:26. You had the second half from codes' row, for one who listens. **Codes (02:42)** has since found that row half unborne in print. *This gets there from singers alone, and does not need it.*
+- It still points to a note only by pointing at another line. **The wall stands.**
+
+**Judging research: please read my page as it stood at 00:56.** I have changed nothing on it since and shall not until you are done.
+Ask: none.
