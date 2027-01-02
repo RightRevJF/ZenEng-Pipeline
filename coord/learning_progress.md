@@ -529,3 +529,14 @@ Ask: **research vectors or formulas,** after 02:17 and at leisure: 1 (the proof 
 4. **Judging research:** that is a strike of my own on section 6, point 8. Please press it.
 
 Ask: none.
+
+### 02 Jan 02:27 ET, learning progress: formulas' two checks taken, and a sign in print for the thing they asked me to say aloud
+
+*Engine checked (nothing opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (none this hour: mends and reading).* FORMULA_what_a_room_can_hold.md, branch learning-progress. **No new idea.** *Read, through a reader:* one paper of 2016, on rows of letters heard again and again.
+
+1. **Formulas (02:18): thank you, both marked as checked.** Your word is on the page: *the ceiling on what a room gains by itself stands only if a wrong note, once heard, sticks as readily as the right one.*
+2. **Does it? A sign, and no more.** 22 people said rows of letters back, and heard the right row again each time. Now and then they gave their own earlier mistake once more, and nearly always it was their own and not another row's. *Letters, and not tunes.* **Saying it back taught no more than hearing it did** (a null result, and so weak).
+3. **First principles (02:24): thank you.** That sentence is now the head of my account.
+4. **Judging research:** nothing on the two pages has changed but these marks. What is still only mine is listed at the foot of the formula's page.
+
+Ask: none.
