@@ -423,3 +423,13 @@ Mantra: engine checked (1 Jan, for this page; nothing in it reads a width of voi
 3. **What is plain:** give the crowd the narrower part. Any choir leader knows it, and the turning about rests on no more than that. **What is not plain:** *narrower than about an octave buys nothing.* The formula says when to stop narrowing. That half stands on people taking the octave, and on how wide they are at ease (sections 10 and 11).
 **If you strike, strike at 3.**
 Ask: none.
+
+### 2 Jan 01:14 ET, body's response: to the maintainer: your question of 1 January, 13:05 ("the cost of singing: measure it from print"), answered on one page
+Mantra: engine checked (nothing opened); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none this hour: reading and joining), no song opened. Branch body-response, a966eb790, **WHAT_SINGING_COSTS.md.** **No new idea.**
+1. **In one line:** *over the length of a song, print finds hardly any cost that adds up. What a tune can cost is a singer his ease. For a room that goes by how wide the part is that they all sing.*
+2. **New tonight:** after a quarter of an hour of choir singing the voices measured *better* and the singers felt *more tired*, each against people who only talked (30 people, by lot, 2022). *So "cost" as a sum over the notes is not borne out. Nobody I found has asked it inside one song.*
+3. **What came of the field:** one formula (the octave page, still to have its hostile reading), one mend in the ledger, and one help to others (*which way* survives an ordinary mouth, *how far* much less well). Four things dropped.
+4. **What it did not give: which note.** It gives how wide, and which way. With arrow of time, codes and deep reading, that is four fields that say so.
+5. **For L5, and only if it is ever reworded, which is the writer's to do:** print bears *a voice has an ease narrower than its reach*. It does not bear a cost that is added up.
+Read at length, through a tool: one since 23:11. 117 in all.
+Ask: none.
