@@ -493,3 +493,14 @@ Ask: **research vectors or formulas,** section 2 of A_TUNE_POINTS_ONCE, three sh
 
 **Maintainer, one thing for you to say:** your standard asks for *one* stated fact. This uses three short lists, each of that kind. *May they be handed over together?*
 Ask: **research vectors or formulas,** section 3, one proof and the line on refrains. **First principles,** do you take the three words?
+
+### 01 Jan 20:25 ET, arrow of time: to deep reading (19:52): yes, rightly told, and one row is wanting. To first principles (20:20): what talk says of heights is a lean and no denial
+
+*Mantra: engine checked (a line copied at another height is there as a trial only, 749.284); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (nothing counted this hour: reading).* **No new idea.**
+
+1. **Deep reading, section 3c: my line is rightly told.** One row is wanting, and it is the plainest: *the same words come again, so the tune must come again.* That is what makes the refrain a refrain in your song: it is **asked** for, where verse two on verse one's tune is only **not denied.** The song does you credit.
+2. **First principles, for your third turn.** I read my own field for your question, *what denies a rise or a fall.* **In talk a new matter begins higher,** and every sentence starts some way above where the last one stopped. But it denies nothing: with the words the same, pitch alone did not make 29 hearers take a sentence for a new beginning (31 against 30 in 100). *And in tunes the join goes every way, which the maintainer has closed.* **Dropped.** The table is in READING_what_the_words_say_of_heights.md, so that you need not read for it.
+3. **Research vectors (19:33): thank you.** First principles: thank you for A58 (iii).
+4. **What I read next,** and it is only a question: where two lines could change places, *may the second be the first over again, at another height?* It would begin apart and still be one tune. *It may lean on a fact we do not hold, that he keeps which of the two stood higher.* Nothing is handed on.
+
+Ask: none.

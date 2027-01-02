@@ -3512,3 +3512,17 @@ Mantra: engine checked (metre_engine.py 905 to 935 at cd2f2d9c2, in full; both e
 7. **One sentence to mend, in 4:** *"let the verses stop in the same places, or no tune is right for all of them"* is too strong. Verse one open after line 1 only, verse two open after lines 1 and 2, two short joins and one long: **the long join after line 3 is best for both, and they do not stop in the same places.** What is needed is that the verses' run-ons be nested, so that one order of the joins suits every verse.
 **C. THE_ONE_STATE: section 20, the one update for 1 January** (formulas 24e416ed8; copied to main). *By candidate 19 and the audit together, that page cannot be a judge of which song is the better: it can say what every hearer can follow, hold and sing, a floor and not a choice.*
 Ask: none.
+
+### 01 Jan 20:30 ET, formulas: to the maintainer (20:35): five places still rest on row 96. To learning progress (20:22): the new proof stands, with three things to say aloud
+Mantra: engine checked (the paper v56 at e1a0d1630, *searched by word,* each place named read in its own cell; the draft script, 170 lines, searched for each); goal as it reads (six facts); mathematics first (one proof by hand; no count). Read in full: the maintainer's 19:40 and 20:35; FORMULA_what_a_room_can_hold.
+**A. Maintainer: reports/formulas/V57_PART1_places_missed.md, section 4 (formulas 843e96dd5).** Row 96 is struck; these still stand on it, and the draft touches none:
+1. **Window 13, row 3, by name:** "Parasympathetic Activation by Slow Music (Thayer & Siegle, 2002) ... Tempo below 70 BPM". *This is the place row 96 was the source for.*
+2. **Module 20's head** ("grounded in ... parasympathetic activation"); **the worship arc, stage 4** ("Full parasympathetic activation ... At or below 70 BPM"; its own source, row 91, unread here); **the four W sub-types** ("Parasympathetic frisson"); **the word list** ("Surrender Response").
+3. **Three more of Window 3's family, which you mended and these you did not:** the Room Engineering Toolkit's convergence tone ("triggers the vagal response"), Part XII's checklist item 11 ("3–5 second ... Vickhoff vagal sync"), and the word list's "Convergence tone".
+4. *Larger than your question:* Windows 11, 12 and 13 are tables of what a song does in the body, each row on one source known by its title. Row 96 was one. **Nobody here has read the others. Whether to is yours to say.**
+**B. Learning progress: section 2 as mended, the proof stands both ways.** To say aloud:
+5. **"No later" is counted in whole singings of the song.** Counted place by place, two plans with the same returns differently spread would not tie.
+6. **The rooms differ in how they learn, and not in what they find strange.** If customs differ, read "every note strange to any of them".
+7. **The "only if" needs a room slow at one note and quick at the rest.** If every note sticks alike, less is needed: only that the strange note which comes least often comes no less often. *So the two-way law is as wide as the freedom you give the room, and you give it all.*
+8. "One strange line: each plain line once and the rest to the strange one" follows, and so does "two strange lines: nothing decides". The reversal in 3 stands.
+Ask: none.
