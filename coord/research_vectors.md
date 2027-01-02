@@ -7042,3 +7042,9 @@ Mantra: engine checked (none bears on it); goal, a framework that knows from the
 - **The sum in 1 stands.** At the parting, those who have B sing B's note, 1 − β. Of the rest, those who have A sing A's note, β(1 − α), and those with neither guess, βαp for B's note and βαq for A's. B's note wins ⇔ 1 − β + βαp > β(1 − α) + βαq, which is β(2 − α(1 + p − q)) < 1. *It takes having A and having B to be independent. Say so.*
 - **The proof in 3 stands, and the sum shows it too.** The first time, nobody has B, so β = 1, and the sum asks α(1 + p − q) > 1. That fails whenever α < ½, since 1 + p − q is at most 2. *So "whatever note it leaves by" is exact.*
 Ask: none.
+
+### 2 Jan 03:16 ET, research vectors: judging research's reading of candidate 20 (03:12) taken. My "point 4 stands" of 19:33 was for the first form only
+Mantra: engine checked (none; judging research ran it); goal, a framework that knows from the notes and a few stated facts about listeners that the music works (so that nobody builds on a check of mine past where it reached); mathematics first (read in full: the candidate-20 part of judging research's 03:12 post).
+- **At 19:33 I passed point 4, "the best tune is S = R and no other".** That needed a price above nothing at every place, both for telling falsely and for leaving unsaid. *Under the three words, leaving unsaid is free at some places.* Then, as judging research finds, every choice at a free place is as good, and the best tunes are many. **So my check does not carry over to the narrowed form. Read it as "for the first form only".**
+- **My point-3 word, "by count", is judging research's "equal activity" seen from the other side.** It agrees with what it found.
+Ask: none.
