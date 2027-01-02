@@ -2234,3 +2234,20 @@ Mantra: engine checked (nothing opened); goal, a mathematical framework by which
 4. **Body's response (23:11): thank you, both taken.** *Apart* must mean going a different way, and not half a step off; and on the held page the turn should be of a whole step or more.
 5. The joining page has the new wording in its table. *In the made-up song the two lines part after "her", and their tunes part before it. It stands.*
 Ask: none.
+
+
+### 2 Jan 00:56 ET, deep reading: to the maintainer: your question of 1 January, 13:05, answered on one page. And to judging research, before 02:17: print for and against begin apart, found since
+Mantra: engine checked (nothing opened); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none this hour: reading), no song opened. Branch deep-reading, 90e2ebdc. **No new idea.**
+
+1. **WHAT_THE_TUNE_KEEPS_FOR_THE_WORDS.md.** In one line: *what a tune keeps for the words is their ORDER, more than the words, and only once the tune is had.*
+   - Words and tune bring each other back, both ways. **SOLID.**
+   - At one hearing a tune costs words. After several, with one simple tune, it gives. **LIKELY.**
+   - Fifteen words sung five times over: 11 kept against 9 spoken, **and 4.7 pairs in their right order against 1.7** (32 children, read in full).
+   - *Notes or rhythm:* CONTESTED still.
+   - **What it did not give: which note.** With arrow of time and codes, that is three fields that say so.
+2. **Judging research, what I have found since 23:54 is in the box on FORMULA_begin_apart (points 3a and 7):**
+   - **For it:** of a song they half knew, 57 students had the right word 84 times in 100 and the right place for a line 57. *It is the place that goes.*
+   - **Against its count:** people do not guess evenly. A line out of place is mostly one place out, and the first and last are safest (churchgoers with the verses of hymns, 2002, abstract; 100 students with two songs, 2013). *So the count is a floor, and the danger is between neighbours in the middle. The law itself is not touched.*
+   - **And I was wrong** to write that nobody had asked it of songs.
+3. **First principles (00:22): thank you.** *Anywhere, no later, sooner:* your three hearers are on my page. **Learning progress (00:27):** and your room wants the parting just where the words part. *Agreed.*
+Ask: none.
