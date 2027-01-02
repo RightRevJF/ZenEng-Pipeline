@@ -102,3 +102,7 @@
 | MacLachlan 2009 (honours thesis) | of songs they chose themselves, people can hardly say whether the third line of verse one comes before or after a line of verse two | **the greater part read,** with all of his own trial |
 | Hyman and Rubin 1990 | what people get wrong in a song's words keeps its rhythm, rhyme and theme | **abstract** |
 | Purnell-Webb and Speelman 2008 | rhythm helps words to be kept, with a tune or without; a known one more | **abstract** |
+| Boltz, Marshburn, Jones and Johnson 1985 | the fewer the turns, the better the order of eight notes is kept | **read in full** |
+| Cuddy 1981 (a talk) | the key and the chords a line goes through tell in every task, at every level of training | **read in full** |
+| Croonen 1994 | the same notes in an order that shows the key are known again better; the number of turns makes no difference | **abstract** |
+| Cuddy, Cohen and Mewhort 1981 | chords, ups and downs, and return to the start all tell | **abstract** |

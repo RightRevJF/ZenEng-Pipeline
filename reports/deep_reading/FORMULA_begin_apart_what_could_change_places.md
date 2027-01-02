@@ -27,6 +27,8 @@
 >    - **Makers do the contrary every day:** a couplet sung twice to one tune; a list on one line of tune. *It does not say that they fail.*
 >    - **Between verses it cannot be kept,** and ought not to be.
 
+> 10. **It fails first principles' swap test** (2 Jan, 05:28; marked 06:02). Change the heights about all through a song, every 2 into a 5 and so on, and its verdict never changes. *It hears "same or another" and not "higher or lower". So it can never say which note.*
+
 ## 1. In plain words
 **A verse says some things that could only come in one order, and some that could come in any. Somebody who half knows it cannot lose his place among the first kind. Among the second kind only the tune can tell him where he is.**
 

@@ -20,6 +20,8 @@
 
 **Read for it, through a reader:** Chaffin and Imreh 1997 and 2002, in full, both; Hsieh and others 2014, three quarters, with all that it tells of what people did.
 
+> **It fails first principles' swap test too** (marked 06:02): it says where a note is to differ, and never to what.
+
 ## 1. What print says of two things that go alike and then part
 - **A concert pianist had a name for such places.** Where a theme comes back and goes on another way, she called it a *switch*, as on a railway: *you must have set it before you get there.* Her fingers had the notes; the work was to know which road she was on. Her playing broke off at these places more than at others when she began the piece, and again when she took it up to speed. *One pianist, one piece.*
 - **Nineteen people learned rows of pictures, and some rows shared their middles or their beginnings.** All were slower where the rows part. They were slowest where the rows had also *begun* alike. **But even where the first picture had told them which row it was, they were slower at the parting, three pictures on.**

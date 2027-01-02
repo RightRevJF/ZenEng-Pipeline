@@ -208,6 +208,8 @@ It does not wear out, for people change and the question comes open again. To be
 **How one wrong word undoes it.** Let the fourth line be *and then she crossed the kitchen floor,* and lines 3 and 4 can come in one order only: A A B B comes back in, and nothing is wrong with it. Let the last refrain change *light* to *lamp* and not *late* to *home,* and the same last note is now a slip. *The notes have not moved.*
 
 **What it leaves.** Every height in the verse but for where its lines begin; every length but the long waits; the harmony; the feeling. **These formulas say where, and hardly ever which note. The wall (A40) stands where it stood.**
+*The plainest proof of that is first principles' (the swap test, 2 Jan, 05:28; entered 06:02).* Keep the words, the rhythm, the top, the bottom and home, and change the other five heights about all through the song. There are 120 ways. **All 120 pass every row above.** One of them sings the first line 5, 1 1 1 5 2 6 5. *Only what it costs to move tells the song from its scrambles, and that says one thing for every song: take small steps.*
+
 *How sure:* the proofs are checked, and each leans on a plain supposal, said on its own page. *That people go wrong where the words let them is known for tales and lists, and nobody has counted it in songs.* Three lists are more than one stated fact, and whether they may be handed over together is for the maintainer to say.
 
 ## 4. What it does not say
