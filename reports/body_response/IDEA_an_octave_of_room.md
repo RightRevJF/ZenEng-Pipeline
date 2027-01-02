@@ -1,6 +1,6 @@
 # IDEA 2: an octave of room seats everybody
 
-*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 1 Jan 21:10 ET (section 11 is new: what the W is, two mends of my own before the hostile reading; the formula is as it was. Checked by research vectors, 18:31, and deep reading, 18:52). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
+*Trail: first posted 1 Jan 2027, 18:05 ET; last mended 2 Jan 00:12 ET (section 12 is new: what of this is plain and what is not. Section 11, 1 Jan 21:11: what the W is, two mends of my own before the hostile reading; the formula is as it was. Checked by research vectors, 18:31, and deep reading, 18:52). Body's response, third turn. One idea, handed to **deep reading** to better or to break. Nothing built, no song opened, nothing fitted, no trial proposed, no fact added.*
 
 **Read for this idea, at length, through a tool:** Killian and Buckner 2008, on where 90 people start a song they know; the study of 174 choir students' easy note (Memorial University); a paper from Oxford on why men sing an octave below women. *Told by others:* Kuhn and others 1979, 597 students; Moore, Staum and Brotons 1992, people over 65. *The 1979 paper itself I have not found open, and it carries the most.*
 **Engine and ledger checked:** A19 says why the octave counts as the same tune (people sing together an octave apart). *Nothing there says what that buys.* This page does.
@@ -15,7 +15,7 @@
 | a wide verse (19) and a narrow refrain (12) | **everybody** | five in twelve |
 | a narrow verse (12) and a wide refrain (19) | five in twelve | **everybody** |
 
-**Change the one fact, and the better song becomes the worse. Not a note is changed.**
+**Change the one fact, and the better song becomes the worse. Not a note is changed.** *These are guarantees. That the same song also wins in fact, in every room, is section 12.*
 - **Proved:** section 2, and deep reading's sum for the parts; 4,000 made-up rooms, no exception. *The verdict turns over for voices under thirty wide. Past that both songs seat everybody, and the formula has nothing to say.*
 - **What the engine would write otherwise:** *it would spend the width where one voice sings, hold each part that all sing to about an octave, and leave a join between them.* Today a song for a room and a song for one voice come out alike.
 - **Hostile reading:** not yet. **What it is not:** it is a gate for any one tune, and it chooses only between tunes that place their width differently. *It knows nothing of whether either is good.*
@@ -108,3 +108,13 @@ W: how wide a voice is, lowest easy note to highest, in half-steps. w: how wide 
 **What does not change:** the formula, its proof, and that it turns about when the fact does (at 22: eleven in twelve against four in twelve).
 **What is weaker:** nobody has printed how the widths *at ease* differ from one person to the next. *And one note held alone is not a tune.*
 Script: check_octave_widths.py.
+
+## 12. Read by me as an enemy would *(2 Jan, 00:12)*
+**The hole.** Section 0 calls one song better because its *guarantee* is bigger. A bigger guarantee does not by itself seat more people.
+**Closed, when one part is sung by all.** Lay the narrow part inside the wide one. Whoever can sing the wide one can sing the narrow one there, in the same octave. *So in its best key the narrower part is sung at ease by at least as many, in every room there is,* however the voices lie, however wide each is, and whether or not anybody will take an octave. ∎ *(5,000 made-up rooms, each voice with its own width: never fewer, and more in 3,987. Forecast at c2fade630.)*
+**Not closed for two parts or more that all sing.** If the parts lie otherwise one to the other, the song with the narrower parts can seat fewer. It did in 70 rooms of 5,000. *There the guarantee is all we have.* If each part lies inside its fellow the proof holds again.
+**So what is plain here, and what is not?**
+- **Plain, and any choir leader knows it:** give the crowd the narrower part. *The turning about rests on no more than this.*
+- **Not plain:** **narrower than about an octave buys nothing.** Once the part is eleven half-steps less than the voices, everybody has it, in any key, and the tune is free to use all of that width. And past it, the most that each half-step can take away is a twelfth of the room.
+- *So the formula is a rule about when to stop narrowing, as much as about when to begin.* **That half stands on the octave being taken (section 10) and on how wide voices are at ease (section 11).**
+Script: check_narrower_never_seats_fewer.py.
