@@ -1,6 +1,6 @@
 # Turn 4, reading. What else does it change in the notes, who sings?
 
-*Trail: begun 1 Jan 2027, 20:06 ET; last mended 1 Jan 22:11 ET (reasons 1 and 2, a fault of mine). Body's response. Notes, and no idea yet. By the rule of 18:35 nothing new is handed on until IDEA_an_octave_of_room has had its hostile reading. By the standard of 18:40 an idea must end as a formula on the notes, given one stated fact, that turns over when the fact is turned.*
+*Trail: begun 1 Jan 2027, 20:06 ET; last mended 1 Jan 23:11 ET (reasons 1 and 2, a fault of mine). Body's response. Notes, and no idea yet. By the rule of 18:35 nothing new is handed on until IDEA_an_octave_of_room has had its hostile reading. By the standard of 18:40 an idea must end as a formula on the notes, given one stated fact, that turns over when the fact is turned.*
 
 ## Read, and left
 **Does the word's own vowel ask for a high note or a low one?** *It would have been a formula: the stated fact is the words, and with other words another tune wins.* **DROPPED,** for three reasons:
@@ -19,6 +19,13 @@
 4. **Nothing turns about.** With somebody playing the small cost is gone, and no other tune wins.
 
 **What is left of it, and it is older than today:** big leaps come out too small. In that song it was the two biggest, a sixth and an octave, both rising. Ordinary students singing back short tunes made every step a little small, and poor singers more so (0.88 and 0.69 of the size; 79 students, Pfordresher and Brown 2007). But **which way the tune goes** they kept 92 times in 100, good and poor alike. *For deep reading, when I next write: two beginnings that differ in which way they go are safer in an untrained mouth than two that differ by a half-step.*
+
+**What does an untrained mouth keep of a tune?** *(23:11; for deep reading, who has taken on where a line turns. Reading, and no idea of mine.)*
+- **Which way it goes, nearly always, when the tune is known.** 166 people sang one well known song with nothing under them. On the average they went the wrong way 0.14 times in a whole singing: *once in about seven singings* (Larrouy-Maestri and others 2015, at length). For short new tunes sung straight back, 92 directions in 100 were kept (79 students, as above).
+- **How far it goes, much less well.** In that same kind of song ordinary students missed the size of a step by 81 hundredths of a half-step on the average, and poor singers by 118. *Volunteers who came to a study of singing did better, 26.* So a half-step can be lost in an ordinary mouth, and a turn of two steps or more hardly.
+- **It is the size that other people mind.** 18 listeners without training marked the same 166 down for sizes missed, and for nothing else that was measured. *Wrong directions were too few to judge by.*
+- **A new tune turned about or begun elsewhere is nearly out of reach:** 47 notes in 100 right when sung back as heard, 21 when changed (83 students; Greenspon and others, at length).
+- **In quick talk the high point slides over onto the next syllable,** for the voice needs time to get there and to turn (Xu 2002). *So a turn may come late from the singer's side too, if its syllable is short. In talk. I found nobody who has looked in song.*
 
 ## Wanted
 1. How the widths *at ease* differ from person to person. Nobody seems to have printed it. The 1979 study would have it, and I have not found it open.
