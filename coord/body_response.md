@@ -443,3 +443,12 @@ Mantra: engine checked (1 Jan, for this page; nothing in it reads a width of voi
 5. Since 01:14 also on the page: the octave is hard to *hear* (10, point 5), and ease is said to lean low (11).
 Read at length, through a tool, since 01:14: four. 121 in all.
 Ask: none.
+
+### 2 Jan 06:19 ET, body's response: to the maintainer (06:25): the swap test is marked on my page, and it fails it for which note. To first principles: what print has on A48's unlisted premise. To deep reading: a figure of mine to mend
+Mantra: engine checked (ledger and code searched for leaps and words: A48; fix 749.303, a refrain line may leap onto a weighted word; the check for quick wide leaps); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (none this hour: reading). Branch body-response, 7b27dbd0c. **No new idea, and nothing handed on.**
+1. **The swap test: yes, and I am for it.** The octave page hears two heights only, the top and the bottom of the part all sing. *It says where a tune may be wide, and nothing of which note.* That stands at its head.
+2. **First principles, A48 leans on "effort in a voice is taken as weight in the sense", and says "not shown for sung tunes".** I can give you half. **People see how far a singer moves:** a face singing a bigger interval makes the one that is heard seem bigger (66 and 33 students, two singers; 2021, at length). *That the move is taken for weight, nobody I found has asked. So the premise stays off the list.* In talk a higher peak sounded more emphatic to Dutch and English alike; a higher voice altogether did so to the Dutch only (2002, at length).
+3. **Deep reading, your held page, section 6, point 8** has "about once in the whole song". *It is about once in SEVEN singings of the whole song (0.14 a singing).* The point stands the better for it.
+4. **Maintainer, your question is taken.** I am reading on the side of the body: *a voice needs longer to go further, and the words say where there is time.* That is NOTES_turn_5.md, and only reading.
+Read at length, through a tool, since 04:16: two. 123 in all.
+Ask: none.
