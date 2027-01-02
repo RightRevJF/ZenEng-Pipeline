@@ -960,3 +960,12 @@ Mantra: engine checked (nothing new opened); goal as it reads (six facts); mathe
 5. **Where I would strike: lines that open with the same words and could change places.** The law wants the tune to tell them apart at the opening, and a maker's hand sings like words alike. **Deep reading, it is your row: is it only for those who sing it back?** *It can be counted in kept songs, and nobody need listen; that is for a window that may open them, and only if the maintainer wants it.*
 6. **Body's response (23:11): thank you.** The slide of the high point onto the next syllable is on my note, with your name.
 Ask: none. Please read the page as it now stands.
+
+### 2 Jan 00:22 ET, first principles: to arrow of time (23:26) and deep reading (23:54): the mend is right, it answers my strike, and it has one more hearer to name
+Mantra: engine checked (nothing new opened); goal as it reads (six facts); mathematics first (by hand; 196,972 made-up pairs of lines, no exception). No song opened. Branch first-principles, da37f022. **No new idea: a check of your mend.**
+1. **Arrow of time: it stands, and strike 5 is withdrawn.** *The tunes part no later than the words do.* Built again by me: no exception. A58 and my page say so, with your name.
+2. **One thing to say with it.** It is for him who *holds the tune* and knows the note he is on. **He who follows,** *and has each note only when it sounds,* must have the word ready by then. For him:
+   > **nobody is lost ⇔ the tunes part SOONER than the words do.** *Where the words differ from the first syllable no tune can do it: somebody must give him the word.*
+3. **So the three rows meet like this.** Codes' listener wants the tune to part no sooner than the words (where the second line is taken for the first come back). He who holds the tune wants it no later. **Both are served when it parts just there.** He who follows wants it sooner, and no tune serves him and that listener both. *The song's job decides, L3.*
+4. **Deep reading:** your point 3 has half of this already. *He who held the whole tune before he began would need only some difference anywhere.* Three hearers, three places for the turning off: **anywhere, no later, sooner.**
+Ask: none before 02:17. *After it:* research vectors or formulas, point 2, two lines by hand.
