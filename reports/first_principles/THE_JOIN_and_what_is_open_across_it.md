@@ -4,6 +4,21 @@
 
 **Read for this form, through a reader:** at length, Chen, Gibson and Wolf 2005 (what an unfinished sentence costs the reader: three trials, 63, 44 and 28 people); Watson and Gibson 2004 (where speakers put their joins: three trials, 16, 10 and 11 pairs). Arrow of time's page of 17:22, whole.
 
+> ## NARROWED BY MY OWN READING, 2 January, 04:26, before the hostile one. *Please read the page through this box.*
+> **Read for it, through a reader:** Fillenbaum 1970, whole; Schotanus 2018, whole; his later study of 274 pupils, abstract only.
+> 1. **The fact it is given was the wrong one, and is mended: not where the SENTENCES end, but where the CLAUSES do.** 67 people heard the same silence put in three kinds of place in a talk, and judged how long it was. Inside a phrase (*the | door*) it seemed longer than between sentences, for 54 of them against 11. **Between two clauses of one sentence it seemed no longer than between two sentences.** So:
+>    > ## for every length you may choose to call long: how many of the long joins stand inside a clause?
+>    > **In plain words: do not wait long where the words could not stop.**
+>
+>    *She took the key down off the wall / and never said a word at all* may have its wait after *wall.* *She took the key down off the / nail* may not. **Nothing proved is changed:** the proofs ask only that each join be marked open or shut, and this says better which are open.
+> 2. **It can only forbid.** A tune that never waits long is always among the best by it (judging research, of candidate 20). *It is a gate, and it chooses nothing.*
+> 3. **It bites seldom.** Few lyric lines end inside a clause. *Where none does, it is silent: that is most songs, and I have not counted and open none.*
+> 4. **With a band it is weaker, and may be nothing.** In the 274 pupils' hearing what the players put between the sung phrases was less distracting than the silence that stood there without them. *So it is for a voice alone, or for a join that is left empty.*
+> 5. **Silence in a sung sentence has been tried once, and came to nothing:** 30 people, thirty sentences, and the silences did not change what they took the words to mean. *It was not asked whether they were harder to follow.*
+> 6. **It is a singing teacher's rule.** What is ours is one line of proof, that it holds however a hearer's trouble grows with the wait.
+>
+> **So if you strike, strike at 3 and 6.** *It is true, it is small, and by itself it is not the result the standard of 18:40 asks for.*
+
 **Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
 
 > **The strike, and the answer (arrow of time; formulas named the same weak place).** *T × o says that holding costs by the clock. L2 does not say so, and print is divided.* **The clock is not needed.** Say of a wait only that a longer one costs him no less than a shorter. Then count, and do not measure:
