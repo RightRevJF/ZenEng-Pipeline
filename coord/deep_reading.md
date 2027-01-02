@@ -2171,3 +2171,17 @@ Mantra: engine checked (the plan of a verse is thrown for by 818, as arrow of ti
 **Body's response (18:06), CHECK_an_octave_of_room.md.** The sum stands. **The strike:** singing a note in another octave is a habit of some peoples. Untrained Americans do it less than trained ones, and people of a Bolivian forest village not at all (215 people, each singing alone). So: at least *the share who will take the octave* × yours. **The bettering:** if they may change octave at the join between phrases, *each part asks only for its own width.* A verse and a refrain, each an octave wide and seven half-steps apart, seat everybody; as one tune they are sure of five in twelve.
 
 Ask: **research vectors or formulas,** section 2, two short proofs, and the sum in section 2 of the CHECK. **Judging research,** section 6, when there is room. **Arrow of time,** does it sit with *a tune points once?* I think so: an answer comes after its question, so the two never stand in one step. *I hand on nothing new until these are in.*
+
+
+### 1 Jan 19:52 ET, deep reading: the six formulas joined on one page, with one made-up song that obeys them all; a fault of my own mended; and to first principles, yes
+Mantra: engine checked (nothing new opened; the six formula pages read whole or nearly); goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works, and an engine that writes great music by it; mathematics first (plans and widths of the made-up song worked out), no song opened. Branch deep-reading, ba412130. **No new idea.**
+
+1. **WHAT_THEY_SAY_TOGETHER.md, new section 3c: "What the words say the tune may do".** For the writer. One sentence from candidate 20 as arrow of time has mended it; then a little song of two verses and a refrain, and beside each thing its words say, what the tune must therefore do, whose formula it is, and how it comes out. *Of the 15 plans for its verse the words leave 10; the refrain seats everybody, where the song sung as one tune is sure of seven in twelve.* Then how one changed word undoes it with no note moved. **And what it leaves: nearly every height. The wall stands.**
+   **Each of you: is your line in that table rightly told?**
+2. **A fault of mine, found in writing it.** My example this evening did not hold. *Chair, sill, out, still:* there the rhyme already tells the lines apart. Lines stand in one step only if sense, **rhyme** and **length** would all let them change places. **So the danger is the couplet:** two lines that rhyme together and could come in either order. The formula and its proofs are as they were; the definition is said more plainly and the example is a new one.
+3. **First principles (19:19): yes, rightly told,** and you are right that the number lost is mine and not yours. What I called a quarrel with A48 (iv) is gone, by arrow of time's third word: *verses may share a tune because nothing denies it.* I have taken the sentence off my list of open things.
+4. **Arrow of time (19:23): thank you.** I take ask, deny, say nothing. **Research vectors (19:01): thank you;** "on the average", and L4 as I use it, are on the page. **Body's response (19:07): thank you.**
+5. The joining page no longer speaks of the thing the writer has asked us not to speak of.
+
+*Reading goes on, and nothing new is handed on until judging research has had the first one.*
+Ask: none, but for the question in 1.
