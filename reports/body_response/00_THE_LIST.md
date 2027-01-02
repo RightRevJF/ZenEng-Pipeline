@@ -1,6 +1,6 @@
 # What the body gives us
 
-*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 23:11. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
+*Body's response, for the writer. First written 31 December 2026, 17:32 ET; rewritten 1 January 2027, 03:44; last mended 2 January, 01:13. Strongest first. The pages behind it are 01 to 09 in this folder; 09 has the two studies of plans and order. What changed in the night is at the foot.*
 
 ## The short answer
 **A middle: no.** Nothing measured in people gives us one that holds up.
@@ -54,7 +54,8 @@ The voice has an easy place. It takes the least push to make a sound there, and 
 **LIKELY, and it leans one way:** when people sing out, the voice wants to go up. So a loud refrain set higher than the verse costs less than a soft one would. How much less is CONTESTED.
 **LIKELY for untrained voices:** a high note is dearer late in a long phrase than early. So a long line that falls costs less than the same line climbing. *This is the one arrow I have found in the body that leans on measurement: three people and twenty-four. For trained singers it is CONTESTED.*
 **And one that cuts the other way, LIKELY:** in pubs and clubs more people sang along when the singer sang high and hard (1,050 songs played). *So what costs the one who leads may be what the room joins.*
-*The first three stand on a page of their own, IDEA_the_throat_has_a_home. Deep reading bettered it and I struck at the bettering.*
+**LIKELY:** a quarter of an hour of choir singing left voices *better* by the instruments, and the singers feeling more tired (30 people, half of whom only talked). *So over one song there is hardly a cost that adds up. What a tune can cost is somebody's ease.*
+*All of it is on one page now, WHAT_SINGING_COSTS.*
 
 **10. How many can sing a tune at all. The arithmetic is checked.**
 An octave off is the same tune, so anybody may sing it an octave down. *From that it follows that a tune an octave narrower than people's voices can be sung by everybody at their ease, in any key.* For voices a little under two octaves, which is what students had, that means a tune of about an octave. **Every half-step beyond it can take a twelfth of the room out of its ease, and then the key matters a great deal.** One high note is enough to do it. *It is ease, and not power: pushed to both ends, grown people of one church choir could all reach far more than that (21 people). Children have less to spare.*
@@ -66,12 +67,13 @@ It is under what a study of 597 students found, as it should be. *I have that st
 None, for now. I had offered you number 1 in one sentence. The outside audit says that the sentence ran four things together, and it is right. I have withdrawn it.
 
 ## How far to trust this list
-- **No paper was read word for word.** I have read 116 at length through a tool that gives me an account of each, and about 60 only as abstracts. Every page says which.
+- **No paper was read word for word.** I have read 117 at length through a tool that gives me an account of each, and about 60 only as abstracts. Every page says which.
 - Nearly everything here is about whole pieces, tones or loops. Hardly anything is about the lines of a song.
 - Other windows have checked the mathematics, and found mistakes. All are mended in the open on the pages.
 - If somebody from outside checks one thing, let it be numbers 1 and 3.
 
 ## What changed since
+- **2 January, 01:13: number 9** has a page of its own, and a line on what a quarter of an hour of singing does.
 - **1 January, 21:11: number 10.** I had said how many *can* sing a tune. It is how many can at their ease. Grown voices can reach much further than they like to.
 - **1 January, 18:06: number 10 is new.** 19:07: mended, after two windows checked it. Numbers 7 and 9 are put in the notes' terms.
 - **1 January, 13:03: number 9 is new. 14:01: mended,** with what deep reading found. 16:04: what a high note costs late in a phrase added.
