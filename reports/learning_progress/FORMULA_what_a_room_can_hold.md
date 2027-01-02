@@ -37,15 +37,15 @@ Learning progress window. *No new idea: it is the one left on MARKED (18:21), se
 *The law supposes that how often one line comes is nothing to another.* For other tunes heard in between there is print for that: they do people's memory of a melody little harm. **But if two lines go alike and then part, whoever has the first and not yet the second sings the first one's note.** So each coming of the one makes the other harder. Let α be the share who have not got line A's note, β the share who have not got line B's; custom wants B's with chance p and A's with chance q.
 > B's note is held against A's ⇔ **β × (2 − α(1 + p − q)) < 1**
 
-With A never sung it is section 1 again. With A well known it is β < ½: *even a note that all would sing unasked must then be had by half the room.*
+With A never sung it is section 1 again. With A well known it is β < ½: *even a note that all would sing unasked must then be had by more than half the room.*
 
-**What falls.** Of 2,940 pairs of plans in which X has both lines at least as often as Y, X is surely no later in only 68: those in which X is Y sung over, a whole number of times. *For each of the others I can build a room that is later.* (Among rooms made up at random it happened in four of a hundred; I had guessed that one pair in ten would fail, and it is nearly all.)
+**What falls.** Of 735 pairs of plans in which X has both lines at least as often as Y, X is surely no later in only 17: those in which X is Y sung over, a whole number of times. *For each of the others I can build a room that is later* (tried at four settings of p and q). (Among rooms made up at random it happened in three or four of a hundred; I had guessed that one pair in ten would fail, and it is nearly all.)
 
 **What stands, and it needs neither p nor f:**
-> ## once half the room has the line that returns, a line that goes the same way and then leaves it is lost there the first time, whatever note it leaves by
+> ## once more than half the room has the line that returns, a line that goes the same way and then leaves it is lost there the first time, whatever note it leaves by
 > **In plain words: people follow the line they know. If all are to sing, a new line must not start down an old one's road and then turn off, unless they are told.**
 
-*Proof.* Nobody has B yet. Those who have A sing A's note: half the room or more. Those left are half or fewer, and at the very best all of them sing B's. ∎ *It supposes that the start of a line carries people on into the line they know.*
+*Proof.* Nobody has B yet. Those who have A sing A's note, and they are more than half. Those left are fewer, and at the very best all of them sing B's. ∎ *It supposes that the start of a line carries people on into the line they know.*
 **Reversal:** let one voice sing the new line, and nothing is lost. *Not a note is changed.* **"Unless they are told":** the last refrain's "home" is such a turning off, and there the words tell them (codes' share of the room that must know).
 *A sign in print:* a concert pianist learning a piece slowed, in her early playings from memory, just where a theme came again and went on differently; later she no longer did. *One pianist, one piece, seven such places.*
 
