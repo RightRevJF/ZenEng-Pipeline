@@ -83,3 +83,6 @@
 | Pfordresher 2003 | people tap at the turns, and more at the rests | **read in full** |
 | Bisesi, Friberg and Parncutt 2019 | a rule for marked notes that looks only back | **three fifths read** |
 | Thomassen 1982 | the note on which the line turns is marked most | **abstract** |
+| Schotanus 2021 | strong syllables on the beat are heard as sincere, early as urgent, late as upset | **read in full** |
+| Schotanus 2020 | words said again mean more sung than spoken | **five sixths read** |
+| Haiduk, Quigley and Fitch 2020 | steady notes are remembered better than gliding ones | **read in full** |

@@ -22,6 +22,8 @@
 *Proof.* If a note is the highest or the lowest of a stretch with others on both sides of it, it is so beside its two neighbours, and the line turns on it. And where the line turns on a note, he who looks at just those three is pointed there. So the notes that somebody or other is pointed to are **the turns, all of them, and nothing else.** ∎ *(Every line of up to seven notes, 5,910: no exception.)* He who looks at long stretches is pointed to fewer, and never to one that does not turn.
 *First principles has shown why it must be the turn:* of all the things that can be said of heights without measuring, and with up and down alike, it is the least.
 
+**And for a second kind of hearer** *(first principles, 22:22, NOTE_when_the_turn_is_heard; unchecked)*: he has only what is past, and blends it as it fades. **He too never hears more turns than there are. But he may hear the turn a word too late.** He hears it on its note ⇔ the tune falls away after it by more than he was still behind. *Reach the word, stay there, then drop well away.* Of the lines of eight that turn once, one who keeps half at each note hears the turn on its word in 49 of 100, and in 76 if that note is held twice as long. **So the length of the word is part of the formula for him, and not a second cue to be weighed.**
+
 ## 3. The reversal test: passed
 | *She never took the silver key* | the point is **took** *(it was given to her)* | the point is **silver** *(she took the brass one)* |
 |---|---|---|
@@ -42,7 +44,7 @@ One note said over and over never turns, and points nowhere. A line thrown at ra
 ## 6. Its enemy's reading
 1. **It needs a fact about listeners that is not among the six:** *that a note is marked where the line turns.* Only the writer can add one. **So by the standard it cannot yet be called certain of anybody, and I do not ask for the fact here.** In tones it is LIKELY, on one laboratory's word; in tunes set to words nobody has tried it.
 2. **Used on every line it would make songs alike.** Every line would be one arch, or one bowl, and arches are the commonest thing there is already. *It is for the few lines in which one word is the point.*
-3. **It disagrees with A48,** and I had forecast that it would not. A48 marks the note that stands farthest from the notes *before* it. Of the lines that turn once, the turning note is the one A48 marks in only 55 of 100. *The two cannot both be how people hear.* Nobody has set them against each other.
+3. **It disagrees with A48,** and I had forecast that it would not. A48 marks the note that stands farthest from the notes *before* it. Of the lines that turn once, the turning note is the one A48 marks in only 55 of 100. ~~*The two cannot both be how people hear.*~~ **[22:53: first principles has made peace between them: A48's mark is how fast the memory of that second hearer moves, and the turn is the place where it goes round. They are one thing seen twice, and they meet on one word when he is carried far to it and let go from it at once.]** Nobody has set them against each other in people.
 4. **Length, loudness and the beat mark a word more than height does.** A long note on the wrong word undoes all of this.
 5. **The wall hardly feels it, word by word.** Of its 101 twins only 6 turn once, on the third or the fourth note. *I had forecast that every place would have at least one: two have none.* For the rest it says 1 in 2, 1 in 3 or 1 in 4.
 6. In our kept songs a light syllable is a peak 9 times in 100 and a strong one 19. *They lean this way and no more.*

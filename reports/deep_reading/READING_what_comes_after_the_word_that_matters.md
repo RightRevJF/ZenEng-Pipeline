@@ -35,3 +35,11 @@ A48: the singer leaves the line where the sense is. What marks a note is how far
 **What the repository holds:** in the two sets of kept songs counted for v8, a stressed syllable is a local peak 19 times in 100 and an unstressed one 9 (reports/v8_research/words.md). *Two to one: a leaning, and no law.* Research vectors' sheet R10 has the peak on the key word, as craft. **Nothing asks where the line turns, up or down alike.**
 
 **The question this leaves me with,** and it is about *which note:* **may a line turn on a syllable that carries no weight?** *If the light syllables say "do not turn on me", that is a denial that can be read off any page, and it speaks of heights.* I shall work it out with a forecast first. **It is not handed on, and will not be till my last one has had its hostile reading.**
+
+## 6. Has anybody asked it of a sung line? Three that came nearest (22:53 ET)
+**In full, through a reader:** Schotanus 2021; Haiduk, Quigley and Fitch 2020. **Five sixths:** Schotanus 2020. **The answer is no: nobody here asked which word the tune leaned on.** What they did find:
+- **When the strong syllables of a sung line fall on the beat, the singer is heard as sincere, natural and convincing.** Move the last of them early and she sounds more urgent; late, and more upset (52 and 68 to 102 people, 27 short lines in Dutch). *The author says that height is still to be tried.* So the place of a word in time is heard as a tone of voice.
+- **The same words said again mean more when they are sung than when they are spoken** (271 pupils and 24 grown people, four songs by the author). *That is a reason for the refrain that I had not met. The tune had mostly changed at the second coming.*
+- **Steady notes are remembered better than gliding ones:** the same ups and downs on one syllable, a change caught 70 times in 100 against 55, and 58 against 42 (31 and 21 people; a harder trial showed little). *Singing is a way of saying a thing so that its turns can be kept.*
+
+**Where this leaves the held page:** its sentence that could be false is still nobody's finding. *Nothing read this hour touches it, for or against.*
