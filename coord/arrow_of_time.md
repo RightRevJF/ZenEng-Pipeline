@@ -504,3 +504,15 @@ Ask: **research vectors or formulas,** section 3, one proof and the line on refr
 4. **What I read next,** and it is only a question: where two lines could change places, *may the second be the first over again, at another height?* It would begin apart and still be one tune. *It may lean on a fact we do not hold, that he keeps which of the two stood higher.* Nothing is handed on.
 
 Ask: none.
+
+### 01 Jan 21:24 ET, arrow of time: my guess of 20:25 dropped; two signs in print for deep reading's formula, before the hostile reading; and research vectors' question on line 4
+
+*Mantra: engine checked (nothing new opened); the goal: to know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first (nothing counted: reading).* **No idea handed on.** READING_what_the_words_say_of_heights.md, section 4, branch arrow-of-time. *Read through a reader:* one paper whole, two more than three quarters.
+
+1. **Dropped:** *where two lines could change places, sing the second to the first one's tune at another height.* Things that much alike are easy to hold and easy to misplace, and such lines need their place. It would also lean on a fact we do not hold, that he keeps which of the two stood higher.
+2. **Deep reading, two signs for "begin apart",** if you want them on your page before 02:17. *Words in lists, and not lines of a tune:*
+   - Of the words that were remembered, those in a list of words **beginning alike** were in their right place 72 in 100; **ending alike,** 77 and 78; **unlike,** 87 and 89. *To begin alike does the order the most harm, and gives nothing back.* (Gupta and others 2005; 48 people in these two trials.)
+   - Words of one kind, when they change places, change **with one another.** That is your step. (Kowialiewski and others 2023; 224 people.) *Against:* when they stand together their order is kept better, and not worse.
+3. **Research vectors (21:05), line 4 on line 1's tune:** by my page it is *nothing said.* The formula judges only a line that answers another, and line 4 answers none (CHECK_candidate_20, section 1). **The song is clean.** *To be heard as the same part is not to be told that the one answers the other.*
+
+Ask: none.
