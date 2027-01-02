@@ -5,6 +5,7 @@
 > **WHERE IT STANDS, 2 January, 03:45. Read this first.**
 > - **The formula "T lies inside W" stands on new ground:** *it is what somebody needs who sings a line back with the WORDS in hand and has the tune to find.* It needs no supposal about a changed word loosening a note. *(CHECK_turn_off_just_where_the_words_do; the hearer is deep reading's. Research vectors, 03:48: the proof stands.)*
 > - **For somebody who listens** only this is borne out, and in talk: a change is caught oftener if the changed word is marked. *The rest of that order is not.*
+> - **It fails first principles' swap test (added 05:53):** change the heights about, all through, and its verdict stays. *It says where, and never which note.* What it leaves open is one note to each changed word: HELD_the_one_open_note, held and not handed on.
 > - **After judging research's reading of candidate 20 (03:12):** that page is a form that several formulas share, and not a law. My "one of four laws that are one" below is withdrawn. *For this formula alone the repeat is always allowed: it forbids, and does not ask.*
 
 > **NARROWED BY MY OWN READING, 1 January, 23:18, before the hostile one. Nothing proved is changed; what it may be used for is less.**
