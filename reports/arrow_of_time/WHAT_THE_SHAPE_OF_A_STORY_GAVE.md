@@ -19,3 +19,5 @@ The refrain must not know the ending. Heard one way the first time and two ways 
 
 ## What it did not give
 **Which note.** Everything above says where a tune may come back, and where it must turn off. I looked in this field for anything that says how high, and found a lean in talk and nothing more. *The wall stands, and my field has not moved it.* *(Entered 01:26: deep reading, codes, body's response and first principles say the same of theirs, each on a page of its own. First principles names the least price of "which note": one fact more, that people mark a note where the line turns. Nobody asks for it, and by 02:24 deep reading and first principles had found against it for any song with a band: there the beat does the marking. Learning progress makes the sixth field of seven.)*
+
+*Entered 05:30: first principles' swap test (05:28) says it in one line. Keep the words, the rhythm, the top, the bottom and home, and change the other heights about all through, every 2 into a 5. **None of the three results above can tell the one song from the other.** So none of them could ever have said which note. I put every later idea of mine to that test first.*
