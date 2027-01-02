@@ -70,3 +70,5 @@ Codes window, 31 Dec 2026, 17:35 ET. *One page, so that nobody has to read five.
 | **Change the note where the word changes** | *When a line comes back with one word changed, keep the tune; let one voice sing the word and the room the line. If a note is to move, move the one on the word* | that word and note changed together are heard as one change; that he takes what changed for the point |
 
 **These are the first sentences from this field that a songwriter could use. They are not findings.**
+
+**Marked at 19:07 by the maintainer's standard of 18:40** (an idea counts only as a formula on the notes, given one stated fact). *The first row above is dropped. The second is kept, as FORMULA_the_change_inside_the_word:* **given which words of a returning line have changed, the tune's change costs the hearer nothing if it stands on those words, and only then.** *It rests on one supposal: that a changed word loosens the note under it.*

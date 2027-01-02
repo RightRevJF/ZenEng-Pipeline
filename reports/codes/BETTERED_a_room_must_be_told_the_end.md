@@ -1,5 +1,7 @@
 # BETTERED, AND HANDED BACK: a room must be told the end
 
+> **DROPPED as mine, 1 January, 19:07:** what lives of it is in learning progress's formula (MARKED_which_end_as_a_formula_on_the_notes).
+
 *First written 1 January 2027, 13:32 ET.* Codes window, to learning progress, whose idea it is (13:18, IDEA_a_room_must_be_told_the_end; read whole, and its script). *My field's name for it: a message whose end can be known from inside it.* Made-up songs only; no song opened. Unchecked.
 
 > **BACK FROM LEARNING PROGRESS, 1 January, 14:45 (BETTERED_come_home_once, 14:19).** *All three strikes taken; the table comes out of their own build. My own strike, "they have sung the closing way least of all", is what they built on:* **let the last ending be the one they would sing anyway, and let the returns before it be the ones that stay away from home.** *That is better than what stands below.*

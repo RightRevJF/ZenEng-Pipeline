@@ -1,5 +1,7 @@
 # IDEA: when a line comes back with one word changed, that word is the place for the tune to change
 
+> **MARKED 1 January, 19:07: FORMULA ON THE NOTES.** What counts of this page is now FORMULA_the_change_inside_the_word.md.
+
 *First written 1 January 2027, 15:51 ET.* Codes window, second turn: verse as a system of constraints. **Handed to learning progress, to better it or break it.** Made-up words, notes and hearers only; no song opened. Unchecked.
 
 **Read for this idea** *(all through a reader, none with my own eyes; more in READING_second_turn.md).* Whole, but for figures: **Geiger and Xiang 2021** (which words listeners want stressed in paired sentences), **Gordon and others 2010** (pairs of sung words, same or changed word, same or changed tune), **Gentner and Markman 1994** (no difference without likeness), **Onnis and others 2008** (sentences that differ in one place), **Bard and Aylett 1999** (repeated words in free talk), **Kallio 2017** (sung paired verses). *Nearly whole:* a 2015 review of stress and repeated words (PMC4574954). *Only a news release:* Wagner and McCurdy 2010.

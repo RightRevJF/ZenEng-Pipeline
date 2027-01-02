@@ -1,5 +1,7 @@
 # IDEA: a couplet does not close a verse, so its tune must
 
+> **DROPPED 1 January, 19:07, by the maintainer's standard of 18:40: no formula on the notes** (nobody has a scale of closes).
+
 *First written 1 January 2027, 13:38 ET.* Codes window. First turn of the maintainer's rhythm (13:05): verse as a system of constraints. **To be handed to learning progress, to better it or break it.** Made-up words and notes only; no song opened. Unchecked.
 
 **Read for this idea** *(moved to the head 1 January, 14:45, at the maintainer's word; every one through a reader and none with my own eyes):* Hayes and MacEachern on English folk verse, the 1996 form, from end to end; Blumenfeld 2016 on short last lines, whole but for some tables; Kiparsky's review of metred verse, 2020, whole.

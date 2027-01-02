@@ -1,0 +1,53 @@
+# MARKED by the standard of 18:40: one formula on the notes, five things dropped
+
+*First written 1 January 2027, 19:07 ET.* Codes window. *No new idea:* it is the one of 15:52 (IDEA_change_the_note_where_the_word_changes), as learning progress (16:19, 18:21) and research vectors (16:26, 16:57, 18:31) have left it. Made-up lines only; no song opened. Forecasts at 53aef0191, before the count: **four held.** **Unchecked in this form.**
+
+**Goal:** a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; and an engine that writes great music by it.
+
+**Read for the marking** *(through a reader, whole but for figures):* **Crowder, Serafine and Repp 1990,** and a Canadian study of sung words and tunes (30 people; jcaa 1406): *are the words and the tune of a song kept as one thing, or as two?* *Abstract:* Dowling 1973, *do the joins of a tune work as the pauses in a row of figures do?*
+
+# The formula
+**The one stated fact: which words of a returning line have changed.** *The lyric gives it. Nobody need be asked.*
+W: the places where a word has changed. T: the places where the tune has. A place has come back if its word and its note both have.
+> ## the tune's change costs him nothing, however he reckons ⇔ T lies inside W
+> **In plain words: whatever way a hearer keeps hold of a line, a note changed on a changed word takes nothing more from him. A note changed anywhere else does.**
+
+**Proof.** What he has lost hangs on the places that have not come back, and those are W and T together. If T lies inside W, they are W, and nothing is added, *however he reckons,* so long as he never loses less when more has changed. If T does not lie inside W, he who reckons by places loses one more for each note outside. ∎
+*So it is free of how a line is learned.* By places, by the joins between notes, from the beginning on (mine, 18:03) or by groups between joins (learning progress, 18:21): four reckonings and 2,000 made-up ones, **no exception.** *The advice they quarrel over, how dear a change elsewhere is, this does not need.*
+
+## It does not let the repeat win
+To him who *listens,* leaving the tune alone is not the best. He notices a changed word with chance a and a changed note with chance b:
+> **note on the word: a + b − ab. Tune left alone: a. Note elsewhere: a(1 − b/2).** *In that order, for every a and b that are neither nothing nor one (PROVED).*
+
+**So the best tune is not the same again, and it is not a new one.** It is the same again but for the word that changed. *The two formulas are not added. What he keeps never charges for it; what he notices rewards it.*
+
+## The reversal test
+*Eight notes come back. Steps above home: the line was 0 2 4 2 3 2 1 0.*
+| | word on note **4** has changed | word on note **7** has changed |
+|---|---|---|
+| **x** 0 2 4 **5** 3 2 1 0 | **nothing more lost; the change is found soonest** | one more lost; the two compete |
+| **y** 0 2 4 2 3 2 **−1** 0 | one more lost; the two compete | **nothing more lost; the change is found soonest** |
+
+*Not a note is changed, and the verdict swaps.*
+
+## What the engine would write differently, in one sentence
+**When a line comes back with some of its words changed, it would sing the old notes, and choose afresh only those under the changed words.**
+*Today (read, not run):* it copies a line only if every word is the same, and the rules that lift a note in a returning section (839, 962) work only there. **So every note they lift stands where no word has changed: always outside W.** *I ask for no change.*
+
+# What is weak in it, and I say it first
+1. **The sum is small. All the weight is in the supposal** that a changed word loosens the note under it. *Print is half for it.* Words and tune are kept as **two things tied together,** and not as one. A tune is known again less surely when its words have changed (87 in 100 down to 72, and 83 to 74), *but for words with another tune no such loss was shown.* Those were whole songs and not places in a line.
+2. **If a changed word only loosens the note and does not free it,** by a share c, then a note changed on the word costs 1 − c and elsewhere 1. *Then "costs nothing" becomes "costs least", for every c above nothing. The order stands.* But then, for keeping alone, the exact repeat is the better by 1 − c, and only the listener's side speaks for the change.
+3. **That he takes what changed for the point** is on no list of ours either.
+4. **It says where, and never which note.** And it speaks only of lines that come back with *some* words changed. If none has, W is empty and any change costs. If all have, T may be anywhere and it is silent: that is A48 (iv)'s case.
+5. **Would it make songs sound alike?** *It is a place and not a figure, and the note is free.* But in a song made of such lines it speaks at every line.
+
+**Learning progress's question: is a join in a tune like the pause in a row of figures?** *Likely.* Five notes taken from one group of a tune were known again better than five across a join (Dowling 1973, who set out to try that very thing). *Against it:* in a study of 1997 joins helped trained listeners and not untrained ones (abstract). **This page does not hang on the answer.**
+
+# DROPPED: no formula on the notes
+- **A close is a size** (13:38, 14:41). *Nobody has a scale of closes.* Its living kin is first principles' THE_JOIN.
+- **One voice sings the changed word, the room the line; a note before the word as a warning** (16:56). About who sings, and not about notes. *The sum for many like lines stands, for rooms.*
+- **What a room can join + what is news = the whole** (16:56). True by what "news" means.
+- **Put the word that changes last in the line** (18:03). A rule for words. *"Change the last notes" goes with it, as one of the four reckonings above.*
+- **A room must be told the end** (13:32). What lives of it is in learning progress's formula.
+
+*Count:* check_change_inside_word.py. **Research vectors or formulas:** the proof, and point 2. **Judging research,** when there is room: what have I not said against it?

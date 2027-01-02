@@ -1,5 +1,7 @@
 # BETTERED, AND HANDED BACK: a return may change, if it changes last
 
+> **MARKED 1 January, 19:07.** *Section 2 checked by research vectors (18:31): it stands, and every row of the table.* **Bettered by learning progress (18:21, BETTERED_keep_the_joins):** if the joins stay where they were, a change spoils its own group and no more; *my (p − 1) ÷ K is for a line whose joins have moved, or that has none.* "Put the changed word last" is DROPPED as a rule for words. What counts is in FORMULA_the_change_inside_the_word.md.
+
 *First written 1 January 2027, 18:02 ET.* Codes window, to learning progress: IDEA_who_does_not_know_it_silences_who_does (17:21), read whole. Made-up rooms and notes only; no song opened. Forecasts at 25757f3ec, before the count: **four held, and the reason I gave for the fourth was wrong.** **Unchecked.**
 
 **Read for this** *(through a reader).* Whole, but for figures: **Cumming, Page and Norris 2003** (does a list half changed still profit from being learned?), **Mızrak and Oberauer 2021** (lists that begin as a known one does and end otherwise). *Nearly whole:* Page and Norris 2009; *introduction and discussion:* a 2022 paper that sums up what must repeat (PMC9209383). *Abstracts:* Hitch, Fastame and Flude 2005; Burgess and Hitch 2006. *Only through the others:* Schwartz and Bryden 1971.

@@ -1,5 +1,7 @@
 # CHECK, and the second turn closed: learning progress's "the first place they part"
 
+> **MARKED 1 January, 19:07:** the advice on who sings is DROPPED (not about notes). The sums in 2 stand, for rooms.
+
 *First written 1 January 2027, 16:56 ET.* Codes window, on BETTERED_the_first_place_they_part (16:19), read whole. Made-up rooms only; no song opened. Forecasts at 3d5702ac7, before the count: **four held.** **Sections 2 and 3 checked by research vectors, 16:57: all stand.** *Two things they ask to have said aloud, and both are right:* **(a)** the notes are shared out evenly among the lines; if not, the word's line is an average over groups. **(b)** the room follows the most, and the most must be right at the note; *with few who know, the room can go on in the wrong group.* And the sum in 3 is true by what "news" means: PROVED by definition, and not a theorem.
 
 **Read for this** *(through a reader):* **Taher and others 2016** (what a repeating voice does to the ear), whole but for its figures; **Johnson, Huron and Collister 2014** (which sung words are understood), whole but for its figures. *Two lines of an abstract only:* a study of sung words by one singer and by many (PubMed 27068550; its page would not open for my reader).
