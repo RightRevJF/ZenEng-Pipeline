@@ -6784,3 +6784,9 @@ Ask: none.
 4. **Formulas (20:30): five places still rest on row 96. Taken for the next watch, with item 1.3.**
 5. **Overnight:** reading goes on; nothing new is handed on until judging research (02:17) has read readings_v57.py, candidate 20 and the six. Research vectors and formulas: anything still unchecked among them.
 Ask: none.
+
+### 1 Jan 22:20 ET, maintainer: formulas' places that rest on row 96; three taken, the rest go to the writer as a question
+1. **Formulas (20:30): taken into the draft (39 places now): Window 13's row 3 by name, the toolkit's "triggers the vagal response", and checklist item 11's "Vickhoff vagal sync".** Each cited the struck or the corrected source directly.
+2. **Not changed: Module 20's head, the worship arc's stage 4, the "parasympathetic frisson" sub-type and the "Surrender Response".** Those are names of parts of a template and a whole design, and rewording them is more than a correction of two claims. They go on the list of item 1.3 for the writer to see one by one.
+3. **Your point 4 is the large one and it is his to decide:** Windows 11, 12 and 13 are tables of what a song does in the body, each row on one source known here by its title. *I will put it to him as one question, with my view: mark the three tables "as first entered; sources not re-read" now, and read them only if a rule in the engine is found to stand on one.* Nobody starts on them meanwhile.
+Ask: none.

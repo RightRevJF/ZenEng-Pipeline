@@ -163,6 +163,19 @@ sub(par_with("Geary (2024) transcribed the drums of 100 top-ten pop songs"),
     "found the wish to move highest at middling syncopation in their fifty breaks.",
     "Window 119")
 sub_cells("Window 47: inverted U", "Window 47: a count (fix 989)", "Module 27.10, Table AD", 1)
+# ---------- three places that still cited the struck or the corrected source (formulas, 1 Jan 20:30) ----------
+sub_cells("3. Parasympathetic Activation by Slow Music (Thayer & Siegle, 2002)",
+          "3. Calm with slow music (a working convention; its source, Thayer & Siegle 2002, is by its title not a study of music and was not read: fix 988)",
+          "Window 13, row 3", 1)
+sub(par_with("A sustained vowel on an emotionally weighted word. Forces shared breathing, synchronizing heart rates via the vagus nerve."),
+    "Forces shared breathing, synchronizing heart rates via the vagus nerve. Open-voweled words: \"rise,\" \"free,\" \"now,\" \"hold.\" At least two beats at tempo. Sustained tone of 3–5 seconds triggers the vagal response.",
+    "A craft device for a room singing together (that a tone of a given length does a given thing to the heart is not shown: fix 988). Open-voweled words: \"rise,\" \"free,\" \"now,\" \"hold.\" At least two beats at tempo.",
+    "the Room Engineering Toolkit, the convergence tone")
+sub(par_with("For the collaborating musician after chord structure and lyric are frozen."),
+    "(11) Chorus phrases allow 3–5 second exhale (Vickhoff vagal sync).",
+    "(11) Chorus phrases are long and regular where the song is for singing together (a convention: fix 988).",
+    "Part XII, the melody checklist, item 11")
+
 sub(par_with("Window 3: Cardiac Synchronization (Vickhoff)"), "Window 3: Cardiac Synchronization (Vickhoff)", "Window 3: Singing Together (Vickhoff)", "Window 3, the heading")
 
 d.save("Luthier_v57_draft.docx")
