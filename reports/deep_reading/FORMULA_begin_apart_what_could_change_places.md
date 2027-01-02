@@ -18,6 +18,8 @@
 > 6. *That the fewest beginnings are the best is not proved here. It is a wish of L2's.*
 > 7. **People have been asked about the order of songs, and it cuts both ways** *(found 23:56; READING_people_keep_the_words_and_lose_the_place.md)*. **For it:** of a song they half knew, 57 students had the right word 84 times in 100 and the right place for a line 57. **Against the count:** they do not guess evenly. A line out of place is mostly one place out, and the first and the last are safest. So the count of lines that come right is a floor, and the danger is worst *between neighbours in the middle.* The law in 1 is not touched. *In those trials no tune was sounded.* **With a tune (found 2 Jan, 00:56):** children who heard fifteen words five times, sung, had 4.7 pairs of neighbours in their right order against 1.7 for spoken ones (32 children). *So a tune does keep order.* **But only once it is had:** tones beside a row of digits seen once cost people some of the order, every time (three trials of 60).
 
+> 8. **Judging research's reading of candidate 20 (2 Jan 03:12), in which this is one of four rows, taken 04:00.** *By itself this rule only forbids.* A plan in which every line begins differently is always among the best, as point 6 had half said. **So "neither does noise" at the head of section 4, and "and no more" in it, are struck.** That a tune should come again must come from elsewhere: from L2, or from a singer who has the words and must find the tune *(HELD_turn_off_just_where_the_words_do.md, not yet handed on).*
+
 ## 1. In plain words
 **A verse says some things that could only come in one order, and some that could come in any. Somebody who half knows it cannot lose his place among the first kind. Among the second kind only the tune can tell him where he is.**
 
@@ -45,9 +47,9 @@
 *Words for the second:* At six she locked the gate. / The cups were on the shelf, / the cat was by itself. / By ten it was too late.
 *Notes, for line beginnings:* A = 1 1 2 3, B = 5 5 4 3.
 
-## 4. The repeat does not win, and neither does noise
+## 4. The repeat does not win ~~, and neither does noise~~
 - **One tune all through** (A A A A) loses nobody in only one of the eight ways a verse of four can be stepped: where every line is a step. *There it is right, and that is why a plain tale can go to one line of tune.*
-- **All different** loses nobody ever, and is more than is needed. *A tune has to come again to be known.* **So: as many beginnings as the widest step, and no more.** The words say how many, and the writer has not to guess.
+- **All different** loses nobody ever, and is more than is needed. *A tune has to come again to be known.* **So: at least as many beginnings as the widest step ~~, and no more~~.** The words say how few will do; *that no more should be used is not proved (point 8).*
 - **With two beginnings, the plan that is safe for the most stories is A B A B:** five of the eight. A B B A four, A A B A three, A A B B two.
 
 ## 5. What the engine would write differently

@@ -97,3 +97,5 @@
 | Friberg, Bisesi, Addessi and Baroni 2019 | the top of a turn is marked a little, the bottom hardly, a long note far more | **read in full but for the last pages** |
 | Chaffin and Imreh 1997; 2002 | a pianist's "switches", where a theme comes back and goes on another way: she broke off there most, and practised them most | **read in full,** both |
 | Hsieh, Gruber, Jenkins and Ranganath 2014 | rows of pictures alike and then parting: people slow at the parting, even when the first picture had told them | **three quarters read,** all that people did |
+| Botvinick and Bylsma 2005 | broken in upon in the middle of a stretch that goes alike either way, people take the wrong turn after it far oftener than when broken in upon at its end | **read in full** |
+| Yanaoka and Saito 2019 | older small children the same | **abstract,** and a few lines |
